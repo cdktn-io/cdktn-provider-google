@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.bigqueryRoutineIamMember.BigqueryRoutineIamMember.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigqueryroutineiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigquery/v23/bigqueryroutineiammember"
 
 bigqueryroutineiammember.NewBigqueryRoutineIamMember(scope Construct, id *string, config BigqueryRoutineIamMemberConfig) BigqueryRoutineIamMember
 ```
@@ -469,7 +469,7 @@ func ResetProject()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.bigqueryRoutineIamMember.BigqueryRoutineIamMember.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigqueryroutineiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigquery/v23/bigqueryroutineiammember"
 
 bigqueryroutineiammember.BigqueryRoutineIamMember_IsConstruct(x interface{}) *bool
 ```
@@ -501,7 +501,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.bigqueryRoutineIamMember.BigqueryRoutineIamMember.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigqueryroutineiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigquery/v23/bigqueryroutineiammember"
 
 bigqueryroutineiammember.BigqueryRoutineIamMember_IsTerraformElement(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ bigqueryroutineiammember.BigqueryRoutineIamMember_IsTerraformElement(x interface
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.bigqueryRoutineIamMember.BigqueryRoutineIamMember.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigqueryroutineiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigquery/v23/bigqueryroutineiammember"
 
 bigqueryroutineiammember.BigqueryRoutineIamMember_IsTerraformResource(x interface{}) *bool
 ```
@@ -529,7 +529,7 @@ bigqueryroutineiammember.BigqueryRoutineIamMember_IsTerraformResource(x interfac
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.bigqueryRoutineIamMember.BigqueryRoutineIamMember.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigqueryroutineiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigquery/v23/bigqueryroutineiammember"
 
 bigqueryroutineiammember.BigqueryRoutineIamMember_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -923,7 +923,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.bigqueryRoutineIamMember.BigqueryRoutineIamMemberCondition.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigqueryroutineiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigquery/v23/bigqueryroutineiammember"
 
 &bigqueryroutineiammember.BigqueryRoutineIamMemberCondition {
 	Expression: *string,
@@ -983,7 +983,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.bigqueryRoutineIamMember.BigqueryRoutineIamMemberConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigqueryroutineiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigquery/v23/bigqueryroutineiammember"
 
 &bigqueryroutineiammember.BigqueryRoutineIamMemberConfig {
 	Connection: interface{},
@@ -997,7 +997,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigqueryroutinei
 	Member: *string,
 	Role: *string,
 	RoutineId: *string,
-	Condition: github.com/cdktn-io/cdktn-provider-google-go/google/v22.bigqueryRoutineIamMember.BigqueryRoutineIamMemberCondition,
+	Condition: github.com/cdktn-io/cdktn-provider-google-go/bigquery/v23.bigqueryRoutineIamMember.BigqueryRoutineIamMemberCondition,
 	Id: *string,
 	Project: *string,
 }
@@ -1190,7 +1190,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.bigqueryRoutineIamMember.BigqueryRoutineIamMemberConditionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigqueryroutineiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigquery/v23/bigqueryroutineiammember"
 
 bigqueryroutineiammember.NewBigqueryRoutineIamMemberConditionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) BigqueryRoutineIamMemberConditionOutputReference
 ```

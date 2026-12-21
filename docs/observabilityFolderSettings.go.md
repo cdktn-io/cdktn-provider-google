@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.observabilityFolderSettings.ObservabilityFolderSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/observabilityfoldersettings"
+import "github.com/cdktn-io/cdktn-provider-google-go/observability/v23/observabilityfoldersettings"
 
 observabilityfoldersettings.NewObservabilityFolderSettings(scope Construct, id *string, config ObservabilityFolderSettingsConfig) ObservabilityFolderSettings
 ```
@@ -476,7 +476,7 @@ func ResetTimeouts()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.observabilityFolderSettings.ObservabilityFolderSettings.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/observabilityfoldersettings"
+import "github.com/cdktn-io/cdktn-provider-google-go/observability/v23/observabilityfoldersettings"
 
 observabilityfoldersettings.ObservabilityFolderSettings_IsConstruct(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.observabilityFolderSettings.ObservabilityFolderSettings.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/observabilityfoldersettings"
+import "github.com/cdktn-io/cdktn-provider-google-go/observability/v23/observabilityfoldersettings"
 
 observabilityfoldersettings.ObservabilityFolderSettings_IsTerraformElement(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ observabilityfoldersettings.ObservabilityFolderSettings_IsTerraformElement(x int
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.observabilityFolderSettings.ObservabilityFolderSettings.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/observabilityfoldersettings"
+import "github.com/cdktn-io/cdktn-provider-google-go/observability/v23/observabilityfoldersettings"
 
 observabilityfoldersettings.ObservabilityFolderSettings_IsTerraformResource(x interface{}) *bool
 ```
@@ -536,7 +536,7 @@ observabilityfoldersettings.ObservabilityFolderSettings_IsTerraformResource(x in
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.observabilityFolderSettings.ObservabilityFolderSettings.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/observabilityfoldersettings"
+import "github.com/cdktn-io/cdktn-provider-google-go/observability/v23/observabilityfoldersettings"
 
 observabilityfoldersettings.ObservabilityFolderSettings_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -919,7 +919,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.observabilityFolderSettings.ObservabilityFolderSettingsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/observabilityfoldersettings"
+import "github.com/cdktn-io/cdktn-provider-google-go/observability/v23/observabilityfoldersettings"
 
 &observabilityfoldersettings.ObservabilityFolderSettingsConfig {
 	Connection: interface{},
@@ -934,7 +934,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/observabilityfol
 	DefaultStorageLocation: *string,
 	Id: *string,
 	KmsKeyName: *string,
-	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/google/v22.observabilityFolderSettings.ObservabilityFolderSettingsTimeouts,
+	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/observability/v23.observabilityFolderSettings.ObservabilityFolderSettingsTimeouts,
 }
 ```
 
@@ -1118,7 +1118,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.observabilityFolderSettings.ObservabilityFolderSettingsTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/observabilityfoldersettings"
+import "github.com/cdktn-io/cdktn-provider-google-go/observability/v23/observabilityfoldersettings"
 
 &observabilityfoldersettings.ObservabilityFolderSettingsTimeouts {
 	Create: *string,
@@ -1180,7 +1180,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.observabilityFolderSettings.ObservabilityFolderSettingsTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/observabilityfoldersettings"
+import "github.com/cdktn-io/cdktn-provider-google-go/observability/v23/observabilityfoldersettings"
 
 observabilityfoldersettings.NewObservabilityFolderSettingsTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ObservabilityFolderSettingsTimeoutsOutputReference
 ```

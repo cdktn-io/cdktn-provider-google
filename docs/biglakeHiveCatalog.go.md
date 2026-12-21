@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.biglakeHiveCatalog.BiglakeHiveCatalog.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/biglakehivecatalog"
+import "github.com/cdktn-io/cdktn-provider-google-go/biglakehive/v23/biglakehivecatalog"
 
 biglakehivecatalog.NewBiglakeHiveCatalog(scope Construct, id *string, config BiglakeHiveCatalogConfig) BiglakeHiveCatalog
 ```
@@ -483,7 +483,7 @@ func ResetTimeouts()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.biglakeHiveCatalog.BiglakeHiveCatalog.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/biglakehivecatalog"
+import "github.com/cdktn-io/cdktn-provider-google-go/biglakehive/v23/biglakehivecatalog"
 
 biglakehivecatalog.BiglakeHiveCatalog_IsConstruct(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.biglakeHiveCatalog.BiglakeHiveCatalog.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/biglakehivecatalog"
+import "github.com/cdktn-io/cdktn-provider-google-go/biglakehive/v23/biglakehivecatalog"
 
 biglakehivecatalog.BiglakeHiveCatalog_IsTerraformElement(x interface{}) *bool
 ```
@@ -529,7 +529,7 @@ biglakehivecatalog.BiglakeHiveCatalog_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.biglakeHiveCatalog.BiglakeHiveCatalog.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/biglakehivecatalog"
+import "github.com/cdktn-io/cdktn-provider-google-go/biglakehive/v23/biglakehivecatalog"
 
 biglakehivecatalog.BiglakeHiveCatalog_IsTerraformResource(x interface{}) *bool
 ```
@@ -543,7 +543,7 @@ biglakehivecatalog.BiglakeHiveCatalog_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.biglakeHiveCatalog.BiglakeHiveCatalog.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/biglakehivecatalog"
+import "github.com/cdktn-io/cdktn-provider-google-go/biglakehive/v23/biglakehivecatalog"
 
 biglakehivecatalog.BiglakeHiveCatalog_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -981,7 +981,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.biglakeHiveCatalog.BiglakeHiveCatalogConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/biglakehivecatalog"
+import "github.com/cdktn-io/cdktn-provider-google-go/biglakehive/v23/biglakehivecatalog"
 
 &biglakehivecatalog.BiglakeHiveCatalogConfig {
 	Connection: interface{},
@@ -998,7 +998,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/biglakehivecatal
 	Description: *string,
 	Id: *string,
 	Project: *string,
-	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/google/v22.biglakeHiveCatalog.BiglakeHiveCatalogTimeouts,
+	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/biglakehive/v23.biglakeHiveCatalog.BiglakeHiveCatalogTimeouts,
 }
 ```
 
@@ -1221,7 +1221,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.biglakeHiveCatalog.BiglakeHiveCatalogReplicas.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/biglakehivecatalog"
+import "github.com/cdktn-io/cdktn-provider-google-go/biglakehive/v23/biglakehivecatalog"
 
 &biglakehivecatalog.BiglakeHiveCatalogReplicas {
 
@@ -1234,7 +1234,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/biglakehivecatal
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.biglakeHiveCatalog.BiglakeHiveCatalogTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/biglakehivecatalog"
+import "github.com/cdktn-io/cdktn-provider-google-go/biglakehive/v23/biglakehivecatalog"
 
 &biglakehivecatalog.BiglakeHiveCatalogTimeouts {
 	Create: *string,
@@ -1296,7 +1296,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.biglakeHiveCatalog.BiglakeHiveCatalogReplicasList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/biglakehivecatalog"
+import "github.com/cdktn-io/cdktn-provider-google-go/biglakehive/v23/biglakehivecatalog"
 
 biglakehivecatalog.NewBiglakeHiveCatalogReplicasList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) BiglakeHiveCatalogReplicasList
 ```
@@ -1445,7 +1445,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.biglakeHiveCatalog.BiglakeHiveCatalogReplicasOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/biglakehivecatalog"
+import "github.com/cdktn-io/cdktn-provider-google-go/biglakehive/v23/biglakehivecatalog"
 
 biglakehivecatalog.NewBiglakeHiveCatalogReplicasOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) BiglakeHiveCatalogReplicasOutputReference
 ```
@@ -1734,7 +1734,7 @@ func InternalValue() BiglakeHiveCatalogReplicas
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.biglakeHiveCatalog.BiglakeHiveCatalogTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/biglakehivecatalog"
+import "github.com/cdktn-io/cdktn-provider-google-go/biglakehive/v23/biglakehivecatalog"
 
 biglakehivecatalog.NewBiglakeHiveCatalogTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) BiglakeHiveCatalogTimeoutsOutputReference
 ```

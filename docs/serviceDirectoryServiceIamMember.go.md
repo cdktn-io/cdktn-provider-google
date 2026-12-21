@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.serviceDirectoryServiceIamMember.ServiceDirectoryServiceIamMember.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/servicedirectoryserviceiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/servicedirectory/v23/servicedirectoryserviceiammember"
 
 servicedirectoryserviceiammember.NewServiceDirectoryServiceIamMember(scope Construct, id *string, config ServiceDirectoryServiceIamMemberConfig) ServiceDirectoryServiceIamMember
 ```
@@ -462,7 +462,7 @@ func ResetId()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.serviceDirectoryServiceIamMember.ServiceDirectoryServiceIamMember.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/servicedirectoryserviceiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/servicedirectory/v23/servicedirectoryserviceiammember"
 
 servicedirectoryserviceiammember.ServiceDirectoryServiceIamMember_IsConstruct(x interface{}) *bool
 ```
@@ -494,7 +494,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.serviceDirectoryServiceIamMember.ServiceDirectoryServiceIamMember.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/servicedirectoryserviceiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/servicedirectory/v23/servicedirectoryserviceiammember"
 
 servicedirectoryserviceiammember.ServiceDirectoryServiceIamMember_IsTerraformElement(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ servicedirectoryserviceiammember.ServiceDirectoryServiceIamMember_IsTerraformEle
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.serviceDirectoryServiceIamMember.ServiceDirectoryServiceIamMember.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/servicedirectoryserviceiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/servicedirectory/v23/servicedirectoryserviceiammember"
 
 servicedirectoryserviceiammember.ServiceDirectoryServiceIamMember_IsTerraformResource(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ servicedirectoryserviceiammember.ServiceDirectoryServiceIamMember_IsTerraformRes
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.serviceDirectoryServiceIamMember.ServiceDirectoryServiceIamMember.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/servicedirectoryserviceiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/servicedirectory/v23/servicedirectoryserviceiammember"
 
 servicedirectoryserviceiammember.ServiceDirectoryServiceIamMember_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -872,7 +872,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.serviceDirectoryServiceIamMember.ServiceDirectoryServiceIamMemberCondition.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/servicedirectoryserviceiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/servicedirectory/v23/servicedirectoryserviceiammember"
 
 &servicedirectoryserviceiammember.ServiceDirectoryServiceIamMemberCondition {
 	Expression: *string,
@@ -932,7 +932,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.serviceDirectoryServiceIamMember.ServiceDirectoryServiceIamMemberConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/servicedirectoryserviceiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/servicedirectory/v23/servicedirectoryserviceiammember"
 
 &servicedirectoryserviceiammember.ServiceDirectoryServiceIamMemberConfig {
 	Connection: interface{},
@@ -945,7 +945,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/servicedirectory
 	Member: *string,
 	Name: *string,
 	Role: *string,
-	Condition: github.com/cdktn-io/cdktn-provider-google-go/google/v22.serviceDirectoryServiceIamMember.ServiceDirectoryServiceIamMemberCondition,
+	Condition: github.com/cdktn-io/cdktn-provider-google-go/servicedirectory/v23.serviceDirectoryServiceIamMember.ServiceDirectoryServiceIamMemberCondition,
 	Id: *string,
 }
 ```
@@ -1111,7 +1111,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.serviceDirectoryServiceIamMember.ServiceDirectoryServiceIamMemberConditionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/servicedirectoryserviceiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/servicedirectory/v23/servicedirectoryserviceiammember"
 
 servicedirectoryserviceiammember.NewServiceDirectoryServiceIamMemberConditionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ServiceDirectoryServiceIamMemberConditionOutputReference
 ```

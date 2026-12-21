@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleSiteVerificationToken.DataGoogleSiteVerificationToken.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglesiteverificationtoken"
+import "github.com/cdktn-io/cdktn-provider-google-go/siteverification/v23/datagooglesiteverificationtoken"
 
 datagooglesiteverificationtoken.NewDataGoogleSiteVerificationToken(scope Construct, id *string, config DataGoogleSiteVerificationTokenConfig) DataGoogleSiteVerificationToken
 ```
@@ -360,7 +360,7 @@ func ResetTimeouts()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.dataGoogleSiteVerificationToken.DataGoogleSiteVerificationToken.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglesiteverificationtoken"
+import "github.com/cdktn-io/cdktn-provider-google-go/siteverification/v23/datagooglesiteverificationtoken"
 
 datagooglesiteverificationtoken.DataGoogleSiteVerificationToken_IsConstruct(x interface{}) *bool
 ```
@@ -392,7 +392,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.dataGoogleSiteVerificationToken.DataGoogleSiteVerificationToken.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglesiteverificationtoken"
+import "github.com/cdktn-io/cdktn-provider-google-go/siteverification/v23/datagooglesiteverificationtoken"
 
 datagooglesiteverificationtoken.DataGoogleSiteVerificationToken_IsTerraformElement(x interface{}) *bool
 ```
@@ -406,7 +406,7 @@ datagooglesiteverificationtoken.DataGoogleSiteVerificationToken_IsTerraformEleme
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-google.dataGoogleSiteVerificationToken.DataGoogleSiteVerificationToken.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglesiteverificationtoken"
+import "github.com/cdktn-io/cdktn-provider-google-go/siteverification/v23/datagooglesiteverificationtoken"
 
 datagooglesiteverificationtoken.DataGoogleSiteVerificationToken_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -420,7 +420,7 @@ datagooglesiteverificationtoken.DataGoogleSiteVerificationToken_IsTerraformDataS
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.dataGoogleSiteVerificationToken.DataGoogleSiteVerificationToken.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglesiteverificationtoken"
+import "github.com/cdktn-io/cdktn-provider-google-go/siteverification/v23/datagooglesiteverificationtoken"
 
 datagooglesiteverificationtoken.DataGoogleSiteVerificationToken_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -748,7 +748,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dataGoogleSiteVerificationToken.DataGoogleSiteVerificationTokenConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglesiteverificationtoken"
+import "github.com/cdktn-io/cdktn-provider-google-go/siteverification/v23/datagooglesiteverificationtoken"
 
 &datagooglesiteverificationtoken.DataGoogleSiteVerificationTokenConfig {
 	Connection: interface{},
@@ -762,7 +762,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglesiteve
 	Type: *string,
 	VerificationMethod: *string,
 	Id: *string,
-	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/google/v22.dataGoogleSiteVerificationToken.DataGoogleSiteVerificationTokenTimeouts,
+	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/siteverification/v23.dataGoogleSiteVerificationToken.DataGoogleSiteVerificationTokenTimeouts,
 }
 ```
 
@@ -936,7 +936,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dataGoogleSiteVerificationToken.DataGoogleSiteVerificationTokenTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglesiteverificationtoken"
+import "github.com/cdktn-io/cdktn-provider-google-go/siteverification/v23/datagooglesiteverificationtoken"
 
 &datagooglesiteverificationtoken.DataGoogleSiteVerificationTokenTimeouts {
 	Read: *string,
@@ -970,7 +970,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleSiteVerificationToken.DataGoogleSiteVerificationTokenTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglesiteverificationtoken"
+import "github.com/cdktn-io/cdktn-provider-google-go/siteverification/v23/datagooglesiteverificationtoken"
 
 datagooglesiteverificationtoken.NewDataGoogleSiteVerificationTokenTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataGoogleSiteVerificationTokenTimeoutsOutputReference
 ```

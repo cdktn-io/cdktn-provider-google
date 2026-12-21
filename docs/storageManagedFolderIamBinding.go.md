@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.storageManagedFolderIamBinding.StorageManagedFolderIamBinding.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/storagemanagedfolderiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/storage/v23/storagemanagedfolderiambinding"
 
 storagemanagedfolderiambinding.NewStorageManagedFolderIamBinding(scope Construct, id *string, config StorageManagedFolderIamBindingConfig) StorageManagedFolderIamBinding
 ```
@@ -462,7 +462,7 @@ func ResetId()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.storageManagedFolderIamBinding.StorageManagedFolderIamBinding.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/storagemanagedfolderiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/storage/v23/storagemanagedfolderiambinding"
 
 storagemanagedfolderiambinding.StorageManagedFolderIamBinding_IsConstruct(x interface{}) *bool
 ```
@@ -494,7 +494,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.storageManagedFolderIamBinding.StorageManagedFolderIamBinding.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/storagemanagedfolderiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/storage/v23/storagemanagedfolderiambinding"
 
 storagemanagedfolderiambinding.StorageManagedFolderIamBinding_IsTerraformElement(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ storagemanagedfolderiambinding.StorageManagedFolderIamBinding_IsTerraformElement
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.storageManagedFolderIamBinding.StorageManagedFolderIamBinding.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/storagemanagedfolderiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/storage/v23/storagemanagedfolderiambinding"
 
 storagemanagedfolderiambinding.StorageManagedFolderIamBinding_IsTerraformResource(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ storagemanagedfolderiambinding.StorageManagedFolderIamBinding_IsTerraformResourc
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.storageManagedFolderIamBinding.StorageManagedFolderIamBinding.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/storagemanagedfolderiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/storage/v23/storagemanagedfolderiambinding"
 
 storagemanagedfolderiambinding.StorageManagedFolderIamBinding_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -894,7 +894,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.storageManagedFolderIamBinding.StorageManagedFolderIamBindingCondition.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/storagemanagedfolderiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/storage/v23/storagemanagedfolderiambinding"
 
 &storagemanagedfolderiambinding.StorageManagedFolderIamBindingCondition {
 	Expression: *string,
@@ -954,7 +954,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.storageManagedFolderIamBinding.StorageManagedFolderIamBindingConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/storagemanagedfolderiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/storage/v23/storagemanagedfolderiambinding"
 
 &storagemanagedfolderiambinding.StorageManagedFolderIamBindingConfig {
 	Connection: interface{},
@@ -968,7 +968,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/storagemanagedfo
 	ManagedFolder: *string,
 	Members: *[]*string,
 	Role: *string,
-	Condition: github.com/cdktn-io/cdktn-provider-google-go/google/v22.storageManagedFolderIamBinding.StorageManagedFolderIamBindingCondition,
+	Condition: github.com/cdktn-io/cdktn-provider-google-go/storage/v23.storageManagedFolderIamBinding.StorageManagedFolderIamBindingCondition,
 	Id: *string,
 }
 ```
@@ -1147,7 +1147,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.storageManagedFolderIamBinding.StorageManagedFolderIamBindingConditionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/storagemanagedfolderiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/storage/v23/storagemanagedfolderiambinding"
 
 storagemanagedfolderiambinding.NewStorageManagedFolderIamBindingConditionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) StorageManagedFolderIamBindingConditionOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.documentAiSchemaVersion.DocumentAiSchemaVersion.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/documentaischemaversion"
+import "github.com/cdktn-io/cdktn-provider-google-go/documentai/v23/documentaischemaversion"
 
 documentaischemaversion.NewDocumentAiSchemaVersion(scope Construct, id *string, config DocumentAiSchemaVersionConfig) DocumentAiSchemaVersion
 ```
@@ -496,7 +496,7 @@ func ResetTimeouts()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.documentAiSchemaVersion.DocumentAiSchemaVersion.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/documentaischemaversion"
+import "github.com/cdktn-io/cdktn-provider-google-go/documentai/v23/documentaischemaversion"
 
 documentaischemaversion.DocumentAiSchemaVersion_IsConstruct(x interface{}) *bool
 ```
@@ -528,7 +528,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.documentAiSchemaVersion.DocumentAiSchemaVersion.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/documentaischemaversion"
+import "github.com/cdktn-io/cdktn-provider-google-go/documentai/v23/documentaischemaversion"
 
 documentaischemaversion.DocumentAiSchemaVersion_IsTerraformElement(x interface{}) *bool
 ```
@@ -542,7 +542,7 @@ documentaischemaversion.DocumentAiSchemaVersion_IsTerraformElement(x interface{}
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.documentAiSchemaVersion.DocumentAiSchemaVersion.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/documentaischemaversion"
+import "github.com/cdktn-io/cdktn-provider-google-go/documentai/v23/documentaischemaversion"
 
 documentaischemaversion.DocumentAiSchemaVersion_IsTerraformResource(x interface{}) *bool
 ```
@@ -556,7 +556,7 @@ documentaischemaversion.DocumentAiSchemaVersion_IsTerraformResource(x interface{
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.documentAiSchemaVersion.DocumentAiSchemaVersion.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/documentaischemaversion"
+import "github.com/cdktn-io/cdktn-provider-google-go/documentai/v23/documentaischemaversion"
 
 documentaischemaversion.DocumentAiSchemaVersion_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1027,7 +1027,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.documentAiSchemaVersion.DocumentAiSchemaVersionConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/documentaischemaversion"
+import "github.com/cdktn-io/cdktn-provider-google-go/documentai/v23/documentaischemaversion"
 
 &documentaischemaversion.DocumentAiSchemaVersionConfig {
 	Connection: interface{},
@@ -1039,13 +1039,13 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/documentaischema
 	Provisioners: *[]interface{},
 	DisplayName: *string,
 	Location: *string,
-	Schema: github.com/cdktn-io/cdktn-provider-google-go/google/v22.documentAiSchemaVersion.DocumentAiSchemaVersionSchema,
+	Schema: github.com/cdktn-io/cdktn-provider-google-go/documentai/v23.documentAiSchemaVersion.DocumentAiSchemaVersionSchema,
 	SchemaId: *string,
 	DeletionPolicy: *string,
 	Id: *string,
 	Labels: *map[string]*string,
 	Project: *string,
-	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/google/v22.documentAiSchemaVersion.DocumentAiSchemaVersionTimeouts,
+	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/documentai/v23.documentAiSchemaVersion.DocumentAiSchemaVersionTimeouts,
 }
 ```
 
@@ -1282,14 +1282,14 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.documentAiSchemaVersion.DocumentAiSchemaVersionSchema.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/documentaischemaversion"
+import "github.com/cdktn-io/cdktn-provider-google-go/documentai/v23/documentaischemaversion"
 
 &documentaischemaversion.DocumentAiSchemaVersionSchema {
 	Description: *string,
 	DisplayName: *string,
 	DocumentPrompt: *string,
 	EntityTypes: interface{},
-	Metadata: github.com/cdktn-io/cdktn-provider-google-go/google/v22.documentAiSchemaVersion.DocumentAiSchemaVersionSchemaMetadata,
+	Metadata: github.com/cdktn-io/cdktn-provider-google-go/documentai/v23.documentAiSchemaVersion.DocumentAiSchemaVersionSchemaMetadata,
 }
 ```
 
@@ -1382,13 +1382,13 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.documentAiSchemaVersion.DocumentAiSchemaVersionSchemaEntityTypes.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/documentaischemaversion"
+import "github.com/cdktn-io/cdktn-provider-google-go/documentai/v23/documentaischemaversion"
 
 &documentaischemaversion.DocumentAiSchemaVersionSchemaEntityTypes {
 	Name: *string,
 	BaseTypes: *[]*string,
 	DisplayName: *string,
-	EnumValues: github.com/cdktn-io/cdktn-provider-google-go/google/v22.documentAiSchemaVersion.DocumentAiSchemaVersionSchemaEntityTypesEnumValues,
+	EnumValues: github.com/cdktn-io/cdktn-provider-google-go/documentai/v23.documentAiSchemaVersion.DocumentAiSchemaVersionSchemaEntityTypesEnumValues,
 	Properties: interface{},
 }
 ```
@@ -1480,7 +1480,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.documentAiSchemaVersion.DocumentAiSchemaVersionSchemaEntityTypesEnumValues.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/documentaischemaversion"
+import "github.com/cdktn-io/cdktn-provider-google-go/documentai/v23/documentaischemaversion"
 
 &documentaischemaversion.DocumentAiSchemaVersionSchemaEntityTypesEnumValues {
 	Values: *[]*string,
@@ -1514,7 +1514,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.documentAiSchemaVersion.DocumentAiSchemaVersionSchemaEntityTypesProperties.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/documentaischemaversion"
+import "github.com/cdktn-io/cdktn-provider-google-go/documentai/v23/documentaischemaversion"
 
 &documentaischemaversion.DocumentAiSchemaVersionSchemaEntityTypesProperties {
 	Name: *string,
@@ -1616,7 +1616,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.documentAiSchemaVersion.DocumentAiSchemaVersionSchemaMetadata.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/documentaischemaversion"
+import "github.com/cdktn-io/cdktn-provider-google-go/documentai/v23/documentaischemaversion"
 
 &documentaischemaversion.DocumentAiSchemaVersionSchemaMetadata {
 	DocumentAllowMultipleLabels: interface{},
@@ -1702,7 +1702,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.documentAiSchemaVersion.DocumentAiSchemaVersionTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/documentaischemaversion"
+import "github.com/cdktn-io/cdktn-provider-google-go/documentai/v23/documentaischemaversion"
 
 &documentaischemaversion.DocumentAiSchemaVersionTimeouts {
 	Create: *string,
@@ -1764,7 +1764,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.documentAiSchemaVersion.DocumentAiSchemaVersionSchemaEntityTypesEnumValuesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/documentaischemaversion"
+import "github.com/cdktn-io/cdktn-provider-google-go/documentai/v23/documentaischemaversion"
 
 documentaischemaversion.NewDocumentAiSchemaVersionSchemaEntityTypesEnumValuesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DocumentAiSchemaVersionSchemaEntityTypesEnumValuesOutputReference
 ```
@@ -2042,7 +2042,7 @@ func InternalValue() DocumentAiSchemaVersionSchemaEntityTypesEnumValues
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.documentAiSchemaVersion.DocumentAiSchemaVersionSchemaEntityTypesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/documentaischemaversion"
+import "github.com/cdktn-io/cdktn-provider-google-go/documentai/v23/documentaischemaversion"
 
 documentaischemaversion.NewDocumentAiSchemaVersionSchemaEntityTypesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DocumentAiSchemaVersionSchemaEntityTypesList
 ```
@@ -2202,7 +2202,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.documentAiSchemaVersion.DocumentAiSchemaVersionSchemaEntityTypesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/documentaischemaversion"
+import "github.com/cdktn-io/cdktn-provider-google-go/documentai/v23/documentaischemaversion"
 
 documentaischemaversion.NewDocumentAiSchemaVersionSchemaEntityTypesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DocumentAiSchemaVersionSchemaEntityTypesOutputReference
 ```
@@ -2633,7 +2633,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.documentAiSchemaVersion.DocumentAiSchemaVersionSchemaEntityTypesPropertiesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/documentaischemaversion"
+import "github.com/cdktn-io/cdktn-provider-google-go/documentai/v23/documentaischemaversion"
 
 documentaischemaversion.NewDocumentAiSchemaVersionSchemaEntityTypesPropertiesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DocumentAiSchemaVersionSchemaEntityTypesPropertiesList
 ```
@@ -2793,7 +2793,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.documentAiSchemaVersion.DocumentAiSchemaVersionSchemaEntityTypesPropertiesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/documentaischemaversion"
+import "github.com/cdktn-io/cdktn-provider-google-go/documentai/v23/documentaischemaversion"
 
 documentaischemaversion.NewDocumentAiSchemaVersionSchemaEntityTypesPropertiesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DocumentAiSchemaVersionSchemaEntityTypesPropertiesOutputReference
 ```
@@ -3191,7 +3191,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.documentAiSchemaVersion.DocumentAiSchemaVersionSchemaMetadataOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/documentaischemaversion"
+import "github.com/cdktn-io/cdktn-provider-google-go/documentai/v23/documentaischemaversion"
 
 documentaischemaversion.NewDocumentAiSchemaVersionSchemaMetadataOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DocumentAiSchemaVersionSchemaMetadataOutputReference
 ```
@@ -3556,7 +3556,7 @@ func InternalValue() DocumentAiSchemaVersionSchemaMetadata
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.documentAiSchemaVersion.DocumentAiSchemaVersionSchemaOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/documentaischemaversion"
+import "github.com/cdktn-io/cdktn-provider-google-go/documentai/v23/documentaischemaversion"
 
 documentaischemaversion.NewDocumentAiSchemaVersionSchemaOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DocumentAiSchemaVersionSchemaOutputReference
 ```
@@ -3976,7 +3976,7 @@ func InternalValue() DocumentAiSchemaVersionSchema
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.documentAiSchemaVersion.DocumentAiSchemaVersionTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/documentaischemaversion"
+import "github.com/cdktn-io/cdktn-provider-google-go/documentai/v23/documentaischemaversion"
 
 documentaischemaversion.NewDocumentAiSchemaVersionTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DocumentAiSchemaVersionTimeoutsOutputReference
 ```

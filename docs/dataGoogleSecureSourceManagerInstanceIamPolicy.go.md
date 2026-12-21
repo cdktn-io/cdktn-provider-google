@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleSecureSourceManagerInstanceIamPolicy.DataGoogleSecureSourceManagerInstanceIamPolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglesecuresourcemanagerinstanceiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/securesourcemanager/v23/datagooglesecuresourcemanagerinstanceiampolicy"
 
 datagooglesecuresourcemanagerinstanceiampolicy.NewDataGoogleSecureSourceManagerInstanceIamPolicy(scope Construct, id *string, config DataGoogleSecureSourceManagerInstanceIamPolicyConfig) DataGoogleSecureSourceManagerInstanceIamPolicy
 ```
@@ -354,7 +354,7 @@ func ResetProject()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.dataGoogleSecureSourceManagerInstanceIamPolicy.DataGoogleSecureSourceManagerInstanceIamPolicy.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglesecuresourcemanagerinstanceiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/securesourcemanager/v23/datagooglesecuresourcemanagerinstanceiampolicy"
 
 datagooglesecuresourcemanagerinstanceiampolicy.DataGoogleSecureSourceManagerInstanceIamPolicy_IsConstruct(x interface{}) *bool
 ```
@@ -386,7 +386,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.dataGoogleSecureSourceManagerInstanceIamPolicy.DataGoogleSecureSourceManagerInstanceIamPolicy.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglesecuresourcemanagerinstanceiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/securesourcemanager/v23/datagooglesecuresourcemanagerinstanceiampolicy"
 
 datagooglesecuresourcemanagerinstanceiampolicy.DataGoogleSecureSourceManagerInstanceIamPolicy_IsTerraformElement(x interface{}) *bool
 ```
@@ -400,7 +400,7 @@ datagooglesecuresourcemanagerinstanceiampolicy.DataGoogleSecureSourceManagerInst
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-google.dataGoogleSecureSourceManagerInstanceIamPolicy.DataGoogleSecureSourceManagerInstanceIamPolicy.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglesecuresourcemanagerinstanceiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/securesourcemanager/v23/datagooglesecuresourcemanagerinstanceiampolicy"
 
 datagooglesecuresourcemanagerinstanceiampolicy.DataGoogleSecureSourceManagerInstanceIamPolicy_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -414,7 +414,7 @@ datagooglesecuresourcemanagerinstanceiampolicy.DataGoogleSecureSourceManagerInst
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.dataGoogleSecureSourceManagerInstanceIamPolicy.DataGoogleSecureSourceManagerInstanceIamPolicy.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglesecuresourcemanagerinstanceiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/securesourcemanager/v23/datagooglesecuresourcemanagerinstanceiampolicy"
 
 datagooglesecuresourcemanagerinstanceiampolicy.DataGoogleSecureSourceManagerInstanceIamPolicy_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -731,7 +731,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dataGoogleSecureSourceManagerInstanceIamPolicy.DataGoogleSecureSourceManagerInstanceIamPolicyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglesecuresourcemanagerinstanceiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/securesourcemanager/v23/datagooglesecuresourcemanagerinstanceiampolicy"
 
 &datagooglesecuresourcemanagerinstanceiampolicy.DataGoogleSecureSourceManagerInstanceIamPolicyConfig {
 	Connection: interface{},

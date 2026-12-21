@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.kmsKeyRingIamBinding.KmsKeyRingIamBinding.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/kmskeyringiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/kms/v23/kmskeyringiambinding"
 
 kmskeyringiambinding.NewKmsKeyRingIamBinding(scope Construct, id *string, config KmsKeyRingIamBindingConfig) KmsKeyRingIamBinding
 ```
@@ -462,7 +462,7 @@ func ResetId()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.kmsKeyRingIamBinding.KmsKeyRingIamBinding.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/kmskeyringiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/kms/v23/kmskeyringiambinding"
 
 kmskeyringiambinding.KmsKeyRingIamBinding_IsConstruct(x interface{}) *bool
 ```
@@ -494,7 +494,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.kmsKeyRingIamBinding.KmsKeyRingIamBinding.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/kmskeyringiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/kms/v23/kmskeyringiambinding"
 
 kmskeyringiambinding.KmsKeyRingIamBinding_IsTerraformElement(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ kmskeyringiambinding.KmsKeyRingIamBinding_IsTerraformElement(x interface{}) *boo
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.kmsKeyRingIamBinding.KmsKeyRingIamBinding.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/kmskeyringiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/kms/v23/kmskeyringiambinding"
 
 kmskeyringiambinding.KmsKeyRingIamBinding_IsTerraformResource(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ kmskeyringiambinding.KmsKeyRingIamBinding_IsTerraformResource(x interface{}) *bo
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.kmsKeyRingIamBinding.KmsKeyRingIamBinding.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/kmskeyringiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/kms/v23/kmskeyringiambinding"
 
 kmskeyringiambinding.KmsKeyRingIamBinding_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -872,7 +872,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.kmsKeyRingIamBinding.KmsKeyRingIamBindingCondition.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/kmskeyringiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/kms/v23/kmskeyringiambinding"
 
 &kmskeyringiambinding.KmsKeyRingIamBindingCondition {
 	Expression: *string,
@@ -932,7 +932,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.kmsKeyRingIamBinding.KmsKeyRingIamBindingConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/kmskeyringiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/kms/v23/kmskeyringiambinding"
 
 &kmskeyringiambinding.KmsKeyRingIamBindingConfig {
 	Connection: interface{},
@@ -945,7 +945,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/kmskeyringiambin
 	KeyRingId: *string,
 	Members: *[]*string,
 	Role: *string,
-	Condition: github.com/cdktn-io/cdktn-provider-google-go/google/v22.kmsKeyRingIamBinding.KmsKeyRingIamBindingCondition,
+	Condition: github.com/cdktn-io/cdktn-provider-google-go/kms/v23.kmsKeyRingIamBinding.KmsKeyRingIamBindingCondition,
 	Id: *string,
 }
 ```
@@ -1111,7 +1111,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.kmsKeyRingIamBinding.KmsKeyRingIamBindingConditionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/kmskeyringiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/kms/v23/kmskeyringiambinding"
 
 kmskeyringiambinding.NewKmsKeyRingIamBindingConditionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) KmsKeyRingIamBindingConditionOutputReference
 ```

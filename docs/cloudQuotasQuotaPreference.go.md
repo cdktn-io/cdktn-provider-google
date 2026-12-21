@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cloudQuotasQuotaPreference.CloudQuotasQuotaPreference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cloudquotasquotapreference"
+import "github.com/cdktn-io/cdktn-provider-google-go/cloudquotas/v23/cloudquotasquotapreference"
 
 cloudquotasquotapreference.NewCloudQuotasQuotaPreference(scope Construct, id *string, config CloudQuotasQuotaPreferenceConfig) CloudQuotasQuotaPreference
 ```
@@ -531,7 +531,7 @@ func ResetTimeouts()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.cloudQuotasQuotaPreference.CloudQuotasQuotaPreference.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cloudquotasquotapreference"
+import "github.com/cdktn-io/cdktn-provider-google-go/cloudquotas/v23/cloudquotasquotapreference"
 
 cloudquotasquotapreference.CloudQuotasQuotaPreference_IsConstruct(x interface{}) *bool
 ```
@@ -563,7 +563,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.cloudQuotasQuotaPreference.CloudQuotasQuotaPreference.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cloudquotasquotapreference"
+import "github.com/cdktn-io/cdktn-provider-google-go/cloudquotas/v23/cloudquotasquotapreference"
 
 cloudquotasquotapreference.CloudQuotasQuotaPreference_IsTerraformElement(x interface{}) *bool
 ```
@@ -577,7 +577,7 @@ cloudquotasquotapreference.CloudQuotasQuotaPreference_IsTerraformElement(x inter
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.cloudQuotasQuotaPreference.CloudQuotasQuotaPreference.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cloudquotasquotapreference"
+import "github.com/cdktn-io/cdktn-provider-google-go/cloudquotas/v23/cloudquotasquotapreference"
 
 cloudquotasquotapreference.CloudQuotasQuotaPreference_IsTerraformResource(x interface{}) *bool
 ```
@@ -591,7 +591,7 @@ cloudquotasquotapreference.CloudQuotasQuotaPreference_IsTerraformResource(x inte
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.cloudQuotasQuotaPreference.CloudQuotasQuotaPreference.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cloudquotasquotapreference"
+import "github.com/cdktn-io/cdktn-provider-google-go/cloudquotas/v23/cloudquotasquotapreference"
 
 cloudquotasquotapreference.CloudQuotasQuotaPreference_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1106,7 +1106,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.cloudQuotasQuotaPreference.CloudQuotasQuotaPreferenceConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cloudquotasquotapreference"
+import "github.com/cdktn-io/cdktn-provider-google-go/cloudquotas/v23/cloudquotasquotapreference"
 
 &cloudquotasquotapreference.CloudQuotasQuotaPreferenceConfig {
 	Connection: interface{},
@@ -1116,7 +1116,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cloudquotasquota
 	Lifecycle: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle,
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
-	QuotaConfig: github.com/cdktn-io/cdktn-provider-google-go/google/v22.cloudQuotasQuotaPreference.CloudQuotasQuotaPreferenceQuotaConfig,
+	QuotaConfig: github.com/cdktn-io/cdktn-provider-google-go/cloudquotas/v23.cloudQuotasQuotaPreference.CloudQuotasQuotaPreferenceQuotaConfig,
 	ContactEmail: *string,
 	Dimensions: *map[string]*string,
 	Id: *string,
@@ -1126,7 +1126,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cloudquotasquota
 	Parent: *string,
 	QuotaId: *string,
 	Service: *string,
-	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/google/v22.cloudQuotasQuotaPreference.CloudQuotasQuotaPreferenceTimeouts,
+	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/cloudquotas/v23.cloudQuotasQuotaPreference.CloudQuotasQuotaPreferenceTimeouts,
 }
 ```
 
@@ -1403,7 +1403,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.cloudQuotasQuotaPreference.CloudQuotasQuotaPreferenceQuotaConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cloudquotasquotapreference"
+import "github.com/cdktn-io/cdktn-provider-google-go/cloudquotas/v23/cloudquotasquotapreference"
 
 &cloudquotasquotapreference.CloudQuotasQuotaPreferenceQuotaConfig {
 	PreferredValue: *string,
@@ -1459,7 +1459,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.cloudQuotasQuotaPreference.CloudQuotasQuotaPreferenceTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cloudquotasquotapreference"
+import "github.com/cdktn-io/cdktn-provider-google-go/cloudquotas/v23/cloudquotasquotapreference"
 
 &cloudquotasquotapreference.CloudQuotasQuotaPreferenceTimeouts {
 	Create: *string,
@@ -1521,7 +1521,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cloudQuotasQuotaPreference.CloudQuotasQuotaPreferenceQuotaConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cloudquotasquotapreference"
+import "github.com/cdktn-io/cdktn-provider-google-go/cloudquotas/v23/cloudquotasquotapreference"
 
 cloudquotasquotapreference.NewCloudQuotasQuotaPreferenceQuotaConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CloudQuotasQuotaPreferenceQuotaConfigOutputReference
 ```
@@ -1865,7 +1865,7 @@ func InternalValue() CloudQuotasQuotaPreferenceQuotaConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cloudQuotasQuotaPreference.CloudQuotasQuotaPreferenceTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cloudquotasquotapreference"
+import "github.com/cdktn-io/cdktn-provider-google-go/cloudquotas/v23/cloudquotasquotapreference"
 
 cloudquotasquotapreference.NewCloudQuotasQuotaPreferenceTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CloudQuotasQuotaPreferenceTimeoutsOutputReference
 ```

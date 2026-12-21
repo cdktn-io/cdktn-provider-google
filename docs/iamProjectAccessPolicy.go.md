@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.iamProjectAccessPolicy.IamProjectAccessPolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/iamprojectaccesspolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/iam3/v23/iamprojectaccesspolicy"
 
 iamprojectaccesspolicy.NewIamProjectAccessPolicy(scope Construct, id *string, config IamProjectAccessPolicyConfig) IamProjectAccessPolicy
 ```
@@ -510,7 +510,7 @@ func ResetTimeouts()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.iamProjectAccessPolicy.IamProjectAccessPolicy.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/iamprojectaccesspolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/iam3/v23/iamprojectaccesspolicy"
 
 iamprojectaccesspolicy.IamProjectAccessPolicy_IsConstruct(x interface{}) *bool
 ```
@@ -542,7 +542,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.iamProjectAccessPolicy.IamProjectAccessPolicy.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/iamprojectaccesspolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/iam3/v23/iamprojectaccesspolicy"
 
 iamprojectaccesspolicy.IamProjectAccessPolicy_IsTerraformElement(x interface{}) *bool
 ```
@@ -556,7 +556,7 @@ iamprojectaccesspolicy.IamProjectAccessPolicy_IsTerraformElement(x interface{}) 
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.iamProjectAccessPolicy.IamProjectAccessPolicy.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/iamprojectaccesspolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/iam3/v23/iamprojectaccesspolicy"
 
 iamprojectaccesspolicy.IamProjectAccessPolicy_IsTerraformResource(x interface{}) *bool
 ```
@@ -570,7 +570,7 @@ iamprojectaccesspolicy.IamProjectAccessPolicy_IsTerraformResource(x interface{})
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.iamProjectAccessPolicy.IamProjectAccessPolicy.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/iamprojectaccesspolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/iam3/v23/iamprojectaccesspolicy"
 
 iamprojectaccesspolicy.IamProjectAccessPolicy_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1063,7 +1063,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.iamProjectAccessPolicy.IamProjectAccessPolicyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/iamprojectaccesspolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/iam3/v23/iamprojectaccesspolicy"
 
 &iamprojectaccesspolicy.IamProjectAccessPolicyConfig {
 	Connection: interface{},
@@ -1077,11 +1077,11 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/iamprojectaccess
 	Location: *string,
 	Annotations: *map[string]*string,
 	DeletionPolicy: *string,
-	Details: github.com/cdktn-io/cdktn-provider-google-go/google/v22.iamProjectAccessPolicy.IamProjectAccessPolicyDetails,
+	Details: github.com/cdktn-io/cdktn-provider-google-go/iam3/v23.iamProjectAccessPolicy.IamProjectAccessPolicyDetails,
 	DisplayName: *string,
 	Id: *string,
 	Project: *string,
-	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/google/v22.iamProjectAccessPolicy.IamProjectAccessPolicyTimeouts,
+	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/iam3/v23.iamProjectAccessPolicy.IamProjectAccessPolicyTimeouts,
 }
 ```
 
@@ -1323,7 +1323,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.iamProjectAccessPolicy.IamProjectAccessPolicyDetails.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/iamprojectaccesspolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/iam3/v23/iamprojectaccesspolicy"
 
 &iamprojectaccesspolicy.IamProjectAccessPolicyDetails {
 	Rules: interface{},
@@ -1357,11 +1357,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.iamProjectAccessPolicy.IamProjectAccessPolicyDetailsRules.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/iamprojectaccesspolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/iam3/v23/iamprojectaccesspolicy"
 
 &iamprojectaccesspolicy.IamProjectAccessPolicyDetailsRules {
 	Effect: *string,
-	Operation: github.com/cdktn-io/cdktn-provider-google-go/google/v22.iamProjectAccessPolicy.IamProjectAccessPolicyDetailsRulesOperation,
+	Operation: github.com/cdktn-io/cdktn-provider-google-go/iam3/v23.iamProjectAccessPolicy.IamProjectAccessPolicyDetailsRulesOperation,
 	Principals: *[]*string,
 	Conditions: interface{},
 	Description: *string,
@@ -1509,7 +1509,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.iamProjectAccessPolicy.IamProjectAccessPolicyDetailsRulesConditions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/iamprojectaccesspolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/iam3/v23/iamprojectaccesspolicy"
 
 &iamprojectaccesspolicy.IamProjectAccessPolicyDetailsRulesConditions {
 	Service: *string,
@@ -1557,7 +1557,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.iamProjectAccessPolicy.IamProjectAccessPolicyDetailsRulesOperation.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/iamprojectaccesspolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/iam3/v23/iamprojectaccesspolicy"
 
 &iamprojectaccesspolicy.IamProjectAccessPolicyDetailsRulesOperation {
 	Permissions: *[]*string,
@@ -1620,7 +1620,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.iamProjectAccessPolicy.IamProjectAccessPolicyTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/iamprojectaccesspolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/iam3/v23/iamprojectaccesspolicy"
 
 &iamprojectaccesspolicy.IamProjectAccessPolicyTimeouts {
 	Create: *string,
@@ -1682,7 +1682,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.iamProjectAccessPolicy.IamProjectAccessPolicyDetailsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/iamprojectaccesspolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/iam3/v23/iamprojectaccesspolicy"
 
 iamprojectaccesspolicy.NewIamProjectAccessPolicyDetailsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) IamProjectAccessPolicyDetailsOutputReference
 ```
@@ -1966,7 +1966,7 @@ func InternalValue() IamProjectAccessPolicyDetails
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.iamProjectAccessPolicy.IamProjectAccessPolicyDetailsRulesConditionsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/iamprojectaccesspolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/iam3/v23/iamprojectaccesspolicy"
 
 iamprojectaccesspolicy.NewIamProjectAccessPolicyDetailsRulesConditionsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) IamProjectAccessPolicyDetailsRulesConditionsList
 ```
@@ -2126,7 +2126,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.iamProjectAccessPolicy.IamProjectAccessPolicyDetailsRulesConditionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/iamprojectaccesspolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/iam3/v23/iamprojectaccesspolicy"
 
 iamprojectaccesspolicy.NewIamProjectAccessPolicyDetailsRulesConditionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) IamProjectAccessPolicyDetailsRulesConditionsOutputReference
 ```
@@ -2444,7 +2444,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.iamProjectAccessPolicy.IamProjectAccessPolicyDetailsRulesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/iamprojectaccesspolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/iam3/v23/iamprojectaccesspolicy"
 
 iamprojectaccesspolicy.NewIamProjectAccessPolicyDetailsRulesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) IamProjectAccessPolicyDetailsRulesList
 ```
@@ -2604,7 +2604,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.iamProjectAccessPolicy.IamProjectAccessPolicyDetailsRulesOperationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/iamprojectaccesspolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/iam3/v23/iamprojectaccesspolicy"
 
 iamprojectaccesspolicy.NewIamProjectAccessPolicyDetailsRulesOperationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) IamProjectAccessPolicyDetailsRulesOperationOutputReference
 ```
@@ -2904,7 +2904,7 @@ func InternalValue() IamProjectAccessPolicyDetailsRulesOperation
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.iamProjectAccessPolicy.IamProjectAccessPolicyDetailsRulesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/iamprojectaccesspolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/iam3/v23/iamprojectaccesspolicy"
 
 iamprojectaccesspolicy.NewIamProjectAccessPolicyDetailsRulesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) IamProjectAccessPolicyDetailsRulesOutputReference
 ```
@@ -3350,7 +3350,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.iamProjectAccessPolicy.IamProjectAccessPolicyTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/iamprojectaccesspolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/iam3/v23/iamprojectaccesspolicy"
 
 iamprojectaccesspolicy.NewIamProjectAccessPolicyTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) IamProjectAccessPolicyTimeoutsOutputReference
 ```

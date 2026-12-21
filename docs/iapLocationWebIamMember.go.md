@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.iapLocationWebIamMember.IapLocationWebIamMember.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/iaplocationwebiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/iap/v23/iaplocationwebiammember"
 
 iaplocationwebiammember.NewIapLocationWebIamMember(scope Construct, id *string, config IapLocationWebIamMemberConfig) IapLocationWebIamMember
 ```
@@ -469,7 +469,7 @@ func ResetProject()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.iapLocationWebIamMember.IapLocationWebIamMember.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/iaplocationwebiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/iap/v23/iaplocationwebiammember"
 
 iaplocationwebiammember.IapLocationWebIamMember_IsConstruct(x interface{}) *bool
 ```
@@ -501,7 +501,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.iapLocationWebIamMember.IapLocationWebIamMember.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/iaplocationwebiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/iap/v23/iaplocationwebiammember"
 
 iaplocationwebiammember.IapLocationWebIamMember_IsTerraformElement(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ iaplocationwebiammember.IapLocationWebIamMember_IsTerraformElement(x interface{}
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.iapLocationWebIamMember.IapLocationWebIamMember.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/iaplocationwebiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/iap/v23/iaplocationwebiammember"
 
 iaplocationwebiammember.IapLocationWebIamMember_IsTerraformResource(x interface{}) *bool
 ```
@@ -529,7 +529,7 @@ iaplocationwebiammember.IapLocationWebIamMember_IsTerraformResource(x interface{
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.iapLocationWebIamMember.IapLocationWebIamMember.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/iaplocationwebiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/iap/v23/iaplocationwebiammember"
 
 iaplocationwebiammember.IapLocationWebIamMember_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -901,7 +901,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.iapLocationWebIamMember.IapLocationWebIamMemberCondition.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/iaplocationwebiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/iap/v23/iaplocationwebiammember"
 
 &iaplocationwebiammember.IapLocationWebIamMemberCondition {
 	Expression: *string,
@@ -961,7 +961,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.iapLocationWebIamMember.IapLocationWebIamMemberConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/iaplocationwebiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/iap/v23/iaplocationwebiammember"
 
 &iaplocationwebiammember.IapLocationWebIamMemberConfig {
 	Connection: interface{},
@@ -974,7 +974,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/iaplocationwebia
 	Location: *string,
 	Member: *string,
 	Role: *string,
-	Condition: github.com/cdktn-io/cdktn-provider-google-go/google/v22.iapLocationWebIamMember.IapLocationWebIamMemberCondition,
+	Condition: github.com/cdktn-io/cdktn-provider-google-go/iap/v23.iapLocationWebIamMember.IapLocationWebIamMemberCondition,
 	Id: *string,
 	Project: *string,
 }
@@ -1154,7 +1154,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.iapLocationWebIamMember.IapLocationWebIamMemberConditionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/iaplocationwebiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/iap/v23/iaplocationwebiammember"
 
 iaplocationwebiammember.NewIapLocationWebIamMemberConditionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) IapLocationWebIamMemberConditionOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.apigeeDeveloperApp.ApigeeDeveloperApp.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/apigeedeveloperapp"
+import "github.com/cdktn-io/cdktn-provider-google-go/apigee/v23/apigeedeveloperapp"
 
 apigeedeveloperapp.NewApigeeDeveloperApp(scope Construct, id *string, config ApigeeDeveloperAppConfig) ApigeeDeveloperApp
 ```
@@ -538,7 +538,7 @@ func ResetTimeouts()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.apigeeDeveloperApp.ApigeeDeveloperApp.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/apigeedeveloperapp"
+import "github.com/cdktn-io/cdktn-provider-google-go/apigee/v23/apigeedeveloperapp"
 
 apigeedeveloperapp.ApigeeDeveloperApp_IsConstruct(x interface{}) *bool
 ```
@@ -570,7 +570,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.apigeeDeveloperApp.ApigeeDeveloperApp.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/apigeedeveloperapp"
+import "github.com/cdktn-io/cdktn-provider-google-go/apigee/v23/apigeedeveloperapp"
 
 apigeedeveloperapp.ApigeeDeveloperApp_IsTerraformElement(x interface{}) *bool
 ```
@@ -584,7 +584,7 @@ apigeedeveloperapp.ApigeeDeveloperApp_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.apigeeDeveloperApp.ApigeeDeveloperApp.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/apigeedeveloperapp"
+import "github.com/cdktn-io/cdktn-provider-google-go/apigee/v23/apigeedeveloperapp"
 
 apigeedeveloperapp.ApigeeDeveloperApp_IsTerraformResource(x interface{}) *bool
 ```
@@ -598,7 +598,7 @@ apigeedeveloperapp.ApigeeDeveloperApp_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.apigeeDeveloperApp.ApigeeDeveloperApp.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/apigeedeveloperapp"
+import "github.com/cdktn-io/cdktn-provider-google-go/apigee/v23/apigeedeveloperapp"
 
 apigeedeveloperapp.ApigeeDeveloperApp_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1212,7 +1212,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.apigeeDeveloperApp.ApigeeDeveloperAppAttributes.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/apigeedeveloperapp"
+import "github.com/cdktn-io/cdktn-provider-google-go/apigee/v23/apigeedeveloperapp"
 
 &apigeedeveloperapp.ApigeeDeveloperAppAttributes {
 	Name: *string,
@@ -1262,7 +1262,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.apigeeDeveloperApp.ApigeeDeveloperAppConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/apigeedeveloperapp"
+import "github.com/cdktn-io/cdktn-provider-google-go/apigee/v23/apigeedeveloperapp"
 
 &apigeedeveloperapp.ApigeeDeveloperAppConfig {
 	Connection: interface{},
@@ -1286,7 +1286,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/apigeedevelopera
 	KeyExpiresIn: *string,
 	Scopes: *[]*string,
 	Status: *string,
-	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/google/v22.apigeeDeveloperApp.ApigeeDeveloperAppTimeouts,
+	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/apigee/v23.apigeeDeveloperApp.ApigeeDeveloperAppTimeouts,
 }
 ```
 
@@ -1636,7 +1636,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.apigeeDeveloperApp.ApigeeDeveloperAppCredentials.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/apigeedeveloperapp"
+import "github.com/cdktn-io/cdktn-provider-google-go/apigee/v23/apigeedeveloperapp"
 
 &apigeedeveloperapp.ApigeeDeveloperAppCredentials {
 
@@ -1649,7 +1649,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/apigeedevelopera
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.apigeeDeveloperApp.ApigeeDeveloperAppCredentialsApiProducts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/apigeedeveloperapp"
+import "github.com/cdktn-io/cdktn-provider-google-go/apigee/v23/apigeedeveloperapp"
 
 &apigeedeveloperapp.ApigeeDeveloperAppCredentialsApiProducts {
 
@@ -1662,7 +1662,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/apigeedevelopera
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.apigeeDeveloperApp.ApigeeDeveloperAppCredentialsAttributes.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/apigeedeveloperapp"
+import "github.com/cdktn-io/cdktn-provider-google-go/apigee/v23/apigeedeveloperapp"
 
 &apigeedeveloperapp.ApigeeDeveloperAppCredentialsAttributes {
 
@@ -1675,7 +1675,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/apigeedevelopera
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.apigeeDeveloperApp.ApigeeDeveloperAppTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/apigeedeveloperapp"
+import "github.com/cdktn-io/cdktn-provider-google-go/apigee/v23/apigeedeveloperapp"
 
 &apigeedeveloperapp.ApigeeDeveloperAppTimeouts {
 	Create: *string,
@@ -1737,7 +1737,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.apigeeDeveloperApp.ApigeeDeveloperAppAttributesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/apigeedeveloperapp"
+import "github.com/cdktn-io/cdktn-provider-google-go/apigee/v23/apigeedeveloperapp"
 
 apigeedeveloperapp.NewApigeeDeveloperAppAttributesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) ApigeeDeveloperAppAttributesList
 ```
@@ -1897,7 +1897,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.apigeeDeveloperApp.ApigeeDeveloperAppAttributesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/apigeedeveloperapp"
+import "github.com/cdktn-io/cdktn-provider-google-go/apigee/v23/apigeedeveloperapp"
 
 apigeedeveloperapp.NewApigeeDeveloperAppAttributesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) ApigeeDeveloperAppAttributesOutputReference
 ```
@@ -2222,7 +2222,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.apigeeDeveloperApp.ApigeeDeveloperAppCredentialsApiProductsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/apigeedeveloperapp"
+import "github.com/cdktn-io/cdktn-provider-google-go/apigee/v23/apigeedeveloperapp"
 
 apigeedeveloperapp.NewApigeeDeveloperAppCredentialsApiProductsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) ApigeeDeveloperAppCredentialsApiProductsList
 ```
@@ -2371,7 +2371,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.apigeeDeveloperApp.ApigeeDeveloperAppCredentialsApiProductsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/apigeedeveloperapp"
+import "github.com/cdktn-io/cdktn-provider-google-go/apigee/v23/apigeedeveloperapp"
 
 apigeedeveloperapp.NewApigeeDeveloperAppCredentialsApiProductsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) ApigeeDeveloperAppCredentialsApiProductsOutputReference
 ```
@@ -2660,7 +2660,7 @@ func InternalValue() ApigeeDeveloperAppCredentialsApiProducts
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.apigeeDeveloperApp.ApigeeDeveloperAppCredentialsAttributesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/apigeedeveloperapp"
+import "github.com/cdktn-io/cdktn-provider-google-go/apigee/v23/apigeedeveloperapp"
 
 apigeedeveloperapp.NewApigeeDeveloperAppCredentialsAttributesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) ApigeeDeveloperAppCredentialsAttributesList
 ```
@@ -2809,7 +2809,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.apigeeDeveloperApp.ApigeeDeveloperAppCredentialsAttributesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/apigeedeveloperapp"
+import "github.com/cdktn-io/cdktn-provider-google-go/apigee/v23/apigeedeveloperapp"
 
 apigeedeveloperapp.NewApigeeDeveloperAppCredentialsAttributesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) ApigeeDeveloperAppCredentialsAttributesOutputReference
 ```
@@ -3098,7 +3098,7 @@ func InternalValue() ApigeeDeveloperAppCredentialsAttributes
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.apigeeDeveloperApp.ApigeeDeveloperAppCredentialsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/apigeedeveloperapp"
+import "github.com/cdktn-io/cdktn-provider-google-go/apigee/v23/apigeedeveloperapp"
 
 apigeedeveloperapp.NewApigeeDeveloperAppCredentialsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) ApigeeDeveloperAppCredentialsList
 ```
@@ -3247,7 +3247,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.apigeeDeveloperApp.ApigeeDeveloperAppCredentialsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/apigeedeveloperapp"
+import "github.com/cdktn-io/cdktn-provider-google-go/apigee/v23/apigeedeveloperapp"
 
 apigeedeveloperapp.NewApigeeDeveloperAppCredentialsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) ApigeeDeveloperAppCredentialsOutputReference
 ```
@@ -3602,7 +3602,7 @@ func InternalValue() ApigeeDeveloperAppCredentials
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.apigeeDeveloperApp.ApigeeDeveloperAppTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/apigeedeveloperapp"
+import "github.com/cdktn-io/cdktn-provider-google-go/apigee/v23/apigeedeveloperapp"
 
 apigeedeveloperapp.NewApigeeDeveloperAppTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ApigeeDeveloperAppTimeoutsOutputReference
 ```

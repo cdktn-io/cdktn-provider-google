@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.computeCrossSiteNetwork.ComputeCrossSiteNetwork.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computecrosssitenetwork"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computecrosssitenetwork"
 
 computecrosssitenetwork.NewComputeCrossSiteNetwork(scope Construct, id *string, config ComputeCrossSiteNetworkConfig) ComputeCrossSiteNetwork
 ```
@@ -483,7 +483,7 @@ func ResetTimeouts()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.computeCrossSiteNetwork.ComputeCrossSiteNetwork.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computecrosssitenetwork"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computecrosssitenetwork"
 
 computecrosssitenetwork.ComputeCrossSiteNetwork_IsConstruct(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.computeCrossSiteNetwork.ComputeCrossSiteNetwork.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computecrosssitenetwork"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computecrosssitenetwork"
 
 computecrosssitenetwork.ComputeCrossSiteNetwork_IsTerraformElement(x interface{}) *bool
 ```
@@ -529,7 +529,7 @@ computecrosssitenetwork.ComputeCrossSiteNetwork_IsTerraformElement(x interface{}
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.computeCrossSiteNetwork.ComputeCrossSiteNetwork.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computecrosssitenetwork"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computecrosssitenetwork"
 
 computecrosssitenetwork.ComputeCrossSiteNetwork_IsTerraformResource(x interface{}) *bool
 ```
@@ -543,7 +543,7 @@ computecrosssitenetwork.ComputeCrossSiteNetwork_IsTerraformResource(x interface{
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.computeCrossSiteNetwork.ComputeCrossSiteNetwork.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computecrosssitenetwork"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computecrosssitenetwork"
 
 computecrosssitenetwork.ComputeCrossSiteNetwork_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -904,7 +904,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.computeCrossSiteNetwork.ComputeCrossSiteNetworkConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computecrosssitenetwork"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computecrosssitenetwork"
 
 &computecrosssitenetwork.ComputeCrossSiteNetworkConfig {
 	Connection: interface{},
@@ -919,7 +919,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computecrosssite
 	Description: *string,
 	Id: *string,
 	Project: *string,
-	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/google/v22.computeCrossSiteNetwork.ComputeCrossSiteNetworkTimeouts,
+	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/compute/v23.computeCrossSiteNetwork.ComputeCrossSiteNetworkTimeouts,
 }
 ```
 
@@ -1114,7 +1114,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.computeCrossSiteNetwork.ComputeCrossSiteNetworkTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computecrosssitenetwork"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computecrosssitenetwork"
 
 &computecrosssitenetwork.ComputeCrossSiteNetworkTimeouts {
 	Create: *string,
@@ -1176,7 +1176,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.computeCrossSiteNetwork.ComputeCrossSiteNetworkTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computecrosssitenetwork"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computecrosssitenetwork"
 
 computecrosssitenetwork.NewComputeCrossSiteNetworkTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ComputeCrossSiteNetworkTimeoutsOutputReference
 ```

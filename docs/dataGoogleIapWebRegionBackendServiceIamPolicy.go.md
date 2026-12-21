@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleIapWebRegionBackendServiceIamPolicy.DataGoogleIapWebRegionBackendServiceIamPolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleiapwebregionbackendserviceiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/iap/v23/datagoogleiapwebregionbackendserviceiampolicy"
 
 datagoogleiapwebregionbackendserviceiampolicy.NewDataGoogleIapWebRegionBackendServiceIamPolicy(scope Construct, id *string, config DataGoogleIapWebRegionBackendServiceIamPolicyConfig) DataGoogleIapWebRegionBackendServiceIamPolicy
 ```
@@ -354,7 +354,7 @@ func ResetRegion()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.dataGoogleIapWebRegionBackendServiceIamPolicy.DataGoogleIapWebRegionBackendServiceIamPolicy.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleiapwebregionbackendserviceiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/iap/v23/datagoogleiapwebregionbackendserviceiampolicy"
 
 datagoogleiapwebregionbackendserviceiampolicy.DataGoogleIapWebRegionBackendServiceIamPolicy_IsConstruct(x interface{}) *bool
 ```
@@ -386,7 +386,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.dataGoogleIapWebRegionBackendServiceIamPolicy.DataGoogleIapWebRegionBackendServiceIamPolicy.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleiapwebregionbackendserviceiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/iap/v23/datagoogleiapwebregionbackendserviceiampolicy"
 
 datagoogleiapwebregionbackendserviceiampolicy.DataGoogleIapWebRegionBackendServiceIamPolicy_IsTerraformElement(x interface{}) *bool
 ```
@@ -400,7 +400,7 @@ datagoogleiapwebregionbackendserviceiampolicy.DataGoogleIapWebRegionBackendServi
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-google.dataGoogleIapWebRegionBackendServiceIamPolicy.DataGoogleIapWebRegionBackendServiceIamPolicy.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleiapwebregionbackendserviceiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/iap/v23/datagoogleiapwebregionbackendserviceiampolicy"
 
 datagoogleiapwebregionbackendserviceiampolicy.DataGoogleIapWebRegionBackendServiceIamPolicy_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -414,7 +414,7 @@ datagoogleiapwebregionbackendserviceiampolicy.DataGoogleIapWebRegionBackendServi
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.dataGoogleIapWebRegionBackendServiceIamPolicy.DataGoogleIapWebRegionBackendServiceIamPolicy.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleiapwebregionbackendserviceiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/iap/v23/datagoogleiapwebregionbackendserviceiampolicy"
 
 datagoogleiapwebregionbackendserviceiampolicy.DataGoogleIapWebRegionBackendServiceIamPolicy_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -731,7 +731,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dataGoogleIapWebRegionBackendServiceIamPolicy.DataGoogleIapWebRegionBackendServiceIamPolicyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleiapwebregionbackendserviceiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/iap/v23/datagoogleiapwebregionbackendserviceiampolicy"
 
 &datagoogleiapwebregionbackendserviceiampolicy.DataGoogleIapWebRegionBackendServiceIamPolicyConfig {
 	Connection: interface{},

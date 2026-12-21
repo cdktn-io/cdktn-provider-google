@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.vertexAiSemanticGovernancePolicy.VertexAiSemanticGovernancePolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaisemanticgovernancepolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaisemanticgovernancepolicy"
 
 vertexaisemanticgovernancepolicy.NewVertexAiSemanticGovernancePolicy(scope Construct, id *string, config VertexAiSemanticGovernancePolicyConfig) VertexAiSemanticGovernancePolicy
 ```
@@ -537,7 +537,7 @@ func ResetTimeouts()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.vertexAiSemanticGovernancePolicy.VertexAiSemanticGovernancePolicy.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaisemanticgovernancepolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaisemanticgovernancepolicy"
 
 vertexaisemanticgovernancepolicy.VertexAiSemanticGovernancePolicy_IsConstruct(x interface{}) *bool
 ```
@@ -569,7 +569,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.vertexAiSemanticGovernancePolicy.VertexAiSemanticGovernancePolicy.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaisemanticgovernancepolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaisemanticgovernancepolicy"
 
 vertexaisemanticgovernancepolicy.VertexAiSemanticGovernancePolicy_IsTerraformElement(x interface{}) *bool
 ```
@@ -583,7 +583,7 @@ vertexaisemanticgovernancepolicy.VertexAiSemanticGovernancePolicy_IsTerraformEle
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.vertexAiSemanticGovernancePolicy.VertexAiSemanticGovernancePolicy.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaisemanticgovernancepolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaisemanticgovernancepolicy"
 
 vertexaisemanticgovernancepolicy.VertexAiSemanticGovernancePolicy_IsTerraformResource(x interface{}) *bool
 ```
@@ -597,7 +597,7 @@ vertexaisemanticgovernancepolicy.VertexAiSemanticGovernancePolicy_IsTerraformRes
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.vertexAiSemanticGovernancePolicy.VertexAiSemanticGovernancePolicy.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaisemanticgovernancepolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaisemanticgovernancepolicy"
 
 vertexaisemanticgovernancepolicy.VertexAiSemanticGovernancePolicy_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1145,7 +1145,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.vertexAiSemanticGovernancePolicy.VertexAiSemanticGovernancePolicyAgentResponseCustomization.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaisemanticgovernancepolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaisemanticgovernancepolicy"
 
 &vertexaisemanticgovernancepolicy.VertexAiSemanticGovernancePolicyAgentResponseCustomization {
 	DenialMessage: *string,
@@ -1182,7 +1182,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.vertexAiSemanticGovernancePolicy.VertexAiSemanticGovernancePolicyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaisemanticgovernancepolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaisemanticgovernancepolicy"
 
 &vertexaisemanticgovernancepolicy.VertexAiSemanticGovernancePolicyConfig {
 	Connection: interface{},
@@ -1195,15 +1195,15 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaisemantic
 	Agent: *string,
 	NaturalLanguageConstraint: *string,
 	SemanticGovernancePolicyId: *string,
-	AgentResponseCustomization: github.com/cdktn-io/cdktn-provider-google-go/google/v22.vertexAiSemanticGovernancePolicy.VertexAiSemanticGovernancePolicyAgentResponseCustomization,
+	AgentResponseCustomization: github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23.vertexAiSemanticGovernancePolicy.VertexAiSemanticGovernancePolicyAgentResponseCustomization,
 	DeletionPolicy: *string,
 	Description: *string,
 	DisplayName: *string,
 	Id: *string,
-	McpTools: github.com/cdktn-io/cdktn-provider-google-go/google/v22.vertexAiSemanticGovernancePolicy.VertexAiSemanticGovernancePolicyMcpTools,
+	McpTools: github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23.vertexAiSemanticGovernancePolicy.VertexAiSemanticGovernancePolicyMcpTools,
 	Project: *string,
 	Region: *string,
-	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/google/v22.vertexAiSemanticGovernancePolicy.VertexAiSemanticGovernancePolicyTimeouts,
+	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23.vertexAiSemanticGovernancePolicy.VertexAiSemanticGovernancePolicyTimeouts,
 }
 ```
 
@@ -1484,7 +1484,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.vertexAiSemanticGovernancePolicy.VertexAiSemanticGovernancePolicyMcpTools.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaisemanticgovernancepolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaisemanticgovernancepolicy"
 
 &vertexaisemanticgovernancepolicy.VertexAiSemanticGovernancePolicyMcpTools {
 	McpServer: *string,
@@ -1536,7 +1536,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.vertexAiSemanticGovernancePolicy.VertexAiSemanticGovernancePolicyTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaisemanticgovernancepolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaisemanticgovernancepolicy"
 
 &vertexaisemanticgovernancepolicy.VertexAiSemanticGovernancePolicyTimeouts {
 	Create: *string,
@@ -1598,7 +1598,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.vertexAiSemanticGovernancePolicy.VertexAiSemanticGovernancePolicyAgentResponseCustomizationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaisemanticgovernancepolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaisemanticgovernancepolicy"
 
 vertexaisemanticgovernancepolicy.NewVertexAiSemanticGovernancePolicyAgentResponseCustomizationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) VertexAiSemanticGovernancePolicyAgentResponseCustomizationOutputReference
 ```
@@ -1876,7 +1876,7 @@ func InternalValue() VertexAiSemanticGovernancePolicyAgentResponseCustomization
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.vertexAiSemanticGovernancePolicy.VertexAiSemanticGovernancePolicyMcpToolsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaisemanticgovernancepolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaisemanticgovernancepolicy"
 
 vertexaisemanticgovernancepolicy.NewVertexAiSemanticGovernancePolicyMcpToolsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) VertexAiSemanticGovernancePolicyMcpToolsOutputReference
 ```
@@ -2169,7 +2169,7 @@ func InternalValue() VertexAiSemanticGovernancePolicyMcpTools
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.vertexAiSemanticGovernancePolicy.VertexAiSemanticGovernancePolicyTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaisemanticgovernancepolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaisemanticgovernancepolicy"
 
 vertexaisemanticgovernancepolicy.NewVertexAiSemanticGovernancePolicyTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) VertexAiSemanticGovernancePolicyTimeoutsOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.saasRuntimeSaas.SaasRuntimeSaas.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/saasruntimesaas"
+import "github.com/cdktn-io/cdktn-provider-google-go/saasruntime/v23/saasruntimesaas"
 
 saasruntimesaas.NewSaasRuntimeSaas(scope Construct, id *string, config SaasRuntimeSaasConfig) SaasRuntimeSaas
 ```
@@ -530,7 +530,7 @@ func ResetTimeouts()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.saasRuntimeSaas.SaasRuntimeSaas.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/saasruntimesaas"
+import "github.com/cdktn-io/cdktn-provider-google-go/saasruntime/v23/saasruntimesaas"
 
 saasruntimesaas.SaasRuntimeSaas_IsConstruct(x interface{}) *bool
 ```
@@ -562,7 +562,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.saasRuntimeSaas.SaasRuntimeSaas.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/saasruntimesaas"
+import "github.com/cdktn-io/cdktn-provider-google-go/saasruntime/v23/saasruntimesaas"
 
 saasruntimesaas.SaasRuntimeSaas_IsTerraformElement(x interface{}) *bool
 ```
@@ -576,7 +576,7 @@ saasruntimesaas.SaasRuntimeSaas_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.saasRuntimeSaas.SaasRuntimeSaas.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/saasruntimesaas"
+import "github.com/cdktn-io/cdktn-provider-google-go/saasruntime/v23/saasruntimesaas"
 
 saasruntimesaas.SaasRuntimeSaas_IsTerraformResource(x interface{}) *bool
 ```
@@ -590,7 +590,7 @@ saasruntimesaas.SaasRuntimeSaas_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.saasRuntimeSaas.SaasRuntimeSaas.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/saasruntimesaas"
+import "github.com/cdktn-io/cdktn-provider-google-go/saasruntime/v23/saasruntimesaas"
 
 saasruntimesaas.SaasRuntimeSaas_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1171,7 +1171,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.saasRuntimeSaas.SaasRuntimeSaasApplicationTemplate.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/saasruntimesaas"
+import "github.com/cdktn-io/cdktn-provider-google-go/saasruntime/v23/saasruntimesaas"
 
 &saasruntimesaas.SaasRuntimeSaasApplicationTemplate {
 	ApplicationTemplate: *string,
@@ -1224,7 +1224,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.saasRuntimeSaas.SaasRuntimeSaasConditions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/saasruntimesaas"
+import "github.com/cdktn-io/cdktn-provider-google-go/saasruntime/v23/saasruntimesaas"
 
 &saasruntimesaas.SaasRuntimeSaasConditions {
 
@@ -1237,7 +1237,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/saasruntimesaas"
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.saasRuntimeSaas.SaasRuntimeSaasConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/saasruntimesaas"
+import "github.com/cdktn-io/cdktn-provider-google-go/saasruntime/v23/saasruntimesaas"
 
 &saasruntimesaas.SaasRuntimeSaasConfig {
 	Connection: interface{},
@@ -1250,13 +1250,13 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/saasruntimesaas"
 	Location: *string,
 	SaasId: *string,
 	Annotations: *map[string]*string,
-	ApplicationTemplate: github.com/cdktn-io/cdktn-provider-google-go/google/v22.saasRuntimeSaas.SaasRuntimeSaasApplicationTemplate,
+	ApplicationTemplate: github.com/cdktn-io/cdktn-provider-google-go/saasruntime/v23.saasRuntimeSaas.SaasRuntimeSaasApplicationTemplate,
 	DeletionPolicy: *string,
 	Id: *string,
 	Labels: *map[string]*string,
 	Locations: interface{},
 	Project: *string,
-	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/google/v22.saasRuntimeSaas.SaasRuntimeSaasTimeouts,
+	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/saasruntime/v23.saasRuntimeSaas.SaasRuntimeSaasTimeouts,
 }
 ```
 
@@ -1515,7 +1515,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.saasRuntimeSaas.SaasRuntimeSaasError.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/saasruntimesaas"
+import "github.com/cdktn-io/cdktn-provider-google-go/saasruntime/v23/saasruntimesaas"
 
 &saasruntimesaas.SaasRuntimeSaasError {
 
@@ -1528,7 +1528,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/saasruntimesaas"
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.saasRuntimeSaas.SaasRuntimeSaasLocations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/saasruntimesaas"
+import "github.com/cdktn-io/cdktn-provider-google-go/saasruntime/v23/saasruntimesaas"
 
 &saasruntimesaas.SaasRuntimeSaasLocations {
 	Name: *string,
@@ -1562,7 +1562,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.saasRuntimeSaas.SaasRuntimeSaasTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/saasruntimesaas"
+import "github.com/cdktn-io/cdktn-provider-google-go/saasruntime/v23/saasruntimesaas"
 
 &saasruntimesaas.SaasRuntimeSaasTimeouts {
 	Create: *string,
@@ -1624,7 +1624,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.saasRuntimeSaas.SaasRuntimeSaasApplicationTemplateOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/saasruntimesaas"
+import "github.com/cdktn-io/cdktn-provider-google-go/saasruntime/v23/saasruntimesaas"
 
 saasruntimesaas.NewSaasRuntimeSaasApplicationTemplateOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SaasRuntimeSaasApplicationTemplateOutputReference
 ```
@@ -1935,7 +1935,7 @@ func InternalValue() SaasRuntimeSaasApplicationTemplate
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.saasRuntimeSaas.SaasRuntimeSaasConditionsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/saasruntimesaas"
+import "github.com/cdktn-io/cdktn-provider-google-go/saasruntime/v23/saasruntimesaas"
 
 saasruntimesaas.NewSaasRuntimeSaasConditionsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) SaasRuntimeSaasConditionsList
 ```
@@ -2084,7 +2084,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.saasRuntimeSaas.SaasRuntimeSaasConditionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/saasruntimesaas"
+import "github.com/cdktn-io/cdktn-provider-google-go/saasruntime/v23/saasruntimesaas"
 
 saasruntimesaas.NewSaasRuntimeSaasConditionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) SaasRuntimeSaasConditionsOutputReference
 ```
@@ -2406,7 +2406,7 @@ func InternalValue() SaasRuntimeSaasConditions
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.saasRuntimeSaas.SaasRuntimeSaasErrorList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/saasruntimesaas"
+import "github.com/cdktn-io/cdktn-provider-google-go/saasruntime/v23/saasruntimesaas"
 
 saasruntimesaas.NewSaasRuntimeSaasErrorList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) SaasRuntimeSaasErrorList
 ```
@@ -2555,7 +2555,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.saasRuntimeSaas.SaasRuntimeSaasErrorOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/saasruntimesaas"
+import "github.com/cdktn-io/cdktn-provider-google-go/saasruntime/v23/saasruntimesaas"
 
 saasruntimesaas.NewSaasRuntimeSaasErrorOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) SaasRuntimeSaasErrorOutputReference
 ```
@@ -2844,7 +2844,7 @@ func InternalValue() SaasRuntimeSaasError
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.saasRuntimeSaas.SaasRuntimeSaasLocationsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/saasruntimesaas"
+import "github.com/cdktn-io/cdktn-provider-google-go/saasruntime/v23/saasruntimesaas"
 
 saasruntimesaas.NewSaasRuntimeSaasLocationsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) SaasRuntimeSaasLocationsList
 ```
@@ -3004,7 +3004,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.saasRuntimeSaas.SaasRuntimeSaasLocationsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/saasruntimesaas"
+import "github.com/cdktn-io/cdktn-provider-google-go/saasruntime/v23/saasruntimesaas"
 
 saasruntimesaas.NewSaasRuntimeSaasLocationsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) SaasRuntimeSaasLocationsOutputReference
 ```
@@ -3300,7 +3300,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.saasRuntimeSaas.SaasRuntimeSaasTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/saasruntimesaas"
+import "github.com/cdktn-io/cdktn-provider-google-go/saasruntime/v23/saasruntimesaas"
 
 saasruntimesaas.NewSaasRuntimeSaasTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SaasRuntimeSaasTimeoutsOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.workstationsWorkstationIamPolicy.WorkstationsWorkstationIamPolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/workstationsworkstationiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/workstations/v23/workstationsworkstationiampolicy"
 
 workstationsworkstationiampolicy.NewWorkstationsWorkstationIamPolicy(scope Construct, id *string, config WorkstationsWorkstationIamPolicyConfig) WorkstationsWorkstationIamPolicy
 ```
@@ -456,7 +456,7 @@ func ResetProject()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.workstationsWorkstationIamPolicy.WorkstationsWorkstationIamPolicy.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/workstationsworkstationiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/workstations/v23/workstationsworkstationiampolicy"
 
 workstationsworkstationiampolicy.WorkstationsWorkstationIamPolicy_IsConstruct(x interface{}) *bool
 ```
@@ -488,7 +488,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.workstationsWorkstationIamPolicy.WorkstationsWorkstationIamPolicy.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/workstationsworkstationiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/workstations/v23/workstationsworkstationiampolicy"
 
 workstationsworkstationiampolicy.WorkstationsWorkstationIamPolicy_IsTerraformElement(x interface{}) *bool
 ```
@@ -502,7 +502,7 @@ workstationsworkstationiampolicy.WorkstationsWorkstationIamPolicy_IsTerraformEle
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.workstationsWorkstationIamPolicy.WorkstationsWorkstationIamPolicy.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/workstationsworkstationiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/workstations/v23/workstationsworkstationiampolicy"
 
 workstationsworkstationiampolicy.WorkstationsWorkstationIamPolicy_IsTerraformResource(x interface{}) *bool
 ```
@@ -516,7 +516,7 @@ workstationsworkstationiampolicy.WorkstationsWorkstationIamPolicy_IsTerraformRes
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.workstationsWorkstationIamPolicy.WorkstationsWorkstationIamPolicy.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/workstationsworkstationiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/workstations/v23/workstationsworkstationiampolicy"
 
 workstationsworkstationiampolicy.WorkstationsWorkstationIamPolicy_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -910,7 +910,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.workstationsWorkstationIamPolicy.WorkstationsWorkstationIamPolicyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/workstationsworkstationiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/workstations/v23/workstationsworkstationiampolicy"
 
 &workstationsworkstationiampolicy.WorkstationsWorkstationIamPolicyConfig {
 	Connection: interface{},

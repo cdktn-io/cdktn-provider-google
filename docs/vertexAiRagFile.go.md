@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.vertexAiRagFile.VertexAiRagFile.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexairagfile"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexairagfile"
 
 vertexairagfile.NewVertexAiRagFile(scope Construct, id *string, config VertexAiRagFileConfig) VertexAiRagFile
 ```
@@ -563,7 +563,7 @@ func ResetTimeouts()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.vertexAiRagFile.VertexAiRagFile.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexairagfile"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexairagfile"
 
 vertexairagfile.VertexAiRagFile_IsConstruct(x interface{}) *bool
 ```
@@ -595,7 +595,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.vertexAiRagFile.VertexAiRagFile.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexairagfile"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexairagfile"
 
 vertexairagfile.VertexAiRagFile_IsTerraformElement(x interface{}) *bool
 ```
@@ -609,7 +609,7 @@ vertexairagfile.VertexAiRagFile_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.vertexAiRagFile.VertexAiRagFile.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexairagfile"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexairagfile"
 
 vertexairagfile.VertexAiRagFile_IsTerraformResource(x interface{}) *bool
 ```
@@ -623,7 +623,7 @@ vertexairagfile.VertexAiRagFile_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.vertexAiRagFile.VertexAiRagFile.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexairagfile"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexairagfile"
 
 vertexairagfile.VertexAiRagFile_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1171,7 +1171,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.vertexAiRagFile.VertexAiRagFileConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexairagfile"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexairagfile"
 
 &vertexairagfile.VertexAiRagFileConfig {
 	Connection: interface{},
@@ -1184,14 +1184,14 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexairagfile"
 	RagCorpus: *string,
 	Region: *string,
 	DeletionPolicy: *string,
-	GcsSource: github.com/cdktn-io/cdktn-provider-google-go/google/v22.vertexAiRagFile.VertexAiRagFileGcsSource,
-	GoogleDriveSource: github.com/cdktn-io/cdktn-provider-google-go/google/v22.vertexAiRagFile.VertexAiRagFileGoogleDriveSource,
+	GcsSource: github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23.vertexAiRagFile.VertexAiRagFileGcsSource,
+	GoogleDriveSource: github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23.vertexAiRagFile.VertexAiRagFileGoogleDriveSource,
 	Id: *string,
 	MaxEmbeddingRequestsPerMin: *f64,
 	Project: *string,
-	RagFileParsingConfig: github.com/cdktn-io/cdktn-provider-google-go/google/v22.vertexAiRagFile.VertexAiRagFileRagFileParsingConfig,
-	RagFileTransformationConfig: github.com/cdktn-io/cdktn-provider-google-go/google/v22.vertexAiRagFile.VertexAiRagFileRagFileTransformationConfig,
-	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/google/v22.vertexAiRagFile.VertexAiRagFileTimeouts,
+	RagFileParsingConfig: github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23.vertexAiRagFile.VertexAiRagFileRagFileParsingConfig,
+	RagFileTransformationConfig: github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23.vertexAiRagFile.VertexAiRagFileRagFileTransformationConfig,
+	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23.vertexAiRagFile.VertexAiRagFileTimeouts,
 }
 ```
 
@@ -1455,7 +1455,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.vertexAiRagFile.VertexAiRagFileFileStatus.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexairagfile"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexairagfile"
 
 &vertexairagfile.VertexAiRagFileFileStatus {
 
@@ -1468,7 +1468,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexairagfile"
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.vertexAiRagFile.VertexAiRagFileGcsSource.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexairagfile"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexairagfile"
 
 &vertexairagfile.VertexAiRagFileGcsSource {
 	Uris: *[]*string,
@@ -1502,10 +1502,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.vertexAiRagFile.VertexAiRagFileGoogleDriveSource.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexairagfile"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexairagfile"
 
 &vertexairagfile.VertexAiRagFileGoogleDriveSource {
-	ResourceIds: github.com/cdktn-io/cdktn-provider-google-go/google/v22.vertexAiRagFile.VertexAiRagFileGoogleDriveSourceResourceIds,
+	ResourceIds: github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23.vertexAiRagFile.VertexAiRagFileGoogleDriveSourceResourceIds,
 }
 ```
 
@@ -1536,7 +1536,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.vertexAiRagFile.VertexAiRagFileGoogleDriveSourceResourceIds.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexairagfile"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexairagfile"
 
 &vertexairagfile.VertexAiRagFileGoogleDriveSourceResourceIds {
 	ResourceId: *string,
@@ -1589,11 +1589,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.vertexAiRagFile.VertexAiRagFileRagFileParsingConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexairagfile"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexairagfile"
 
 &vertexairagfile.VertexAiRagFileRagFileParsingConfig {
-	LayoutParser: github.com/cdktn-io/cdktn-provider-google-go/google/v22.vertexAiRagFile.VertexAiRagFileRagFileParsingConfigLayoutParser,
-	LlmParser: github.com/cdktn-io/cdktn-provider-google-go/google/v22.vertexAiRagFile.VertexAiRagFileRagFileParsingConfigLlmParser,
+	LayoutParser: github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23.vertexAiRagFile.VertexAiRagFileRagFileParsingConfigLayoutParser,
+	LlmParser: github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23.vertexAiRagFile.VertexAiRagFileRagFileParsingConfigLlmParser,
 }
 ```
 
@@ -1639,7 +1639,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.vertexAiRagFile.VertexAiRagFileRagFileParsingConfigLayoutParser.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexairagfile"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexairagfile"
 
 &vertexairagfile.VertexAiRagFileRagFileParsingConfigLayoutParser {
 	MaxParsingRequestsPerMin: *f64,
@@ -1689,7 +1689,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.vertexAiRagFile.VertexAiRagFileRagFileParsingConfigLlmParser.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexairagfile"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexairagfile"
 
 &vertexairagfile.VertexAiRagFileRagFileParsingConfigLlmParser {
 	CustomParsingPrompt: *string,
@@ -1755,10 +1755,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.vertexAiRagFile.VertexAiRagFileRagFileTransformationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexairagfile"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexairagfile"
 
 &vertexairagfile.VertexAiRagFileRagFileTransformationConfig {
-	RagFileChunkingConfig: github.com/cdktn-io/cdktn-provider-google-go/google/v22.vertexAiRagFile.VertexAiRagFileRagFileTransformationConfigRagFileChunkingConfig,
+	RagFileChunkingConfig: github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23.vertexAiRagFile.VertexAiRagFileRagFileTransformationConfigRagFileChunkingConfig,
 }
 ```
 
@@ -1789,10 +1789,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.vertexAiRagFile.VertexAiRagFileRagFileTransformationConfigRagFileChunkingConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexairagfile"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexairagfile"
 
 &vertexairagfile.VertexAiRagFileRagFileTransformationConfigRagFileChunkingConfig {
-	FixedLengthChunking: github.com/cdktn-io/cdktn-provider-google-go/google/v22.vertexAiRagFile.VertexAiRagFileRagFileTransformationConfigRagFileChunkingConfigFixedLengthChunking,
+	FixedLengthChunking: github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23.vertexAiRagFile.VertexAiRagFileRagFileTransformationConfigRagFileChunkingConfigFixedLengthChunking,
 }
 ```
 
@@ -1823,7 +1823,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.vertexAiRagFile.VertexAiRagFileRagFileTransformationConfigRagFileChunkingConfigFixedLengthChunking.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexairagfile"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexairagfile"
 
 &vertexairagfile.VertexAiRagFileRagFileTransformationConfigRagFileChunkingConfigFixedLengthChunking {
 	ChunkOverlap: *f64,
@@ -1873,7 +1873,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.vertexAiRagFile.VertexAiRagFileTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexairagfile"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexairagfile"
 
 &vertexairagfile.VertexAiRagFileTimeouts {
 	Create: *string,
@@ -1921,7 +1921,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.vertexAiRagFile.VertexAiRagFileFileStatusList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexairagfile"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexairagfile"
 
 vertexairagfile.NewVertexAiRagFileFileStatusList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) VertexAiRagFileFileStatusList
 ```
@@ -2070,7 +2070,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.vertexAiRagFile.VertexAiRagFileFileStatusOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexairagfile"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexairagfile"
 
 vertexairagfile.NewVertexAiRagFileFileStatusOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) VertexAiRagFileFileStatusOutputReference
 ```
@@ -2359,7 +2359,7 @@ func InternalValue() VertexAiRagFileFileStatus
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.vertexAiRagFile.VertexAiRagFileGcsSourceOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexairagfile"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexairagfile"
 
 vertexairagfile.NewVertexAiRagFileGcsSourceOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) VertexAiRagFileGcsSourceOutputReference
 ```
@@ -2630,7 +2630,7 @@ func InternalValue() VertexAiRagFileGcsSource
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.vertexAiRagFile.VertexAiRagFileGoogleDriveSourceOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexairagfile"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexairagfile"
 
 vertexairagfile.NewVertexAiRagFileGoogleDriveSourceOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) VertexAiRagFileGoogleDriveSourceOutputReference
 ```
@@ -2914,7 +2914,7 @@ func InternalValue() VertexAiRagFileGoogleDriveSource
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.vertexAiRagFile.VertexAiRagFileGoogleDriveSourceResourceIdsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexairagfile"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexairagfile"
 
 vertexairagfile.NewVertexAiRagFileGoogleDriveSourceResourceIdsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) VertexAiRagFileGoogleDriveSourceResourceIdsOutputReference
 ```
@@ -3214,7 +3214,7 @@ func InternalValue() VertexAiRagFileGoogleDriveSourceResourceIds
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.vertexAiRagFile.VertexAiRagFileRagFileParsingConfigLayoutParserOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexairagfile"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexairagfile"
 
 vertexairagfile.NewVertexAiRagFileRagFileParsingConfigLayoutParserOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) VertexAiRagFileRagFileParsingConfigLayoutParserOutputReference
 ```
@@ -3521,7 +3521,7 @@ func InternalValue() VertexAiRagFileRagFileParsingConfigLayoutParser
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.vertexAiRagFile.VertexAiRagFileRagFileParsingConfigLlmParserOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexairagfile"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexairagfile"
 
 vertexairagfile.NewVertexAiRagFileRagFileParsingConfigLlmParserOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) VertexAiRagFileRagFileParsingConfigLlmParserOutputReference
 ```
@@ -3857,7 +3857,7 @@ func InternalValue() VertexAiRagFileRagFileParsingConfigLlmParser
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.vertexAiRagFile.VertexAiRagFileRagFileParsingConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexairagfile"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexairagfile"
 
 vertexairagfile.NewVertexAiRagFileRagFileParsingConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) VertexAiRagFileRagFileParsingConfigOutputReference
 ```
@@ -4190,7 +4190,7 @@ func InternalValue() VertexAiRagFileRagFileParsingConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.vertexAiRagFile.VertexAiRagFileRagFileTransformationConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexairagfile"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexairagfile"
 
 vertexairagfile.NewVertexAiRagFileRagFileTransformationConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) VertexAiRagFileRagFileTransformationConfigOutputReference
 ```
@@ -4481,7 +4481,7 @@ func InternalValue() VertexAiRagFileRagFileTransformationConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.vertexAiRagFile.VertexAiRagFileRagFileTransformationConfigRagFileChunkingConfigFixedLengthChunkingOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexairagfile"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexairagfile"
 
 vertexairagfile.NewVertexAiRagFileRagFileTransformationConfigRagFileChunkingConfigFixedLengthChunkingOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) VertexAiRagFileRagFileTransformationConfigRagFileChunkingConfigFixedLengthChunkingOutputReference
 ```
@@ -4788,7 +4788,7 @@ func InternalValue() VertexAiRagFileRagFileTransformationConfigRagFileChunkingCo
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.vertexAiRagFile.VertexAiRagFileRagFileTransformationConfigRagFileChunkingConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexairagfile"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexairagfile"
 
 vertexairagfile.NewVertexAiRagFileRagFileTransformationConfigRagFileChunkingConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) VertexAiRagFileRagFileTransformationConfigRagFileChunkingConfigOutputReference
 ```
@@ -5079,7 +5079,7 @@ func InternalValue() VertexAiRagFileRagFileTransformationConfigRagFileChunkingCo
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.vertexAiRagFile.VertexAiRagFileTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexairagfile"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexairagfile"
 
 vertexairagfile.NewVertexAiRagFileTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) VertexAiRagFileTimeoutsOutputReference
 ```

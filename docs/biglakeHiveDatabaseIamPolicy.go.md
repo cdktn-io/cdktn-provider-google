@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.biglakeHiveDatabaseIamPolicy.BiglakeHiveDatabaseIamPolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/biglakehivedatabaseiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/biglakehive/v23/biglakehivedatabaseiampolicy"
 
 biglakehivedatabaseiampolicy.NewBiglakeHiveDatabaseIamPolicy(scope Construct, id *string, config BiglakeHiveDatabaseIamPolicyConfig) BiglakeHiveDatabaseIamPolicy
 ```
@@ -449,7 +449,7 @@ func ResetProject()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.biglakeHiveDatabaseIamPolicy.BiglakeHiveDatabaseIamPolicy.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/biglakehivedatabaseiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/biglakehive/v23/biglakehivedatabaseiampolicy"
 
 biglakehivedatabaseiampolicy.BiglakeHiveDatabaseIamPolicy_IsConstruct(x interface{}) *bool
 ```
@@ -481,7 +481,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.biglakeHiveDatabaseIamPolicy.BiglakeHiveDatabaseIamPolicy.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/biglakehivedatabaseiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/biglakehive/v23/biglakehivedatabaseiampolicy"
 
 biglakehivedatabaseiampolicy.BiglakeHiveDatabaseIamPolicy_IsTerraformElement(x interface{}) *bool
 ```
@@ -495,7 +495,7 @@ biglakehivedatabaseiampolicy.BiglakeHiveDatabaseIamPolicy_IsTerraformElement(x i
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.biglakeHiveDatabaseIamPolicy.BiglakeHiveDatabaseIamPolicy.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/biglakehivedatabaseiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/biglakehive/v23/biglakehivedatabaseiampolicy"
 
 biglakehivedatabaseiampolicy.BiglakeHiveDatabaseIamPolicy_IsTerraformResource(x interface{}) *bool
 ```
@@ -509,7 +509,7 @@ biglakehivedatabaseiampolicy.BiglakeHiveDatabaseIamPolicy_IsTerraformResource(x 
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.biglakeHiveDatabaseIamPolicy.BiglakeHiveDatabaseIamPolicy.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/biglakehivedatabaseiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/biglakehive/v23/biglakehivedatabaseiampolicy"
 
 biglakehivedatabaseiampolicy.BiglakeHiveDatabaseIamPolicy_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -859,7 +859,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.biglakeHiveDatabaseIamPolicy.BiglakeHiveDatabaseIamPolicyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/biglakehivedatabaseiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/biglakehive/v23/biglakehivedatabaseiampolicy"
 
 &biglakehivedatabaseiampolicy.BiglakeHiveDatabaseIamPolicyConfig {
 	Connection: interface{},

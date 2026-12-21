@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataprocAutoscalingPolicyIamMember.DataprocAutoscalingPolicyIamMember.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataprocautoscalingpolicyiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataproc/v23/dataprocautoscalingpolicyiammember"
 
 dataprocautoscalingpolicyiammember.NewDataprocAutoscalingPolicyIamMember(scope Construct, id *string, config DataprocAutoscalingPolicyIamMemberConfig) DataprocAutoscalingPolicyIamMember
 ```
@@ -476,7 +476,7 @@ func ResetProject()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.dataprocAutoscalingPolicyIamMember.DataprocAutoscalingPolicyIamMember.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataprocautoscalingpolicyiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataproc/v23/dataprocautoscalingpolicyiammember"
 
 dataprocautoscalingpolicyiammember.DataprocAutoscalingPolicyIamMember_IsConstruct(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.dataprocAutoscalingPolicyIamMember.DataprocAutoscalingPolicyIamMember.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataprocautoscalingpolicyiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataproc/v23/dataprocautoscalingpolicyiammember"
 
 dataprocautoscalingpolicyiammember.DataprocAutoscalingPolicyIamMember_IsTerraformElement(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ dataprocautoscalingpolicyiammember.DataprocAutoscalingPolicyIamMember_IsTerrafor
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.dataprocAutoscalingPolicyIamMember.DataprocAutoscalingPolicyIamMember.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataprocautoscalingpolicyiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataproc/v23/dataprocautoscalingpolicyiammember"
 
 dataprocautoscalingpolicyiammember.DataprocAutoscalingPolicyIamMember_IsTerraformResource(x interface{}) *bool
 ```
@@ -536,7 +536,7 @@ dataprocautoscalingpolicyiammember.DataprocAutoscalingPolicyIamMember_IsTerrafor
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.dataprocAutoscalingPolicyIamMember.DataprocAutoscalingPolicyIamMember.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataprocautoscalingpolicyiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataproc/v23/dataprocautoscalingpolicyiammember"
 
 dataprocautoscalingpolicyiammember.DataprocAutoscalingPolicyIamMember_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -930,7 +930,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dataprocAutoscalingPolicyIamMember.DataprocAutoscalingPolicyIamMemberCondition.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataprocautoscalingpolicyiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataproc/v23/dataprocautoscalingpolicyiammember"
 
 &dataprocautoscalingpolicyiammember.DataprocAutoscalingPolicyIamMemberCondition {
 	Expression: *string,
@@ -990,7 +990,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dataprocAutoscalingPolicyIamMember.DataprocAutoscalingPolicyIamMemberConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataprocautoscalingpolicyiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataproc/v23/dataprocautoscalingpolicyiammember"
 
 &dataprocautoscalingpolicyiammember.DataprocAutoscalingPolicyIamMemberConfig {
 	Connection: interface{},
@@ -1003,7 +1003,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataprocautoscal
 	Member: *string,
 	PolicyId: *string,
 	Role: *string,
-	Condition: github.com/cdktn-io/cdktn-provider-google-go/google/v22.dataprocAutoscalingPolicyIamMember.DataprocAutoscalingPolicyIamMemberCondition,
+	Condition: github.com/cdktn-io/cdktn-provider-google-go/dataproc/v23.dataprocAutoscalingPolicyIamMember.DataprocAutoscalingPolicyIamMemberCondition,
 	Id: *string,
 	Location: *string,
 	Project: *string,
@@ -1197,7 +1197,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataprocAutoscalingPolicyIamMember.DataprocAutoscalingPolicyIamMemberConditionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataprocautoscalingpolicyiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataproc/v23/dataprocautoscalingpolicyiammember"
 
 dataprocautoscalingpolicyiammember.NewDataprocAutoscalingPolicyIamMemberConditionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataprocAutoscalingPolicyIamMemberConditionOutputReference
 ```

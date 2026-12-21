@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.eventarcPipelineIamMember.EventarcPipelineIamMember.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/eventarcpipelineiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/eventarc/v23/eventarcpipelineiammember"
 
 eventarcpipelineiammember.NewEventarcPipelineIamMember(scope Construct, id *string, config EventarcPipelineIamMemberConfig) EventarcPipelineIamMember
 ```
@@ -476,7 +476,7 @@ func ResetProject()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.eventarcPipelineIamMember.EventarcPipelineIamMember.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/eventarcpipelineiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/eventarc/v23/eventarcpipelineiammember"
 
 eventarcpipelineiammember.EventarcPipelineIamMember_IsConstruct(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.eventarcPipelineIamMember.EventarcPipelineIamMember.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/eventarcpipelineiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/eventarc/v23/eventarcpipelineiammember"
 
 eventarcpipelineiammember.EventarcPipelineIamMember_IsTerraformElement(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ eventarcpipelineiammember.EventarcPipelineIamMember_IsTerraformElement(x interfa
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.eventarcPipelineIamMember.EventarcPipelineIamMember.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/eventarcpipelineiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/eventarc/v23/eventarcpipelineiammember"
 
 eventarcpipelineiammember.EventarcPipelineIamMember_IsTerraformResource(x interface{}) *bool
 ```
@@ -536,7 +536,7 @@ eventarcpipelineiammember.EventarcPipelineIamMember_IsTerraformResource(x interf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.eventarcPipelineIamMember.EventarcPipelineIamMember.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/eventarcpipelineiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/eventarc/v23/eventarcpipelineiammember"
 
 eventarcpipelineiammember.EventarcPipelineIamMember_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -930,7 +930,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.eventarcPipelineIamMember.EventarcPipelineIamMemberCondition.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/eventarcpipelineiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/eventarc/v23/eventarcpipelineiammember"
 
 &eventarcpipelineiammember.EventarcPipelineIamMemberCondition {
 	Expression: *string,
@@ -990,7 +990,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.eventarcPipelineIamMember.EventarcPipelineIamMemberConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/eventarcpipelineiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/eventarc/v23/eventarcpipelineiammember"
 
 &eventarcpipelineiammember.EventarcPipelineIamMemberConfig {
 	Connection: interface{},
@@ -1003,7 +1003,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/eventarcpipeline
 	Member: *string,
 	PipelineId: *string,
 	Role: *string,
-	Condition: github.com/cdktn-io/cdktn-provider-google-go/google/v22.eventarcPipelineIamMember.EventarcPipelineIamMemberCondition,
+	Condition: github.com/cdktn-io/cdktn-provider-google-go/eventarc/v23.eventarcPipelineIamMember.EventarcPipelineIamMemberCondition,
 	Id: *string,
 	Location: *string,
 	Project: *string,
@@ -1197,7 +1197,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.eventarcPipelineIamMember.EventarcPipelineIamMemberConditionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/eventarcpipelineiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/eventarc/v23/eventarcpipelineiammember"
 
 eventarcpipelineiammember.NewEventarcPipelineIamMemberConditionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) EventarcPipelineIamMemberConditionOutputReference
 ```

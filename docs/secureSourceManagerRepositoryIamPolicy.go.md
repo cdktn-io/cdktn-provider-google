@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.secureSourceManagerRepositoryIamPolicy.SecureSourceManagerRepositoryIamPolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/securesourcemanagerrepositoryiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/securesourcemanager/v23/securesourcemanagerrepositoryiampolicy"
 
 securesourcemanagerrepositoryiampolicy.NewSecureSourceManagerRepositoryIamPolicy(scope Construct, id *string, config SecureSourceManagerRepositoryIamPolicyConfig) SecureSourceManagerRepositoryIamPolicy
 ```
@@ -456,7 +456,7 @@ func ResetProject()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.secureSourceManagerRepositoryIamPolicy.SecureSourceManagerRepositoryIamPolicy.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/securesourcemanagerrepositoryiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/securesourcemanager/v23/securesourcemanagerrepositoryiampolicy"
 
 securesourcemanagerrepositoryiampolicy.SecureSourceManagerRepositoryIamPolicy_IsConstruct(x interface{}) *bool
 ```
@@ -488,7 +488,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.secureSourceManagerRepositoryIamPolicy.SecureSourceManagerRepositoryIamPolicy.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/securesourcemanagerrepositoryiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/securesourcemanager/v23/securesourcemanagerrepositoryiampolicy"
 
 securesourcemanagerrepositoryiampolicy.SecureSourceManagerRepositoryIamPolicy_IsTerraformElement(x interface{}) *bool
 ```
@@ -502,7 +502,7 @@ securesourcemanagerrepositoryiampolicy.SecureSourceManagerRepositoryIamPolicy_Is
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.secureSourceManagerRepositoryIamPolicy.SecureSourceManagerRepositoryIamPolicy.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/securesourcemanagerrepositoryiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/securesourcemanager/v23/securesourcemanagerrepositoryiampolicy"
 
 securesourcemanagerrepositoryiampolicy.SecureSourceManagerRepositoryIamPolicy_IsTerraformResource(x interface{}) *bool
 ```
@@ -516,7 +516,7 @@ securesourcemanagerrepositoryiampolicy.SecureSourceManagerRepositoryIamPolicy_Is
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.secureSourceManagerRepositoryIamPolicy.SecureSourceManagerRepositoryIamPolicy.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/securesourcemanagerrepositoryiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/securesourcemanager/v23/securesourcemanagerrepositoryiampolicy"
 
 securesourcemanagerrepositoryiampolicy.SecureSourceManagerRepositoryIamPolicy_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -866,7 +866,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.secureSourceManagerRepositoryIamPolicy.SecureSourceManagerRepositoryIamPolicyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/securesourcemanagerrepositoryiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/securesourcemanager/v23/securesourcemanagerrepositoryiampolicy"
 
 &securesourcemanagerrepositoryiampolicy.SecureSourceManagerRepositoryIamPolicyConfig {
 	Connection: interface{},

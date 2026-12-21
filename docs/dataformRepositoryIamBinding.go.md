@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataformRepositoryIamBinding.DataformRepositoryIamBinding.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataformrepositoryiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataform/v23/dataformrepositoryiambinding"
 
 dataformrepositoryiambinding.NewDataformRepositoryIamBinding(scope Construct, id *string, config DataformRepositoryIamBindingConfig) DataformRepositoryIamBinding
 ```
@@ -476,7 +476,7 @@ func ResetRegion()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.dataformRepositoryIamBinding.DataformRepositoryIamBinding.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataformrepositoryiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataform/v23/dataformrepositoryiambinding"
 
 dataformrepositoryiambinding.DataformRepositoryIamBinding_IsConstruct(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.dataformRepositoryIamBinding.DataformRepositoryIamBinding.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataformrepositoryiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataform/v23/dataformrepositoryiambinding"
 
 dataformrepositoryiambinding.DataformRepositoryIamBinding_IsTerraformElement(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ dataformrepositoryiambinding.DataformRepositoryIamBinding_IsTerraformElement(x i
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.dataformRepositoryIamBinding.DataformRepositoryIamBinding.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataformrepositoryiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataform/v23/dataformrepositoryiambinding"
 
 dataformrepositoryiambinding.DataformRepositoryIamBinding_IsTerraformResource(x interface{}) *bool
 ```
@@ -536,7 +536,7 @@ dataformrepositoryiambinding.DataformRepositoryIamBinding_IsTerraformResource(x 
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.dataformRepositoryIamBinding.DataformRepositoryIamBinding.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataformrepositoryiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataform/v23/dataformrepositoryiambinding"
 
 dataformrepositoryiambinding.DataformRepositoryIamBinding_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -930,7 +930,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dataformRepositoryIamBinding.DataformRepositoryIamBindingCondition.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataformrepositoryiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataform/v23/dataformrepositoryiambinding"
 
 &dataformrepositoryiambinding.DataformRepositoryIamBindingCondition {
 	Expression: *string,
@@ -990,7 +990,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dataformRepositoryIamBinding.DataformRepositoryIamBindingConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataformrepositoryiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataform/v23/dataformrepositoryiambinding"
 
 &dataformrepositoryiambinding.DataformRepositoryIamBindingConfig {
 	Connection: interface{},
@@ -1003,7 +1003,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataformreposito
 	Members: *[]*string,
 	Repository: *string,
 	Role: *string,
-	Condition: github.com/cdktn-io/cdktn-provider-google-go/google/v22.dataformRepositoryIamBinding.DataformRepositoryIamBindingCondition,
+	Condition: github.com/cdktn-io/cdktn-provider-google-go/dataform/v23.dataformRepositoryIamBinding.DataformRepositoryIamBindingCondition,
 	Id: *string,
 	Project: *string,
 	Region: *string,
@@ -1197,7 +1197,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataformRepositoryIamBinding.DataformRepositoryIamBindingConditionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataformrepositoryiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataform/v23/dataformrepositoryiambinding"
 
 dataformrepositoryiambinding.NewDataformRepositoryIamBindingConditionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataformRepositoryIamBindingConditionOutputReference
 ```

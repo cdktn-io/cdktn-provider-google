@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.tagsLocationTagBinding.TagsLocationTagBinding.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/tagslocationtagbinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/tags/v23/tagslocationtagbinding"
 
 tagslocationtagbinding.NewTagsLocationTagBinding(scope Construct, id *string, config TagsLocationTagBindingConfig) TagsLocationTagBinding
 ```
@@ -476,7 +476,7 @@ func ResetTimeouts()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.tagsLocationTagBinding.TagsLocationTagBinding.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/tagslocationtagbinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/tags/v23/tagslocationtagbinding"
 
 tagslocationtagbinding.TagsLocationTagBinding_IsConstruct(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.tagsLocationTagBinding.TagsLocationTagBinding.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/tagslocationtagbinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/tags/v23/tagslocationtagbinding"
 
 tagslocationtagbinding.TagsLocationTagBinding_IsTerraformElement(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ tagslocationtagbinding.TagsLocationTagBinding_IsTerraformElement(x interface{}) 
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.tagsLocationTagBinding.TagsLocationTagBinding.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/tagslocationtagbinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/tags/v23/tagslocationtagbinding"
 
 tagslocationtagbinding.TagsLocationTagBinding_IsTerraformResource(x interface{}) *bool
 ```
@@ -536,7 +536,7 @@ tagslocationtagbinding.TagsLocationTagBinding_IsTerraformResource(x interface{})
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.tagsLocationTagBinding.TagsLocationTagBinding.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/tagslocationtagbinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/tags/v23/tagslocationtagbinding"
 
 tagslocationtagbinding.TagsLocationTagBinding_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -908,7 +908,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.tagsLocationTagBinding.TagsLocationTagBindingConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/tagslocationtagbinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/tags/v23/tagslocationtagbinding"
 
 &tagslocationtagbinding.TagsLocationTagBindingConfig {
 	Connection: interface{},
@@ -923,7 +923,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/tagslocationtagb
 	DeletionPolicy: *string,
 	Id: *string,
 	Location: *string,
-	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/google/v22.tagsLocationTagBinding.TagsLocationTagBindingTimeouts,
+	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/tags/v23.tagsLocationTagBinding.TagsLocationTagBindingTimeouts,
 }
 ```
 
@@ -1114,7 +1114,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.tagsLocationTagBinding.TagsLocationTagBindingTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/tagslocationtagbinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/tags/v23/tagslocationtagbinding"
 
 &tagslocationtagbinding.TagsLocationTagBindingTimeouts {
 	Create: *string,
@@ -1162,7 +1162,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.tagsLocationTagBinding.TagsLocationTagBindingTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/tagslocationtagbinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/tags/v23/tagslocationtagbinding"
 
 tagslocationtagbinding.NewTagsLocationTagBindingTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) TagsLocationTagBindingTimeoutsOutputReference
 ```

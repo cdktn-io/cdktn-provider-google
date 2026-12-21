@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.bigqueryReservation.BigqueryReservation.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigqueryreservation"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigqueryreservation/v23/bigqueryreservation"
 
 bigqueryreservation.NewBigqueryReservation(scope Construct, id *string, config BigqueryReservationConfig) BigqueryReservation
 ```
@@ -565,7 +565,7 @@ func ResetTimeouts()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.bigqueryReservation.BigqueryReservation.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigqueryreservation"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigqueryreservation/v23/bigqueryreservation"
 
 bigqueryreservation.BigqueryReservation_IsConstruct(x interface{}) *bool
 ```
@@ -597,7 +597,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.bigqueryReservation.BigqueryReservation.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigqueryreservation"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigqueryreservation/v23/bigqueryreservation"
 
 bigqueryreservation.BigqueryReservation_IsTerraformElement(x interface{}) *bool
 ```
@@ -611,7 +611,7 @@ bigqueryreservation.BigqueryReservation_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.bigqueryReservation.BigqueryReservation.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigqueryreservation"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigqueryreservation/v23/bigqueryreservation"
 
 bigqueryreservation.BigqueryReservation_IsTerraformResource(x interface{}) *bool
 ```
@@ -625,7 +625,7 @@ bigqueryreservation.BigqueryReservation_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.bigqueryReservation.BigqueryReservation.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigqueryreservation"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigqueryreservation/v23/bigqueryreservation"
 
 bigqueryreservation.BigqueryReservation_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1239,7 +1239,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.bigqueryReservation.BigqueryReservationAutoscale.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigqueryreservation"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigqueryreservation/v23/bigqueryreservation"
 
 &bigqueryreservation.BigqueryReservationAutoscale {
 	MaxSlots: *f64,
@@ -1273,7 +1273,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.bigqueryReservation.BigqueryReservationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigqueryreservation"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigqueryreservation/v23/bigqueryreservation"
 
 &bigqueryreservation.BigqueryReservationConfig {
 	Connection: interface{},
@@ -1285,7 +1285,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigqueryreservat
 	Provisioners: *[]interface{},
 	Name: *string,
 	SlotCapacity: *f64,
-	Autoscale: github.com/cdktn-io/cdktn-provider-google-go/google/v22.bigqueryReservation.BigqueryReservationAutoscale,
+	Autoscale: github.com/cdktn-io/cdktn-provider-google-go/bigqueryreservation/v23.bigqueryReservation.BigqueryReservationAutoscale,
 	Concurrency: *f64,
 	DeletionPolicy: *string,
 	Edition: *string,
@@ -1295,9 +1295,9 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigqueryreservat
 	Location: *string,
 	Project: *string,
 	ReservationGroup: *string,
-	SchedulingPolicy: github.com/cdktn-io/cdktn-provider-google-go/google/v22.bigqueryReservation.BigqueryReservationSchedulingPolicy,
+	SchedulingPolicy: github.com/cdktn-io/cdktn-provider-google-go/bigqueryreservation/v23.bigqueryReservation.BigqueryReservationSchedulingPolicy,
 	SecondaryLocation: *string,
-	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/google/v22.bigqueryReservation.BigqueryReservationTimeouts,
+	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/bigqueryreservation/v23.bigqueryReservation.BigqueryReservationTimeouts,
 }
 ```
 
@@ -1637,7 +1637,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.bigqueryReservation.BigqueryReservationReplicationStatus.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigqueryreservation"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigqueryreservation/v23/bigqueryreservation"
 
 &bigqueryreservation.BigqueryReservationReplicationStatus {
 
@@ -1650,7 +1650,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigqueryreservat
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.bigqueryReservation.BigqueryReservationReplicationStatusError.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigqueryreservation"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigqueryreservation/v23/bigqueryreservation"
 
 &bigqueryreservation.BigqueryReservationReplicationStatusError {
 
@@ -1663,7 +1663,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigqueryreservat
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.bigqueryReservation.BigqueryReservationSchedulingPolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigqueryreservation"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigqueryreservation/v23/bigqueryreservation"
 
 &bigqueryreservation.BigqueryReservationSchedulingPolicy {
 	Concurrency: *f64,
@@ -1713,7 +1713,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.bigqueryReservation.BigqueryReservationTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigqueryreservation"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigqueryreservation/v23/bigqueryreservation"
 
 &bigqueryreservation.BigqueryReservationTimeouts {
 	Create: *string,
@@ -1775,7 +1775,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.bigqueryReservation.BigqueryReservationAutoscaleOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigqueryreservation"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigqueryreservation/v23/bigqueryreservation"
 
 bigqueryreservation.NewBigqueryReservationAutoscaleOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) BigqueryReservationAutoscaleOutputReference
 ```
@@ -2064,7 +2064,7 @@ func InternalValue() BigqueryReservationAutoscale
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.bigqueryReservation.BigqueryReservationReplicationStatusErrorList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigqueryreservation"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigqueryreservation/v23/bigqueryreservation"
 
 bigqueryreservation.NewBigqueryReservationReplicationStatusErrorList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) BigqueryReservationReplicationStatusErrorList
 ```
@@ -2213,7 +2213,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.bigqueryReservation.BigqueryReservationReplicationStatusErrorOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigqueryreservation"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigqueryreservation/v23/bigqueryreservation"
 
 bigqueryreservation.NewBigqueryReservationReplicationStatusErrorOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) BigqueryReservationReplicationStatusErrorOutputReference
 ```
@@ -2502,7 +2502,7 @@ func InternalValue() BigqueryReservationReplicationStatusError
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.bigqueryReservation.BigqueryReservationReplicationStatusList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigqueryreservation"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigqueryreservation/v23/bigqueryreservation"
 
 bigqueryreservation.NewBigqueryReservationReplicationStatusList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) BigqueryReservationReplicationStatusList
 ```
@@ -2651,7 +2651,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.bigqueryReservation.BigqueryReservationReplicationStatusOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigqueryreservation"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigqueryreservation/v23/bigqueryreservation"
 
 bigqueryreservation.NewBigqueryReservationReplicationStatusOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) BigqueryReservationReplicationStatusOutputReference
 ```
@@ -2951,7 +2951,7 @@ func InternalValue() BigqueryReservationReplicationStatus
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.bigqueryReservation.BigqueryReservationSchedulingPolicyOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigqueryreservation"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigqueryreservation/v23/bigqueryreservation"
 
 bigqueryreservation.NewBigqueryReservationSchedulingPolicyOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) BigqueryReservationSchedulingPolicyOutputReference
 ```
@@ -3258,7 +3258,7 @@ func InternalValue() BigqueryReservationSchedulingPolicy
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.bigqueryReservation.BigqueryReservationTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigqueryreservation"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigqueryreservation/v23/bigqueryreservation"
 
 bigqueryreservation.NewBigqueryReservationTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) BigqueryReservationTimeoutsOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleOrganizationIamPolicy.DataGoogleOrganizationIamPolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleorganizationiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/resourcemanager/v23/datagoogleorganizationiampolicy"
 
 datagoogleorganizationiampolicy.NewDataGoogleOrganizationIamPolicy(scope Construct, id *string, config DataGoogleOrganizationIamPolicyConfig) DataGoogleOrganizationIamPolicy
 ```
@@ -340,7 +340,7 @@ func ResetId()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.dataGoogleOrganizationIamPolicy.DataGoogleOrganizationIamPolicy.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleorganizationiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/resourcemanager/v23/datagoogleorganizationiampolicy"
 
 datagoogleorganizationiampolicy.DataGoogleOrganizationIamPolicy_IsConstruct(x interface{}) *bool
 ```
@@ -372,7 +372,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.dataGoogleOrganizationIamPolicy.DataGoogleOrganizationIamPolicy.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleorganizationiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/resourcemanager/v23/datagoogleorganizationiampolicy"
 
 datagoogleorganizationiampolicy.DataGoogleOrganizationIamPolicy_IsTerraformElement(x interface{}) *bool
 ```
@@ -386,7 +386,7 @@ datagoogleorganizationiampolicy.DataGoogleOrganizationIamPolicy_IsTerraformEleme
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-google.dataGoogleOrganizationIamPolicy.DataGoogleOrganizationIamPolicy.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleorganizationiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/resourcemanager/v23/datagoogleorganizationiampolicy"
 
 datagoogleorganizationiampolicy.DataGoogleOrganizationIamPolicy_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -400,7 +400,7 @@ datagoogleorganizationiampolicy.DataGoogleOrganizationIamPolicy_IsTerraformDataS
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.dataGoogleOrganizationIamPolicy.DataGoogleOrganizationIamPolicy.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleorganizationiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/resourcemanager/v23/datagoogleorganizationiampolicy"
 
 datagoogleorganizationiampolicy.DataGoogleOrganizationIamPolicy_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -673,7 +673,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dataGoogleOrganizationIamPolicy.DataGoogleOrganizationIamPolicyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleorganizationiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/resourcemanager/v23/datagoogleorganizationiampolicy"
 
 &datagoogleorganizationiampolicy.DataGoogleOrganizationIamPolicyConfig {
 	Connection: interface{},

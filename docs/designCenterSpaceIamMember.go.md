@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.designCenterSpaceIamMember.DesignCenterSpaceIamMember.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/designcenterspaceiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/designcenter/v23/designcenterspaceiammember"
 
 designcenterspaceiammember.NewDesignCenterSpaceIamMember(scope Construct, id *string, config DesignCenterSpaceIamMemberConfig) DesignCenterSpaceIamMember
 ```
@@ -476,7 +476,7 @@ func ResetProject()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.designCenterSpaceIamMember.DesignCenterSpaceIamMember.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/designcenterspaceiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/designcenter/v23/designcenterspaceiammember"
 
 designcenterspaceiammember.DesignCenterSpaceIamMember_IsConstruct(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.designCenterSpaceIamMember.DesignCenterSpaceIamMember.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/designcenterspaceiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/designcenter/v23/designcenterspaceiammember"
 
 designcenterspaceiammember.DesignCenterSpaceIamMember_IsTerraformElement(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ designcenterspaceiammember.DesignCenterSpaceIamMember_IsTerraformElement(x inter
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.designCenterSpaceIamMember.DesignCenterSpaceIamMember.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/designcenterspaceiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/designcenter/v23/designcenterspaceiammember"
 
 designcenterspaceiammember.DesignCenterSpaceIamMember_IsTerraformResource(x interface{}) *bool
 ```
@@ -536,7 +536,7 @@ designcenterspaceiammember.DesignCenterSpaceIamMember_IsTerraformResource(x inte
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.designCenterSpaceIamMember.DesignCenterSpaceIamMember.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/designcenterspaceiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/designcenter/v23/designcenterspaceiammember"
 
 designcenterspaceiammember.DesignCenterSpaceIamMember_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -930,7 +930,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.designCenterSpaceIamMember.DesignCenterSpaceIamMemberCondition.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/designcenterspaceiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/designcenter/v23/designcenterspaceiammember"
 
 &designcenterspaceiammember.DesignCenterSpaceIamMemberCondition {
 	Expression: *string,
@@ -990,7 +990,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.designCenterSpaceIamMember.DesignCenterSpaceIamMemberConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/designcenterspaceiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/designcenter/v23/designcenterspaceiammember"
 
 &designcenterspaceiammember.DesignCenterSpaceIamMemberConfig {
 	Connection: interface{},
@@ -1003,7 +1003,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/designcenterspac
 	Member: *string,
 	Role: *string,
 	SpaceId: *string,
-	Condition: github.com/cdktn-io/cdktn-provider-google-go/google/v22.designCenterSpaceIamMember.DesignCenterSpaceIamMemberCondition,
+	Condition: github.com/cdktn-io/cdktn-provider-google-go/designcenter/v23.designCenterSpaceIamMember.DesignCenterSpaceIamMemberCondition,
 	Id: *string,
 	Location: *string,
 	Project: *string,
@@ -1197,7 +1197,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.designCenterSpaceIamMember.DesignCenterSpaceIamMemberConditionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/designcenterspaceiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/designcenter/v23/designcenterspaceiammember"
 
 designcenterspaceiammember.NewDesignCenterSpaceIamMemberConditionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DesignCenterSpaceIamMemberConditionOutputReference
 ```

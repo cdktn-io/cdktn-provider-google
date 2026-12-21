@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleNetworkConnectivityHubIamPolicy.DataGoogleNetworkConnectivityHubIamPolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglenetworkconnectivityhubiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkconnectivity/v23/datagooglenetworkconnectivityhubiampolicy"
 
 datagooglenetworkconnectivityhubiampolicy.NewDataGoogleNetworkConnectivityHubIamPolicy(scope Construct, id *string, config DataGoogleNetworkConnectivityHubIamPolicyConfig) DataGoogleNetworkConnectivityHubIamPolicy
 ```
@@ -347,7 +347,7 @@ func ResetProject()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.dataGoogleNetworkConnectivityHubIamPolicy.DataGoogleNetworkConnectivityHubIamPolicy.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglenetworkconnectivityhubiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkconnectivity/v23/datagooglenetworkconnectivityhubiampolicy"
 
 datagooglenetworkconnectivityhubiampolicy.DataGoogleNetworkConnectivityHubIamPolicy_IsConstruct(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.dataGoogleNetworkConnectivityHubIamPolicy.DataGoogleNetworkConnectivityHubIamPolicy.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglenetworkconnectivityhubiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkconnectivity/v23/datagooglenetworkconnectivityhubiampolicy"
 
 datagooglenetworkconnectivityhubiampolicy.DataGoogleNetworkConnectivityHubIamPolicy_IsTerraformElement(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ datagooglenetworkconnectivityhubiampolicy.DataGoogleNetworkConnectivityHubIamPol
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-google.dataGoogleNetworkConnectivityHubIamPolicy.DataGoogleNetworkConnectivityHubIamPolicy.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglenetworkconnectivityhubiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkconnectivity/v23/datagooglenetworkconnectivityhubiampolicy"
 
 datagooglenetworkconnectivityhubiampolicy.DataGoogleNetworkConnectivityHubIamPolicy_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -407,7 +407,7 @@ datagooglenetworkconnectivityhubiampolicy.DataGoogleNetworkConnectivityHubIamPol
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.dataGoogleNetworkConnectivityHubIamPolicy.DataGoogleNetworkConnectivityHubIamPolicy.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglenetworkconnectivityhubiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkconnectivity/v23/datagooglenetworkconnectivityhubiampolicy"
 
 datagooglenetworkconnectivityhubiampolicy.DataGoogleNetworkConnectivityHubIamPolicy_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -702,7 +702,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dataGoogleNetworkConnectivityHubIamPolicy.DataGoogleNetworkConnectivityHubIamPolicyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglenetworkconnectivityhubiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkconnectivity/v23/datagooglenetworkconnectivityhubiampolicy"
 
 &datagooglenetworkconnectivityhubiampolicy.DataGoogleNetworkConnectivityHubIamPolicyConfig {
 	Connection: interface{},

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleOracleDatabaseCloudExadataInfrastructures.DataGoogleOracleDatabaseCloudExadataInfrastructures.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleoracledatabasecloudexadatainfrastructures"
+import "github.com/cdktn-io/cdktn-provider-google-go/oracledatabase/v23/datagoogleoracledatabasecloudexadatainfrastructures"
 
 datagoogleoracledatabasecloudexadatainfrastructures.NewDataGoogleOracleDatabaseCloudExadataInfrastructures(scope Construct, id *string, config DataGoogleOracleDatabaseCloudExadataInfrastructuresConfig) DataGoogleOracleDatabaseCloudExadataInfrastructures
 ```
@@ -347,7 +347,7 @@ func ResetProject()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.dataGoogleOracleDatabaseCloudExadataInfrastructures.DataGoogleOracleDatabaseCloudExadataInfrastructures.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleoracledatabasecloudexadatainfrastructures"
+import "github.com/cdktn-io/cdktn-provider-google-go/oracledatabase/v23/datagoogleoracledatabasecloudexadatainfrastructures"
 
 datagoogleoracledatabasecloudexadatainfrastructures.DataGoogleOracleDatabaseCloudExadataInfrastructures_IsConstruct(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.dataGoogleOracleDatabaseCloudExadataInfrastructures.DataGoogleOracleDatabaseCloudExadataInfrastructures.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleoracledatabasecloudexadatainfrastructures"
+import "github.com/cdktn-io/cdktn-provider-google-go/oracledatabase/v23/datagoogleoracledatabasecloudexadatainfrastructures"
 
 datagoogleoracledatabasecloudexadatainfrastructures.DataGoogleOracleDatabaseCloudExadataInfrastructures_IsTerraformElement(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ datagoogleoracledatabasecloudexadatainfrastructures.DataGoogleOracleDatabaseClou
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-google.dataGoogleOracleDatabaseCloudExadataInfrastructures.DataGoogleOracleDatabaseCloudExadataInfrastructures.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleoracledatabasecloudexadatainfrastructures"
+import "github.com/cdktn-io/cdktn-provider-google-go/oracledatabase/v23/datagoogleoracledatabasecloudexadatainfrastructures"
 
 datagoogleoracledatabasecloudexadatainfrastructures.DataGoogleOracleDatabaseCloudExadataInfrastructures_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -407,7 +407,7 @@ datagoogleoracledatabasecloudexadatainfrastructures.DataGoogleOracleDatabaseClou
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.dataGoogleOracleDatabaseCloudExadataInfrastructures.DataGoogleOracleDatabaseCloudExadataInfrastructures.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleoracledatabasecloudexadatainfrastructures"
+import "github.com/cdktn-io/cdktn-provider-google-go/oracledatabase/v23/datagoogleoracledatabasecloudexadatainfrastructures"
 
 datagoogleoracledatabasecloudexadatainfrastructures.DataGoogleOracleDatabaseCloudExadataInfrastructures_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -691,7 +691,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dataGoogleOracleDatabaseCloudExadataInfrastructures.DataGoogleOracleDatabaseCloudExadataInfrastructuresCloudExadataInfrastructures.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleoracledatabasecloudexadatainfrastructures"
+import "github.com/cdktn-io/cdktn-provider-google-go/oracledatabase/v23/datagoogleoracledatabasecloudexadatainfrastructures"
 
 &datagoogleoracledatabasecloudexadatainfrastructures.DataGoogleOracleDatabaseCloudExadataInfrastructuresCloudExadataInfrastructures {
 
@@ -704,7 +704,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleoracle
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dataGoogleOracleDatabaseCloudExadataInfrastructures.DataGoogleOracleDatabaseCloudExadataInfrastructuresCloudExadataInfrastructuresProperties.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleoracledatabasecloudexadatainfrastructures"
+import "github.com/cdktn-io/cdktn-provider-google-go/oracledatabase/v23/datagoogleoracledatabasecloudexadatainfrastructures"
 
 &datagoogleoracledatabasecloudexadatainfrastructures.DataGoogleOracleDatabaseCloudExadataInfrastructuresCloudExadataInfrastructuresProperties {
 
@@ -717,7 +717,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleoracle
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dataGoogleOracleDatabaseCloudExadataInfrastructures.DataGoogleOracleDatabaseCloudExadataInfrastructuresCloudExadataInfrastructuresPropertiesCustomerContacts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleoracledatabasecloudexadatainfrastructures"
+import "github.com/cdktn-io/cdktn-provider-google-go/oracledatabase/v23/datagoogleoracledatabasecloudexadatainfrastructures"
 
 &datagoogleoracledatabasecloudexadatainfrastructures.DataGoogleOracleDatabaseCloudExadataInfrastructuresCloudExadataInfrastructuresPropertiesCustomerContacts {
 
@@ -730,7 +730,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleoracle
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dataGoogleOracleDatabaseCloudExadataInfrastructures.DataGoogleOracleDatabaseCloudExadataInfrastructuresCloudExadataInfrastructuresPropertiesExascaleConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleoracledatabasecloudexadatainfrastructures"
+import "github.com/cdktn-io/cdktn-provider-google-go/oracledatabase/v23/datagoogleoracledatabasecloudexadatainfrastructures"
 
 &datagoogleoracledatabasecloudexadatainfrastructures.DataGoogleOracleDatabaseCloudExadataInfrastructuresCloudExadataInfrastructuresPropertiesExascaleConfig {
 
@@ -743,7 +743,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleoracle
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dataGoogleOracleDatabaseCloudExadataInfrastructures.DataGoogleOracleDatabaseCloudExadataInfrastructuresCloudExadataInfrastructuresPropertiesMaintenanceWindow.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleoracledatabasecloudexadatainfrastructures"
+import "github.com/cdktn-io/cdktn-provider-google-go/oracledatabase/v23/datagoogleoracledatabasecloudexadatainfrastructures"
 
 &datagoogleoracledatabasecloudexadatainfrastructures.DataGoogleOracleDatabaseCloudExadataInfrastructuresCloudExadataInfrastructuresPropertiesMaintenanceWindow {
 
@@ -756,7 +756,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleoracle
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dataGoogleOracleDatabaseCloudExadataInfrastructures.DataGoogleOracleDatabaseCloudExadataInfrastructuresConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleoracledatabasecloudexadatainfrastructures"
+import "github.com/cdktn-io/cdktn-provider-google-go/oracledatabase/v23/datagoogleoracledatabasecloudexadatainfrastructures"
 
 &datagoogleoracledatabasecloudexadatainfrastructures.DataGoogleOracleDatabaseCloudExadataInfrastructuresConfig {
 	Connection: interface{},
@@ -911,7 +911,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleOracleDatabaseCloudExadataInfrastructures.DataGoogleOracleDatabaseCloudExadataInfrastructuresCloudExadataInfrastructuresList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleoracledatabasecloudexadatainfrastructures"
+import "github.com/cdktn-io/cdktn-provider-google-go/oracledatabase/v23/datagoogleoracledatabasecloudexadatainfrastructures"
 
 datagoogleoracledatabasecloudexadatainfrastructures.NewDataGoogleOracleDatabaseCloudExadataInfrastructuresCloudExadataInfrastructuresList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataGoogleOracleDatabaseCloudExadataInfrastructuresCloudExadataInfrastructuresList
 ```
@@ -1060,7 +1060,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleOracleDatabaseCloudExadataInfrastructures.DataGoogleOracleDatabaseCloudExadataInfrastructuresCloudExadataInfrastructuresOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleoracledatabasecloudexadatainfrastructures"
+import "github.com/cdktn-io/cdktn-provider-google-go/oracledatabase/v23/datagoogleoracledatabasecloudexadatainfrastructures"
 
 datagoogleoracledatabasecloudexadatainfrastructures.NewDataGoogleOracleDatabaseCloudExadataInfrastructuresCloudExadataInfrastructuresOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataGoogleOracleDatabaseCloudExadataInfrastructuresCloudExadataInfrastructuresOutputReference
 ```
@@ -1481,7 +1481,7 @@ func InternalValue() DataGoogleOracleDatabaseCloudExadataInfrastructuresCloudExa
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleOracleDatabaseCloudExadataInfrastructures.DataGoogleOracleDatabaseCloudExadataInfrastructuresCloudExadataInfrastructuresPropertiesCustomerContactsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleoracledatabasecloudexadatainfrastructures"
+import "github.com/cdktn-io/cdktn-provider-google-go/oracledatabase/v23/datagoogleoracledatabasecloudexadatainfrastructures"
 
 datagoogleoracledatabasecloudexadatainfrastructures.NewDataGoogleOracleDatabaseCloudExadataInfrastructuresCloudExadataInfrastructuresPropertiesCustomerContactsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataGoogleOracleDatabaseCloudExadataInfrastructuresCloudExadataInfrastructuresPropertiesCustomerContactsList
 ```
@@ -1630,7 +1630,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleOracleDatabaseCloudExadataInfrastructures.DataGoogleOracleDatabaseCloudExadataInfrastructuresCloudExadataInfrastructuresPropertiesCustomerContactsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleoracledatabasecloudexadatainfrastructures"
+import "github.com/cdktn-io/cdktn-provider-google-go/oracledatabase/v23/datagoogleoracledatabasecloudexadatainfrastructures"
 
 datagoogleoracledatabasecloudexadatainfrastructures.NewDataGoogleOracleDatabaseCloudExadataInfrastructuresCloudExadataInfrastructuresPropertiesCustomerContactsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataGoogleOracleDatabaseCloudExadataInfrastructuresCloudExadataInfrastructuresPropertiesCustomerContactsOutputReference
 ```
@@ -1908,7 +1908,7 @@ func InternalValue() DataGoogleOracleDatabaseCloudExadataInfrastructuresCloudExa
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleOracleDatabaseCloudExadataInfrastructures.DataGoogleOracleDatabaseCloudExadataInfrastructuresCloudExadataInfrastructuresPropertiesExascaleConfigList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleoracledatabasecloudexadatainfrastructures"
+import "github.com/cdktn-io/cdktn-provider-google-go/oracledatabase/v23/datagoogleoracledatabasecloudexadatainfrastructures"
 
 datagoogleoracledatabasecloudexadatainfrastructures.NewDataGoogleOracleDatabaseCloudExadataInfrastructuresCloudExadataInfrastructuresPropertiesExascaleConfigList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataGoogleOracleDatabaseCloudExadataInfrastructuresCloudExadataInfrastructuresPropertiesExascaleConfigList
 ```
@@ -2057,7 +2057,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleOracleDatabaseCloudExadataInfrastructures.DataGoogleOracleDatabaseCloudExadataInfrastructuresCloudExadataInfrastructuresPropertiesExascaleConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleoracledatabasecloudexadatainfrastructures"
+import "github.com/cdktn-io/cdktn-provider-google-go/oracledatabase/v23/datagoogleoracledatabasecloudexadatainfrastructures"
 
 datagoogleoracledatabasecloudexadatainfrastructures.NewDataGoogleOracleDatabaseCloudExadataInfrastructuresCloudExadataInfrastructuresPropertiesExascaleConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataGoogleOracleDatabaseCloudExadataInfrastructuresCloudExadataInfrastructuresPropertiesExascaleConfigOutputReference
 ```
@@ -2368,7 +2368,7 @@ func InternalValue() DataGoogleOracleDatabaseCloudExadataInfrastructuresCloudExa
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleOracleDatabaseCloudExadataInfrastructures.DataGoogleOracleDatabaseCloudExadataInfrastructuresCloudExadataInfrastructuresPropertiesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleoracledatabasecloudexadatainfrastructures"
+import "github.com/cdktn-io/cdktn-provider-google-go/oracledatabase/v23/datagoogleoracledatabasecloudexadatainfrastructures"
 
 datagoogleoracledatabasecloudexadatainfrastructures.NewDataGoogleOracleDatabaseCloudExadataInfrastructuresCloudExadataInfrastructuresPropertiesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataGoogleOracleDatabaseCloudExadataInfrastructuresCloudExadataInfrastructuresPropertiesList
 ```
@@ -2517,7 +2517,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleOracleDatabaseCloudExadataInfrastructures.DataGoogleOracleDatabaseCloudExadataInfrastructuresCloudExadataInfrastructuresPropertiesMaintenanceWindowList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleoracledatabasecloudexadatainfrastructures"
+import "github.com/cdktn-io/cdktn-provider-google-go/oracledatabase/v23/datagoogleoracledatabasecloudexadatainfrastructures"
 
 datagoogleoracledatabasecloudexadatainfrastructures.NewDataGoogleOracleDatabaseCloudExadataInfrastructuresCloudExadataInfrastructuresPropertiesMaintenanceWindowList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataGoogleOracleDatabaseCloudExadataInfrastructuresCloudExadataInfrastructuresPropertiesMaintenanceWindowList
 ```
@@ -2666,7 +2666,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleOracleDatabaseCloudExadataInfrastructures.DataGoogleOracleDatabaseCloudExadataInfrastructuresCloudExadataInfrastructuresPropertiesMaintenanceWindowOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleoracledatabasecloudexadatainfrastructures"
+import "github.com/cdktn-io/cdktn-provider-google-go/oracledatabase/v23/datagoogleoracledatabasecloudexadatainfrastructures"
 
 datagoogleoracledatabasecloudexadatainfrastructures.NewDataGoogleOracleDatabaseCloudExadataInfrastructuresCloudExadataInfrastructuresPropertiesMaintenanceWindowOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataGoogleOracleDatabaseCloudExadataInfrastructuresCloudExadataInfrastructuresPropertiesMaintenanceWindowOutputReference
 ```
@@ -3032,7 +3032,7 @@ func InternalValue() DataGoogleOracleDatabaseCloudExadataInfrastructuresCloudExa
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleOracleDatabaseCloudExadataInfrastructures.DataGoogleOracleDatabaseCloudExadataInfrastructuresCloudExadataInfrastructuresPropertiesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleoracledatabasecloudexadatainfrastructures"
+import "github.com/cdktn-io/cdktn-provider-google-go/oracledatabase/v23/datagoogleoracledatabasecloudexadatainfrastructures"
 
 datagoogleoracledatabasecloudexadatainfrastructures.NewDataGoogleOracleDatabaseCloudExadataInfrastructuresCloudExadataInfrastructuresPropertiesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataGoogleOracleDatabaseCloudExadataInfrastructuresCloudExadataInfrastructuresPropertiesOutputReference
 ```

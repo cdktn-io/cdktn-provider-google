@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.computeSubnetworkIamPolicy.ComputeSubnetworkIamPolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computesubnetworkiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computesubnetworkiampolicy"
 
 computesubnetworkiampolicy.NewComputeSubnetworkIamPolicy(scope Construct, id *string, config ComputeSubnetworkIamPolicyConfig) ComputeSubnetworkIamPolicy
 ```
@@ -456,7 +456,7 @@ func ResetRegion()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.computeSubnetworkIamPolicy.ComputeSubnetworkIamPolicy.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computesubnetworkiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computesubnetworkiampolicy"
 
 computesubnetworkiampolicy.ComputeSubnetworkIamPolicy_IsConstruct(x interface{}) *bool
 ```
@@ -488,7 +488,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.computeSubnetworkIamPolicy.ComputeSubnetworkIamPolicy.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computesubnetworkiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computesubnetworkiampolicy"
 
 computesubnetworkiampolicy.ComputeSubnetworkIamPolicy_IsTerraformElement(x interface{}) *bool
 ```
@@ -502,7 +502,7 @@ computesubnetworkiampolicy.ComputeSubnetworkIamPolicy_IsTerraformElement(x inter
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.computeSubnetworkIamPolicy.ComputeSubnetworkIamPolicy.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computesubnetworkiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computesubnetworkiampolicy"
 
 computesubnetworkiampolicy.ComputeSubnetworkIamPolicy_IsTerraformResource(x interface{}) *bool
 ```
@@ -516,7 +516,7 @@ computesubnetworkiampolicy.ComputeSubnetworkIamPolicy_IsTerraformResource(x inte
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.computeSubnetworkIamPolicy.ComputeSubnetworkIamPolicy.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computesubnetworkiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computesubnetworkiampolicy"
 
 computesubnetworkiampolicy.ComputeSubnetworkIamPolicy_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -866,7 +866,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.computeSubnetworkIamPolicy.ComputeSubnetworkIamPolicyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computesubnetworkiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computesubnetworkiampolicy"
 
 &computesubnetworkiampolicy.ComputeSubnetworkIamPolicyConfig {
 	Connection: interface{},

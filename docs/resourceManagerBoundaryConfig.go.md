@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.resourceManagerBoundaryConfig.ResourceManagerBoundaryConfigA.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/resourcemanagerboundaryconfig"
+import "github.com/cdktn-io/cdktn-provider-google-go/resourcemanagerv3/v23/resourcemanagerboundaryconfig"
 
 resourcemanagerboundaryconfig.NewResourceManagerBoundaryConfigA(scope Construct, id *string, config ResourceManagerBoundaryConfigAConfig) ResourceManagerBoundaryConfigA
 ```
@@ -469,7 +469,7 @@ func ResetTimeouts()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.resourceManagerBoundaryConfig.ResourceManagerBoundaryConfigA.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/resourcemanagerboundaryconfig"
+import "github.com/cdktn-io/cdktn-provider-google-go/resourcemanagerv3/v23/resourcemanagerboundaryconfig"
 
 resourcemanagerboundaryconfig.ResourceManagerBoundaryConfigA_IsConstruct(x interface{}) *bool
 ```
@@ -501,7 +501,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.resourceManagerBoundaryConfig.ResourceManagerBoundaryConfigA.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/resourcemanagerboundaryconfig"
+import "github.com/cdktn-io/cdktn-provider-google-go/resourcemanagerv3/v23/resourcemanagerboundaryconfig"
 
 resourcemanagerboundaryconfig.ResourceManagerBoundaryConfigA_IsTerraformElement(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ resourcemanagerboundaryconfig.ResourceManagerBoundaryConfigA_IsTerraformElement(
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.resourceManagerBoundaryConfig.ResourceManagerBoundaryConfigA.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/resourcemanagerboundaryconfig"
+import "github.com/cdktn-io/cdktn-provider-google-go/resourcemanagerv3/v23/resourcemanagerboundaryconfig"
 
 resourcemanagerboundaryconfig.ResourceManagerBoundaryConfigA_IsTerraformResource(x interface{}) *bool
 ```
@@ -529,7 +529,7 @@ resourcemanagerboundaryconfig.ResourceManagerBoundaryConfigA_IsTerraformResource
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.resourceManagerBoundaryConfig.ResourceManagerBoundaryConfigA.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/resourcemanagerboundaryconfig"
+import "github.com/cdktn-io/cdktn-provider-google-go/resourcemanagerv3/v23/resourcemanagerboundaryconfig"
 
 resourcemanagerboundaryconfig.ResourceManagerBoundaryConfigA_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -901,7 +901,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.resourceManagerBoundaryConfig.ResourceManagerBoundaryConfigAConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/resourcemanagerboundaryconfig"
+import "github.com/cdktn-io/cdktn-provider-google-go/resourcemanagerv3/v23/resourcemanagerboundaryconfig"
 
 &resourcemanagerboundaryconfig.ResourceManagerBoundaryConfigAConfig {
 	Connection: interface{},
@@ -915,7 +915,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/resourcemanagerb
 	TagKey: *string,
 	DeletionPolicy: *string,
 	Id: *string,
-	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/google/v22.resourceManagerBoundaryConfig.ResourceManagerBoundaryConfigTimeouts,
+	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/resourcemanagerv3/v23.resourceManagerBoundaryConfig.ResourceManagerBoundaryConfigTimeouts,
 }
 ```
 
@@ -1100,7 +1100,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.resourceManagerBoundaryConfig.ResourceManagerBoundaryConfigTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/resourcemanagerboundaryconfig"
+import "github.com/cdktn-io/cdktn-provider-google-go/resourcemanagerv3/v23/resourcemanagerboundaryconfig"
 
 &resourcemanagerboundaryconfig.ResourceManagerBoundaryConfigTimeouts {
 	Create: *string,
@@ -1162,7 +1162,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.resourceManagerBoundaryConfig.ResourceManagerBoundaryConfigTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/resourcemanagerboundaryconfig"
+import "github.com/cdktn-io/cdktn-provider-google-go/resourcemanagerv3/v23/resourcemanagerboundaryconfig"
 
 resourcemanagerboundaryconfig.NewResourceManagerBoundaryConfigTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ResourceManagerBoundaryConfigTimeoutsOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.tagsTagValueIamBinding.TagsTagValueIamBinding.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/tagstagvalueiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/tags/v23/tagstagvalueiambinding"
 
 tagstagvalueiambinding.NewTagsTagValueIamBinding(scope Construct, id *string, config TagsTagValueIamBindingConfig) TagsTagValueIamBinding
 ```
@@ -462,7 +462,7 @@ func ResetId()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.tagsTagValueIamBinding.TagsTagValueIamBinding.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/tagstagvalueiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/tags/v23/tagstagvalueiambinding"
 
 tagstagvalueiambinding.TagsTagValueIamBinding_IsConstruct(x interface{}) *bool
 ```
@@ -494,7 +494,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.tagsTagValueIamBinding.TagsTagValueIamBinding.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/tagstagvalueiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/tags/v23/tagstagvalueiambinding"
 
 tagstagvalueiambinding.TagsTagValueIamBinding_IsTerraformElement(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ tagstagvalueiambinding.TagsTagValueIamBinding_IsTerraformElement(x interface{}) 
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.tagsTagValueIamBinding.TagsTagValueIamBinding.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/tagstagvalueiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/tags/v23/tagstagvalueiambinding"
 
 tagstagvalueiambinding.TagsTagValueIamBinding_IsTerraformResource(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ tagstagvalueiambinding.TagsTagValueIamBinding_IsTerraformResource(x interface{})
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.tagsTagValueIamBinding.TagsTagValueIamBinding.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/tagstagvalueiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/tags/v23/tagstagvalueiambinding"
 
 tagstagvalueiambinding.TagsTagValueIamBinding_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -872,7 +872,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.tagsTagValueIamBinding.TagsTagValueIamBindingCondition.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/tagstagvalueiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/tags/v23/tagstagvalueiambinding"
 
 &tagstagvalueiambinding.TagsTagValueIamBindingCondition {
 	Expression: *string,
@@ -932,7 +932,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.tagsTagValueIamBinding.TagsTagValueIamBindingConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/tagstagvalueiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/tags/v23/tagstagvalueiambinding"
 
 &tagstagvalueiambinding.TagsTagValueIamBindingConfig {
 	Connection: interface{},
@@ -945,7 +945,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/tagstagvalueiamb
 	Members: *[]*string,
 	Role: *string,
 	TagValue: *string,
-	Condition: github.com/cdktn-io/cdktn-provider-google-go/google/v22.tagsTagValueIamBinding.TagsTagValueIamBindingCondition,
+	Condition: github.com/cdktn-io/cdktn-provider-google-go/tags/v23.tagsTagValueIamBinding.TagsTagValueIamBindingCondition,
 	Id: *string,
 }
 ```
@@ -1111,7 +1111,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.tagsTagValueIamBinding.TagsTagValueIamBindingConditionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/tagstagvalueiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/tags/v23/tagstagvalueiambinding"
 
 tagstagvalueiambinding.NewTagsTagValueIamBindingConditionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) TagsTagValueIamBindingConditionOutputReference
 ```

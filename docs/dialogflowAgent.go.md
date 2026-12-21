@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dialogflowAgent.DialogflowAgent.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dialogflowagent"
+import "github.com/cdktn-io/cdktn-provider-google-go/dialogflow/v23/dialogflowagent"
 
 dialogflowagent.NewDialogflowAgent(scope Construct, id *string, config DialogflowAgentConfig) DialogflowAgent
 ```
@@ -532,7 +532,7 @@ func ResetTimeouts()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.dialogflowAgent.DialogflowAgent.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dialogflowagent"
+import "github.com/cdktn-io/cdktn-provider-google-go/dialogflow/v23/dialogflowagent"
 
 dialogflowagent.DialogflowAgent_IsConstruct(x interface{}) *bool
 ```
@@ -564,7 +564,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.dialogflowAgent.DialogflowAgent.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dialogflowagent"
+import "github.com/cdktn-io/cdktn-provider-google-go/dialogflow/v23/dialogflowagent"
 
 dialogflowagent.DialogflowAgent_IsTerraformElement(x interface{}) *bool
 ```
@@ -578,7 +578,7 @@ dialogflowagent.DialogflowAgent_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.dialogflowAgent.DialogflowAgent.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dialogflowagent"
+import "github.com/cdktn-io/cdktn-provider-google-go/dialogflow/v23/dialogflowagent"
 
 dialogflowagent.DialogflowAgent_IsTerraformResource(x interface{}) *bool
 ```
@@ -592,7 +592,7 @@ dialogflowagent.DialogflowAgent_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.dialogflowAgent.DialogflowAgent.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dialogflowagent"
+import "github.com/cdktn-io/cdktn-provider-google-go/dialogflow/v23/dialogflowagent"
 
 dialogflowagent.DialogflowAgent_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1162,7 +1162,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dialogflowAgent.DialogflowAgentConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dialogflowagent"
+import "github.com/cdktn-io/cdktn-provider-google-go/dialogflow/v23/dialogflowagent"
 
 &dialogflowagent.DialogflowAgentConfig {
 	Connection: interface{},
@@ -1186,7 +1186,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dialogflowagent"
 	Project: *string,
 	SupportedLanguageCodes: *[]*string,
 	Tier: *string,
-	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/google/v22.dialogflowAgent.DialogflowAgentTimeouts,
+	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/dialogflow/v23.dialogflowAgent.DialogflowAgentTimeouts,
 }
 ```
 
@@ -1541,7 +1541,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dialogflowAgent.DialogflowAgentTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dialogflowagent"
+import "github.com/cdktn-io/cdktn-provider-google-go/dialogflow/v23/dialogflowagent"
 
 &dialogflowagent.DialogflowAgentTimeouts {
 	Create: *string,
@@ -1603,7 +1603,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dialogflowAgent.DialogflowAgentTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dialogflowagent"
+import "github.com/cdktn-io/cdktn-provider-google-go/dialogflow/v23/dialogflowagent"
 
 dialogflowagent.NewDialogflowAgentTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DialogflowAgentTimeoutsOutputReference
 ```

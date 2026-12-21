@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngine.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 vertexaireasoningengine.NewVertexAiReasoningEngine(scope Construct, id *string, config VertexAiReasoningEngineConfig) VertexAiReasoningEngine
 ```
@@ -557,7 +557,7 @@ func ResetTimeouts()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngine.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 vertexaireasoningengine.VertexAiReasoningEngine_IsConstruct(x interface{}) *bool
 ```
@@ -589,7 +589,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngine.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 vertexaireasoningengine.VertexAiReasoningEngine_IsTerraformElement(x interface{}) *bool
 ```
@@ -603,7 +603,7 @@ vertexaireasoningengine.VertexAiReasoningEngine_IsTerraformElement(x interface{}
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngine.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 vertexaireasoningengine.VertexAiReasoningEngine_IsTerraformResource(x interface{}) *bool
 ```
@@ -617,7 +617,7 @@ vertexaireasoningengine.VertexAiReasoningEngine_IsTerraformResource(x interface{
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngine.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 vertexaireasoningengine.VertexAiReasoningEngine_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1143,7 +1143,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 &vertexaireasoningengine.VertexAiReasoningEngineConfig {
 	Connection: interface{},
@@ -1154,16 +1154,16 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasonin
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
 	DisplayName: *string,
-	ContextSpec: github.com/cdktn-io/cdktn-provider-google-go/google/v22.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpec,
+	ContextSpec: github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpec,
 	DeletionPolicy: *string,
 	Description: *string,
-	EncryptionSpec: github.com/cdktn-io/cdktn-provider-google-go/google/v22.vertexAiReasoningEngine.VertexAiReasoningEngineEncryptionSpec,
+	EncryptionSpec: github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23.vertexAiReasoningEngine.VertexAiReasoningEngineEncryptionSpec,
 	Id: *string,
 	Labels: *map[string]*string,
 	Project: *string,
 	Region: *string,
-	Spec: github.com/cdktn-io/cdktn-provider-google-go/google/v22.vertexAiReasoningEngine.VertexAiReasoningEngineSpec,
-	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/google/v22.vertexAiReasoningEngine.VertexAiReasoningEngineTimeouts,
+	Spec: github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23.vertexAiReasoningEngine.VertexAiReasoningEngineSpec,
+	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23.vertexAiReasoningEngine.VertexAiReasoningEngineTimeouts,
 }
 ```
 
@@ -1423,10 +1423,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpec.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 &vertexaireasoningengine.VertexAiReasoningEngineContextSpec {
-	MemoryBankConfig: github.com/cdktn-io/cdktn-provider-google-go/google/v22.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecMemoryBankConfig,
+	MemoryBankConfig: github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecMemoryBankConfig,
 }
 ```
 
@@ -1457,15 +1457,15 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecMemoryBankConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 &vertexaireasoningengine.VertexAiReasoningEngineContextSpecMemoryBankConfig {
 	CustomizationConfigs: interface{},
 	DisableMemoryRevisions: interface{},
-	GenerationConfig: github.com/cdktn-io/cdktn-provider-google-go/google/v22.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecMemoryBankConfigGenerationConfig,
-	SimilaritySearchConfig: github.com/cdktn-io/cdktn-provider-google-go/google/v22.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecMemoryBankConfigSimilaritySearchConfig,
+	GenerationConfig: github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecMemoryBankConfigGenerationConfig,
+	SimilaritySearchConfig: github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecMemoryBankConfigSimilaritySearchConfig,
 	StructuredMemoryConfigs: interface{},
-	TtlConfig: github.com/cdktn-io/cdktn-provider-google-go/google/v22.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecMemoryBankConfigTtlConfig,
+	TtlConfig: github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecMemoryBankConfigTtlConfig,
 }
 ```
 
@@ -1571,10 +1571,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigs.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 &vertexaireasoningengine.VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigs {
-	ConsolidationConfig: github.com/cdktn-io/cdktn-provider-google-go/google/v22.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsConsolidationConfig,
+	ConsolidationConfig: github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsConsolidationConfig,
 	DisableNaturalLanguageMemories: interface{},
 	EnableThirdPersonMemories: interface{},
 	GenerateMemoriesExamples: interface{},
@@ -1685,7 +1685,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsConsolidationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 &vertexaireasoningengine.VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsConsolidationConfig {
 	RevisionsPerCandidateCount: *f64,
@@ -1719,10 +1719,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamples.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 &vertexaireasoningengine.VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamples {
-	ConversationSource: github.com/cdktn-io/cdktn-provider-google-go/google/v22.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesConversationSource,
+	ConversationSource: github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesConversationSource,
 	GeneratedMemories: interface{},
 }
 ```
@@ -1769,7 +1769,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesConversationSource.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 &vertexaireasoningengine.VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesConversationSource {
 	Events: interface{},
@@ -1803,10 +1803,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesConversationSourceEvents.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 &vertexaireasoningengine.VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesConversationSourceEvents {
-	Content: github.com/cdktn-io/cdktn-provider-google-go/google/v22.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesConversationSourceEventsContent,
+	Content: github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesConversationSourceEventsContent,
 }
 ```
 
@@ -1837,7 +1837,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesConversationSourceEventsContent.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 &vertexaireasoningengine.VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesConversationSourceEventsContent {
 	Parts: interface{},
@@ -1889,20 +1889,20 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesConversationSourceEventsContentParts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 &vertexaireasoningengine.VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesConversationSourceEventsContentParts {
-	AudioTranscription: github.com/cdktn-io/cdktn-provider-google-go/google/v22.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesConversationSourceEventsContentPartsAudioTranscription,
-	CodeExecutionResult: github.com/cdktn-io/cdktn-provider-google-go/google/v22.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesConversationSourceEventsContentPartsCodeExecutionResult,
-	ExecutableCode: github.com/cdktn-io/cdktn-provider-google-go/google/v22.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesConversationSourceEventsContentPartsExecutableCode,
-	FileData: github.com/cdktn-io/cdktn-provider-google-go/google/v22.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesConversationSourceEventsContentPartsFileData,
-	FunctionCall: github.com/cdktn-io/cdktn-provider-google-go/google/v22.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesConversationSourceEventsContentPartsFunctionCall,
-	FunctionResponse: github.com/cdktn-io/cdktn-provider-google-go/google/v22.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesConversationSourceEventsContentPartsFunctionResponse,
-	InlineData: github.com/cdktn-io/cdktn-provider-google-go/google/v22.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesConversationSourceEventsContentPartsInlineData,
-	SpeechMetadata: github.com/cdktn-io/cdktn-provider-google-go/google/v22.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesConversationSourceEventsContentPartsSpeechMetadata,
+	AudioTranscription: github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesConversationSourceEventsContentPartsAudioTranscription,
+	CodeExecutionResult: github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesConversationSourceEventsContentPartsCodeExecutionResult,
+	ExecutableCode: github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesConversationSourceEventsContentPartsExecutableCode,
+	FileData: github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesConversationSourceEventsContentPartsFileData,
+	FunctionCall: github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesConversationSourceEventsContentPartsFunctionCall,
+	FunctionResponse: github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesConversationSourceEventsContentPartsFunctionResponse,
+	InlineData: github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesConversationSourceEventsContentPartsInlineData,
+	SpeechMetadata: github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesConversationSourceEventsContentPartsSpeechMetadata,
 	Text: *string,
 	Thought: interface{},
-	VideoMetadata: github.com/cdktn-io/cdktn-provider-google-go/google/v22.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesConversationSourceEventsContentPartsVideoMetadata,
+	VideoMetadata: github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesConversationSourceEventsContentPartsVideoMetadata,
 }
 ```
 
@@ -2083,7 +2083,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesConversationSourceEventsContentPartsAudioTranscription.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 &vertexaireasoningengine.VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesConversationSourceEventsContentPartsAudioTranscription {
 	Text: *string,
@@ -2149,7 +2149,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesConversationSourceEventsContentPartsAudioTranscriptionWords.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 &vertexaireasoningengine.VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesConversationSourceEventsContentPartsAudioTranscriptionWords {
 	Word: *string,
@@ -2215,7 +2215,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesConversationSourceEventsContentPartsCodeExecutionResult.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 &vertexaireasoningengine.VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesConversationSourceEventsContentPartsCodeExecutionResult {
 	Outcome: *string,
@@ -2284,7 +2284,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesConversationSourceEventsContentPartsExecutableCode.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 &vertexaireasoningengine.VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesConversationSourceEventsContentPartsExecutableCode {
 	Code: *string,
@@ -2353,7 +2353,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesConversationSourceEventsContentPartsFileData.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 &vertexaireasoningengine.VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesConversationSourceEventsContentPartsFileData {
 	FileUri: *string,
@@ -2403,7 +2403,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesConversationSourceEventsContentPartsFunctionCall.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 &vertexaireasoningengine.VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesConversationSourceEventsContentPartsFunctionCall {
 	Args: *string,
@@ -2472,7 +2472,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesConversationSourceEventsContentPartsFunctionResponse.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 &vertexaireasoningengine.VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesConversationSourceEventsContentPartsFunctionResponse {
 	Name: *string,
@@ -2541,7 +2541,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesConversationSourceEventsContentPartsInlineData.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 &vertexaireasoningengine.VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesConversationSourceEventsContentPartsInlineData {
 	Data: *string,
@@ -2591,7 +2591,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesConversationSourceEventsContentPartsSpeechMetadata.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 &vertexaireasoningengine.VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesConversationSourceEventsContentPartsSpeechMetadata {
 	Speaker: *string,
@@ -2641,7 +2641,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesConversationSourceEventsContentPartsVideoMetadata.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 &vertexaireasoningengine.VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesConversationSourceEventsContentPartsVideoMetadata {
 	EndOffset: *string,
@@ -2691,7 +2691,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesGeneratedMemories.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 &vertexaireasoningengine.VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesGeneratedMemories {
 	Fact: *string,
@@ -2741,7 +2741,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesGeneratedMemoriesTopics.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 &vertexaireasoningengine.VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesGeneratedMemoriesTopics {
 	CustomMemoryTopicLabel: *string,
@@ -2791,11 +2791,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsMemoryTopics.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 &vertexaireasoningengine.VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsMemoryTopics {
-	CustomMemoryTopic: github.com/cdktn-io/cdktn-provider-google-go/google/v22.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsMemoryTopicsCustomMemoryTopic,
-	ManagedMemoryTopic: github.com/cdktn-io/cdktn-provider-google-go/google/v22.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsMemoryTopicsManagedMemoryTopic,
+	CustomMemoryTopic: github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsMemoryTopicsCustomMemoryTopic,
+	ManagedMemoryTopic: github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsMemoryTopicsManagedMemoryTopic,
 }
 ```
 
@@ -2841,7 +2841,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsMemoryTopicsCustomMemoryTopic.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 &vertexaireasoningengine.VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsMemoryTopicsCustomMemoryTopic {
 	Description: *string,
@@ -2891,7 +2891,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsMemoryTopicsManagedMemoryTopic.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 &vertexaireasoningengine.VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsMemoryTopicsManagedMemoryTopic {
 	ManagedTopicEnum: *string,
@@ -2925,11 +2925,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecMemoryBankConfigGenerationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 &vertexaireasoningengine.VertexAiReasoningEngineContextSpecMemoryBankConfigGenerationConfig {
 	Model: *string,
-	GenerationTriggerConfig: github.com/cdktn-io/cdktn-provider-google-go/google/v22.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecMemoryBankConfigGenerationConfigGenerationTriggerConfig,
+	GenerationTriggerConfig: github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecMemoryBankConfigGenerationConfigGenerationTriggerConfig,
 }
 ```
 
@@ -2975,10 +2975,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecMemoryBankConfigGenerationConfigGenerationTriggerConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 &vertexaireasoningengine.VertexAiReasoningEngineContextSpecMemoryBankConfigGenerationConfigGenerationTriggerConfig {
-	GenerationRule: github.com/cdktn-io/cdktn-provider-google-go/google/v22.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecMemoryBankConfigGenerationConfigGenerationTriggerConfigGenerationRule,
+	GenerationRule: github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecMemoryBankConfigGenerationConfigGenerationTriggerConfigGenerationRule,
 }
 ```
 
@@ -3009,7 +3009,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecMemoryBankConfigGenerationConfigGenerationTriggerConfigGenerationRule.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 &vertexaireasoningengine.VertexAiReasoningEngineContextSpecMemoryBankConfigGenerationConfigGenerationTriggerConfigGenerationRule {
 	EventCount: *f64,
@@ -3095,7 +3095,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecMemoryBankConfigSimilaritySearchConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 &vertexaireasoningengine.VertexAiReasoningEngineContextSpecMemoryBankConfigSimilaritySearchConfig {
 	EmbeddingModel: *string,
@@ -3129,7 +3129,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecMemoryBankConfigStructuredMemoryConfigs.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 &vertexaireasoningengine.VertexAiReasoningEngineContextSpecMemoryBankConfigStructuredMemoryConfigs {
 	SchemaConfigs: interface{},
@@ -3179,7 +3179,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecMemoryBankConfigStructuredMemoryConfigsSchemaConfigs.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 &vertexaireasoningengine.VertexAiReasoningEngineContextSpecMemoryBankConfigStructuredMemoryConfigsSchemaConfigs {
 	Id: *string,
@@ -3232,11 +3232,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecMemoryBankConfigTtlConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 &vertexaireasoningengine.VertexAiReasoningEngineContextSpecMemoryBankConfigTtlConfig {
 	DefaultTtl: *string,
-	GranularTtlConfig: github.com/cdktn-io/cdktn-provider-google-go/google/v22.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecMemoryBankConfigTtlConfigGranularTtlConfig,
+	GranularTtlConfig: github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecMemoryBankConfigTtlConfigGranularTtlConfig,
 	MemoryRevisionDefaultTtl: *string,
 }
 ```
@@ -3298,7 +3298,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecMemoryBankConfigTtlConfigGranularTtlConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 &vertexaireasoningengine.VertexAiReasoningEngineContextSpecMemoryBankConfigTtlConfigGranularTtlConfig {
 	CreateTtl: *string,
@@ -3364,7 +3364,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineEncryptionSpec.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 &vertexaireasoningengine.VertexAiReasoningEngineEncryptionSpec {
 	KmsKeyName: *string,
@@ -3404,18 +3404,18 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpec.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 &vertexaireasoningengine.VertexAiReasoningEngineSpec {
 	AgentFramework: *string,
-	BuildSpec: github.com/cdktn-io/cdktn-provider-google-go/google/v22.vertexAiReasoningEngine.VertexAiReasoningEngineSpecBuildSpec,
+	BuildSpec: github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23.vertexAiReasoningEngine.VertexAiReasoningEngineSpecBuildSpec,
 	ClassMethods: *string,
-	ContainerSpec: github.com/cdktn-io/cdktn-provider-google-go/google/v22.vertexAiReasoningEngine.VertexAiReasoningEngineSpecContainerSpec,
-	DeploymentSpec: github.com/cdktn-io/cdktn-provider-google-go/google/v22.vertexAiReasoningEngine.VertexAiReasoningEngineSpecDeploymentSpec,
+	ContainerSpec: github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23.vertexAiReasoningEngine.VertexAiReasoningEngineSpecContainerSpec,
+	DeploymentSpec: github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23.vertexAiReasoningEngine.VertexAiReasoningEngineSpecDeploymentSpec,
 	IdentityType: *string,
-	PackageSpec: github.com/cdktn-io/cdktn-provider-google-go/google/v22.vertexAiReasoningEngine.VertexAiReasoningEngineSpecPackageSpec,
+	PackageSpec: github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23.vertexAiReasoningEngine.VertexAiReasoningEngineSpecPackageSpec,
 	ServiceAccount: *string,
-	SourceCodeSpec: github.com/cdktn-io/cdktn-provider-google-go/google/v22.vertexAiReasoningEngine.VertexAiReasoningEngineSpecSourceCodeSpec,
+	SourceCodeSpec: github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23.vertexAiReasoningEngine.VertexAiReasoningEngineSpecSourceCodeSpec,
 }
 ```
 
@@ -3833,7 +3833,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecBuildSpec.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 &vertexaireasoningengine.VertexAiReasoningEngineSpecBuildSpec {
 	ServiceAccount: *string,
@@ -3883,7 +3883,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecContainerSpec.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 &vertexaireasoningengine.VertexAiReasoningEngineSpecContainerSpec {
 	ImageUri: *string,
@@ -3933,15 +3933,15 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecDeploymentSpec.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 &vertexaireasoningengine.VertexAiReasoningEngineSpecDeploymentSpec {
-	AgentGatewayConfig: github.com/cdktn-io/cdktn-provider-google-go/google/v22.vertexAiReasoningEngine.VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfig,
+	AgentGatewayConfig: github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23.vertexAiReasoningEngine.VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfig,
 	ContainerConcurrency: *f64,
 	Env: interface{},
 	MaxInstances: *f64,
 	MinInstances: *f64,
-	PscInterfaceConfig: github.com/cdktn-io/cdktn-provider-google-go/google/v22.vertexAiReasoningEngine.VertexAiReasoningEngineSpecDeploymentSpecPscInterfaceConfig,
+	PscInterfaceConfig: github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23.vertexAiReasoningEngine.VertexAiReasoningEngineSpecDeploymentSpecPscInterfaceConfig,
 	ResourceLimits: *map[string]*string,
 	SecretEnv: interface{},
 }
@@ -4097,11 +4097,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 &vertexaireasoningengine.VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfig {
-	AgentToAnywhereConfig: github.com/cdktn-io/cdktn-provider-google-go/google/v22.vertexAiReasoningEngine.VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigAgentToAnywhereConfig,
-	ClientToAgentConfig: github.com/cdktn-io/cdktn-provider-google-go/google/v22.vertexAiReasoningEngine.VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigClientToAgentConfig,
+	AgentToAnywhereConfig: github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23.vertexAiReasoningEngine.VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigAgentToAnywhereConfig,
+	ClientToAgentConfig: github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23.vertexAiReasoningEngine.VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigClientToAgentConfig,
 }
 ```
 
@@ -4147,7 +4147,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigAgentToAnywhereConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 &vertexaireasoningengine.VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigAgentToAnywhereConfig {
 	AgentGateway: *string,
@@ -4181,7 +4181,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigClientToAgentConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 &vertexaireasoningengine.VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigClientToAgentConfig {
 	AgentGateway: *string,
@@ -4215,7 +4215,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecDeploymentSpecEnv.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 &vertexaireasoningengine.VertexAiReasoningEngineSpecDeploymentSpecEnv {
 	Name: *string,
@@ -4272,7 +4272,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecDeploymentSpecPscInterfaceConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 &vertexaireasoningengine.VertexAiReasoningEngineSpecDeploymentSpecPscInterfaceConfig {
 	DnsPeeringConfigs: interface{},
@@ -4327,7 +4327,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecDeploymentSpecPscInterfaceConfigDnsPeeringConfigs.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 &vertexaireasoningengine.VertexAiReasoningEngineSpecDeploymentSpecPscInterfaceConfigDnsPeeringConfigs {
 	Domain: *string,
@@ -4398,11 +4398,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecDeploymentSpecSecretEnv.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 &vertexaireasoningengine.VertexAiReasoningEngineSpecDeploymentSpecSecretEnv {
 	Name: *string,
-	SecretRef: github.com/cdktn-io/cdktn-provider-google-go/google/v22.vertexAiReasoningEngine.VertexAiReasoningEngineSpecDeploymentSpecSecretEnvSecretRef,
+	SecretRef: github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23.vertexAiReasoningEngine.VertexAiReasoningEngineSpecDeploymentSpecSecretEnvSecretRef,
 }
 ```
 
@@ -4448,7 +4448,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecDeploymentSpecSecretEnvSecretRef.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 &vertexaireasoningengine.VertexAiReasoningEngineSpecDeploymentSpecSecretEnvSecretRef {
 	Secret: *string,
@@ -4502,7 +4502,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecPackageSpec.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 &vertexaireasoningengine.VertexAiReasoningEngineSpecPackageSpec {
 	DependencyFilesGcsUri: *string,
@@ -4584,14 +4584,14 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecSourceCodeSpec.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 &vertexaireasoningengine.VertexAiReasoningEngineSpecSourceCodeSpec {
-	AgentConfigSource: github.com/cdktn-io/cdktn-provider-google-go/google/v22.vertexAiReasoningEngine.VertexAiReasoningEngineSpecSourceCodeSpecAgentConfigSource,
-	DeveloperConnectSource: github.com/cdktn-io/cdktn-provider-google-go/google/v22.vertexAiReasoningEngine.VertexAiReasoningEngineSpecSourceCodeSpecDeveloperConnectSource,
-	ImageSpec: github.com/cdktn-io/cdktn-provider-google-go/google/v22.vertexAiReasoningEngine.VertexAiReasoningEngineSpecSourceCodeSpecImageSpec,
-	InlineSource: github.com/cdktn-io/cdktn-provider-google-go/google/v22.vertexAiReasoningEngine.VertexAiReasoningEngineSpecSourceCodeSpecInlineSource,
-	PythonSpec: github.com/cdktn-io/cdktn-provider-google-go/google/v22.vertexAiReasoningEngine.VertexAiReasoningEngineSpecSourceCodeSpecPythonSpec,
+	AgentConfigSource: github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23.vertexAiReasoningEngine.VertexAiReasoningEngineSpecSourceCodeSpecAgentConfigSource,
+	DeveloperConnectSource: github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23.vertexAiReasoningEngine.VertexAiReasoningEngineSpecSourceCodeSpecDeveloperConnectSource,
+	ImageSpec: github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23.vertexAiReasoningEngine.VertexAiReasoningEngineSpecSourceCodeSpecImageSpec,
+	InlineSource: github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23.vertexAiReasoningEngine.VertexAiReasoningEngineSpecSourceCodeSpecInlineSource,
+	PythonSpec: github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23.vertexAiReasoningEngine.VertexAiReasoningEngineSpecSourceCodeSpecPythonSpec,
 }
 ```
 
@@ -4682,11 +4682,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecSourceCodeSpecAgentConfigSource.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 &vertexaireasoningengine.VertexAiReasoningEngineSpecSourceCodeSpecAgentConfigSource {
-	AdkConfig: github.com/cdktn-io/cdktn-provider-google-go/google/v22.vertexAiReasoningEngine.VertexAiReasoningEngineSpecSourceCodeSpecAgentConfigSourceAdkConfig,
-	InlineSource: github.com/cdktn-io/cdktn-provider-google-go/google/v22.vertexAiReasoningEngine.VertexAiReasoningEngineSpecSourceCodeSpecAgentConfigSourceInlineSource,
+	AdkConfig: github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23.vertexAiReasoningEngine.VertexAiReasoningEngineSpecSourceCodeSpecAgentConfigSourceAdkConfig,
+	InlineSource: github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23.vertexAiReasoningEngine.VertexAiReasoningEngineSpecSourceCodeSpecAgentConfigSourceInlineSource,
 }
 ```
 
@@ -4732,7 +4732,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecSourceCodeSpecAgentConfigSourceAdkConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 &vertexaireasoningengine.VertexAiReasoningEngineSpecSourceCodeSpecAgentConfigSourceAdkConfig {
 	JsonConfig: *string,
@@ -4766,7 +4766,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecSourceCodeSpecAgentConfigSourceInlineSource.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 &vertexaireasoningengine.VertexAiReasoningEngineSpecSourceCodeSpecAgentConfigSourceInlineSource {
 	SourceArchive: *string,
@@ -4800,10 +4800,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecSourceCodeSpecDeveloperConnectSource.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 &vertexaireasoningengine.VertexAiReasoningEngineSpecSourceCodeSpecDeveloperConnectSource {
-	Config: github.com/cdktn-io/cdktn-provider-google-go/google/v22.vertexAiReasoningEngine.VertexAiReasoningEngineSpecSourceCodeSpecDeveloperConnectSourceConfig,
+	Config: github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23.vertexAiReasoningEngine.VertexAiReasoningEngineSpecSourceCodeSpecDeveloperConnectSourceConfig,
 }
 ```
 
@@ -4834,7 +4834,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecSourceCodeSpecDeveloperConnectSourceConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 &vertexaireasoningengine.VertexAiReasoningEngineSpecSourceCodeSpecDeveloperConnectSourceConfig {
 	Dir: *string,
@@ -4902,7 +4902,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecSourceCodeSpecImageSpec.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 &vertexaireasoningengine.VertexAiReasoningEngineSpecSourceCodeSpecImageSpec {
 	BuildArgs: *map[string]*string,
@@ -4936,7 +4936,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecSourceCodeSpecInlineSource.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 &vertexaireasoningengine.VertexAiReasoningEngineSpecSourceCodeSpecInlineSource {
 	SourceArchive: *string,
@@ -4970,7 +4970,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecSourceCodeSpecPythonSpec.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 &vertexaireasoningengine.VertexAiReasoningEngineSpecSourceCodeSpecPythonSpec {
 	EntrypointModule: *string,
@@ -5062,7 +5062,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 &vertexaireasoningengine.VertexAiReasoningEngineTimeouts {
 	Create: *string,
@@ -5124,7 +5124,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsConsolidationConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 vertexaireasoningengine.NewVertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsConsolidationConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsConsolidationConfigOutputReference
 ```
@@ -5402,7 +5402,7 @@ func InternalValue() VertexAiReasoningEngineContextSpecMemoryBankConfigCustomiza
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesConversationSourceEventsContentOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 vertexaireasoningengine.NewVertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesConversationSourceEventsContentOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesConversationSourceEventsContentOutputReference
 ```
@@ -5715,7 +5715,7 @@ func InternalValue() VertexAiReasoningEngineContextSpecMemoryBankConfigCustomiza
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesConversationSourceEventsContentPartsAudioTranscriptionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 vertexaireasoningengine.NewVertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesConversationSourceEventsContentPartsAudioTranscriptionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesConversationSourceEventsContentPartsAudioTranscriptionOutputReference
 ```
@@ -6057,7 +6057,7 @@ func InternalValue() VertexAiReasoningEngineContextSpecMemoryBankConfigCustomiza
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesConversationSourceEventsContentPartsAudioTranscriptionWordsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 vertexaireasoningengine.NewVertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesConversationSourceEventsContentPartsAudioTranscriptionWordsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesConversationSourceEventsContentPartsAudioTranscriptionWordsList
 ```
@@ -6217,7 +6217,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesConversationSourceEventsContentPartsAudioTranscriptionWordsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 vertexaireasoningengine.NewVertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesConversationSourceEventsContentPartsAudioTranscriptionWordsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesConversationSourceEventsContentPartsAudioTranscriptionWordsOutputReference
 ```
@@ -6564,7 +6564,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesConversationSourceEventsContentPartsCodeExecutionResultOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 vertexaireasoningengine.NewVertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesConversationSourceEventsContentPartsCodeExecutionResultOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesConversationSourceEventsContentPartsCodeExecutionResultOutputReference
 ```
@@ -6893,7 +6893,7 @@ func InternalValue() VertexAiReasoningEngineContextSpecMemoryBankConfigCustomiza
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesConversationSourceEventsContentPartsExecutableCodeOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 vertexaireasoningengine.NewVertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesConversationSourceEventsContentPartsExecutableCodeOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesConversationSourceEventsContentPartsExecutableCodeOutputReference
 ```
@@ -7215,7 +7215,7 @@ func InternalValue() VertexAiReasoningEngineContextSpecMemoryBankConfigCustomiza
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesConversationSourceEventsContentPartsFileDataOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 vertexaireasoningengine.NewVertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesConversationSourceEventsContentPartsFileDataOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesConversationSourceEventsContentPartsFileDataOutputReference
 ```
@@ -7508,7 +7508,7 @@ func InternalValue() VertexAiReasoningEngineContextSpecMemoryBankConfigCustomiza
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesConversationSourceEventsContentPartsFunctionCallOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 vertexaireasoningengine.NewVertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesConversationSourceEventsContentPartsFunctionCallOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesConversationSourceEventsContentPartsFunctionCallOutputReference
 ```
@@ -7844,7 +7844,7 @@ func InternalValue() VertexAiReasoningEngineContextSpecMemoryBankConfigCustomiza
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesConversationSourceEventsContentPartsFunctionResponseOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 vertexaireasoningengine.NewVertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesConversationSourceEventsContentPartsFunctionResponseOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesConversationSourceEventsContentPartsFunctionResponseOutputReference
 ```
@@ -8173,7 +8173,7 @@ func InternalValue() VertexAiReasoningEngineContextSpecMemoryBankConfigCustomiza
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesConversationSourceEventsContentPartsInlineDataOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 vertexaireasoningengine.NewVertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesConversationSourceEventsContentPartsInlineDataOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesConversationSourceEventsContentPartsInlineDataOutputReference
 ```
@@ -8466,7 +8466,7 @@ func InternalValue() VertexAiReasoningEngineContextSpecMemoryBankConfigCustomiza
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesConversationSourceEventsContentPartsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 vertexaireasoningengine.NewVertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesConversationSourceEventsContentPartsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesConversationSourceEventsContentPartsList
 ```
@@ -8626,7 +8626,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesConversationSourceEventsContentPartsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 vertexaireasoningengine.NewVertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesConversationSourceEventsContentPartsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesConversationSourceEventsContentPartsOutputReference
 ```
@@ -9329,7 +9329,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesConversationSourceEventsContentPartsSpeechMetadataOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 vertexaireasoningengine.NewVertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesConversationSourceEventsContentPartsSpeechMetadataOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesConversationSourceEventsContentPartsSpeechMetadataOutputReference
 ```
@@ -9636,7 +9636,7 @@ func InternalValue() VertexAiReasoningEngineContextSpecMemoryBankConfigCustomiza
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesConversationSourceEventsContentPartsVideoMetadataOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 vertexaireasoningengine.NewVertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesConversationSourceEventsContentPartsVideoMetadataOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesConversationSourceEventsContentPartsVideoMetadataOutputReference
 ```
@@ -9943,7 +9943,7 @@ func InternalValue() VertexAiReasoningEngineContextSpecMemoryBankConfigCustomiza
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesConversationSourceEventsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 vertexaireasoningengine.NewVertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesConversationSourceEventsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesConversationSourceEventsList
 ```
@@ -10103,7 +10103,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesConversationSourceEventsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 vertexaireasoningengine.NewVertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesConversationSourceEventsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesConversationSourceEventsOutputReference
 ```
@@ -10405,7 +10405,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesConversationSourceOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 vertexaireasoningengine.NewVertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesConversationSourceOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesConversationSourceOutputReference
 ```
@@ -10696,7 +10696,7 @@ func InternalValue() VertexAiReasoningEngineContextSpecMemoryBankConfigCustomiza
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesGeneratedMemoriesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 vertexaireasoningengine.NewVertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesGeneratedMemoriesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesGeneratedMemoriesList
 ```
@@ -10856,7 +10856,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesGeneratedMemoriesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 vertexaireasoningengine.NewVertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesGeneratedMemoriesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesGeneratedMemoriesOutputReference
 ```
@@ -11187,7 +11187,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesGeneratedMemoriesTopicsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 vertexaireasoningengine.NewVertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesGeneratedMemoriesTopicsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesGeneratedMemoriesTopicsList
 ```
@@ -11347,7 +11347,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesGeneratedMemoriesTopicsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 vertexaireasoningengine.NewVertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesGeneratedMemoriesTopicsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesGeneratedMemoriesTopicsOutputReference
 ```
@@ -11672,7 +11672,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 vertexaireasoningengine.NewVertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesList
 ```
@@ -11832,7 +11832,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 vertexaireasoningengine.NewVertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsGenerateMemoriesExamplesOutputReference
 ```
@@ -12183,7 +12183,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 vertexaireasoningengine.NewVertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsList
 ```
@@ -12343,7 +12343,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsMemoryTopicsCustomMemoryTopicOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 vertexaireasoningengine.NewVertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsMemoryTopicsCustomMemoryTopicOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsMemoryTopicsCustomMemoryTopicOutputReference
 ```
@@ -12650,7 +12650,7 @@ func InternalValue() VertexAiReasoningEngineContextSpecMemoryBankConfigCustomiza
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsMemoryTopicsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 vertexaireasoningengine.NewVertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsMemoryTopicsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsMemoryTopicsList
 ```
@@ -12810,7 +12810,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsMemoryTopicsManagedMemoryTopicOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 vertexaireasoningengine.NewVertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsMemoryTopicsManagedMemoryTopicOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsMemoryTopicsManagedMemoryTopicOutputReference
 ```
@@ -13088,7 +13088,7 @@ func InternalValue() VertexAiReasoningEngineContextSpecMemoryBankConfigCustomiza
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsMemoryTopicsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 vertexaireasoningengine.NewVertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsMemoryTopicsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsMemoryTopicsOutputReference
 ```
@@ -13439,7 +13439,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 vertexaireasoningengine.NewVertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) VertexAiReasoningEngineContextSpecMemoryBankConfigCustomizationConfigsOutputReference
 ```
@@ -13919,7 +13919,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecMemoryBankConfigGenerationConfigGenerationTriggerConfigGenerationRuleOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 vertexaireasoningengine.NewVertexAiReasoningEngineContextSpecMemoryBankConfigGenerationConfigGenerationTriggerConfigGenerationRuleOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) VertexAiReasoningEngineContextSpecMemoryBankConfigGenerationConfigGenerationTriggerConfigGenerationRuleOutputReference
 ```
@@ -14284,7 +14284,7 @@ func InternalValue() VertexAiReasoningEngineContextSpecMemoryBankConfigGeneratio
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecMemoryBankConfigGenerationConfigGenerationTriggerConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 vertexaireasoningengine.NewVertexAiReasoningEngineContextSpecMemoryBankConfigGenerationConfigGenerationTriggerConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) VertexAiReasoningEngineContextSpecMemoryBankConfigGenerationConfigGenerationTriggerConfigOutputReference
 ```
@@ -14575,7 +14575,7 @@ func InternalValue() VertexAiReasoningEngineContextSpecMemoryBankConfigGeneratio
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecMemoryBankConfigGenerationConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 vertexaireasoningengine.NewVertexAiReasoningEngineContextSpecMemoryBankConfigGenerationConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) VertexAiReasoningEngineContextSpecMemoryBankConfigGenerationConfigOutputReference
 ```
@@ -14888,7 +14888,7 @@ func InternalValue() VertexAiReasoningEngineContextSpecMemoryBankConfigGeneratio
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecMemoryBankConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 vertexaireasoningengine.NewVertexAiReasoningEngineContextSpecMemoryBankConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) VertexAiReasoningEngineContextSpecMemoryBankConfigOutputReference
 ```
@@ -15376,7 +15376,7 @@ func InternalValue() VertexAiReasoningEngineContextSpecMemoryBankConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecMemoryBankConfigSimilaritySearchConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 vertexaireasoningengine.NewVertexAiReasoningEngineContextSpecMemoryBankConfigSimilaritySearchConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) VertexAiReasoningEngineContextSpecMemoryBankConfigSimilaritySearchConfigOutputReference
 ```
@@ -15647,7 +15647,7 @@ func InternalValue() VertexAiReasoningEngineContextSpecMemoryBankConfigSimilarit
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecMemoryBankConfigStructuredMemoryConfigsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 vertexaireasoningengine.NewVertexAiReasoningEngineContextSpecMemoryBankConfigStructuredMemoryConfigsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) VertexAiReasoningEngineContextSpecMemoryBankConfigStructuredMemoryConfigsList
 ```
@@ -15807,7 +15807,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecMemoryBankConfigStructuredMemoryConfigsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 vertexaireasoningengine.NewVertexAiReasoningEngineContextSpecMemoryBankConfigStructuredMemoryConfigsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) VertexAiReasoningEngineContextSpecMemoryBankConfigStructuredMemoryConfigsOutputReference
 ```
@@ -16145,7 +16145,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecMemoryBankConfigStructuredMemoryConfigsSchemaConfigsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 vertexaireasoningengine.NewVertexAiReasoningEngineContextSpecMemoryBankConfigStructuredMemoryConfigsSchemaConfigsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) VertexAiReasoningEngineContextSpecMemoryBankConfigStructuredMemoryConfigsSchemaConfigsList
 ```
@@ -16305,7 +16305,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecMemoryBankConfigStructuredMemoryConfigsSchemaConfigsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 vertexaireasoningengine.NewVertexAiReasoningEngineContextSpecMemoryBankConfigStructuredMemoryConfigsSchemaConfigsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) VertexAiReasoningEngineContextSpecMemoryBankConfigStructuredMemoryConfigsSchemaConfigsOutputReference
 ```
@@ -16623,7 +16623,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecMemoryBankConfigTtlConfigGranularTtlConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 vertexaireasoningengine.NewVertexAiReasoningEngineContextSpecMemoryBankConfigTtlConfigGranularTtlConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) VertexAiReasoningEngineContextSpecMemoryBankConfigTtlConfigGranularTtlConfigOutputReference
 ```
@@ -16959,7 +16959,7 @@ func InternalValue() VertexAiReasoningEngineContextSpecMemoryBankConfigTtlConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecMemoryBankConfigTtlConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 vertexaireasoningengine.NewVertexAiReasoningEngineContextSpecMemoryBankConfigTtlConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) VertexAiReasoningEngineContextSpecMemoryBankConfigTtlConfigOutputReference
 ```
@@ -17308,7 +17308,7 @@ func InternalValue() VertexAiReasoningEngineContextSpecMemoryBankConfigTtlConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineContextSpecOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 vertexaireasoningengine.NewVertexAiReasoningEngineContextSpecOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) VertexAiReasoningEngineContextSpecOutputReference
 ```
@@ -17599,7 +17599,7 @@ func InternalValue() VertexAiReasoningEngineContextSpec
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineEncryptionSpecOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 vertexaireasoningengine.NewVertexAiReasoningEngineEncryptionSpecOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) VertexAiReasoningEngineEncryptionSpecOutputReference
 ```
@@ -17870,7 +17870,7 @@ func InternalValue() VertexAiReasoningEngineEncryptionSpec
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecBuildSpecOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 vertexaireasoningengine.NewVertexAiReasoningEngineSpecBuildSpecOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) VertexAiReasoningEngineSpecBuildSpecOutputReference
 ```
@@ -18177,7 +18177,7 @@ func InternalValue() VertexAiReasoningEngineSpecBuildSpec
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecContainerSpecOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 vertexaireasoningengine.NewVertexAiReasoningEngineSpecContainerSpecOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) VertexAiReasoningEngineSpecContainerSpecOutputReference
 ```
@@ -18472,283 +18472,12 @@ func InternalValue() VertexAiReasoningEngineSpecContainerSpec
 ---
 
 
-### VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigAgentToAnywhereConfigOutputReference <a name="VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigAgentToAnywhereConfigOutputReference" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigAgentToAnywhereConfigOutputReference"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigAgentToAnywhereConfigOutputReference.Initializer"></a>
-
-```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
-
-vertexaireasoningengine.NewVertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigAgentToAnywhereConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigAgentToAnywhereConfigOutputReference
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigAgentToAnywhereConfigOutputReference.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigAgentToAnywhereConfigOutputReference.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>*string</code> | The attribute on the parent resource this class is referencing. |
-
----
-
-##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigAgentToAnywhereConfigOutputReference.Initializer.parameter.terraformResource"></a>
-
-- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigAgentToAnywhereConfigOutputReference.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigAgentToAnywhereConfigOutputReference.computeFqn">ComputeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigAgentToAnywhereConfigOutputReference.getAnyMapAttribute">GetAnyMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigAgentToAnywhereConfigOutputReference.getBooleanAttribute">GetBooleanAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigAgentToAnywhereConfigOutputReference.getBooleanMapAttribute">GetBooleanMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigAgentToAnywhereConfigOutputReference.getListAttribute">GetListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigAgentToAnywhereConfigOutputReference.getNumberAttribute">GetNumberAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigAgentToAnywhereConfigOutputReference.getNumberListAttribute">GetNumberListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigAgentToAnywhereConfigOutputReference.getNumberMapAttribute">GetNumberMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigAgentToAnywhereConfigOutputReference.getStringAttribute">GetStringAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigAgentToAnywhereConfigOutputReference.getStringMapAttribute">GetStringMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigAgentToAnywhereConfigOutputReference.interpolationForAttribute">InterpolationForAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigAgentToAnywhereConfigOutputReference.resolve">Resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigAgentToAnywhereConfigOutputReference.toString">ToString</a></code> | Return a string representation of this resolvable object. |
-
----
-
-##### `ComputeFqn` <a name="ComputeFqn" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigAgentToAnywhereConfigOutputReference.computeFqn"></a>
-
-```go
-func ComputeFqn() *string
-```
-
-##### `GetAnyMapAttribute` <a name="GetAnyMapAttribute" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigAgentToAnywhereConfigOutputReference.getAnyMapAttribute"></a>
-
-```go
-func GetAnyMapAttribute(terraformAttribute *string) *map[string]interface{}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigAgentToAnywhereConfigOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetBooleanAttribute` <a name="GetBooleanAttribute" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigAgentToAnywhereConfigOutputReference.getBooleanAttribute"></a>
-
-```go
-func GetBooleanAttribute(terraformAttribute *string) IResolvable
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigAgentToAnywhereConfigOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetBooleanMapAttribute` <a name="GetBooleanMapAttribute" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigAgentToAnywhereConfigOutputReference.getBooleanMapAttribute"></a>
-
-```go
-func GetBooleanMapAttribute(terraformAttribute *string) *map[string]*bool
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigAgentToAnywhereConfigOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetListAttribute` <a name="GetListAttribute" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigAgentToAnywhereConfigOutputReference.getListAttribute"></a>
-
-```go
-func GetListAttribute(terraformAttribute *string) *[]*string
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigAgentToAnywhereConfigOutputReference.getListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetNumberAttribute` <a name="GetNumberAttribute" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigAgentToAnywhereConfigOutputReference.getNumberAttribute"></a>
-
-```go
-func GetNumberAttribute(terraformAttribute *string) *f64
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigAgentToAnywhereConfigOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetNumberListAttribute` <a name="GetNumberListAttribute" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigAgentToAnywhereConfigOutputReference.getNumberListAttribute"></a>
-
-```go
-func GetNumberListAttribute(terraformAttribute *string) *[]*f64
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigAgentToAnywhereConfigOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetNumberMapAttribute` <a name="GetNumberMapAttribute" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigAgentToAnywhereConfigOutputReference.getNumberMapAttribute"></a>
-
-```go
-func GetNumberMapAttribute(terraformAttribute *string) *map[string]*f64
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigAgentToAnywhereConfigOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetStringAttribute` <a name="GetStringAttribute" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigAgentToAnywhereConfigOutputReference.getStringAttribute"></a>
-
-```go
-func GetStringAttribute(terraformAttribute *string) *string
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigAgentToAnywhereConfigOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetStringMapAttribute` <a name="GetStringMapAttribute" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigAgentToAnywhereConfigOutputReference.getStringMapAttribute"></a>
-
-```go
-func GetStringMapAttribute(terraformAttribute *string) *map[string]*string
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigAgentToAnywhereConfigOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `InterpolationForAttribute` <a name="InterpolationForAttribute" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigAgentToAnywhereConfigOutputReference.interpolationForAttribute"></a>
-
-```go
-func InterpolationForAttribute(property *string) IResolvable
-```
-
-###### `property`<sup>Required</sup> <a name="property" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigAgentToAnywhereConfigOutputReference.interpolationForAttribute.parameter.property"></a>
-
-- *Type:* *string
-
----
-
-##### `Resolve` <a name="Resolve" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigAgentToAnywhereConfigOutputReference.resolve"></a>
-
-```go
-func Resolve(_context IResolveContext) interface{}
-```
-
-Produce the Token's value at resolution time.
-
-###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigAgentToAnywhereConfigOutputReference.resolve.parameter._context"></a>
-
-- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.IResolveContext
-
----
-
-##### `ToString` <a name="ToString" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigAgentToAnywhereConfigOutputReference.toString"></a>
-
-```go
-func ToString() *string
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigAgentToAnywhereConfigOutputReference.property.creationStack">CreationStack</a></code> | <code>*[]*string</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigAgentToAnywhereConfigOutputReference.property.fqn">Fqn</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigAgentToAnywhereConfigOutputReference.property.agentGatewayInput">AgentGatewayInput</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigAgentToAnywhereConfigOutputReference.property.agentGateway">AgentGateway</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigAgentToAnywhereConfigOutputReference.property.internalValue">InternalValue</a></code> | <code><a href="#@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigAgentToAnywhereConfig">VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigAgentToAnywhereConfig</a></code> | *No description.* |
-
----
-
-##### `CreationStack`<sup>Required</sup> <a name="CreationStack" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigAgentToAnywhereConfigOutputReference.property.creationStack"></a>
-
-```go
-func CreationStack() *[]*string
-```
-
-- *Type:* *[]*string
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `Fqn`<sup>Required</sup> <a name="Fqn" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigAgentToAnywhereConfigOutputReference.property.fqn"></a>
-
-```go
-func Fqn() *string
-```
-
-- *Type:* *string
-
----
-
-##### `AgentGatewayInput`<sup>Optional</sup> <a name="AgentGatewayInput" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigAgentToAnywhereConfigOutputReference.property.agentGatewayInput"></a>
-
-```go
-func AgentGatewayInput() *string
-```
-
-- *Type:* *string
-
----
-
-##### `AgentGateway`<sup>Required</sup> <a name="AgentGateway" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigAgentToAnywhereConfigOutputReference.property.agentGateway"></a>
-
-```go
-func AgentGateway() *string
-```
-
-- *Type:* *string
-
----
-
-##### `InternalValue`<sup>Optional</sup> <a name="InternalValue" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigAgentToAnywhereConfigOutputReference.property.internalValue"></a>
-
-```go
-func InternalValue() VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigAgentToAnywhereConfig
-```
-
-- *Type:* <a href="#@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigAgentToAnywhereConfig">VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigAgentToAnywhereConfig</a>
-
----
-
-
 ### VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigClientToAgentConfigOutputReference <a name="VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigClientToAgentConfigOutputReference" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigClientToAgentConfigOutputReference"></a>
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigClientToAgentConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 vertexaireasoningengine.NewVertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigClientToAgentConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigClientToAgentConfigOutputReference
 ```
@@ -19019,7 +18748,7 @@ func InternalValue() VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 vertexaireasoningengine.NewVertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigOutputReference
 ```
@@ -19264,7 +18993,7 @@ func ResetClientToAgentConfig()
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigOutputReference.property.creationStack">CreationStack</a></code> | <code>*[]*string</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
 | <code><a href="#@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigOutputReference.property.fqn">Fqn</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigOutputReference.property.agentToAnywhereConfig">AgentToAnywhereConfig</a></code> | <code><a href="#@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigAgentToAnywhereConfigOutputReference">VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigAgentToAnywhereConfigOutputReference</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigOutputReference.property.agentToAnywhereConfig">AgentToAnywhereConfig</a></code> | <code><a href="#@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigClientToAgentConfigOutputReference">VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigClientToAgentConfigOutputReference</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigOutputReference.property.clientToAgentConfig">ClientToAgentConfig</a></code> | <code><a href="#@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigClientToAgentConfigOutputReference">VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigClientToAgentConfigOutputReference</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigOutputReference.property.agentToAnywhereConfigInput">AgentToAnywhereConfigInput</a></code> | <code><a href="#@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigAgentToAnywhereConfig">VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigAgentToAnywhereConfig</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigOutputReference.property.clientToAgentConfigInput">ClientToAgentConfigInput</a></code> | <code><a href="#@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigClientToAgentConfig">VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigClientToAgentConfig</a></code> | *No description.* |
@@ -19299,10 +19028,10 @@ func Fqn() *string
 ##### `AgentToAnywhereConfig`<sup>Required</sup> <a name="AgentToAnywhereConfig" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigOutputReference.property.agentToAnywhereConfig"></a>
 
 ```go
-func AgentToAnywhereConfig() VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigAgentToAnywhereConfigOutputReference
+func AgentToAnywhereConfig() VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigClientToAgentConfigOutputReference
 ```
 
-- *Type:* <a href="#@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigAgentToAnywhereConfigOutputReference">VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigAgentToAnywhereConfigOutputReference</a>
+- *Type:* <a href="#@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigClientToAgentConfigOutputReference">VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigClientToAgentConfigOutputReference</a>
 
 ---
 
@@ -19352,7 +19081,7 @@ func InternalValue() VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecDeploymentSpecEnvList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 vertexaireasoningengine.NewVertexAiReasoningEngineSpecDeploymentSpecEnvList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) VertexAiReasoningEngineSpecDeploymentSpecEnvList
 ```
@@ -19512,7 +19241,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecDeploymentSpecEnvOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 vertexaireasoningengine.NewVertexAiReasoningEngineSpecDeploymentSpecEnvOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) VertexAiReasoningEngineSpecDeploymentSpecEnvOutputReference
 ```
@@ -19823,7 +19552,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecDeploymentSpecOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 vertexaireasoningengine.NewVertexAiReasoningEngineSpecDeploymentSpecOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) VertexAiReasoningEngineSpecDeploymentSpecOutputReference
 ```
@@ -20356,7 +20085,7 @@ func InternalValue() VertexAiReasoningEngineSpecDeploymentSpec
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecDeploymentSpecPscInterfaceConfigDnsPeeringConfigsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 vertexaireasoningengine.NewVertexAiReasoningEngineSpecDeploymentSpecPscInterfaceConfigDnsPeeringConfigsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) VertexAiReasoningEngineSpecDeploymentSpecPscInterfaceConfigDnsPeeringConfigsList
 ```
@@ -20516,7 +20245,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecDeploymentSpecPscInterfaceConfigDnsPeeringConfigsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 vertexaireasoningengine.NewVertexAiReasoningEngineSpecDeploymentSpecPscInterfaceConfigDnsPeeringConfigsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) VertexAiReasoningEngineSpecDeploymentSpecPscInterfaceConfigDnsPeeringConfigsOutputReference
 ```
@@ -20849,7 +20578,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecDeploymentSpecPscInterfaceConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 vertexaireasoningengine.NewVertexAiReasoningEngineSpecDeploymentSpecPscInterfaceConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) VertexAiReasoningEngineSpecDeploymentSpecPscInterfaceConfigOutputReference
 ```
@@ -21169,7 +20898,7 @@ func InternalValue() VertexAiReasoningEngineSpecDeploymentSpecPscInterfaceConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecDeploymentSpecSecretEnvList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 vertexaireasoningengine.NewVertexAiReasoningEngineSpecDeploymentSpecSecretEnvList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) VertexAiReasoningEngineSpecDeploymentSpecSecretEnvList
 ```
@@ -21329,7 +21058,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecDeploymentSpecSecretEnvOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 vertexaireasoningengine.NewVertexAiReasoningEngineSpecDeploymentSpecSecretEnvOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) VertexAiReasoningEngineSpecDeploymentSpecSecretEnvOutputReference
 ```
@@ -21653,7 +21382,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecDeploymentSpecSecretEnvSecretRefOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 vertexaireasoningengine.NewVertexAiReasoningEngineSpecDeploymentSpecSecretEnvSecretRefOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) VertexAiReasoningEngineSpecDeploymentSpecSecretEnvSecretRefOutputReference
 ```
@@ -21953,7 +21682,7 @@ func InternalValue() VertexAiReasoningEngineSpecDeploymentSpecSecretEnvSecretRef
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 vertexaireasoningengine.NewVertexAiReasoningEngineSpecOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) VertexAiReasoningEngineSpecOutputReference
 ```
@@ -22539,7 +22268,7 @@ func InternalValue() VertexAiReasoningEngineSpec
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecPackageSpecOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 vertexaireasoningengine.NewVertexAiReasoningEngineSpecPackageSpecOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) VertexAiReasoningEngineSpecPackageSpecOutputReference
 ```
@@ -22904,7 +22633,7 @@ func InternalValue() VertexAiReasoningEngineSpecPackageSpec
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecSourceCodeSpecAgentConfigSourceAdkConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 vertexaireasoningengine.NewVertexAiReasoningEngineSpecSourceCodeSpecAgentConfigSourceAdkConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) VertexAiReasoningEngineSpecSourceCodeSpecAgentConfigSourceAdkConfigOutputReference
 ```
@@ -23175,7 +22904,7 @@ func InternalValue() VertexAiReasoningEngineSpecSourceCodeSpecAgentConfigSourceA
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecSourceCodeSpecAgentConfigSourceInlineSourceOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 vertexaireasoningengine.NewVertexAiReasoningEngineSpecSourceCodeSpecAgentConfigSourceInlineSourceOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) VertexAiReasoningEngineSpecSourceCodeSpecAgentConfigSourceInlineSourceOutputReference
 ```
@@ -23446,7 +23175,7 @@ func InternalValue() VertexAiReasoningEngineSpecSourceCodeSpecAgentConfigSourceI
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecSourceCodeSpecAgentConfigSourceOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 vertexaireasoningengine.NewVertexAiReasoningEngineSpecSourceCodeSpecAgentConfigSourceOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) VertexAiReasoningEngineSpecSourceCodeSpecAgentConfigSourceOutputReference
 ```
@@ -23779,7 +23508,7 @@ func InternalValue() VertexAiReasoningEngineSpecSourceCodeSpecAgentConfigSource
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecSourceCodeSpecDeveloperConnectSourceConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 vertexaireasoningengine.NewVertexAiReasoningEngineSpecSourceCodeSpecDeveloperConnectSourceConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) VertexAiReasoningEngineSpecSourceCodeSpecDeveloperConnectSourceConfigOutputReference
 ```
@@ -24094,7 +23823,7 @@ func InternalValue() VertexAiReasoningEngineSpecSourceCodeSpecDeveloperConnectSo
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecSourceCodeSpecDeveloperConnectSourceOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 vertexaireasoningengine.NewVertexAiReasoningEngineSpecSourceCodeSpecDeveloperConnectSourceOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) VertexAiReasoningEngineSpecSourceCodeSpecDeveloperConnectSourceOutputReference
 ```
@@ -24378,7 +24107,7 @@ func InternalValue() VertexAiReasoningEngineSpecSourceCodeSpecDeveloperConnectSo
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecSourceCodeSpecImageSpecOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 vertexaireasoningengine.NewVertexAiReasoningEngineSpecSourceCodeSpecImageSpecOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) VertexAiReasoningEngineSpecSourceCodeSpecImageSpecOutputReference
 ```
@@ -24656,7 +24385,7 @@ func InternalValue() VertexAiReasoningEngineSpecSourceCodeSpecImageSpec
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecSourceCodeSpecInlineSourceOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 vertexaireasoningengine.NewVertexAiReasoningEngineSpecSourceCodeSpecInlineSourceOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) VertexAiReasoningEngineSpecSourceCodeSpecInlineSourceOutputReference
 ```
@@ -24934,7 +24663,7 @@ func InternalValue() VertexAiReasoningEngineSpecSourceCodeSpecInlineSource
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecSourceCodeSpecOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 vertexaireasoningengine.NewVertexAiReasoningEngineSpecSourceCodeSpecOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) VertexAiReasoningEngineSpecSourceCodeSpecOutputReference
 ```
@@ -25393,7 +25122,7 @@ func InternalValue() VertexAiReasoningEngineSpecSourceCodeSpec
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineSpecSourceCodeSpecPythonSpecOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 vertexaireasoningengine.NewVertexAiReasoningEngineSpecSourceCodeSpecPythonSpecOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) VertexAiReasoningEngineSpecSourceCodeSpecPythonSpecOutputReference
 ```
@@ -25758,7 +25487,7 @@ func InternalValue() VertexAiReasoningEngineSpecSourceCodeSpecPythonSpec
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.vertexAiReasoningEngine.VertexAiReasoningEngineTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/vertexaireasoningengine"
+import "github.com/cdktn-io/cdktn-provider-google-go/vertexai/v23/vertexaireasoningengine"
 
 vertexaireasoningengine.NewVertexAiReasoningEngineTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) VertexAiReasoningEngineTimeoutsOutputReference
 ```

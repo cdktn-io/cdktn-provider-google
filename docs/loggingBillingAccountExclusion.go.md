@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.loggingBillingAccountExclusion.LoggingBillingAccountExclusion.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/loggingbillingaccountexclusion"
+import "github.com/cdktn-io/cdktn-provider-google-go/logging/v23/loggingbillingaccountexclusion"
 
 loggingbillingaccountexclusion.NewLoggingBillingAccountExclusion(scope Construct, id *string, config LoggingBillingAccountExclusionConfig) LoggingBillingAccountExclusion
 ```
@@ -456,7 +456,7 @@ func ResetId()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.loggingBillingAccountExclusion.LoggingBillingAccountExclusion.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/loggingbillingaccountexclusion"
+import "github.com/cdktn-io/cdktn-provider-google-go/logging/v23/loggingbillingaccountexclusion"
 
 loggingbillingaccountexclusion.LoggingBillingAccountExclusion_IsConstruct(x interface{}) *bool
 ```
@@ -488,7 +488,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.loggingBillingAccountExclusion.LoggingBillingAccountExclusion.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/loggingbillingaccountexclusion"
+import "github.com/cdktn-io/cdktn-provider-google-go/logging/v23/loggingbillingaccountexclusion"
 
 loggingbillingaccountexclusion.LoggingBillingAccountExclusion_IsTerraformElement(x interface{}) *bool
 ```
@@ -502,7 +502,7 @@ loggingbillingaccountexclusion.LoggingBillingAccountExclusion_IsTerraformElement
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.loggingBillingAccountExclusion.LoggingBillingAccountExclusion.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/loggingbillingaccountexclusion"
+import "github.com/cdktn-io/cdktn-provider-google-go/logging/v23/loggingbillingaccountexclusion"
 
 loggingbillingaccountexclusion.LoggingBillingAccountExclusion_IsTerraformResource(x interface{}) *bool
 ```
@@ -516,7 +516,7 @@ loggingbillingaccountexclusion.LoggingBillingAccountExclusion_IsTerraformResourc
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.loggingBillingAccountExclusion.LoggingBillingAccountExclusion.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/loggingbillingaccountexclusion"
+import "github.com/cdktn-io/cdktn-provider-google-go/logging/v23/loggingbillingaccountexclusion"
 
 loggingbillingaccountexclusion.LoggingBillingAccountExclusion_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -877,7 +877,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.loggingBillingAccountExclusion.LoggingBillingAccountExclusionConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/loggingbillingaccountexclusion"
+import "github.com/cdktn-io/cdktn-provider-google-go/logging/v23/loggingbillingaccountexclusion"
 
 &loggingbillingaccountexclusion.LoggingBillingAccountExclusionConfig {
 	Connection: interface{},

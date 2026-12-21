@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRoute.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkserviceshttproute"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkservices/v23/networkserviceshttproute"
 
 networkserviceshttproute.NewNetworkServicesHttpRoute(scope Construct, id *string, config NetworkServicesHttpRouteConfig) NetworkServicesHttpRoute
 ```
@@ -517,7 +517,7 @@ func ResetTimeouts()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRoute.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkserviceshttproute"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkservices/v23/networkserviceshttproute"
 
 networkserviceshttproute.NetworkServicesHttpRoute_IsConstruct(x interface{}) *bool
 ```
@@ -549,7 +549,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRoute.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkserviceshttproute"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkservices/v23/networkserviceshttproute"
 
 networkserviceshttproute.NetworkServicesHttpRoute_IsTerraformElement(x interface{}) *bool
 ```
@@ -563,7 +563,7 @@ networkserviceshttproute.NetworkServicesHttpRoute_IsTerraformElement(x interface
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRoute.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkserviceshttproute"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkservices/v23/networkserviceshttproute"
 
 networkserviceshttproute.NetworkServicesHttpRoute_IsTerraformResource(x interface{}) *bool
 ```
@@ -577,7 +577,7 @@ networkserviceshttproute.NetworkServicesHttpRoute_IsTerraformResource(x interfac
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRoute.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkserviceshttproute"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkservices/v23/networkserviceshttproute"
 
 networkserviceshttproute.NetworkServicesHttpRoute_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1103,7 +1103,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkserviceshttproute"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkservices/v23/networkserviceshttproute"
 
 &networkserviceshttproute.NetworkServicesHttpRouteConfig {
 	Connection: interface{},
@@ -1123,7 +1123,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkservicesh
 	Labels: *map[string]*string,
 	Meshes: *[]*string,
 	Project: *string,
-	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/google/v22.networkServicesHttpRoute.NetworkServicesHttpRouteTimeouts,
+	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/networkservices/v23.networkServicesHttpRoute.NetworkServicesHttpRouteTimeouts,
 }
 ```
 
@@ -1399,10 +1399,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRules.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkserviceshttproute"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkservices/v23/networkserviceshttproute"
 
 &networkserviceshttproute.NetworkServicesHttpRouteRules {
-	Action: github.com/cdktn-io/cdktn-provider-google-go/google/v22.networkServicesHttpRoute.NetworkServicesHttpRouteRulesAction,
+	Action: github.com/cdktn-io/cdktn-provider-google-go/networkservices/v23.networkServicesHttpRoute.NetworkServicesHttpRouteRulesAction,
 	Matches: interface{},
 }
 ```
@@ -1449,21 +1449,21 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesAction.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkserviceshttproute"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkservices/v23/networkserviceshttproute"
 
 &networkserviceshttproute.NetworkServicesHttpRouteRulesAction {
-	CorsPolicy: github.com/cdktn-io/cdktn-provider-google-go/google/v22.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionCorsPolicy,
+	CorsPolicy: github.com/cdktn-io/cdktn-provider-google-go/networkservices/v23.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionCorsPolicy,
 	Destinations: interface{},
-	DirectResponse: github.com/cdktn-io/cdktn-provider-google-go/google/v22.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionDirectResponse,
-	FaultInjectionPolicy: github.com/cdktn-io/cdktn-provider-google-go/google/v22.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionFaultInjectionPolicy,
+	DirectResponse: github.com/cdktn-io/cdktn-provider-google-go/networkservices/v23.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionDirectResponse,
+	FaultInjectionPolicy: github.com/cdktn-io/cdktn-provider-google-go/networkservices/v23.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionFaultInjectionPolicy,
 	IdleTimeout: *string,
-	Redirect: github.com/cdktn-io/cdktn-provider-google-go/google/v22.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionRedirect,
-	RequestHeaderModifier: github.com/cdktn-io/cdktn-provider-google-go/google/v22.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionRequestHeaderModifier,
-	RequestMirrorPolicy: github.com/cdktn-io/cdktn-provider-google-go/google/v22.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionRequestMirrorPolicy,
-	ResponseHeaderModifier: github.com/cdktn-io/cdktn-provider-google-go/google/v22.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionResponseHeaderModifier,
-	RetryPolicy: github.com/cdktn-io/cdktn-provider-google-go/google/v22.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionRetryPolicy,
+	Redirect: github.com/cdktn-io/cdktn-provider-google-go/networkservices/v23.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionRedirect,
+	RequestHeaderModifier: github.com/cdktn-io/cdktn-provider-google-go/networkservices/v23.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionRequestHeaderModifier,
+	RequestMirrorPolicy: github.com/cdktn-io/cdktn-provider-google-go/networkservices/v23.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionRequestMirrorPolicy,
+	ResponseHeaderModifier: github.com/cdktn-io/cdktn-provider-google-go/networkservices/v23.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionResponseHeaderModifier,
+	RetryPolicy: github.com/cdktn-io/cdktn-provider-google-go/networkservices/v23.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionRetryPolicy,
 	Timeout: *string,
-	UrlRewrite: github.com/cdktn-io/cdktn-provider-google-go/google/v22.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionUrlRewrite,
+	UrlRewrite: github.com/cdktn-io/cdktn-provider-google-go/networkservices/v23.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionUrlRewrite,
 }
 ```
 
@@ -1663,7 +1663,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionCorsPolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkserviceshttproute"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkservices/v23/networkserviceshttproute"
 
 &networkserviceshttproute.NetworkServicesHttpRouteRulesActionCorsPolicy {
 	AllowCredentials: interface{},
@@ -1811,7 +1811,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionDestinations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkserviceshttproute"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkservices/v23/networkserviceshttproute"
 
 &networkserviceshttproute.NetworkServicesHttpRouteRulesActionDestinations {
 	ServiceName: *string,
@@ -1866,7 +1866,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionDirectResponse.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkserviceshttproute"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkservices/v23/networkserviceshttproute"
 
 &networkserviceshttproute.NetworkServicesHttpRouteRulesActionDirectResponse {
 	Status: *f64,
@@ -1932,11 +1932,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionFaultInjectionPolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkserviceshttproute"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkservices/v23/networkserviceshttproute"
 
 &networkserviceshttproute.NetworkServicesHttpRouteRulesActionFaultInjectionPolicy {
-	Abort: github.com/cdktn-io/cdktn-provider-google-go/google/v22.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionFaultInjectionPolicyAbort,
-	Delay: github.com/cdktn-io/cdktn-provider-google-go/google/v22.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionFaultInjectionPolicyDelay,
+	Abort: github.com/cdktn-io/cdktn-provider-google-go/networkservices/v23.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionFaultInjectionPolicyAbort,
+	Delay: github.com/cdktn-io/cdktn-provider-google-go/networkservices/v23.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionFaultInjectionPolicyDelay,
 }
 ```
 
@@ -1982,7 +1982,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionFaultInjectionPolicyAbort.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkserviceshttproute"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkservices/v23/networkserviceshttproute"
 
 &networkserviceshttproute.NetworkServicesHttpRouteRulesActionFaultInjectionPolicyAbort {
 	HttpStatus: *f64,
@@ -2032,7 +2032,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionFaultInjectionPolicyDelay.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkserviceshttproute"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkservices/v23/networkserviceshttproute"
 
 &networkserviceshttproute.NetworkServicesHttpRouteRulesActionFaultInjectionPolicyDelay {
 	FixedDelay: *string,
@@ -2082,7 +2082,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionRedirect.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkserviceshttproute"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkservices/v23/networkserviceshttproute"
 
 &networkserviceshttproute.NetworkServicesHttpRouteRulesActionRedirect {
 	HostRedirect: *string,
@@ -2214,7 +2214,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionRequestHeaderModifier.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkserviceshttproute"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkservices/v23/networkserviceshttproute"
 
 &networkserviceshttproute.NetworkServicesHttpRouteRulesActionRequestHeaderModifier {
 	Add: *map[string]*string,
@@ -2280,10 +2280,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionRequestMirrorPolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkserviceshttproute"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkservices/v23/networkserviceshttproute"
 
 &networkserviceshttproute.NetworkServicesHttpRouteRulesActionRequestMirrorPolicy {
-	Destination: github.com/cdktn-io/cdktn-provider-google-go/google/v22.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionRequestMirrorPolicyDestination,
+	Destination: github.com/cdktn-io/cdktn-provider-google-go/networkservices/v23.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionRequestMirrorPolicyDestination,
 	MirrorPercent: *f64,
 }
 ```
@@ -2330,7 +2330,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionRequestMirrorPolicyDestination.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkserviceshttproute"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkservices/v23/networkserviceshttproute"
 
 &networkserviceshttproute.NetworkServicesHttpRouteRulesActionRequestMirrorPolicyDestination {
 	ServiceName: *string,
@@ -2385,7 +2385,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionResponseHeaderModifier.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkserviceshttproute"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkservices/v23/networkserviceshttproute"
 
 &networkserviceshttproute.NetworkServicesHttpRouteRulesActionResponseHeaderModifier {
 	Add: *map[string]*string,
@@ -2451,7 +2451,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionRetryPolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkserviceshttproute"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkservices/v23/networkserviceshttproute"
 
 &networkserviceshttproute.NetworkServicesHttpRouteRulesActionRetryPolicy {
 	NumRetries: *f64,
@@ -2519,7 +2519,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionUrlRewrite.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkserviceshttproute"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkservices/v23/networkserviceshttproute"
 
 &networkserviceshttproute.NetworkServicesHttpRouteRulesActionUrlRewrite {
 	HostRewrite: *string,
@@ -2569,7 +2569,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesMatches.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkserviceshttproute"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkservices/v23/networkserviceshttproute"
 
 &networkserviceshttproute.NetworkServicesHttpRouteRulesMatches {
 	FullPathMatch: *string,
@@ -2685,7 +2685,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesMatchesHeaders.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkserviceshttproute"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkservices/v23/networkserviceshttproute"
 
 &networkserviceshttproute.NetworkServicesHttpRouteRulesMatchesHeaders {
 	ExactMatch: *string,
@@ -2693,7 +2693,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkservicesh
 	InvertMatch: interface{},
 	PrefixMatch: *string,
 	PresentMatch: interface{},
-	RangeMatch: github.com/cdktn-io/cdktn-provider-google-go/google/v22.networkServicesHttpRoute.NetworkServicesHttpRouteRulesMatchesHeadersRangeMatch,
+	RangeMatch: github.com/cdktn-io/cdktn-provider-google-go/networkservices/v23.networkServicesHttpRoute.NetworkServicesHttpRouteRulesMatchesHeadersRangeMatch,
 	RegexMatch: *string,
 	SuffixMatch: *string,
 }
@@ -2831,7 +2831,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesMatchesHeadersRangeMatch.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkserviceshttproute"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkservices/v23/networkserviceshttproute"
 
 &networkserviceshttproute.NetworkServicesHttpRouteRulesMatchesHeadersRangeMatch {
 	End: *f64,
@@ -2881,7 +2881,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesMatchesQueryParameters.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkserviceshttproute"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkservices/v23/networkserviceshttproute"
 
 &networkserviceshttproute.NetworkServicesHttpRouteRulesMatchesQueryParameters {
 	ExactMatch: *string,
@@ -2963,7 +2963,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkserviceshttproute"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkservices/v23/networkserviceshttproute"
 
 &networkserviceshttproute.NetworkServicesHttpRouteTimeouts {
 	Create: *string,
@@ -3025,7 +3025,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionCorsPolicyOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkserviceshttproute"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkservices/v23/networkserviceshttproute"
 
 networkserviceshttproute.NewNetworkServicesHttpRouteRulesActionCorsPolicyOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) NetworkServicesHttpRouteRulesActionCorsPolicyOutputReference
 ```
@@ -3506,7 +3506,7 @@ func InternalValue() NetworkServicesHttpRouteRulesActionCorsPolicy
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionDestinationsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkserviceshttproute"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkservices/v23/networkserviceshttproute"
 
 networkserviceshttproute.NewNetworkServicesHttpRouteRulesActionDestinationsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) NetworkServicesHttpRouteRulesActionDestinationsList
 ```
@@ -3666,7 +3666,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionDestinationsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkserviceshttproute"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkservices/v23/networkserviceshttproute"
 
 networkserviceshttproute.NewNetworkServicesHttpRouteRulesActionDestinationsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) NetworkServicesHttpRouteRulesActionDestinationsOutputReference
 ```
@@ -3991,7 +3991,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionDirectResponseOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkserviceshttproute"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkservices/v23/networkserviceshttproute"
 
 networkserviceshttproute.NewNetworkServicesHttpRouteRulesActionDirectResponseOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) NetworkServicesHttpRouteRulesActionDirectResponseOutputReference
 ```
@@ -4320,7 +4320,7 @@ func InternalValue() NetworkServicesHttpRouteRulesActionDirectResponse
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionFaultInjectionPolicyAbortOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkserviceshttproute"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkservices/v23/networkserviceshttproute"
 
 networkserviceshttproute.NewNetworkServicesHttpRouteRulesActionFaultInjectionPolicyAbortOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) NetworkServicesHttpRouteRulesActionFaultInjectionPolicyAbortOutputReference
 ```
@@ -4627,7 +4627,7 @@ func InternalValue() NetworkServicesHttpRouteRulesActionFaultInjectionPolicyAbor
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionFaultInjectionPolicyDelayOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkserviceshttproute"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkservices/v23/networkserviceshttproute"
 
 networkserviceshttproute.NewNetworkServicesHttpRouteRulesActionFaultInjectionPolicyDelayOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) NetworkServicesHttpRouteRulesActionFaultInjectionPolicyDelayOutputReference
 ```
@@ -4934,7 +4934,7 @@ func InternalValue() NetworkServicesHttpRouteRulesActionFaultInjectionPolicyDela
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionFaultInjectionPolicyOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkserviceshttproute"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkservices/v23/networkserviceshttproute"
 
 networkserviceshttproute.NewNetworkServicesHttpRouteRulesActionFaultInjectionPolicyOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) NetworkServicesHttpRouteRulesActionFaultInjectionPolicyOutputReference
 ```
@@ -5267,7 +5267,7 @@ func InternalValue() NetworkServicesHttpRouteRulesActionFaultInjectionPolicy
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkserviceshttproute"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkservices/v23/networkserviceshttproute"
 
 networkserviceshttproute.NewNetworkServicesHttpRouteRulesActionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) NetworkServicesHttpRouteRulesActionOutputReference
 ```
@@ -5693,7 +5693,7 @@ func ResetUrlRewrite()
 | <code><a href="#@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionOutputReference.property.redirect">Redirect</a></code> | <code><a href="#@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionRedirectOutputReference">NetworkServicesHttpRouteRulesActionRedirectOutputReference</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionOutputReference.property.requestHeaderModifier">RequestHeaderModifier</a></code> | <code><a href="#@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionRequestHeaderModifierOutputReference">NetworkServicesHttpRouteRulesActionRequestHeaderModifierOutputReference</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionOutputReference.property.requestMirrorPolicy">RequestMirrorPolicy</a></code> | <code><a href="#@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionRequestMirrorPolicyOutputReference">NetworkServicesHttpRouteRulesActionRequestMirrorPolicyOutputReference</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionOutputReference.property.responseHeaderModifier">ResponseHeaderModifier</a></code> | <code><a href="#@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionResponseHeaderModifierOutputReference">NetworkServicesHttpRouteRulesActionResponseHeaderModifierOutputReference</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionOutputReference.property.responseHeaderModifier">ResponseHeaderModifier</a></code> | <code><a href="#@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionRequestHeaderModifierOutputReference">NetworkServicesHttpRouteRulesActionRequestHeaderModifierOutputReference</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionOutputReference.property.retryPolicy">RetryPolicy</a></code> | <code><a href="#@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionRetryPolicyOutputReference">NetworkServicesHttpRouteRulesActionRetryPolicyOutputReference</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionOutputReference.property.urlRewrite">UrlRewrite</a></code> | <code><a href="#@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionUrlRewriteOutputReference">NetworkServicesHttpRouteRulesActionUrlRewriteOutputReference</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionOutputReference.property.corsPolicyInput">CorsPolicyInput</a></code> | <code><a href="#@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionCorsPolicy">NetworkServicesHttpRouteRulesActionCorsPolicy</a></code> | *No description.* |
@@ -5811,10 +5811,10 @@ func RequestMirrorPolicy() NetworkServicesHttpRouteRulesActionRequestMirrorPolic
 ##### `ResponseHeaderModifier`<sup>Required</sup> <a name="ResponseHeaderModifier" id="@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionOutputReference.property.responseHeaderModifier"></a>
 
 ```go
-func ResponseHeaderModifier() NetworkServicesHttpRouteRulesActionResponseHeaderModifierOutputReference
+func ResponseHeaderModifier() NetworkServicesHttpRouteRulesActionRequestHeaderModifierOutputReference
 ```
 
-- *Type:* <a href="#@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionResponseHeaderModifierOutputReference">NetworkServicesHttpRouteRulesActionResponseHeaderModifierOutputReference</a>
+- *Type:* <a href="#@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionRequestHeaderModifierOutputReference">NetworkServicesHttpRouteRulesActionRequestHeaderModifierOutputReference</a>
 
 ---
 
@@ -5994,7 +5994,7 @@ func InternalValue() NetworkServicesHttpRouteRulesAction
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionRedirectOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkserviceshttproute"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkservices/v23/networkserviceshttproute"
 
 networkserviceshttproute.NewNetworkServicesHttpRouteRulesActionRedirectOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) NetworkServicesHttpRouteRulesActionRedirectOutputReference
 ```
@@ -6446,7 +6446,7 @@ func InternalValue() NetworkServicesHttpRouteRulesActionRedirect
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionRequestHeaderModifierOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkserviceshttproute"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkservices/v23/networkserviceshttproute"
 
 networkserviceshttproute.NewNetworkServicesHttpRouteRulesActionRequestHeaderModifierOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) NetworkServicesHttpRouteRulesActionRequestHeaderModifierOutputReference
 ```
@@ -6782,7 +6782,7 @@ func InternalValue() NetworkServicesHttpRouteRulesActionRequestHeaderModifier
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionRequestMirrorPolicyDestinationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkserviceshttproute"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkservices/v23/networkserviceshttproute"
 
 networkserviceshttproute.NewNetworkServicesHttpRouteRulesActionRequestMirrorPolicyDestinationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) NetworkServicesHttpRouteRulesActionRequestMirrorPolicyDestinationOutputReference
 ```
@@ -7089,7 +7089,7 @@ func InternalValue() NetworkServicesHttpRouteRulesActionRequestMirrorPolicyDesti
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionRequestMirrorPolicyOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkserviceshttproute"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkservices/v23/networkserviceshttproute"
 
 networkserviceshttproute.NewNetworkServicesHttpRouteRulesActionRequestMirrorPolicyOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) NetworkServicesHttpRouteRulesActionRequestMirrorPolicyOutputReference
 ```
@@ -7404,348 +7404,12 @@ func InternalValue() NetworkServicesHttpRouteRulesActionRequestMirrorPolicy
 ---
 
 
-### NetworkServicesHttpRouteRulesActionResponseHeaderModifierOutputReference <a name="NetworkServicesHttpRouteRulesActionResponseHeaderModifierOutputReference" id="@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionResponseHeaderModifierOutputReference"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionResponseHeaderModifierOutputReference.Initializer"></a>
-
-```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkserviceshttproute"
-
-networkserviceshttproute.NewNetworkServicesHttpRouteRulesActionResponseHeaderModifierOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) NetworkServicesHttpRouteRulesActionResponseHeaderModifierOutputReference
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionResponseHeaderModifierOutputReference.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionResponseHeaderModifierOutputReference.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>*string</code> | The attribute on the parent resource this class is referencing. |
-
----
-
-##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionResponseHeaderModifierOutputReference.Initializer.parameter.terraformResource"></a>
-
-- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionResponseHeaderModifierOutputReference.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionResponseHeaderModifierOutputReference.computeFqn">ComputeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionResponseHeaderModifierOutputReference.getAnyMapAttribute">GetAnyMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionResponseHeaderModifierOutputReference.getBooleanAttribute">GetBooleanAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionResponseHeaderModifierOutputReference.getBooleanMapAttribute">GetBooleanMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionResponseHeaderModifierOutputReference.getListAttribute">GetListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionResponseHeaderModifierOutputReference.getNumberAttribute">GetNumberAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionResponseHeaderModifierOutputReference.getNumberListAttribute">GetNumberListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionResponseHeaderModifierOutputReference.getNumberMapAttribute">GetNumberMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionResponseHeaderModifierOutputReference.getStringAttribute">GetStringAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionResponseHeaderModifierOutputReference.getStringMapAttribute">GetStringMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionResponseHeaderModifierOutputReference.interpolationForAttribute">InterpolationForAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionResponseHeaderModifierOutputReference.resolve">Resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionResponseHeaderModifierOutputReference.toString">ToString</a></code> | Return a string representation of this resolvable object. |
-| <code><a href="#@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionResponseHeaderModifierOutputReference.resetAdd">ResetAdd</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionResponseHeaderModifierOutputReference.resetRemove">ResetRemove</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionResponseHeaderModifierOutputReference.resetSet">ResetSet</a></code> | *No description.* |
-
----
-
-##### `ComputeFqn` <a name="ComputeFqn" id="@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionResponseHeaderModifierOutputReference.computeFqn"></a>
-
-```go
-func ComputeFqn() *string
-```
-
-##### `GetAnyMapAttribute` <a name="GetAnyMapAttribute" id="@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionResponseHeaderModifierOutputReference.getAnyMapAttribute"></a>
-
-```go
-func GetAnyMapAttribute(terraformAttribute *string) *map[string]interface{}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionResponseHeaderModifierOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetBooleanAttribute` <a name="GetBooleanAttribute" id="@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionResponseHeaderModifierOutputReference.getBooleanAttribute"></a>
-
-```go
-func GetBooleanAttribute(terraformAttribute *string) IResolvable
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionResponseHeaderModifierOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetBooleanMapAttribute` <a name="GetBooleanMapAttribute" id="@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionResponseHeaderModifierOutputReference.getBooleanMapAttribute"></a>
-
-```go
-func GetBooleanMapAttribute(terraformAttribute *string) *map[string]*bool
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionResponseHeaderModifierOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetListAttribute` <a name="GetListAttribute" id="@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionResponseHeaderModifierOutputReference.getListAttribute"></a>
-
-```go
-func GetListAttribute(terraformAttribute *string) *[]*string
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionResponseHeaderModifierOutputReference.getListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetNumberAttribute` <a name="GetNumberAttribute" id="@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionResponseHeaderModifierOutputReference.getNumberAttribute"></a>
-
-```go
-func GetNumberAttribute(terraformAttribute *string) *f64
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionResponseHeaderModifierOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetNumberListAttribute` <a name="GetNumberListAttribute" id="@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionResponseHeaderModifierOutputReference.getNumberListAttribute"></a>
-
-```go
-func GetNumberListAttribute(terraformAttribute *string) *[]*f64
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionResponseHeaderModifierOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetNumberMapAttribute` <a name="GetNumberMapAttribute" id="@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionResponseHeaderModifierOutputReference.getNumberMapAttribute"></a>
-
-```go
-func GetNumberMapAttribute(terraformAttribute *string) *map[string]*f64
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionResponseHeaderModifierOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetStringAttribute` <a name="GetStringAttribute" id="@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionResponseHeaderModifierOutputReference.getStringAttribute"></a>
-
-```go
-func GetStringAttribute(terraformAttribute *string) *string
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionResponseHeaderModifierOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetStringMapAttribute` <a name="GetStringMapAttribute" id="@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionResponseHeaderModifierOutputReference.getStringMapAttribute"></a>
-
-```go
-func GetStringMapAttribute(terraformAttribute *string) *map[string]*string
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionResponseHeaderModifierOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `InterpolationForAttribute` <a name="InterpolationForAttribute" id="@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionResponseHeaderModifierOutputReference.interpolationForAttribute"></a>
-
-```go
-func InterpolationForAttribute(property *string) IResolvable
-```
-
-###### `property`<sup>Required</sup> <a name="property" id="@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionResponseHeaderModifierOutputReference.interpolationForAttribute.parameter.property"></a>
-
-- *Type:* *string
-
----
-
-##### `Resolve` <a name="Resolve" id="@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionResponseHeaderModifierOutputReference.resolve"></a>
-
-```go
-func Resolve(_context IResolveContext) interface{}
-```
-
-Produce the Token's value at resolution time.
-
-###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionResponseHeaderModifierOutputReference.resolve.parameter._context"></a>
-
-- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.IResolveContext
-
----
-
-##### `ToString` <a name="ToString" id="@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionResponseHeaderModifierOutputReference.toString"></a>
-
-```go
-func ToString() *string
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-##### `ResetAdd` <a name="ResetAdd" id="@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionResponseHeaderModifierOutputReference.resetAdd"></a>
-
-```go
-func ResetAdd()
-```
-
-##### `ResetRemove` <a name="ResetRemove" id="@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionResponseHeaderModifierOutputReference.resetRemove"></a>
-
-```go
-func ResetRemove()
-```
-
-##### `ResetSet` <a name="ResetSet" id="@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionResponseHeaderModifierOutputReference.resetSet"></a>
-
-```go
-func ResetSet()
-```
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionResponseHeaderModifierOutputReference.property.creationStack">CreationStack</a></code> | <code>*[]*string</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionResponseHeaderModifierOutputReference.property.fqn">Fqn</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionResponseHeaderModifierOutputReference.property.addInput">AddInput</a></code> | <code>*map[string]*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionResponseHeaderModifierOutputReference.property.removeInput">RemoveInput</a></code> | <code>*[]*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionResponseHeaderModifierOutputReference.property.setInput">SetInput</a></code> | <code>*map[string]*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionResponseHeaderModifierOutputReference.property.add">Add</a></code> | <code>*map[string]*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionResponseHeaderModifierOutputReference.property.remove">Remove</a></code> | <code>*[]*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionResponseHeaderModifierOutputReference.property.set">Set</a></code> | <code>*map[string]*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionResponseHeaderModifierOutputReference.property.internalValue">InternalValue</a></code> | <code><a href="#@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionResponseHeaderModifier">NetworkServicesHttpRouteRulesActionResponseHeaderModifier</a></code> | *No description.* |
-
----
-
-##### `CreationStack`<sup>Required</sup> <a name="CreationStack" id="@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionResponseHeaderModifierOutputReference.property.creationStack"></a>
-
-```go
-func CreationStack() *[]*string
-```
-
-- *Type:* *[]*string
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `Fqn`<sup>Required</sup> <a name="Fqn" id="@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionResponseHeaderModifierOutputReference.property.fqn"></a>
-
-```go
-func Fqn() *string
-```
-
-- *Type:* *string
-
----
-
-##### `AddInput`<sup>Optional</sup> <a name="AddInput" id="@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionResponseHeaderModifierOutputReference.property.addInput"></a>
-
-```go
-func AddInput() *map[string]*string
-```
-
-- *Type:* *map[string]*string
-
----
-
-##### `RemoveInput`<sup>Optional</sup> <a name="RemoveInput" id="@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionResponseHeaderModifierOutputReference.property.removeInput"></a>
-
-```go
-func RemoveInput() *[]*string
-```
-
-- *Type:* *[]*string
-
----
-
-##### `SetInput`<sup>Optional</sup> <a name="SetInput" id="@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionResponseHeaderModifierOutputReference.property.setInput"></a>
-
-```go
-func SetInput() *map[string]*string
-```
-
-- *Type:* *map[string]*string
-
----
-
-##### `Add`<sup>Required</sup> <a name="Add" id="@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionResponseHeaderModifierOutputReference.property.add"></a>
-
-```go
-func Add() *map[string]*string
-```
-
-- *Type:* *map[string]*string
-
----
-
-##### `Remove`<sup>Required</sup> <a name="Remove" id="@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionResponseHeaderModifierOutputReference.property.remove"></a>
-
-```go
-func Remove() *[]*string
-```
-
-- *Type:* *[]*string
-
----
-
-##### `Set`<sup>Required</sup> <a name="Set" id="@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionResponseHeaderModifierOutputReference.property.set"></a>
-
-```go
-func Set() *map[string]*string
-```
-
-- *Type:* *map[string]*string
-
----
-
-##### `InternalValue`<sup>Optional</sup> <a name="InternalValue" id="@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionResponseHeaderModifierOutputReference.property.internalValue"></a>
-
-```go
-func InternalValue() NetworkServicesHttpRouteRulesActionResponseHeaderModifier
-```
-
-- *Type:* <a href="#@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionResponseHeaderModifier">NetworkServicesHttpRouteRulesActionResponseHeaderModifier</a>
-
----
-
-
 ### NetworkServicesHttpRouteRulesActionRetryPolicyOutputReference <a name="NetworkServicesHttpRouteRulesActionRetryPolicyOutputReference" id="@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionRetryPolicyOutputReference"></a>
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionRetryPolicyOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkserviceshttproute"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkservices/v23/networkserviceshttproute"
 
 networkserviceshttproute.NewNetworkServicesHttpRouteRulesActionRetryPolicyOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) NetworkServicesHttpRouteRulesActionRetryPolicyOutputReference
 ```
@@ -8081,7 +7745,7 @@ func InternalValue() NetworkServicesHttpRouteRulesActionRetryPolicy
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesActionUrlRewriteOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkserviceshttproute"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkservices/v23/networkserviceshttproute"
 
 networkserviceshttproute.NewNetworkServicesHttpRouteRulesActionUrlRewriteOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) NetworkServicesHttpRouteRulesActionUrlRewriteOutputReference
 ```
@@ -8388,7 +8052,7 @@ func InternalValue() NetworkServicesHttpRouteRulesActionUrlRewrite
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkserviceshttproute"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkservices/v23/networkserviceshttproute"
 
 networkserviceshttproute.NewNetworkServicesHttpRouteRulesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) NetworkServicesHttpRouteRulesList
 ```
@@ -8548,7 +8212,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesMatchesHeadersList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkserviceshttproute"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkservices/v23/networkserviceshttproute"
 
 networkserviceshttproute.NewNetworkServicesHttpRouteRulesMatchesHeadersList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) NetworkServicesHttpRouteRulesMatchesHeadersList
 ```
@@ -8708,7 +8372,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesMatchesHeadersOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkserviceshttproute"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkservices/v23/networkserviceshttproute"
 
 networkserviceshttproute.NewNetworkServicesHttpRouteRulesMatchesHeadersOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) NetworkServicesHttpRouteRulesMatchesHeadersOutputReference
 ```
@@ -9220,7 +8884,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesMatchesHeadersRangeMatchOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkserviceshttproute"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkservices/v23/networkserviceshttproute"
 
 networkserviceshttproute.NewNetworkServicesHttpRouteRulesMatchesHeadersRangeMatchOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) NetworkServicesHttpRouteRulesMatchesHeadersRangeMatchOutputReference
 ```
@@ -9513,7 +9177,7 @@ func InternalValue() NetworkServicesHttpRouteRulesMatchesHeadersRangeMatch
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesMatchesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkserviceshttproute"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkservices/v23/networkserviceshttproute"
 
 networkserviceshttproute.NewNetworkServicesHttpRouteRulesMatchesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) NetworkServicesHttpRouteRulesMatchesList
 ```
@@ -9673,7 +9337,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesMatchesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkserviceshttproute"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkservices/v23/networkserviceshttproute"
 
 networkserviceshttproute.NewNetworkServicesHttpRouteRulesMatchesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) NetworkServicesHttpRouteRulesMatchesOutputReference
 ```
@@ -10140,7 +9804,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesMatchesQueryParametersList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkserviceshttproute"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkservices/v23/networkserviceshttproute"
 
 networkserviceshttproute.NewNetworkServicesHttpRouteRulesMatchesQueryParametersList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) NetworkServicesHttpRouteRulesMatchesQueryParametersList
 ```
@@ -10300,7 +9964,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesMatchesQueryParametersOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkserviceshttproute"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkservices/v23/networkserviceshttproute"
 
 networkserviceshttproute.NewNetworkServicesHttpRouteRulesMatchesQueryParametersOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) NetworkServicesHttpRouteRulesMatchesQueryParametersOutputReference
 ```
@@ -10683,7 +10347,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteRulesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkserviceshttproute"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkservices/v23/networkserviceshttproute"
 
 networkserviceshttproute.NewNetworkServicesHttpRouteRulesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) NetworkServicesHttpRouteRulesOutputReference
 ```
@@ -11034,7 +10698,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.networkServicesHttpRoute.NetworkServicesHttpRouteTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkserviceshttproute"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkservices/v23/networkserviceshttproute"
 
 networkserviceshttproute.NewNetworkServicesHttpRouteTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) NetworkServicesHttpRouteTimeoutsOutputReference
 ```

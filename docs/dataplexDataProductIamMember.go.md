@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataplexDataProductIamMember.DataplexDataProductIamMember.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataplexdataproductiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataplex/v23/dataplexdataproductiammember"
 
 dataplexdataproductiammember.NewDataplexDataProductIamMember(scope Construct, id *string, config DataplexDataProductIamMemberConfig) DataplexDataProductIamMember
 ```
@@ -476,7 +476,7 @@ func ResetProject()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.dataplexDataProductIamMember.DataplexDataProductIamMember.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataplexdataproductiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataplex/v23/dataplexdataproductiammember"
 
 dataplexdataproductiammember.DataplexDataProductIamMember_IsConstruct(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.dataplexDataProductIamMember.DataplexDataProductIamMember.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataplexdataproductiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataplex/v23/dataplexdataproductiammember"
 
 dataplexdataproductiammember.DataplexDataProductIamMember_IsTerraformElement(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ dataplexdataproductiammember.DataplexDataProductIamMember_IsTerraformElement(x i
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.dataplexDataProductIamMember.DataplexDataProductIamMember.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataplexdataproductiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataplex/v23/dataplexdataproductiammember"
 
 dataplexdataproductiammember.DataplexDataProductIamMember_IsTerraformResource(x interface{}) *bool
 ```
@@ -536,7 +536,7 @@ dataplexdataproductiammember.DataplexDataProductIamMember_IsTerraformResource(x 
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.dataplexDataProductIamMember.DataplexDataProductIamMember.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataplexdataproductiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataplex/v23/dataplexdataproductiammember"
 
 dataplexdataproductiammember.DataplexDataProductIamMember_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -930,7 +930,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dataplexDataProductIamMember.DataplexDataProductIamMemberCondition.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataplexdataproductiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataplex/v23/dataplexdataproductiammember"
 
 &dataplexdataproductiammember.DataplexDataProductIamMemberCondition {
 	Expression: *string,
@@ -990,7 +990,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dataplexDataProductIamMember.DataplexDataProductIamMemberConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataplexdataproductiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataplex/v23/dataplexdataproductiammember"
 
 &dataplexdataproductiammember.DataplexDataProductIamMemberConfig {
 	Connection: interface{},
@@ -1003,7 +1003,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataplexdataprod
 	DataProductId: *string,
 	Member: *string,
 	Role: *string,
-	Condition: github.com/cdktn-io/cdktn-provider-google-go/google/v22.dataplexDataProductIamMember.DataplexDataProductIamMemberCondition,
+	Condition: github.com/cdktn-io/cdktn-provider-google-go/dataplex/v23.dataplexDataProductIamMember.DataplexDataProductIamMemberCondition,
 	Id: *string,
 	Location: *string,
 	Project: *string,
@@ -1197,7 +1197,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataplexDataProductIamMember.DataplexDataProductIamMemberConditionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataplexdataproductiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataplex/v23/dataplexdataproductiammember"
 
 dataplexdataproductiammember.NewDataplexDataProductIamMemberConditionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataplexDataProductIamMemberConditionOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.chronicleCaseCloseDefinition.ChronicleCaseCloseDefinition.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/chroniclecaseclosedefinition"
+import "github.com/cdktn-io/cdktn-provider-google-go/chronicle/v23/chroniclecaseclosedefinition"
 
 chroniclecaseclosedefinition.NewChronicleCaseCloseDefinition(scope Construct, id *string, config ChronicleCaseCloseDefinitionConfig) ChronicleCaseCloseDefinition
 ```
@@ -476,7 +476,7 @@ func ResetTimeouts()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.chronicleCaseCloseDefinition.ChronicleCaseCloseDefinition.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/chroniclecaseclosedefinition"
+import "github.com/cdktn-io/cdktn-provider-google-go/chronicle/v23/chroniclecaseclosedefinition"
 
 chroniclecaseclosedefinition.ChronicleCaseCloseDefinition_IsConstruct(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.chronicleCaseCloseDefinition.ChronicleCaseCloseDefinition.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/chroniclecaseclosedefinition"
+import "github.com/cdktn-io/cdktn-provider-google-go/chronicle/v23/chroniclecaseclosedefinition"
 
 chroniclecaseclosedefinition.ChronicleCaseCloseDefinition_IsTerraformElement(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ chroniclecaseclosedefinition.ChronicleCaseCloseDefinition_IsTerraformElement(x i
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.chronicleCaseCloseDefinition.ChronicleCaseCloseDefinition.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/chroniclecaseclosedefinition"
+import "github.com/cdktn-io/cdktn-provider-google-go/chronicle/v23/chroniclecaseclosedefinition"
 
 chroniclecaseclosedefinition.ChronicleCaseCloseDefinition_IsTerraformResource(x interface{}) *bool
 ```
@@ -536,7 +536,7 @@ chroniclecaseclosedefinition.ChronicleCaseCloseDefinition_IsTerraformResource(x 
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.chronicleCaseCloseDefinition.ChronicleCaseCloseDefinition.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/chroniclecaseclosedefinition"
+import "github.com/cdktn-io/cdktn-provider-google-go/chronicle/v23/chroniclecaseclosedefinition"
 
 chroniclecaseclosedefinition.ChronicleCaseCloseDefinition_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -963,7 +963,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.chronicleCaseCloseDefinition.ChronicleCaseCloseDefinitionConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/chroniclecaseclosedefinition"
+import "github.com/cdktn-io/cdktn-provider-google-go/chronicle/v23/chroniclecaseclosedefinition"
 
 &chroniclecaseclosedefinition.ChronicleCaseCloseDefinitionConfig {
 	Connection: interface{},
@@ -980,7 +980,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/chroniclecaseclo
 	DeletionPolicy: *string,
 	Id: *string,
 	Project: *string,
-	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/google/v22.chronicleCaseCloseDefinition.ChronicleCaseCloseDefinitionTimeouts,
+	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/chronicle/v23.chronicleCaseCloseDefinition.ChronicleCaseCloseDefinitionTimeouts,
 }
 ```
 
@@ -1201,7 +1201,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.chronicleCaseCloseDefinition.ChronicleCaseCloseDefinitionTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/chroniclecaseclosedefinition"
+import "github.com/cdktn-io/cdktn-provider-google-go/chronicle/v23/chroniclecaseclosedefinition"
 
 &chroniclecaseclosedefinition.ChronicleCaseCloseDefinitionTimeouts {
 	Create: *string,
@@ -1263,7 +1263,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.chronicleCaseCloseDefinition.ChronicleCaseCloseDefinitionTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/chroniclecaseclosedefinition"
+import "github.com/cdktn-io/cdktn-provider-google-go/chronicle/v23/chroniclecaseclosedefinition"
 
 chroniclecaseclosedefinition.NewChronicleCaseCloseDefinitionTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ChronicleCaseCloseDefinitionTimeoutsOutputReference
 ```

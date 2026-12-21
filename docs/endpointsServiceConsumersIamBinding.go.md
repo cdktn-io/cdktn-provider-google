@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.endpointsServiceConsumersIamBinding.EndpointsServiceConsumersIamBinding.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/endpointsserviceconsumersiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/servicemanagement/v23/endpointsserviceconsumersiambinding"
 
 endpointsserviceconsumersiambinding.NewEndpointsServiceConsumersIamBinding(scope Construct, id *string, config EndpointsServiceConsumersIamBindingConfig) EndpointsServiceConsumersIamBinding
 ```
@@ -462,7 +462,7 @@ func ResetId()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.endpointsServiceConsumersIamBinding.EndpointsServiceConsumersIamBinding.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/endpointsserviceconsumersiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/servicemanagement/v23/endpointsserviceconsumersiambinding"
 
 endpointsserviceconsumersiambinding.EndpointsServiceConsumersIamBinding_IsConstruct(x interface{}) *bool
 ```
@@ -494,7 +494,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.endpointsServiceConsumersIamBinding.EndpointsServiceConsumersIamBinding.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/endpointsserviceconsumersiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/servicemanagement/v23/endpointsserviceconsumersiambinding"
 
 endpointsserviceconsumersiambinding.EndpointsServiceConsumersIamBinding_IsTerraformElement(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ endpointsserviceconsumersiambinding.EndpointsServiceConsumersIamBinding_IsTerraf
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.endpointsServiceConsumersIamBinding.EndpointsServiceConsumersIamBinding.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/endpointsserviceconsumersiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/servicemanagement/v23/endpointsserviceconsumersiambinding"
 
 endpointsserviceconsumersiambinding.EndpointsServiceConsumersIamBinding_IsTerraformResource(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ endpointsserviceconsumersiambinding.EndpointsServiceConsumersIamBinding_IsTerraf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.endpointsServiceConsumersIamBinding.EndpointsServiceConsumersIamBinding.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/endpointsserviceconsumersiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/servicemanagement/v23/endpointsserviceconsumersiambinding"
 
 endpointsserviceconsumersiambinding.EndpointsServiceConsumersIamBinding_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -894,7 +894,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.endpointsServiceConsumersIamBinding.EndpointsServiceConsumersIamBindingCondition.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/endpointsserviceconsumersiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/servicemanagement/v23/endpointsserviceconsumersiambinding"
 
 &endpointsserviceconsumersiambinding.EndpointsServiceConsumersIamBindingCondition {
 	Expression: *string,
@@ -954,7 +954,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.endpointsServiceConsumersIamBinding.EndpointsServiceConsumersIamBindingConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/endpointsserviceconsumersiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/servicemanagement/v23/endpointsserviceconsumersiambinding"
 
 &endpointsserviceconsumersiambinding.EndpointsServiceConsumersIamBindingConfig {
 	Connection: interface{},
@@ -968,7 +968,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/endpointsservice
 	Members: *[]*string,
 	Role: *string,
 	ServiceName: *string,
-	Condition: github.com/cdktn-io/cdktn-provider-google-go/google/v22.endpointsServiceConsumersIamBinding.EndpointsServiceConsumersIamBindingCondition,
+	Condition: github.com/cdktn-io/cdktn-provider-google-go/servicemanagement/v23.endpointsServiceConsumersIamBinding.EndpointsServiceConsumersIamBindingCondition,
 	Id: *string,
 }
 ```
@@ -1147,7 +1147,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.endpointsServiceConsumersIamBinding.EndpointsServiceConsumersIamBindingConditionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/endpointsserviceconsumersiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/servicemanagement/v23/endpointsserviceconsumersiambinding"
 
 endpointsserviceconsumersiambinding.NewEndpointsServiceConsumersIamBindingConditionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) EndpointsServiceConsumersIamBindingConditionOutputReference
 ```

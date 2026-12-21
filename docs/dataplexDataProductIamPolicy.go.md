@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataplexDataProductIamPolicy.DataplexDataProductIamPolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataplexdataproductiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataplex/v23/dataplexdataproductiampolicy"
 
 dataplexdataproductiampolicy.NewDataplexDataProductIamPolicy(scope Construct, id *string, config DataplexDataProductIamPolicyConfig) DataplexDataProductIamPolicy
 ```
@@ -456,7 +456,7 @@ func ResetProject()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.dataplexDataProductIamPolicy.DataplexDataProductIamPolicy.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataplexdataproductiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataplex/v23/dataplexdataproductiampolicy"
 
 dataplexdataproductiampolicy.DataplexDataProductIamPolicy_IsConstruct(x interface{}) *bool
 ```
@@ -488,7 +488,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.dataplexDataProductIamPolicy.DataplexDataProductIamPolicy.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataplexdataproductiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataplex/v23/dataplexdataproductiampolicy"
 
 dataplexdataproductiampolicy.DataplexDataProductIamPolicy_IsTerraformElement(x interface{}) *bool
 ```
@@ -502,7 +502,7 @@ dataplexdataproductiampolicy.DataplexDataProductIamPolicy_IsTerraformElement(x i
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.dataplexDataProductIamPolicy.DataplexDataProductIamPolicy.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataplexdataproductiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataplex/v23/dataplexdataproductiampolicy"
 
 dataplexdataproductiampolicy.DataplexDataProductIamPolicy_IsTerraformResource(x interface{}) *bool
 ```
@@ -516,7 +516,7 @@ dataplexdataproductiampolicy.DataplexDataProductIamPolicy_IsTerraformResource(x 
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.dataplexDataProductIamPolicy.DataplexDataProductIamPolicy.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataplexdataproductiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataplex/v23/dataplexdataproductiampolicy"
 
 dataplexdataproductiampolicy.DataplexDataProductIamPolicy_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -866,7 +866,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dataplexDataProductIamPolicy.DataplexDataProductIamPolicyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataplexdataproductiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataplex/v23/dataplexdataproductiampolicy"
 
 &dataplexdataproductiampolicy.DataplexDataProductIamPolicyConfig {
 	Connection: interface{},

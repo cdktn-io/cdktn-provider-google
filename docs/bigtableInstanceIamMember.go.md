@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.bigtableInstanceIamMember.BigtableInstanceIamMember.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigtableinstanceiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigtable/v23/bigtableinstanceiammember"
 
 bigtableinstanceiammember.NewBigtableInstanceIamMember(scope Construct, id *string, config BigtableInstanceIamMemberConfig) BigtableInstanceIamMember
 ```
@@ -469,7 +469,7 @@ func ResetProject()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.bigtableInstanceIamMember.BigtableInstanceIamMember.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigtableinstanceiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigtable/v23/bigtableinstanceiammember"
 
 bigtableinstanceiammember.BigtableInstanceIamMember_IsConstruct(x interface{}) *bool
 ```
@@ -501,7 +501,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.bigtableInstanceIamMember.BigtableInstanceIamMember.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigtableinstanceiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigtable/v23/bigtableinstanceiammember"
 
 bigtableinstanceiammember.BigtableInstanceIamMember_IsTerraformElement(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ bigtableinstanceiammember.BigtableInstanceIamMember_IsTerraformElement(x interfa
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.bigtableInstanceIamMember.BigtableInstanceIamMember.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigtableinstanceiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigtable/v23/bigtableinstanceiammember"
 
 bigtableinstanceiammember.BigtableInstanceIamMember_IsTerraformResource(x interface{}) *bool
 ```
@@ -529,7 +529,7 @@ bigtableinstanceiammember.BigtableInstanceIamMember_IsTerraformResource(x interf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.bigtableInstanceIamMember.BigtableInstanceIamMember.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigtableinstanceiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigtable/v23/bigtableinstanceiammember"
 
 bigtableinstanceiammember.BigtableInstanceIamMember_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -901,7 +901,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.bigtableInstanceIamMember.BigtableInstanceIamMemberCondition.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigtableinstanceiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigtable/v23/bigtableinstanceiammember"
 
 &bigtableinstanceiammember.BigtableInstanceIamMemberCondition {
 	Expression: *string,
@@ -961,7 +961,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.bigtableInstanceIamMember.BigtableInstanceIamMemberConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigtableinstanceiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigtable/v23/bigtableinstanceiammember"
 
 &bigtableinstanceiammember.BigtableInstanceIamMemberConfig {
 	Connection: interface{},
@@ -974,7 +974,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigtableinstance
 	Instance: *string,
 	Member: *string,
 	Role: *string,
-	Condition: github.com/cdktn-io/cdktn-provider-google-go/google/v22.bigtableInstanceIamMember.BigtableInstanceIamMemberCondition,
+	Condition: github.com/cdktn-io/cdktn-provider-google-go/bigtable/v23.bigtableInstanceIamMember.BigtableInstanceIamMemberCondition,
 	Id: *string,
 	Project: *string,
 }
@@ -1154,7 +1154,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.bigtableInstanceIamMember.BigtableInstanceIamMemberConditionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigtableinstanceiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigtable/v23/bigtableinstanceiammember"
 
 bigtableinstanceiammember.NewBigtableInstanceIamMemberConditionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) BigtableInstanceIamMemberConditionOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleAgentIdentityAuthProviderIamPolicy.DataGoogleAgentIdentityAuthProviderIamPolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleagentidentityauthprovideriampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/agentidentity/v23/datagoogleagentidentityauthprovideriampolicy"
 
 datagoogleagentidentityauthprovideriampolicy.NewDataGoogleAgentIdentityAuthProviderIamPolicy(scope Construct, id *string, config DataGoogleAgentIdentityAuthProviderIamPolicyConfig) DataGoogleAgentIdentityAuthProviderIamPolicy
 ```
@@ -354,7 +354,7 @@ func ResetProject()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.dataGoogleAgentIdentityAuthProviderIamPolicy.DataGoogleAgentIdentityAuthProviderIamPolicy.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleagentidentityauthprovideriampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/agentidentity/v23/datagoogleagentidentityauthprovideriampolicy"
 
 datagoogleagentidentityauthprovideriampolicy.DataGoogleAgentIdentityAuthProviderIamPolicy_IsConstruct(x interface{}) *bool
 ```
@@ -386,7 +386,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.dataGoogleAgentIdentityAuthProviderIamPolicy.DataGoogleAgentIdentityAuthProviderIamPolicy.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleagentidentityauthprovideriampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/agentidentity/v23/datagoogleagentidentityauthprovideriampolicy"
 
 datagoogleagentidentityauthprovideriampolicy.DataGoogleAgentIdentityAuthProviderIamPolicy_IsTerraformElement(x interface{}) *bool
 ```
@@ -400,7 +400,7 @@ datagoogleagentidentityauthprovideriampolicy.DataGoogleAgentIdentityAuthProvider
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-google.dataGoogleAgentIdentityAuthProviderIamPolicy.DataGoogleAgentIdentityAuthProviderIamPolicy.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleagentidentityauthprovideriampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/agentidentity/v23/datagoogleagentidentityauthprovideriampolicy"
 
 datagoogleagentidentityauthprovideriampolicy.DataGoogleAgentIdentityAuthProviderIamPolicy_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -414,7 +414,7 @@ datagoogleagentidentityauthprovideriampolicy.DataGoogleAgentIdentityAuthProvider
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.dataGoogleAgentIdentityAuthProviderIamPolicy.DataGoogleAgentIdentityAuthProviderIamPolicy.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleagentidentityauthprovideriampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/agentidentity/v23/datagoogleagentidentityauthprovideriampolicy"
 
 datagoogleagentidentityauthprovideriampolicy.DataGoogleAgentIdentityAuthProviderIamPolicy_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -731,7 +731,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dataGoogleAgentIdentityAuthProviderIamPolicy.DataGoogleAgentIdentityAuthProviderIamPolicyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleagentidentityauthprovideriampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/agentidentity/v23/datagoogleagentidentityauthprovideriampolicy"
 
 &datagoogleagentidentityauthprovideriampolicy.DataGoogleAgentIdentityAuthProviderIamPolicyConfig {
 	Connection: interface{},

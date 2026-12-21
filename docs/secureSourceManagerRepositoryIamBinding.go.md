@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.secureSourceManagerRepositoryIamBinding.SecureSourceManagerRepositoryIamBinding.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/securesourcemanagerrepositoryiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/securesourcemanager/v23/securesourcemanagerrepositoryiambinding"
 
 securesourcemanagerrepositoryiambinding.NewSecureSourceManagerRepositoryIamBinding(scope Construct, id *string, config SecureSourceManagerRepositoryIamBindingConfig) SecureSourceManagerRepositoryIamBinding
 ```
@@ -476,7 +476,7 @@ func ResetProject()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.secureSourceManagerRepositoryIamBinding.SecureSourceManagerRepositoryIamBinding.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/securesourcemanagerrepositoryiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/securesourcemanager/v23/securesourcemanagerrepositoryiambinding"
 
 securesourcemanagerrepositoryiambinding.SecureSourceManagerRepositoryIamBinding_IsConstruct(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.secureSourceManagerRepositoryIamBinding.SecureSourceManagerRepositoryIamBinding.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/securesourcemanagerrepositoryiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/securesourcemanager/v23/securesourcemanagerrepositoryiambinding"
 
 securesourcemanagerrepositoryiambinding.SecureSourceManagerRepositoryIamBinding_IsTerraformElement(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ securesourcemanagerrepositoryiambinding.SecureSourceManagerRepositoryIamBinding_
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.secureSourceManagerRepositoryIamBinding.SecureSourceManagerRepositoryIamBinding.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/securesourcemanagerrepositoryiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/securesourcemanager/v23/securesourcemanagerrepositoryiambinding"
 
 securesourcemanagerrepositoryiambinding.SecureSourceManagerRepositoryIamBinding_IsTerraformResource(x interface{}) *bool
 ```
@@ -536,7 +536,7 @@ securesourcemanagerrepositoryiambinding.SecureSourceManagerRepositoryIamBinding_
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.secureSourceManagerRepositoryIamBinding.SecureSourceManagerRepositoryIamBinding.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/securesourcemanagerrepositoryiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/securesourcemanager/v23/securesourcemanagerrepositoryiambinding"
 
 securesourcemanagerrepositoryiambinding.SecureSourceManagerRepositoryIamBinding_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -930,7 +930,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.secureSourceManagerRepositoryIamBinding.SecureSourceManagerRepositoryIamBindingCondition.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/securesourcemanagerrepositoryiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/securesourcemanager/v23/securesourcemanagerrepositoryiambinding"
 
 &securesourcemanagerrepositoryiambinding.SecureSourceManagerRepositoryIamBindingCondition {
 	Expression: *string,
@@ -990,7 +990,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.secureSourceManagerRepositoryIamBinding.SecureSourceManagerRepositoryIamBindingConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/securesourcemanagerrepositoryiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/securesourcemanager/v23/securesourcemanagerrepositoryiambinding"
 
 &securesourcemanagerrepositoryiambinding.SecureSourceManagerRepositoryIamBindingConfig {
 	Connection: interface{},
@@ -1003,7 +1003,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/securesourcemana
 	Members: *[]*string,
 	RepositoryId: *string,
 	Role: *string,
-	Condition: github.com/cdktn-io/cdktn-provider-google-go/google/v22.secureSourceManagerRepositoryIamBinding.SecureSourceManagerRepositoryIamBindingCondition,
+	Condition: github.com/cdktn-io/cdktn-provider-google-go/securesourcemanager/v23.secureSourceManagerRepositoryIamBinding.SecureSourceManagerRepositoryIamBindingCondition,
 	Id: *string,
 	Location: *string,
 	Project: *string,
@@ -1197,7 +1197,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.secureSourceManagerRepositoryIamBinding.SecureSourceManagerRepositoryIamBindingConditionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/securesourcemanagerrepositoryiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/securesourcemanager/v23/securesourcemanagerrepositoryiambinding"
 
 securesourcemanagerrepositoryiambinding.NewSecureSourceManagerRepositoryIamBindingConditionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SecureSourceManagerRepositoryIamBindingConditionOutputReference
 ```

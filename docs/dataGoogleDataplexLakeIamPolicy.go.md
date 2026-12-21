@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleDataplexLakeIamPolicy.DataGoogleDataplexLakeIamPolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogledataplexlakeiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataplex/v23/datagoogledataplexlakeiampolicy"
 
 datagoogledataplexlakeiampolicy.NewDataGoogleDataplexLakeIamPolicy(scope Construct, id *string, config DataGoogleDataplexLakeIamPolicyConfig) DataGoogleDataplexLakeIamPolicy
 ```
@@ -354,7 +354,7 @@ func ResetProject()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.dataGoogleDataplexLakeIamPolicy.DataGoogleDataplexLakeIamPolicy.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogledataplexlakeiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataplex/v23/datagoogledataplexlakeiampolicy"
 
 datagoogledataplexlakeiampolicy.DataGoogleDataplexLakeIamPolicy_IsConstruct(x interface{}) *bool
 ```
@@ -386,7 +386,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.dataGoogleDataplexLakeIamPolicy.DataGoogleDataplexLakeIamPolicy.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogledataplexlakeiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataplex/v23/datagoogledataplexlakeiampolicy"
 
 datagoogledataplexlakeiampolicy.DataGoogleDataplexLakeIamPolicy_IsTerraformElement(x interface{}) *bool
 ```
@@ -400,7 +400,7 @@ datagoogledataplexlakeiampolicy.DataGoogleDataplexLakeIamPolicy_IsTerraformEleme
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-google.dataGoogleDataplexLakeIamPolicy.DataGoogleDataplexLakeIamPolicy.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogledataplexlakeiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataplex/v23/datagoogledataplexlakeiampolicy"
 
 datagoogledataplexlakeiampolicy.DataGoogleDataplexLakeIamPolicy_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -414,7 +414,7 @@ datagoogledataplexlakeiampolicy.DataGoogleDataplexLakeIamPolicy_IsTerraformDataS
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.dataGoogleDataplexLakeIamPolicy.DataGoogleDataplexLakeIamPolicy.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogledataplexlakeiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataplex/v23/datagoogledataplexlakeiampolicy"
 
 datagoogledataplexlakeiampolicy.DataGoogleDataplexLakeIamPolicy_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -731,7 +731,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dataGoogleDataplexLakeIamPolicy.DataGoogleDataplexLakeIamPolicyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogledataplexlakeiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataplex/v23/datagoogledataplexlakeiampolicy"
 
 &datagoogledataplexlakeiampolicy.DataGoogleDataplexLakeIamPolicyConfig {
 	Connection: interface{},

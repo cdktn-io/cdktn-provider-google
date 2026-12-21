@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleArtifactRegistryDockerImages.DataGoogleArtifactRegistryDockerImages.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleartifactregistrydockerimages"
+import "github.com/cdktn-io/cdktn-provider-google-go/artifactregistry/v23/datagoogleartifactregistrydockerimages"
 
 datagoogleartifactregistrydockerimages.NewDataGoogleArtifactRegistryDockerImages(scope Construct, id *string, config DataGoogleArtifactRegistryDockerImagesConfig) DataGoogleArtifactRegistryDockerImages
 ```
@@ -347,7 +347,7 @@ func ResetProject()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.dataGoogleArtifactRegistryDockerImages.DataGoogleArtifactRegistryDockerImages.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleartifactregistrydockerimages"
+import "github.com/cdktn-io/cdktn-provider-google-go/artifactregistry/v23/datagoogleartifactregistrydockerimages"
 
 datagoogleartifactregistrydockerimages.DataGoogleArtifactRegistryDockerImages_IsConstruct(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.dataGoogleArtifactRegistryDockerImages.DataGoogleArtifactRegistryDockerImages.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleartifactregistrydockerimages"
+import "github.com/cdktn-io/cdktn-provider-google-go/artifactregistry/v23/datagoogleartifactregistrydockerimages"
 
 datagoogleartifactregistrydockerimages.DataGoogleArtifactRegistryDockerImages_IsTerraformElement(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ datagoogleartifactregistrydockerimages.DataGoogleArtifactRegistryDockerImages_Is
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-google.dataGoogleArtifactRegistryDockerImages.DataGoogleArtifactRegistryDockerImages.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleartifactregistrydockerimages"
+import "github.com/cdktn-io/cdktn-provider-google-go/artifactregistry/v23/datagoogleartifactregistrydockerimages"
 
 datagoogleartifactregistrydockerimages.DataGoogleArtifactRegistryDockerImages_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -407,7 +407,7 @@ datagoogleartifactregistrydockerimages.DataGoogleArtifactRegistryDockerImages_Is
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.dataGoogleArtifactRegistryDockerImages.DataGoogleArtifactRegistryDockerImages.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleartifactregistrydockerimages"
+import "github.com/cdktn-io/cdktn-provider-google-go/artifactregistry/v23/datagoogleartifactregistrydockerimages"
 
 datagoogleartifactregistrydockerimages.DataGoogleArtifactRegistryDockerImages_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -713,7 +713,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dataGoogleArtifactRegistryDockerImages.DataGoogleArtifactRegistryDockerImagesConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleartifactregistrydockerimages"
+import "github.com/cdktn-io/cdktn-provider-google-go/artifactregistry/v23/datagoogleartifactregistrydockerimages"
 
 &datagoogleartifactregistrydockerimages.DataGoogleArtifactRegistryDockerImagesConfig {
 	Connection: interface{},
@@ -874,7 +874,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dataGoogleArtifactRegistryDockerImages.DataGoogleArtifactRegistryDockerImagesDockerImages.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleartifactregistrydockerimages"
+import "github.com/cdktn-io/cdktn-provider-google-go/artifactregistry/v23/datagoogleartifactregistrydockerimages"
 
 &datagoogleartifactregistrydockerimages.DataGoogleArtifactRegistryDockerImagesDockerImages {
 
@@ -889,7 +889,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleartifa
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleArtifactRegistryDockerImages.DataGoogleArtifactRegistryDockerImagesDockerImagesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleartifactregistrydockerimages"
+import "github.com/cdktn-io/cdktn-provider-google-go/artifactregistry/v23/datagoogleartifactregistrydockerimages"
 
 datagoogleartifactregistrydockerimages.NewDataGoogleArtifactRegistryDockerImagesDockerImagesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataGoogleArtifactRegistryDockerImagesDockerImagesList
 ```
@@ -1038,7 +1038,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleArtifactRegistryDockerImages.DataGoogleArtifactRegistryDockerImagesDockerImagesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleartifactregistrydockerimages"
+import "github.com/cdktn-io/cdktn-provider-google-go/artifactregistry/v23/datagoogleartifactregistrydockerimages"
 
 datagoogleartifactregistrydockerimages.NewDataGoogleArtifactRegistryDockerImagesDockerImagesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataGoogleArtifactRegistryDockerImagesDockerImagesOutputReference
 ```

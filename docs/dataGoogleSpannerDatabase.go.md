@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleSpannerDatabase.DataGoogleSpannerDatabase.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglespannerdatabase"
+import "github.com/cdktn-io/cdktn-provider-google-go/spanner/v23/datagooglespannerdatabase"
 
 datagooglespannerdatabase.NewDataGoogleSpannerDatabase(scope Construct, id *string, config DataGoogleSpannerDatabaseConfig) DataGoogleSpannerDatabase
 ```
@@ -347,7 +347,7 @@ func ResetProject()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.dataGoogleSpannerDatabase.DataGoogleSpannerDatabase.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglespannerdatabase"
+import "github.com/cdktn-io/cdktn-provider-google-go/spanner/v23/datagooglespannerdatabase"
 
 datagooglespannerdatabase.DataGoogleSpannerDatabase_IsConstruct(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.dataGoogleSpannerDatabase.DataGoogleSpannerDatabase.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglespannerdatabase"
+import "github.com/cdktn-io/cdktn-provider-google-go/spanner/v23/datagooglespannerdatabase"
 
 datagooglespannerdatabase.DataGoogleSpannerDatabase_IsTerraformElement(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ datagooglespannerdatabase.DataGoogleSpannerDatabase_IsTerraformElement(x interfa
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-google.dataGoogleSpannerDatabase.DataGoogleSpannerDatabase.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglespannerdatabase"
+import "github.com/cdktn-io/cdktn-provider-google-go/spanner/v23/datagooglespannerdatabase"
 
 datagooglespannerdatabase.DataGoogleSpannerDatabase_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -407,7 +407,7 @@ datagooglespannerdatabase.DataGoogleSpannerDatabase_IsTerraformDataSource(x inte
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.dataGoogleSpannerDatabase.DataGoogleSpannerDatabase.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglespannerdatabase"
+import "github.com/cdktn-io/cdktn-provider-google-go/spanner/v23/datagooglespannerdatabase"
 
 datagooglespannerdatabase.DataGoogleSpannerDatabase_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -801,7 +801,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dataGoogleSpannerDatabase.DataGoogleSpannerDatabaseConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglespannerdatabase"
+import "github.com/cdktn-io/cdktn-provider-google-go/spanner/v23/datagooglespannerdatabase"
 
 &datagooglespannerdatabase.DataGoogleSpannerDatabaseConfig {
 	Connection: interface{},
@@ -968,7 +968,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dataGoogleSpannerDatabase.DataGoogleSpannerDatabaseEncryptionConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglespannerdatabase"
+import "github.com/cdktn-io/cdktn-provider-google-go/spanner/v23/datagooglespannerdatabase"
 
 &datagooglespannerdatabase.DataGoogleSpannerDatabaseEncryptionConfig {
 
@@ -983,7 +983,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglespanne
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleSpannerDatabase.DataGoogleSpannerDatabaseEncryptionConfigList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglespannerdatabase"
+import "github.com/cdktn-io/cdktn-provider-google-go/spanner/v23/datagooglespannerdatabase"
 
 datagooglespannerdatabase.NewDataGoogleSpannerDatabaseEncryptionConfigList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataGoogleSpannerDatabaseEncryptionConfigList
 ```
@@ -1132,7 +1132,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleSpannerDatabase.DataGoogleSpannerDatabaseEncryptionConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglespannerdatabase"
+import "github.com/cdktn-io/cdktn-provider-google-go/spanner/v23/datagooglespannerdatabase"
 
 datagooglespannerdatabase.NewDataGoogleSpannerDatabaseEncryptionConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataGoogleSpannerDatabaseEncryptionConfigOutputReference
 ```

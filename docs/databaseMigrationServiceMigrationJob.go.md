@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.databaseMigrationServiceMigrationJob.DatabaseMigrationServiceMigrationJob.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/databasemigrationservicemigrationjob"
+import "github.com/cdktn-io/cdktn-provider-google-go/databasemigrationservice/v23/databasemigrationservicemigrationjob"
 
 databasemigrationservicemigrationjob.NewDatabaseMigrationServiceMigrationJob(scope Construct, id *string, config DatabaseMigrationServiceMigrationJobConfig) DatabaseMigrationServiceMigrationJob
 ```
@@ -665,7 +665,7 @@ func ResetVpcPeeringConnectivity()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.databaseMigrationServiceMigrationJob.DatabaseMigrationServiceMigrationJob.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/databasemigrationservicemigrationjob"
+import "github.com/cdktn-io/cdktn-provider-google-go/databasemigrationservice/v23/databasemigrationservicemigrationjob"
 
 databasemigrationservicemigrationjob.DatabaseMigrationServiceMigrationJob_IsConstruct(x interface{}) *bool
 ```
@@ -697,7 +697,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.databaseMigrationServiceMigrationJob.DatabaseMigrationServiceMigrationJob.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/databasemigrationservicemigrationjob"
+import "github.com/cdktn-io/cdktn-provider-google-go/databasemigrationservice/v23/databasemigrationservicemigrationjob"
 
 databasemigrationservicemigrationjob.DatabaseMigrationServiceMigrationJob_IsTerraformElement(x interface{}) *bool
 ```
@@ -711,7 +711,7 @@ databasemigrationservicemigrationjob.DatabaseMigrationServiceMigrationJob_IsTerr
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.databaseMigrationServiceMigrationJob.DatabaseMigrationServiceMigrationJob.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/databasemigrationservicemigrationjob"
+import "github.com/cdktn-io/cdktn-provider-google-go/databasemigrationservice/v23/databasemigrationservicemigrationjob"
 
 databasemigrationservicemigrationjob.DatabaseMigrationServiceMigrationJob_IsTerraformResource(x interface{}) *bool
 ```
@@ -725,7 +725,7 @@ databasemigrationservicemigrationjob.DatabaseMigrationServiceMigrationJob_IsTerr
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.databaseMigrationServiceMigrationJob.DatabaseMigrationServiceMigrationJob.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/databasemigrationservicemigrationjob"
+import "github.com/cdktn-io/cdktn-provider-google-go/databasemigrationservice/v23/databasemigrationservicemigrationjob"
 
 databasemigrationservicemigrationjob.DatabaseMigrationServiceMigrationJob_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1515,7 +1515,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.databaseMigrationServiceMigrationJob.DatabaseMigrationServiceMigrationJobConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/databasemigrationservicemigrationjob"
+import "github.com/cdktn-io/cdktn-provider-google-go/databasemigrationservice/v23/databasemigrationservicemigrationjob"
 
 &databasemigrationservicemigrationjob.DatabaseMigrationServiceMigrationJobConfig {
 	Connection: interface{},
@@ -1532,21 +1532,21 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/databasemigratio
 	DeletionPolicy: *string,
 	DesiredState: *string,
 	DisplayName: *string,
-	DumpFlags: github.com/cdktn-io/cdktn-provider-google-go/google/v22.databaseMigrationServiceMigrationJob.DatabaseMigrationServiceMigrationJobDumpFlags,
+	DumpFlags: github.com/cdktn-io/cdktn-provider-google-go/databasemigrationservice/v23.databaseMigrationServiceMigrationJob.DatabaseMigrationServiceMigrationJobDumpFlags,
 	DumpPath: *string,
 	DumpType: *string,
 	Id: *string,
 	Labels: *map[string]*string,
 	Location: *string,
-	ObjectsConfig: github.com/cdktn-io/cdktn-provider-google-go/google/v22.databaseMigrationServiceMigrationJob.DatabaseMigrationServiceMigrationJobObjectsConfig,
-	PerformanceConfig: github.com/cdktn-io/cdktn-provider-google-go/google/v22.databaseMigrationServiceMigrationJob.DatabaseMigrationServiceMigrationJobPerformanceConfig,
-	PostgresHomogeneousConfig: github.com/cdktn-io/cdktn-provider-google-go/google/v22.databaseMigrationServiceMigrationJob.DatabaseMigrationServiceMigrationJobPostgresHomogeneousConfig,
+	ObjectsConfig: github.com/cdktn-io/cdktn-provider-google-go/databasemigrationservice/v23.databaseMigrationServiceMigrationJob.DatabaseMigrationServiceMigrationJobObjectsConfig,
+	PerformanceConfig: github.com/cdktn-io/cdktn-provider-google-go/databasemigrationservice/v23.databaseMigrationServiceMigrationJob.DatabaseMigrationServiceMigrationJobPerformanceConfig,
+	PostgresHomogeneousConfig: github.com/cdktn-io/cdktn-provider-google-go/databasemigrationservice/v23.databaseMigrationServiceMigrationJob.DatabaseMigrationServiceMigrationJobPostgresHomogeneousConfig,
 	Project: *string,
-	ReverseSshConnectivity: github.com/cdktn-io/cdktn-provider-google-go/google/v22.databaseMigrationServiceMigrationJob.DatabaseMigrationServiceMigrationJobReverseSshConnectivity,
-	StaticIpConnectivity: github.com/cdktn-io/cdktn-provider-google-go/google/v22.databaseMigrationServiceMigrationJob.DatabaseMigrationServiceMigrationJobStaticIpConnectivity,
+	ReverseSshConnectivity: github.com/cdktn-io/cdktn-provider-google-go/databasemigrationservice/v23.databaseMigrationServiceMigrationJob.DatabaseMigrationServiceMigrationJobReverseSshConnectivity,
+	StaticIpConnectivity: github.com/cdktn-io/cdktn-provider-google-go/databasemigrationservice/v23.databaseMigrationServiceMigrationJob.DatabaseMigrationServiceMigrationJobStaticIpConnectivity,
 	StopOnWarnings: interface{},
-	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/google/v22.databaseMigrationServiceMigrationJob.DatabaseMigrationServiceMigrationJobTimeouts,
-	VpcPeeringConnectivity: github.com/cdktn-io/cdktn-provider-google-go/google/v22.databaseMigrationServiceMigrationJob.DatabaseMigrationServiceMigrationJobVpcPeeringConnectivity,
+	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/databasemigrationservice/v23.databaseMigrationServiceMigrationJob.DatabaseMigrationServiceMigrationJobTimeouts,
+	VpcPeeringConnectivity: github.com/cdktn-io/cdktn-provider-google-go/databasemigrationservice/v23.databaseMigrationServiceMigrationJob.DatabaseMigrationServiceMigrationJobVpcPeeringConnectivity,
 }
 ```
 
@@ -1982,7 +1982,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.databaseMigrationServiceMigrationJob.DatabaseMigrationServiceMigrationJobDumpFlags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/databasemigrationservicemigrationjob"
+import "github.com/cdktn-io/cdktn-provider-google-go/databasemigrationservice/v23/databasemigrationservicemigrationjob"
 
 &databasemigrationservicemigrationjob.DatabaseMigrationServiceMigrationJobDumpFlags {
 	DumpFlags: interface{},
@@ -2016,7 +2016,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.databaseMigrationServiceMigrationJob.DatabaseMigrationServiceMigrationJobDumpFlagsDumpFlags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/databasemigrationservicemigrationjob"
+import "github.com/cdktn-io/cdktn-provider-google-go/databasemigrationservice/v23/databasemigrationservicemigrationjob"
 
 &databasemigrationservicemigrationjob.DatabaseMigrationServiceMigrationJobDumpFlagsDumpFlags {
 	Name: *string,
@@ -2066,7 +2066,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.databaseMigrationServiceMigrationJob.DatabaseMigrationServiceMigrationJobError.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/databasemigrationservicemigrationjob"
+import "github.com/cdktn-io/cdktn-provider-google-go/databasemigrationservice/v23/databasemigrationservicemigrationjob"
 
 &databasemigrationservicemigrationjob.DatabaseMigrationServiceMigrationJobError {
 
@@ -2079,10 +2079,10 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/databasemigratio
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.databaseMigrationServiceMigrationJob.DatabaseMigrationServiceMigrationJobObjectsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/databasemigrationservicemigrationjob"
+import "github.com/cdktn-io/cdktn-provider-google-go/databasemigrationservice/v23/databasemigrationservicemigrationjob"
 
 &databasemigrationservicemigrationjob.DatabaseMigrationServiceMigrationJobObjectsConfig {
-	SourceObjectsConfig: github.com/cdktn-io/cdktn-provider-google-go/google/v22.databaseMigrationServiceMigrationJob.DatabaseMigrationServiceMigrationJobObjectsConfigSourceObjectsConfig,
+	SourceObjectsConfig: github.com/cdktn-io/cdktn-provider-google-go/databasemigrationservice/v23.databaseMigrationServiceMigrationJob.DatabaseMigrationServiceMigrationJobObjectsConfigSourceObjectsConfig,
 }
 ```
 
@@ -2113,7 +2113,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.databaseMigrationServiceMigrationJob.DatabaseMigrationServiceMigrationJobObjectsConfigSourceObjectsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/databasemigrationservicemigrationjob"
+import "github.com/cdktn-io/cdktn-provider-google-go/databasemigrationservice/v23/databasemigrationservicemigrationjob"
 
 &databasemigrationservicemigrationjob.DatabaseMigrationServiceMigrationJobObjectsConfigSourceObjectsConfig {
 	ObjectConfigs: interface{},
@@ -2168,10 +2168,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.databaseMigrationServiceMigrationJob.DatabaseMigrationServiceMigrationJobObjectsConfigSourceObjectsConfigObjectConfigs.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/databasemigrationservicemigrationjob"
+import "github.com/cdktn-io/cdktn-provider-google-go/databasemigrationservice/v23/databasemigrationservicemigrationjob"
 
 &databasemigrationservicemigrationjob.DatabaseMigrationServiceMigrationJobObjectsConfigSourceObjectsConfigObjectConfigs {
-	ObjectIdentifier: github.com/cdktn-io/cdktn-provider-google-go/google/v22.databaseMigrationServiceMigrationJob.DatabaseMigrationServiceMigrationJobObjectsConfigSourceObjectsConfigObjectConfigsObjectIdentifier,
+	ObjectIdentifier: github.com/cdktn-io/cdktn-provider-google-go/databasemigrationservice/v23.databaseMigrationServiceMigrationJob.DatabaseMigrationServiceMigrationJobObjectsConfigSourceObjectsConfigObjectConfigsObjectIdentifier,
 }
 ```
 
@@ -2202,7 +2202,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.databaseMigrationServiceMigrationJob.DatabaseMigrationServiceMigrationJobObjectsConfigSourceObjectsConfigObjectConfigsObjectIdentifier.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/databasemigrationservicemigrationjob"
+import "github.com/cdktn-io/cdktn-provider-google-go/databasemigrationservice/v23/databasemigrationservicemigrationjob"
 
 &databasemigrationservicemigrationjob.DatabaseMigrationServiceMigrationJobObjectsConfigSourceObjectsConfigObjectConfigsObjectIdentifier {
 	Type: *string,
@@ -2284,7 +2284,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.databaseMigrationServiceMigrationJob.DatabaseMigrationServiceMigrationJobPerformanceConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/databasemigrationservicemigrationjob"
+import "github.com/cdktn-io/cdktn-provider-google-go/databasemigrationservice/v23/databasemigrationservicemigrationjob"
 
 &databasemigrationservicemigrationjob.DatabaseMigrationServiceMigrationJobPerformanceConfig {
 	DumpParallelLevel: *string,
@@ -2318,7 +2318,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.databaseMigrationServiceMigrationJob.DatabaseMigrationServiceMigrationJobPostgresHomogeneousConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/databasemigrationservicemigrationjob"
+import "github.com/cdktn-io/cdktn-provider-google-go/databasemigrationservice/v23/databasemigrationservicemigrationjob"
 
 &databasemigrationservicemigrationjob.DatabaseMigrationServiceMigrationJobPostgresHomogeneousConfig {
 	IsNativeLogical: interface{},
@@ -2368,7 +2368,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.databaseMigrationServiceMigrationJob.DatabaseMigrationServiceMigrationJobReverseSshConnectivity.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/databasemigrationservicemigrationjob"
+import "github.com/cdktn-io/cdktn-provider-google-go/databasemigrationservice/v23/databasemigrationservicemigrationjob"
 
 &databasemigrationservicemigrationjob.DatabaseMigrationServiceMigrationJobReverseSshConnectivity {
 	Vm: *string,
@@ -2450,7 +2450,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.databaseMigrationServiceMigrationJob.DatabaseMigrationServiceMigrationJobStaticIpConnectivity.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/databasemigrationservicemigrationjob"
+import "github.com/cdktn-io/cdktn-provider-google-go/databasemigrationservice/v23/databasemigrationservicemigrationjob"
 
 &databasemigrationservicemigrationjob.DatabaseMigrationServiceMigrationJobStaticIpConnectivity {
 
@@ -2463,7 +2463,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/databasemigratio
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.databaseMigrationServiceMigrationJob.DatabaseMigrationServiceMigrationJobTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/databasemigrationservicemigrationjob"
+import "github.com/cdktn-io/cdktn-provider-google-go/databasemigrationservice/v23/databasemigrationservicemigrationjob"
 
 &databasemigrationservicemigrationjob.DatabaseMigrationServiceMigrationJobTimeouts {
 	Create: *string,
@@ -2523,7 +2523,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.databaseMigrationServiceMigrationJob.DatabaseMigrationServiceMigrationJobVpcPeeringConnectivity.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/databasemigrationservicemigrationjob"
+import "github.com/cdktn-io/cdktn-provider-google-go/databasemigrationservice/v23/databasemigrationservicemigrationjob"
 
 &databasemigrationservicemigrationjob.DatabaseMigrationServiceMigrationJobVpcPeeringConnectivity {
 	Vpc: *string,
@@ -2559,7 +2559,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.databaseMigrationServiceMigrationJob.DatabaseMigrationServiceMigrationJobDumpFlagsDumpFlagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/databasemigrationservicemigrationjob"
+import "github.com/cdktn-io/cdktn-provider-google-go/databasemigrationservice/v23/databasemigrationservicemigrationjob"
 
 databasemigrationservicemigrationjob.NewDatabaseMigrationServiceMigrationJobDumpFlagsDumpFlagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DatabaseMigrationServiceMigrationJobDumpFlagsDumpFlagsList
 ```
@@ -2719,7 +2719,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.databaseMigrationServiceMigrationJob.DatabaseMigrationServiceMigrationJobDumpFlagsDumpFlagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/databasemigrationservicemigrationjob"
+import "github.com/cdktn-io/cdktn-provider-google-go/databasemigrationservice/v23/databasemigrationservicemigrationjob"
 
 databasemigrationservicemigrationjob.NewDatabaseMigrationServiceMigrationJobDumpFlagsDumpFlagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DatabaseMigrationServiceMigrationJobDumpFlagsDumpFlagsOutputReference
 ```
@@ -3044,7 +3044,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.databaseMigrationServiceMigrationJob.DatabaseMigrationServiceMigrationJobDumpFlagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/databasemigrationservicemigrationjob"
+import "github.com/cdktn-io/cdktn-provider-google-go/databasemigrationservice/v23/databasemigrationservicemigrationjob"
 
 databasemigrationservicemigrationjob.NewDatabaseMigrationServiceMigrationJobDumpFlagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DatabaseMigrationServiceMigrationJobDumpFlagsOutputReference
 ```
@@ -3335,7 +3335,7 @@ func InternalValue() DatabaseMigrationServiceMigrationJobDumpFlags
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.databaseMigrationServiceMigrationJob.DatabaseMigrationServiceMigrationJobErrorList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/databasemigrationservicemigrationjob"
+import "github.com/cdktn-io/cdktn-provider-google-go/databasemigrationservice/v23/databasemigrationservicemigrationjob"
 
 databasemigrationservicemigrationjob.NewDatabaseMigrationServiceMigrationJobErrorList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DatabaseMigrationServiceMigrationJobErrorList
 ```
@@ -3484,7 +3484,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.databaseMigrationServiceMigrationJob.DatabaseMigrationServiceMigrationJobErrorOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/databasemigrationservicemigrationjob"
+import "github.com/cdktn-io/cdktn-provider-google-go/databasemigrationservice/v23/databasemigrationservicemigrationjob"
 
 databasemigrationservicemigrationjob.NewDatabaseMigrationServiceMigrationJobErrorOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DatabaseMigrationServiceMigrationJobErrorOutputReference
 ```
@@ -3784,7 +3784,7 @@ func InternalValue() DatabaseMigrationServiceMigrationJobError
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.databaseMigrationServiceMigrationJob.DatabaseMigrationServiceMigrationJobObjectsConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/databasemigrationservicemigrationjob"
+import "github.com/cdktn-io/cdktn-provider-google-go/databasemigrationservice/v23/databasemigrationservicemigrationjob"
 
 databasemigrationservicemigrationjob.NewDatabaseMigrationServiceMigrationJobObjectsConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DatabaseMigrationServiceMigrationJobObjectsConfigOutputReference
 ```
@@ -4075,7 +4075,7 @@ func InternalValue() DatabaseMigrationServiceMigrationJobObjectsConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.databaseMigrationServiceMigrationJob.DatabaseMigrationServiceMigrationJobObjectsConfigSourceObjectsConfigObjectConfigsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/databasemigrationservicemigrationjob"
+import "github.com/cdktn-io/cdktn-provider-google-go/databasemigrationservice/v23/databasemigrationservicemigrationjob"
 
 databasemigrationservicemigrationjob.NewDatabaseMigrationServiceMigrationJobObjectsConfigSourceObjectsConfigObjectConfigsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DatabaseMigrationServiceMigrationJobObjectsConfigSourceObjectsConfigObjectConfigsList
 ```
@@ -4235,7 +4235,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.databaseMigrationServiceMigrationJob.DatabaseMigrationServiceMigrationJobObjectsConfigSourceObjectsConfigObjectConfigsObjectIdentifierOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/databasemigrationservicemigrationjob"
+import "github.com/cdktn-io/cdktn-provider-google-go/databasemigrationservice/v23/databasemigrationservicemigrationjob"
 
 databasemigrationservicemigrationjob.NewDatabaseMigrationServiceMigrationJobObjectsConfigSourceObjectsConfigObjectConfigsObjectIdentifierOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DatabaseMigrationServiceMigrationJobObjectsConfigSourceObjectsConfigObjectConfigsObjectIdentifierOutputReference
 ```
@@ -4593,7 +4593,7 @@ func InternalValue() DatabaseMigrationServiceMigrationJobObjectsConfigSourceObje
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.databaseMigrationServiceMigrationJob.DatabaseMigrationServiceMigrationJobObjectsConfigSourceObjectsConfigObjectConfigsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/databasemigrationservicemigrationjob"
+import "github.com/cdktn-io/cdktn-provider-google-go/databasemigrationservice/v23/databasemigrationservicemigrationjob"
 
 databasemigrationservicemigrationjob.NewDatabaseMigrationServiceMigrationJobObjectsConfigSourceObjectsConfigObjectConfigsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DatabaseMigrationServiceMigrationJobObjectsConfigSourceObjectsConfigObjectConfigsOutputReference
 ```
@@ -4902,7 +4902,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.databaseMigrationServiceMigrationJob.DatabaseMigrationServiceMigrationJobObjectsConfigSourceObjectsConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/databasemigrationservicemigrationjob"
+import "github.com/cdktn-io/cdktn-provider-google-go/databasemigrationservice/v23/databasemigrationservicemigrationjob"
 
 databasemigrationservicemigrationjob.NewDatabaseMigrationServiceMigrationJobObjectsConfigSourceObjectsConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DatabaseMigrationServiceMigrationJobObjectsConfigSourceObjectsConfigOutputReference
 ```
@@ -5222,7 +5222,7 @@ func InternalValue() DatabaseMigrationServiceMigrationJobObjectsConfigSourceObje
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.databaseMigrationServiceMigrationJob.DatabaseMigrationServiceMigrationJobPerformanceConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/databasemigrationservicemigrationjob"
+import "github.com/cdktn-io/cdktn-provider-google-go/databasemigrationservice/v23/databasemigrationservicemigrationjob"
 
 databasemigrationservicemigrationjob.NewDatabaseMigrationServiceMigrationJobPerformanceConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DatabaseMigrationServiceMigrationJobPerformanceConfigOutputReference
 ```
@@ -5500,7 +5500,7 @@ func InternalValue() DatabaseMigrationServiceMigrationJobPerformanceConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.databaseMigrationServiceMigrationJob.DatabaseMigrationServiceMigrationJobPostgresHomogeneousConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/databasemigrationservicemigrationjob"
+import "github.com/cdktn-io/cdktn-provider-google-go/databasemigrationservice/v23/databasemigrationservicemigrationjob"
 
 databasemigrationservicemigrationjob.NewDatabaseMigrationServiceMigrationJobPostgresHomogeneousConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DatabaseMigrationServiceMigrationJobPostgresHomogeneousConfigOutputReference
 ```
@@ -5800,7 +5800,7 @@ func InternalValue() DatabaseMigrationServiceMigrationJobPostgresHomogeneousConf
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.databaseMigrationServiceMigrationJob.DatabaseMigrationServiceMigrationJobReverseSshConnectivityOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/databasemigrationservicemigrationjob"
+import "github.com/cdktn-io/cdktn-provider-google-go/databasemigrationservice/v23/databasemigrationservicemigrationjob"
 
 databasemigrationservicemigrationjob.NewDatabaseMigrationServiceMigrationJobReverseSshConnectivityOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DatabaseMigrationServiceMigrationJobReverseSshConnectivityOutputReference
 ```
@@ -6165,7 +6165,7 @@ func InternalValue() DatabaseMigrationServiceMigrationJobReverseSshConnectivity
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.databaseMigrationServiceMigrationJob.DatabaseMigrationServiceMigrationJobStaticIpConnectivityOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/databasemigrationservicemigrationjob"
+import "github.com/cdktn-io/cdktn-provider-google-go/databasemigrationservice/v23/databasemigrationservicemigrationjob"
 
 databasemigrationservicemigrationjob.NewDatabaseMigrationServiceMigrationJobStaticIpConnectivityOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DatabaseMigrationServiceMigrationJobStaticIpConnectivityOutputReference
 ```
@@ -6414,7 +6414,7 @@ func InternalValue() DatabaseMigrationServiceMigrationJobStaticIpConnectivity
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.databaseMigrationServiceMigrationJob.DatabaseMigrationServiceMigrationJobTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/databasemigrationservicemigrationjob"
+import "github.com/cdktn-io/cdktn-provider-google-go/databasemigrationservice/v23/databasemigrationservicemigrationjob"
 
 databasemigrationservicemigrationjob.NewDatabaseMigrationServiceMigrationJobTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DatabaseMigrationServiceMigrationJobTimeoutsOutputReference
 ```
@@ -6750,7 +6750,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.databaseMigrationServiceMigrationJob.DatabaseMigrationServiceMigrationJobVpcPeeringConnectivityOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/databasemigrationservicemigrationjob"
+import "github.com/cdktn-io/cdktn-provider-google-go/databasemigrationservice/v23/databasemigrationservicemigrationjob"
 
 databasemigrationservicemigrationjob.NewDatabaseMigrationServiceMigrationJobVpcPeeringConnectivityOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DatabaseMigrationServiceMigrationJobVpcPeeringConnectivityOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.bigqueryDataTransferDataSourceEnrollment.BigqueryDataTransferDataSourceEnrollment.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigquerydatatransferdatasourceenrollment"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigquerydatatransfer/v23/bigquerydatatransferdatasourceenrollment"
 
 bigquerydatatransferdatasourceenrollment.NewBigqueryDataTransferDataSourceEnrollment(scope Construct, id *string, config BigqueryDataTransferDataSourceEnrollmentConfig) BigqueryDataTransferDataSourceEnrollment
 ```
@@ -483,7 +483,7 @@ func ResetUnenrollLocation()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.bigqueryDataTransferDataSourceEnrollment.BigqueryDataTransferDataSourceEnrollment.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigquerydatatransferdatasourceenrollment"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigquerydatatransfer/v23/bigquerydatatransferdatasourceenrollment"
 
 bigquerydatatransferdatasourceenrollment.BigqueryDataTransferDataSourceEnrollment_IsConstruct(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.bigqueryDataTransferDataSourceEnrollment.BigqueryDataTransferDataSourceEnrollment.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigquerydatatransferdatasourceenrollment"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigquerydatatransfer/v23/bigquerydatatransferdatasourceenrollment"
 
 bigquerydatatransferdatasourceenrollment.BigqueryDataTransferDataSourceEnrollment_IsTerraformElement(x interface{}) *bool
 ```
@@ -529,7 +529,7 @@ bigquerydatatransferdatasourceenrollment.BigqueryDataTransferDataSourceEnrollmen
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.bigqueryDataTransferDataSourceEnrollment.BigqueryDataTransferDataSourceEnrollment.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigquerydatatransferdatasourceenrollment"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigquerydatatransfer/v23/bigquerydatatransferdatasourceenrollment"
 
 bigquerydatatransferdatasourceenrollment.BigqueryDataTransferDataSourceEnrollment_IsTerraformResource(x interface{}) *bool
 ```
@@ -543,7 +543,7 @@ bigquerydatatransferdatasourceenrollment.BigqueryDataTransferDataSourceEnrollmen
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.bigqueryDataTransferDataSourceEnrollment.BigqueryDataTransferDataSourceEnrollment.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigquerydatatransferdatasourceenrollment"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigquerydatatransfer/v23/bigquerydatatransferdatasourceenrollment"
 
 bigquerydatatransferdatasourceenrollment.BigqueryDataTransferDataSourceEnrollment_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1069,7 +1069,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.bigqueryDataTransferDataSourceEnrollment.BigqueryDataTransferDataSourceEnrollmentConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigquerydatatransferdatasourceenrollment"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigquerydatatransfer/v23/bigquerydatatransferdatasourceenrollment"
 
 &bigquerydatatransferdatasourceenrollment.BigqueryDataTransferDataSourceEnrollmentConfig {
 	Connection: interface{},
@@ -1083,7 +1083,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigquerydatatran
 	DeletionPolicy: *string,
 	Id: *string,
 	Project: *string,
-	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/google/v22.bigqueryDataTransferDataSourceEnrollment.BigqueryDataTransferDataSourceEnrollmentTimeouts,
+	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/bigquerydatatransfer/v23.bigqueryDataTransferDataSourceEnrollment.BigqueryDataTransferDataSourceEnrollmentTimeouts,
 	UnenrollLocation: *string,
 }
 ```
@@ -1281,7 +1281,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.bigqueryDataTransferDataSourceEnrollment.BigqueryDataTransferDataSourceEnrollmentParameters.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigquerydatatransferdatasourceenrollment"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigquerydatatransfer/v23/bigquerydatatransferdatasourceenrollment"
 
 &bigquerydatatransferdatasourceenrollment.BigqueryDataTransferDataSourceEnrollmentParameters {
 
@@ -1294,7 +1294,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigquerydatatran
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.bigqueryDataTransferDataSourceEnrollment.BigqueryDataTransferDataSourceEnrollmentTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigquerydatatransferdatasourceenrollment"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigquerydatatransfer/v23/bigquerydatatransferdatasourceenrollment"
 
 &bigquerydatatransferdatasourceenrollment.BigqueryDataTransferDataSourceEnrollmentTimeouts {
 	Create: *string,
@@ -1342,7 +1342,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.bigqueryDataTransferDataSourceEnrollment.BigqueryDataTransferDataSourceEnrollmentParametersList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigquerydatatransferdatasourceenrollment"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigquerydatatransfer/v23/bigquerydatatransferdatasourceenrollment"
 
 bigquerydatatransferdatasourceenrollment.NewBigqueryDataTransferDataSourceEnrollmentParametersList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) BigqueryDataTransferDataSourceEnrollmentParametersList
 ```
@@ -1491,7 +1491,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.bigqueryDataTransferDataSourceEnrollment.BigqueryDataTransferDataSourceEnrollmentParametersOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigquerydatatransferdatasourceenrollment"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigquerydatatransfer/v23/bigquerydatatransferdatasourceenrollment"
 
 bigquerydatatransferdatasourceenrollment.NewBigqueryDataTransferDataSourceEnrollmentParametersOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) BigqueryDataTransferDataSourceEnrollmentParametersOutputReference
 ```
@@ -1912,7 +1912,7 @@ func InternalValue() BigqueryDataTransferDataSourceEnrollmentParameters
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.bigqueryDataTransferDataSourceEnrollment.BigqueryDataTransferDataSourceEnrollmentTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigquerydatatransferdatasourceenrollment"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigquerydatatransfer/v23/bigquerydatatransferdatasourceenrollment"
 
 bigquerydatatransferdatasourceenrollment.NewBigqueryDataTransferDataSourceEnrollmentTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) BigqueryDataTransferDataSourceEnrollmentTimeoutsOutputReference
 ```

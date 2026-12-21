@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.netappVolume.NetappVolume.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/netappvolume"
+import "github.com/cdktn-io/cdktn-provider-google-go/netapp/v23/netappvolume"
 
 netappvolume.NewNetappVolume(scope Construct, id *string, config NetappVolumeConfig) NetappVolume
 ```
@@ -747,7 +747,7 @@ func ResetUnixPermissions()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.netappVolume.NetappVolume.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/netappvolume"
+import "github.com/cdktn-io/cdktn-provider-google-go/netapp/v23/netappvolume"
 
 netappvolume.NetappVolume_IsConstruct(x interface{}) *bool
 ```
@@ -779,7 +779,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.netappVolume.NetappVolume.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/netappvolume"
+import "github.com/cdktn-io/cdktn-provider-google-go/netapp/v23/netappvolume"
 
 netappvolume.NetappVolume_IsTerraformElement(x interface{}) *bool
 ```
@@ -793,7 +793,7 @@ netappvolume.NetappVolume_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.netappVolume.NetappVolume.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/netappvolume"
+import "github.com/cdktn-io/cdktn-provider-google-go/netapp/v23/netappvolume"
 
 netappvolume.NetappVolume_IsTerraformResource(x interface{}) *bool
 ```
@@ -807,7 +807,7 @@ netappvolume.NetappVolume_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.netappVolume.NetappVolume.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/netappvolume"
+import "github.com/cdktn-io/cdktn-provider-google-go/netapp/v23/netappvolume"
 
 netappvolume.NetappVolume_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1927,7 +1927,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.netappVolume.NetappVolumeBackupConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/netappvolume"
+import "github.com/cdktn-io/cdktn-provider-google-go/netapp/v23/netappvolume"
 
 &netappvolume.NetappVolumeBackupConfig {
 	BackupPolicies: *[]*string,
@@ -1993,7 +1993,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.netappVolume.NetappVolumeBlockDevices.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/netappvolume"
+import "github.com/cdktn-io/cdktn-provider-google-go/netapp/v23/netappvolume"
 
 &netappvolume.NetappVolumeBlockDevices {
 	OsType: *string,
@@ -2074,10 +2074,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.netappVolume.NetappVolumeCacheParameters.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/netappvolume"
+import "github.com/cdktn-io/cdktn-provider-google-go/netapp/v23/netappvolume"
 
 &netappvolume.NetappVolumeCacheParameters {
-	CacheConfig: github.com/cdktn-io/cdktn-provider-google-go/google/v22.netappVolume.NetappVolumeCacheParametersCacheConfig,
+	CacheConfig: github.com/cdktn-io/cdktn-provider-google-go/netapp/v23.netappVolume.NetappVolumeCacheParametersCacheConfig,
 	EnableGlobalFileLock: interface{},
 	PeerClusterName: *string,
 	PeeringCommandExpiryTime: *string,
@@ -2206,7 +2206,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.netappVolume.NetappVolumeCacheParametersCacheConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/netappvolume"
+import "github.com/cdktn-io/cdktn-provider-google-go/netapp/v23/netappvolume"
 
 &netappvolume.NetappVolumeCacheParametersCacheConfig {
 	CifsChangeNotifyEnabled: interface{},
@@ -2240,7 +2240,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.netappVolume.NetappVolumeConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/netappvolume"
+import "github.com/cdktn-io/cdktn-provider-google-go/netapp/v23/netappvolume"
 
 &netappvolume.NetappVolumeConfig {
 	Connection: interface{},
@@ -2255,31 +2255,31 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/netappvolume"
 	Name: *string,
 	Protocols: *[]*string,
 	StoragePool: *string,
-	BackupConfig: github.com/cdktn-io/cdktn-provider-google-go/google/v22.netappVolume.NetappVolumeBackupConfig,
+	BackupConfig: github.com/cdktn-io/cdktn-provider-google-go/netapp/v23.netappVolume.NetappVolumeBackupConfig,
 	BlockDevices: interface{},
-	CacheParameters: github.com/cdktn-io/cdktn-provider-google-go/google/v22.netappVolume.NetappVolumeCacheParameters,
+	CacheParameters: github.com/cdktn-io/cdktn-provider-google-go/netapp/v23.netappVolume.NetappVolumeCacheParameters,
 	DeletionPolicy: *string,
 	Description: *string,
-	ExportPolicy: github.com/cdktn-io/cdktn-provider-google-go/google/v22.netappVolume.NetappVolumeExportPolicy,
-	HybridReplicationParameters: github.com/cdktn-io/cdktn-provider-google-go/google/v22.netappVolume.NetappVolumeHybridReplicationParameters,
+	ExportPolicy: github.com/cdktn-io/cdktn-provider-google-go/netapp/v23.netappVolume.NetappVolumeExportPolicy,
+	HybridReplicationParameters: github.com/cdktn-io/cdktn-provider-google-go/netapp/v23.netappVolume.NetappVolumeHybridReplicationParameters,
 	Id: *string,
 	KerberosEnabled: interface{},
 	Labels: *map[string]*string,
 	LargeCapacity: interface{},
-	LargeCapacityConfig: github.com/cdktn-io/cdktn-provider-google-go/google/v22.netappVolume.NetappVolumeLargeCapacityConfig,
+	LargeCapacityConfig: github.com/cdktn-io/cdktn-provider-google-go/netapp/v23.netappVolume.NetappVolumeLargeCapacityConfig,
 	MultipleEndpoints: interface{},
 	Project: *string,
-	RestoreParameters: github.com/cdktn-io/cdktn-provider-google-go/google/v22.netappVolume.NetappVolumeRestoreParameters,
+	RestoreParameters: github.com/cdktn-io/cdktn-provider-google-go/netapp/v23.netappVolume.NetappVolumeRestoreParameters,
 	RestrictedActions: *[]*string,
 	SecurityStyle: *string,
 	ShareName: *string,
 	SmbSettings: *[]*string,
 	SnapReserve: *f64,
 	SnapshotDirectory: interface{},
-	SnapshotPolicy: github.com/cdktn-io/cdktn-provider-google-go/google/v22.netappVolume.NetappVolumeSnapshotPolicy,
+	SnapshotPolicy: github.com/cdktn-io/cdktn-provider-google-go/netapp/v23.netappVolume.NetappVolumeSnapshotPolicy,
 	ThroughputMibps: *f64,
-	TieringPolicy: github.com/cdktn-io/cdktn-provider-google-go/google/v22.netappVolume.NetappVolumeTieringPolicy,
-	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/google/v22.netappVolume.NetappVolumeTimeouts,
+	TieringPolicy: github.com/cdktn-io/cdktn-provider-google-go/netapp/v23.netappVolume.NetappVolumeTieringPolicy,
+	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/netapp/v23.netappVolume.NetappVolumeTimeouts,
 	UnixPermissions: *string,
 }
 ```
@@ -2850,7 +2850,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.netappVolume.NetappVolumeExportPolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/netappvolume"
+import "github.com/cdktn-io/cdktn-provider-google-go/netapp/v23/netappvolume"
 
 &netappvolume.NetappVolumeExportPolicy {
 	Rules: interface{},
@@ -2884,7 +2884,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.netappVolume.NetappVolumeExportPolicyRules.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/netappvolume"
+import "github.com/cdktn-io/cdktn-provider-google-go/netapp/v23/netappvolume"
 
 &netappvolume.NetappVolumeExportPolicyRules {
 	AccessType: *string,
@@ -3128,7 +3128,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.netappVolume.NetappVolumeHybridReplicationParameters.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/netappvolume"
+import "github.com/cdktn-io/cdktn-provider-google-go/netapp/v23/netappvolume"
 
 &netappvolume.NetappVolumeHybridReplicationParameters {
 	ClusterLocation: *string,
@@ -3332,7 +3332,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.netappVolume.NetappVolumeLargeCapacityConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/netappvolume"
+import "github.com/cdktn-io/cdktn-provider-google-go/netapp/v23/netappvolume"
 
 &netappvolume.NetappVolumeLargeCapacityConfig {
 	ConstituentCount: *f64,
@@ -3366,7 +3366,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.netappVolume.NetappVolumeMountOptions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/netappvolume"
+import "github.com/cdktn-io/cdktn-provider-google-go/netapp/v23/netappvolume"
 
 &netappvolume.NetappVolumeMountOptions {
 
@@ -3379,7 +3379,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/netappvolume"
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.netappVolume.NetappVolumeRestoreParameters.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/netappvolume"
+import "github.com/cdktn-io/cdktn-provider-google-go/netapp/v23/netappvolume"
 
 &netappvolume.NetappVolumeRestoreParameters {
 	SourceBackup: *string,
@@ -3429,14 +3429,14 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.netappVolume.NetappVolumeSnapshotPolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/netappvolume"
+import "github.com/cdktn-io/cdktn-provider-google-go/netapp/v23/netappvolume"
 
 &netappvolume.NetappVolumeSnapshotPolicy {
-	DailySchedule: github.com/cdktn-io/cdktn-provider-google-go/google/v22.netappVolume.NetappVolumeSnapshotPolicyDailySchedule,
+	DailySchedule: github.com/cdktn-io/cdktn-provider-google-go/netapp/v23.netappVolume.NetappVolumeSnapshotPolicyDailySchedule,
 	Enabled: interface{},
-	HourlySchedule: github.com/cdktn-io/cdktn-provider-google-go/google/v22.netappVolume.NetappVolumeSnapshotPolicyHourlySchedule,
-	MonthlySchedule: github.com/cdktn-io/cdktn-provider-google-go/google/v22.netappVolume.NetappVolumeSnapshotPolicyMonthlySchedule,
-	WeeklySchedule: github.com/cdktn-io/cdktn-provider-google-go/google/v22.netappVolume.NetappVolumeSnapshotPolicyWeeklySchedule,
+	HourlySchedule: github.com/cdktn-io/cdktn-provider-google-go/netapp/v23.netappVolume.NetappVolumeSnapshotPolicyHourlySchedule,
+	MonthlySchedule: github.com/cdktn-io/cdktn-provider-google-go/netapp/v23.netappVolume.NetappVolumeSnapshotPolicyMonthlySchedule,
+	WeeklySchedule: github.com/cdktn-io/cdktn-provider-google-go/netapp/v23.netappVolume.NetappVolumeSnapshotPolicyWeeklySchedule,
 }
 ```
 
@@ -3530,7 +3530,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.netappVolume.NetappVolumeSnapshotPolicyDailySchedule.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/netappvolume"
+import "github.com/cdktn-io/cdktn-provider-google-go/netapp/v23/netappvolume"
 
 &netappvolume.NetappVolumeSnapshotPolicyDailySchedule {
 	SnapshotsToKeep: *f64,
@@ -3596,7 +3596,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.netappVolume.NetappVolumeSnapshotPolicyHourlySchedule.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/netappvolume"
+import "github.com/cdktn-io/cdktn-provider-google-go/netapp/v23/netappvolume"
 
 &netappvolume.NetappVolumeSnapshotPolicyHourlySchedule {
 	SnapshotsToKeep: *f64,
@@ -3646,7 +3646,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.netappVolume.NetappVolumeSnapshotPolicyMonthlySchedule.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/netappvolume"
+import "github.com/cdktn-io/cdktn-provider-google-go/netapp/v23/netappvolume"
 
 &netappvolume.NetappVolumeSnapshotPolicyMonthlySchedule {
 	SnapshotsToKeep: *f64,
@@ -3730,7 +3730,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.netappVolume.NetappVolumeSnapshotPolicyWeeklySchedule.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/netappvolume"
+import "github.com/cdktn-io/cdktn-provider-google-go/netapp/v23/netappvolume"
 
 &netappvolume.NetappVolumeSnapshotPolicyWeeklySchedule {
 	SnapshotsToKeep: *f64,
@@ -3814,7 +3814,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.netappVolume.NetappVolumeTieringPolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/netappvolume"
+import "github.com/cdktn-io/cdktn-provider-google-go/netapp/v23/netappvolume"
 
 &netappvolume.NetappVolumeTieringPolicy {
 	CoolingThresholdDays: *f64,
@@ -3885,7 +3885,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.netappVolume.NetappVolumeTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/netappvolume"
+import "github.com/cdktn-io/cdktn-provider-google-go/netapp/v23/netappvolume"
 
 &netappvolume.NetappVolumeTimeouts {
 	Create: *string,
@@ -3947,7 +3947,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.netappVolume.NetappVolumeBackupConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/netappvolume"
+import "github.com/cdktn-io/cdktn-provider-google-go/netapp/v23/netappvolume"
 
 netappvolume.NewNetappVolumeBackupConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) NetappVolumeBackupConfigOutputReference
 ```
@@ -4283,7 +4283,7 @@ func InternalValue() NetappVolumeBackupConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.netappVolume.NetappVolumeBlockDevicesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/netappvolume"
+import "github.com/cdktn-io/cdktn-provider-google-go/netapp/v23/netappvolume"
 
 netappvolume.NewNetappVolumeBlockDevicesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) NetappVolumeBlockDevicesList
 ```
@@ -4443,7 +4443,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.netappVolume.NetappVolumeBlockDevicesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/netappvolume"
+import "github.com/cdktn-io/cdktn-provider-google-go/netapp/v23/netappvolume"
 
 netappvolume.NewNetappVolumeBlockDevicesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) NetappVolumeBlockDevicesOutputReference
 ```
@@ -4812,7 +4812,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.netappVolume.NetappVolumeCacheParametersCacheConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/netappvolume"
+import "github.com/cdktn-io/cdktn-provider-google-go/netapp/v23/netappvolume"
 
 netappvolume.NewNetappVolumeCacheParametersCacheConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) NetappVolumeCacheParametersCacheConfigOutputReference
 ```
@@ -5090,7 +5090,7 @@ func InternalValue() NetappVolumeCacheParametersCacheConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.netappVolume.NetappVolumeCacheParametersOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/netappvolume"
+import "github.com/cdktn-io/cdktn-provider-google-go/netapp/v23/netappvolume"
 
 netappvolume.NewNetappVolumeCacheParametersOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) NetappVolumeCacheParametersOutputReference
 ```
@@ -5599,7 +5599,7 @@ func InternalValue() NetappVolumeCacheParameters
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.netappVolume.NetappVolumeExportPolicyOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/netappvolume"
+import "github.com/cdktn-io/cdktn-provider-google-go/netapp/v23/netappvolume"
 
 netappvolume.NewNetappVolumeExportPolicyOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) NetappVolumeExportPolicyOutputReference
 ```
@@ -5883,7 +5883,7 @@ func InternalValue() NetappVolumeExportPolicy
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.netappVolume.NetappVolumeExportPolicyRulesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/netappvolume"
+import "github.com/cdktn-io/cdktn-provider-google-go/netapp/v23/netappvolume"
 
 netappvolume.NewNetappVolumeExportPolicyRulesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) NetappVolumeExportPolicyRulesList
 ```
@@ -6043,7 +6043,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.netappVolume.NetappVolumeExportPolicyRulesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/netappvolume"
+import "github.com/cdktn-io/cdktn-provider-google-go/netapp/v23/netappvolume"
 
 netappvolume.NewNetappVolumeExportPolicyRulesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) NetappVolumeExportPolicyRulesOutputReference
 ```
@@ -6687,7 +6687,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.netappVolume.NetappVolumeHybridReplicationParametersOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/netappvolume"
+import "github.com/cdktn-io/cdktn-provider-google-go/netapp/v23/netappvolume"
 
 netappvolume.NewNetappVolumeHybridReplicationParametersOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) NetappVolumeHybridReplicationParametersOutputReference
 ```
@@ -7255,7 +7255,7 @@ func InternalValue() NetappVolumeHybridReplicationParameters
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.netappVolume.NetappVolumeLargeCapacityConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/netappvolume"
+import "github.com/cdktn-io/cdktn-provider-google-go/netapp/v23/netappvolume"
 
 netappvolume.NewNetappVolumeLargeCapacityConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) NetappVolumeLargeCapacityConfigOutputReference
 ```
@@ -7533,7 +7533,7 @@ func InternalValue() NetappVolumeLargeCapacityConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.netappVolume.NetappVolumeMountOptionsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/netappvolume"
+import "github.com/cdktn-io/cdktn-provider-google-go/netapp/v23/netappvolume"
 
 netappvolume.NewNetappVolumeMountOptionsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) NetappVolumeMountOptionsList
 ```
@@ -7682,7 +7682,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.netappVolume.NetappVolumeMountOptionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/netappvolume"
+import "github.com/cdktn-io/cdktn-provider-google-go/netapp/v23/netappvolume"
 
 netappvolume.NewNetappVolumeMountOptionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) NetappVolumeMountOptionsOutputReference
 ```
@@ -8004,7 +8004,7 @@ func InternalValue() NetappVolumeMountOptions
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.netappVolume.NetappVolumeRestoreParametersOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/netappvolume"
+import "github.com/cdktn-io/cdktn-provider-google-go/netapp/v23/netappvolume"
 
 netappvolume.NewNetappVolumeRestoreParametersOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) NetappVolumeRestoreParametersOutputReference
 ```
@@ -8311,7 +8311,7 @@ func InternalValue() NetappVolumeRestoreParameters
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.netappVolume.NetappVolumeSnapshotPolicyDailyScheduleOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/netappvolume"
+import "github.com/cdktn-io/cdktn-provider-google-go/netapp/v23/netappvolume"
 
 netappvolume.NewNetappVolumeSnapshotPolicyDailyScheduleOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) NetappVolumeSnapshotPolicyDailyScheduleOutputReference
 ```
@@ -8640,7 +8640,7 @@ func InternalValue() NetappVolumeSnapshotPolicyDailySchedule
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.netappVolume.NetappVolumeSnapshotPolicyHourlyScheduleOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/netappvolume"
+import "github.com/cdktn-io/cdktn-provider-google-go/netapp/v23/netappvolume"
 
 netappvolume.NewNetappVolumeSnapshotPolicyHourlyScheduleOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) NetappVolumeSnapshotPolicyHourlyScheduleOutputReference
 ```
@@ -8940,7 +8940,7 @@ func InternalValue() NetappVolumeSnapshotPolicyHourlySchedule
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.netappVolume.NetappVolumeSnapshotPolicyMonthlyScheduleOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/netappvolume"
+import "github.com/cdktn-io/cdktn-provider-google-go/netapp/v23/netappvolume"
 
 netappvolume.NewNetappVolumeSnapshotPolicyMonthlyScheduleOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) NetappVolumeSnapshotPolicyMonthlyScheduleOutputReference
 ```
@@ -9298,7 +9298,7 @@ func InternalValue() NetappVolumeSnapshotPolicyMonthlySchedule
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.netappVolume.NetappVolumeSnapshotPolicyOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/netappvolume"
+import "github.com/cdktn-io/cdktn-provider-google-go/netapp/v23/netappvolume"
 
 netappvolume.NewNetappVolumeSnapshotPolicyOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) NetappVolumeSnapshotPolicyOutputReference
 ```
@@ -9744,7 +9744,7 @@ func InternalValue() NetappVolumeSnapshotPolicy
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.netappVolume.NetappVolumeSnapshotPolicyWeeklyScheduleOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/netappvolume"
+import "github.com/cdktn-io/cdktn-provider-google-go/netapp/v23/netappvolume"
 
 netappvolume.NewNetappVolumeSnapshotPolicyWeeklyScheduleOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) NetappVolumeSnapshotPolicyWeeklyScheduleOutputReference
 ```
@@ -10102,7 +10102,7 @@ func InternalValue() NetappVolumeSnapshotPolicyWeeklySchedule
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.netappVolume.NetappVolumeTieringPolicyOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/netappvolume"
+import "github.com/cdktn-io/cdktn-provider-google-go/netapp/v23/netappvolume"
 
 netappvolume.NewNetappVolumeTieringPolicyOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) NetappVolumeTieringPolicyOutputReference
 ```
@@ -10438,7 +10438,7 @@ func InternalValue() NetappVolumeTieringPolicy
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.netappVolume.NetappVolumeTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/netappvolume"
+import "github.com/cdktn-io/cdktn-provider-google-go/netapp/v23/netappvolume"
 
 netappvolume.NewNetappVolumeTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) NetappVolumeTimeoutsOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.ephemeralGoogleSecretManagerSecretVersion.EphemeralGoogleSecretManagerSecretVersion.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/ephemeralgooglesecretmanagersecretversion"
+import "github.com/cdktn-io/cdktn-provider-google-go/secretmanager/v23/ephemeralgooglesecretmanagersecretversion"
 
 ephemeralgooglesecretmanagersecretversion.NewEphemeralGoogleSecretManagerSecretVersion(scope Construct, id *string, config EphemeralGoogleSecretManagerSecretVersionConfig) EphemeralGoogleSecretManagerSecretVersion
 ```
@@ -331,7 +331,7 @@ func ResetVersion()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.ephemeralGoogleSecretManagerSecretVersion.EphemeralGoogleSecretManagerSecretVersion.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/ephemeralgooglesecretmanagersecretversion"
+import "github.com/cdktn-io/cdktn-provider-google-go/secretmanager/v23/ephemeralgooglesecretmanagersecretversion"
 
 ephemeralgooglesecretmanagersecretversion.EphemeralGoogleSecretManagerSecretVersion_IsConstruct(x interface{}) *bool
 ```
@@ -363,7 +363,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.ephemeralGoogleSecretManagerSecretVersion.EphemeralGoogleSecretManagerSecretVersion.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/ephemeralgooglesecretmanagersecretversion"
+import "github.com/cdktn-io/cdktn-provider-google-go/secretmanager/v23/ephemeralgooglesecretmanagersecretversion"
 
 ephemeralgooglesecretmanagersecretversion.EphemeralGoogleSecretManagerSecretVersion_IsTerraformElement(x interface{}) *bool
 ```
@@ -377,7 +377,7 @@ ephemeralgooglesecretmanagersecretversion.EphemeralGoogleSecretManagerSecretVers
 ##### `IsTerraformEphemeralResource` <a name="IsTerraformEphemeralResource" id="@cdktn/provider-google.ephemeralGoogleSecretManagerSecretVersion.EphemeralGoogleSecretManagerSecretVersion.isTerraformEphemeralResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/ephemeralgooglesecretmanagersecretversion"
+import "github.com/cdktn-io/cdktn-provider-google-go/secretmanager/v23/ephemeralgooglesecretmanagersecretversion"
 
 ephemeralgooglesecretmanagersecretversion.EphemeralGoogleSecretManagerSecretVersion_IsTerraformEphemeralResource(x interface{}) *bool
 ```
@@ -697,7 +697,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.ephemeralGoogleSecretManagerSecretVersion.EphemeralGoogleSecretManagerSecretVersionConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/ephemeralgooglesecretmanagersecretversion"
+import "github.com/cdktn-io/cdktn-provider-google-go/secretmanager/v23/ephemeralgooglesecretmanagersecretversion"
 
 &ephemeralgooglesecretmanagersecretversion.EphemeralGoogleSecretManagerSecretVersionConfig {
 	Count: interface{},

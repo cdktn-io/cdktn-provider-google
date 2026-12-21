@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.gkeBackupRestorePlanIamPolicy.GkeBackupRestorePlanIamPolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/gkebackuprestoreplaniampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/gkebackup/v23/gkebackuprestoreplaniampolicy"
 
 gkebackuprestoreplaniampolicy.NewGkeBackupRestorePlanIamPolicy(scope Construct, id *string, config GkeBackupRestorePlanIamPolicyConfig) GkeBackupRestorePlanIamPolicy
 ```
@@ -456,7 +456,7 @@ func ResetProject()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.gkeBackupRestorePlanIamPolicy.GkeBackupRestorePlanIamPolicy.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/gkebackuprestoreplaniampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/gkebackup/v23/gkebackuprestoreplaniampolicy"
 
 gkebackuprestoreplaniampolicy.GkeBackupRestorePlanIamPolicy_IsConstruct(x interface{}) *bool
 ```
@@ -488,7 +488,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.gkeBackupRestorePlanIamPolicy.GkeBackupRestorePlanIamPolicy.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/gkebackuprestoreplaniampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/gkebackup/v23/gkebackuprestoreplaniampolicy"
 
 gkebackuprestoreplaniampolicy.GkeBackupRestorePlanIamPolicy_IsTerraformElement(x interface{}) *bool
 ```
@@ -502,7 +502,7 @@ gkebackuprestoreplaniampolicy.GkeBackupRestorePlanIamPolicy_IsTerraformElement(x
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.gkeBackupRestorePlanIamPolicy.GkeBackupRestorePlanIamPolicy.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/gkebackuprestoreplaniampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/gkebackup/v23/gkebackuprestoreplaniampolicy"
 
 gkebackuprestoreplaniampolicy.GkeBackupRestorePlanIamPolicy_IsTerraformResource(x interface{}) *bool
 ```
@@ -516,7 +516,7 @@ gkebackuprestoreplaniampolicy.GkeBackupRestorePlanIamPolicy_IsTerraformResource(
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.gkeBackupRestorePlanIamPolicy.GkeBackupRestorePlanIamPolicy.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/gkebackuprestoreplaniampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/gkebackup/v23/gkebackuprestoreplaniampolicy"
 
 gkebackuprestoreplaniampolicy.GkeBackupRestorePlanIamPolicy_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -866,7 +866,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.gkeBackupRestorePlanIamPolicy.GkeBackupRestorePlanIamPolicyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/gkebackuprestoreplaniampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/gkebackup/v23/gkebackuprestoreplaniampolicy"
 
 &gkebackuprestoreplaniampolicy.GkeBackupRestorePlanIamPolicyConfig {
 	Connection: interface{},

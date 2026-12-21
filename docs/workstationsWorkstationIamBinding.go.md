@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.workstationsWorkstationIamBinding.WorkstationsWorkstationIamBinding.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/workstationsworkstationiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/workstations/v23/workstationsworkstationiambinding"
 
 workstationsworkstationiambinding.NewWorkstationsWorkstationIamBinding(scope Construct, id *string, config WorkstationsWorkstationIamBindingConfig) WorkstationsWorkstationIamBinding
 ```
@@ -476,7 +476,7 @@ func ResetProject()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.workstationsWorkstationIamBinding.WorkstationsWorkstationIamBinding.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/workstationsworkstationiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/workstations/v23/workstationsworkstationiambinding"
 
 workstationsworkstationiambinding.WorkstationsWorkstationIamBinding_IsConstruct(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.workstationsWorkstationIamBinding.WorkstationsWorkstationIamBinding.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/workstationsworkstationiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/workstations/v23/workstationsworkstationiambinding"
 
 workstationsworkstationiambinding.WorkstationsWorkstationIamBinding_IsTerraformElement(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ workstationsworkstationiambinding.WorkstationsWorkstationIamBinding_IsTerraformE
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.workstationsWorkstationIamBinding.WorkstationsWorkstationIamBinding.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/workstationsworkstationiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/workstations/v23/workstationsworkstationiambinding"
 
 workstationsworkstationiambinding.WorkstationsWorkstationIamBinding_IsTerraformResource(x interface{}) *bool
 ```
@@ -536,7 +536,7 @@ workstationsworkstationiambinding.WorkstationsWorkstationIamBinding_IsTerraformR
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.workstationsWorkstationIamBinding.WorkstationsWorkstationIamBinding.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/workstationsworkstationiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/workstations/v23/workstationsworkstationiambinding"
 
 workstationsworkstationiambinding.WorkstationsWorkstationIamBinding_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -974,7 +974,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.workstationsWorkstationIamBinding.WorkstationsWorkstationIamBindingCondition.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/workstationsworkstationiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/workstations/v23/workstationsworkstationiambinding"
 
 &workstationsworkstationiambinding.WorkstationsWorkstationIamBindingCondition {
 	Expression: *string,
@@ -1034,7 +1034,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.workstationsWorkstationIamBinding.WorkstationsWorkstationIamBindingConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/workstationsworkstationiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/workstations/v23/workstationsworkstationiambinding"
 
 &workstationsworkstationiambinding.WorkstationsWorkstationIamBindingConfig {
 	Connection: interface{},
@@ -1049,7 +1049,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/workstationswork
 	WorkstationClusterId: *string,
 	WorkstationConfigId: *string,
 	WorkstationId: *string,
-	Condition: github.com/cdktn-io/cdktn-provider-google-go/google/v22.workstationsWorkstationIamBinding.WorkstationsWorkstationIamBindingCondition,
+	Condition: github.com/cdktn-io/cdktn-provider-google-go/workstations/v23.workstationsWorkstationIamBinding.WorkstationsWorkstationIamBindingCondition,
 	Id: *string,
 	Location: *string,
 	Project: *string,
@@ -1269,7 +1269,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.workstationsWorkstationIamBinding.WorkstationsWorkstationIamBindingConditionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/workstationsworkstationiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/workstations/v23/workstationsworkstationiambinding"
 
 workstationsworkstationiambinding.NewWorkstationsWorkstationIamBindingConditionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) WorkstationsWorkstationIamBindingConditionOutputReference
 ```

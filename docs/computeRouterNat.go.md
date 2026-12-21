@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.computeRouterNat.ComputeRouterNat.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computerouternat"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computerouternat"
 
 computerouternat.NewComputeRouterNat(scope Construct, id *string, config ComputeRouterNatConfig) ComputeRouterNat
 ```
@@ -682,7 +682,7 @@ func ResetUdpIdleTimeoutSec()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.computeRouterNat.ComputeRouterNat.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computerouternat"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computerouternat"
 
 computerouternat.ComputeRouterNat_IsConstruct(x interface{}) *bool
 ```
@@ -714,7 +714,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.computeRouterNat.ComputeRouterNat.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computerouternat"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computerouternat"
 
 computerouternat.ComputeRouterNat_IsTerraformElement(x interface{}) *bool
 ```
@@ -728,7 +728,7 @@ computerouternat.ComputeRouterNat_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.computeRouterNat.ComputeRouterNat.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computerouternat"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computerouternat"
 
 computerouternat.ComputeRouterNat_IsTerraformResource(x interface{}) *bool
 ```
@@ -742,7 +742,7 @@ computerouternat.ComputeRouterNat_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.computeRouterNat.ComputeRouterNat.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computerouternat"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computerouternat"
 
 computerouternat.ComputeRouterNat_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1609,7 +1609,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.computeRouterNat.ComputeRouterNatConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computerouternat"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computerouternat"
 
 &computerouternat.ComputeRouterNatConfig {
 	Connection: interface{},
@@ -1631,7 +1631,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computerouternat
 	IcmpIdleTimeoutSec: *f64,
 	Id: *string,
 	InitialNatIps: *[]*string,
-	LogConfig: github.com/cdktn-io/cdktn-provider-google-go/google/v22.computeRouterNat.ComputeRouterNatLogConfig,
+	LogConfig: github.com/cdktn-io/cdktn-provider-google-go/compute/v23.computeRouterNat.ComputeRouterNatLogConfig,
 	MaxPortsPerVm: *f64,
 	MinPortsPerVm: *f64,
 	Nat64Subnetwork: interface{},
@@ -1645,7 +1645,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computerouternat
 	TcpEstablishedIdleTimeoutSec: *f64,
 	TcpTimeWaitTimeoutSec: *f64,
 	TcpTransitoryIdleTimeoutSec: *f64,
-	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/google/v22.computeRouterNat.ComputeRouterNatTimeouts,
+	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/compute/v23.computeRouterNat.ComputeRouterNatTimeouts,
 	Type: *string,
 	UdpIdleTimeoutSec: *f64,
 }
@@ -2232,7 +2232,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.computeRouterNat.ComputeRouterNatLogConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computerouternat"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computerouternat"
 
 &computerouternat.ComputeRouterNatLogConfig {
 	Enable: interface{},
@@ -2282,7 +2282,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.computeRouterNat.ComputeRouterNatNat64Subnetwork.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computerouternat"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computerouternat"
 
 &computerouternat.ComputeRouterNatNat64Subnetwork {
 	Name: *string,
@@ -2316,12 +2316,12 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.computeRouterNat.ComputeRouterNatRules.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computerouternat"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computerouternat"
 
 &computerouternat.ComputeRouterNatRules {
 	Match: *string,
 	RuleNumber: *f64,
-	Action: github.com/cdktn-io/cdktn-provider-google-go/google/v22.computeRouterNat.ComputeRouterNatRulesAction,
+	Action: github.com/cdktn-io/cdktn-provider-google-go/compute/v23.computeRouterNat.ComputeRouterNatRulesAction,
 	Description: *string,
 }
 ```
@@ -2412,7 +2412,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.computeRouterNat.ComputeRouterNatRulesAction.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computerouternat"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computerouternat"
 
 &computerouternat.ComputeRouterNatRulesAction {
 	SourceNatActiveIps: *[]*string,
@@ -2507,7 +2507,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.computeRouterNat.ComputeRouterNatSubnetwork.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computerouternat"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computerouternat"
 
 &computerouternat.ComputeRouterNatSubnetwork {
 	Name: *string,
@@ -2577,7 +2577,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.computeRouterNat.ComputeRouterNatTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computerouternat"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computerouternat"
 
 &computerouternat.ComputeRouterNatTimeouts {
 	Create: *string,
@@ -2639,7 +2639,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.computeRouterNat.ComputeRouterNatLogConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computerouternat"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computerouternat"
 
 computerouternat.NewComputeRouterNatLogConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ComputeRouterNatLogConfigOutputReference
 ```
@@ -2932,7 +2932,7 @@ func InternalValue() ComputeRouterNatLogConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.computeRouterNat.ComputeRouterNatNat64SubnetworkList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computerouternat"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computerouternat"
 
 computerouternat.NewComputeRouterNatNat64SubnetworkList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) ComputeRouterNatNat64SubnetworkList
 ```
@@ -3092,7 +3092,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.computeRouterNat.ComputeRouterNatNat64SubnetworkOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computerouternat"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computerouternat"
 
 computerouternat.NewComputeRouterNatNat64SubnetworkOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) ComputeRouterNatNat64SubnetworkOutputReference
 ```
@@ -3381,7 +3381,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.computeRouterNat.ComputeRouterNatRulesActionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computerouternat"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computerouternat"
 
 computerouternat.NewComputeRouterNatRulesActionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ComputeRouterNatRulesActionOutputReference
 ```
@@ -3746,7 +3746,7 @@ func InternalValue() ComputeRouterNatRulesAction
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.computeRouterNat.ComputeRouterNatRulesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computerouternat"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computerouternat"
 
 computerouternat.NewComputeRouterNatRulesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) ComputeRouterNatRulesList
 ```
@@ -3906,7 +3906,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.computeRouterNat.ComputeRouterNatRulesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computerouternat"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computerouternat"
 
 computerouternat.NewComputeRouterNatRulesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) ComputeRouterNatRulesOutputReference
 ```
@@ -4288,7 +4288,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.computeRouterNat.ComputeRouterNatSubnetworkList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computerouternat"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computerouternat"
 
 computerouternat.NewComputeRouterNatSubnetworkList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) ComputeRouterNatSubnetworkList
 ```
@@ -4448,7 +4448,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.computeRouterNat.ComputeRouterNatSubnetworkOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computerouternat"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computerouternat"
 
 computerouternat.NewComputeRouterNatSubnetworkOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) ComputeRouterNatSubnetworkOutputReference
 ```
@@ -4788,7 +4788,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.computeRouterNat.ComputeRouterNatTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computerouternat"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computerouternat"
 
 computerouternat.NewComputeRouterNatTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ComputeRouterNatTimeoutsOutputReference
 ```

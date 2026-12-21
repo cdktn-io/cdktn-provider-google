@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cloudRunV2JobIamMember.CloudRunV2JobIamMember.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cloudrunv2jobiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/cloudrunv2/v23/cloudrunv2jobiammember"
 
 cloudrunv2jobiammember.NewCloudRunV2JobIamMember(scope Construct, id *string, config CloudRunV2JobIamMemberConfig) CloudRunV2JobIamMember
 ```
@@ -476,7 +476,7 @@ func ResetProject()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.cloudRunV2JobIamMember.CloudRunV2JobIamMember.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cloudrunv2jobiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/cloudrunv2/v23/cloudrunv2jobiammember"
 
 cloudrunv2jobiammember.CloudRunV2JobIamMember_IsConstruct(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.cloudRunV2JobIamMember.CloudRunV2JobIamMember.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cloudrunv2jobiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/cloudrunv2/v23/cloudrunv2jobiammember"
 
 cloudrunv2jobiammember.CloudRunV2JobIamMember_IsTerraformElement(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ cloudrunv2jobiammember.CloudRunV2JobIamMember_IsTerraformElement(x interface{}) 
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.cloudRunV2JobIamMember.CloudRunV2JobIamMember.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cloudrunv2jobiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/cloudrunv2/v23/cloudrunv2jobiammember"
 
 cloudrunv2jobiammember.CloudRunV2JobIamMember_IsTerraformResource(x interface{}) *bool
 ```
@@ -536,7 +536,7 @@ cloudrunv2jobiammember.CloudRunV2JobIamMember_IsTerraformResource(x interface{})
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.cloudRunV2JobIamMember.CloudRunV2JobIamMember.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cloudrunv2jobiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/cloudrunv2/v23/cloudrunv2jobiammember"
 
 cloudrunv2jobiammember.CloudRunV2JobIamMember_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -930,7 +930,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.cloudRunV2JobIamMember.CloudRunV2JobIamMemberCondition.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cloudrunv2jobiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/cloudrunv2/v23/cloudrunv2jobiammember"
 
 &cloudrunv2jobiammember.CloudRunV2JobIamMemberCondition {
 	Expression: *string,
@@ -990,7 +990,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.cloudRunV2JobIamMember.CloudRunV2JobIamMemberConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cloudrunv2jobiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/cloudrunv2/v23/cloudrunv2jobiammember"
 
 &cloudrunv2jobiammember.CloudRunV2JobIamMemberConfig {
 	Connection: interface{},
@@ -1003,7 +1003,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cloudrunv2jobiam
 	Member: *string,
 	Name: *string,
 	Role: *string,
-	Condition: github.com/cdktn-io/cdktn-provider-google-go/google/v22.cloudRunV2JobIamMember.CloudRunV2JobIamMemberCondition,
+	Condition: github.com/cdktn-io/cdktn-provider-google-go/cloudrunv2/v23.cloudRunV2JobIamMember.CloudRunV2JobIamMemberCondition,
 	Id: *string,
 	Location: *string,
 	Project: *string,
@@ -1197,7 +1197,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cloudRunV2JobIamMember.CloudRunV2JobIamMemberConditionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cloudrunv2jobiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/cloudrunv2/v23/cloudrunv2jobiammember"
 
 cloudrunv2jobiammember.NewCloudRunV2JobIamMemberConditionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CloudRunV2JobIamMemberConditionOutputReference
 ```

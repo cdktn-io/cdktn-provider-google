@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.designCenterSpace.DesignCenterSpace.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/designcenterspace"
+import "github.com/cdktn-io/cdktn-provider-google-go/designcenter/v23/designcenterspace"
 
 designcenterspace.NewDesignCenterSpace(scope Construct, id *string, config DesignCenterSpaceConfig) DesignCenterSpace
 ```
@@ -511,7 +511,7 @@ func ResetTimeouts()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.designCenterSpace.DesignCenterSpace.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/designcenterspace"
+import "github.com/cdktn-io/cdktn-provider-google-go/designcenter/v23/designcenterspace"
 
 designcenterspace.DesignCenterSpace_IsConstruct(x interface{}) *bool
 ```
@@ -543,7 +543,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.designCenterSpace.DesignCenterSpace.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/designcenterspace"
+import "github.com/cdktn-io/cdktn-provider-google-go/designcenter/v23/designcenterspace"
 
 designcenterspace.DesignCenterSpace_IsTerraformElement(x interface{}) *bool
 ```
@@ -557,7 +557,7 @@ designcenterspace.DesignCenterSpace_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.designCenterSpace.DesignCenterSpace.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/designcenterspace"
+import "github.com/cdktn-io/cdktn-provider-google-go/designcenter/v23/designcenterspace"
 
 designcenterspace.DesignCenterSpace_IsTerraformResource(x interface{}) *bool
 ```
@@ -571,7 +571,7 @@ designcenterspace.DesignCenterSpace_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.designCenterSpace.DesignCenterSpace.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/designcenterspace"
+import "github.com/cdktn-io/cdktn-provider-google-go/designcenter/v23/designcenterspace"
 
 designcenterspace.DesignCenterSpace_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1075,7 +1075,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.designCenterSpace.DesignCenterSpaceConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/designcenterspace"
+import "github.com/cdktn-io/cdktn-provider-google-go/designcenter/v23/designcenterspace"
 
 &designcenterspace.DesignCenterSpaceConfig {
 	Connection: interface{},
@@ -1095,7 +1095,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/designcenterspac
 	Id: *string,
 	Project: *string,
 	Tags: *map[string]*string,
-	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/google/v22.designCenterSpace.DesignCenterSpaceTimeouts,
+	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/designcenter/v23.designCenterSpace.DesignCenterSpaceTimeouts,
 }
 ```
 
@@ -1368,7 +1368,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.designCenterSpace.DesignCenterSpaceTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/designcenterspace"
+import "github.com/cdktn-io/cdktn-provider-google-go/designcenter/v23/designcenterspace"
 
 &designcenterspace.DesignCenterSpaceTimeouts {
 	Create: *string,
@@ -1430,7 +1430,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.designCenterSpace.DesignCenterSpaceTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/designcenterspace"
+import "github.com/cdktn-io/cdktn-provider-google-go/designcenter/v23/designcenterspace"
 
 designcenterspace.NewDesignCenterSpaceTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DesignCenterSpaceTimeoutsOutputReference
 ```

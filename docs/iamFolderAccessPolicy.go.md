@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.iamFolderAccessPolicy.IamFolderAccessPolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/iamfolderaccesspolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/iam3/v23/iamfolderaccesspolicy"
 
 iamfolderaccesspolicy.NewIamFolderAccessPolicy(scope Construct, id *string, config IamFolderAccessPolicyConfig) IamFolderAccessPolicy
 ```
@@ -503,7 +503,7 @@ func ResetTimeouts()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.iamFolderAccessPolicy.IamFolderAccessPolicy.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/iamfolderaccesspolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/iam3/v23/iamfolderaccesspolicy"
 
 iamfolderaccesspolicy.IamFolderAccessPolicy_IsConstruct(x interface{}) *bool
 ```
@@ -535,7 +535,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.iamFolderAccessPolicy.IamFolderAccessPolicy.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/iamfolderaccesspolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/iam3/v23/iamfolderaccesspolicy"
 
 iamfolderaccesspolicy.IamFolderAccessPolicy_IsTerraformElement(x interface{}) *bool
 ```
@@ -549,7 +549,7 @@ iamfolderaccesspolicy.IamFolderAccessPolicy_IsTerraformElement(x interface{}) *b
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.iamFolderAccessPolicy.IamFolderAccessPolicy.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/iamfolderaccesspolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/iam3/v23/iamfolderaccesspolicy"
 
 iamfolderaccesspolicy.IamFolderAccessPolicy_IsTerraformResource(x interface{}) *bool
 ```
@@ -563,7 +563,7 @@ iamfolderaccesspolicy.IamFolderAccessPolicy_IsTerraformResource(x interface{}) *
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.iamFolderAccessPolicy.IamFolderAccessPolicy.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/iamfolderaccesspolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/iam3/v23/iamfolderaccesspolicy"
 
 iamfolderaccesspolicy.IamFolderAccessPolicy_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1056,7 +1056,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.iamFolderAccessPolicy.IamFolderAccessPolicyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/iamfolderaccesspolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/iam3/v23/iamfolderaccesspolicy"
 
 &iamfolderaccesspolicy.IamFolderAccessPolicyConfig {
 	Connection: interface{},
@@ -1071,10 +1071,10 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/iamfolderaccessp
 	Location: *string,
 	Annotations: *map[string]*string,
 	DeletionPolicy: *string,
-	Details: github.com/cdktn-io/cdktn-provider-google-go/google/v22.iamFolderAccessPolicy.IamFolderAccessPolicyDetails,
+	Details: github.com/cdktn-io/cdktn-provider-google-go/iam3/v23.iamFolderAccessPolicy.IamFolderAccessPolicyDetails,
 	DisplayName: *string,
 	Id: *string,
-	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/google/v22.iamFolderAccessPolicy.IamFolderAccessPolicyTimeouts,
+	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/iam3/v23.iamFolderAccessPolicy.IamFolderAccessPolicyTimeouts,
 }
 ```
 
@@ -1318,7 +1318,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.iamFolderAccessPolicy.IamFolderAccessPolicyDetails.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/iamfolderaccesspolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/iam3/v23/iamfolderaccesspolicy"
 
 &iamfolderaccesspolicy.IamFolderAccessPolicyDetails {
 	Rules: interface{},
@@ -1352,11 +1352,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.iamFolderAccessPolicy.IamFolderAccessPolicyDetailsRules.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/iamfolderaccesspolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/iam3/v23/iamfolderaccesspolicy"
 
 &iamfolderaccesspolicy.IamFolderAccessPolicyDetailsRules {
 	Effect: *string,
-	Operation: github.com/cdktn-io/cdktn-provider-google-go/google/v22.iamFolderAccessPolicy.IamFolderAccessPolicyDetailsRulesOperation,
+	Operation: github.com/cdktn-io/cdktn-provider-google-go/iam3/v23.iamFolderAccessPolicy.IamFolderAccessPolicyDetailsRulesOperation,
 	Principals: *[]*string,
 	Conditions: interface{},
 	Description: *string,
@@ -1504,7 +1504,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.iamFolderAccessPolicy.IamFolderAccessPolicyDetailsRulesConditions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/iamfolderaccesspolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/iam3/v23/iamfolderaccesspolicy"
 
 &iamfolderaccesspolicy.IamFolderAccessPolicyDetailsRulesConditions {
 	Service: *string,
@@ -1552,7 +1552,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.iamFolderAccessPolicy.IamFolderAccessPolicyDetailsRulesOperation.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/iamfolderaccesspolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/iam3/v23/iamfolderaccesspolicy"
 
 &iamfolderaccesspolicy.IamFolderAccessPolicyDetailsRulesOperation {
 	Permissions: *[]*string,
@@ -1615,7 +1615,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.iamFolderAccessPolicy.IamFolderAccessPolicyTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/iamfolderaccesspolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/iam3/v23/iamfolderaccesspolicy"
 
 &iamfolderaccesspolicy.IamFolderAccessPolicyTimeouts {
 	Create: *string,
@@ -1677,7 +1677,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.iamFolderAccessPolicy.IamFolderAccessPolicyDetailsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/iamfolderaccesspolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/iam3/v23/iamfolderaccesspolicy"
 
 iamfolderaccesspolicy.NewIamFolderAccessPolicyDetailsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) IamFolderAccessPolicyDetailsOutputReference
 ```
@@ -1961,7 +1961,7 @@ func InternalValue() IamFolderAccessPolicyDetails
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.iamFolderAccessPolicy.IamFolderAccessPolicyDetailsRulesConditionsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/iamfolderaccesspolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/iam3/v23/iamfolderaccesspolicy"
 
 iamfolderaccesspolicy.NewIamFolderAccessPolicyDetailsRulesConditionsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) IamFolderAccessPolicyDetailsRulesConditionsList
 ```
@@ -2121,7 +2121,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.iamFolderAccessPolicy.IamFolderAccessPolicyDetailsRulesConditionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/iamfolderaccesspolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/iam3/v23/iamfolderaccesspolicy"
 
 iamfolderaccesspolicy.NewIamFolderAccessPolicyDetailsRulesConditionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) IamFolderAccessPolicyDetailsRulesConditionsOutputReference
 ```
@@ -2439,7 +2439,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.iamFolderAccessPolicy.IamFolderAccessPolicyDetailsRulesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/iamfolderaccesspolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/iam3/v23/iamfolderaccesspolicy"
 
 iamfolderaccesspolicy.NewIamFolderAccessPolicyDetailsRulesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) IamFolderAccessPolicyDetailsRulesList
 ```
@@ -2599,7 +2599,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.iamFolderAccessPolicy.IamFolderAccessPolicyDetailsRulesOperationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/iamfolderaccesspolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/iam3/v23/iamfolderaccesspolicy"
 
 iamfolderaccesspolicy.NewIamFolderAccessPolicyDetailsRulesOperationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) IamFolderAccessPolicyDetailsRulesOperationOutputReference
 ```
@@ -2899,7 +2899,7 @@ func InternalValue() IamFolderAccessPolicyDetailsRulesOperation
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.iamFolderAccessPolicy.IamFolderAccessPolicyDetailsRulesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/iamfolderaccesspolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/iam3/v23/iamfolderaccesspolicy"
 
 iamfolderaccesspolicy.NewIamFolderAccessPolicyDetailsRulesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) IamFolderAccessPolicyDetailsRulesOutputReference
 ```
@@ -3345,7 +3345,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.iamFolderAccessPolicy.IamFolderAccessPolicyTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/iamfolderaccesspolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/iam3/v23/iamfolderaccesspolicy"
 
 iamfolderaccesspolicy.NewIamFolderAccessPolicyTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) IamFolderAccessPolicyTimeoutsOutputReference
 ```

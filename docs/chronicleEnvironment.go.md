@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.chronicleEnvironment.ChronicleEnvironment.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/chronicleenvironment"
+import "github.com/cdktn-io/cdktn-provider-google-go/chronicle/v23/chronicleenvironment"
 
 chronicleenvironment.NewChronicleEnvironment(scope Construct, id *string, config ChronicleEnvironmentConfig) ChronicleEnvironment
 ```
@@ -545,7 +545,7 @@ func ResetWeight()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.chronicleEnvironment.ChronicleEnvironment.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/chronicleenvironment"
+import "github.com/cdktn-io/cdktn-provider-google-go/chronicle/v23/chronicleenvironment"
 
 chronicleenvironment.ChronicleEnvironment_IsConstruct(x interface{}) *bool
 ```
@@ -577,7 +577,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.chronicleEnvironment.ChronicleEnvironment.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/chronicleenvironment"
+import "github.com/cdktn-io/cdktn-provider-google-go/chronicle/v23/chronicleenvironment"
 
 chronicleenvironment.ChronicleEnvironment_IsTerraformElement(x interface{}) *bool
 ```
@@ -591,7 +591,7 @@ chronicleenvironment.ChronicleEnvironment_IsTerraformElement(x interface{}) *boo
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.chronicleEnvironment.ChronicleEnvironment.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/chronicleenvironment"
+import "github.com/cdktn-io/cdktn-provider-google-go/chronicle/v23/chronicleenvironment"
 
 chronicleenvironment.ChronicleEnvironment_IsTerraformResource(x interface{}) *bool
 ```
@@ -605,7 +605,7 @@ chronicleenvironment.ChronicleEnvironment_IsTerraformResource(x interface{}) *bo
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.chronicleEnvironment.ChronicleEnvironment.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/chronicleenvironment"
+import "github.com/cdktn-io/cdktn-provider-google-go/chronicle/v23/chronicleenvironment"
 
 chronicleenvironment.ChronicleEnvironment_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1296,7 +1296,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.chronicleEnvironment.ChronicleEnvironmentConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/chronicleenvironment"
+import "github.com/cdktn-io/cdktn-provider-google-go/chronicle/v23/chronicleenvironment"
 
 &chronicleenvironment.ChronicleEnvironmentConfig {
 	Connection: interface{},
@@ -1324,7 +1324,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/chronicleenviron
 	InstanceUri: *string,
 	ParallelInstance: *string,
 	Project: *string,
-	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/google/v22.chronicleEnvironment.ChronicleEnvironmentTimeouts,
+	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/chronicle/v23.chronicleEnvironment.ChronicleEnvironmentTimeouts,
 	Weight: *f64,
 }
 ```
@@ -1733,7 +1733,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.chronicleEnvironment.ChronicleEnvironmentDynamicParameters.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/chronicleenvironment"
+import "github.com/cdktn-io/cdktn-provider-google-go/chronicle/v23/chronicleenvironment"
 
 &chronicleenvironment.ChronicleEnvironmentDynamicParameters {
 	DynamicParameterId: *f64,
@@ -1783,7 +1783,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.chronicleEnvironment.ChronicleEnvironmentTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/chronicleenvironment"
+import "github.com/cdktn-io/cdktn-provider-google-go/chronicle/v23/chronicleenvironment"
 
 &chronicleenvironment.ChronicleEnvironmentTimeouts {
 	Create: *string,
@@ -1845,7 +1845,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.chronicleEnvironment.ChronicleEnvironmentDynamicParametersList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/chronicleenvironment"
+import "github.com/cdktn-io/cdktn-provider-google-go/chronicle/v23/chronicleenvironment"
 
 chronicleenvironment.NewChronicleEnvironmentDynamicParametersList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) ChronicleEnvironmentDynamicParametersList
 ```
@@ -2005,7 +2005,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.chronicleEnvironment.ChronicleEnvironmentDynamicParametersOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/chronicleenvironment"
+import "github.com/cdktn-io/cdktn-provider-google-go/chronicle/v23/chronicleenvironment"
 
 chronicleenvironment.NewChronicleEnvironmentDynamicParametersOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) ChronicleEnvironmentDynamicParametersOutputReference
 ```
@@ -2327,7 +2327,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.chronicleEnvironment.ChronicleEnvironmentTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/chronicleenvironment"
+import "github.com/cdktn-io/cdktn-provider-google-go/chronicle/v23/chronicleenvironment"
 
 chronicleenvironment.NewChronicleEnvironmentTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ChronicleEnvironmentTimeoutsOutputReference
 ```

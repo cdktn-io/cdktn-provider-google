@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.geminiRepositoryGroupIamPolicy.GeminiRepositoryGroupIamPolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/geminirepositorygroupiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/gemini/v23/geminirepositorygroupiampolicy"
 
 geminirepositorygroupiampolicy.NewGeminiRepositoryGroupIamPolicy(scope Construct, id *string, config GeminiRepositoryGroupIamPolicyConfig) GeminiRepositoryGroupIamPolicy
 ```
@@ -456,7 +456,7 @@ func ResetProject()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.geminiRepositoryGroupIamPolicy.GeminiRepositoryGroupIamPolicy.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/geminirepositorygroupiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/gemini/v23/geminirepositorygroupiampolicy"
 
 geminirepositorygroupiampolicy.GeminiRepositoryGroupIamPolicy_IsConstruct(x interface{}) *bool
 ```
@@ -488,7 +488,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.geminiRepositoryGroupIamPolicy.GeminiRepositoryGroupIamPolicy.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/geminirepositorygroupiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/gemini/v23/geminirepositorygroupiampolicy"
 
 geminirepositorygroupiampolicy.GeminiRepositoryGroupIamPolicy_IsTerraformElement(x interface{}) *bool
 ```
@@ -502,7 +502,7 @@ geminirepositorygroupiampolicy.GeminiRepositoryGroupIamPolicy_IsTerraformElement
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.geminiRepositoryGroupIamPolicy.GeminiRepositoryGroupIamPolicy.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/geminirepositorygroupiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/gemini/v23/geminirepositorygroupiampolicy"
 
 geminirepositorygroupiampolicy.GeminiRepositoryGroupIamPolicy_IsTerraformResource(x interface{}) *bool
 ```
@@ -516,7 +516,7 @@ geminirepositorygroupiampolicy.GeminiRepositoryGroupIamPolicy_IsTerraformResourc
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.geminiRepositoryGroupIamPolicy.GeminiRepositoryGroupIamPolicy.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/geminirepositorygroupiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/gemini/v23/geminirepositorygroupiampolicy"
 
 geminirepositorygroupiampolicy.GeminiRepositoryGroupIamPolicy_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -888,7 +888,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.geminiRepositoryGroupIamPolicy.GeminiRepositoryGroupIamPolicyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/geminirepositorygroupiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/gemini/v23/geminirepositorygroupiampolicy"
 
 &geminirepositorygroupiampolicy.GeminiRepositoryGroupIamPolicyConfig {
 	Connection: interface{},

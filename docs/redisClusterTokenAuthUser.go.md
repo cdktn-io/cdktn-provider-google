@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.redisClusterTokenAuthUser.RedisClusterTokenAuthUser.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/redisclustertokenauthuser"
+import "github.com/cdktn-io/cdktn-provider-google-go/redis/v23/redisclustertokenauthuser"
 
 redisclustertokenauthuser.NewRedisClusterTokenAuthUser(scope Construct, id *string, config RedisClusterTokenAuthUserConfig) RedisClusterTokenAuthUser
 ```
@@ -483,7 +483,7 @@ func ResetTimeouts()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.redisClusterTokenAuthUser.RedisClusterTokenAuthUser.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/redisclustertokenauthuser"
+import "github.com/cdktn-io/cdktn-provider-google-go/redis/v23/redisclustertokenauthuser"
 
 redisclustertokenauthuser.RedisClusterTokenAuthUser_IsConstruct(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.redisClusterTokenAuthUser.RedisClusterTokenAuthUser.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/redisclustertokenauthuser"
+import "github.com/cdktn-io/cdktn-provider-google-go/redis/v23/redisclustertokenauthuser"
 
 redisclustertokenauthuser.RedisClusterTokenAuthUser_IsTerraformElement(x interface{}) *bool
 ```
@@ -529,7 +529,7 @@ redisclustertokenauthuser.RedisClusterTokenAuthUser_IsTerraformElement(x interfa
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.redisClusterTokenAuthUser.RedisClusterTokenAuthUser.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/redisclustertokenauthuser"
+import "github.com/cdktn-io/cdktn-provider-google-go/redis/v23/redisclustertokenauthuser"
 
 redisclustertokenauthuser.RedisClusterTokenAuthUser_IsTerraformResource(x interface{}) *bool
 ```
@@ -543,7 +543,7 @@ redisclustertokenauthuser.RedisClusterTokenAuthUser_IsTerraformResource(x interf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.redisClusterTokenAuthUser.RedisClusterTokenAuthUser.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/redisclustertokenauthuser"
+import "github.com/cdktn-io/cdktn-provider-google-go/redis/v23/redisclustertokenauthuser"
 
 redisclustertokenauthuser.RedisClusterTokenAuthUser_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -948,7 +948,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.redisClusterTokenAuthUser.RedisClusterTokenAuthUserConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/redisclustertokenauthuser"
+import "github.com/cdktn-io/cdktn-provider-google-go/redis/v23/redisclustertokenauthuser"
 
 &redisclustertokenauthuser.RedisClusterTokenAuthUserConfig {
 	Connection: interface{},
@@ -964,7 +964,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/redisclustertoke
 	Id: *string,
 	Project: *string,
 	Region: *string,
-	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/google/v22.redisClusterTokenAuthUser.RedisClusterTokenAuthUserTimeouts,
+	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/redis/v23.redisClusterTokenAuthUser.RedisClusterTokenAuthUserTimeouts,
 }
 ```
 
@@ -1168,7 +1168,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.redisClusterTokenAuthUser.RedisClusterTokenAuthUserTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/redisclustertokenauthuser"
+import "github.com/cdktn-io/cdktn-provider-google-go/redis/v23/redisclustertokenauthuser"
 
 &redisclustertokenauthuser.RedisClusterTokenAuthUserTimeouts {
 	Create: *string,
@@ -1216,7 +1216,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.redisClusterTokenAuthUser.RedisClusterTokenAuthUserTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/redisclustertokenauthuser"
+import "github.com/cdktn-io/cdktn-provider-google-go/redis/v23/redisclustertokenauthuser"
 
 redisclustertokenauthuser.NewRedisClusterTokenAuthUserTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) RedisClusterTokenAuthUserTimeoutsOutputReference
 ```

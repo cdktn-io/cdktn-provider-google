@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleIamWorkloadIdentityPoolOpenidConfig.DataGoogleIamWorkloadIdentityPoolOpenidConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleiamworkloadidentitypoolopenidconfig"
+import "github.com/cdktn-io/cdktn-provider-google-go/iambeta/v23/datagoogleiamworkloadidentitypoolopenidconfig"
 
 datagoogleiamworkloadidentitypoolopenidconfig.NewDataGoogleIamWorkloadIdentityPoolOpenidConfig(scope Construct, id *string, config DataGoogleIamWorkloadIdentityPoolOpenidConfigConfig) DataGoogleIamWorkloadIdentityPoolOpenidConfig
 ```
@@ -340,7 +340,7 @@ func ResetId()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.dataGoogleIamWorkloadIdentityPoolOpenidConfig.DataGoogleIamWorkloadIdentityPoolOpenidConfig.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleiamworkloadidentitypoolopenidconfig"
+import "github.com/cdktn-io/cdktn-provider-google-go/iambeta/v23/datagoogleiamworkloadidentitypoolopenidconfig"
 
 datagoogleiamworkloadidentitypoolopenidconfig.DataGoogleIamWorkloadIdentityPoolOpenidConfig_IsConstruct(x interface{}) *bool
 ```
@@ -372,7 +372,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.dataGoogleIamWorkloadIdentityPoolOpenidConfig.DataGoogleIamWorkloadIdentityPoolOpenidConfig.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleiamworkloadidentitypoolopenidconfig"
+import "github.com/cdktn-io/cdktn-provider-google-go/iambeta/v23/datagoogleiamworkloadidentitypoolopenidconfig"
 
 datagoogleiamworkloadidentitypoolopenidconfig.DataGoogleIamWorkloadIdentityPoolOpenidConfig_IsTerraformElement(x interface{}) *bool
 ```
@@ -386,7 +386,7 @@ datagoogleiamworkloadidentitypoolopenidconfig.DataGoogleIamWorkloadIdentityPoolO
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-google.dataGoogleIamWorkloadIdentityPoolOpenidConfig.DataGoogleIamWorkloadIdentityPoolOpenidConfig.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleiamworkloadidentitypoolopenidconfig"
+import "github.com/cdktn-io/cdktn-provider-google-go/iambeta/v23/datagoogleiamworkloadidentitypoolopenidconfig"
 
 datagoogleiamworkloadidentitypoolopenidconfig.DataGoogleIamWorkloadIdentityPoolOpenidConfig_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -400,7 +400,7 @@ datagoogleiamworkloadidentitypoolopenidconfig.DataGoogleIamWorkloadIdentityPoolO
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.dataGoogleIamWorkloadIdentityPoolOpenidConfig.DataGoogleIamWorkloadIdentityPoolOpenidConfig.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleiamworkloadidentitypoolopenidconfig"
+import "github.com/cdktn-io/cdktn-provider-google-go/iambeta/v23/datagoogleiamworkloadidentitypoolopenidconfig"
 
 datagoogleiamworkloadidentitypoolopenidconfig.DataGoogleIamWorkloadIdentityPoolOpenidConfig_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -728,7 +728,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dataGoogleIamWorkloadIdentityPoolOpenidConfig.DataGoogleIamWorkloadIdentityPoolOpenidConfigConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleiamworkloadidentitypoolopenidconfig"
+import "github.com/cdktn-io/cdktn-provider-google-go/iambeta/v23/datagoogleiamworkloadidentitypoolopenidconfig"
 
 &datagoogleiamworkloadidentitypoolopenidconfig.DataGoogleIamWorkloadIdentityPoolOpenidConfigConfig {
 	Connection: interface{},

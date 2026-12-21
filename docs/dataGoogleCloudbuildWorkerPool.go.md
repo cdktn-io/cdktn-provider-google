@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudbuildWorkerPool.DataGoogleCloudbuildWorkerPool.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglecloudbuildworkerpool"
+import "github.com/cdktn-io/cdktn-provider-google-go/cloudbuild/v23/datagooglecloudbuildworkerpool"
 
 datagooglecloudbuildworkerpool.NewDataGoogleCloudbuildWorkerPool(scope Construct, id *string, config DataGoogleCloudbuildWorkerPoolConfig) DataGoogleCloudbuildWorkerPool
 ```
@@ -347,7 +347,7 @@ func ResetProject()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.dataGoogleCloudbuildWorkerPool.DataGoogleCloudbuildWorkerPool.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglecloudbuildworkerpool"
+import "github.com/cdktn-io/cdktn-provider-google-go/cloudbuild/v23/datagooglecloudbuildworkerpool"
 
 datagooglecloudbuildworkerpool.DataGoogleCloudbuildWorkerPool_IsConstruct(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.dataGoogleCloudbuildWorkerPool.DataGoogleCloudbuildWorkerPool.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglecloudbuildworkerpool"
+import "github.com/cdktn-io/cdktn-provider-google-go/cloudbuild/v23/datagooglecloudbuildworkerpool"
 
 datagooglecloudbuildworkerpool.DataGoogleCloudbuildWorkerPool_IsTerraformElement(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ datagooglecloudbuildworkerpool.DataGoogleCloudbuildWorkerPool_IsTerraformElement
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-google.dataGoogleCloudbuildWorkerPool.DataGoogleCloudbuildWorkerPool.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglecloudbuildworkerpool"
+import "github.com/cdktn-io/cdktn-provider-google-go/cloudbuild/v23/datagooglecloudbuildworkerpool"
 
 datagooglecloudbuildworkerpool.DataGoogleCloudbuildWorkerPool_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -407,7 +407,7 @@ datagooglecloudbuildworkerpool.DataGoogleCloudbuildWorkerPool_IsTerraformDataSou
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.dataGoogleCloudbuildWorkerPool.DataGoogleCloudbuildWorkerPool.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglecloudbuildworkerpool"
+import "github.com/cdktn-io/cdktn-provider-google-go/cloudbuild/v23/datagooglecloudbuildworkerpool"
 
 datagooglecloudbuildworkerpool.DataGoogleCloudbuildWorkerPool_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -834,7 +834,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dataGoogleCloudbuildWorkerPool.DataGoogleCloudbuildWorkerPoolConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglecloudbuildworkerpool"
+import "github.com/cdktn-io/cdktn-provider-google-go/cloudbuild/v23/datagooglecloudbuildworkerpool"
 
 &datagooglecloudbuildworkerpool.DataGoogleCloudbuildWorkerPoolConfig {
 	Connection: interface{},
@@ -1001,7 +1001,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dataGoogleCloudbuildWorkerPool.DataGoogleCloudbuildWorkerPoolNetworkConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglecloudbuildworkerpool"
+import "github.com/cdktn-io/cdktn-provider-google-go/cloudbuild/v23/datagooglecloudbuildworkerpool"
 
 &datagooglecloudbuildworkerpool.DataGoogleCloudbuildWorkerPoolNetworkConfig {
 
@@ -1014,7 +1014,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglecloudb
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dataGoogleCloudbuildWorkerPool.DataGoogleCloudbuildWorkerPoolPrivateServiceConnect.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglecloudbuildworkerpool"
+import "github.com/cdktn-io/cdktn-provider-google-go/cloudbuild/v23/datagooglecloudbuildworkerpool"
 
 &datagooglecloudbuildworkerpool.DataGoogleCloudbuildWorkerPoolPrivateServiceConnect {
 
@@ -1027,7 +1027,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglecloudb
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dataGoogleCloudbuildWorkerPool.DataGoogleCloudbuildWorkerPoolWorkerConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglecloudbuildworkerpool"
+import "github.com/cdktn-io/cdktn-provider-google-go/cloudbuild/v23/datagooglecloudbuildworkerpool"
 
 &datagooglecloudbuildworkerpool.DataGoogleCloudbuildWorkerPoolWorkerConfig {
 
@@ -1042,7 +1042,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglecloudb
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudbuildWorkerPool.DataGoogleCloudbuildWorkerPoolNetworkConfigList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglecloudbuildworkerpool"
+import "github.com/cdktn-io/cdktn-provider-google-go/cloudbuild/v23/datagooglecloudbuildworkerpool"
 
 datagooglecloudbuildworkerpool.NewDataGoogleCloudbuildWorkerPoolNetworkConfigList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataGoogleCloudbuildWorkerPoolNetworkConfigList
 ```
@@ -1191,7 +1191,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudbuildWorkerPool.DataGoogleCloudbuildWorkerPoolNetworkConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglecloudbuildworkerpool"
+import "github.com/cdktn-io/cdktn-provider-google-go/cloudbuild/v23/datagooglecloudbuildworkerpool"
 
 datagooglecloudbuildworkerpool.NewDataGoogleCloudbuildWorkerPoolNetworkConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataGoogleCloudbuildWorkerPoolNetworkConfigOutputReference
 ```
@@ -1480,7 +1480,7 @@ func InternalValue() DataGoogleCloudbuildWorkerPoolNetworkConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudbuildWorkerPool.DataGoogleCloudbuildWorkerPoolPrivateServiceConnectList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglecloudbuildworkerpool"
+import "github.com/cdktn-io/cdktn-provider-google-go/cloudbuild/v23/datagooglecloudbuildworkerpool"
 
 datagooglecloudbuildworkerpool.NewDataGoogleCloudbuildWorkerPoolPrivateServiceConnectList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataGoogleCloudbuildWorkerPoolPrivateServiceConnectList
 ```
@@ -1629,7 +1629,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudbuildWorkerPool.DataGoogleCloudbuildWorkerPoolPrivateServiceConnectOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglecloudbuildworkerpool"
+import "github.com/cdktn-io/cdktn-provider-google-go/cloudbuild/v23/datagooglecloudbuildworkerpool"
 
 datagooglecloudbuildworkerpool.NewDataGoogleCloudbuildWorkerPoolPrivateServiceConnectOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataGoogleCloudbuildWorkerPoolPrivateServiceConnectOutputReference
 ```
@@ -1918,7 +1918,7 @@ func InternalValue() DataGoogleCloudbuildWorkerPoolPrivateServiceConnect
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudbuildWorkerPool.DataGoogleCloudbuildWorkerPoolWorkerConfigList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglecloudbuildworkerpool"
+import "github.com/cdktn-io/cdktn-provider-google-go/cloudbuild/v23/datagooglecloudbuildworkerpool"
 
 datagooglecloudbuildworkerpool.NewDataGoogleCloudbuildWorkerPoolWorkerConfigList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataGoogleCloudbuildWorkerPoolWorkerConfigList
 ```
@@ -2067,7 +2067,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudbuildWorkerPool.DataGoogleCloudbuildWorkerPoolWorkerConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglecloudbuildworkerpool"
+import "github.com/cdktn-io/cdktn-provider-google-go/cloudbuild/v23/datagooglecloudbuildworkerpool"
 
 datagooglecloudbuildworkerpool.NewDataGoogleCloudbuildWorkerPoolWorkerConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataGoogleCloudbuildWorkerPoolWorkerConfigOutputReference
 ```

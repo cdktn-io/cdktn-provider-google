@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleRedisClusterTokenAuthUser.DataGoogleRedisClusterTokenAuthUser.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleredisclustertokenauthuser"
+import "github.com/cdktn-io/cdktn-provider-google-go/redis/v23/datagoogleredisclustertokenauthuser"
 
 datagoogleredisclustertokenauthuser.NewDataGoogleRedisClusterTokenAuthUser(scope Construct, id *string, config DataGoogleRedisClusterTokenAuthUserConfig) DataGoogleRedisClusterTokenAuthUser
 ```
@@ -354,7 +354,7 @@ func ResetRegion()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.dataGoogleRedisClusterTokenAuthUser.DataGoogleRedisClusterTokenAuthUser.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleredisclustertokenauthuser"
+import "github.com/cdktn-io/cdktn-provider-google-go/redis/v23/datagoogleredisclustertokenauthuser"
 
 datagoogleredisclustertokenauthuser.DataGoogleRedisClusterTokenAuthUser_IsConstruct(x interface{}) *bool
 ```
@@ -386,7 +386,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.dataGoogleRedisClusterTokenAuthUser.DataGoogleRedisClusterTokenAuthUser.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleredisclustertokenauthuser"
+import "github.com/cdktn-io/cdktn-provider-google-go/redis/v23/datagoogleredisclustertokenauthuser"
 
 datagoogleredisclustertokenauthuser.DataGoogleRedisClusterTokenAuthUser_IsTerraformElement(x interface{}) *bool
 ```
@@ -400,7 +400,7 @@ datagoogleredisclustertokenauthuser.DataGoogleRedisClusterTokenAuthUser_IsTerraf
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-google.dataGoogleRedisClusterTokenAuthUser.DataGoogleRedisClusterTokenAuthUser.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleredisclustertokenauthuser"
+import "github.com/cdktn-io/cdktn-provider-google-go/redis/v23/datagoogleredisclustertokenauthuser"
 
 datagoogleredisclustertokenauthuser.DataGoogleRedisClusterTokenAuthUser_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -414,7 +414,7 @@ datagoogleredisclustertokenauthuser.DataGoogleRedisClusterTokenAuthUser_IsTerraf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.dataGoogleRedisClusterTokenAuthUser.DataGoogleRedisClusterTokenAuthUser.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleredisclustertokenauthuser"
+import "github.com/cdktn-io/cdktn-provider-google-go/redis/v23/datagoogleredisclustertokenauthuser"
 
 datagoogleredisclustertokenauthuser.DataGoogleRedisClusterTokenAuthUser_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -764,7 +764,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dataGoogleRedisClusterTokenAuthUser.DataGoogleRedisClusterTokenAuthUserConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleredisclustertokenauthuser"
+import "github.com/cdktn-io/cdktn-provider-google-go/redis/v23/datagoogleredisclustertokenauthuser"
 
 &datagoogleredisclustertokenauthuser.DataGoogleRedisClusterTokenAuthUserConfig {
 	Connection: interface{},

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleDataCatalogPolicyTagIamPolicy.DataGoogleDataCatalogPolicyTagIamPolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogledatacatalogpolicytagiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/datacatalog/v23/datagoogledatacatalogpolicytagiampolicy"
 
 datagoogledatacatalogpolicytagiampolicy.NewDataGoogleDataCatalogPolicyTagIamPolicy(scope Construct, id *string, config DataGoogleDataCatalogPolicyTagIamPolicyConfig) DataGoogleDataCatalogPolicyTagIamPolicy
 ```
@@ -340,7 +340,7 @@ func ResetId()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.dataGoogleDataCatalogPolicyTagIamPolicy.DataGoogleDataCatalogPolicyTagIamPolicy.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogledatacatalogpolicytagiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/datacatalog/v23/datagoogledatacatalogpolicytagiampolicy"
 
 datagoogledatacatalogpolicytagiampolicy.DataGoogleDataCatalogPolicyTagIamPolicy_IsConstruct(x interface{}) *bool
 ```
@@ -372,7 +372,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.dataGoogleDataCatalogPolicyTagIamPolicy.DataGoogleDataCatalogPolicyTagIamPolicy.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogledatacatalogpolicytagiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/datacatalog/v23/datagoogledatacatalogpolicytagiampolicy"
 
 datagoogledatacatalogpolicytagiampolicy.DataGoogleDataCatalogPolicyTagIamPolicy_IsTerraformElement(x interface{}) *bool
 ```
@@ -386,7 +386,7 @@ datagoogledatacatalogpolicytagiampolicy.DataGoogleDataCatalogPolicyTagIamPolicy_
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-google.dataGoogleDataCatalogPolicyTagIamPolicy.DataGoogleDataCatalogPolicyTagIamPolicy.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogledatacatalogpolicytagiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/datacatalog/v23/datagoogledatacatalogpolicytagiampolicy"
 
 datagoogledatacatalogpolicytagiampolicy.DataGoogleDataCatalogPolicyTagIamPolicy_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -400,7 +400,7 @@ datagoogledatacatalogpolicytagiampolicy.DataGoogleDataCatalogPolicyTagIamPolicy_
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.dataGoogleDataCatalogPolicyTagIamPolicy.DataGoogleDataCatalogPolicyTagIamPolicy.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogledatacatalogpolicytagiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/datacatalog/v23/datagoogledatacatalogpolicytagiampolicy"
 
 datagoogledatacatalogpolicytagiampolicy.DataGoogleDataCatalogPolicyTagIamPolicy_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -673,7 +673,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dataGoogleDataCatalogPolicyTagIamPolicy.DataGoogleDataCatalogPolicyTagIamPolicyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogledatacatalogpolicytagiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/datacatalog/v23/datagoogledatacatalogpolicytagiampolicy"
 
 &datagoogledatacatalogpolicytagiampolicy.DataGoogleDataCatalogPolicyTagIamPolicyConfig {
 	Connection: interface{},

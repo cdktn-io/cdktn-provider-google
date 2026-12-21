@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataprocClusterIamPolicy.DataprocClusterIamPolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataprocclusteriampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataproc/v23/dataprocclusteriampolicy"
 
 dataprocclusteriampolicy.NewDataprocClusterIamPolicy(scope Construct, id *string, config DataprocClusterIamPolicyConfig) DataprocClusterIamPolicy
 ```
@@ -456,7 +456,7 @@ func ResetRegion()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.dataprocClusterIamPolicy.DataprocClusterIamPolicy.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataprocclusteriampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataproc/v23/dataprocclusteriampolicy"
 
 dataprocclusteriampolicy.DataprocClusterIamPolicy_IsConstruct(x interface{}) *bool
 ```
@@ -488,7 +488,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.dataprocClusterIamPolicy.DataprocClusterIamPolicy.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataprocclusteriampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataproc/v23/dataprocclusteriampolicy"
 
 dataprocclusteriampolicy.DataprocClusterIamPolicy_IsTerraformElement(x interface{}) *bool
 ```
@@ -502,7 +502,7 @@ dataprocclusteriampolicy.DataprocClusterIamPolicy_IsTerraformElement(x interface
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.dataprocClusterIamPolicy.DataprocClusterIamPolicy.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataprocclusteriampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataproc/v23/dataprocclusteriampolicy"
 
 dataprocclusteriampolicy.DataprocClusterIamPolicy_IsTerraformResource(x interface{}) *bool
 ```
@@ -516,7 +516,7 @@ dataprocclusteriampolicy.DataprocClusterIamPolicy_IsTerraformResource(x interfac
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.dataprocClusterIamPolicy.DataprocClusterIamPolicy.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataprocclusteriampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataproc/v23/dataprocclusteriampolicy"
 
 dataprocclusteriampolicy.DataprocClusterIamPolicy_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -866,7 +866,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dataprocClusterIamPolicy.DataprocClusterIamPolicyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataprocclusteriampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataproc/v23/dataprocclusteriampolicy"
 
 &dataprocclusteriampolicy.DataprocClusterIamPolicyConfig {
 	Connection: interface{},

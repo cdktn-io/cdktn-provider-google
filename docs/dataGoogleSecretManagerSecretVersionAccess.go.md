@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleSecretManagerSecretVersionAccess.DataGoogleSecretManagerSecretVersionAccess.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglesecretmanagersecretversionaccess"
+import "github.com/cdktn-io/cdktn-provider-google-go/secretmanager/v23/datagooglesecretmanagersecretversionaccess"
 
 datagooglesecretmanagersecretversionaccess.NewDataGoogleSecretManagerSecretVersionAccess(scope Construct, id *string, config DataGoogleSecretManagerSecretVersionAccessConfig) DataGoogleSecretManagerSecretVersionAccess
 ```
@@ -361,7 +361,7 @@ func ResetVersion()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.dataGoogleSecretManagerSecretVersionAccess.DataGoogleSecretManagerSecretVersionAccess.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglesecretmanagersecretversionaccess"
+import "github.com/cdktn-io/cdktn-provider-google-go/secretmanager/v23/datagooglesecretmanagersecretversionaccess"
 
 datagooglesecretmanagersecretversionaccess.DataGoogleSecretManagerSecretVersionAccess_IsConstruct(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.dataGoogleSecretManagerSecretVersionAccess.DataGoogleSecretManagerSecretVersionAccess.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglesecretmanagersecretversionaccess"
+import "github.com/cdktn-io/cdktn-provider-google-go/secretmanager/v23/datagooglesecretmanagersecretversionaccess"
 
 datagooglesecretmanagersecretversionaccess.DataGoogleSecretManagerSecretVersionAccess_IsTerraformElement(x interface{}) *bool
 ```
@@ -407,7 +407,7 @@ datagooglesecretmanagersecretversionaccess.DataGoogleSecretManagerSecretVersionA
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-google.dataGoogleSecretManagerSecretVersionAccess.DataGoogleSecretManagerSecretVersionAccess.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglesecretmanagersecretversionaccess"
+import "github.com/cdktn-io/cdktn-provider-google-go/secretmanager/v23/datagooglesecretmanagersecretversionaccess"
 
 datagooglesecretmanagersecretversionaccess.DataGoogleSecretManagerSecretVersionAccess_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -421,7 +421,7 @@ datagooglesecretmanagersecretversionaccess.DataGoogleSecretManagerSecretVersionA
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.dataGoogleSecretManagerSecretVersionAccess.DataGoogleSecretManagerSecretVersionAccess.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglesecretmanagersecretversionaccess"
+import "github.com/cdktn-io/cdktn-provider-google-go/secretmanager/v23/datagooglesecretmanagersecretversionaccess"
 
 datagooglesecretmanagersecretversionaccess.DataGoogleSecretManagerSecretVersionAccess_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -760,7 +760,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dataGoogleSecretManagerSecretVersionAccess.DataGoogleSecretManagerSecretVersionAccessConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglesecretmanagersecretversionaccess"
+import "github.com/cdktn-io/cdktn-provider-google-go/secretmanager/v23/datagooglesecretmanagersecretversionaccess"
 
 &datagooglesecretmanagersecretversionaccess.DataGoogleSecretManagerSecretVersionAccessConfig {
 	Connection: interface{},

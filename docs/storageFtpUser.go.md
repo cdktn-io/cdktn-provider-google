@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.storageFtpUser.StorageFtpUser.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/storageftpuser"
+import "github.com/cdktn-io/cdktn-provider-google-go/storageftp/v23/storageftpuser"
 
 storageftpuser.NewStorageFtpUser(scope Construct, id *string, config StorageFtpUserConfig) StorageFtpUser
 ```
@@ -523,7 +523,7 @@ func ResetUserCredentials()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.storageFtpUser.StorageFtpUser.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/storageftpuser"
+import "github.com/cdktn-io/cdktn-provider-google-go/storageftp/v23/storageftpuser"
 
 storageftpuser.StorageFtpUser_IsConstruct(x interface{}) *bool
 ```
@@ -555,7 +555,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.storageFtpUser.StorageFtpUser.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/storageftpuser"
+import "github.com/cdktn-io/cdktn-provider-google-go/storageftp/v23/storageftpuser"
 
 storageftpuser.StorageFtpUser_IsTerraformElement(x interface{}) *bool
 ```
@@ -569,7 +569,7 @@ storageftpuser.StorageFtpUser_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.storageFtpUser.StorageFtpUser.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/storageftpuser"
+import "github.com/cdktn-io/cdktn-provider-google-go/storageftp/v23/storageftpuser"
 
 storageftpuser.StorageFtpUser_IsTerraformResource(x interface{}) *bool
 ```
@@ -583,7 +583,7 @@ storageftpuser.StorageFtpUser_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.storageFtpUser.StorageFtpUser.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/storageftpuser"
+import "github.com/cdktn-io/cdktn-provider-google-go/storageftp/v23/storageftpuser"
 
 storageftpuser.StorageFtpUser_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1098,7 +1098,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.storageFtpUser.StorageFtpUserConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/storageftpuser"
+import "github.com/cdktn-io/cdktn-provider-google-go/storageftp/v23/storageftpuser"
 
 &storageftpuser.StorageFtpUserConfig {
 	Connection: interface{},
@@ -1117,7 +1117,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/storageftpuser"
 	Labels: *map[string]*string,
 	Project: *string,
 	StorageDirectoryMappings: interface{},
-	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/google/v22.storageFtpUser.StorageFtpUserTimeouts,
+	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/storageftp/v23.storageFtpUser.StorageFtpUserTimeouts,
 	UserCredentials: interface{},
 }
 ```
@@ -1385,7 +1385,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.storageFtpUser.StorageFtpUserStorageDirectoryMappings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/storageftpuser"
+import "github.com/cdktn-io/cdktn-provider-google-go/storageftp/v23/storageftpuser"
 
 &storageftpuser.StorageFtpUserStorageDirectoryMappings {
 	Bucket: *string,
@@ -1469,7 +1469,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.storageFtpUser.StorageFtpUserTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/storageftpuser"
+import "github.com/cdktn-io/cdktn-provider-google-go/storageftp/v23/storageftpuser"
 
 &storageftpuser.StorageFtpUserTimeouts {
 	Create: *string,
@@ -1529,7 +1529,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.storageFtpUser.StorageFtpUserUserCredentials.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/storageftpuser"
+import "github.com/cdktn-io/cdktn-provider-google-go/storageftp/v23/storageftpuser"
 
 &storageftpuser.StorageFtpUserUserCredentials {
 	CredentialName: *string,
@@ -1599,7 +1599,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.storageFtpUser.StorageFtpUserStorageDirectoryMappingsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/storageftpuser"
+import "github.com/cdktn-io/cdktn-provider-google-go/storageftp/v23/storageftpuser"
 
 storageftpuser.NewStorageFtpUserStorageDirectoryMappingsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) StorageFtpUserStorageDirectoryMappingsList
 ```
@@ -1759,7 +1759,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.storageFtpUser.StorageFtpUserStorageDirectoryMappingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/storageftpuser"
+import "github.com/cdktn-io/cdktn-provider-google-go/storageftp/v23/storageftpuser"
 
 storageftpuser.NewStorageFtpUserStorageDirectoryMappingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) StorageFtpUserStorageDirectoryMappingsOutputReference
 ```
@@ -2142,7 +2142,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.storageFtpUser.StorageFtpUserTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/storageftpuser"
+import "github.com/cdktn-io/cdktn-provider-google-go/storageftp/v23/storageftpuser"
 
 storageftpuser.NewStorageFtpUserTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) StorageFtpUserTimeoutsOutputReference
 ```
@@ -2478,7 +2478,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.storageFtpUser.StorageFtpUserUserCredentialsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/storageftpuser"
+import "github.com/cdktn-io/cdktn-provider-google-go/storageftp/v23/storageftpuser"
 
 storageftpuser.NewStorageFtpUserUserCredentialsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) StorageFtpUserUserCredentialsList
 ```
@@ -2638,7 +2638,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.storageFtpUser.StorageFtpUserUserCredentialsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/storageftpuser"
+import "github.com/cdktn-io/cdktn-provider-google-go/storageftp/v23/storageftpuser"
 
 storageftpuser.NewStorageFtpUserUserCredentialsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) StorageFtpUserUserCredentialsOutputReference
 ```

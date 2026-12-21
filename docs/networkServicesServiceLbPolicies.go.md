@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.networkServicesServiceLbPolicies.NetworkServicesServiceLbPolicies.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkservicesservicelbpolicies"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkservices/v23/networkservicesservicelbpolicies"
 
 networkservicesservicelbpolicies.NewNetworkServicesServiceLbPolicies(scope Construct, id *string, config NetworkServicesServiceLbPoliciesConfig) NetworkServicesServiceLbPolicies
 ```
@@ -537,7 +537,7 @@ func ResetTimeouts()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.networkServicesServiceLbPolicies.NetworkServicesServiceLbPolicies.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkservicesservicelbpolicies"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkservices/v23/networkservicesservicelbpolicies"
 
 networkservicesservicelbpolicies.NetworkServicesServiceLbPolicies_IsConstruct(x interface{}) *bool
 ```
@@ -569,7 +569,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.networkServicesServiceLbPolicies.NetworkServicesServiceLbPolicies.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkservicesservicelbpolicies"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkservices/v23/networkservicesservicelbpolicies"
 
 networkservicesservicelbpolicies.NetworkServicesServiceLbPolicies_IsTerraformElement(x interface{}) *bool
 ```
@@ -583,7 +583,7 @@ networkservicesservicelbpolicies.NetworkServicesServiceLbPolicies_IsTerraformEle
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.networkServicesServiceLbPolicies.NetworkServicesServiceLbPolicies.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkservicesservicelbpolicies"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkservices/v23/networkservicesservicelbpolicies"
 
 networkservicesservicelbpolicies.NetworkServicesServiceLbPolicies_IsTerraformResource(x interface{}) *bool
 ```
@@ -597,7 +597,7 @@ networkservicesservicelbpolicies.NetworkServicesServiceLbPolicies_IsTerraformRes
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.networkServicesServiceLbPolicies.NetworkServicesServiceLbPolicies.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkservicesservicelbpolicies"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkservices/v23/networkservicesservicelbpolicies"
 
 networkservicesservicelbpolicies.NetworkServicesServiceLbPolicies_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1112,7 +1112,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.networkServicesServiceLbPolicies.NetworkServicesServiceLbPoliciesAutoCapacityDrain.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkservicesservicelbpolicies"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkservices/v23/networkservicesservicelbpolicies"
 
 &networkservicesservicelbpolicies.NetworkServicesServiceLbPoliciesAutoCapacityDrain {
 	Enable: interface{},
@@ -1148,7 +1148,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.networkServicesServiceLbPolicies.NetworkServicesServiceLbPoliciesConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkservicesservicelbpolicies"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkservices/v23/networkservicesservicelbpolicies"
 
 &networkservicesservicelbpolicies.NetworkServicesServiceLbPoliciesConfig {
 	Connection: interface{},
@@ -1160,15 +1160,15 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkservicess
 	Provisioners: *[]interface{},
 	Location: *string,
 	Name: *string,
-	AutoCapacityDrain: github.com/cdktn-io/cdktn-provider-google-go/google/v22.networkServicesServiceLbPolicies.NetworkServicesServiceLbPoliciesAutoCapacityDrain,
+	AutoCapacityDrain: github.com/cdktn-io/cdktn-provider-google-go/networkservices/v23.networkServicesServiceLbPolicies.NetworkServicesServiceLbPoliciesAutoCapacityDrain,
 	DeletionPolicy: *string,
 	Description: *string,
-	FailoverConfig: github.com/cdktn-io/cdktn-provider-google-go/google/v22.networkServicesServiceLbPolicies.NetworkServicesServiceLbPoliciesFailoverConfig,
+	FailoverConfig: github.com/cdktn-io/cdktn-provider-google-go/networkservices/v23.networkServicesServiceLbPolicies.NetworkServicesServiceLbPoliciesFailoverConfig,
 	Id: *string,
 	Labels: *map[string]*string,
 	LoadBalancingAlgorithm: *string,
 	Project: *string,
-	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/google/v22.networkServicesServiceLbPolicies.NetworkServicesServiceLbPoliciesTimeouts,
+	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/networkservices/v23.networkServicesServiceLbPolicies.NetworkServicesServiceLbPoliciesTimeouts,
 }
 ```
 
@@ -1437,7 +1437,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.networkServicesServiceLbPolicies.NetworkServicesServiceLbPoliciesFailoverConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkservicesservicelbpolicies"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkservices/v23/networkservicesservicelbpolicies"
 
 &networkservicesservicelbpolicies.NetworkServicesServiceLbPoliciesFailoverConfig {
 	FailoverHealthThreshold: *f64,
@@ -1473,7 +1473,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.networkServicesServiceLbPolicies.NetworkServicesServiceLbPoliciesTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkservicesservicelbpolicies"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkservices/v23/networkservicesservicelbpolicies"
 
 &networkservicesservicelbpolicies.NetworkServicesServiceLbPoliciesTimeouts {
 	Create: *string,
@@ -1535,7 +1535,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.networkServicesServiceLbPolicies.NetworkServicesServiceLbPoliciesAutoCapacityDrainOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkservicesservicelbpolicies"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkservices/v23/networkservicesservicelbpolicies"
 
 networkservicesservicelbpolicies.NewNetworkServicesServiceLbPoliciesAutoCapacityDrainOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) NetworkServicesServiceLbPoliciesAutoCapacityDrainOutputReference
 ```
@@ -1813,7 +1813,7 @@ func InternalValue() NetworkServicesServiceLbPoliciesAutoCapacityDrain
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.networkServicesServiceLbPolicies.NetworkServicesServiceLbPoliciesFailoverConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkservicesservicelbpolicies"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkservices/v23/networkservicesservicelbpolicies"
 
 networkservicesservicelbpolicies.NewNetworkServicesServiceLbPoliciesFailoverConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) NetworkServicesServiceLbPoliciesFailoverConfigOutputReference
 ```
@@ -2084,7 +2084,7 @@ func InternalValue() NetworkServicesServiceLbPoliciesFailoverConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.networkServicesServiceLbPolicies.NetworkServicesServiceLbPoliciesTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkservicesservicelbpolicies"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkservices/v23/networkservicesservicelbpolicies"
 
 networkservicesservicelbpolicies.NewNetworkServicesServiceLbPoliciesTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) NetworkServicesServiceLbPoliciesTimeoutsOutputReference
 ```

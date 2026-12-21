@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.computeExternalVpnGateway.ComputeExternalVpnGateway.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computeexternalvpngateway"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computeexternalvpngateway"
 
 computeexternalvpngateway.NewComputeExternalVpnGateway(scope Construct, id *string, config ComputeExternalVpnGatewayConfig) ComputeExternalVpnGateway
 ```
@@ -537,7 +537,7 @@ func ResetTimeouts()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.computeExternalVpnGateway.ComputeExternalVpnGateway.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computeexternalvpngateway"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computeexternalvpngateway"
 
 computeexternalvpngateway.ComputeExternalVpnGateway_IsConstruct(x interface{}) *bool
 ```
@@ -569,7 +569,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.computeExternalVpnGateway.ComputeExternalVpnGateway.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computeexternalvpngateway"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computeexternalvpngateway"
 
 computeexternalvpngateway.ComputeExternalVpnGateway_IsTerraformElement(x interface{}) *bool
 ```
@@ -583,7 +583,7 @@ computeexternalvpngateway.ComputeExternalVpnGateway_IsTerraformElement(x interfa
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.computeExternalVpnGateway.ComputeExternalVpnGateway.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computeexternalvpngateway"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computeexternalvpngateway"
 
 computeexternalvpngateway.ComputeExternalVpnGateway_IsTerraformResource(x interface{}) *bool
 ```
@@ -597,7 +597,7 @@ computeexternalvpngateway.ComputeExternalVpnGateway_IsTerraformResource(x interf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.computeExternalVpnGateway.ComputeExternalVpnGateway.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computeexternalvpngateway"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computeexternalvpngateway"
 
 computeexternalvpngateway.ComputeExternalVpnGateway_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1090,7 +1090,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.computeExternalVpnGateway.ComputeExternalVpnGatewayConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computeexternalvpngateway"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computeexternalvpngateway"
 
 &computeexternalvpngateway.ComputeExternalVpnGatewayConfig {
 	Connection: interface{},
@@ -1106,10 +1106,10 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computeexternalv
 	Id: *string,
 	Interface: interface{},
 	Labels: *map[string]*string,
-	Params: github.com/cdktn-io/cdktn-provider-google-go/google/v22.computeExternalVpnGateway.ComputeExternalVpnGatewayParams,
+	Params: github.com/cdktn-io/cdktn-provider-google-go/compute/v23.computeExternalVpnGateway.ComputeExternalVpnGatewayParams,
 	Project: *string,
 	RedundancyType: *string,
-	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/google/v22.computeExternalVpnGateway.ComputeExternalVpnGatewayTimeouts,
+	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/compute/v23.computeExternalVpnGateway.ComputeExternalVpnGatewayTimeouts,
 }
 ```
 
@@ -1369,7 +1369,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.computeExternalVpnGateway.ComputeExternalVpnGatewayInterface.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computeexternalvpngateway"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computeexternalvpngateway"
 
 &computeexternalvpngateway.ComputeExternalVpnGatewayInterface {
 	Id: *f64,
@@ -1456,7 +1456,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.computeExternalVpnGateway.ComputeExternalVpnGatewayParams.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computeexternalvpngateway"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computeexternalvpngateway"
 
 &computeexternalvpngateway.ComputeExternalVpnGatewayParams {
 	ResourceManagerTags: *map[string]*string,
@@ -1494,7 +1494,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.computeExternalVpnGateway.ComputeExternalVpnGatewayTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computeexternalvpngateway"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computeexternalvpngateway"
 
 &computeexternalvpngateway.ComputeExternalVpnGatewayTimeouts {
 	Create: *string,
@@ -1556,7 +1556,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.computeExternalVpnGateway.ComputeExternalVpnGatewayInterfaceList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computeexternalvpngateway"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computeexternalvpngateway"
 
 computeexternalvpngateway.NewComputeExternalVpnGatewayInterfaceList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) ComputeExternalVpnGatewayInterfaceList
 ```
@@ -1716,7 +1716,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.computeExternalVpnGateway.ComputeExternalVpnGatewayInterfaceOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computeexternalvpngateway"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computeexternalvpngateway"
 
 computeexternalvpngateway.NewComputeExternalVpnGatewayInterfaceOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) ComputeExternalVpnGatewayInterfaceOutputReference
 ```
@@ -2070,7 +2070,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.computeExternalVpnGateway.ComputeExternalVpnGatewayParamsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computeexternalvpngateway"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computeexternalvpngateway"
 
 computeexternalvpngateway.NewComputeExternalVpnGatewayParamsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ComputeExternalVpnGatewayParamsOutputReference
 ```
@@ -2348,7 +2348,7 @@ func InternalValue() ComputeExternalVpnGatewayParams
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.computeExternalVpnGateway.ComputeExternalVpnGatewayTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computeexternalvpngateway"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computeexternalvpngateway"
 
 computeexternalvpngateway.NewComputeExternalVpnGatewayTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ComputeExternalVpnGatewayTimeoutsOutputReference
 ```

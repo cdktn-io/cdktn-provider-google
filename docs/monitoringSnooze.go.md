@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.monitoringSnooze.MonitoringSnooze.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/monitoringsnooze"
+import "github.com/cdktn-io/cdktn-provider-google-go/monitoring/v23/monitoringsnooze"
 
 monitoringsnooze.NewMonitoringSnooze(scope Construct, id *string, config MonitoringSnoozeConfig) MonitoringSnooze
 ```
@@ -495,7 +495,7 @@ func ResetTimeouts()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.monitoringSnooze.MonitoringSnooze.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/monitoringsnooze"
+import "github.com/cdktn-io/cdktn-provider-google-go/monitoring/v23/monitoringsnooze"
 
 monitoringsnooze.MonitoringSnooze_IsConstruct(x interface{}) *bool
 ```
@@ -527,7 +527,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.monitoringSnooze.MonitoringSnooze.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/monitoringsnooze"
+import "github.com/cdktn-io/cdktn-provider-google-go/monitoring/v23/monitoringsnooze"
 
 monitoringsnooze.MonitoringSnooze_IsTerraformElement(x interface{}) *bool
 ```
@@ -541,7 +541,7 @@ monitoringsnooze.MonitoringSnooze_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.monitoringSnooze.MonitoringSnooze.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/monitoringsnooze"
+import "github.com/cdktn-io/cdktn-provider-google-go/monitoring/v23/monitoringsnooze"
 
 monitoringsnooze.MonitoringSnooze_IsTerraformResource(x interface{}) *bool
 ```
@@ -555,7 +555,7 @@ monitoringsnooze.MonitoringSnooze_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.monitoringSnooze.MonitoringSnooze.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/monitoringsnooze"
+import "github.com/cdktn-io/cdktn-provider-google-go/monitoring/v23/monitoringsnooze"
 
 monitoringsnooze.MonitoringSnooze_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -927,7 +927,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.monitoringSnooze.MonitoringSnoozeConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/monitoringsnooze"
+import "github.com/cdktn-io/cdktn-provider-google-go/monitoring/v23/monitoringsnooze"
 
 &monitoringsnooze.MonitoringSnoozeConfig {
 	Connection: interface{},
@@ -937,12 +937,12 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/monitoringsnooze
 	Lifecycle: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle,
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
-	Criteria: github.com/cdktn-io/cdktn-provider-google-go/google/v22.monitoringSnooze.MonitoringSnoozeCriteria,
+	Criteria: github.com/cdktn-io/cdktn-provider-google-go/monitoring/v23.monitoringSnooze.MonitoringSnoozeCriteria,
 	DisplayName: *string,
-	Interval: github.com/cdktn-io/cdktn-provider-google-go/google/v22.monitoringSnooze.MonitoringSnoozeInterval,
+	Interval: github.com/cdktn-io/cdktn-provider-google-go/monitoring/v23.monitoringSnooze.MonitoringSnoozeInterval,
 	Id: *string,
 	Project: *string,
-	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/google/v22.monitoringSnooze.MonitoringSnoozeTimeouts,
+	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/monitoring/v23.monitoringSnooze.MonitoringSnoozeTimeouts,
 }
 ```
 
@@ -1124,7 +1124,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.monitoringSnooze.MonitoringSnoozeCriteria.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/monitoringsnooze"
+import "github.com/cdktn-io/cdktn-provider-google-go/monitoring/v23/monitoringsnooze"
 
 &monitoringsnooze.MonitoringSnoozeCriteria {
 	Filter: *string,
@@ -1196,7 +1196,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.monitoringSnooze.MonitoringSnoozeInterval.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/monitoringsnooze"
+import "github.com/cdktn-io/cdktn-provider-google-go/monitoring/v23/monitoringsnooze"
 
 &monitoringsnooze.MonitoringSnoozeInterval {
 	EndTime: *string,
@@ -1256,7 +1256,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.monitoringSnooze.MonitoringSnoozeTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/monitoringsnooze"
+import "github.com/cdktn-io/cdktn-provider-google-go/monitoring/v23/monitoringsnooze"
 
 &monitoringsnooze.MonitoringSnoozeTimeouts {
 	Create: *string,
@@ -1318,7 +1318,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.monitoringSnooze.MonitoringSnoozeCriteriaOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/monitoringsnooze"
+import "github.com/cdktn-io/cdktn-provider-google-go/monitoring/v23/monitoringsnooze"
 
 monitoringsnooze.NewMonitoringSnoozeCriteriaOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) MonitoringSnoozeCriteriaOutputReference
 ```
@@ -1625,7 +1625,7 @@ func InternalValue() MonitoringSnoozeCriteria
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.monitoringSnooze.MonitoringSnoozeIntervalOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/monitoringsnooze"
+import "github.com/cdktn-io/cdktn-provider-google-go/monitoring/v23/monitoringsnooze"
 
 monitoringsnooze.NewMonitoringSnoozeIntervalOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) MonitoringSnoozeIntervalOutputReference
 ```
@@ -1925,7 +1925,7 @@ func InternalValue() MonitoringSnoozeInterval
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.monitoringSnooze.MonitoringSnoozeTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/monitoringsnooze"
+import "github.com/cdktn-io/cdktn-provider-google-go/monitoring/v23/monitoringsnooze"
 
 monitoringsnooze.NewMonitoringSnoozeTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) MonitoringSnoozeTimeoutsOutputReference
 ```

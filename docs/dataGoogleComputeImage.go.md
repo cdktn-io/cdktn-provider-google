@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleComputeImage.DataGoogleComputeImage.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglecomputeimage"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/datagooglecomputeimage"
 
 datagooglecomputeimage.NewDataGoogleComputeImage(scope Construct, id *string, config DataGoogleComputeImageConfig) DataGoogleComputeImage
 ```
@@ -375,7 +375,7 @@ func ResetProject()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.dataGoogleComputeImage.DataGoogleComputeImage.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglecomputeimage"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/datagooglecomputeimage"
 
 datagooglecomputeimage.DataGoogleComputeImage_IsConstruct(x interface{}) *bool
 ```
@@ -407,7 +407,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.dataGoogleComputeImage.DataGoogleComputeImage.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglecomputeimage"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/datagooglecomputeimage"
 
 datagooglecomputeimage.DataGoogleComputeImage_IsTerraformElement(x interface{}) *bool
 ```
@@ -421,7 +421,7 @@ datagooglecomputeimage.DataGoogleComputeImage_IsTerraformElement(x interface{}) 
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-google.dataGoogleComputeImage.DataGoogleComputeImage.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglecomputeimage"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/datagooglecomputeimage"
 
 datagooglecomputeimage.DataGoogleComputeImage_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -435,7 +435,7 @@ datagooglecomputeimage.DataGoogleComputeImage_IsTerraformDataSource(x interface{
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.dataGoogleComputeImage.DataGoogleComputeImage.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglecomputeimage"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/datagooglecomputeimage"
 
 datagooglecomputeimage.DataGoogleComputeImage_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -939,7 +939,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dataGoogleComputeImage.DataGoogleComputeImageConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglecomputeimage"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/datagooglecomputeimage"
 
 &datagooglecomputeimage.DataGoogleComputeImageConfig {
 	Connection: interface{},

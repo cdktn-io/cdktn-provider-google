@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataformConfig.DataformConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataformconfig"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataform/v23/dataformconfig"
 
 dataformconfig.NewDataformConfig(scope Construct, id *string, config DataformConfigConfig) DataformConfig
 ```
@@ -476,7 +476,7 @@ func ResetTimeouts()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.dataformConfig.DataformConfig.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataformconfig"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataform/v23/dataformconfig"
 
 dataformconfig.DataformConfig_IsConstruct(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.dataformConfig.DataformConfig.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataformconfig"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataform/v23/dataformconfig"
 
 dataformconfig.DataformConfig_IsTerraformElement(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ dataformconfig.DataformConfig_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.dataformConfig.DataformConfig.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataformconfig"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataform/v23/dataformconfig"
 
 dataformconfig.DataformConfig_IsTerraformResource(x interface{}) *bool
 ```
@@ -536,7 +536,7 @@ dataformconfig.DataformConfig_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.dataformConfig.DataformConfig.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataformconfig"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataform/v23/dataformconfig"
 
 dataformconfig.DataformConfig_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -875,7 +875,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dataformConfig.DataformConfigConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataformconfig"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataform/v23/dataformconfig"
 
 &dataformconfig.DataformConfigConfig {
 	Connection: interface{},
@@ -889,7 +889,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataformconfig"
 	DefaultKmsKeyName: *string,
 	Id: *string,
 	Project: *string,
-	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/google/v22.dataformConfig.DataformConfigTimeouts,
+	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/dataform/v23.dataformConfig.DataformConfigTimeouts,
 }
 ```
 
@@ -1056,7 +1056,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dataformConfig.DataformConfigTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataformconfig"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataform/v23/dataformconfig"
 
 &dataformconfig.DataformConfigTimeouts {
 	Create: *string,
@@ -1118,7 +1118,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataformConfig.DataformConfigTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataformconfig"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataform/v23/dataformconfig"
 
 dataformconfig.NewDataformConfigTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataformConfigTimeoutsOutputReference
 ```

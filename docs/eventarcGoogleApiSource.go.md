@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.eventarcGoogleApiSource.EventarcGoogleApiSource.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/eventarcgoogleapisource"
+import "github.com/cdktn-io/cdktn-provider-google-go/eventarc/v23/eventarcgoogleapisource"
 
 eventarcgoogleapisource.NewEventarcGoogleApiSource(scope Construct, id *string, config EventarcGoogleApiSourceConfig) EventarcGoogleApiSource
 ```
@@ -564,7 +564,7 @@ func ResetTimeouts()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.eventarcGoogleApiSource.EventarcGoogleApiSource.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/eventarcgoogleapisource"
+import "github.com/cdktn-io/cdktn-provider-google-go/eventarc/v23/eventarcgoogleapisource"
 
 eventarcgoogleapisource.EventarcGoogleApiSource_IsConstruct(x interface{}) *bool
 ```
@@ -596,7 +596,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.eventarcGoogleApiSource.EventarcGoogleApiSource.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/eventarcgoogleapisource"
+import "github.com/cdktn-io/cdktn-provider-google-go/eventarc/v23/eventarcgoogleapisource"
 
 eventarcgoogleapisource.EventarcGoogleApiSource_IsTerraformElement(x interface{}) *bool
 ```
@@ -610,7 +610,7 @@ eventarcgoogleapisource.EventarcGoogleApiSource_IsTerraformElement(x interface{}
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.eventarcGoogleApiSource.EventarcGoogleApiSource.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/eventarcgoogleapisource"
+import "github.com/cdktn-io/cdktn-provider-google-go/eventarc/v23/eventarcgoogleapisource"
 
 eventarcgoogleapisource.EventarcGoogleApiSource_IsTerraformResource(x interface{}) *bool
 ```
@@ -624,7 +624,7 @@ eventarcgoogleapisource.EventarcGoogleApiSource_IsTerraformResource(x interface{
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.eventarcGoogleApiSource.EventarcGoogleApiSource.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/eventarcgoogleapisource"
+import "github.com/cdktn-io/cdktn-provider-google-go/eventarc/v23/eventarcgoogleapisource"
 
 eventarcgoogleapisource.EventarcGoogleApiSource_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1249,7 +1249,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.eventarcGoogleApiSource.EventarcGoogleApiSourceConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/eventarcgoogleapisource"
+import "github.com/cdktn-io/cdktn-provider-google-go/eventarc/v23/eventarcgoogleapisource"
 
 &eventarcgoogleapisource.EventarcGoogleApiSourceConfig {
 	Connection: interface{},
@@ -1268,11 +1268,11 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/eventarcgoogleap
 	DisplayName: *string,
 	Id: *string,
 	Labels: *map[string]*string,
-	LoggingConfig: github.com/cdktn-io/cdktn-provider-google-go/google/v22.eventarcGoogleApiSource.EventarcGoogleApiSourceLoggingConfig,
-	OrganizationSubscription: github.com/cdktn-io/cdktn-provider-google-go/google/v22.eventarcGoogleApiSource.EventarcGoogleApiSourceOrganizationSubscription,
+	LoggingConfig: github.com/cdktn-io/cdktn-provider-google-go/eventarc/v23.eventarcGoogleApiSource.EventarcGoogleApiSourceLoggingConfig,
+	OrganizationSubscription: github.com/cdktn-io/cdktn-provider-google-go/eventarc/v23.eventarcGoogleApiSource.EventarcGoogleApiSourceOrganizationSubscription,
 	Project: *string,
-	ProjectSubscriptions: github.com/cdktn-io/cdktn-provider-google-go/google/v22.eventarcGoogleApiSource.EventarcGoogleApiSourceProjectSubscriptions,
-	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/google/v22.eventarcGoogleApiSource.EventarcGoogleApiSourceTimeouts,
+	ProjectSubscriptions: github.com/cdktn-io/cdktn-provider-google-go/eventarc/v23.eventarcGoogleApiSource.EventarcGoogleApiSourceProjectSubscriptions,
+	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/eventarc/v23.eventarcGoogleApiSource.EventarcGoogleApiSourceTimeouts,
 }
 ```
 
@@ -1595,7 +1595,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.eventarcGoogleApiSource.EventarcGoogleApiSourceLoggingConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/eventarcgoogleapisource"
+import "github.com/cdktn-io/cdktn-provider-google-go/eventarc/v23/eventarcgoogleapisource"
 
 &eventarcgoogleapisource.EventarcGoogleApiSourceLoggingConfig {
 	LogSeverity: *string,
@@ -1631,7 +1631,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.eventarcGoogleApiSource.EventarcGoogleApiSourceOrganizationSubscription.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/eventarcgoogleapisource"
+import "github.com/cdktn-io/cdktn-provider-google-go/eventarc/v23/eventarcgoogleapisource"
 
 &eventarcgoogleapisource.EventarcGoogleApiSourceOrganizationSubscription {
 	Enabled: interface{},
@@ -1665,7 +1665,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.eventarcGoogleApiSource.EventarcGoogleApiSourceProjectSubscriptions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/eventarcgoogleapisource"
+import "github.com/cdktn-io/cdktn-provider-google-go/eventarc/v23/eventarcgoogleapisource"
 
 &eventarcgoogleapisource.EventarcGoogleApiSourceProjectSubscriptions {
 	List: *[]*string,
@@ -1704,7 +1704,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.eventarcGoogleApiSource.EventarcGoogleApiSourceTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/eventarcgoogleapisource"
+import "github.com/cdktn-io/cdktn-provider-google-go/eventarc/v23/eventarcgoogleapisource"
 
 &eventarcgoogleapisource.EventarcGoogleApiSourceTimeouts {
 	Create: *string,
@@ -1766,7 +1766,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.eventarcGoogleApiSource.EventarcGoogleApiSourceLoggingConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/eventarcgoogleapisource"
+import "github.com/cdktn-io/cdktn-provider-google-go/eventarc/v23/eventarcgoogleapisource"
 
 eventarcgoogleapisource.NewEventarcGoogleApiSourceLoggingConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) EventarcGoogleApiSourceLoggingConfigOutputReference
 ```
@@ -2044,7 +2044,7 @@ func InternalValue() EventarcGoogleApiSourceLoggingConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.eventarcGoogleApiSource.EventarcGoogleApiSourceOrganizationSubscriptionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/eventarcgoogleapisource"
+import "github.com/cdktn-io/cdktn-provider-google-go/eventarc/v23/eventarcgoogleapisource"
 
 eventarcgoogleapisource.NewEventarcGoogleApiSourceOrganizationSubscriptionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) EventarcGoogleApiSourceOrganizationSubscriptionOutputReference
 ```
@@ -2315,7 +2315,7 @@ func InternalValue() EventarcGoogleApiSourceOrganizationSubscription
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.eventarcGoogleApiSource.EventarcGoogleApiSourceProjectSubscriptionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/eventarcgoogleapisource"
+import "github.com/cdktn-io/cdktn-provider-google-go/eventarc/v23/eventarcgoogleapisource"
 
 eventarcgoogleapisource.NewEventarcGoogleApiSourceProjectSubscriptionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) EventarcGoogleApiSourceProjectSubscriptionsOutputReference
 ```
@@ -2586,7 +2586,7 @@ func InternalValue() EventarcGoogleApiSourceProjectSubscriptions
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.eventarcGoogleApiSource.EventarcGoogleApiSourceTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/eventarcgoogleapisource"
+import "github.com/cdktn-io/cdktn-provider-google-go/eventarc/v23/eventarcgoogleapisource"
 
 eventarcgoogleapisource.NewEventarcGoogleApiSourceTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) EventarcGoogleApiSourceTimeoutsOutputReference
 ```

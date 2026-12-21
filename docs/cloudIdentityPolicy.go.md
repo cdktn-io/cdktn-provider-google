@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cloudIdentityPolicy.CloudIdentityPolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cloudidentitypolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/cloudidentity/v23/cloudidentitypolicy"
 
 cloudidentitypolicy.NewCloudIdentityPolicy(scope Construct, id *string, config CloudIdentityPolicyConfig) CloudIdentityPolicy
 ```
@@ -495,7 +495,7 @@ func ResetTimeouts()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.cloudIdentityPolicy.CloudIdentityPolicy.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cloudidentitypolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/cloudidentity/v23/cloudidentitypolicy"
 
 cloudidentitypolicy.CloudIdentityPolicy_IsConstruct(x interface{}) *bool
 ```
@@ -527,7 +527,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.cloudIdentityPolicy.CloudIdentityPolicy.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cloudidentitypolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/cloudidentity/v23/cloudidentitypolicy"
 
 cloudidentitypolicy.CloudIdentityPolicy_IsTerraformElement(x interface{}) *bool
 ```
@@ -541,7 +541,7 @@ cloudidentitypolicy.CloudIdentityPolicy_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.cloudIdentityPolicy.CloudIdentityPolicy.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cloudidentitypolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/cloudidentity/v23/cloudidentitypolicy"
 
 cloudidentitypolicy.CloudIdentityPolicy_IsTerraformResource(x interface{}) *bool
 ```
@@ -555,7 +555,7 @@ cloudidentitypolicy.CloudIdentityPolicy_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.cloudIdentityPolicy.CloudIdentityPolicy.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cloudidentitypolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/cloudidentity/v23/cloudidentitypolicy"
 
 cloudidentitypolicy.CloudIdentityPolicy_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -927,7 +927,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.cloudIdentityPolicy.CloudIdentityPolicyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cloudidentitypolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/cloudidentity/v23/cloudidentitypolicy"
 
 &cloudidentitypolicy.CloudIdentityPolicyConfig {
 	Connection: interface{},
@@ -938,11 +938,11 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cloudidentitypol
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
 	Customer: *string,
-	PolicyQuery: github.com/cdktn-io/cdktn-provider-google-go/google/v22.cloudIdentityPolicy.CloudIdentityPolicyPolicyQuery,
-	Setting: github.com/cdktn-io/cdktn-provider-google-go/google/v22.cloudIdentityPolicy.CloudIdentityPolicySetting,
+	PolicyQuery: github.com/cdktn-io/cdktn-provider-google-go/cloudidentity/v23.cloudIdentityPolicy.CloudIdentityPolicyPolicyQuery,
+	Setting: github.com/cdktn-io/cdktn-provider-google-go/cloudidentity/v23.cloudIdentityPolicy.CloudIdentityPolicySetting,
 	DeletionPolicy: *string,
 	Id: *string,
-	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/google/v22.cloudIdentityPolicy.CloudIdentityPolicyTimeouts,
+	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/cloudidentity/v23.cloudIdentityPolicy.CloudIdentityPolicyTimeouts,
 }
 ```
 
@@ -1133,7 +1133,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.cloudIdentityPolicy.CloudIdentityPolicyPolicyQuery.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cloudidentitypolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/cloudidentity/v23/cloudidentitypolicy"
 
 &cloudidentitypolicy.CloudIdentityPolicyPolicyQuery {
 	OrgUnit: *string,
@@ -1206,7 +1206,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.cloudIdentityPolicy.CloudIdentityPolicySetting.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cloudidentitypolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/cloudidentity/v23/cloudidentitypolicy"
 
 &cloudidentitypolicy.CloudIdentityPolicySetting {
 	Type: *string,
@@ -1256,7 +1256,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.cloudIdentityPolicy.CloudIdentityPolicyTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cloudidentitypolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/cloudidentity/v23/cloudidentitypolicy"
 
 &cloudidentitypolicy.CloudIdentityPolicyTimeouts {
 	Create: *string,
@@ -1318,7 +1318,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cloudIdentityPolicy.CloudIdentityPolicyPolicyQueryOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cloudidentitypolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/cloudidentity/v23/cloudidentitypolicy"
 
 cloudidentitypolicy.NewCloudIdentityPolicyPolicyQueryOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CloudIdentityPolicyPolicyQueryOutputReference
 ```
@@ -1658,7 +1658,7 @@ func InternalValue() CloudIdentityPolicyPolicyQuery
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cloudIdentityPolicy.CloudIdentityPolicySettingOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cloudidentitypolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/cloudidentity/v23/cloudidentitypolicy"
 
 cloudidentitypolicy.NewCloudIdentityPolicySettingOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CloudIdentityPolicySettingOutputReference
 ```
@@ -1951,7 +1951,7 @@ func InternalValue() CloudIdentityPolicySetting
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cloudIdentityPolicy.CloudIdentityPolicyTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cloudidentitypolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/cloudidentity/v23/cloudidentitypolicy"
 
 cloudidentitypolicy.NewCloudIdentityPolicyTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CloudIdentityPolicyTimeoutsOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.networkManagementNetworkMonitoringProvider.NetworkManagementNetworkMonitoringProvider.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkmanagementnetworkmonitoringprovider"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkmanagementv1/v23/networkmanagementnetworkmonitoringprovider"
 
 networkmanagementnetworkmonitoringprovider.NewNetworkManagementNetworkMonitoringProvider(scope Construct, id *string, config NetworkManagementNetworkMonitoringProviderConfig) NetworkManagementNetworkMonitoringProvider
 ```
@@ -476,7 +476,7 @@ func ResetTimeouts()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.networkManagementNetworkMonitoringProvider.NetworkManagementNetworkMonitoringProvider.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkmanagementnetworkmonitoringprovider"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkmanagementv1/v23/networkmanagementnetworkmonitoringprovider"
 
 networkmanagementnetworkmonitoringprovider.NetworkManagementNetworkMonitoringProvider_IsConstruct(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.networkManagementNetworkMonitoringProvider.NetworkManagementNetworkMonitoringProvider.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkmanagementnetworkmonitoringprovider"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkmanagementv1/v23/networkmanagementnetworkmonitoringprovider"
 
 networkmanagementnetworkmonitoringprovider.NetworkManagementNetworkMonitoringProvider_IsTerraformElement(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ networkmanagementnetworkmonitoringprovider.NetworkManagementNetworkMonitoringPro
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.networkManagementNetworkMonitoringProvider.NetworkManagementNetworkMonitoringProvider.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkmanagementnetworkmonitoringprovider"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkmanagementv1/v23/networkmanagementnetworkmonitoringprovider"
 
 networkmanagementnetworkmonitoringprovider.NetworkManagementNetworkMonitoringProvider_IsTerraformResource(x interface{}) *bool
 ```
@@ -536,7 +536,7 @@ networkmanagementnetworkmonitoringprovider.NetworkManagementNetworkMonitoringPro
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.networkManagementNetworkMonitoringProvider.NetworkManagementNetworkMonitoringProvider.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkmanagementnetworkmonitoringprovider"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkmanagementv1/v23/networkmanagementnetworkmonitoringprovider"
 
 networkmanagementnetworkmonitoringprovider.NetworkManagementNetworkMonitoringProvider_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -985,7 +985,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.networkManagementNetworkMonitoringProvider.NetworkManagementNetworkMonitoringProviderConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkmanagementnetworkmonitoringprovider"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkmanagementv1/v23/networkmanagementnetworkmonitoringprovider"
 
 &networkmanagementnetworkmonitoringprovider.NetworkManagementNetworkMonitoringProviderConfig {
 	Connection: interface{},
@@ -1001,7 +1001,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkmanagemen
 	DeletionPolicy: *string,
 	Id: *string,
 	Project: *string,
-	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/google/v22.networkManagementNetworkMonitoringProvider.NetworkManagementNetworkMonitoringProviderTimeouts,
+	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/networkmanagementv1/v23.networkManagementNetworkMonitoringProvider.NetworkManagementNetworkMonitoringProviderTimeouts,
 }
 ```
 
@@ -1201,7 +1201,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.networkManagementNetworkMonitoringProvider.NetworkManagementNetworkMonitoringProviderTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkmanagementnetworkmonitoringprovider"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkmanagementv1/v23/networkmanagementnetworkmonitoringprovider"
 
 &networkmanagementnetworkmonitoringprovider.NetworkManagementNetworkMonitoringProviderTimeouts {
 	Create: *string,
@@ -1263,7 +1263,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.networkManagementNetworkMonitoringProvider.NetworkManagementNetworkMonitoringProviderTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkmanagementnetworkmonitoringprovider"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkmanagementv1/v23/networkmanagementnetworkmonitoringprovider"
 
 networkmanagementnetworkmonitoringprovider.NewNetworkManagementNetworkMonitoringProviderTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) NetworkManagementNetworkMonitoringProviderTimeoutsOutputReference
 ```

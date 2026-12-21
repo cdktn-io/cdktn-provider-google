@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.apigeeEnvironmentIamMember.ApigeeEnvironmentIamMember.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/apigeeenvironmentiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/apigee/v23/apigeeenvironmentiammember"
 
 apigeeenvironmentiammember.NewApigeeEnvironmentIamMember(scope Construct, id *string, config ApigeeEnvironmentIamMemberConfig) ApigeeEnvironmentIamMember
 ```
@@ -462,7 +462,7 @@ func ResetId()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.apigeeEnvironmentIamMember.ApigeeEnvironmentIamMember.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/apigeeenvironmentiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/apigee/v23/apigeeenvironmentiammember"
 
 apigeeenvironmentiammember.ApigeeEnvironmentIamMember_IsConstruct(x interface{}) *bool
 ```
@@ -494,7 +494,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.apigeeEnvironmentIamMember.ApigeeEnvironmentIamMember.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/apigeeenvironmentiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/apigee/v23/apigeeenvironmentiammember"
 
 apigeeenvironmentiammember.ApigeeEnvironmentIamMember_IsTerraformElement(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ apigeeenvironmentiammember.ApigeeEnvironmentIamMember_IsTerraformElement(x inter
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.apigeeEnvironmentIamMember.ApigeeEnvironmentIamMember.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/apigeeenvironmentiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/apigee/v23/apigeeenvironmentiammember"
 
 apigeeenvironmentiammember.ApigeeEnvironmentIamMember_IsTerraformResource(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ apigeeenvironmentiammember.ApigeeEnvironmentIamMember_IsTerraformResource(x inte
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.apigeeEnvironmentIamMember.ApigeeEnvironmentIamMember.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/apigeeenvironmentiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/apigee/v23/apigeeenvironmentiammember"
 
 apigeeenvironmentiammember.ApigeeEnvironmentIamMember_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -894,7 +894,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.apigeeEnvironmentIamMember.ApigeeEnvironmentIamMemberCondition.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/apigeeenvironmentiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/apigee/v23/apigeeenvironmentiammember"
 
 &apigeeenvironmentiammember.ApigeeEnvironmentIamMemberCondition {
 	Expression: *string,
@@ -954,7 +954,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.apigeeEnvironmentIamMember.ApigeeEnvironmentIamMemberConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/apigeeenvironmentiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/apigee/v23/apigeeenvironmentiammember"
 
 &apigeeenvironmentiammember.ApigeeEnvironmentIamMemberConfig {
 	Connection: interface{},
@@ -968,7 +968,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/apigeeenvironmen
 	Member: *string,
 	OrgId: *string,
 	Role: *string,
-	Condition: github.com/cdktn-io/cdktn-provider-google-go/google/v22.apigeeEnvironmentIamMember.ApigeeEnvironmentIamMemberCondition,
+	Condition: github.com/cdktn-io/cdktn-provider-google-go/apigee/v23.apigeeEnvironmentIamMember.ApigeeEnvironmentIamMemberCondition,
 	Id: *string,
 }
 ```
@@ -1147,7 +1147,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.apigeeEnvironmentIamMember.ApigeeEnvironmentIamMemberConditionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/apigeeenvironmentiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/apigee/v23/apigeeenvironmentiammember"
 
 apigeeenvironmentiammember.NewApigeeEnvironmentIamMemberConditionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ApigeeEnvironmentIamMemberConditionOutputReference
 ```

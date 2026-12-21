@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.bigqueryDatapolicyDataPolicy.BigqueryDatapolicyDataPolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigquerydatapolicydatapolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigquerydatapolicy/v23/bigquerydatapolicydatapolicy"
 
 bigquerydatapolicydatapolicy.NewBigqueryDatapolicyDataPolicy(scope Construct, id *string, config BigqueryDatapolicyDataPolicyConfig) BigqueryDatapolicyDataPolicy
 ```
@@ -496,7 +496,7 @@ func ResetTimeouts()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.bigqueryDatapolicyDataPolicy.BigqueryDatapolicyDataPolicy.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigquerydatapolicydatapolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigquerydatapolicy/v23/bigquerydatapolicydatapolicy"
 
 bigquerydatapolicydatapolicy.BigqueryDatapolicyDataPolicy_IsConstruct(x interface{}) *bool
 ```
@@ -528,7 +528,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.bigqueryDatapolicyDataPolicy.BigqueryDatapolicyDataPolicy.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigquerydatapolicydatapolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigquerydatapolicy/v23/bigquerydatapolicydatapolicy"
 
 bigquerydatapolicydatapolicy.BigqueryDatapolicyDataPolicy_IsTerraformElement(x interface{}) *bool
 ```
@@ -542,7 +542,7 @@ bigquerydatapolicydatapolicy.BigqueryDatapolicyDataPolicy_IsTerraformElement(x i
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.bigqueryDatapolicyDataPolicy.BigqueryDatapolicyDataPolicy.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigquerydatapolicydatapolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigquerydatapolicy/v23/bigquerydatapolicydatapolicy"
 
 bigquerydatapolicydatapolicy.BigqueryDatapolicyDataPolicy_IsTerraformResource(x interface{}) *bool
 ```
@@ -556,7 +556,7 @@ bigquerydatapolicydatapolicy.BigqueryDatapolicyDataPolicy_IsTerraformResource(x 
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.bigqueryDatapolicyDataPolicy.BigqueryDatapolicyDataPolicy.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigquerydatapolicydatapolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigquerydatapolicy/v23/bigquerydatapolicydatapolicy"
 
 bigquerydatapolicydatapolicy.BigqueryDatapolicyDataPolicy_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -994,7 +994,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.bigqueryDatapolicyDataPolicy.BigqueryDatapolicyDataPolicyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigquerydatapolicydatapolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigquerydatapolicy/v23/bigquerydatapolicydatapolicy"
 
 &bigquerydatapolicydatapolicy.BigqueryDatapolicyDataPolicyConfig {
 	Connection: interface{},
@@ -1008,11 +1008,11 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigquerydatapoli
 	DataPolicyType: *string,
 	Location: *string,
 	PolicyTag: *string,
-	DataMaskingPolicy: github.com/cdktn-io/cdktn-provider-google-go/google/v22.bigqueryDatapolicyDataPolicy.BigqueryDatapolicyDataPolicyDataMaskingPolicy,
+	DataMaskingPolicy: github.com/cdktn-io/cdktn-provider-google-go/bigquerydatapolicy/v23.bigqueryDatapolicyDataPolicy.BigqueryDatapolicyDataPolicyDataMaskingPolicy,
 	DeletionPolicy: *string,
 	Id: *string,
 	Project: *string,
-	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/google/v22.bigqueryDatapolicyDataPolicy.BigqueryDatapolicyDataPolicyTimeouts,
+	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/bigquerydatapolicy/v23.bigqueryDatapolicyDataPolicy.BigqueryDatapolicyDataPolicyTimeouts,
 }
 ```
 
@@ -1248,7 +1248,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.bigqueryDatapolicyDataPolicy.BigqueryDatapolicyDataPolicyDataMaskingPolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigquerydatapolicydatapolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigquerydatapolicy/v23/bigquerydatapolicydatapolicy"
 
 &bigquerydatapolicydatapolicy.BigqueryDatapolicyDataPolicyDataMaskingPolicy {
 	PredefinedExpression: *string,
@@ -1298,7 +1298,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.bigqueryDatapolicyDataPolicy.BigqueryDatapolicyDataPolicyTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigquerydatapolicydatapolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigquerydatapolicy/v23/bigquerydatapolicydatapolicy"
 
 &bigquerydatapolicydatapolicy.BigqueryDatapolicyDataPolicyTimeouts {
 	Create: *string,
@@ -1360,7 +1360,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.bigqueryDatapolicyDataPolicy.BigqueryDatapolicyDataPolicyDataMaskingPolicyOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigquerydatapolicydatapolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigquerydatapolicy/v23/bigquerydatapolicydatapolicy"
 
 bigquerydatapolicydatapolicy.NewBigqueryDatapolicyDataPolicyDataMaskingPolicyOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) BigqueryDatapolicyDataPolicyDataMaskingPolicyOutputReference
 ```
@@ -1667,7 +1667,7 @@ func InternalValue() BigqueryDatapolicyDataPolicyDataMaskingPolicy
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.bigqueryDatapolicyDataPolicy.BigqueryDatapolicyDataPolicyTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigquerydatapolicydatapolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigquerydatapolicy/v23/bigquerydatapolicydatapolicy"
 
 bigquerydatapolicydatapolicy.NewBigqueryDatapolicyDataPolicyTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) BigqueryDatapolicyDataPolicyTimeoutsOutputReference
 ```

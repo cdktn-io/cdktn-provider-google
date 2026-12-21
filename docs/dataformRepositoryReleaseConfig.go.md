@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataformRepositoryReleaseConfig.DataformRepositoryReleaseConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataformrepositoryreleaseconfig"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataform/v23/dataformrepositoryreleaseconfig"
 
 dataformrepositoryreleaseconfig.NewDataformRepositoryReleaseConfig(scope Construct, id *string, config DataformRepositoryReleaseConfigConfig) DataformRepositoryReleaseConfig
 ```
@@ -531,7 +531,7 @@ func ResetTimeZone()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.dataformRepositoryReleaseConfig.DataformRepositoryReleaseConfig.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataformrepositoryreleaseconfig"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataform/v23/dataformrepositoryreleaseconfig"
 
 dataformrepositoryreleaseconfig.DataformRepositoryReleaseConfig_IsConstruct(x interface{}) *bool
 ```
@@ -563,7 +563,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.dataformRepositoryReleaseConfig.DataformRepositoryReleaseConfig.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataformrepositoryreleaseconfig"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataform/v23/dataformrepositoryreleaseconfig"
 
 dataformrepositoryreleaseconfig.DataformRepositoryReleaseConfig_IsTerraformElement(x interface{}) *bool
 ```
@@ -577,7 +577,7 @@ dataformrepositoryreleaseconfig.DataformRepositoryReleaseConfig_IsTerraformEleme
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.dataformRepositoryReleaseConfig.DataformRepositoryReleaseConfig.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataformrepositoryreleaseconfig"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataform/v23/dataformrepositoryreleaseconfig"
 
 dataformrepositoryreleaseconfig.DataformRepositoryReleaseConfig_IsTerraformResource(x interface{}) *bool
 ```
@@ -591,7 +591,7 @@ dataformrepositoryreleaseconfig.DataformRepositoryReleaseConfig_IsTerraformResou
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.dataformRepositoryReleaseConfig.DataformRepositoryReleaseConfig.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataformrepositoryreleaseconfig"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataform/v23/dataformrepositoryreleaseconfig"
 
 dataformrepositoryreleaseconfig.DataformRepositoryReleaseConfig_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1095,7 +1095,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dataformRepositoryReleaseConfig.DataformRepositoryReleaseConfigCodeCompilationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataformrepositoryreleaseconfig"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataform/v23/dataformrepositoryreleaseconfig"
 
 &dataformrepositoryreleaseconfig.DataformRepositoryReleaseConfigCodeCompilationConfig {
 	AssertionSchema: *string,
@@ -1248,7 +1248,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dataformRepositoryReleaseConfig.DataformRepositoryReleaseConfigConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataformrepositoryreleaseconfig"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataform/v23/dataformrepositoryreleaseconfig"
 
 &dataformrepositoryreleaseconfig.DataformRepositoryReleaseConfigConfig {
 	Connection: interface{},
@@ -1260,7 +1260,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataformreposito
 	Provisioners: *[]interface{},
 	GitCommitish: *string,
 	Name: *string,
-	CodeCompilationConfig: github.com/cdktn-io/cdktn-provider-google-go/google/v22.dataformRepositoryReleaseConfig.DataformRepositoryReleaseConfigCodeCompilationConfig,
+	CodeCompilationConfig: github.com/cdktn-io/cdktn-provider-google-go/dataform/v23.dataformRepositoryReleaseConfig.DataformRepositoryReleaseConfigCodeCompilationConfig,
 	CronSchedule: *string,
 	DeletionPolicy: *string,
 	Disabled: interface{},
@@ -1268,7 +1268,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataformreposito
 	Project: *string,
 	Region: *string,
 	Repository: *string,
-	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/google/v22.dataformRepositoryReleaseConfig.DataformRepositoryReleaseConfigTimeouts,
+	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/dataform/v23.dataformRepositoryReleaseConfig.DataformRepositoryReleaseConfigTimeouts,
 	TimeZone: *string,
 }
 ```
@@ -1550,7 +1550,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dataformRepositoryReleaseConfig.DataformRepositoryReleaseConfigRecentScheduledReleaseRecords.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataformrepositoryreleaseconfig"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataform/v23/dataformrepositoryreleaseconfig"
 
 &dataformrepositoryreleaseconfig.DataformRepositoryReleaseConfigRecentScheduledReleaseRecords {
 
@@ -1563,7 +1563,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataformreposito
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dataformRepositoryReleaseConfig.DataformRepositoryReleaseConfigRecentScheduledReleaseRecordsErrorStatus.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataformrepositoryreleaseconfig"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataform/v23/dataformrepositoryreleaseconfig"
 
 &dataformrepositoryreleaseconfig.DataformRepositoryReleaseConfigRecentScheduledReleaseRecordsErrorStatus {
 
@@ -1576,7 +1576,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataformreposito
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dataformRepositoryReleaseConfig.DataformRepositoryReleaseConfigTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataformrepositoryreleaseconfig"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataform/v23/dataformrepositoryreleaseconfig"
 
 &dataformrepositoryreleaseconfig.DataformRepositoryReleaseConfigTimeouts {
 	Create: *string,
@@ -1638,7 +1638,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataformRepositoryReleaseConfig.DataformRepositoryReleaseConfigCodeCompilationConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataformrepositoryreleaseconfig"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataform/v23/dataformrepositoryreleaseconfig"
 
 dataformrepositoryreleaseconfig.NewDataformRepositoryReleaseConfigCodeCompilationConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataformRepositoryReleaseConfigCodeCompilationConfigOutputReference
 ```
@@ -2119,7 +2119,7 @@ func InternalValue() DataformRepositoryReleaseConfigCodeCompilationConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataformRepositoryReleaseConfig.DataformRepositoryReleaseConfigRecentScheduledReleaseRecordsErrorStatusList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataformrepositoryreleaseconfig"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataform/v23/dataformrepositoryreleaseconfig"
 
 dataformrepositoryreleaseconfig.NewDataformRepositoryReleaseConfigRecentScheduledReleaseRecordsErrorStatusList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataformRepositoryReleaseConfigRecentScheduledReleaseRecordsErrorStatusList
 ```
@@ -2268,7 +2268,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataformRepositoryReleaseConfig.DataformRepositoryReleaseConfigRecentScheduledReleaseRecordsErrorStatusOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataformrepositoryreleaseconfig"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataform/v23/dataformrepositoryreleaseconfig"
 
 dataformrepositoryreleaseconfig.NewDataformRepositoryReleaseConfigRecentScheduledReleaseRecordsErrorStatusOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataformRepositoryReleaseConfigRecentScheduledReleaseRecordsErrorStatusOutputReference
 ```
@@ -2557,7 +2557,7 @@ func InternalValue() DataformRepositoryReleaseConfigRecentScheduledReleaseRecord
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataformRepositoryReleaseConfig.DataformRepositoryReleaseConfigRecentScheduledReleaseRecordsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataformrepositoryreleaseconfig"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataform/v23/dataformrepositoryreleaseconfig"
 
 dataformrepositoryreleaseconfig.NewDataformRepositoryReleaseConfigRecentScheduledReleaseRecordsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataformRepositoryReleaseConfigRecentScheduledReleaseRecordsList
 ```
@@ -2706,7 +2706,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataformRepositoryReleaseConfig.DataformRepositoryReleaseConfigRecentScheduledReleaseRecordsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataformrepositoryreleaseconfig"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataform/v23/dataformrepositoryreleaseconfig"
 
 dataformrepositoryreleaseconfig.NewDataformRepositoryReleaseConfigRecentScheduledReleaseRecordsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataformRepositoryReleaseConfigRecentScheduledReleaseRecordsOutputReference
 ```
@@ -3006,7 +3006,7 @@ func InternalValue() DataformRepositoryReleaseConfigRecentScheduledReleaseRecord
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataformRepositoryReleaseConfig.DataformRepositoryReleaseConfigTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataformrepositoryreleaseconfig"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataform/v23/dataformrepositoryreleaseconfig"
 
 dataformrepositoryreleaseconfig.NewDataformRepositoryReleaseConfigTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataformRepositoryReleaseConfigTimeoutsOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.agentIdentityAuthProvider.AgentIdentityAuthProvider.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/agentidentityauthprovider"
+import "github.com/cdktn-io/cdktn-provider-google-go/agentidentity/v23/agentidentityauthprovider"
 
 agentidentityauthprovider.NewAgentIdentityAuthProvider(scope Construct, id *string, config AgentIdentityAuthProviderConfig) AgentIdentityAuthProvider
 ```
@@ -524,7 +524,7 @@ func ResetWorkloadIds()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.agentIdentityAuthProvider.AgentIdentityAuthProvider.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/agentidentityauthprovider"
+import "github.com/cdktn-io/cdktn-provider-google-go/agentidentity/v23/agentidentityauthprovider"
 
 agentidentityauthprovider.AgentIdentityAuthProvider_IsConstruct(x interface{}) *bool
 ```
@@ -556,7 +556,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.agentIdentityAuthProvider.AgentIdentityAuthProvider.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/agentidentityauthprovider"
+import "github.com/cdktn-io/cdktn-provider-google-go/agentidentity/v23/agentidentityauthprovider"
 
 agentidentityauthprovider.AgentIdentityAuthProvider_IsTerraformElement(x interface{}) *bool
 ```
@@ -570,7 +570,7 @@ agentidentityauthprovider.AgentIdentityAuthProvider_IsTerraformElement(x interfa
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.agentIdentityAuthProvider.AgentIdentityAuthProvider.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/agentidentityauthprovider"
+import "github.com/cdktn-io/cdktn-provider-google-go/agentidentity/v23/agentidentityauthprovider"
 
 agentidentityauthprovider.AgentIdentityAuthProvider_IsTerraformResource(x interface{}) *bool
 ```
@@ -584,7 +584,7 @@ agentidentityauthprovider.AgentIdentityAuthProvider_IsTerraformResource(x interf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.agentIdentityAuthProvider.AgentIdentityAuthProvider.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/agentidentityauthprovider"
+import "github.com/cdktn-io/cdktn-provider-google-go/agentidentity/v23/agentidentityauthprovider"
 
 agentidentityauthprovider.AgentIdentityAuthProvider_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1165,14 +1165,14 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.agentIdentityAuthProvider.AgentIdentityAuthProviderAuthProviderTypeParams.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/agentidentityauthprovider"
+import "github.com/cdktn-io/cdktn-provider-google-go/agentidentity/v23/agentidentityauthprovider"
 
 &agentidentityauthprovider.AgentIdentityAuthProviderAuthProviderTypeParams {
-	ApiKey: github.com/cdktn-io/cdktn-provider-google-go/google/v22.agentIdentityAuthProvider.AgentIdentityAuthProviderAuthProviderTypeParamsApiKey,
-	ConnectorReferenceAuthProvider: github.com/cdktn-io/cdktn-provider-google-go/google/v22.agentIdentityAuthProvider.AgentIdentityAuthProviderAuthProviderTypeParamsConnectorReferenceAuthProvider,
-	ThreeLeggedOauth: github.com/cdktn-io/cdktn-provider-google-go/google/v22.agentIdentityAuthProvider.AgentIdentityAuthProviderAuthProviderTypeParamsThreeLeggedOauth,
-	TwoLeggedOauth: github.com/cdktn-io/cdktn-provider-google-go/google/v22.agentIdentityAuthProvider.AgentIdentityAuthProviderAuthProviderTypeParamsTwoLeggedOauth,
-	XaaAuthProvider: github.com/cdktn-io/cdktn-provider-google-go/google/v22.agentIdentityAuthProvider.AgentIdentityAuthProviderAuthProviderTypeParamsXaaAuthProvider,
+	ApiKey: github.com/cdktn-io/cdktn-provider-google-go/agentidentity/v23.agentIdentityAuthProvider.AgentIdentityAuthProviderAuthProviderTypeParamsApiKey,
+	ConnectorReferenceAuthProvider: github.com/cdktn-io/cdktn-provider-google-go/agentidentity/v23.agentIdentityAuthProvider.AgentIdentityAuthProviderAuthProviderTypeParamsConnectorReferenceAuthProvider,
+	ThreeLeggedOauth: github.com/cdktn-io/cdktn-provider-google-go/agentidentity/v23.agentIdentityAuthProvider.AgentIdentityAuthProviderAuthProviderTypeParamsThreeLeggedOauth,
+	TwoLeggedOauth: github.com/cdktn-io/cdktn-provider-google-go/agentidentity/v23.agentIdentityAuthProvider.AgentIdentityAuthProviderAuthProviderTypeParamsTwoLeggedOauth,
+	XaaAuthProvider: github.com/cdktn-io/cdktn-provider-google-go/agentidentity/v23.agentIdentityAuthProvider.AgentIdentityAuthProviderAuthProviderTypeParamsXaaAuthProvider,
 }
 ```
 
@@ -1263,7 +1263,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.agentIdentityAuthProvider.AgentIdentityAuthProviderAuthProviderTypeParamsApiKey.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/agentidentityauthprovider"
+import "github.com/cdktn-io/cdktn-provider-google-go/agentidentity/v23/agentidentityauthprovider"
 
 &agentidentityauthprovider.AgentIdentityAuthProviderAuthProviderTypeParamsApiKey {
 	ApiKey: *string,
@@ -1297,7 +1297,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.agentIdentityAuthProvider.AgentIdentityAuthProviderAuthProviderTypeParamsConnectorReferenceAuthProvider.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/agentidentityauthprovider"
+import "github.com/cdktn-io/cdktn-provider-google-go/agentidentity/v23/agentidentityauthprovider"
 
 &agentidentityauthprovider.AgentIdentityAuthProviderAuthProviderTypeParamsConnectorReferenceAuthProvider {
 	Connector: *string,
@@ -1354,7 +1354,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.agentIdentityAuthProvider.AgentIdentityAuthProviderAuthProviderTypeParamsGeAuthProvider.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/agentidentityauthprovider"
+import "github.com/cdktn-io/cdktn-provider-google-go/agentidentity/v23/agentidentityauthprovider"
 
 &agentidentityauthprovider.AgentIdentityAuthProviderAuthProviderTypeParamsGeAuthProvider {
 
@@ -1367,7 +1367,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/agentidentityaut
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.agentIdentityAuthProvider.AgentIdentityAuthProviderAuthProviderTypeParamsThreeLeggedOauth.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/agentidentityauthprovider"
+import "github.com/cdktn-io/cdktn-provider-google-go/agentidentity/v23/agentidentityauthprovider"
 
 &agentidentityauthprovider.AgentIdentityAuthProviderAuthProviderTypeParamsThreeLeggedOauth {
 	AuthorizationUrl: *string,
@@ -1515,7 +1515,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.agentIdentityAuthProvider.AgentIdentityAuthProviderAuthProviderTypeParamsTwoLeggedOauth.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/agentidentityauthprovider"
+import "github.com/cdktn-io/cdktn-provider-google-go/agentidentity/v23/agentidentityauthprovider"
 
 &agentidentityauthprovider.AgentIdentityAuthProviderAuthProviderTypeParamsTwoLeggedOauth {
 	ClientId: *string,
@@ -1615,14 +1615,14 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.agentIdentityAuthProvider.AgentIdentityAuthProviderAuthProviderTypeParamsXaaAuthProvider.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/agentidentityauthprovider"
+import "github.com/cdktn-io/cdktn-provider-google-go/agentidentity/v23/agentidentityauthprovider"
 
 &agentidentityauthprovider.AgentIdentityAuthProviderAuthProviderTypeParamsXaaAuthProvider {
 	AdditionalParameters: *map[string]*string,
-	ClientAssertionJwtAuth: github.com/cdktn-io/cdktn-provider-google-go/google/v22.agentIdentityAuthProvider.AgentIdentityAuthProviderAuthProviderTypeParamsXaaAuthProviderClientAssertionJwtAuth,
-	ClientSecretAuth: github.com/cdktn-io/cdktn-provider-google-go/google/v22.agentIdentityAuthProvider.AgentIdentityAuthProviderAuthProviderTypeParamsXaaAuthProviderClientSecretAuth,
-	CustomIssuer: github.com/cdktn-io/cdktn-provider-google-go/google/v22.agentIdentityAuthProvider.AgentIdentityAuthProviderAuthProviderTypeParamsXaaAuthProviderCustomIssuer,
-	IdTokenInput: github.com/cdktn-io/cdktn-provider-google-go/google/v22.agentIdentityAuthProvider.AgentIdentityAuthProviderAuthProviderTypeParamsXaaAuthProviderIdTokenInput,
+	ClientAssertionJwtAuth: github.com/cdktn-io/cdktn-provider-google-go/agentidentity/v23.agentIdentityAuthProvider.AgentIdentityAuthProviderAuthProviderTypeParamsXaaAuthProviderClientAssertionJwtAuth,
+	ClientSecretAuth: github.com/cdktn-io/cdktn-provider-google-go/agentidentity/v23.agentIdentityAuthProvider.AgentIdentityAuthProviderAuthProviderTypeParamsXaaAuthProviderClientSecretAuth,
+	CustomIssuer: github.com/cdktn-io/cdktn-provider-google-go/agentidentity/v23.agentIdentityAuthProvider.AgentIdentityAuthProviderAuthProviderTypeParamsXaaAuthProviderCustomIssuer,
+	IdTokenInput: github.com/cdktn-io/cdktn-provider-google-go/agentidentity/v23.agentIdentityAuthProvider.AgentIdentityAuthProviderAuthProviderTypeParamsXaaAuthProviderIdTokenInput,
 }
 ```
 
@@ -1713,7 +1713,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.agentIdentityAuthProvider.AgentIdentityAuthProviderAuthProviderTypeParamsXaaAuthProviderClientAssertionJwtAuth.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/agentidentityauthprovider"
+import "github.com/cdktn-io/cdktn-provider-google-go/agentidentity/v23/agentidentityauthprovider"
 
 &agentidentityauthprovider.AgentIdentityAuthProviderAuthProviderTypeParamsXaaAuthProviderClientAssertionJwtAuth {
 	ClientId: *string,
@@ -1747,7 +1747,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.agentIdentityAuthProvider.AgentIdentityAuthProviderAuthProviderTypeParamsXaaAuthProviderClientSecretAuth.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/agentidentityauthprovider"
+import "github.com/cdktn-io/cdktn-provider-google-go/agentidentity/v23/agentidentityauthprovider"
 
 &agentidentityauthprovider.AgentIdentityAuthProviderAuthProviderTypeParamsXaaAuthProviderClientSecretAuth {
 	ClientId: *string,
@@ -1797,7 +1797,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.agentIdentityAuthProvider.AgentIdentityAuthProviderAuthProviderTypeParamsXaaAuthProviderCustomIssuer.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/agentidentityauthprovider"
+import "github.com/cdktn-io/cdktn-provider-google-go/agentidentity/v23/agentidentityauthprovider"
 
 &agentidentityauthprovider.AgentIdentityAuthProviderAuthProviderTypeParamsXaaAuthProviderCustomIssuer {
 	TokenUrl: *string,
@@ -1847,7 +1847,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.agentIdentityAuthProvider.AgentIdentityAuthProviderAuthProviderTypeParamsXaaAuthProviderIdTokenInput.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/agentidentityauthprovider"
+import "github.com/cdktn-io/cdktn-provider-google-go/agentidentity/v23/agentidentityauthprovider"
 
 &agentidentityauthprovider.AgentIdentityAuthProviderAuthProviderTypeParamsXaaAuthProviderIdTokenInput {
 	IdJagAdditionalClaims: *string,
@@ -1897,7 +1897,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.agentIdentityAuthProvider.AgentIdentityAuthProviderConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/agentidentityauthprovider"
+import "github.com/cdktn-io/cdktn-provider-google-go/agentidentity/v23/agentidentityauthprovider"
 
 &agentidentityauthprovider.AgentIdentityAuthProviderConfig {
 	Connection: interface{},
@@ -1908,7 +1908,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/agentidentityaut
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
 	AuthProviderId: *string,
-	AuthProviderTypeParams: github.com/cdktn-io/cdktn-provider-google-go/google/v22.agentIdentityAuthProvider.AgentIdentityAuthProviderAuthProviderTypeParams,
+	AuthProviderTypeParams: github.com/cdktn-io/cdktn-provider-google-go/agentidentity/v23.agentIdentityAuthProvider.AgentIdentityAuthProviderAuthProviderTypeParams,
 	Location: *string,
 	AllowedScopes: *[]*string,
 	BlockedScopes: *[]*string,
@@ -1917,7 +1917,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/agentidentityaut
 	Id: *string,
 	Labels: *map[string]*string,
 	Project: *string,
-	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/google/v22.agentIdentityAuthProvider.AgentIdentityAuthProviderTimeouts,
+	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/agentidentity/v23.agentIdentityAuthProvider.AgentIdentityAuthProviderTimeouts,
 	WorkloadIds: *[]*string,
 }
 ```
@@ -2215,7 +2215,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.agentIdentityAuthProvider.AgentIdentityAuthProviderTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/agentidentityauthprovider"
+import "github.com/cdktn-io/cdktn-provider-google-go/agentidentity/v23/agentidentityauthprovider"
 
 &agentidentityauthprovider.AgentIdentityAuthProviderTimeouts {
 	Create: *string,
@@ -2277,7 +2277,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.agentIdentityAuthProvider.AgentIdentityAuthProviderAuthProviderTypeParamsApiKeyOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/agentidentityauthprovider"
+import "github.com/cdktn-io/cdktn-provider-google-go/agentidentity/v23/agentidentityauthprovider"
 
 agentidentityauthprovider.NewAgentIdentityAuthProviderAuthProviderTypeParamsApiKeyOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) AgentIdentityAuthProviderAuthProviderTypeParamsApiKeyOutputReference
 ```
@@ -2555,7 +2555,7 @@ func InternalValue() AgentIdentityAuthProviderAuthProviderTypeParamsApiKey
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.agentIdentityAuthProvider.AgentIdentityAuthProviderAuthProviderTypeParamsConnectorReferenceAuthProviderOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/agentidentityauthprovider"
+import "github.com/cdktn-io/cdktn-provider-google-go/agentidentity/v23/agentidentityauthprovider"
 
 agentidentityauthprovider.NewAgentIdentityAuthProviderAuthProviderTypeParamsConnectorReferenceAuthProviderOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) AgentIdentityAuthProviderAuthProviderTypeParamsConnectorReferenceAuthProviderOutputReference
 ```
@@ -2855,7 +2855,7 @@ func InternalValue() AgentIdentityAuthProviderAuthProviderTypeParamsConnectorRef
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.agentIdentityAuthProvider.AgentIdentityAuthProviderAuthProviderTypeParamsGeAuthProviderList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/agentidentityauthprovider"
+import "github.com/cdktn-io/cdktn-provider-google-go/agentidentity/v23/agentidentityauthprovider"
 
 agentidentityauthprovider.NewAgentIdentityAuthProviderAuthProviderTypeParamsGeAuthProviderList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) AgentIdentityAuthProviderAuthProviderTypeParamsGeAuthProviderList
 ```
@@ -3004,7 +3004,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.agentIdentityAuthProvider.AgentIdentityAuthProviderAuthProviderTypeParamsGeAuthProviderOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/agentidentityauthprovider"
+import "github.com/cdktn-io/cdktn-provider-google-go/agentidentity/v23/agentidentityauthprovider"
 
 agentidentityauthprovider.NewAgentIdentityAuthProviderAuthProviderTypeParamsGeAuthProviderOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) AgentIdentityAuthProviderAuthProviderTypeParamsGeAuthProviderOutputReference
 ```
@@ -3271,7 +3271,7 @@ func InternalValue() AgentIdentityAuthProviderAuthProviderTypeParamsGeAuthProvid
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.agentIdentityAuthProvider.AgentIdentityAuthProviderAuthProviderTypeParamsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/agentidentityauthprovider"
+import "github.com/cdktn-io/cdktn-provider-google-go/agentidentity/v23/agentidentityauthprovider"
 
 agentidentityauthprovider.NewAgentIdentityAuthProviderAuthProviderTypeParamsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) AgentIdentityAuthProviderAuthProviderTypeParamsOutputReference
 ```
@@ -3741,7 +3741,7 @@ func InternalValue() AgentIdentityAuthProviderAuthProviderTypeParams
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.agentIdentityAuthProvider.AgentIdentityAuthProviderAuthProviderTypeParamsThreeLeggedOauthOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/agentidentityauthprovider"
+import "github.com/cdktn-io/cdktn-provider-google-go/agentidentity/v23/agentidentityauthprovider"
 
 agentidentityauthprovider.NewAgentIdentityAuthProviderAuthProviderTypeParamsThreeLeggedOauthOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) AgentIdentityAuthProviderAuthProviderTypeParamsThreeLeggedOauthOutputReference
 ```
@@ -4235,7 +4235,7 @@ func InternalValue() AgentIdentityAuthProviderAuthProviderTypeParamsThreeLeggedO
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.agentIdentityAuthProvider.AgentIdentityAuthProviderAuthProviderTypeParamsTwoLeggedOauthOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/agentidentityauthprovider"
+import "github.com/cdktn-io/cdktn-provider-google-go/agentidentity/v23/agentidentityauthprovider"
 
 agentidentityauthprovider.NewAgentIdentityAuthProviderAuthProviderTypeParamsTwoLeggedOauthOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) AgentIdentityAuthProviderAuthProviderTypeParamsTwoLeggedOauthOutputReference
 ```
@@ -4631,7 +4631,7 @@ func InternalValue() AgentIdentityAuthProviderAuthProviderTypeParamsTwoLeggedOau
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.agentIdentityAuthProvider.AgentIdentityAuthProviderAuthProviderTypeParamsXaaAuthProviderClientAssertionJwtAuthOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/agentidentityauthprovider"
+import "github.com/cdktn-io/cdktn-provider-google-go/agentidentity/v23/agentidentityauthprovider"
 
 agentidentityauthprovider.NewAgentIdentityAuthProviderAuthProviderTypeParamsXaaAuthProviderClientAssertionJwtAuthOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) AgentIdentityAuthProviderAuthProviderTypeParamsXaaAuthProviderClientAssertionJwtAuthOutputReference
 ```
@@ -4902,7 +4902,7 @@ func InternalValue() AgentIdentityAuthProviderAuthProviderTypeParamsXaaAuthProvi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.agentIdentityAuthProvider.AgentIdentityAuthProviderAuthProviderTypeParamsXaaAuthProviderClientSecretAuthOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/agentidentityauthprovider"
+import "github.com/cdktn-io/cdktn-provider-google-go/agentidentity/v23/agentidentityauthprovider"
 
 agentidentityauthprovider.NewAgentIdentityAuthProviderAuthProviderTypeParamsXaaAuthProviderClientSecretAuthOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) AgentIdentityAuthProviderAuthProviderTypeParamsXaaAuthProviderClientSecretAuthOutputReference
 ```
@@ -5195,7 +5195,7 @@ func InternalValue() AgentIdentityAuthProviderAuthProviderTypeParamsXaaAuthProvi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.agentIdentityAuthProvider.AgentIdentityAuthProviderAuthProviderTypeParamsXaaAuthProviderCustomIssuerOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/agentidentityauthprovider"
+import "github.com/cdktn-io/cdktn-provider-google-go/agentidentity/v23/agentidentityauthprovider"
 
 agentidentityauthprovider.NewAgentIdentityAuthProviderAuthProviderTypeParamsXaaAuthProviderCustomIssuerOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) AgentIdentityAuthProviderAuthProviderTypeParamsXaaAuthProviderCustomIssuerOutputReference
 ```
@@ -5495,7 +5495,7 @@ func InternalValue() AgentIdentityAuthProviderAuthProviderTypeParamsXaaAuthProvi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.agentIdentityAuthProvider.AgentIdentityAuthProviderAuthProviderTypeParamsXaaAuthProviderIdTokenInputOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/agentidentityauthprovider"
+import "github.com/cdktn-io/cdktn-provider-google-go/agentidentity/v23/agentidentityauthprovider"
 
 agentidentityauthprovider.NewAgentIdentityAuthProviderAuthProviderTypeParamsXaaAuthProviderIdTokenInputOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) AgentIdentityAuthProviderAuthProviderTypeParamsXaaAuthProviderIdTokenInputOutputReference
 ```
@@ -5802,7 +5802,7 @@ func InternalValue() AgentIdentityAuthProviderAuthProviderTypeParamsXaaAuthProvi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.agentIdentityAuthProvider.AgentIdentityAuthProviderAuthProviderTypeParamsXaaAuthProviderOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/agentidentityauthprovider"
+import "github.com/cdktn-io/cdktn-provider-google-go/agentidentity/v23/agentidentityauthprovider"
 
 agentidentityauthprovider.NewAgentIdentityAuthProviderAuthProviderTypeParamsXaaAuthProviderOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) AgentIdentityAuthProviderAuthProviderTypeParamsXaaAuthProviderOutputReference
 ```
@@ -6248,7 +6248,7 @@ func InternalValue() AgentIdentityAuthProviderAuthProviderTypeParamsXaaAuthProvi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.agentIdentityAuthProvider.AgentIdentityAuthProviderTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/agentidentityauthprovider"
+import "github.com/cdktn-io/cdktn-provider-google-go/agentidentity/v23/agentidentityauthprovider"
 
 agentidentityauthprovider.NewAgentIdentityAuthProviderTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) AgentIdentityAuthProviderTimeoutsOutputReference
 ```

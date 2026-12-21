@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.kmsCryptoKey.KmsCryptoKey.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/kmscryptokey"
+import "github.com/cdktn-io/cdktn-provider-google-go/kms/v23/kmscryptokey"
 
 kmscryptokey.NewKmsCryptoKey(scope Construct, id *string, config KmsCryptoKeyConfig) KmsCryptoKey
 ```
@@ -538,7 +538,7 @@ func ResetVersionTemplate()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.kmsCryptoKey.KmsCryptoKey.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/kmscryptokey"
+import "github.com/cdktn-io/cdktn-provider-google-go/kms/v23/kmscryptokey"
 
 kmscryptokey.KmsCryptoKey_IsConstruct(x interface{}) *bool
 ```
@@ -570,7 +570,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.kmsCryptoKey.KmsCryptoKey.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/kmscryptokey"
+import "github.com/cdktn-io/cdktn-provider-google-go/kms/v23/kmscryptokey"
 
 kmscryptokey.KmsCryptoKey_IsTerraformElement(x interface{}) *bool
 ```
@@ -584,7 +584,7 @@ kmscryptokey.KmsCryptoKey_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.kmsCryptoKey.KmsCryptoKey.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/kmscryptokey"
+import "github.com/cdktn-io/cdktn-provider-google-go/kms/v23/kmscryptokey"
 
 kmscryptokey.KmsCryptoKey_IsTerraformResource(x interface{}) *bool
 ```
@@ -598,7 +598,7 @@ kmscryptokey.KmsCryptoKey_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.kmsCryptoKey.KmsCryptoKey.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/kmscryptokey"
+import "github.com/cdktn-io/cdktn-provider-google-go/kms/v23/kmscryptokey"
 
 kmscryptokey.KmsCryptoKey_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1146,7 +1146,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.kmsCryptoKey.KmsCryptoKeyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/kmscryptokey"
+import "github.com/cdktn-io/cdktn-provider-google-go/kms/v23/kmscryptokey"
 
 &kmscryptokey.KmsCryptoKeyConfig {
 	Connection: interface{},
@@ -1167,8 +1167,8 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/kmscryptokey"
 	Purpose: *string,
 	RotationPeriod: *string,
 	SkipInitialVersionCreation: interface{},
-	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/google/v22.kmsCryptoKey.KmsCryptoKeyTimeouts,
-	VersionTemplate: github.com/cdktn-io/cdktn-provider-google-go/google/v22.kmsCryptoKey.KmsCryptoKeyVersionTemplate,
+	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/kms/v23.kmsCryptoKey.KmsCryptoKeyTimeouts,
+	VersionTemplate: github.com/cdktn-io/cdktn-provider-google-go/kms/v23.kmsCryptoKey.KmsCryptoKeyVersionTemplate,
 }
 ```
 
@@ -1481,7 +1481,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.kmsCryptoKey.KmsCryptoKeyPrimary.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/kmscryptokey"
+import "github.com/cdktn-io/cdktn-provider-google-go/kms/v23/kmscryptokey"
 
 &kmscryptokey.KmsCryptoKeyPrimary {
 
@@ -1494,7 +1494,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/kmscryptokey"
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.kmsCryptoKey.KmsCryptoKeyTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/kmscryptokey"
+import "github.com/cdktn-io/cdktn-provider-google-go/kms/v23/kmscryptokey"
 
 &kmscryptokey.KmsCryptoKeyTimeouts {
 	Create: *string,
@@ -1554,7 +1554,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.kmsCryptoKey.KmsCryptoKeyVersionTemplate.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/kmscryptokey"
+import "github.com/cdktn-io/cdktn-provider-google-go/kms/v23/kmscryptokey"
 
 &kmscryptokey.KmsCryptoKeyVersionTemplate {
 	Algorithm: *string,
@@ -1608,7 +1608,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.kmsCryptoKey.KmsCryptoKeyPrimaryList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/kmscryptokey"
+import "github.com/cdktn-io/cdktn-provider-google-go/kms/v23/kmscryptokey"
 
 kmscryptokey.NewKmsCryptoKeyPrimaryList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) KmsCryptoKeyPrimaryList
 ```
@@ -1757,7 +1757,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.kmsCryptoKey.KmsCryptoKeyPrimaryOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/kmscryptokey"
+import "github.com/cdktn-io/cdktn-provider-google-go/kms/v23/kmscryptokey"
 
 kmscryptokey.NewKmsCryptoKeyPrimaryOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) KmsCryptoKeyPrimaryOutputReference
 ```
@@ -2046,7 +2046,7 @@ func InternalValue() KmsCryptoKeyPrimary
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.kmsCryptoKey.KmsCryptoKeyTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/kmscryptokey"
+import "github.com/cdktn-io/cdktn-provider-google-go/kms/v23/kmscryptokey"
 
 kmscryptokey.NewKmsCryptoKeyTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) KmsCryptoKeyTimeoutsOutputReference
 ```
@@ -2382,7 +2382,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.kmsCryptoKey.KmsCryptoKeyVersionTemplateOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/kmscryptokey"
+import "github.com/cdktn-io/cdktn-provider-google-go/kms/v23/kmscryptokey"
 
 kmscryptokey.NewKmsCryptoKeyVersionTemplateOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) KmsCryptoKeyVersionTemplateOutputReference
 ```

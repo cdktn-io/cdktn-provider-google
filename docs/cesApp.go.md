@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesApp.CesApp.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cesapp"
+import "github.com/cdktn-io/cdktn-provider-google-go/ces/v23/cesapp"
 
 cesapp.NewCesApp(scope Construct, id *string, config CesAppConfig) CesApp
 ```
@@ -772,7 +772,7 @@ func ResetVpcScSettings()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.cesApp.CesApp.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cesapp"
+import "github.com/cdktn-io/cdktn-provider-google-go/ces/v23/cesapp"
 
 cesapp.CesApp_IsConstruct(x interface{}) *bool
 ```
@@ -804,7 +804,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.cesApp.CesApp.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cesapp"
+import "github.com/cdktn-io/cdktn-provider-google-go/ces/v23/cesapp"
 
 cesapp.CesApp_IsTerraformElement(x interface{}) *bool
 ```
@@ -818,7 +818,7 @@ cesapp.CesApp_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.cesApp.CesApp.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cesapp"
+import "github.com/cdktn-io/cdktn-provider-google-go/ces/v23/cesapp"
 
 cesapp.CesApp_IsTerraformResource(x interface{}) *bool
 ```
@@ -832,7 +832,7 @@ cesapp.CesApp_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.cesApp.CesApp.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cesapp"
+import "github.com/cdktn-io/cdktn-provider-google-go/ces/v23/cesapp"
 
 cesapp.CesApp_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1710,11 +1710,11 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.cesApp.CesAppAudioProcessingConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cesapp"
+import "github.com/cdktn-io/cdktn-provider-google-go/ces/v23/cesapp"
 
 &cesapp.CesAppAudioProcessingConfig {
-	AmbientSoundConfig: github.com/cdktn-io/cdktn-provider-google-go/google/v22.cesApp.CesAppAudioProcessingConfigAmbientSoundConfig,
-	BargeInConfig: github.com/cdktn-io/cdktn-provider-google-go/google/v22.cesApp.CesAppAudioProcessingConfigBargeInConfig,
+	AmbientSoundConfig: github.com/cdktn-io/cdktn-provider-google-go/ces/v23.cesApp.CesAppAudioProcessingConfigAmbientSoundConfig,
+	BargeInConfig: github.com/cdktn-io/cdktn-provider-google-go/ces/v23.cesApp.CesAppAudioProcessingConfigBargeInConfig,
 	CustomVoiceSamples: interface{},
 	InactivityTimeout: *string,
 	SynthesizeSpeechConfigs: interface{},
@@ -1811,7 +1811,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.cesApp.CesAppAudioProcessingConfigAmbientSoundConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cesapp"
+import "github.com/cdktn-io/cdktn-provider-google-go/ces/v23/cesapp"
 
 &cesapp.CesAppAudioProcessingConfigAmbientSoundConfig {
 	GcsUri: *string,
@@ -1882,7 +1882,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.cesApp.CesAppAudioProcessingConfigBargeInConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cesapp"
+import "github.com/cdktn-io/cdktn-provider-google-go/ces/v23/cesapp"
 
 &cesapp.CesAppAudioProcessingConfigBargeInConfig {
 	BargeInAwareness: interface{},
@@ -1919,7 +1919,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.cesApp.CesAppAudioProcessingConfigCustomVoiceSamples.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cesapp"
+import "github.com/cdktn-io/cdktn-provider-google-go/ces/v23/cesapp"
 
 &cesapp.CesAppAudioProcessingConfigCustomVoiceSamples {
 	ConsentAudioGcsUri: *string,
@@ -2020,7 +2020,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.cesApp.CesAppAudioProcessingConfigSynthesizeSpeechConfigs.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cesapp"
+import "github.com/cdktn-io/cdktn-provider-google-go/ces/v23/cesapp"
 
 &cesapp.CesAppAudioProcessingConfigSynthesizeSpeechConfigs {
 	LanguageCode: *string,
@@ -2121,7 +2121,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.cesApp.CesAppClientCertificateSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cesapp"
+import "github.com/cdktn-io/cdktn-provider-google-go/ces/v23/cesapp"
 
 &cesapp.CesAppClientCertificateSettings {
 	PrivateKey: *string,
@@ -2187,7 +2187,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.cesApp.CesAppConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cesapp"
+import "github.com/cdktn-io/cdktn-provider-google-go/ces/v23/cesapp"
 
 &cesapp.CesAppConfig {
 	Connection: interface{},
@@ -2200,30 +2200,30 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cesapp"
 	AppId: *string,
 	DisplayName: *string,
 	Location: *string,
-	AudioProcessingConfig: github.com/cdktn-io/cdktn-provider-google-go/google/v22.cesApp.CesAppAudioProcessingConfig,
-	ClientCertificateSettings: github.com/cdktn-io/cdktn-provider-google-go/google/v22.cesApp.CesAppClientCertificateSettings,
-	DataStoreSettings: github.com/cdktn-io/cdktn-provider-google-go/google/v22.cesApp.CesAppDataStoreSettings,
-	DefaultChannelProfile: github.com/cdktn-io/cdktn-provider-google-go/google/v22.cesApp.CesAppDefaultChannelProfile,
+	AudioProcessingConfig: github.com/cdktn-io/cdktn-provider-google-go/ces/v23.cesApp.CesAppAudioProcessingConfig,
+	ClientCertificateSettings: github.com/cdktn-io/cdktn-provider-google-go/ces/v23.cesApp.CesAppClientCertificateSettings,
+	DataStoreSettings: github.com/cdktn-io/cdktn-provider-google-go/ces/v23.cesApp.CesAppDataStoreSettings,
+	DefaultChannelProfile: github.com/cdktn-io/cdktn-provider-google-go/ces/v23.cesApp.CesAppDefaultChannelProfile,
 	DeletionPolicy: *string,
 	Description: *string,
-	ErrorHandlingSettings: github.com/cdktn-io/cdktn-provider-google-go/google/v22.cesApp.CesAppErrorHandlingSettings,
-	EvaluationMetricsThresholds: github.com/cdktn-io/cdktn-provider-google-go/google/v22.cesApp.CesAppEvaluationMetricsThresholds,
+	ErrorHandlingSettings: github.com/cdktn-io/cdktn-provider-google-go/ces/v23.cesApp.CesAppErrorHandlingSettings,
+	EvaluationMetricsThresholds: github.com/cdktn-io/cdktn-provider-google-go/ces/v23.cesApp.CesAppEvaluationMetricsThresholds,
 	GlobalInstruction: *string,
 	Guardrails: *[]*string,
 	Id: *string,
-	LanguageSettings: github.com/cdktn-io/cdktn-provider-google-go/google/v22.cesApp.CesAppLanguageSettings,
+	LanguageSettings: github.com/cdktn-io/cdktn-provider-google-go/ces/v23.cesApp.CesAppLanguageSettings,
 	Locked: interface{},
-	LoggingSettings: github.com/cdktn-io/cdktn-provider-google-go/google/v22.cesApp.CesAppLoggingSettings,
+	LoggingSettings: github.com/cdktn-io/cdktn-provider-google-go/ces/v23.cesApp.CesAppLoggingSettings,
 	Metadata: *map[string]*string,
-	ModelSettings: github.com/cdktn-io/cdktn-provider-google-go/google/v22.cesApp.CesAppModelSettings,
+	ModelSettings: github.com/cdktn-io/cdktn-provider-google-go/ces/v23.cesApp.CesAppModelSettings,
 	Pinned: interface{},
 	Project: *string,
 	RootAgent: *string,
-	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/google/v22.cesApp.CesAppTimeouts,
-	TimeZoneSettings: github.com/cdktn-io/cdktn-provider-google-go/google/v22.cesApp.CesAppTimeZoneSettings,
+	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/ces/v23.cesApp.CesAppTimeouts,
+	TimeZoneSettings: github.com/cdktn-io/cdktn-provider-google-go/ces/v23.cesApp.CesAppTimeZoneSettings,
 	ToolExecutionMode: *string,
 	VariableDeclarations: interface{},
-	VpcScSettings: github.com/cdktn-io/cdktn-provider-google-go/google/v22.cesApp.CesAppVpcScSettings,
+	VpcScSettings: github.com/cdktn-io/cdktn-provider-google-go/ces/v23.cesApp.CesAppVpcScSettings,
 }
 ```
 
@@ -2739,7 +2739,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.cesApp.CesAppDataStoreSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cesapp"
+import "github.com/cdktn-io/cdktn-provider-google-go/ces/v23/cesapp"
 
 &cesapp.CesAppDataStoreSettings {
 
@@ -2752,7 +2752,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cesapp"
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.cesApp.CesAppDataStoreSettingsEngines.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cesapp"
+import "github.com/cdktn-io/cdktn-provider-google-go/ces/v23/cesapp"
 
 &cesapp.CesAppDataStoreSettingsEngines {
 
@@ -2765,16 +2765,16 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cesapp"
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.cesApp.CesAppDefaultChannelProfile.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cesapp"
+import "github.com/cdktn-io/cdktn-provider-google-go/ces/v23/cesapp"
 
 &cesapp.CesAppDefaultChannelProfile {
 	ChannelType: *string,
 	DisableBargeInControl: interface{},
 	DisableDtmf: interface{},
-	PersonaProperty: github.com/cdktn-io/cdktn-provider-google-go/google/v22.cesApp.CesAppDefaultChannelProfilePersonaProperty,
+	PersonaProperty: github.com/cdktn-io/cdktn-provider-google-go/ces/v23.cesApp.CesAppDefaultChannelProfilePersonaProperty,
 	ProfileId: *string,
-	WebWidgetConfig: github.com/cdktn-io/cdktn-provider-google-go/google/v22.cesApp.CesAppDefaultChannelProfileWebWidgetConfig,
-	WhatsappConfig: github.com/cdktn-io/cdktn-provider-google-go/google/v22.cesApp.CesAppDefaultChannelProfileWhatsappConfig,
+	WebWidgetConfig: github.com/cdktn-io/cdktn-provider-google-go/ces/v23.cesApp.CesAppDefaultChannelProfileWebWidgetConfig,
+	WhatsappConfig: github.com/cdktn-io/cdktn-provider-google-go/ces/v23.cesApp.CesAppDefaultChannelProfileWhatsappConfig,
 }
 ```
 
@@ -2898,7 +2898,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.cesApp.CesAppDefaultChannelProfilePersonaProperty.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cesapp"
+import "github.com/cdktn-io/cdktn-provider-google-go/ces/v23/cesapp"
 
 &cesapp.CesAppDefaultChannelProfilePersonaProperty {
 	Persona: *string,
@@ -2932,11 +2932,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.cesApp.CesAppDefaultChannelProfileWebWidgetConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cesapp"
+import "github.com/cdktn-io/cdktn-provider-google-go/ces/v23/cesapp"
 
 &cesapp.CesAppDefaultChannelProfileWebWidgetConfig {
 	Modality: *string,
-	SecuritySettings: github.com/cdktn-io/cdktn-provider-google-go/google/v22.cesApp.CesAppDefaultChannelProfileWebWidgetConfigSecuritySettings,
+	SecuritySettings: github.com/cdktn-io/cdktn-provider-google-go/ces/v23.cesApp.CesAppDefaultChannelProfileWebWidgetConfigSecuritySettings,
 	Theme: *string,
 	WebWidgetTitle: *string,
 }
@@ -3014,7 +3014,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.cesApp.CesAppDefaultChannelProfileWebWidgetConfigSecuritySettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cesapp"
+import "github.com/cdktn-io/cdktn-provider-google-go/ces/v23/cesapp"
 
 &cesapp.CesAppDefaultChannelProfileWebWidgetConfigSecuritySettings {
 	AllowedOrigins: *[]*string,
@@ -3110,7 +3110,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.cesApp.CesAppDefaultChannelProfileWhatsappConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cesapp"
+import "github.com/cdktn-io/cdktn-provider-google-go/ces/v23/cesapp"
 
 &cesapp.CesAppDefaultChannelProfileWhatsappConfig {
 	PhoneNumberId: *string,
@@ -3176,12 +3176,12 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.cesApp.CesAppErrorHandlingSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cesapp"
+import "github.com/cdktn-io/cdktn-provider-google-go/ces/v23/cesapp"
 
 &cesapp.CesAppErrorHandlingSettings {
-	EndSessionConfig: github.com/cdktn-io/cdktn-provider-google-go/google/v22.cesApp.CesAppErrorHandlingSettingsEndSessionConfig,
+	EndSessionConfig: github.com/cdktn-io/cdktn-provider-google-go/ces/v23.cesApp.CesAppErrorHandlingSettingsEndSessionConfig,
 	ErrorHandlingStrategy: *string,
-	FallbackResponseConfig: github.com/cdktn-io/cdktn-provider-google-go/google/v22.cesApp.CesAppErrorHandlingSettingsFallbackResponseConfig,
+	FallbackResponseConfig: github.com/cdktn-io/cdktn-provider-google-go/ces/v23.cesApp.CesAppErrorHandlingSettingsFallbackResponseConfig,
 }
 ```
 
@@ -3242,7 +3242,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.cesApp.CesAppErrorHandlingSettingsEndSessionConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cesapp"
+import "github.com/cdktn-io/cdktn-provider-google-go/ces/v23/cesapp"
 
 &cesapp.CesAppErrorHandlingSettingsEndSessionConfig {
 	EscalateSession: interface{},
@@ -3276,7 +3276,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.cesApp.CesAppErrorHandlingSettingsFallbackResponseConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cesapp"
+import "github.com/cdktn-io/cdktn-provider-google-go/ces/v23/cesapp"
 
 &cesapp.CesAppErrorHandlingSettingsFallbackResponseConfig {
 	CustomFallbackMessages: *map[string]*string,
@@ -3326,10 +3326,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.cesApp.CesAppEvaluationMetricsThresholds.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cesapp"
+import "github.com/cdktn-io/cdktn-provider-google-go/ces/v23/cesapp"
 
 &cesapp.CesAppEvaluationMetricsThresholds {
-	GoldenEvaluationMetricsThresholds: github.com/cdktn-io/cdktn-provider-google-go/google/v22.cesApp.CesAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholds,
+	GoldenEvaluationMetricsThresholds: github.com/cdktn-io/cdktn-provider-google-go/ces/v23.cesApp.CesAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholds,
 	GoldenHallucinationMetricBehavior: *string,
 	ScenarioHallucinationMetricBehavior: *string,
 }
@@ -3392,12 +3392,12 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.cesApp.CesAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholds.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cesapp"
+import "github.com/cdktn-io/cdktn-provider-google-go/ces/v23/cesapp"
 
 &cesapp.CesAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholds {
-	ExpectationLevelMetricsThresholds: github.com/cdktn-io/cdktn-provider-google-go/google/v22.cesApp.CesAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsExpectationLevelMetricsThresholds,
-	ToolMatchingSettings: github.com/cdktn-io/cdktn-provider-google-go/google/v22.cesApp.CesAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsToolMatchingSettings,
-	TurnLevelMetricsThresholds: github.com/cdktn-io/cdktn-provider-google-go/google/v22.cesApp.CesAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsTurnLevelMetricsThresholds,
+	ExpectationLevelMetricsThresholds: github.com/cdktn-io/cdktn-provider-google-go/ces/v23.cesApp.CesAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsExpectationLevelMetricsThresholds,
+	ToolMatchingSettings: github.com/cdktn-io/cdktn-provider-google-go/ces/v23.cesApp.CesAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsToolMatchingSettings,
+	TurnLevelMetricsThresholds: github.com/cdktn-io/cdktn-provider-google-go/ces/v23.cesApp.CesAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsTurnLevelMetricsThresholds,
 }
 ```
 
@@ -3458,7 +3458,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.cesApp.CesAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsExpectationLevelMetricsThresholds.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cesapp"
+import "github.com/cdktn-io/cdktn-provider-google-go/ces/v23/cesapp"
 
 &cesapp.CesAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsExpectationLevelMetricsThresholds {
 	ToolInvocationParameterCorrectnessThreshold: *f64,
@@ -3492,7 +3492,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.cesApp.CesAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsToolMatchingSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cesapp"
+import "github.com/cdktn-io/cdktn-provider-google-go/ces/v23/cesapp"
 
 &cesapp.CesAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsToolMatchingSettings {
 	ExtraToolCallBehavior: *string,
@@ -3530,7 +3530,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.cesApp.CesAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsTurnLevelMetricsThresholds.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cesapp"
+import "github.com/cdktn-io/cdktn-provider-google-go/ces/v23/cesapp"
 
 &cesapp.CesAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsTurnLevelMetricsThresholds {
 	OverallToolInvocationCorrectnessThreshold: *f64,
@@ -3596,7 +3596,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.cesApp.CesAppLanguageSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cesapp"
+import "github.com/cdktn-io/cdktn-provider-google-go/ces/v23/cesapp"
 
 &cesapp.CesAppLanguageSettings {
 	DefaultLanguageCode: *string,
@@ -3686,15 +3686,15 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.cesApp.CesAppLoggingSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cesapp"
+import "github.com/cdktn-io/cdktn-provider-google-go/ces/v23/cesapp"
 
 &cesapp.CesAppLoggingSettings {
-	AudioRecordingConfig: github.com/cdktn-io/cdktn-provider-google-go/google/v22.cesApp.CesAppLoggingSettingsAudioRecordingConfig,
-	BigqueryExportSettings: github.com/cdktn-io/cdktn-provider-google-go/google/v22.cesApp.CesAppLoggingSettingsBigqueryExportSettings,
-	CloudLoggingSettings: github.com/cdktn-io/cdktn-provider-google-go/google/v22.cesApp.CesAppLoggingSettingsCloudLoggingSettings,
-	ConversationLoggingSettings: github.com/cdktn-io/cdktn-provider-google-go/google/v22.cesApp.CesAppLoggingSettingsConversationLoggingSettings,
-	MetricAnalysisSettings: github.com/cdktn-io/cdktn-provider-google-go/google/v22.cesApp.CesAppLoggingSettingsMetricAnalysisSettings,
-	RedactionConfig: github.com/cdktn-io/cdktn-provider-google-go/google/v22.cesApp.CesAppLoggingSettingsRedactionConfig,
+	AudioRecordingConfig: github.com/cdktn-io/cdktn-provider-google-go/ces/v23.cesApp.CesAppLoggingSettingsAudioRecordingConfig,
+	BigqueryExportSettings: github.com/cdktn-io/cdktn-provider-google-go/ces/v23.cesApp.CesAppLoggingSettingsBigqueryExportSettings,
+	CloudLoggingSettings: github.com/cdktn-io/cdktn-provider-google-go/ces/v23.cesApp.CesAppLoggingSettingsCloudLoggingSettings,
+	ConversationLoggingSettings: github.com/cdktn-io/cdktn-provider-google-go/ces/v23.cesApp.CesAppLoggingSettingsConversationLoggingSettings,
+	MetricAnalysisSettings: github.com/cdktn-io/cdktn-provider-google-go/ces/v23.cesApp.CesAppLoggingSettingsMetricAnalysisSettings,
+	RedactionConfig: github.com/cdktn-io/cdktn-provider-google-go/ces/v23.cesApp.CesAppLoggingSettingsRedactionConfig,
 	RequiredRecordingConsent: interface{},
 }
 ```
@@ -3823,7 +3823,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.cesApp.CesAppLoggingSettingsAudioRecordingConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cesapp"
+import "github.com/cdktn-io/cdktn-provider-google-go/ces/v23/cesapp"
 
 &cesapp.CesAppLoggingSettingsAudioRecordingConfig {
 	GcsBucket: *string,
@@ -3884,7 +3884,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.cesApp.CesAppLoggingSettingsBigqueryExportSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cesapp"
+import "github.com/cdktn-io/cdktn-provider-google-go/ces/v23/cesapp"
 
 &cesapp.CesAppLoggingSettingsBigqueryExportSettings {
 	Dataset: *string,
@@ -3954,7 +3954,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.cesApp.CesAppLoggingSettingsCloudLoggingSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cesapp"
+import "github.com/cdktn-io/cdktn-provider-google-go/ces/v23/cesapp"
 
 &cesapp.CesAppLoggingSettingsCloudLoggingSettings {
 	EnableCloudLogging: interface{},
@@ -3988,7 +3988,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.cesApp.CesAppLoggingSettingsConversationLoggingSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cesapp"
+import "github.com/cdktn-io/cdktn-provider-google-go/ces/v23/cesapp"
 
 &cesapp.CesAppLoggingSettingsConversationLoggingSettings {
 	DisableConversationLogging: interface{},
@@ -4038,7 +4038,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.cesApp.CesAppLoggingSettingsMetricAnalysisSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cesapp"
+import "github.com/cdktn-io/cdktn-provider-google-go/ces/v23/cesapp"
 
 &cesapp.CesAppLoggingSettingsMetricAnalysisSettings {
 	LlmMetricsOptedOut: interface{},
@@ -4076,7 +4076,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.cesApp.CesAppLoggingSettingsRedactionConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cesapp"
+import "github.com/cdktn-io/cdktn-provider-google-go/ces/v23/cesapp"
 
 &cesapp.CesAppLoggingSettingsRedactionConfig {
 	DeidentifyTemplate: *string,
@@ -4142,7 +4142,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.cesApp.CesAppModelSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cesapp"
+import "github.com/cdktn-io/cdktn-provider-google-go/ces/v23/cesapp"
 
 &cesapp.CesAppModelSettings {
 	Model: *string,
@@ -4215,7 +4215,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.cesApp.CesAppTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cesapp"
+import "github.com/cdktn-io/cdktn-provider-google-go/ces/v23/cesapp"
 
 &cesapp.CesAppTimeouts {
 	Create: *string,
@@ -4275,7 +4275,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.cesApp.CesAppTimeZoneSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cesapp"
+import "github.com/cdktn-io/cdktn-provider-google-go/ces/v23/cesapp"
 
 &cesapp.CesAppTimeZoneSettings {
 	TimeZone: *string,
@@ -4309,12 +4309,12 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.cesApp.CesAppVariableDeclarations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cesapp"
+import "github.com/cdktn-io/cdktn-provider-google-go/ces/v23/cesapp"
 
 &cesapp.CesAppVariableDeclarations {
 	Description: *string,
 	Name: *string,
-	Schema: github.com/cdktn-io/cdktn-provider-google-go/google/v22.cesApp.CesAppVariableDeclarationsSchema,
+	Schema: github.com/cdktn-io/cdktn-provider-google-go/ces/v23.cesApp.CesAppVariableDeclarationsSchema,
 }
 ```
 
@@ -4378,7 +4378,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.cesApp.CesAppVariableDeclarationsSchema.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cesapp"
+import "github.com/cdktn-io/cdktn-provider-google-go/ces/v23/cesapp"
 
 &cesapp.CesAppVariableDeclarationsSchema {
 	Type: *string,
@@ -4671,7 +4671,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.cesApp.CesAppVpcScSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cesapp"
+import "github.com/cdktn-io/cdktn-provider-google-go/ces/v23/cesapp"
 
 &cesapp.CesAppVpcScSettings {
 	AllowedOrigins: *[]*string,
@@ -4712,7 +4712,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesApp.CesAppAudioProcessingConfigAmbientSoundConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cesapp"
+import "github.com/cdktn-io/cdktn-provider-google-go/ces/v23/cesapp"
 
 cesapp.NewCesAppAudioProcessingConfigAmbientSoundConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CesAppAudioProcessingConfigAmbientSoundConfigOutputReference
 ```
@@ -5048,7 +5048,7 @@ func InternalValue() CesAppAudioProcessingConfigAmbientSoundConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesApp.CesAppAudioProcessingConfigBargeInConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cesapp"
+import "github.com/cdktn-io/cdktn-provider-google-go/ces/v23/cesapp"
 
 cesapp.NewCesAppAudioProcessingConfigBargeInConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CesAppAudioProcessingConfigBargeInConfigOutputReference
 ```
@@ -5326,7 +5326,7 @@ func InternalValue() CesAppAudioProcessingConfigBargeInConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesApp.CesAppAudioProcessingConfigCustomVoiceSamplesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cesapp"
+import "github.com/cdktn-io/cdktn-provider-google-go/ces/v23/cesapp"
 
 cesapp.NewCesAppAudioProcessingConfigCustomVoiceSamplesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) CesAppAudioProcessingConfigCustomVoiceSamplesList
 ```
@@ -5486,7 +5486,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesApp.CesAppAudioProcessingConfigCustomVoiceSamplesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cesapp"
+import "github.com/cdktn-io/cdktn-provider-google-go/ces/v23/cesapp"
 
 cesapp.NewCesAppAudioProcessingConfigCustomVoiceSamplesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) CesAppAudioProcessingConfigCustomVoiceSamplesOutputReference
 ```
@@ -5898,7 +5898,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesApp.CesAppAudioProcessingConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cesapp"
+import "github.com/cdktn-io/cdktn-provider-google-go/ces/v23/cesapp"
 
 cesapp.NewCesAppAudioProcessingConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CesAppAudioProcessingConfigOutputReference
 ```
@@ -6344,7 +6344,7 @@ func InternalValue() CesAppAudioProcessingConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesApp.CesAppAudioProcessingConfigSynthesizeSpeechConfigsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cesapp"
+import "github.com/cdktn-io/cdktn-provider-google-go/ces/v23/cesapp"
 
 cesapp.NewCesAppAudioProcessingConfigSynthesizeSpeechConfigsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) CesAppAudioProcessingConfigSynthesizeSpeechConfigsList
 ```
@@ -6504,7 +6504,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesApp.CesAppAudioProcessingConfigSynthesizeSpeechConfigsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cesapp"
+import "github.com/cdktn-io/cdktn-provider-google-go/ces/v23/cesapp"
 
 cesapp.NewCesAppAudioProcessingConfigSynthesizeSpeechConfigsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) CesAppAudioProcessingConfigSynthesizeSpeechConfigsOutputReference
 ```
@@ -6909,7 +6909,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesApp.CesAppClientCertificateSettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cesapp"
+import "github.com/cdktn-io/cdktn-provider-google-go/ces/v23/cesapp"
 
 cesapp.NewCesAppClientCertificateSettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CesAppClientCertificateSettingsOutputReference
 ```
@@ -7231,7 +7231,7 @@ func InternalValue() CesAppClientCertificateSettings
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesApp.CesAppDataStoreSettingsEnginesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cesapp"
+import "github.com/cdktn-io/cdktn-provider-google-go/ces/v23/cesapp"
 
 cesapp.NewCesAppDataStoreSettingsEnginesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) CesAppDataStoreSettingsEnginesList
 ```
@@ -7380,7 +7380,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesApp.CesAppDataStoreSettingsEnginesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cesapp"
+import "github.com/cdktn-io/cdktn-provider-google-go/ces/v23/cesapp"
 
 cesapp.NewCesAppDataStoreSettingsEnginesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) CesAppDataStoreSettingsEnginesOutputReference
 ```
@@ -7669,7 +7669,7 @@ func InternalValue() CesAppDataStoreSettingsEngines
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesApp.CesAppDataStoreSettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cesapp"
+import "github.com/cdktn-io/cdktn-provider-google-go/ces/v23/cesapp"
 
 cesapp.NewCesAppDataStoreSettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CesAppDataStoreSettingsOutputReference
 ```
@@ -7929,7 +7929,7 @@ func InternalValue() CesAppDataStoreSettings
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesApp.CesAppDefaultChannelProfileOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cesapp"
+import "github.com/cdktn-io/cdktn-provider-google-go/ces/v23/cesapp"
 
 cesapp.NewCesAppDefaultChannelProfileOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CesAppDefaultChannelProfileOutputReference
 ```
@@ -8420,7 +8420,7 @@ func InternalValue() CesAppDefaultChannelProfile
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesApp.CesAppDefaultChannelProfilePersonaPropertyOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cesapp"
+import "github.com/cdktn-io/cdktn-provider-google-go/ces/v23/cesapp"
 
 cesapp.NewCesAppDefaultChannelProfilePersonaPropertyOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CesAppDefaultChannelProfilePersonaPropertyOutputReference
 ```
@@ -8698,7 +8698,7 @@ func InternalValue() CesAppDefaultChannelProfilePersonaProperty
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesApp.CesAppDefaultChannelProfileWebWidgetConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cesapp"
+import "github.com/cdktn-io/cdktn-provider-google-go/ces/v23/cesapp"
 
 cesapp.NewCesAppDefaultChannelProfileWebWidgetConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CesAppDefaultChannelProfileWebWidgetConfigOutputReference
 ```
@@ -9076,7 +9076,7 @@ func InternalValue() CesAppDefaultChannelProfileWebWidgetConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesApp.CesAppDefaultChannelProfileWebWidgetConfigSecuritySettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cesapp"
+import "github.com/cdktn-io/cdktn-provider-google-go/ces/v23/cesapp"
 
 cesapp.NewCesAppDefaultChannelProfileWebWidgetConfigSecuritySettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CesAppDefaultChannelProfileWebWidgetConfigSecuritySettingsOutputReference
 ```
@@ -9441,7 +9441,7 @@ func InternalValue() CesAppDefaultChannelProfileWebWidgetConfigSecuritySettings
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesApp.CesAppDefaultChannelProfileWhatsappConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cesapp"
+import "github.com/cdktn-io/cdktn-provider-google-go/ces/v23/cesapp"
 
 cesapp.NewCesAppDefaultChannelProfileWhatsappConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CesAppDefaultChannelProfileWhatsappConfigOutputReference
 ```
@@ -9796,7 +9796,7 @@ func InternalValue() CesAppDefaultChannelProfileWhatsappConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesApp.CesAppErrorHandlingSettingsEndSessionConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cesapp"
+import "github.com/cdktn-io/cdktn-provider-google-go/ces/v23/cesapp"
 
 cesapp.NewCesAppErrorHandlingSettingsEndSessionConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CesAppErrorHandlingSettingsEndSessionConfigOutputReference
 ```
@@ -10074,7 +10074,7 @@ func InternalValue() CesAppErrorHandlingSettingsEndSessionConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesApp.CesAppErrorHandlingSettingsFallbackResponseConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cesapp"
+import "github.com/cdktn-io/cdktn-provider-google-go/ces/v23/cesapp"
 
 cesapp.NewCesAppErrorHandlingSettingsFallbackResponseConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CesAppErrorHandlingSettingsFallbackResponseConfigOutputReference
 ```
@@ -10381,7 +10381,7 @@ func InternalValue() CesAppErrorHandlingSettingsFallbackResponseConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesApp.CesAppErrorHandlingSettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cesapp"
+import "github.com/cdktn-io/cdktn-provider-google-go/ces/v23/cesapp"
 
 cesapp.NewCesAppErrorHandlingSettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CesAppErrorHandlingSettingsOutputReference
 ```
@@ -10743,7 +10743,7 @@ func InternalValue() CesAppErrorHandlingSettings
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesApp.CesAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsExpectationLevelMetricsThresholdsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cesapp"
+import "github.com/cdktn-io/cdktn-provider-google-go/ces/v23/cesapp"
 
 cesapp.NewCesAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsExpectationLevelMetricsThresholdsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CesAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsExpectationLevelMetricsThresholdsOutputReference
 ```
@@ -11021,7 +11021,7 @@ func InternalValue() CesAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThr
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesApp.CesAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cesapp"
+import "github.com/cdktn-io/cdktn-provider-google-go/ces/v23/cesapp"
 
 cesapp.NewCesAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CesAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsOutputReference
 ```
@@ -11396,7 +11396,7 @@ func InternalValue() CesAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThr
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesApp.CesAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsToolMatchingSettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cesapp"
+import "github.com/cdktn-io/cdktn-provider-google-go/ces/v23/cesapp"
 
 cesapp.NewCesAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsToolMatchingSettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CesAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsToolMatchingSettingsOutputReference
 ```
@@ -11674,7 +11674,7 @@ func InternalValue() CesAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThr
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesApp.CesAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsTurnLevelMetricsThresholdsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cesapp"
+import "github.com/cdktn-io/cdktn-provider-google-go/ces/v23/cesapp"
 
 cesapp.NewCesAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsTurnLevelMetricsThresholdsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CesAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsTurnLevelMetricsThresholdsOutputReference
 ```
@@ -12010,7 +12010,7 @@ func InternalValue() CesAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThr
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesApp.CesAppEvaluationMetricsThresholdsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cesapp"
+import "github.com/cdktn-io/cdktn-provider-google-go/ces/v23/cesapp"
 
 cesapp.NewCesAppEvaluationMetricsThresholdsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CesAppEvaluationMetricsThresholdsOutputReference
 ```
@@ -12359,7 +12359,7 @@ func InternalValue() CesAppEvaluationMetricsThresholds
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesApp.CesAppLanguageSettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cesapp"
+import "github.com/cdktn-io/cdktn-provider-google-go/ces/v23/cesapp"
 
 cesapp.NewCesAppLanguageSettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CesAppLanguageSettingsOutputReference
 ```
@@ -12724,7 +12724,7 @@ func InternalValue() CesAppLanguageSettings
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesApp.CesAppLoggingSettingsAudioRecordingConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cesapp"
+import "github.com/cdktn-io/cdktn-provider-google-go/ces/v23/cesapp"
 
 cesapp.NewCesAppLoggingSettingsAudioRecordingConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CesAppLoggingSettingsAudioRecordingConfigOutputReference
 ```
@@ -13031,7 +13031,7 @@ func InternalValue() CesAppLoggingSettingsAudioRecordingConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesApp.CesAppLoggingSettingsBigqueryExportSettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cesapp"
+import "github.com/cdktn-io/cdktn-provider-google-go/ces/v23/cesapp"
 
 cesapp.NewCesAppLoggingSettingsBigqueryExportSettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CesAppLoggingSettingsBigqueryExportSettingsOutputReference
 ```
@@ -13367,7 +13367,7 @@ func InternalValue() CesAppLoggingSettingsBigqueryExportSettings
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesApp.CesAppLoggingSettingsCloudLoggingSettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cesapp"
+import "github.com/cdktn-io/cdktn-provider-google-go/ces/v23/cesapp"
 
 cesapp.NewCesAppLoggingSettingsCloudLoggingSettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CesAppLoggingSettingsCloudLoggingSettingsOutputReference
 ```
@@ -13645,7 +13645,7 @@ func InternalValue() CesAppLoggingSettingsCloudLoggingSettings
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesApp.CesAppLoggingSettingsConversationLoggingSettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cesapp"
+import "github.com/cdktn-io/cdktn-provider-google-go/ces/v23/cesapp"
 
 cesapp.NewCesAppLoggingSettingsConversationLoggingSettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CesAppLoggingSettingsConversationLoggingSettingsOutputReference
 ```
@@ -13952,7 +13952,7 @@ func InternalValue() CesAppLoggingSettingsConversationLoggingSettings
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesApp.CesAppLoggingSettingsMetricAnalysisSettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cesapp"
+import "github.com/cdktn-io/cdktn-provider-google-go/ces/v23/cesapp"
 
 cesapp.NewCesAppLoggingSettingsMetricAnalysisSettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CesAppLoggingSettingsMetricAnalysisSettingsOutputReference
 ```
@@ -14230,7 +14230,7 @@ func InternalValue() CesAppLoggingSettingsMetricAnalysisSettings
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesApp.CesAppLoggingSettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cesapp"
+import "github.com/cdktn-io/cdktn-provider-google-go/ces/v23/cesapp"
 
 cesapp.NewCesAppLoggingSettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CesAppLoggingSettingsOutputReference
 ```
@@ -14760,7 +14760,7 @@ func InternalValue() CesAppLoggingSettings
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesApp.CesAppLoggingSettingsRedactionConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cesapp"
+import "github.com/cdktn-io/cdktn-provider-google-go/ces/v23/cesapp"
 
 cesapp.NewCesAppLoggingSettingsRedactionConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CesAppLoggingSettingsRedactionConfigOutputReference
 ```
@@ -15096,7 +15096,7 @@ func InternalValue() CesAppLoggingSettingsRedactionConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesApp.CesAppModelSettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cesapp"
+import "github.com/cdktn-io/cdktn-provider-google-go/ces/v23/cesapp"
 
 cesapp.NewCesAppModelSettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CesAppModelSettingsOutputReference
 ```
@@ -15432,7 +15432,7 @@ func InternalValue() CesAppModelSettings
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesApp.CesAppTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cesapp"
+import "github.com/cdktn-io/cdktn-provider-google-go/ces/v23/cesapp"
 
 cesapp.NewCesAppTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CesAppTimeoutsOutputReference
 ```
@@ -15768,7 +15768,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesApp.CesAppTimeZoneSettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cesapp"
+import "github.com/cdktn-io/cdktn-provider-google-go/ces/v23/cesapp"
 
 cesapp.NewCesAppTimeZoneSettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CesAppTimeZoneSettingsOutputReference
 ```
@@ -16046,7 +16046,7 @@ func InternalValue() CesAppTimeZoneSettings
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesApp.CesAppVariableDeclarationsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cesapp"
+import "github.com/cdktn-io/cdktn-provider-google-go/ces/v23/cesapp"
 
 cesapp.NewCesAppVariableDeclarationsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) CesAppVariableDeclarationsList
 ```
@@ -16206,7 +16206,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesApp.CesAppVariableDeclarationsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cesapp"
+import "github.com/cdktn-io/cdktn-provider-google-go/ces/v23/cesapp"
 
 cesapp.NewCesAppVariableDeclarationsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) CesAppVariableDeclarationsOutputReference
 ```
@@ -16552,7 +16552,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesApp.CesAppVariableDeclarationsSchemaOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cesapp"
+import "github.com/cdktn-io/cdktn-provider-google-go/ces/v23/cesapp"
 
 cesapp.NewCesAppVariableDeclarationsSchemaOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CesAppVariableDeclarationsSchemaOutputReference
 ```
@@ -17229,7 +17229,7 @@ func InternalValue() CesAppVariableDeclarationsSchema
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesApp.CesAppVpcScSettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cesapp"
+import "github.com/cdktn-io/cdktn-provider-google-go/ces/v23/cesapp"
 
 cesapp.NewCesAppVpcScSettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CesAppVpcScSettingsOutputReference
 ```
