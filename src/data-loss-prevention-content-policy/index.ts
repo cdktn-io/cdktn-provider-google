@@ -276,82 +276,12 @@ export interface DataLossPreventionContentPolicyDefaultAction {
   readonly returnVerdict?: string;
 }
 
-export function dataLossPreventionContentPolicyDefaultActionToTerraform(struct?: DataLossPreventionContentPolicyDefaultActionOutputReference | DataLossPreventionContentPolicyDefaultAction): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    return_verdict: cdktn.stringToTerraform(struct!.returnVerdict),
-  }
+export function dataLossPreventionContentPolicyDefaultActionToTerraform(struct?: DataLossPreventionContentPolicyRulesActionOutputReference | DataLossPreventionContentPolicyDefaultAction): any {
+  return dataLossPreventionContentPolicyRulesActionToTerraform(struct);
 }
 
-
-export function dataLossPreventionContentPolicyDefaultActionToHclTerraform(struct?: DataLossPreventionContentPolicyDefaultActionOutputReference | DataLossPreventionContentPolicyDefaultAction): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    return_verdict: {
-      value: cdktn.stringToHclTerraform(struct!.returnVerdict),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DataLossPreventionContentPolicyDefaultActionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DataLossPreventionContentPolicyDefaultAction | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._returnVerdict !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.returnVerdict = this._returnVerdict;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataLossPreventionContentPolicyDefaultAction | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._returnVerdict = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._returnVerdict = value.returnVerdict;
-    }
-  }
-
-  // return_verdict - computed: false, optional: true, required: false
-  private _returnVerdict?: string; 
-  public get returnVerdict() {
-    return this.getStringAttribute('return_verdict');
-  }
-  public set returnVerdict(value: string) {
-    this._returnVerdict = value;
-  }
-  public resetReturnVerdict() {
-    this._returnVerdict = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get returnVerdictInput() {
-    return this._returnVerdict;
-  }
+export function dataLossPreventionContentPolicyDefaultActionToHclTerraform(struct?: DataLossPreventionContentPolicyRulesActionOutputReference | DataLossPreventionContentPolicyDefaultAction): any {
+  return dataLossPreventionContentPolicyRulesActionToHclTerraform(struct);
 }
 export interface DataLossPreventionContentPolicyFailedToScanSupportedFileType {
   /**
@@ -363,82 +293,12 @@ export interface DataLossPreventionContentPolicyFailedToScanSupportedFileType {
   readonly returnVerdict?: string;
 }
 
-export function dataLossPreventionContentPolicyFailedToScanSupportedFileTypeToTerraform(struct?: DataLossPreventionContentPolicyFailedToScanSupportedFileTypeOutputReference | DataLossPreventionContentPolicyFailedToScanSupportedFileType): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    return_verdict: cdktn.stringToTerraform(struct!.returnVerdict),
-  }
+export function dataLossPreventionContentPolicyFailedToScanSupportedFileTypeToTerraform(struct?: DataLossPreventionContentPolicyRulesActionOutputReference | DataLossPreventionContentPolicyFailedToScanSupportedFileType): any {
+  return dataLossPreventionContentPolicyRulesActionToTerraform(struct);
 }
 
-
-export function dataLossPreventionContentPolicyFailedToScanSupportedFileTypeToHclTerraform(struct?: DataLossPreventionContentPolicyFailedToScanSupportedFileTypeOutputReference | DataLossPreventionContentPolicyFailedToScanSupportedFileType): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    return_verdict: {
-      value: cdktn.stringToHclTerraform(struct!.returnVerdict),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DataLossPreventionContentPolicyFailedToScanSupportedFileTypeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DataLossPreventionContentPolicyFailedToScanSupportedFileType | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._returnVerdict !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.returnVerdict = this._returnVerdict;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataLossPreventionContentPolicyFailedToScanSupportedFileType | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._returnVerdict = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._returnVerdict = value.returnVerdict;
-    }
-  }
-
-  // return_verdict - computed: false, optional: true, required: false
-  private _returnVerdict?: string; 
-  public get returnVerdict() {
-    return this.getStringAttribute('return_verdict');
-  }
-  public set returnVerdict(value: string) {
-    this._returnVerdict = value;
-  }
-  public resetReturnVerdict() {
-    this._returnVerdict = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get returnVerdictInput() {
-    return this._returnVerdict;
-  }
+export function dataLossPreventionContentPolicyFailedToScanSupportedFileTypeToHclTerraform(struct?: DataLossPreventionContentPolicyRulesActionOutputReference | DataLossPreventionContentPolicyFailedToScanSupportedFileType): any {
+  return dataLossPreventionContentPolicyRulesActionToHclTerraform(struct);
 }
 export interface DataLossPreventionContentPolicyInputTooLarge {
   /**
@@ -450,82 +310,12 @@ export interface DataLossPreventionContentPolicyInputTooLarge {
   readonly returnVerdict?: string;
 }
 
-export function dataLossPreventionContentPolicyInputTooLargeToTerraform(struct?: DataLossPreventionContentPolicyInputTooLargeOutputReference | DataLossPreventionContentPolicyInputTooLarge): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    return_verdict: cdktn.stringToTerraform(struct!.returnVerdict),
-  }
+export function dataLossPreventionContentPolicyInputTooLargeToTerraform(struct?: DataLossPreventionContentPolicyRulesActionOutputReference | DataLossPreventionContentPolicyInputTooLarge): any {
+  return dataLossPreventionContentPolicyRulesActionToTerraform(struct);
 }
 
-
-export function dataLossPreventionContentPolicyInputTooLargeToHclTerraform(struct?: DataLossPreventionContentPolicyInputTooLargeOutputReference | DataLossPreventionContentPolicyInputTooLarge): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    return_verdict: {
-      value: cdktn.stringToHclTerraform(struct!.returnVerdict),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DataLossPreventionContentPolicyInputTooLargeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DataLossPreventionContentPolicyInputTooLarge | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._returnVerdict !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.returnVerdict = this._returnVerdict;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataLossPreventionContentPolicyInputTooLarge | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._returnVerdict = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._returnVerdict = value.returnVerdict;
-    }
-  }
-
-  // return_verdict - computed: false, optional: true, required: false
-  private _returnVerdict?: string; 
-  public get returnVerdict() {
-    return this.getStringAttribute('return_verdict');
-  }
-  public set returnVerdict(value: string) {
-    this._returnVerdict = value;
-  }
-  public resetReturnVerdict() {
-    this._returnVerdict = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get returnVerdictInput() {
-    return this._returnVerdict;
-  }
+export function dataLossPreventionContentPolicyInputTooLargeToHclTerraform(struct?: DataLossPreventionContentPolicyRulesActionOutputReference | DataLossPreventionContentPolicyInputTooLarge): any {
+  return dataLossPreventionContentPolicyRulesActionToHclTerraform(struct);
 }
 export interface DataLossPreventionContentPolicyInspectConfigCustomInfoTypesDetectionRulesHotwordRuleHotwordRegex {
   /**
@@ -544,108 +334,12 @@ export interface DataLossPreventionContentPolicyInspectConfigCustomInfoTypesDete
   readonly pattern: string;
 }
 
-export function dataLossPreventionContentPolicyInspectConfigCustomInfoTypesDetectionRulesHotwordRuleHotwordRegexToTerraform(struct?: DataLossPreventionContentPolicyInspectConfigCustomInfoTypesDetectionRulesHotwordRuleHotwordRegexOutputReference | DataLossPreventionContentPolicyInspectConfigCustomInfoTypesDetectionRulesHotwordRuleHotwordRegex): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    group_indexes: cdktn.listMapper(cdktn.numberToTerraform, false)(struct!.groupIndexes),
-    pattern: cdktn.stringToTerraform(struct!.pattern),
-  }
+export function dataLossPreventionContentPolicyInspectConfigCustomInfoTypesDetectionRulesHotwordRuleHotwordRegexToTerraform(struct?: DataLossPreventionContentPolicyInspectConfigCustomInfoTypesRegexOutputReference | DataLossPreventionContentPolicyInspectConfigCustomInfoTypesDetectionRulesHotwordRuleHotwordRegex): any {
+  return dataLossPreventionContentPolicyInspectConfigCustomInfoTypesRegexToTerraform(struct);
 }
 
-
-export function dataLossPreventionContentPolicyInspectConfigCustomInfoTypesDetectionRulesHotwordRuleHotwordRegexToHclTerraform(struct?: DataLossPreventionContentPolicyInspectConfigCustomInfoTypesDetectionRulesHotwordRuleHotwordRegexOutputReference | DataLossPreventionContentPolicyInspectConfigCustomInfoTypesDetectionRulesHotwordRuleHotwordRegex): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    group_indexes: {
-      value: cdktn.listMapperHcl(cdktn.numberToHclTerraform, false)(struct!.groupIndexes),
-      isBlock: false,
-      type: "list",
-      storageClassType: "numberList",
-    },
-    pattern: {
-      value: cdktn.stringToHclTerraform(struct!.pattern),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DataLossPreventionContentPolicyInspectConfigCustomInfoTypesDetectionRulesHotwordRuleHotwordRegexOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DataLossPreventionContentPolicyInspectConfigCustomInfoTypesDetectionRulesHotwordRuleHotwordRegex | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._groupIndexes !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.groupIndexes = this._groupIndexes;
-    }
-    if (this._pattern !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.pattern = this._pattern;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataLossPreventionContentPolicyInspectConfigCustomInfoTypesDetectionRulesHotwordRuleHotwordRegex | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._groupIndexes = undefined;
-      this._pattern = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._groupIndexes = value.groupIndexes;
-      this._pattern = value.pattern;
-    }
-  }
-
-  // group_indexes - computed: false, optional: true, required: false
-  private _groupIndexes?: number[]; 
-  public get groupIndexes() {
-    return this.getNumberListAttribute('group_indexes');
-  }
-  public set groupIndexes(value: number[]) {
-    this._groupIndexes = value;
-  }
-  public resetGroupIndexes() {
-    this._groupIndexes = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get groupIndexesInput() {
-    return this._groupIndexes;
-  }
-
-  // pattern - computed: false, optional: false, required: true
-  private _pattern?: string; 
-  public get pattern() {
-    return this.getStringAttribute('pattern');
-  }
-  public set pattern(value: string) {
-    this._pattern = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get patternInput() {
-    return this._pattern;
-  }
+export function dataLossPreventionContentPolicyInspectConfigCustomInfoTypesDetectionRulesHotwordRuleHotwordRegexToHclTerraform(struct?: DataLossPreventionContentPolicyInspectConfigCustomInfoTypesRegexOutputReference | DataLossPreventionContentPolicyInspectConfigCustomInfoTypesDetectionRulesHotwordRuleHotwordRegex): any {
+  return dataLossPreventionContentPolicyInspectConfigCustomInfoTypesRegexToHclTerraform(struct);
 }
 export interface DataLossPreventionContentPolicyInspectConfigCustomInfoTypesDetectionRulesHotwordRuleLikelihoodAdjustment {
   /**
@@ -662,111 +356,12 @@ export interface DataLossPreventionContentPolicyInspectConfigCustomInfoTypesDete
   readonly relativeLikelihood?: number;
 }
 
-export function dataLossPreventionContentPolicyInspectConfigCustomInfoTypesDetectionRulesHotwordRuleLikelihoodAdjustmentToTerraform(struct?: DataLossPreventionContentPolicyInspectConfigCustomInfoTypesDetectionRulesHotwordRuleLikelihoodAdjustmentOutputReference | DataLossPreventionContentPolicyInspectConfigCustomInfoTypesDetectionRulesHotwordRuleLikelihoodAdjustment): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    fixed_likelihood: cdktn.stringToTerraform(struct!.fixedLikelihood),
-    relative_likelihood: cdktn.numberToTerraform(struct!.relativeLikelihood),
-  }
+export function dataLossPreventionContentPolicyInspectConfigCustomInfoTypesDetectionRulesHotwordRuleLikelihoodAdjustmentToTerraform(struct?: DataLossPreventionContentPolicyInspectConfigRuleSetRulesHotwordRuleLikelihoodAdjustmentOutputReference | DataLossPreventionContentPolicyInspectConfigCustomInfoTypesDetectionRulesHotwordRuleLikelihoodAdjustment): any {
+  return dataLossPreventionContentPolicyInspectConfigRuleSetRulesHotwordRuleLikelihoodAdjustmentToTerraform(struct);
 }
 
-
-export function dataLossPreventionContentPolicyInspectConfigCustomInfoTypesDetectionRulesHotwordRuleLikelihoodAdjustmentToHclTerraform(struct?: DataLossPreventionContentPolicyInspectConfigCustomInfoTypesDetectionRulesHotwordRuleLikelihoodAdjustmentOutputReference | DataLossPreventionContentPolicyInspectConfigCustomInfoTypesDetectionRulesHotwordRuleLikelihoodAdjustment): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    fixed_likelihood: {
-      value: cdktn.stringToHclTerraform(struct!.fixedLikelihood),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    relative_likelihood: {
-      value: cdktn.numberToHclTerraform(struct!.relativeLikelihood),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DataLossPreventionContentPolicyInspectConfigCustomInfoTypesDetectionRulesHotwordRuleLikelihoodAdjustmentOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DataLossPreventionContentPolicyInspectConfigCustomInfoTypesDetectionRulesHotwordRuleLikelihoodAdjustment | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._fixedLikelihood !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.fixedLikelihood = this._fixedLikelihood;
-    }
-    if (this._relativeLikelihood !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.relativeLikelihood = this._relativeLikelihood;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataLossPreventionContentPolicyInspectConfigCustomInfoTypesDetectionRulesHotwordRuleLikelihoodAdjustment | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._fixedLikelihood = undefined;
-      this._relativeLikelihood = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._fixedLikelihood = value.fixedLikelihood;
-      this._relativeLikelihood = value.relativeLikelihood;
-    }
-  }
-
-  // fixed_likelihood - computed: false, optional: true, required: false
-  private _fixedLikelihood?: string; 
-  public get fixedLikelihood() {
-    return this.getStringAttribute('fixed_likelihood');
-  }
-  public set fixedLikelihood(value: string) {
-    this._fixedLikelihood = value;
-  }
-  public resetFixedLikelihood() {
-    this._fixedLikelihood = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get fixedLikelihoodInput() {
-    return this._fixedLikelihood;
-  }
-
-  // relative_likelihood - computed: false, optional: true, required: false
-  private _relativeLikelihood?: number; 
-  public get relativeLikelihood() {
-    return this.getNumberAttribute('relative_likelihood');
-  }
-  public set relativeLikelihood(value: number) {
-    this._relativeLikelihood = value;
-  }
-  public resetRelativeLikelihood() {
-    this._relativeLikelihood = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get relativeLikelihoodInput() {
-    return this._relativeLikelihood;
-  }
+export function dataLossPreventionContentPolicyInspectConfigCustomInfoTypesDetectionRulesHotwordRuleLikelihoodAdjustmentToHclTerraform(struct?: DataLossPreventionContentPolicyInspectConfigRuleSetRulesHotwordRuleLikelihoodAdjustmentOutputReference | DataLossPreventionContentPolicyInspectConfigCustomInfoTypesDetectionRulesHotwordRuleLikelihoodAdjustment): any {
+  return dataLossPreventionContentPolicyInspectConfigRuleSetRulesHotwordRuleLikelihoodAdjustmentToHclTerraform(struct);
 }
 export interface DataLossPreventionContentPolicyInspectConfigCustomInfoTypesDetectionRulesHotwordRuleProximity {
   /**
@@ -783,111 +378,12 @@ export interface DataLossPreventionContentPolicyInspectConfigCustomInfoTypesDete
   readonly windowBefore?: number;
 }
 
-export function dataLossPreventionContentPolicyInspectConfigCustomInfoTypesDetectionRulesHotwordRuleProximityToTerraform(struct?: DataLossPreventionContentPolicyInspectConfigCustomInfoTypesDetectionRulesHotwordRuleProximityOutputReference | DataLossPreventionContentPolicyInspectConfigCustomInfoTypesDetectionRulesHotwordRuleProximity): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    window_after: cdktn.numberToTerraform(struct!.windowAfter),
-    window_before: cdktn.numberToTerraform(struct!.windowBefore),
-  }
+export function dataLossPreventionContentPolicyInspectConfigCustomInfoTypesDetectionRulesHotwordRuleProximityToTerraform(struct?: DataLossPreventionContentPolicyInspectConfigRuleSetRulesHotwordRuleProximityOutputReference | DataLossPreventionContentPolicyInspectConfigCustomInfoTypesDetectionRulesHotwordRuleProximity): any {
+  return dataLossPreventionContentPolicyInspectConfigRuleSetRulesHotwordRuleProximityToTerraform(struct);
 }
 
-
-export function dataLossPreventionContentPolicyInspectConfigCustomInfoTypesDetectionRulesHotwordRuleProximityToHclTerraform(struct?: DataLossPreventionContentPolicyInspectConfigCustomInfoTypesDetectionRulesHotwordRuleProximityOutputReference | DataLossPreventionContentPolicyInspectConfigCustomInfoTypesDetectionRulesHotwordRuleProximity): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    window_after: {
-      value: cdktn.numberToHclTerraform(struct!.windowAfter),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    window_before: {
-      value: cdktn.numberToHclTerraform(struct!.windowBefore),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DataLossPreventionContentPolicyInspectConfigCustomInfoTypesDetectionRulesHotwordRuleProximityOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DataLossPreventionContentPolicyInspectConfigCustomInfoTypesDetectionRulesHotwordRuleProximity | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._windowAfter !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.windowAfter = this._windowAfter;
-    }
-    if (this._windowBefore !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.windowBefore = this._windowBefore;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataLossPreventionContentPolicyInspectConfigCustomInfoTypesDetectionRulesHotwordRuleProximity | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._windowAfter = undefined;
-      this._windowBefore = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._windowAfter = value.windowAfter;
-      this._windowBefore = value.windowBefore;
-    }
-  }
-
-  // window_after - computed: false, optional: true, required: false
-  private _windowAfter?: number; 
-  public get windowAfter() {
-    return this.getNumberAttribute('window_after');
-  }
-  public set windowAfter(value: number) {
-    this._windowAfter = value;
-  }
-  public resetWindowAfter() {
-    this._windowAfter = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get windowAfterInput() {
-    return this._windowAfter;
-  }
-
-  // window_before - computed: false, optional: true, required: false
-  private _windowBefore?: number; 
-  public get windowBefore() {
-    return this.getNumberAttribute('window_before');
-  }
-  public set windowBefore(value: number) {
-    this._windowBefore = value;
-  }
-  public resetWindowBefore() {
-    this._windowBefore = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get windowBeforeInput() {
-    return this._windowBefore;
-  }
+export function dataLossPreventionContentPolicyInspectConfigCustomInfoTypesDetectionRulesHotwordRuleProximityToHclTerraform(struct?: DataLossPreventionContentPolicyInspectConfigRuleSetRulesHotwordRuleProximityOutputReference | DataLossPreventionContentPolicyInspectConfigCustomInfoTypesDetectionRulesHotwordRuleProximity): any {
+  return dataLossPreventionContentPolicyInspectConfigRuleSetRulesHotwordRuleProximityToHclTerraform(struct);
 }
 export interface DataLossPreventionContentPolicyInspectConfigCustomInfoTypesDetectionRulesHotwordRule {
   /**
@@ -910,131 +406,12 @@ export interface DataLossPreventionContentPolicyInspectConfigCustomInfoTypesDete
   readonly proximity: DataLossPreventionContentPolicyInspectConfigCustomInfoTypesDetectionRulesHotwordRuleProximity;
 }
 
-export function dataLossPreventionContentPolicyInspectConfigCustomInfoTypesDetectionRulesHotwordRuleToTerraform(struct?: DataLossPreventionContentPolicyInspectConfigCustomInfoTypesDetectionRulesHotwordRuleOutputReference | DataLossPreventionContentPolicyInspectConfigCustomInfoTypesDetectionRulesHotwordRule): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    hotword_regex: dataLossPreventionContentPolicyInspectConfigCustomInfoTypesDetectionRulesHotwordRuleHotwordRegexToTerraform(struct!.hotwordRegex),
-    likelihood_adjustment: dataLossPreventionContentPolicyInspectConfigCustomInfoTypesDetectionRulesHotwordRuleLikelihoodAdjustmentToTerraform(struct!.likelihoodAdjustment),
-    proximity: dataLossPreventionContentPolicyInspectConfigCustomInfoTypesDetectionRulesHotwordRuleProximityToTerraform(struct!.proximity),
-  }
+export function dataLossPreventionContentPolicyInspectConfigCustomInfoTypesDetectionRulesHotwordRuleToTerraform(struct?: DataLossPreventionContentPolicyInspectConfigRuleSetRulesHotwordRuleOutputReference | DataLossPreventionContentPolicyInspectConfigCustomInfoTypesDetectionRulesHotwordRule): any {
+  return dataLossPreventionContentPolicyInspectConfigRuleSetRulesHotwordRuleToTerraform(struct);
 }
 
-
-export function dataLossPreventionContentPolicyInspectConfigCustomInfoTypesDetectionRulesHotwordRuleToHclTerraform(struct?: DataLossPreventionContentPolicyInspectConfigCustomInfoTypesDetectionRulesHotwordRuleOutputReference | DataLossPreventionContentPolicyInspectConfigCustomInfoTypesDetectionRulesHotwordRule): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    hotword_regex: {
-      value: dataLossPreventionContentPolicyInspectConfigCustomInfoTypesDetectionRulesHotwordRuleHotwordRegexToHclTerraform(struct!.hotwordRegex),
-      isBlock: true,
-      type: "list",
-      storageClassType: "DataLossPreventionContentPolicyInspectConfigCustomInfoTypesDetectionRulesHotwordRuleHotwordRegexList",
-    },
-    likelihood_adjustment: {
-      value: dataLossPreventionContentPolicyInspectConfigCustomInfoTypesDetectionRulesHotwordRuleLikelihoodAdjustmentToHclTerraform(struct!.likelihoodAdjustment),
-      isBlock: true,
-      type: "list",
-      storageClassType: "DataLossPreventionContentPolicyInspectConfigCustomInfoTypesDetectionRulesHotwordRuleLikelihoodAdjustmentList",
-    },
-    proximity: {
-      value: dataLossPreventionContentPolicyInspectConfigCustomInfoTypesDetectionRulesHotwordRuleProximityToHclTerraform(struct!.proximity),
-      isBlock: true,
-      type: "list",
-      storageClassType: "DataLossPreventionContentPolicyInspectConfigCustomInfoTypesDetectionRulesHotwordRuleProximityList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DataLossPreventionContentPolicyInspectConfigCustomInfoTypesDetectionRulesHotwordRuleOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DataLossPreventionContentPolicyInspectConfigCustomInfoTypesDetectionRulesHotwordRule | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._hotwordRegex?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.hotwordRegex = this._hotwordRegex?.internalValue;
-    }
-    if (this._likelihoodAdjustment?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.likelihoodAdjustment = this._likelihoodAdjustment?.internalValue;
-    }
-    if (this._proximity?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.proximity = this._proximity?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataLossPreventionContentPolicyInspectConfigCustomInfoTypesDetectionRulesHotwordRule | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._hotwordRegex.internalValue = undefined;
-      this._likelihoodAdjustment.internalValue = undefined;
-      this._proximity.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._hotwordRegex.internalValue = value.hotwordRegex;
-      this._likelihoodAdjustment.internalValue = value.likelihoodAdjustment;
-      this._proximity.internalValue = value.proximity;
-    }
-  }
-
-  // hotword_regex - computed: false, optional: false, required: true
-  private _hotwordRegex = new DataLossPreventionContentPolicyInspectConfigCustomInfoTypesDetectionRulesHotwordRuleHotwordRegexOutputReference(this, "hotword_regex");
-  public get hotwordRegex() {
-    return this._hotwordRegex;
-  }
-  public putHotwordRegex(value: DataLossPreventionContentPolicyInspectConfigCustomInfoTypesDetectionRulesHotwordRuleHotwordRegex) {
-    this._hotwordRegex.internalValue = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get hotwordRegexInput() {
-    return this._hotwordRegex.internalValue;
-  }
-
-  // likelihood_adjustment - computed: false, optional: false, required: true
-  private _likelihoodAdjustment = new DataLossPreventionContentPolicyInspectConfigCustomInfoTypesDetectionRulesHotwordRuleLikelihoodAdjustmentOutputReference(this, "likelihood_adjustment");
-  public get likelihoodAdjustment() {
-    return this._likelihoodAdjustment;
-  }
-  public putLikelihoodAdjustment(value: DataLossPreventionContentPolicyInspectConfigCustomInfoTypesDetectionRulesHotwordRuleLikelihoodAdjustment) {
-    this._likelihoodAdjustment.internalValue = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get likelihoodAdjustmentInput() {
-    return this._likelihoodAdjustment.internalValue;
-  }
-
-  // proximity - computed: false, optional: false, required: true
-  private _proximity = new DataLossPreventionContentPolicyInspectConfigCustomInfoTypesDetectionRulesHotwordRuleProximityOutputReference(this, "proximity");
-  public get proximity() {
-    return this._proximity;
-  }
-  public putProximity(value: DataLossPreventionContentPolicyInspectConfigCustomInfoTypesDetectionRulesHotwordRuleProximity) {
-    this._proximity.internalValue = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get proximityInput() {
-    return this._proximity.internalValue;
-  }
+export function dataLossPreventionContentPolicyInspectConfigCustomInfoTypesDetectionRulesHotwordRuleToHclTerraform(struct?: DataLossPreventionContentPolicyInspectConfigRuleSetRulesHotwordRuleOutputReference | DataLossPreventionContentPolicyInspectConfigCustomInfoTypesDetectionRulesHotwordRule): any {
+  return dataLossPreventionContentPolicyInspectConfigRuleSetRulesHotwordRuleToHclTerraform(struct);
 }
 export interface DataLossPreventionContentPolicyInspectConfigCustomInfoTypesDetectionRules {
   /**
@@ -1051,7 +428,7 @@ export function dataLossPreventionContentPolicyInspectConfigCustomInfoTypesDetec
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    hotword_rule: dataLossPreventionContentPolicyInspectConfigCustomInfoTypesDetectionRulesHotwordRuleToTerraform(struct!.hotwordRule),
+    hotword_rule: dataLossPreventionContentPolicyInspectConfigRuleSetRulesHotwordRuleToTerraform(struct!.hotwordRule),
   }
 }
 
@@ -1063,10 +440,10 @@ export function dataLossPreventionContentPolicyInspectConfigCustomInfoTypesDetec
   }
   const attrs = {
     hotword_rule: {
-      value: dataLossPreventionContentPolicyInspectConfigCustomInfoTypesDetectionRulesHotwordRuleToHclTerraform(struct!.hotwordRule),
+      value: dataLossPreventionContentPolicyInspectConfigRuleSetRulesHotwordRuleToHclTerraform(struct!.hotwordRule),
       isBlock: true,
       type: "list",
-      storageClassType: "DataLossPreventionContentPolicyInspectConfigCustomInfoTypesDetectionRulesHotwordRuleList",
+      storageClassType: "DataLossPreventionContentPolicyInspectConfigRuleSetRulesHotwordRuleList",
     },
   };
 
@@ -1119,7 +496,7 @@ export class DataLossPreventionContentPolicyInspectConfigCustomInfoTypesDetectio
   }
 
   // hotword_rule - computed: false, optional: true, required: false
-  private _hotwordRule = new DataLossPreventionContentPolicyInspectConfigCustomInfoTypesDetectionRulesHotwordRuleOutputReference(this, "hotword_rule");
+  private _hotwordRule = new DataLossPreventionContentPolicyInspectConfigRuleSetRulesHotwordRuleOutputReference(this, "hotword_rule");
   public get hotwordRule() {
     return this._hotwordRule;
   }
@@ -1130,7 +507,7 @@ export class DataLossPreventionContentPolicyInspectConfigCustomInfoTypesDetectio
     this._hotwordRule.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get hotwordRuleInput() {
+  public get hotwordRuleInput(): DataLossPreventionContentPolicyInspectConfigCustomInfoTypesDetectionRulesHotwordRule | undefined {
     return this._hotwordRule.internalValue;
   }
 }
@@ -1923,79 +1300,12 @@ export interface DataLossPreventionContentPolicyInspectConfigCustomInfoTypesInfo
   readonly score: string;
 }
 
-export function dataLossPreventionContentPolicyInspectConfigCustomInfoTypesInfoTypeSensitivityScoreToTerraform(struct?: DataLossPreventionContentPolicyInspectConfigCustomInfoTypesInfoTypeSensitivityScoreOutputReference | DataLossPreventionContentPolicyInspectConfigCustomInfoTypesInfoTypeSensitivityScore): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    score: cdktn.stringToTerraform(struct!.score),
-  }
+export function dataLossPreventionContentPolicyInspectConfigCustomInfoTypesInfoTypeSensitivityScoreToTerraform(struct?: DataLossPreventionContentPolicyInspectConfigInfoTypesSensitivityScoreOutputReference | DataLossPreventionContentPolicyInspectConfigCustomInfoTypesInfoTypeSensitivityScore): any {
+  return dataLossPreventionContentPolicyInspectConfigInfoTypesSensitivityScoreToTerraform(struct);
 }
 
-
-export function dataLossPreventionContentPolicyInspectConfigCustomInfoTypesInfoTypeSensitivityScoreToHclTerraform(struct?: DataLossPreventionContentPolicyInspectConfigCustomInfoTypesInfoTypeSensitivityScoreOutputReference | DataLossPreventionContentPolicyInspectConfigCustomInfoTypesInfoTypeSensitivityScore): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    score: {
-      value: cdktn.stringToHclTerraform(struct!.score),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DataLossPreventionContentPolicyInspectConfigCustomInfoTypesInfoTypeSensitivityScoreOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DataLossPreventionContentPolicyInspectConfigCustomInfoTypesInfoTypeSensitivityScore | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._score !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.score = this._score;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataLossPreventionContentPolicyInspectConfigCustomInfoTypesInfoTypeSensitivityScore | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._score = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._score = value.score;
-    }
-  }
-
-  // score - computed: false, optional: false, required: true
-  private _score?: string; 
-  public get score() {
-    return this.getStringAttribute('score');
-  }
-  public set score(value: string) {
-    this._score = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get scoreInput() {
-    return this._score;
-  }
+export function dataLossPreventionContentPolicyInspectConfigCustomInfoTypesInfoTypeSensitivityScoreToHclTerraform(struct?: DataLossPreventionContentPolicyInspectConfigInfoTypesSensitivityScoreOutputReference | DataLossPreventionContentPolicyInspectConfigCustomInfoTypesInfoTypeSensitivityScore): any {
+  return dataLossPreventionContentPolicyInspectConfigInfoTypesSensitivityScoreToHclTerraform(struct);
 }
 export interface DataLossPreventionContentPolicyInspectConfigCustomInfoTypesInfoType {
   /**
@@ -2027,7 +1337,7 @@ export function dataLossPreventionContentPolicyInspectConfigCustomInfoTypesInfoT
   return {
     name: cdktn.stringToTerraform(struct!.name),
     version: cdktn.stringToTerraform(struct!.version),
-    sensitivity_score: dataLossPreventionContentPolicyInspectConfigCustomInfoTypesInfoTypeSensitivityScoreToTerraform(struct!.sensitivityScore),
+    sensitivity_score: dataLossPreventionContentPolicyInspectConfigInfoTypesSensitivityScoreToTerraform(struct!.sensitivityScore),
   }
 }
 
@@ -2051,10 +1361,10 @@ export function dataLossPreventionContentPolicyInspectConfigCustomInfoTypesInfoT
       storageClassType: "string",
     },
     sensitivity_score: {
-      value: dataLossPreventionContentPolicyInspectConfigCustomInfoTypesInfoTypeSensitivityScoreToHclTerraform(struct!.sensitivityScore),
+      value: dataLossPreventionContentPolicyInspectConfigInfoTypesSensitivityScoreToHclTerraform(struct!.sensitivityScore),
       isBlock: true,
       type: "list",
-      storageClassType: "DataLossPreventionContentPolicyInspectConfigCustomInfoTypesInfoTypeSensitivityScoreList",
+      storageClassType: "DataLossPreventionContentPolicyInspectConfigInfoTypesSensitivityScoreList",
     },
   };
 
@@ -2136,7 +1446,7 @@ export class DataLossPreventionContentPolicyInspectConfigCustomInfoTypesInfoType
   }
 
   // sensitivity_score - computed: false, optional: true, required: false
-  private _sensitivityScore = new DataLossPreventionContentPolicyInspectConfigCustomInfoTypesInfoTypeSensitivityScoreOutputReference(this, "sensitivity_score");
+  private _sensitivityScore = new DataLossPreventionContentPolicyInspectConfigInfoTypesSensitivityScoreOutputReference(this, "sensitivity_score");
   public get sensitivityScore() {
     return this._sensitivityScore;
   }
@@ -2147,7 +1457,7 @@ export class DataLossPreventionContentPolicyInspectConfigCustomInfoTypesInfoType
     this._sensitivityScore.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get sensitivityScoreInput() {
+  public get sensitivityScoreInput(): DataLossPreventionContentPolicyInspectConfigCustomInfoTypesInfoTypeSensitivityScore | undefined {
     return this._sensitivityScore.internalValue;
   }
 }
@@ -2394,79 +1704,12 @@ export interface DataLossPreventionContentPolicyInspectConfigCustomInfoTypesSens
   readonly score: string;
 }
 
-export function dataLossPreventionContentPolicyInspectConfigCustomInfoTypesSensitivityScoreToTerraform(struct?: DataLossPreventionContentPolicyInspectConfigCustomInfoTypesSensitivityScoreOutputReference | DataLossPreventionContentPolicyInspectConfigCustomInfoTypesSensitivityScore): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    score: cdktn.stringToTerraform(struct!.score),
-  }
+export function dataLossPreventionContentPolicyInspectConfigCustomInfoTypesSensitivityScoreToTerraform(struct?: DataLossPreventionContentPolicyInspectConfigInfoTypesSensitivityScoreOutputReference | DataLossPreventionContentPolicyInspectConfigCustomInfoTypesSensitivityScore): any {
+  return dataLossPreventionContentPolicyInspectConfigInfoTypesSensitivityScoreToTerraform(struct);
 }
 
-
-export function dataLossPreventionContentPolicyInspectConfigCustomInfoTypesSensitivityScoreToHclTerraform(struct?: DataLossPreventionContentPolicyInspectConfigCustomInfoTypesSensitivityScoreOutputReference | DataLossPreventionContentPolicyInspectConfigCustomInfoTypesSensitivityScore): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    score: {
-      value: cdktn.stringToHclTerraform(struct!.score),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DataLossPreventionContentPolicyInspectConfigCustomInfoTypesSensitivityScoreOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DataLossPreventionContentPolicyInspectConfigCustomInfoTypesSensitivityScore | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._score !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.score = this._score;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataLossPreventionContentPolicyInspectConfigCustomInfoTypesSensitivityScore | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._score = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._score = value.score;
-    }
-  }
-
-  // score - computed: false, optional: false, required: true
-  private _score?: string; 
-  public get score() {
-    return this.getStringAttribute('score');
-  }
-  public set score(value: string) {
-    this._score = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get scoreInput() {
-    return this._score;
-  }
+export function dataLossPreventionContentPolicyInspectConfigCustomInfoTypesSensitivityScoreToHclTerraform(struct?: DataLossPreventionContentPolicyInspectConfigInfoTypesSensitivityScoreOutputReference | DataLossPreventionContentPolicyInspectConfigCustomInfoTypesSensitivityScore): any {
+  return dataLossPreventionContentPolicyInspectConfigInfoTypesSensitivityScoreToHclTerraform(struct);
 }
 export interface DataLossPreventionContentPolicyInspectConfigCustomInfoTypesStoredType {
   /**
@@ -2690,7 +1933,7 @@ export function dataLossPreventionContentPolicyInspectConfigCustomInfoTypesToTer
     info_type: dataLossPreventionContentPolicyInspectConfigCustomInfoTypesInfoTypeToTerraform(struct!.infoType),
     metadata_key_value_expression: dataLossPreventionContentPolicyInspectConfigCustomInfoTypesMetadataKeyValueExpressionToTerraform(struct!.metadataKeyValueExpression),
     regex: dataLossPreventionContentPolicyInspectConfigCustomInfoTypesRegexToTerraform(struct!.regex),
-    sensitivity_score: dataLossPreventionContentPolicyInspectConfigCustomInfoTypesSensitivityScoreToTerraform(struct!.sensitivityScore),
+    sensitivity_score: dataLossPreventionContentPolicyInspectConfigInfoTypesSensitivityScoreToTerraform(struct!.sensitivityScore),
     stored_type: dataLossPreventionContentPolicyInspectConfigCustomInfoTypesStoredTypeToTerraform(struct!.storedType),
     surrogate_type: dataLossPreventionContentPolicyInspectConfigCustomInfoTypesSurrogateTypeToTerraform(struct!.surrogateType),
   }
@@ -2752,10 +1995,10 @@ export function dataLossPreventionContentPolicyInspectConfigCustomInfoTypesToHcl
       storageClassType: "DataLossPreventionContentPolicyInspectConfigCustomInfoTypesRegexList",
     },
     sensitivity_score: {
-      value: dataLossPreventionContentPolicyInspectConfigCustomInfoTypesSensitivityScoreToHclTerraform(struct!.sensitivityScore),
+      value: dataLossPreventionContentPolicyInspectConfigInfoTypesSensitivityScoreToHclTerraform(struct!.sensitivityScore),
       isBlock: true,
       type: "list",
-      storageClassType: "DataLossPreventionContentPolicyInspectConfigCustomInfoTypesSensitivityScoreList",
+      storageClassType: "DataLossPreventionContentPolicyInspectConfigInfoTypesSensitivityScoreList",
     },
     stored_type: {
       value: dataLossPreventionContentPolicyInspectConfigCustomInfoTypesStoredTypeToHclTerraform(struct!.storedType),
@@ -3005,7 +2248,7 @@ export class DataLossPreventionContentPolicyInspectConfigCustomInfoTypesOutputRe
   }
 
   // sensitivity_score - computed: false, optional: true, required: false
-  private _sensitivityScore = new DataLossPreventionContentPolicyInspectConfigCustomInfoTypesSensitivityScoreOutputReference(this, "sensitivity_score");
+  private _sensitivityScore = new DataLossPreventionContentPolicyInspectConfigInfoTypesSensitivityScoreOutputReference(this, "sensitivity_score");
   public get sensitivityScore() {
     return this._sensitivityScore;
   }
@@ -3016,7 +2259,7 @@ export class DataLossPreventionContentPolicyInspectConfigCustomInfoTypesOutputRe
     this._sensitivityScore.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get sensitivityScoreInput() {
+  public get sensitivityScoreInput(): DataLossPreventionContentPolicyInspectConfigCustomInfoTypesSensitivityScore | undefined {
     return this._sensitivityScore.internalValue;
   }
 
@@ -3350,79 +2593,12 @@ export interface DataLossPreventionContentPolicyInspectConfigLimitsMaxFindingsPe
   readonly score: string;
 }
 
-export function dataLossPreventionContentPolicyInspectConfigLimitsMaxFindingsPerInfoTypeInfoTypeSensitivityScoreToTerraform(struct?: DataLossPreventionContentPolicyInspectConfigLimitsMaxFindingsPerInfoTypeInfoTypeSensitivityScoreOutputReference | DataLossPreventionContentPolicyInspectConfigLimitsMaxFindingsPerInfoTypeInfoTypeSensitivityScore): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    score: cdktn.stringToTerraform(struct!.score),
-  }
+export function dataLossPreventionContentPolicyInspectConfigLimitsMaxFindingsPerInfoTypeInfoTypeSensitivityScoreToTerraform(struct?: DataLossPreventionContentPolicyInspectConfigInfoTypesSensitivityScoreOutputReference | DataLossPreventionContentPolicyInspectConfigLimitsMaxFindingsPerInfoTypeInfoTypeSensitivityScore): any {
+  return dataLossPreventionContentPolicyInspectConfigInfoTypesSensitivityScoreToTerraform(struct);
 }
 
-
-export function dataLossPreventionContentPolicyInspectConfigLimitsMaxFindingsPerInfoTypeInfoTypeSensitivityScoreToHclTerraform(struct?: DataLossPreventionContentPolicyInspectConfigLimitsMaxFindingsPerInfoTypeInfoTypeSensitivityScoreOutputReference | DataLossPreventionContentPolicyInspectConfigLimitsMaxFindingsPerInfoTypeInfoTypeSensitivityScore): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    score: {
-      value: cdktn.stringToHclTerraform(struct!.score),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DataLossPreventionContentPolicyInspectConfigLimitsMaxFindingsPerInfoTypeInfoTypeSensitivityScoreOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DataLossPreventionContentPolicyInspectConfigLimitsMaxFindingsPerInfoTypeInfoTypeSensitivityScore | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._score !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.score = this._score;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataLossPreventionContentPolicyInspectConfigLimitsMaxFindingsPerInfoTypeInfoTypeSensitivityScore | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._score = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._score = value.score;
-    }
-  }
-
-  // score - computed: false, optional: false, required: true
-  private _score?: string; 
-  public get score() {
-    return this.getStringAttribute('score');
-  }
-  public set score(value: string) {
-    this._score = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get scoreInput() {
-    return this._score;
-  }
+export function dataLossPreventionContentPolicyInspectConfigLimitsMaxFindingsPerInfoTypeInfoTypeSensitivityScoreToHclTerraform(struct?: DataLossPreventionContentPolicyInspectConfigInfoTypesSensitivityScoreOutputReference | DataLossPreventionContentPolicyInspectConfigLimitsMaxFindingsPerInfoTypeInfoTypeSensitivityScore): any {
+  return dataLossPreventionContentPolicyInspectConfigInfoTypesSensitivityScoreToHclTerraform(struct);
 }
 export interface DataLossPreventionContentPolicyInspectConfigLimitsMaxFindingsPerInfoTypeInfoType {
   /**
@@ -3446,137 +2622,12 @@ export interface DataLossPreventionContentPolicyInspectConfigLimitsMaxFindingsPe
   readonly sensitivityScore?: DataLossPreventionContentPolicyInspectConfigLimitsMaxFindingsPerInfoTypeInfoTypeSensitivityScore;
 }
 
-export function dataLossPreventionContentPolicyInspectConfigLimitsMaxFindingsPerInfoTypeInfoTypeToTerraform(struct?: DataLossPreventionContentPolicyInspectConfigLimitsMaxFindingsPerInfoTypeInfoTypeOutputReference | DataLossPreventionContentPolicyInspectConfigLimitsMaxFindingsPerInfoTypeInfoType): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    name: cdktn.stringToTerraform(struct!.name),
-    version: cdktn.stringToTerraform(struct!.version),
-    sensitivity_score: dataLossPreventionContentPolicyInspectConfigLimitsMaxFindingsPerInfoTypeInfoTypeSensitivityScoreToTerraform(struct!.sensitivityScore),
-  }
+export function dataLossPreventionContentPolicyInspectConfigLimitsMaxFindingsPerInfoTypeInfoTypeToTerraform(struct?: DataLossPreventionContentPolicyInspectConfigCustomInfoTypesInfoTypeOutputReference | DataLossPreventionContentPolicyInspectConfigLimitsMaxFindingsPerInfoTypeInfoType): any {
+  return dataLossPreventionContentPolicyInspectConfigCustomInfoTypesInfoTypeToTerraform(struct);
 }
 
-
-export function dataLossPreventionContentPolicyInspectConfigLimitsMaxFindingsPerInfoTypeInfoTypeToHclTerraform(struct?: DataLossPreventionContentPolicyInspectConfigLimitsMaxFindingsPerInfoTypeInfoTypeOutputReference | DataLossPreventionContentPolicyInspectConfigLimitsMaxFindingsPerInfoTypeInfoType): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    version: {
-      value: cdktn.stringToHclTerraform(struct!.version),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    sensitivity_score: {
-      value: dataLossPreventionContentPolicyInspectConfigLimitsMaxFindingsPerInfoTypeInfoTypeSensitivityScoreToHclTerraform(struct!.sensitivityScore),
-      isBlock: true,
-      type: "list",
-      storageClassType: "DataLossPreventionContentPolicyInspectConfigLimitsMaxFindingsPerInfoTypeInfoTypeSensitivityScoreList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DataLossPreventionContentPolicyInspectConfigLimitsMaxFindingsPerInfoTypeInfoTypeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DataLossPreventionContentPolicyInspectConfigLimitsMaxFindingsPerInfoTypeInfoType | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._version !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.version = this._version;
-    }
-    if (this._sensitivityScore?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sensitivityScore = this._sensitivityScore?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataLossPreventionContentPolicyInspectConfigLimitsMaxFindingsPerInfoTypeInfoType | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._name = undefined;
-      this._version = undefined;
-      this._sensitivityScore.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._name = value.name;
-      this._version = value.version;
-      this._sensitivityScore.internalValue = value.sensitivityScore;
-    }
-  }
-
-  // name - computed: false, optional: false, required: true
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // version - computed: false, optional: true, required: false
-  private _version?: string; 
-  public get version() {
-    return this.getStringAttribute('version');
-  }
-  public set version(value: string) {
-    this._version = value;
-  }
-  public resetVersion() {
-    this._version = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get versionInput() {
-    return this._version;
-  }
-
-  // sensitivity_score - computed: false, optional: true, required: false
-  private _sensitivityScore = new DataLossPreventionContentPolicyInspectConfigLimitsMaxFindingsPerInfoTypeInfoTypeSensitivityScoreOutputReference(this, "sensitivity_score");
-  public get sensitivityScore() {
-    return this._sensitivityScore;
-  }
-  public putSensitivityScore(value: DataLossPreventionContentPolicyInspectConfigLimitsMaxFindingsPerInfoTypeInfoTypeSensitivityScore) {
-    this._sensitivityScore.internalValue = value;
-  }
-  public resetSensitivityScore() {
-    this._sensitivityScore.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sensitivityScoreInput() {
-    return this._sensitivityScore.internalValue;
-  }
+export function dataLossPreventionContentPolicyInspectConfigLimitsMaxFindingsPerInfoTypeInfoTypeToHclTerraform(struct?: DataLossPreventionContentPolicyInspectConfigCustomInfoTypesInfoTypeOutputReference | DataLossPreventionContentPolicyInspectConfigLimitsMaxFindingsPerInfoTypeInfoType): any {
+  return dataLossPreventionContentPolicyInspectConfigCustomInfoTypesInfoTypeToHclTerraform(struct);
 }
 export interface DataLossPreventionContentPolicyInspectConfigLimitsMaxFindingsPerInfoType {
   /**
@@ -3600,7 +2651,7 @@ export function dataLossPreventionContentPolicyInspectConfigLimitsMaxFindingsPer
   }
   return {
     max_findings: cdktn.numberToTerraform(struct!.maxFindings),
-    info_type: dataLossPreventionContentPolicyInspectConfigLimitsMaxFindingsPerInfoTypeInfoTypeToTerraform(struct!.infoType),
+    info_type: dataLossPreventionContentPolicyInspectConfigCustomInfoTypesInfoTypeToTerraform(struct!.infoType),
   }
 }
 
@@ -3618,10 +2669,10 @@ export function dataLossPreventionContentPolicyInspectConfigLimitsMaxFindingsPer
       storageClassType: "number",
     },
     info_type: {
-      value: dataLossPreventionContentPolicyInspectConfigLimitsMaxFindingsPerInfoTypeInfoTypeToHclTerraform(struct!.infoType),
+      value: dataLossPreventionContentPolicyInspectConfigCustomInfoTypesInfoTypeToHclTerraform(struct!.infoType),
       isBlock: true,
       type: "list",
-      storageClassType: "DataLossPreventionContentPolicyInspectConfigLimitsMaxFindingsPerInfoTypeInfoTypeList",
+      storageClassType: "DataLossPreventionContentPolicyInspectConfigCustomInfoTypesInfoTypeList",
     },
   };
 
@@ -3693,7 +2744,7 @@ export class DataLossPreventionContentPolicyInspectConfigLimitsMaxFindingsPerInf
   }
 
   // info_type - computed: false, optional: true, required: false
-  private _infoType = new DataLossPreventionContentPolicyInspectConfigLimitsMaxFindingsPerInfoTypeInfoTypeOutputReference(this, "info_type");
+  private _infoType = new DataLossPreventionContentPolicyInspectConfigCustomInfoTypesInfoTypeOutputReference(this, "info_type");
   public get infoType() {
     return this._infoType;
   }
@@ -3704,7 +2755,7 @@ export class DataLossPreventionContentPolicyInspectConfigLimitsMaxFindingsPerInf
     this._infoType.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get infoTypeInput() {
+  public get infoTypeInput(): DataLossPreventionContentPolicyInspectConfigLimitsMaxFindingsPerInfoTypeInfoType | undefined {
     return this._infoType.internalValue;
   }
 }
@@ -3887,79 +2938,12 @@ export interface DataLossPreventionContentPolicyInspectConfigMinLikelihoodPerInf
   readonly score: string;
 }
 
-export function dataLossPreventionContentPolicyInspectConfigMinLikelihoodPerInfoTypeInfoTypeSensitivityScoreToTerraform(struct?: DataLossPreventionContentPolicyInspectConfigMinLikelihoodPerInfoTypeInfoTypeSensitivityScoreOutputReference | DataLossPreventionContentPolicyInspectConfigMinLikelihoodPerInfoTypeInfoTypeSensitivityScore): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    score: cdktn.stringToTerraform(struct!.score),
-  }
+export function dataLossPreventionContentPolicyInspectConfigMinLikelihoodPerInfoTypeInfoTypeSensitivityScoreToTerraform(struct?: DataLossPreventionContentPolicyInspectConfigInfoTypesSensitivityScoreOutputReference | DataLossPreventionContentPolicyInspectConfigMinLikelihoodPerInfoTypeInfoTypeSensitivityScore): any {
+  return dataLossPreventionContentPolicyInspectConfigInfoTypesSensitivityScoreToTerraform(struct);
 }
 
-
-export function dataLossPreventionContentPolicyInspectConfigMinLikelihoodPerInfoTypeInfoTypeSensitivityScoreToHclTerraform(struct?: DataLossPreventionContentPolicyInspectConfigMinLikelihoodPerInfoTypeInfoTypeSensitivityScoreOutputReference | DataLossPreventionContentPolicyInspectConfigMinLikelihoodPerInfoTypeInfoTypeSensitivityScore): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    score: {
-      value: cdktn.stringToHclTerraform(struct!.score),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DataLossPreventionContentPolicyInspectConfigMinLikelihoodPerInfoTypeInfoTypeSensitivityScoreOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DataLossPreventionContentPolicyInspectConfigMinLikelihoodPerInfoTypeInfoTypeSensitivityScore | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._score !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.score = this._score;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataLossPreventionContentPolicyInspectConfigMinLikelihoodPerInfoTypeInfoTypeSensitivityScore | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._score = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._score = value.score;
-    }
-  }
-
-  // score - computed: false, optional: false, required: true
-  private _score?: string; 
-  public get score() {
-    return this.getStringAttribute('score');
-  }
-  public set score(value: string) {
-    this._score = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get scoreInput() {
-    return this._score;
-  }
+export function dataLossPreventionContentPolicyInspectConfigMinLikelihoodPerInfoTypeInfoTypeSensitivityScoreToHclTerraform(struct?: DataLossPreventionContentPolicyInspectConfigInfoTypesSensitivityScoreOutputReference | DataLossPreventionContentPolicyInspectConfigMinLikelihoodPerInfoTypeInfoTypeSensitivityScore): any {
+  return dataLossPreventionContentPolicyInspectConfigInfoTypesSensitivityScoreToHclTerraform(struct);
 }
 export interface DataLossPreventionContentPolicyInspectConfigMinLikelihoodPerInfoTypeInfoType {
   /**
@@ -3983,137 +2967,12 @@ export interface DataLossPreventionContentPolicyInspectConfigMinLikelihoodPerInf
   readonly sensitivityScore?: DataLossPreventionContentPolicyInspectConfigMinLikelihoodPerInfoTypeInfoTypeSensitivityScore;
 }
 
-export function dataLossPreventionContentPolicyInspectConfigMinLikelihoodPerInfoTypeInfoTypeToTerraform(struct?: DataLossPreventionContentPolicyInspectConfigMinLikelihoodPerInfoTypeInfoTypeOutputReference | DataLossPreventionContentPolicyInspectConfigMinLikelihoodPerInfoTypeInfoType): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    name: cdktn.stringToTerraform(struct!.name),
-    version: cdktn.stringToTerraform(struct!.version),
-    sensitivity_score: dataLossPreventionContentPolicyInspectConfigMinLikelihoodPerInfoTypeInfoTypeSensitivityScoreToTerraform(struct!.sensitivityScore),
-  }
+export function dataLossPreventionContentPolicyInspectConfigMinLikelihoodPerInfoTypeInfoTypeToTerraform(struct?: DataLossPreventionContentPolicyInspectConfigCustomInfoTypesInfoTypeOutputReference | DataLossPreventionContentPolicyInspectConfigMinLikelihoodPerInfoTypeInfoType): any {
+  return dataLossPreventionContentPolicyInspectConfigCustomInfoTypesInfoTypeToTerraform(struct);
 }
 
-
-export function dataLossPreventionContentPolicyInspectConfigMinLikelihoodPerInfoTypeInfoTypeToHclTerraform(struct?: DataLossPreventionContentPolicyInspectConfigMinLikelihoodPerInfoTypeInfoTypeOutputReference | DataLossPreventionContentPolicyInspectConfigMinLikelihoodPerInfoTypeInfoType): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    version: {
-      value: cdktn.stringToHclTerraform(struct!.version),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    sensitivity_score: {
-      value: dataLossPreventionContentPolicyInspectConfigMinLikelihoodPerInfoTypeInfoTypeSensitivityScoreToHclTerraform(struct!.sensitivityScore),
-      isBlock: true,
-      type: "list",
-      storageClassType: "DataLossPreventionContentPolicyInspectConfigMinLikelihoodPerInfoTypeInfoTypeSensitivityScoreList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DataLossPreventionContentPolicyInspectConfigMinLikelihoodPerInfoTypeInfoTypeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DataLossPreventionContentPolicyInspectConfigMinLikelihoodPerInfoTypeInfoType | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._version !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.version = this._version;
-    }
-    if (this._sensitivityScore?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sensitivityScore = this._sensitivityScore?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataLossPreventionContentPolicyInspectConfigMinLikelihoodPerInfoTypeInfoType | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._name = undefined;
-      this._version = undefined;
-      this._sensitivityScore.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._name = value.name;
-      this._version = value.version;
-      this._sensitivityScore.internalValue = value.sensitivityScore;
-    }
-  }
-
-  // name - computed: false, optional: false, required: true
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // version - computed: false, optional: true, required: false
-  private _version?: string; 
-  public get version() {
-    return this.getStringAttribute('version');
-  }
-  public set version(value: string) {
-    this._version = value;
-  }
-  public resetVersion() {
-    this._version = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get versionInput() {
-    return this._version;
-  }
-
-  // sensitivity_score - computed: false, optional: true, required: false
-  private _sensitivityScore = new DataLossPreventionContentPolicyInspectConfigMinLikelihoodPerInfoTypeInfoTypeSensitivityScoreOutputReference(this, "sensitivity_score");
-  public get sensitivityScore() {
-    return this._sensitivityScore;
-  }
-  public putSensitivityScore(value: DataLossPreventionContentPolicyInspectConfigMinLikelihoodPerInfoTypeInfoTypeSensitivityScore) {
-    this._sensitivityScore.internalValue = value;
-  }
-  public resetSensitivityScore() {
-    this._sensitivityScore.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sensitivityScoreInput() {
-    return this._sensitivityScore.internalValue;
-  }
+export function dataLossPreventionContentPolicyInspectConfigMinLikelihoodPerInfoTypeInfoTypeToHclTerraform(struct?: DataLossPreventionContentPolicyInspectConfigCustomInfoTypesInfoTypeOutputReference | DataLossPreventionContentPolicyInspectConfigMinLikelihoodPerInfoTypeInfoType): any {
+  return dataLossPreventionContentPolicyInspectConfigCustomInfoTypesInfoTypeToHclTerraform(struct);
 }
 export interface DataLossPreventionContentPolicyInspectConfigMinLikelihoodPerInfoType {
   /**
@@ -4137,7 +2996,7 @@ export function dataLossPreventionContentPolicyInspectConfigMinLikelihoodPerInfo
   }
   return {
     min_likelihood: cdktn.stringToTerraform(struct!.minLikelihood),
-    info_type: dataLossPreventionContentPolicyInspectConfigMinLikelihoodPerInfoTypeInfoTypeToTerraform(struct!.infoType),
+    info_type: dataLossPreventionContentPolicyInspectConfigCustomInfoTypesInfoTypeToTerraform(struct!.infoType),
   }
 }
 
@@ -4155,10 +3014,10 @@ export function dataLossPreventionContentPolicyInspectConfigMinLikelihoodPerInfo
       storageClassType: "string",
     },
     info_type: {
-      value: dataLossPreventionContentPolicyInspectConfigMinLikelihoodPerInfoTypeInfoTypeToHclTerraform(struct!.infoType),
+      value: dataLossPreventionContentPolicyInspectConfigCustomInfoTypesInfoTypeToHclTerraform(struct!.infoType),
       isBlock: true,
       type: "list",
-      storageClassType: "DataLossPreventionContentPolicyInspectConfigMinLikelihoodPerInfoTypeInfoTypeList",
+      storageClassType: "DataLossPreventionContentPolicyInspectConfigCustomInfoTypesInfoTypeList",
     },
   };
 
@@ -4230,7 +3089,7 @@ export class DataLossPreventionContentPolicyInspectConfigMinLikelihoodPerInfoTyp
   }
 
   // info_type - computed: false, optional: true, required: false
-  private _infoType = new DataLossPreventionContentPolicyInspectConfigMinLikelihoodPerInfoTypeInfoTypeOutputReference(this, "info_type");
+  private _infoType = new DataLossPreventionContentPolicyInspectConfigCustomInfoTypesInfoTypeOutputReference(this, "info_type");
   public get infoType() {
     return this._infoType;
   }
@@ -4241,7 +3100,7 @@ export class DataLossPreventionContentPolicyInspectConfigMinLikelihoodPerInfoTyp
     this._infoType.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get infoTypeInput() {
+  public get infoTypeInput(): DataLossPreventionContentPolicyInspectConfigMinLikelihoodPerInfoTypeInfoType | undefined {
     return this._infoType.internalValue;
   }
 }
@@ -4274,79 +3133,12 @@ export interface DataLossPreventionContentPolicyInspectConfigRuleSetInfoTypesSen
   readonly score: string;
 }
 
-export function dataLossPreventionContentPolicyInspectConfigRuleSetInfoTypesSensitivityScoreToTerraform(struct?: DataLossPreventionContentPolicyInspectConfigRuleSetInfoTypesSensitivityScoreOutputReference | DataLossPreventionContentPolicyInspectConfigRuleSetInfoTypesSensitivityScore): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    score: cdktn.stringToTerraform(struct!.score),
-  }
+export function dataLossPreventionContentPolicyInspectConfigRuleSetInfoTypesSensitivityScoreToTerraform(struct?: DataLossPreventionContentPolicyInspectConfigInfoTypesSensitivityScoreOutputReference | DataLossPreventionContentPolicyInspectConfigRuleSetInfoTypesSensitivityScore): any {
+  return dataLossPreventionContentPolicyInspectConfigInfoTypesSensitivityScoreToTerraform(struct);
 }
 
-
-export function dataLossPreventionContentPolicyInspectConfigRuleSetInfoTypesSensitivityScoreToHclTerraform(struct?: DataLossPreventionContentPolicyInspectConfigRuleSetInfoTypesSensitivityScoreOutputReference | DataLossPreventionContentPolicyInspectConfigRuleSetInfoTypesSensitivityScore): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    score: {
-      value: cdktn.stringToHclTerraform(struct!.score),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DataLossPreventionContentPolicyInspectConfigRuleSetInfoTypesSensitivityScoreOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DataLossPreventionContentPolicyInspectConfigRuleSetInfoTypesSensitivityScore | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._score !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.score = this._score;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataLossPreventionContentPolicyInspectConfigRuleSetInfoTypesSensitivityScore | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._score = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._score = value.score;
-    }
-  }
-
-  // score - computed: false, optional: false, required: true
-  private _score?: string; 
-  public get score() {
-    return this.getStringAttribute('score');
-  }
-  public set score(value: string) {
-    this._score = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get scoreInput() {
-    return this._score;
-  }
+export function dataLossPreventionContentPolicyInspectConfigRuleSetInfoTypesSensitivityScoreToHclTerraform(struct?: DataLossPreventionContentPolicyInspectConfigInfoTypesSensitivityScoreOutputReference | DataLossPreventionContentPolicyInspectConfigRuleSetInfoTypesSensitivityScore): any {
+  return dataLossPreventionContentPolicyInspectConfigInfoTypesSensitivityScoreToHclTerraform(struct);
 }
 export interface DataLossPreventionContentPolicyInspectConfigRuleSetInfoTypes {
   /**
@@ -4371,315 +3163,41 @@ export interface DataLossPreventionContentPolicyInspectConfigRuleSetInfoTypes {
 }
 
 export function dataLossPreventionContentPolicyInspectConfigRuleSetInfoTypesToTerraform(struct?: DataLossPreventionContentPolicyInspectConfigRuleSetInfoTypes | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    name: cdktn.stringToTerraform(struct!.name),
-    version: cdktn.stringToTerraform(struct!.version),
-    sensitivity_score: dataLossPreventionContentPolicyInspectConfigRuleSetInfoTypesSensitivityScoreToTerraform(struct!.sensitivityScore),
-  }
+  return dataLossPreventionContentPolicyInspectConfigInfoTypesToTerraform(struct);
 }
-
 
 export function dataLossPreventionContentPolicyInspectConfigRuleSetInfoTypesToHclTerraform(struct?: DataLossPreventionContentPolicyInspectConfigRuleSetInfoTypes | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    version: {
-      value: cdktn.stringToHclTerraform(struct!.version),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    sensitivity_score: {
-      value: dataLossPreventionContentPolicyInspectConfigRuleSetInfoTypesSensitivityScoreToHclTerraform(struct!.sensitivityScore),
-      isBlock: true,
-      type: "list",
-      storageClassType: "DataLossPreventionContentPolicyInspectConfigRuleSetInfoTypesSensitivityScoreList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DataLossPreventionContentPolicyInspectConfigRuleSetInfoTypesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataLossPreventionContentPolicyInspectConfigRuleSetInfoTypes | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._version !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.version = this._version;
-    }
-    if (this._sensitivityScore?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sensitivityScore = this._sensitivityScore?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataLossPreventionContentPolicyInspectConfigRuleSetInfoTypes | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._name = undefined;
-      this._version = undefined;
-      this._sensitivityScore.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._name = value.name;
-      this._version = value.version;
-      this._sensitivityScore.internalValue = value.sensitivityScore;
-    }
-  }
-
-  // name - computed: false, optional: false, required: true
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // version - computed: false, optional: true, required: false
-  private _version?: string; 
-  public get version() {
-    return this.getStringAttribute('version');
-  }
-  public set version(value: string) {
-    this._version = value;
-  }
-  public resetVersion() {
-    this._version = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get versionInput() {
-    return this._version;
-  }
-
-  // sensitivity_score - computed: false, optional: true, required: false
-  private _sensitivityScore = new DataLossPreventionContentPolicyInspectConfigRuleSetInfoTypesSensitivityScoreOutputReference(this, "sensitivity_score");
-  public get sensitivityScore() {
-    return this._sensitivityScore;
-  }
-  public putSensitivityScore(value: DataLossPreventionContentPolicyInspectConfigRuleSetInfoTypesSensitivityScore) {
-    this._sensitivityScore.internalValue = value;
-  }
-  public resetSensitivityScore() {
-    this._sensitivityScore.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sensitivityScoreInput() {
-    return this._sensitivityScore.internalValue;
-  }
-}
-
-export class DataLossPreventionContentPolicyInspectConfigRuleSetInfoTypesList extends cdktn.ComplexList {
-  public internalValue? : DataLossPreventionContentPolicyInspectConfigRuleSetInfoTypes[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataLossPreventionContentPolicyInspectConfigRuleSetInfoTypesOutputReference {
-    return new DataLossPreventionContentPolicyInspectConfigRuleSetInfoTypesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataLossPreventionContentPolicyInspectConfigInfoTypesToHclTerraform(struct);
 }
 export interface DataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByImageFindingsImageContainmentTypeEncloses {
 }
 
-export function dataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByImageFindingsImageContainmentTypeEnclosesToTerraform(struct?: DataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByImageFindingsImageContainmentTypeEnclosesOutputReference | DataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByImageFindingsImageContainmentTypeEncloses): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+export function dataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByImageFindingsImageContainmentTypeEnclosesToTerraform(struct?: DataLossPreventionContentPolicyInspectConfigCustomInfoTypesSurrogateTypeOutputReference | DataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByImageFindingsImageContainmentTypeEncloses): any {
+  return dataLossPreventionContentPolicyInspectConfigCustomInfoTypesSurrogateTypeToTerraform(struct);
 }
 
-
-export function dataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByImageFindingsImageContainmentTypeEnclosesToHclTerraform(struct?: DataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByImageFindingsImageContainmentTypeEnclosesOutputReference | DataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByImageFindingsImageContainmentTypeEncloses): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByImageFindingsImageContainmentTypeEnclosesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByImageFindingsImageContainmentTypeEncloses | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByImageFindingsImageContainmentTypeEncloses | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
+export function dataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByImageFindingsImageContainmentTypeEnclosesToHclTerraform(struct?: DataLossPreventionContentPolicyInspectConfigCustomInfoTypesSurrogateTypeOutputReference | DataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByImageFindingsImageContainmentTypeEncloses): any {
+  return dataLossPreventionContentPolicyInspectConfigCustomInfoTypesSurrogateTypeToHclTerraform(struct);
 }
 export interface DataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByImageFindingsImageContainmentTypeFullyInside {
 }
 
-export function dataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByImageFindingsImageContainmentTypeFullyInsideToTerraform(struct?: DataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByImageFindingsImageContainmentTypeFullyInsideOutputReference | DataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByImageFindingsImageContainmentTypeFullyInside): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+export function dataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByImageFindingsImageContainmentTypeFullyInsideToTerraform(struct?: DataLossPreventionContentPolicyInspectConfigCustomInfoTypesSurrogateTypeOutputReference | DataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByImageFindingsImageContainmentTypeFullyInside): any {
+  return dataLossPreventionContentPolicyInspectConfigCustomInfoTypesSurrogateTypeToTerraform(struct);
 }
 
-
-export function dataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByImageFindingsImageContainmentTypeFullyInsideToHclTerraform(struct?: DataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByImageFindingsImageContainmentTypeFullyInsideOutputReference | DataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByImageFindingsImageContainmentTypeFullyInside): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByImageFindingsImageContainmentTypeFullyInsideOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByImageFindingsImageContainmentTypeFullyInside | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByImageFindingsImageContainmentTypeFullyInside | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
+export function dataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByImageFindingsImageContainmentTypeFullyInsideToHclTerraform(struct?: DataLossPreventionContentPolicyInspectConfigCustomInfoTypesSurrogateTypeOutputReference | DataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByImageFindingsImageContainmentTypeFullyInside): any {
+  return dataLossPreventionContentPolicyInspectConfigCustomInfoTypesSurrogateTypeToHclTerraform(struct);
 }
 export interface DataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByImageFindingsImageContainmentTypeOverlaps {
 }
 
-export function dataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByImageFindingsImageContainmentTypeOverlapsToTerraform(struct?: DataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByImageFindingsImageContainmentTypeOverlapsOutputReference | DataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByImageFindingsImageContainmentTypeOverlaps): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+export function dataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByImageFindingsImageContainmentTypeOverlapsToTerraform(struct?: DataLossPreventionContentPolicyInspectConfigCustomInfoTypesSurrogateTypeOutputReference | DataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByImageFindingsImageContainmentTypeOverlaps): any {
+  return dataLossPreventionContentPolicyInspectConfigCustomInfoTypesSurrogateTypeToTerraform(struct);
 }
 
-
-export function dataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByImageFindingsImageContainmentTypeOverlapsToHclTerraform(struct?: DataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByImageFindingsImageContainmentTypeOverlapsOutputReference | DataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByImageFindingsImageContainmentTypeOverlaps): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByImageFindingsImageContainmentTypeOverlapsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByImageFindingsImageContainmentTypeOverlaps | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByImageFindingsImageContainmentTypeOverlaps | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
+export function dataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByImageFindingsImageContainmentTypeOverlapsToHclTerraform(struct?: DataLossPreventionContentPolicyInspectConfigCustomInfoTypesSurrogateTypeOutputReference | DataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByImageFindingsImageContainmentTypeOverlaps): any {
+  return dataLossPreventionContentPolicyInspectConfigCustomInfoTypesSurrogateTypeToHclTerraform(struct);
 }
 export interface DataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByImageFindingsImageContainmentType {
   /**
@@ -4708,9 +3226,9 @@ export function dataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustme
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    encloses: dataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByImageFindingsImageContainmentTypeEnclosesToTerraform(struct!.encloses),
-    fully_inside: dataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByImageFindingsImageContainmentTypeFullyInsideToTerraform(struct!.fullyInside),
-    overlaps: dataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByImageFindingsImageContainmentTypeOverlapsToTerraform(struct!.overlaps),
+    encloses: dataLossPreventionContentPolicyInspectConfigCustomInfoTypesSurrogateTypeToTerraform(struct!.encloses),
+    fully_inside: dataLossPreventionContentPolicyInspectConfigCustomInfoTypesSurrogateTypeToTerraform(struct!.fullyInside),
+    overlaps: dataLossPreventionContentPolicyInspectConfigCustomInfoTypesSurrogateTypeToTerraform(struct!.overlaps),
   }
 }
 
@@ -4722,22 +3240,22 @@ export function dataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustme
   }
   const attrs = {
     encloses: {
-      value: dataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByImageFindingsImageContainmentTypeEnclosesToHclTerraform(struct!.encloses),
+      value: dataLossPreventionContentPolicyInspectConfigCustomInfoTypesSurrogateTypeToHclTerraform(struct!.encloses),
       isBlock: true,
       type: "list",
-      storageClassType: "DataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByImageFindingsImageContainmentTypeEnclosesList",
+      storageClassType: "DataLossPreventionContentPolicyInspectConfigCustomInfoTypesSurrogateTypeList",
     },
     fully_inside: {
-      value: dataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByImageFindingsImageContainmentTypeFullyInsideToHclTerraform(struct!.fullyInside),
+      value: dataLossPreventionContentPolicyInspectConfigCustomInfoTypesSurrogateTypeToHclTerraform(struct!.fullyInside),
       isBlock: true,
       type: "list",
-      storageClassType: "DataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByImageFindingsImageContainmentTypeFullyInsideList",
+      storageClassType: "DataLossPreventionContentPolicyInspectConfigCustomInfoTypesSurrogateTypeList",
     },
     overlaps: {
-      value: dataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByImageFindingsImageContainmentTypeOverlapsToHclTerraform(struct!.overlaps),
+      value: dataLossPreventionContentPolicyInspectConfigCustomInfoTypesSurrogateTypeToHclTerraform(struct!.overlaps),
       isBlock: true,
       type: "list",
-      storageClassType: "DataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByImageFindingsImageContainmentTypeOverlapsList",
+      storageClassType: "DataLossPreventionContentPolicyInspectConfigCustomInfoTypesSurrogateTypeList",
     },
   };
 
@@ -4790,7 +3308,7 @@ export class DataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentR
   }
 
   // encloses - computed: false, optional: true, required: false
-  private _encloses = new DataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByImageFindingsImageContainmentTypeEnclosesOutputReference(this, "encloses");
+  private _encloses = new DataLossPreventionContentPolicyInspectConfigCustomInfoTypesSurrogateTypeOutputReference(this, "encloses");
   public get encloses() {
     return this._encloses;
   }
@@ -4801,12 +3319,12 @@ export class DataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentR
     this._encloses.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get enclosesInput() {
+  public get enclosesInput(): DataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByImageFindingsImageContainmentTypeEncloses | undefined {
     return this._encloses.internalValue;
   }
 
   // fully_inside - computed: false, optional: true, required: false
-  private _fullyInside = new DataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByImageFindingsImageContainmentTypeFullyInsideOutputReference(this, "fully_inside");
+  private _fullyInside = new DataLossPreventionContentPolicyInspectConfigCustomInfoTypesSurrogateTypeOutputReference(this, "fully_inside");
   public get fullyInside() {
     return this._fullyInside;
   }
@@ -4817,12 +3335,12 @@ export class DataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentR
     this._fullyInside.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get fullyInsideInput() {
+  public get fullyInsideInput(): DataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByImageFindingsImageContainmentTypeFullyInside | undefined {
     return this._fullyInside.internalValue;
   }
 
   // overlaps - computed: false, optional: true, required: false
-  private _overlaps = new DataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByImageFindingsImageContainmentTypeOverlapsOutputReference(this, "overlaps");
+  private _overlaps = new DataLossPreventionContentPolicyInspectConfigCustomInfoTypesSurrogateTypeOutputReference(this, "overlaps");
   public get overlaps() {
     return this._overlaps;
   }
@@ -4833,7 +3351,7 @@ export class DataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentR
     this._overlaps.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get overlapsInput() {
+  public get overlapsInput(): DataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByImageFindingsImageContainmentTypeOverlaps | undefined {
     return this._overlaps.internalValue;
   }
 }
@@ -4846,79 +3364,12 @@ export interface DataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustm
   readonly score: string;
 }
 
-export function dataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByImageFindingsInfoTypesSensitivityScoreToTerraform(struct?: DataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByImageFindingsInfoTypesSensitivityScoreOutputReference | DataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByImageFindingsInfoTypesSensitivityScore): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    score: cdktn.stringToTerraform(struct!.score),
-  }
+export function dataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByImageFindingsInfoTypesSensitivityScoreToTerraform(struct?: DataLossPreventionContentPolicyInspectConfigInfoTypesSensitivityScoreOutputReference | DataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByImageFindingsInfoTypesSensitivityScore): any {
+  return dataLossPreventionContentPolicyInspectConfigInfoTypesSensitivityScoreToTerraform(struct);
 }
 
-
-export function dataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByImageFindingsInfoTypesSensitivityScoreToHclTerraform(struct?: DataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByImageFindingsInfoTypesSensitivityScoreOutputReference | DataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByImageFindingsInfoTypesSensitivityScore): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    score: {
-      value: cdktn.stringToHclTerraform(struct!.score),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByImageFindingsInfoTypesSensitivityScoreOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByImageFindingsInfoTypesSensitivityScore | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._score !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.score = this._score;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByImageFindingsInfoTypesSensitivityScore | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._score = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._score = value.score;
-    }
-  }
-
-  // score - computed: false, optional: false, required: true
-  private _score?: string; 
-  public get score() {
-    return this.getStringAttribute('score');
-  }
-  public set score(value: string) {
-    this._score = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get scoreInput() {
-    return this._score;
-  }
+export function dataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByImageFindingsInfoTypesSensitivityScoreToHclTerraform(struct?: DataLossPreventionContentPolicyInspectConfigInfoTypesSensitivityScoreOutputReference | DataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByImageFindingsInfoTypesSensitivityScore): any {
+  return dataLossPreventionContentPolicyInspectConfigInfoTypesSensitivityScoreToHclTerraform(struct);
 }
 export interface DataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByImageFindingsInfoTypes {
   /**
@@ -4942,168 +3393,11 @@ export interface DataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustm
 }
 
 export function dataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByImageFindingsInfoTypesToTerraform(struct?: DataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByImageFindingsInfoTypes | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    name: cdktn.stringToTerraform(struct!.name),
-    version: cdktn.stringToTerraform(struct!.version),
-    sensitivity_score: dataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByImageFindingsInfoTypesSensitivityScoreToTerraform(struct!.sensitivityScore),
-  }
+  return dataLossPreventionContentPolicyInspectConfigInfoTypesToTerraform(struct);
 }
-
 
 export function dataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByImageFindingsInfoTypesToHclTerraform(struct?: DataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByImageFindingsInfoTypes | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    version: {
-      value: cdktn.stringToHclTerraform(struct!.version),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    sensitivity_score: {
-      value: dataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByImageFindingsInfoTypesSensitivityScoreToHclTerraform(struct!.sensitivityScore),
-      isBlock: true,
-      type: "list",
-      storageClassType: "DataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByImageFindingsInfoTypesSensitivityScoreList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByImageFindingsInfoTypesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByImageFindingsInfoTypes | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._version !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.version = this._version;
-    }
-    if (this._sensitivityScore?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sensitivityScore = this._sensitivityScore?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByImageFindingsInfoTypes | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._name = undefined;
-      this._version = undefined;
-      this._sensitivityScore.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._name = value.name;
-      this._version = value.version;
-      this._sensitivityScore.internalValue = value.sensitivityScore;
-    }
-  }
-
-  // name - computed: false, optional: false, required: true
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // version - computed: false, optional: true, required: false
-  private _version?: string; 
-  public get version() {
-    return this.getStringAttribute('version');
-  }
-  public set version(value: string) {
-    this._version = value;
-  }
-  public resetVersion() {
-    this._version = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get versionInput() {
-    return this._version;
-  }
-
-  // sensitivity_score - computed: false, optional: true, required: false
-  private _sensitivityScore = new DataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByImageFindingsInfoTypesSensitivityScoreOutputReference(this, "sensitivity_score");
-  public get sensitivityScore() {
-    return this._sensitivityScore;
-  }
-  public putSensitivityScore(value: DataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByImageFindingsInfoTypesSensitivityScore) {
-    this._sensitivityScore.internalValue = value;
-  }
-  public resetSensitivityScore() {
-    this._sensitivityScore.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sensitivityScoreInput() {
-    return this._sensitivityScore.internalValue;
-  }
-}
-
-export class DataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByImageFindingsInfoTypesList extends cdktn.ComplexList {
-  public internalValue? : DataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByImageFindingsInfoTypes[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByImageFindingsInfoTypesOutputReference {
-    return new DataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByImageFindingsInfoTypesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataLossPreventionContentPolicyInspectConfigInfoTypesToHclTerraform(struct);
 }
 export interface DataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByImageFindings {
   /**
@@ -5134,7 +3428,7 @@ export function dataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustme
   return {
     min_likelihood: cdktn.stringToTerraform(struct!.minLikelihood),
     image_containment_type: dataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByImageFindingsImageContainmentTypeToTerraform(struct!.imageContainmentType),
-    info_types: cdktn.listMapper(dataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByImageFindingsInfoTypesToTerraform, true)(struct!.infoTypes),
+    info_types: cdktn.listMapper(dataLossPreventionContentPolicyInspectConfigInfoTypesToTerraform, true)(struct!.infoTypes),
   }
 }
 
@@ -5158,10 +3452,10 @@ export function dataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustme
       storageClassType: "DataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByImageFindingsImageContainmentTypeList",
     },
     info_types: {
-      value: cdktn.listMapperHcl(dataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByImageFindingsInfoTypesToHclTerraform, true)(struct!.infoTypes),
+      value: cdktn.listMapperHcl(dataLossPreventionContentPolicyInspectConfigInfoTypesToHclTerraform, true)(struct!.infoTypes),
       isBlock: true,
       type: "list",
-      storageClassType: "DataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByImageFindingsInfoTypesList",
+      storageClassType: "DataLossPreventionContentPolicyInspectConfigInfoTypesList",
     },
   };
 
@@ -5243,7 +3537,7 @@ export class DataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentR
   }
 
   // info_types - computed: false, optional: false, required: true
-  private _infoTypes = new DataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByImageFindingsInfoTypesList(this, "info_types", false);
+  private _infoTypes = new DataLossPreventionContentPolicyInspectConfigInfoTypesList(this, "info_types", false);
   public get infoTypes() {
     return this._infoTypes;
   }
@@ -5251,7 +3545,7 @@ export class DataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentR
     this._infoTypes.internalValue = value;
   }
   // Temporarily expose input value. Use with caution.
-  public get infoTypesInput() {
+  public get infoTypesInput(): DataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByImageFindingsInfoTypes[] | cdktn.IResolvable | undefined {
     return this._infoTypes.internalValue;
   }
 }
@@ -5264,79 +3558,12 @@ export interface DataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustm
   readonly score: string;
 }
 
-export function dataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByMatchingInfoTypesInfoTypesSensitivityScoreToTerraform(struct?: DataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByMatchingInfoTypesInfoTypesSensitivityScoreOutputReference | DataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByMatchingInfoTypesInfoTypesSensitivityScore): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    score: cdktn.stringToTerraform(struct!.score),
-  }
+export function dataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByMatchingInfoTypesInfoTypesSensitivityScoreToTerraform(struct?: DataLossPreventionContentPolicyInspectConfigInfoTypesSensitivityScoreOutputReference | DataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByMatchingInfoTypesInfoTypesSensitivityScore): any {
+  return dataLossPreventionContentPolicyInspectConfigInfoTypesSensitivityScoreToTerraform(struct);
 }
 
-
-export function dataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByMatchingInfoTypesInfoTypesSensitivityScoreToHclTerraform(struct?: DataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByMatchingInfoTypesInfoTypesSensitivityScoreOutputReference | DataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByMatchingInfoTypesInfoTypesSensitivityScore): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    score: {
-      value: cdktn.stringToHclTerraform(struct!.score),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByMatchingInfoTypesInfoTypesSensitivityScoreOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByMatchingInfoTypesInfoTypesSensitivityScore | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._score !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.score = this._score;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByMatchingInfoTypesInfoTypesSensitivityScore | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._score = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._score = value.score;
-    }
-  }
-
-  // score - computed: false, optional: false, required: true
-  private _score?: string; 
-  public get score() {
-    return this.getStringAttribute('score');
-  }
-  public set score(value: string) {
-    this._score = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get scoreInput() {
-    return this._score;
-  }
+export function dataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByMatchingInfoTypesInfoTypesSensitivityScoreToHclTerraform(struct?: DataLossPreventionContentPolicyInspectConfigInfoTypesSensitivityScoreOutputReference | DataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByMatchingInfoTypesInfoTypesSensitivityScore): any {
+  return dataLossPreventionContentPolicyInspectConfigInfoTypesSensitivityScoreToHclTerraform(struct);
 }
 export interface DataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByMatchingInfoTypesInfoTypes {
   /**
@@ -5360,168 +3587,11 @@ export interface DataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustm
 }
 
 export function dataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByMatchingInfoTypesInfoTypesToTerraform(struct?: DataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByMatchingInfoTypesInfoTypes | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    name: cdktn.stringToTerraform(struct!.name),
-    version: cdktn.stringToTerraform(struct!.version),
-    sensitivity_score: dataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByMatchingInfoTypesInfoTypesSensitivityScoreToTerraform(struct!.sensitivityScore),
-  }
+  return dataLossPreventionContentPolicyInspectConfigInfoTypesToTerraform(struct);
 }
-
 
 export function dataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByMatchingInfoTypesInfoTypesToHclTerraform(struct?: DataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByMatchingInfoTypesInfoTypes | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    version: {
-      value: cdktn.stringToHclTerraform(struct!.version),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    sensitivity_score: {
-      value: dataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByMatchingInfoTypesInfoTypesSensitivityScoreToHclTerraform(struct!.sensitivityScore),
-      isBlock: true,
-      type: "list",
-      storageClassType: "DataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByMatchingInfoTypesInfoTypesSensitivityScoreList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByMatchingInfoTypesInfoTypesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByMatchingInfoTypesInfoTypes | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._version !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.version = this._version;
-    }
-    if (this._sensitivityScore?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sensitivityScore = this._sensitivityScore?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByMatchingInfoTypesInfoTypes | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._name = undefined;
-      this._version = undefined;
-      this._sensitivityScore.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._name = value.name;
-      this._version = value.version;
-      this._sensitivityScore.internalValue = value.sensitivityScore;
-    }
-  }
-
-  // name - computed: false, optional: false, required: true
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // version - computed: false, optional: true, required: false
-  private _version?: string; 
-  public get version() {
-    return this.getStringAttribute('version');
-  }
-  public set version(value: string) {
-    this._version = value;
-  }
-  public resetVersion() {
-    this._version = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get versionInput() {
-    return this._version;
-  }
-
-  // sensitivity_score - computed: false, optional: true, required: false
-  private _sensitivityScore = new DataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByMatchingInfoTypesInfoTypesSensitivityScoreOutputReference(this, "sensitivity_score");
-  public get sensitivityScore() {
-    return this._sensitivityScore;
-  }
-  public putSensitivityScore(value: DataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByMatchingInfoTypesInfoTypesSensitivityScore) {
-    this._sensitivityScore.internalValue = value;
-  }
-  public resetSensitivityScore() {
-    this._sensitivityScore.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sensitivityScoreInput() {
-    return this._sensitivityScore.internalValue;
-  }
-}
-
-export class DataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByMatchingInfoTypesInfoTypesList extends cdktn.ComplexList {
-  public internalValue? : DataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByMatchingInfoTypesInfoTypes[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByMatchingInfoTypesInfoTypesOutputReference {
-    return new DataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByMatchingInfoTypesInfoTypesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataLossPreventionContentPolicyInspectConfigInfoTypesToHclTerraform(struct);
 }
 export interface DataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByMatchingInfoTypes {
   /**
@@ -5552,7 +3622,7 @@ export function dataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustme
   return {
     matching_type: cdktn.stringToTerraform(struct!.matchingType),
     min_likelihood: cdktn.stringToTerraform(struct!.minLikelihood),
-    info_types: cdktn.listMapper(dataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByMatchingInfoTypesInfoTypesToTerraform, true)(struct!.infoTypes),
+    info_types: cdktn.listMapper(dataLossPreventionContentPolicyInspectConfigInfoTypesToTerraform, true)(struct!.infoTypes),
   }
 }
 
@@ -5576,10 +3646,10 @@ export function dataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustme
       storageClassType: "string",
     },
     info_types: {
-      value: cdktn.listMapperHcl(dataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByMatchingInfoTypesInfoTypesToHclTerraform, true)(struct!.infoTypes),
+      value: cdktn.listMapperHcl(dataLossPreventionContentPolicyInspectConfigInfoTypesToHclTerraform, true)(struct!.infoTypes),
       isBlock: true,
       type: "list",
-      storageClassType: "DataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByMatchingInfoTypesInfoTypesList",
+      storageClassType: "DataLossPreventionContentPolicyInspectConfigInfoTypesList",
     },
   };
 
@@ -5658,7 +3728,7 @@ export class DataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentR
   }
 
   // info_types - computed: false, optional: false, required: true
-  private _infoTypes = new DataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByMatchingInfoTypesInfoTypesList(this, "info_types", false);
+  private _infoTypes = new DataLossPreventionContentPolicyInspectConfigInfoTypesList(this, "info_types", false);
   public get infoTypes() {
     return this._infoTypes;
   }
@@ -5666,7 +3736,7 @@ export class DataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentR
     this._infoTypes.internalValue = value;
   }
   // Temporarily expose input value. Use with caution.
-  public get infoTypesInput() {
+  public get infoTypesInput(): DataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByMatchingInfoTypesInfoTypes[] | cdktn.IResolvable | undefined {
     return this._infoTypes.internalValue;
   }
 }
@@ -5915,79 +3985,12 @@ export interface DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusi
   readonly path: string;
 }
 
-export function dataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleDictionaryCloudStoragePathToTerraform(struct?: DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleDictionaryCloudStoragePathOutputReference | DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleDictionaryCloudStoragePath): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    path: cdktn.stringToTerraform(struct!.path),
-  }
+export function dataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleDictionaryCloudStoragePathToTerraform(struct?: DataLossPreventionContentPolicyInspectConfigCustomInfoTypesDictionaryCloudStoragePathOutputReference | DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleDictionaryCloudStoragePath): any {
+  return dataLossPreventionContentPolicyInspectConfigCustomInfoTypesDictionaryCloudStoragePathToTerraform(struct);
 }
 
-
-export function dataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleDictionaryCloudStoragePathToHclTerraform(struct?: DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleDictionaryCloudStoragePathOutputReference | DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleDictionaryCloudStoragePath): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    path: {
-      value: cdktn.stringToHclTerraform(struct!.path),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleDictionaryCloudStoragePathOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleDictionaryCloudStoragePath | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._path !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.path = this._path;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleDictionaryCloudStoragePath | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._path = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._path = value.path;
-    }
-  }
-
-  // path - computed: false, optional: false, required: true
-  private _path?: string; 
-  public get path() {
-    return this.getStringAttribute('path');
-  }
-  public set path(value: string) {
-    this._path = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get pathInput() {
-    return this._path;
-  }
+export function dataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleDictionaryCloudStoragePathToHclTerraform(struct?: DataLossPreventionContentPolicyInspectConfigCustomInfoTypesDictionaryCloudStoragePathOutputReference | DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleDictionaryCloudStoragePath): any {
+  return dataLossPreventionContentPolicyInspectConfigCustomInfoTypesDictionaryCloudStoragePathToHclTerraform(struct);
 }
 export interface DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleDictionaryWordListStruct {
   /**
@@ -5999,79 +4002,12 @@ export interface DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusi
   readonly words: string[];
 }
 
-export function dataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleDictionaryWordListStructToTerraform(struct?: DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleDictionaryWordListStructOutputReference | DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleDictionaryWordListStruct): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    words: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.words),
-  }
+export function dataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleDictionaryWordListStructToTerraform(struct?: DataLossPreventionContentPolicyInspectConfigCustomInfoTypesDictionaryWordListStructOutputReference | DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleDictionaryWordListStruct): any {
+  return dataLossPreventionContentPolicyInspectConfigCustomInfoTypesDictionaryWordListStructToTerraform(struct);
 }
 
-
-export function dataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleDictionaryWordListStructToHclTerraform(struct?: DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleDictionaryWordListStructOutputReference | DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleDictionaryWordListStruct): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    words: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.words),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleDictionaryWordListStructOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleDictionaryWordListStruct | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._words !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.words = this._words;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleDictionaryWordListStruct | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._words = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._words = value.words;
-    }
-  }
-
-  // words - computed: false, optional: false, required: true
-  private _words?: string[]; 
-  public get words() {
-    return this.getListAttribute('words');
-  }
-  public set words(value: string[]) {
-    this._words = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get wordsInput() {
-    return this._words;
-  }
+export function dataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleDictionaryWordListStructToHclTerraform(struct?: DataLossPreventionContentPolicyInspectConfigCustomInfoTypesDictionaryWordListStructOutputReference | DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleDictionaryWordListStruct): any {
+  return dataLossPreventionContentPolicyInspectConfigCustomInfoTypesDictionaryWordListStructToHclTerraform(struct);
 }
 export interface DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleDictionary {
   /**
@@ -6088,111 +4024,12 @@ export interface DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusi
   readonly wordList?: DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleDictionaryWordListStruct;
 }
 
-export function dataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleDictionaryToTerraform(struct?: DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleDictionaryOutputReference | DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleDictionary): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    cloud_storage_path: dataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleDictionaryCloudStoragePathToTerraform(struct!.cloudStoragePath),
-    word_list: dataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleDictionaryWordListStructToTerraform(struct!.wordList),
-  }
+export function dataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleDictionaryToTerraform(struct?: DataLossPreventionContentPolicyInspectConfigCustomInfoTypesDictionaryOutputReference | DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleDictionary): any {
+  return dataLossPreventionContentPolicyInspectConfigCustomInfoTypesDictionaryToTerraform(struct);
 }
 
-
-export function dataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleDictionaryToHclTerraform(struct?: DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleDictionaryOutputReference | DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleDictionary): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    cloud_storage_path: {
-      value: dataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleDictionaryCloudStoragePathToHclTerraform(struct!.cloudStoragePath),
-      isBlock: true,
-      type: "list",
-      storageClassType: "DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleDictionaryCloudStoragePathList",
-    },
-    word_list: {
-      value: dataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleDictionaryWordListStructToHclTerraform(struct!.wordList),
-      isBlock: true,
-      type: "list",
-      storageClassType: "DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleDictionaryWordListStructList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleDictionaryOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleDictionary | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._cloudStoragePath?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.cloudStoragePath = this._cloudStoragePath?.internalValue;
-    }
-    if (this._wordList?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.wordList = this._wordList?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleDictionary | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._cloudStoragePath.internalValue = undefined;
-      this._wordList.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._cloudStoragePath.internalValue = value.cloudStoragePath;
-      this._wordList.internalValue = value.wordList;
-    }
-  }
-
-  // cloud_storage_path - computed: false, optional: true, required: false
-  private _cloudStoragePath = new DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleDictionaryCloudStoragePathOutputReference(this, "cloud_storage_path");
-  public get cloudStoragePath() {
-    return this._cloudStoragePath;
-  }
-  public putCloudStoragePath(value: DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleDictionaryCloudStoragePath) {
-    this._cloudStoragePath.internalValue = value;
-  }
-  public resetCloudStoragePath() {
-    this._cloudStoragePath.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get cloudStoragePathInput() {
-    return this._cloudStoragePath.internalValue;
-  }
-
-  // word_list - computed: false, optional: true, required: false
-  private _wordList = new DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleDictionaryWordListStructOutputReference(this, "word_list");
-  public get wordList() {
-    return this._wordList;
-  }
-  public putWordList(value: DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleDictionaryWordListStruct) {
-    this._wordList.internalValue = value;
-  }
-  public resetWordList() {
-    this._wordList.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get wordListInput() {
-    return this._wordList.internalValue;
-  }
+export function dataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleDictionaryToHclTerraform(struct?: DataLossPreventionContentPolicyInspectConfigCustomInfoTypesDictionaryOutputReference | DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleDictionary): any {
+  return dataLossPreventionContentPolicyInspectConfigCustomInfoTypesDictionaryToHclTerraform(struct);
 }
 export interface DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByHotwordHotwordRegex {
   /**
@@ -6211,108 +4048,12 @@ export interface DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusi
   readonly pattern: string;
 }
 
-export function dataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByHotwordHotwordRegexToTerraform(struct?: DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByHotwordHotwordRegexOutputReference | DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByHotwordHotwordRegex): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    group_indexes: cdktn.listMapper(cdktn.numberToTerraform, false)(struct!.groupIndexes),
-    pattern: cdktn.stringToTerraform(struct!.pattern),
-  }
+export function dataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByHotwordHotwordRegexToTerraform(struct?: DataLossPreventionContentPolicyInspectConfigCustomInfoTypesRegexOutputReference | DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByHotwordHotwordRegex): any {
+  return dataLossPreventionContentPolicyInspectConfigCustomInfoTypesRegexToTerraform(struct);
 }
 
-
-export function dataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByHotwordHotwordRegexToHclTerraform(struct?: DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByHotwordHotwordRegexOutputReference | DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByHotwordHotwordRegex): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    group_indexes: {
-      value: cdktn.listMapperHcl(cdktn.numberToHclTerraform, false)(struct!.groupIndexes),
-      isBlock: false,
-      type: "list",
-      storageClassType: "numberList",
-    },
-    pattern: {
-      value: cdktn.stringToHclTerraform(struct!.pattern),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByHotwordHotwordRegexOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByHotwordHotwordRegex | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._groupIndexes !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.groupIndexes = this._groupIndexes;
-    }
-    if (this._pattern !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.pattern = this._pattern;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByHotwordHotwordRegex | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._groupIndexes = undefined;
-      this._pattern = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._groupIndexes = value.groupIndexes;
-      this._pattern = value.pattern;
-    }
-  }
-
-  // group_indexes - computed: false, optional: true, required: false
-  private _groupIndexes?: number[]; 
-  public get groupIndexes() {
-    return this.getNumberListAttribute('group_indexes');
-  }
-  public set groupIndexes(value: number[]) {
-    this._groupIndexes = value;
-  }
-  public resetGroupIndexes() {
-    this._groupIndexes = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get groupIndexesInput() {
-    return this._groupIndexes;
-  }
-
-  // pattern - computed: false, optional: false, required: true
-  private _pattern?: string; 
-  public get pattern() {
-    return this.getStringAttribute('pattern');
-  }
-  public set pattern(value: string) {
-    this._pattern = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get patternInput() {
-    return this._pattern;
-  }
+export function dataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByHotwordHotwordRegexToHclTerraform(struct?: DataLossPreventionContentPolicyInspectConfigCustomInfoTypesRegexOutputReference | DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByHotwordHotwordRegex): any {
+  return dataLossPreventionContentPolicyInspectConfigCustomInfoTypesRegexToHclTerraform(struct);
 }
 export interface DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByHotwordProximity {
   /**
@@ -6329,111 +4070,12 @@ export interface DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusi
   readonly windowBefore?: number;
 }
 
-export function dataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByHotwordProximityToTerraform(struct?: DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByHotwordProximityOutputReference | DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByHotwordProximity): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    window_after: cdktn.numberToTerraform(struct!.windowAfter),
-    window_before: cdktn.numberToTerraform(struct!.windowBefore),
-  }
+export function dataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByHotwordProximityToTerraform(struct?: DataLossPreventionContentPolicyInspectConfigRuleSetRulesHotwordRuleProximityOutputReference | DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByHotwordProximity): any {
+  return dataLossPreventionContentPolicyInspectConfigRuleSetRulesHotwordRuleProximityToTerraform(struct);
 }
 
-
-export function dataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByHotwordProximityToHclTerraform(struct?: DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByHotwordProximityOutputReference | DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByHotwordProximity): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    window_after: {
-      value: cdktn.numberToHclTerraform(struct!.windowAfter),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    window_before: {
-      value: cdktn.numberToHclTerraform(struct!.windowBefore),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByHotwordProximityOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByHotwordProximity | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._windowAfter !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.windowAfter = this._windowAfter;
-    }
-    if (this._windowBefore !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.windowBefore = this._windowBefore;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByHotwordProximity | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._windowAfter = undefined;
-      this._windowBefore = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._windowAfter = value.windowAfter;
-      this._windowBefore = value.windowBefore;
-    }
-  }
-
-  // window_after - computed: false, optional: true, required: false
-  private _windowAfter?: number; 
-  public get windowAfter() {
-    return this.getNumberAttribute('window_after');
-  }
-  public set windowAfter(value: number) {
-    this._windowAfter = value;
-  }
-  public resetWindowAfter() {
-    this._windowAfter = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get windowAfterInput() {
-    return this._windowAfter;
-  }
-
-  // window_before - computed: false, optional: true, required: false
-  private _windowBefore?: number; 
-  public get windowBefore() {
-    return this.getNumberAttribute('window_before');
-  }
-  public set windowBefore(value: number) {
-    this._windowBefore = value;
-  }
-  public resetWindowBefore() {
-    this._windowBefore = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get windowBeforeInput() {
-    return this._windowBefore;
-  }
+export function dataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByHotwordProximityToHclTerraform(struct?: DataLossPreventionContentPolicyInspectConfigRuleSetRulesHotwordRuleProximityOutputReference | DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByHotwordProximity): any {
+  return dataLossPreventionContentPolicyInspectConfigRuleSetRulesHotwordRuleProximityToHclTerraform(struct);
 }
 export interface DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByHotword {
   /**
@@ -6456,8 +4098,8 @@ export function dataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusio
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    hotword_regex: dataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByHotwordHotwordRegexToTerraform(struct!.hotwordRegex),
-    proximity: dataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByHotwordProximityToTerraform(struct!.proximity),
+    hotword_regex: dataLossPreventionContentPolicyInspectConfigCustomInfoTypesRegexToTerraform(struct!.hotwordRegex),
+    proximity: dataLossPreventionContentPolicyInspectConfigRuleSetRulesHotwordRuleProximityToTerraform(struct!.proximity),
   }
 }
 
@@ -6469,16 +4111,16 @@ export function dataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusio
   }
   const attrs = {
     hotword_regex: {
-      value: dataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByHotwordHotwordRegexToHclTerraform(struct!.hotwordRegex),
+      value: dataLossPreventionContentPolicyInspectConfigCustomInfoTypesRegexToHclTerraform(struct!.hotwordRegex),
       isBlock: true,
       type: "list",
-      storageClassType: "DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByHotwordHotwordRegexList",
+      storageClassType: "DataLossPreventionContentPolicyInspectConfigCustomInfoTypesRegexList",
     },
     proximity: {
-      value: dataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByHotwordProximityToHclTerraform(struct!.proximity),
+      value: dataLossPreventionContentPolicyInspectConfigRuleSetRulesHotwordRuleProximityToHclTerraform(struct!.proximity),
       isBlock: true,
       type: "list",
-      storageClassType: "DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByHotwordProximityList",
+      storageClassType: "DataLossPreventionContentPolicyInspectConfigRuleSetRulesHotwordRuleProximityList",
     },
   };
 
@@ -6525,7 +4167,7 @@ export class DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRu
   }
 
   // hotword_regex - computed: false, optional: false, required: true
-  private _hotwordRegex = new DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByHotwordHotwordRegexOutputReference(this, "hotword_regex");
+  private _hotwordRegex = new DataLossPreventionContentPolicyInspectConfigCustomInfoTypesRegexOutputReference(this, "hotword_regex");
   public get hotwordRegex() {
     return this._hotwordRegex;
   }
@@ -6533,12 +4175,12 @@ export class DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRu
     this._hotwordRegex.internalValue = value;
   }
   // Temporarily expose input value. Use with caution.
-  public get hotwordRegexInput() {
+  public get hotwordRegexInput(): DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByHotwordHotwordRegex | undefined {
     return this._hotwordRegex.internalValue;
   }
 
   // proximity - computed: false, optional: false, required: true
-  private _proximity = new DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByHotwordProximityOutputReference(this, "proximity");
+  private _proximity = new DataLossPreventionContentPolicyInspectConfigRuleSetRulesHotwordRuleProximityOutputReference(this, "proximity");
   public get proximity() {
     return this._proximity;
   }
@@ -6546,156 +4188,39 @@ export class DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRu
     this._proximity.internalValue = value;
   }
   // Temporarily expose input value. Use with caution.
-  public get proximityInput() {
+  public get proximityInput(): DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByHotwordProximity | undefined {
     return this._proximity.internalValue;
   }
 }
 export interface DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsImageContainmentTypeEncloses {
 }
 
-export function dataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsImageContainmentTypeEnclosesToTerraform(struct?: DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsImageContainmentTypeEnclosesOutputReference | DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsImageContainmentTypeEncloses): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+export function dataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsImageContainmentTypeEnclosesToTerraform(struct?: DataLossPreventionContentPolicyInspectConfigCustomInfoTypesSurrogateTypeOutputReference | DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsImageContainmentTypeEncloses): any {
+  return dataLossPreventionContentPolicyInspectConfigCustomInfoTypesSurrogateTypeToTerraform(struct);
 }
 
-
-export function dataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsImageContainmentTypeEnclosesToHclTerraform(struct?: DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsImageContainmentTypeEnclosesOutputReference | DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsImageContainmentTypeEncloses): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsImageContainmentTypeEnclosesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsImageContainmentTypeEncloses | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsImageContainmentTypeEncloses | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
+export function dataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsImageContainmentTypeEnclosesToHclTerraform(struct?: DataLossPreventionContentPolicyInspectConfigCustomInfoTypesSurrogateTypeOutputReference | DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsImageContainmentTypeEncloses): any {
+  return dataLossPreventionContentPolicyInspectConfigCustomInfoTypesSurrogateTypeToHclTerraform(struct);
 }
 export interface DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsImageContainmentTypeFullyInside {
 }
 
-export function dataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsImageContainmentTypeFullyInsideToTerraform(struct?: DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsImageContainmentTypeFullyInsideOutputReference | DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsImageContainmentTypeFullyInside): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+export function dataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsImageContainmentTypeFullyInsideToTerraform(struct?: DataLossPreventionContentPolicyInspectConfigCustomInfoTypesSurrogateTypeOutputReference | DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsImageContainmentTypeFullyInside): any {
+  return dataLossPreventionContentPolicyInspectConfigCustomInfoTypesSurrogateTypeToTerraform(struct);
 }
 
-
-export function dataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsImageContainmentTypeFullyInsideToHclTerraform(struct?: DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsImageContainmentTypeFullyInsideOutputReference | DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsImageContainmentTypeFullyInside): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsImageContainmentTypeFullyInsideOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsImageContainmentTypeFullyInside | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsImageContainmentTypeFullyInside | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
+export function dataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsImageContainmentTypeFullyInsideToHclTerraform(struct?: DataLossPreventionContentPolicyInspectConfigCustomInfoTypesSurrogateTypeOutputReference | DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsImageContainmentTypeFullyInside): any {
+  return dataLossPreventionContentPolicyInspectConfigCustomInfoTypesSurrogateTypeToHclTerraform(struct);
 }
 export interface DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsImageContainmentTypeOverlaps {
 }
 
-export function dataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsImageContainmentTypeOverlapsToTerraform(struct?: DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsImageContainmentTypeOverlapsOutputReference | DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsImageContainmentTypeOverlaps): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+export function dataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsImageContainmentTypeOverlapsToTerraform(struct?: DataLossPreventionContentPolicyInspectConfigCustomInfoTypesSurrogateTypeOutputReference | DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsImageContainmentTypeOverlaps): any {
+  return dataLossPreventionContentPolicyInspectConfigCustomInfoTypesSurrogateTypeToTerraform(struct);
 }
 
-
-export function dataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsImageContainmentTypeOverlapsToHclTerraform(struct?: DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsImageContainmentTypeOverlapsOutputReference | DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsImageContainmentTypeOverlaps): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsImageContainmentTypeOverlapsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsImageContainmentTypeOverlaps | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsImageContainmentTypeOverlaps | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
+export function dataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsImageContainmentTypeOverlapsToHclTerraform(struct?: DataLossPreventionContentPolicyInspectConfigCustomInfoTypesSurrogateTypeOutputReference | DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsImageContainmentTypeOverlaps): any {
+  return dataLossPreventionContentPolicyInspectConfigCustomInfoTypesSurrogateTypeToHclTerraform(struct);
 }
 export interface DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsImageContainmentType {
   /**
@@ -6718,140 +4243,12 @@ export interface DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusi
   readonly overlaps?: DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsImageContainmentTypeOverlaps;
 }
 
-export function dataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsImageContainmentTypeToTerraform(struct?: DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsImageContainmentTypeOutputReference | DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsImageContainmentType): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    encloses: dataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsImageContainmentTypeEnclosesToTerraform(struct!.encloses),
-    fully_inside: dataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsImageContainmentTypeFullyInsideToTerraform(struct!.fullyInside),
-    overlaps: dataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsImageContainmentTypeOverlapsToTerraform(struct!.overlaps),
-  }
+export function dataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsImageContainmentTypeToTerraform(struct?: DataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByImageFindingsImageContainmentTypeOutputReference | DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsImageContainmentType): any {
+  return dataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByImageFindingsImageContainmentTypeToTerraform(struct);
 }
 
-
-export function dataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsImageContainmentTypeToHclTerraform(struct?: DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsImageContainmentTypeOutputReference | DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsImageContainmentType): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    encloses: {
-      value: dataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsImageContainmentTypeEnclosesToHclTerraform(struct!.encloses),
-      isBlock: true,
-      type: "list",
-      storageClassType: "DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsImageContainmentTypeEnclosesList",
-    },
-    fully_inside: {
-      value: dataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsImageContainmentTypeFullyInsideToHclTerraform(struct!.fullyInside),
-      isBlock: true,
-      type: "list",
-      storageClassType: "DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsImageContainmentTypeFullyInsideList",
-    },
-    overlaps: {
-      value: dataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsImageContainmentTypeOverlapsToHclTerraform(struct!.overlaps),
-      isBlock: true,
-      type: "list",
-      storageClassType: "DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsImageContainmentTypeOverlapsList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsImageContainmentTypeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsImageContainmentType | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._encloses?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.encloses = this._encloses?.internalValue;
-    }
-    if (this._fullyInside?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.fullyInside = this._fullyInside?.internalValue;
-    }
-    if (this._overlaps?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.overlaps = this._overlaps?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsImageContainmentType | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._encloses.internalValue = undefined;
-      this._fullyInside.internalValue = undefined;
-      this._overlaps.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._encloses.internalValue = value.encloses;
-      this._fullyInside.internalValue = value.fullyInside;
-      this._overlaps.internalValue = value.overlaps;
-    }
-  }
-
-  // encloses - computed: false, optional: true, required: false
-  private _encloses = new DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsImageContainmentTypeEnclosesOutputReference(this, "encloses");
-  public get encloses() {
-    return this._encloses;
-  }
-  public putEncloses(value: DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsImageContainmentTypeEncloses) {
-    this._encloses.internalValue = value;
-  }
-  public resetEncloses() {
-    this._encloses.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enclosesInput() {
-    return this._encloses.internalValue;
-  }
-
-  // fully_inside - computed: false, optional: true, required: false
-  private _fullyInside = new DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsImageContainmentTypeFullyInsideOutputReference(this, "fully_inside");
-  public get fullyInside() {
-    return this._fullyInside;
-  }
-  public putFullyInside(value: DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsImageContainmentTypeFullyInside) {
-    this._fullyInside.internalValue = value;
-  }
-  public resetFullyInside() {
-    this._fullyInside.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get fullyInsideInput() {
-    return this._fullyInside.internalValue;
-  }
-
-  // overlaps - computed: false, optional: true, required: false
-  private _overlaps = new DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsImageContainmentTypeOverlapsOutputReference(this, "overlaps");
-  public get overlaps() {
-    return this._overlaps;
-  }
-  public putOverlaps(value: DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsImageContainmentTypeOverlaps) {
-    this._overlaps.internalValue = value;
-  }
-  public resetOverlaps() {
-    this._overlaps.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get overlapsInput() {
-    return this._overlaps.internalValue;
-  }
+export function dataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsImageContainmentTypeToHclTerraform(struct?: DataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByImageFindingsImageContainmentTypeOutputReference | DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsImageContainmentType): any {
+  return dataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByImageFindingsImageContainmentTypeToHclTerraform(struct);
 }
 export interface DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsInfoTypesSensitivityScore {
   /**
@@ -6862,79 +4259,12 @@ export interface DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusi
   readonly score: string;
 }
 
-export function dataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsInfoTypesSensitivityScoreToTerraform(struct?: DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsInfoTypesSensitivityScoreOutputReference | DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsInfoTypesSensitivityScore): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    score: cdktn.stringToTerraform(struct!.score),
-  }
+export function dataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsInfoTypesSensitivityScoreToTerraform(struct?: DataLossPreventionContentPolicyInspectConfigInfoTypesSensitivityScoreOutputReference | DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsInfoTypesSensitivityScore): any {
+  return dataLossPreventionContentPolicyInspectConfigInfoTypesSensitivityScoreToTerraform(struct);
 }
 
-
-export function dataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsInfoTypesSensitivityScoreToHclTerraform(struct?: DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsInfoTypesSensitivityScoreOutputReference | DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsInfoTypesSensitivityScore): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    score: {
-      value: cdktn.stringToHclTerraform(struct!.score),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsInfoTypesSensitivityScoreOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsInfoTypesSensitivityScore | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._score !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.score = this._score;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsInfoTypesSensitivityScore | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._score = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._score = value.score;
-    }
-  }
-
-  // score - computed: false, optional: false, required: true
-  private _score?: string; 
-  public get score() {
-    return this.getStringAttribute('score');
-  }
-  public set score(value: string) {
-    this._score = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get scoreInput() {
-    return this._score;
-  }
+export function dataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsInfoTypesSensitivityScoreToHclTerraform(struct?: DataLossPreventionContentPolicyInspectConfigInfoTypesSensitivityScoreOutputReference | DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsInfoTypesSensitivityScore): any {
+  return dataLossPreventionContentPolicyInspectConfigInfoTypesSensitivityScoreToHclTerraform(struct);
 }
 export interface DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsInfoTypes {
   /**
@@ -6958,168 +4288,11 @@ export interface DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusi
 }
 
 export function dataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsInfoTypesToTerraform(struct?: DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsInfoTypes | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    name: cdktn.stringToTerraform(struct!.name),
-    version: cdktn.stringToTerraform(struct!.version),
-    sensitivity_score: dataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsInfoTypesSensitivityScoreToTerraform(struct!.sensitivityScore),
-  }
+  return dataLossPreventionContentPolicyInspectConfigInfoTypesToTerraform(struct);
 }
-
 
 export function dataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsInfoTypesToHclTerraform(struct?: DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsInfoTypes | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    version: {
-      value: cdktn.stringToHclTerraform(struct!.version),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    sensitivity_score: {
-      value: dataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsInfoTypesSensitivityScoreToHclTerraform(struct!.sensitivityScore),
-      isBlock: true,
-      type: "list",
-      storageClassType: "DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsInfoTypesSensitivityScoreList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsInfoTypesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsInfoTypes | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._version !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.version = this._version;
-    }
-    if (this._sensitivityScore?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sensitivityScore = this._sensitivityScore?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsInfoTypes | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._name = undefined;
-      this._version = undefined;
-      this._sensitivityScore.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._name = value.name;
-      this._version = value.version;
-      this._sensitivityScore.internalValue = value.sensitivityScore;
-    }
-  }
-
-  // name - computed: false, optional: false, required: true
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // version - computed: false, optional: true, required: false
-  private _version?: string; 
-  public get version() {
-    return this.getStringAttribute('version');
-  }
-  public set version(value: string) {
-    this._version = value;
-  }
-  public resetVersion() {
-    this._version = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get versionInput() {
-    return this._version;
-  }
-
-  // sensitivity_score - computed: false, optional: true, required: false
-  private _sensitivityScore = new DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsInfoTypesSensitivityScoreOutputReference(this, "sensitivity_score");
-  public get sensitivityScore() {
-    return this._sensitivityScore;
-  }
-  public putSensitivityScore(value: DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsInfoTypesSensitivityScore) {
-    this._sensitivityScore.internalValue = value;
-  }
-  public resetSensitivityScore() {
-    this._sensitivityScore.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sensitivityScoreInput() {
-    return this._sensitivityScore.internalValue;
-  }
-}
-
-export class DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsInfoTypesList extends cdktn.ComplexList {
-  public internalValue? : DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsInfoTypes[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsInfoTypesOutputReference {
-    return new DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsInfoTypesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataLossPreventionContentPolicyInspectConfigInfoTypesToHclTerraform(struct);
 }
 export interface DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindings {
   /**
@@ -7142,8 +4315,8 @@ export function dataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusio
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    image_containment_type: dataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsImageContainmentTypeToTerraform(struct!.imageContainmentType),
-    info_types: cdktn.listMapper(dataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsInfoTypesToTerraform, true)(struct!.infoTypes),
+    image_containment_type: dataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByImageFindingsImageContainmentTypeToTerraform(struct!.imageContainmentType),
+    info_types: cdktn.listMapper(dataLossPreventionContentPolicyInspectConfigInfoTypesToTerraform, true)(struct!.infoTypes),
   }
 }
 
@@ -7155,16 +4328,16 @@ export function dataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusio
   }
   const attrs = {
     image_containment_type: {
-      value: dataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsImageContainmentTypeToHclTerraform(struct!.imageContainmentType),
+      value: dataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByImageFindingsImageContainmentTypeToHclTerraform(struct!.imageContainmentType),
       isBlock: true,
       type: "list",
-      storageClassType: "DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsImageContainmentTypeList",
+      storageClassType: "DataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByImageFindingsImageContainmentTypeList",
     },
     info_types: {
-      value: cdktn.listMapperHcl(dataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsInfoTypesToHclTerraform, true)(struct!.infoTypes),
+      value: cdktn.listMapperHcl(dataLossPreventionContentPolicyInspectConfigInfoTypesToHclTerraform, true)(struct!.infoTypes),
       isBlock: true,
       type: "list",
-      storageClassType: "DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsInfoTypesList",
+      storageClassType: "DataLossPreventionContentPolicyInspectConfigInfoTypesList",
     },
   };
 
@@ -7211,7 +4384,7 @@ export class DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRu
   }
 
   // image_containment_type - computed: false, optional: true, required: false
-  private _imageContainmentType = new DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsImageContainmentTypeOutputReference(this, "image_containment_type");
+  private _imageContainmentType = new DataLossPreventionContentPolicyInspectConfigRuleSetRulesAdjustmentRuleAdjustByImageFindingsImageContainmentTypeOutputReference(this, "image_containment_type");
   public get imageContainmentType() {
     return this._imageContainmentType;
   }
@@ -7222,12 +4395,12 @@ export class DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRu
     this._imageContainmentType.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get imageContainmentTypeInput() {
+  public get imageContainmentTypeInput(): DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsImageContainmentType | undefined {
     return this._imageContainmentType.internalValue;
   }
 
   // info_types - computed: false, optional: false, required: true
-  private _infoTypes = new DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsInfoTypesList(this, "info_types", false);
+  private _infoTypes = new DataLossPreventionContentPolicyInspectConfigInfoTypesList(this, "info_types", false);
   public get infoTypes() {
     return this._infoTypes;
   }
@@ -7235,7 +4408,7 @@ export class DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRu
     this._infoTypes.internalValue = value;
   }
   // Temporarily expose input value. Use with caution.
-  public get infoTypesInput() {
+  public get infoTypesInput(): DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsInfoTypes[] | cdktn.IResolvable | undefined {
     return this._infoTypes.internalValue;
   }
 }
@@ -7248,79 +4421,12 @@ export interface DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusi
   readonly score: string;
 }
 
-export function dataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeInfoTypesInfoTypesSensitivityScoreToTerraform(struct?: DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeInfoTypesInfoTypesSensitivityScoreOutputReference | DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeInfoTypesInfoTypesSensitivityScore): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    score: cdktn.stringToTerraform(struct!.score),
-  }
+export function dataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeInfoTypesInfoTypesSensitivityScoreToTerraform(struct?: DataLossPreventionContentPolicyInspectConfigInfoTypesSensitivityScoreOutputReference | DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeInfoTypesInfoTypesSensitivityScore): any {
+  return dataLossPreventionContentPolicyInspectConfigInfoTypesSensitivityScoreToTerraform(struct);
 }
 
-
-export function dataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeInfoTypesInfoTypesSensitivityScoreToHclTerraform(struct?: DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeInfoTypesInfoTypesSensitivityScoreOutputReference | DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeInfoTypesInfoTypesSensitivityScore): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    score: {
-      value: cdktn.stringToHclTerraform(struct!.score),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeInfoTypesInfoTypesSensitivityScoreOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeInfoTypesInfoTypesSensitivityScore | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._score !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.score = this._score;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeInfoTypesInfoTypesSensitivityScore | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._score = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._score = value.score;
-    }
-  }
-
-  // score - computed: false, optional: false, required: true
-  private _score?: string; 
-  public get score() {
-    return this.getStringAttribute('score');
-  }
-  public set score(value: string) {
-    this._score = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get scoreInput() {
-    return this._score;
-  }
+export function dataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeInfoTypesInfoTypesSensitivityScoreToHclTerraform(struct?: DataLossPreventionContentPolicyInspectConfigInfoTypesSensitivityScoreOutputReference | DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeInfoTypesInfoTypesSensitivityScore): any {
+  return dataLossPreventionContentPolicyInspectConfigInfoTypesSensitivityScoreToHclTerraform(struct);
 }
 export interface DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeInfoTypesInfoTypes {
   /**
@@ -7345,168 +4451,11 @@ export interface DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusi
 }
 
 export function dataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeInfoTypesInfoTypesToTerraform(struct?: DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeInfoTypesInfoTypes | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    name: cdktn.stringToTerraform(struct!.name),
-    version: cdktn.stringToTerraform(struct!.version),
-    sensitivity_score: dataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeInfoTypesInfoTypesSensitivityScoreToTerraform(struct!.sensitivityScore),
-  }
+  return dataLossPreventionContentPolicyInspectConfigInfoTypesToTerraform(struct);
 }
-
 
 export function dataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeInfoTypesInfoTypesToHclTerraform(struct?: DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeInfoTypesInfoTypes | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    version: {
-      value: cdktn.stringToHclTerraform(struct!.version),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    sensitivity_score: {
-      value: dataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeInfoTypesInfoTypesSensitivityScoreToHclTerraform(struct!.sensitivityScore),
-      isBlock: true,
-      type: "list",
-      storageClassType: "DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeInfoTypesInfoTypesSensitivityScoreList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeInfoTypesInfoTypesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeInfoTypesInfoTypes | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._version !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.version = this._version;
-    }
-    if (this._sensitivityScore?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sensitivityScore = this._sensitivityScore?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeInfoTypesInfoTypes | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._name = undefined;
-      this._version = undefined;
-      this._sensitivityScore.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._name = value.name;
-      this._version = value.version;
-      this._sensitivityScore.internalValue = value.sensitivityScore;
-    }
-  }
-
-  // name - computed: false, optional: false, required: true
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // version - computed: false, optional: true, required: false
-  private _version?: string; 
-  public get version() {
-    return this.getStringAttribute('version');
-  }
-  public set version(value: string) {
-    this._version = value;
-  }
-  public resetVersion() {
-    this._version = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get versionInput() {
-    return this._version;
-  }
-
-  // sensitivity_score - computed: false, optional: true, required: false
-  private _sensitivityScore = new DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeInfoTypesInfoTypesSensitivityScoreOutputReference(this, "sensitivity_score");
-  public get sensitivityScore() {
-    return this._sensitivityScore;
-  }
-  public putSensitivityScore(value: DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeInfoTypesInfoTypesSensitivityScore) {
-    this._sensitivityScore.internalValue = value;
-  }
-  public resetSensitivityScore() {
-    this._sensitivityScore.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sensitivityScoreInput() {
-    return this._sensitivityScore.internalValue;
-  }
-}
-
-export class DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeInfoTypesInfoTypesList extends cdktn.ComplexList {
-  public internalValue? : DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeInfoTypesInfoTypes[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeInfoTypesInfoTypesOutputReference {
-    return new DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeInfoTypesInfoTypesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataLossPreventionContentPolicyInspectConfigInfoTypesToHclTerraform(struct);
 }
 export interface DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeInfoTypes {
   /**
@@ -7523,7 +4472,7 @@ export function dataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusio
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    info_types: cdktn.listMapper(dataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeInfoTypesInfoTypesToTerraform, true)(struct!.infoTypes),
+    info_types: cdktn.listMapper(dataLossPreventionContentPolicyInspectConfigInfoTypesToTerraform, true)(struct!.infoTypes),
   }
 }
 
@@ -7535,10 +4484,10 @@ export function dataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusio
   }
   const attrs = {
     info_types: {
-      value: cdktn.listMapperHcl(dataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeInfoTypesInfoTypesToHclTerraform, true)(struct!.infoTypes),
+      value: cdktn.listMapperHcl(dataLossPreventionContentPolicyInspectConfigInfoTypesToHclTerraform, true)(struct!.infoTypes),
       isBlock: true,
       type: "list",
-      storageClassType: "DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeInfoTypesInfoTypesList",
+      storageClassType: "DataLossPreventionContentPolicyInspectConfigInfoTypesList",
     },
   };
 
@@ -7579,7 +4528,7 @@ export class DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRu
   }
 
   // info_types - computed: false, optional: false, required: true
-  private _infoTypes = new DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeInfoTypesInfoTypesList(this, "info_types", false);
+  private _infoTypes = new DataLossPreventionContentPolicyInspectConfigInfoTypesList(this, "info_types", false);
   public get infoTypes() {
     return this._infoTypes;
   }
@@ -7587,7 +4536,7 @@ export class DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRu
     this._infoTypes.internalValue = value;
   }
   // Temporarily expose input value. Use with caution.
-  public get infoTypesInput() {
+  public get infoTypesInput(): DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeInfoTypesInfoTypes[] | cdktn.IResolvable | undefined {
     return this._infoTypes.internalValue;
   }
 }
@@ -7607,108 +4556,12 @@ export interface DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusi
   readonly pattern: string;
 }
 
-export function dataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleRegexToTerraform(struct?: DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleRegexOutputReference | DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleRegex): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    group_indexes: cdktn.listMapper(cdktn.numberToTerraform, false)(struct!.groupIndexes),
-    pattern: cdktn.stringToTerraform(struct!.pattern),
-  }
+export function dataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleRegexToTerraform(struct?: DataLossPreventionContentPolicyInspectConfigCustomInfoTypesRegexOutputReference | DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleRegex): any {
+  return dataLossPreventionContentPolicyInspectConfigCustomInfoTypesRegexToTerraform(struct);
 }
 
-
-export function dataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleRegexToHclTerraform(struct?: DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleRegexOutputReference | DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleRegex): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    group_indexes: {
-      value: cdktn.listMapperHcl(cdktn.numberToHclTerraform, false)(struct!.groupIndexes),
-      isBlock: false,
-      type: "list",
-      storageClassType: "numberList",
-    },
-    pattern: {
-      value: cdktn.stringToHclTerraform(struct!.pattern),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleRegexOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleRegex | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._groupIndexes !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.groupIndexes = this._groupIndexes;
-    }
-    if (this._pattern !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.pattern = this._pattern;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleRegex | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._groupIndexes = undefined;
-      this._pattern = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._groupIndexes = value.groupIndexes;
-      this._pattern = value.pattern;
-    }
-  }
-
-  // group_indexes - computed: false, optional: true, required: false
-  private _groupIndexes?: number[]; 
-  public get groupIndexes() {
-    return this.getNumberListAttribute('group_indexes');
-  }
-  public set groupIndexes(value: number[]) {
-    this._groupIndexes = value;
-  }
-  public resetGroupIndexes() {
-    this._groupIndexes = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get groupIndexesInput() {
-    return this._groupIndexes;
-  }
-
-  // pattern - computed: false, optional: false, required: true
-  private _pattern?: string; 
-  public get pattern() {
-    return this.getStringAttribute('pattern');
-  }
-  public set pattern(value: string) {
-    this._pattern = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get patternInput() {
-    return this._pattern;
-  }
+export function dataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleRegexToHclTerraform(struct?: DataLossPreventionContentPolicyInspectConfigCustomInfoTypesRegexOutputReference | DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleRegex): any {
+  return dataLossPreventionContentPolicyInspectConfigCustomInfoTypesRegexToHclTerraform(struct);
 }
 export interface DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRule {
   /**
@@ -7756,11 +4609,11 @@ export function dataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusio
   }
   return {
     matching_type: cdktn.stringToTerraform(struct!.matchingType),
-    dictionary: dataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleDictionaryToTerraform(struct!.dictionary),
+    dictionary: dataLossPreventionContentPolicyInspectConfigCustomInfoTypesDictionaryToTerraform(struct!.dictionary),
     exclude_by_hotword: dataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByHotwordToTerraform(struct!.excludeByHotword),
     exclude_by_image_findings: dataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByImageFindingsToTerraform(struct!.excludeByImageFindings),
     exclude_info_types: dataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeInfoTypesToTerraform(struct!.excludeInfoTypes),
-    regex: dataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleRegexToTerraform(struct!.regex),
+    regex: dataLossPreventionContentPolicyInspectConfigCustomInfoTypesRegexToTerraform(struct!.regex),
   }
 }
 
@@ -7778,10 +4631,10 @@ export function dataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusio
       storageClassType: "string",
     },
     dictionary: {
-      value: dataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleDictionaryToHclTerraform(struct!.dictionary),
+      value: dataLossPreventionContentPolicyInspectConfigCustomInfoTypesDictionaryToHclTerraform(struct!.dictionary),
       isBlock: true,
       type: "list",
-      storageClassType: "DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleDictionaryList",
+      storageClassType: "DataLossPreventionContentPolicyInspectConfigCustomInfoTypesDictionaryList",
     },
     exclude_by_hotword: {
       value: dataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeByHotwordToHclTerraform(struct!.excludeByHotword),
@@ -7802,10 +4655,10 @@ export function dataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusio
       storageClassType: "DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleExcludeInfoTypesList",
     },
     regex: {
-      value: dataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleRegexToHclTerraform(struct!.regex),
+      value: dataLossPreventionContentPolicyInspectConfigCustomInfoTypesRegexToHclTerraform(struct!.regex),
       isBlock: true,
       type: "list",
-      storageClassType: "DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleRegexList",
+      storageClassType: "DataLossPreventionContentPolicyInspectConfigCustomInfoTypesRegexList",
     },
   };
 
@@ -7889,7 +4742,7 @@ export class DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRu
   }
 
   // dictionary - computed: false, optional: true, required: false
-  private _dictionary = new DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleDictionaryOutputReference(this, "dictionary");
+  private _dictionary = new DataLossPreventionContentPolicyInspectConfigCustomInfoTypesDictionaryOutputReference(this, "dictionary");
   public get dictionary() {
     return this._dictionary;
   }
@@ -7900,7 +4753,7 @@ export class DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRu
     this._dictionary.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get dictionaryInput() {
+  public get dictionaryInput(): DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleDictionary | undefined {
     return this._dictionary.internalValue;
   }
 
@@ -7953,7 +4806,7 @@ export class DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRu
   }
 
   // regex - computed: false, optional: true, required: false
-  private _regex = new DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleRegexOutputReference(this, "regex");
+  private _regex = new DataLossPreventionContentPolicyInspectConfigCustomInfoTypesRegexOutputReference(this, "regex");
   public get regex() {
     return this._regex;
   }
@@ -7964,7 +4817,7 @@ export class DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRu
     this._regex.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get regexInput() {
+  public get regexInput(): DataLossPreventionContentPolicyInspectConfigRuleSetRulesExclusionRuleRegex | undefined {
     return this._regex.internalValue;
   }
 }
@@ -7985,108 +4838,12 @@ export interface DataLossPreventionContentPolicyInspectConfigRuleSetRulesHotword
   readonly pattern: string;
 }
 
-export function dataLossPreventionContentPolicyInspectConfigRuleSetRulesHotwordRuleHotwordRegexToTerraform(struct?: DataLossPreventionContentPolicyInspectConfigRuleSetRulesHotwordRuleHotwordRegexOutputReference | DataLossPreventionContentPolicyInspectConfigRuleSetRulesHotwordRuleHotwordRegex): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    group_indexes: cdktn.listMapper(cdktn.numberToTerraform, false)(struct!.groupIndexes),
-    pattern: cdktn.stringToTerraform(struct!.pattern),
-  }
+export function dataLossPreventionContentPolicyInspectConfigRuleSetRulesHotwordRuleHotwordRegexToTerraform(struct?: DataLossPreventionContentPolicyInspectConfigCustomInfoTypesRegexOutputReference | DataLossPreventionContentPolicyInspectConfigRuleSetRulesHotwordRuleHotwordRegex): any {
+  return dataLossPreventionContentPolicyInspectConfigCustomInfoTypesRegexToTerraform(struct);
 }
 
-
-export function dataLossPreventionContentPolicyInspectConfigRuleSetRulesHotwordRuleHotwordRegexToHclTerraform(struct?: DataLossPreventionContentPolicyInspectConfigRuleSetRulesHotwordRuleHotwordRegexOutputReference | DataLossPreventionContentPolicyInspectConfigRuleSetRulesHotwordRuleHotwordRegex): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    group_indexes: {
-      value: cdktn.listMapperHcl(cdktn.numberToHclTerraform, false)(struct!.groupIndexes),
-      isBlock: false,
-      type: "list",
-      storageClassType: "numberList",
-    },
-    pattern: {
-      value: cdktn.stringToHclTerraform(struct!.pattern),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DataLossPreventionContentPolicyInspectConfigRuleSetRulesHotwordRuleHotwordRegexOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DataLossPreventionContentPolicyInspectConfigRuleSetRulesHotwordRuleHotwordRegex | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._groupIndexes !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.groupIndexes = this._groupIndexes;
-    }
-    if (this._pattern !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.pattern = this._pattern;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataLossPreventionContentPolicyInspectConfigRuleSetRulesHotwordRuleHotwordRegex | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._groupIndexes = undefined;
-      this._pattern = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._groupIndexes = value.groupIndexes;
-      this._pattern = value.pattern;
-    }
-  }
-
-  // group_indexes - computed: false, optional: true, required: false
-  private _groupIndexes?: number[]; 
-  public get groupIndexes() {
-    return this.getNumberListAttribute('group_indexes');
-  }
-  public set groupIndexes(value: number[]) {
-    this._groupIndexes = value;
-  }
-  public resetGroupIndexes() {
-    this._groupIndexes = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get groupIndexesInput() {
-    return this._groupIndexes;
-  }
-
-  // pattern - computed: false, optional: false, required: true
-  private _pattern?: string; 
-  public get pattern() {
-    return this.getStringAttribute('pattern');
-  }
-  public set pattern(value: string) {
-    this._pattern = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get patternInput() {
-    return this._pattern;
-  }
+export function dataLossPreventionContentPolicyInspectConfigRuleSetRulesHotwordRuleHotwordRegexToHclTerraform(struct?: DataLossPreventionContentPolicyInspectConfigCustomInfoTypesRegexOutputReference | DataLossPreventionContentPolicyInspectConfigRuleSetRulesHotwordRuleHotwordRegex): any {
+  return dataLossPreventionContentPolicyInspectConfigCustomInfoTypesRegexToHclTerraform(struct);
 }
 export interface DataLossPreventionContentPolicyInspectConfigRuleSetRulesHotwordRuleLikelihoodAdjustment {
   /**
@@ -8362,7 +5119,7 @@ export function dataLossPreventionContentPolicyInspectConfigRuleSetRulesHotwordR
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    hotword_regex: dataLossPreventionContentPolicyInspectConfigRuleSetRulesHotwordRuleHotwordRegexToTerraform(struct!.hotwordRegex),
+    hotword_regex: dataLossPreventionContentPolicyInspectConfigCustomInfoTypesRegexToTerraform(struct!.hotwordRegex),
     likelihood_adjustment: dataLossPreventionContentPolicyInspectConfigRuleSetRulesHotwordRuleLikelihoodAdjustmentToTerraform(struct!.likelihoodAdjustment),
     proximity: dataLossPreventionContentPolicyInspectConfigRuleSetRulesHotwordRuleProximityToTerraform(struct!.proximity),
   }
@@ -8376,10 +5133,10 @@ export function dataLossPreventionContentPolicyInspectConfigRuleSetRulesHotwordR
   }
   const attrs = {
     hotword_regex: {
-      value: dataLossPreventionContentPolicyInspectConfigRuleSetRulesHotwordRuleHotwordRegexToHclTerraform(struct!.hotwordRegex),
+      value: dataLossPreventionContentPolicyInspectConfigCustomInfoTypesRegexToHclTerraform(struct!.hotwordRegex),
       isBlock: true,
       type: "list",
-      storageClassType: "DataLossPreventionContentPolicyInspectConfigRuleSetRulesHotwordRuleHotwordRegexList",
+      storageClassType: "DataLossPreventionContentPolicyInspectConfigCustomInfoTypesRegexList",
     },
     likelihood_adjustment: {
       value: dataLossPreventionContentPolicyInspectConfigRuleSetRulesHotwordRuleLikelihoodAdjustmentToHclTerraform(struct!.likelihoodAdjustment),
@@ -8444,7 +5201,7 @@ export class DataLossPreventionContentPolicyInspectConfigRuleSetRulesHotwordRule
   }
 
   // hotword_regex - computed: false, optional: false, required: true
-  private _hotwordRegex = new DataLossPreventionContentPolicyInspectConfigRuleSetRulesHotwordRuleHotwordRegexOutputReference(this, "hotword_regex");
+  private _hotwordRegex = new DataLossPreventionContentPolicyInspectConfigCustomInfoTypesRegexOutputReference(this, "hotword_regex");
   public get hotwordRegex() {
     return this._hotwordRegex;
   }
@@ -8452,7 +5209,7 @@ export class DataLossPreventionContentPolicyInspectConfigRuleSetRulesHotwordRule
     this._hotwordRegex.internalValue = value;
   }
   // Temporarily expose input value. Use with caution.
-  public get hotwordRegexInput() {
+  public get hotwordRegexInput(): DataLossPreventionContentPolicyInspectConfigRuleSetRulesHotwordRuleHotwordRegex | undefined {
     return this._hotwordRegex.internalValue;
   }
 
@@ -8691,7 +5448,7 @@ export function dataLossPreventionContentPolicyInspectConfigRuleSetToTerraform(s
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    info_types: cdktn.listMapper(dataLossPreventionContentPolicyInspectConfigRuleSetInfoTypesToTerraform, true)(struct!.infoTypes),
+    info_types: cdktn.listMapper(dataLossPreventionContentPolicyInspectConfigInfoTypesToTerraform, true)(struct!.infoTypes),
     rules: cdktn.listMapper(dataLossPreventionContentPolicyInspectConfigRuleSetRulesToTerraform, true)(struct!.rules),
   }
 }
@@ -8704,10 +5461,10 @@ export function dataLossPreventionContentPolicyInspectConfigRuleSetToHclTerrafor
   }
   const attrs = {
     info_types: {
-      value: cdktn.listMapperHcl(dataLossPreventionContentPolicyInspectConfigRuleSetInfoTypesToHclTerraform, true)(struct!.infoTypes),
+      value: cdktn.listMapperHcl(dataLossPreventionContentPolicyInspectConfigInfoTypesToHclTerraform, true)(struct!.infoTypes),
       isBlock: true,
       type: "list",
-      storageClassType: "DataLossPreventionContentPolicyInspectConfigRuleSetInfoTypesList",
+      storageClassType: "DataLossPreventionContentPolicyInspectConfigInfoTypesList",
     },
     rules: {
       value: cdktn.listMapperHcl(dataLossPreventionContentPolicyInspectConfigRuleSetRulesToHclTerraform, true)(struct!.rules),
@@ -8772,7 +5529,7 @@ export class DataLossPreventionContentPolicyInspectConfigRuleSetOutputReference 
   }
 
   // info_types - computed: false, optional: false, required: true
-  private _infoTypes = new DataLossPreventionContentPolicyInspectConfigRuleSetInfoTypesList(this, "info_types", false);
+  private _infoTypes = new DataLossPreventionContentPolicyInspectConfigInfoTypesList(this, "info_types", false);
   public get infoTypes() {
     return this._infoTypes;
   }
@@ -8780,7 +5537,7 @@ export class DataLossPreventionContentPolicyInspectConfigRuleSetOutputReference 
     this._infoTypes.internalValue = value;
   }
   // Temporarily expose input value. Use with caution.
-  public get infoTypesInput() {
+  public get infoTypesInput(): DataLossPreventionContentPolicyInspectConfigRuleSetInfoTypes[] | cdktn.IResolvable | undefined {
     return this._infoTypes.internalValue;
   }
 
@@ -9538,51 +6295,12 @@ export class DataLossPreventionContentPolicyRulesActionOutputReference extends c
 export interface DataLossPreventionContentPolicyRulesConditionsInfoTypeConditionAnyInfoType {
 }
 
-export function dataLossPreventionContentPolicyRulesConditionsInfoTypeConditionAnyInfoTypeToTerraform(struct?: DataLossPreventionContentPolicyRulesConditionsInfoTypeConditionAnyInfoTypeOutputReference | DataLossPreventionContentPolicyRulesConditionsInfoTypeConditionAnyInfoType): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+export function dataLossPreventionContentPolicyRulesConditionsInfoTypeConditionAnyInfoTypeToTerraform(struct?: DataLossPreventionContentPolicyInspectConfigCustomInfoTypesSurrogateTypeOutputReference | DataLossPreventionContentPolicyRulesConditionsInfoTypeConditionAnyInfoType): any {
+  return dataLossPreventionContentPolicyInspectConfigCustomInfoTypesSurrogateTypeToTerraform(struct);
 }
 
-
-export function dataLossPreventionContentPolicyRulesConditionsInfoTypeConditionAnyInfoTypeToHclTerraform(struct?: DataLossPreventionContentPolicyRulesConditionsInfoTypeConditionAnyInfoTypeOutputReference | DataLossPreventionContentPolicyRulesConditionsInfoTypeConditionAnyInfoType): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataLossPreventionContentPolicyRulesConditionsInfoTypeConditionAnyInfoTypeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DataLossPreventionContentPolicyRulesConditionsInfoTypeConditionAnyInfoType | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataLossPreventionContentPolicyRulesConditionsInfoTypeConditionAnyInfoType | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
+export function dataLossPreventionContentPolicyRulesConditionsInfoTypeConditionAnyInfoTypeToHclTerraform(struct?: DataLossPreventionContentPolicyInspectConfigCustomInfoTypesSurrogateTypeOutputReference | DataLossPreventionContentPolicyRulesConditionsInfoTypeConditionAnyInfoType): any {
+  return dataLossPreventionContentPolicyInspectConfigCustomInfoTypesSurrogateTypeToHclTerraform(struct);
 }
 export interface DataLossPreventionContentPolicyRulesConditionsInfoTypeConditionInfoTypes {
   /**
@@ -9695,7 +6413,7 @@ export function dataLossPreventionContentPolicyRulesConditionsInfoTypeConditionT
   }
   return {
     min_count: cdktn.numberToTerraform(struct!.minCount),
-    any_info_type: dataLossPreventionContentPolicyRulesConditionsInfoTypeConditionAnyInfoTypeToTerraform(struct!.anyInfoType),
+    any_info_type: dataLossPreventionContentPolicyInspectConfigCustomInfoTypesSurrogateTypeToTerraform(struct!.anyInfoType),
     info_types: dataLossPreventionContentPolicyRulesConditionsInfoTypeConditionInfoTypesToTerraform(struct!.infoTypes),
   }
 }
@@ -9714,10 +6432,10 @@ export function dataLossPreventionContentPolicyRulesConditionsInfoTypeConditionT
       storageClassType: "number",
     },
     any_info_type: {
-      value: dataLossPreventionContentPolicyRulesConditionsInfoTypeConditionAnyInfoTypeToHclTerraform(struct!.anyInfoType),
+      value: dataLossPreventionContentPolicyInspectConfigCustomInfoTypesSurrogateTypeToHclTerraform(struct!.anyInfoType),
       isBlock: true,
       type: "list",
-      storageClassType: "DataLossPreventionContentPolicyRulesConditionsInfoTypeConditionAnyInfoTypeList",
+      storageClassType: "DataLossPreventionContentPolicyInspectConfigCustomInfoTypesSurrogateTypeList",
     },
     info_types: {
       value: dataLossPreventionContentPolicyRulesConditionsInfoTypeConditionInfoTypesToHclTerraform(struct!.infoTypes),
@@ -9792,7 +6510,7 @@ export class DataLossPreventionContentPolicyRulesConditionsInfoTypeConditionOutp
   }
 
   // any_info_type - computed: false, optional: true, required: false
-  private _anyInfoType = new DataLossPreventionContentPolicyRulesConditionsInfoTypeConditionAnyInfoTypeOutputReference(this, "any_info_type");
+  private _anyInfoType = new DataLossPreventionContentPolicyInspectConfigCustomInfoTypesSurrogateTypeOutputReference(this, "any_info_type");
   public get anyInfoType() {
     return this._anyInfoType;
   }
@@ -9803,7 +6521,7 @@ export class DataLossPreventionContentPolicyRulesConditionsInfoTypeConditionOutp
     this._anyInfoType.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get anyInfoTypeInput() {
+  public get anyInfoTypeInput(): DataLossPreventionContentPolicyRulesConditionsInfoTypeConditionAnyInfoType | undefined {
     return this._anyInfoType.internalValue;
   }
 
@@ -10261,82 +6979,12 @@ export interface DataLossPreventionContentPolicyUnsupportedFileType {
   readonly returnVerdict?: string;
 }
 
-export function dataLossPreventionContentPolicyUnsupportedFileTypeToTerraform(struct?: DataLossPreventionContentPolicyUnsupportedFileTypeOutputReference | DataLossPreventionContentPolicyUnsupportedFileType): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    return_verdict: cdktn.stringToTerraform(struct!.returnVerdict),
-  }
+export function dataLossPreventionContentPolicyUnsupportedFileTypeToTerraform(struct?: DataLossPreventionContentPolicyRulesActionOutputReference | DataLossPreventionContentPolicyUnsupportedFileType): any {
+  return dataLossPreventionContentPolicyRulesActionToTerraform(struct);
 }
 
-
-export function dataLossPreventionContentPolicyUnsupportedFileTypeToHclTerraform(struct?: DataLossPreventionContentPolicyUnsupportedFileTypeOutputReference | DataLossPreventionContentPolicyUnsupportedFileType): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    return_verdict: {
-      value: cdktn.stringToHclTerraform(struct!.returnVerdict),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DataLossPreventionContentPolicyUnsupportedFileTypeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DataLossPreventionContentPolicyUnsupportedFileType | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._returnVerdict !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.returnVerdict = this._returnVerdict;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataLossPreventionContentPolicyUnsupportedFileType | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._returnVerdict = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._returnVerdict = value.returnVerdict;
-    }
-  }
-
-  // return_verdict - computed: false, optional: true, required: false
-  private _returnVerdict?: string; 
-  public get returnVerdict() {
-    return this.getStringAttribute('return_verdict');
-  }
-  public set returnVerdict(value: string) {
-    this._returnVerdict = value;
-  }
-  public resetReturnVerdict() {
-    this._returnVerdict = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get returnVerdictInput() {
-    return this._returnVerdict;
-  }
+export function dataLossPreventionContentPolicyUnsupportedFileTypeToHclTerraform(struct?: DataLossPreventionContentPolicyRulesActionOutputReference | DataLossPreventionContentPolicyUnsupportedFileType): any {
+  return dataLossPreventionContentPolicyRulesActionToHclTerraform(struct);
 }
 
 /**
@@ -10491,7 +7139,7 @@ export class DataLossPreventionContentPolicy extends cdktn.TerraformResource {
   }
 
   // default_action - computed: false, optional: true, required: false
-  private _defaultAction = new DataLossPreventionContentPolicyDefaultActionOutputReference(this, "default_action");
+  private _defaultAction = new DataLossPreventionContentPolicyRulesActionOutputReference(this, "default_action");
   public get defaultAction() {
     return this._defaultAction;
   }
@@ -10502,12 +7150,12 @@ export class DataLossPreventionContentPolicy extends cdktn.TerraformResource {
     this._defaultAction.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get defaultActionInput() {
+  public get defaultActionInput(): DataLossPreventionContentPolicyDefaultAction | undefined {
     return this._defaultAction.internalValue;
   }
 
   // failed_to_scan_supported_file_type - computed: false, optional: true, required: false
-  private _failedToScanSupportedFileType = new DataLossPreventionContentPolicyFailedToScanSupportedFileTypeOutputReference(this, "failed_to_scan_supported_file_type");
+  private _failedToScanSupportedFileType = new DataLossPreventionContentPolicyRulesActionOutputReference(this, "failed_to_scan_supported_file_type");
   public get failedToScanSupportedFileType() {
     return this._failedToScanSupportedFileType;
   }
@@ -10518,12 +7166,12 @@ export class DataLossPreventionContentPolicy extends cdktn.TerraformResource {
     this._failedToScanSupportedFileType.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get failedToScanSupportedFileTypeInput() {
+  public get failedToScanSupportedFileTypeInput(): DataLossPreventionContentPolicyFailedToScanSupportedFileType | undefined {
     return this._failedToScanSupportedFileType.internalValue;
   }
 
   // input_too_large - computed: false, optional: true, required: false
-  private _inputTooLarge = new DataLossPreventionContentPolicyInputTooLargeOutputReference(this, "input_too_large");
+  private _inputTooLarge = new DataLossPreventionContentPolicyRulesActionOutputReference(this, "input_too_large");
   public get inputTooLarge() {
     return this._inputTooLarge;
   }
@@ -10534,7 +7182,7 @@ export class DataLossPreventionContentPolicy extends cdktn.TerraformResource {
     this._inputTooLarge.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get inputTooLargeInput() {
+  public get inputTooLargeInput(): DataLossPreventionContentPolicyInputTooLarge | undefined {
     return this._inputTooLarge.internalValue;
   }
 
@@ -10600,7 +7248,7 @@ export class DataLossPreventionContentPolicy extends cdktn.TerraformResource {
   }
 
   // unsupported_file_type - computed: false, optional: true, required: false
-  private _unsupportedFileType = new DataLossPreventionContentPolicyUnsupportedFileTypeOutputReference(this, "unsupported_file_type");
+  private _unsupportedFileType = new DataLossPreventionContentPolicyRulesActionOutputReference(this, "unsupported_file_type");
   public get unsupportedFileType() {
     return this._unsupportedFileType;
   }
@@ -10611,7 +7259,7 @@ export class DataLossPreventionContentPolicy extends cdktn.TerraformResource {
     this._unsupportedFileType.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get unsupportedFileTypeInput() {
+  public get unsupportedFileTypeInput(): DataLossPreventionContentPolicyUnsupportedFileType | undefined {
     return this._unsupportedFileType.internalValue;
   }
 
@@ -10625,14 +7273,14 @@ export class DataLossPreventionContentPolicy extends cdktn.TerraformResource {
       display_name: cdktn.stringToTerraform(this._displayName),
       id: cdktn.stringToTerraform(this._id),
       parent: cdktn.stringToTerraform(this._parent),
-      default_action: dataLossPreventionContentPolicyDefaultActionToTerraform(this._defaultAction.internalValue),
-      failed_to_scan_supported_file_type: dataLossPreventionContentPolicyFailedToScanSupportedFileTypeToTerraform(this._failedToScanSupportedFileType.internalValue),
-      input_too_large: dataLossPreventionContentPolicyInputTooLargeToTerraform(this._inputTooLarge.internalValue),
+      default_action: dataLossPreventionContentPolicyRulesActionToTerraform(this._defaultAction.internalValue),
+      failed_to_scan_supported_file_type: dataLossPreventionContentPolicyRulesActionToTerraform(this._failedToScanSupportedFileType.internalValue),
+      input_too_large: dataLossPreventionContentPolicyRulesActionToTerraform(this._inputTooLarge.internalValue),
       inspect_config: dataLossPreventionContentPolicyInspectConfigToTerraform(this._inspectConfig.internalValue),
       logging_configs: cdktn.listMapper(dataLossPreventionContentPolicyLoggingConfigsToTerraform, true)(this._loggingConfigs.internalValue),
       rules: cdktn.listMapper(dataLossPreventionContentPolicyRulesToTerraform, true)(this._rules.internalValue),
       timeouts: dataLossPreventionContentPolicyTimeoutsToTerraform(this._timeouts.internalValue),
-      unsupported_file_type: dataLossPreventionContentPolicyUnsupportedFileTypeToTerraform(this._unsupportedFileType.internalValue),
+      unsupported_file_type: dataLossPreventionContentPolicyRulesActionToTerraform(this._unsupportedFileType.internalValue),
     };
   }
 
@@ -10663,22 +7311,22 @@ export class DataLossPreventionContentPolicy extends cdktn.TerraformResource {
         storageClassType: "string",
       },
       default_action: {
-        value: dataLossPreventionContentPolicyDefaultActionToHclTerraform(this._defaultAction.internalValue),
+        value: dataLossPreventionContentPolicyRulesActionToHclTerraform(this._defaultAction.internalValue),
         isBlock: true,
         type: "list",
-        storageClassType: "DataLossPreventionContentPolicyDefaultActionList",
+        storageClassType: "DataLossPreventionContentPolicyRulesActionList",
       },
       failed_to_scan_supported_file_type: {
-        value: dataLossPreventionContentPolicyFailedToScanSupportedFileTypeToHclTerraform(this._failedToScanSupportedFileType.internalValue),
+        value: dataLossPreventionContentPolicyRulesActionToHclTerraform(this._failedToScanSupportedFileType.internalValue),
         isBlock: true,
         type: "list",
-        storageClassType: "DataLossPreventionContentPolicyFailedToScanSupportedFileTypeList",
+        storageClassType: "DataLossPreventionContentPolicyRulesActionList",
       },
       input_too_large: {
-        value: dataLossPreventionContentPolicyInputTooLargeToHclTerraform(this._inputTooLarge.internalValue),
+        value: dataLossPreventionContentPolicyRulesActionToHclTerraform(this._inputTooLarge.internalValue),
         isBlock: true,
         type: "list",
-        storageClassType: "DataLossPreventionContentPolicyInputTooLargeList",
+        storageClassType: "DataLossPreventionContentPolicyRulesActionList",
       },
       inspect_config: {
         value: dataLossPreventionContentPolicyInspectConfigToHclTerraform(this._inspectConfig.internalValue),
@@ -10705,10 +7353,10 @@ export class DataLossPreventionContentPolicy extends cdktn.TerraformResource {
         storageClassType: "DataLossPreventionContentPolicyTimeouts",
       },
       unsupported_file_type: {
-        value: dataLossPreventionContentPolicyUnsupportedFileTypeToHclTerraform(this._unsupportedFileType.internalValue),
+        value: dataLossPreventionContentPolicyRulesActionToHclTerraform(this._unsupportedFileType.internalValue),
         isBlock: true,
         type: "list",
-        storageClassType: "DataLossPreventionContentPolicyUnsupportedFileTypeList",
+        storageClassType: "DataLossPreventionContentPolicyRulesActionList",
       },
     };
 

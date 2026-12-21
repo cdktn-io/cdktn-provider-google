@@ -603,82 +603,12 @@ export interface ComputePerInstanceConfigPreservedStateInternalIpIpAddress {
   readonly address?: string;
 }
 
-export function computePerInstanceConfigPreservedStateInternalIpIpAddressToTerraform(struct?: ComputePerInstanceConfigPreservedStateInternalIpIpAddressOutputReference | ComputePerInstanceConfigPreservedStateInternalIpIpAddress): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    address: cdktn.stringToTerraform(struct!.address),
-  }
+export function computePerInstanceConfigPreservedStateInternalIpIpAddressToTerraform(struct?: ComputePerInstanceConfigPreservedStateExternalIpIpAddressOutputReference | ComputePerInstanceConfigPreservedStateInternalIpIpAddress): any {
+  return computePerInstanceConfigPreservedStateExternalIpIpAddressToTerraform(struct);
 }
 
-
-export function computePerInstanceConfigPreservedStateInternalIpIpAddressToHclTerraform(struct?: ComputePerInstanceConfigPreservedStateInternalIpIpAddressOutputReference | ComputePerInstanceConfigPreservedStateInternalIpIpAddress): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    address: {
-      value: cdktn.stringToHclTerraform(struct!.address),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ComputePerInstanceConfigPreservedStateInternalIpIpAddressOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ComputePerInstanceConfigPreservedStateInternalIpIpAddress | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._address !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.address = this._address;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ComputePerInstanceConfigPreservedStateInternalIpIpAddress | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._address = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._address = value.address;
-    }
-  }
-
-  // address - computed: false, optional: true, required: false
-  private _address?: string; 
-  public get address() {
-    return this.getStringAttribute('address');
-  }
-  public set address(value: string) {
-    this._address = value;
-  }
-  public resetAddress() {
-    this._address = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get addressInput() {
-    return this._address;
-  }
+export function computePerInstanceConfigPreservedStateInternalIpIpAddressToHclTerraform(struct?: ComputePerInstanceConfigPreservedStateExternalIpIpAddressOutputReference | ComputePerInstanceConfigPreservedStateInternalIpIpAddress): any {
+  return computePerInstanceConfigPreservedStateExternalIpIpAddressToHclTerraform(struct);
 }
 export interface ComputePerInstanceConfigPreservedStateInternalIp {
   /**
@@ -700,168 +630,11 @@ export interface ComputePerInstanceConfigPreservedStateInternalIp {
 }
 
 export function computePerInstanceConfigPreservedStateInternalIpToTerraform(struct?: ComputePerInstanceConfigPreservedStateInternalIp | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    auto_delete: cdktn.stringToTerraform(struct!.autoDelete),
-    interface_name: cdktn.stringToTerraform(struct!.interfaceName),
-    ip_address: computePerInstanceConfigPreservedStateInternalIpIpAddressToTerraform(struct!.ipAddress),
-  }
+  return computePerInstanceConfigPreservedStateExternalIpToTerraform(struct);
 }
-
 
 export function computePerInstanceConfigPreservedStateInternalIpToHclTerraform(struct?: ComputePerInstanceConfigPreservedStateInternalIp | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    auto_delete: {
-      value: cdktn.stringToHclTerraform(struct!.autoDelete),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    interface_name: {
-      value: cdktn.stringToHclTerraform(struct!.interfaceName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    ip_address: {
-      value: computePerInstanceConfigPreservedStateInternalIpIpAddressToHclTerraform(struct!.ipAddress),
-      isBlock: true,
-      type: "list",
-      storageClassType: "ComputePerInstanceConfigPreservedStateInternalIpIpAddressList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ComputePerInstanceConfigPreservedStateInternalIpOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): ComputePerInstanceConfigPreservedStateInternalIp | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._autoDelete !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.autoDelete = this._autoDelete;
-    }
-    if (this._interfaceName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.interfaceName = this._interfaceName;
-    }
-    if (this._ipAddress?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.ipAddress = this._ipAddress?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ComputePerInstanceConfigPreservedStateInternalIp | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._autoDelete = undefined;
-      this._interfaceName = undefined;
-      this._ipAddress.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._autoDelete = value.autoDelete;
-      this._interfaceName = value.interfaceName;
-      this._ipAddress.internalValue = value.ipAddress;
-    }
-  }
-
-  // auto_delete - computed: false, optional: true, required: false
-  private _autoDelete?: string; 
-  public get autoDelete() {
-    return this.getStringAttribute('auto_delete');
-  }
-  public set autoDelete(value: string) {
-    this._autoDelete = value;
-  }
-  public resetAutoDelete() {
-    this._autoDelete = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get autoDeleteInput() {
-    return this._autoDelete;
-  }
-
-  // interface_name - computed: false, optional: false, required: true
-  private _interfaceName?: string; 
-  public get interfaceName() {
-    return this.getStringAttribute('interface_name');
-  }
-  public set interfaceName(value: string) {
-    this._interfaceName = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get interfaceNameInput() {
-    return this._interfaceName;
-  }
-
-  // ip_address - computed: false, optional: true, required: false
-  private _ipAddress = new ComputePerInstanceConfigPreservedStateInternalIpIpAddressOutputReference(this, "ip_address");
-  public get ipAddress() {
-    return this._ipAddress;
-  }
-  public putIpAddress(value: ComputePerInstanceConfigPreservedStateInternalIpIpAddress) {
-    this._ipAddress.internalValue = value;
-  }
-  public resetIpAddress() {
-    this._ipAddress.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get ipAddressInput() {
-    return this._ipAddress.internalValue;
-  }
-}
-
-export class ComputePerInstanceConfigPreservedStateInternalIpList extends cdktn.ComplexList {
-  public internalValue? : ComputePerInstanceConfigPreservedStateInternalIp[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): ComputePerInstanceConfigPreservedStateInternalIpOutputReference {
-    return new ComputePerInstanceConfigPreservedStateInternalIpOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return computePerInstanceConfigPreservedStateExternalIpToHclTerraform(struct);
 }
 export interface ComputePerInstanceConfigPreservedState {
   /**
@@ -899,7 +672,7 @@ export function computePerInstanceConfigPreservedStateToTerraform(struct?: Compu
     metadata: cdktn.hashMapper(cdktn.stringToTerraform)(struct!.metadata),
     disk: cdktn.listMapper(computePerInstanceConfigPreservedStateDiskToTerraform, true)(struct!.disk),
     external_ip: cdktn.listMapper(computePerInstanceConfigPreservedStateExternalIpToTerraform, true)(struct!.externalIp),
-    internal_ip: cdktn.listMapper(computePerInstanceConfigPreservedStateInternalIpToTerraform, true)(struct!.internalIp),
+    internal_ip: cdktn.listMapper(computePerInstanceConfigPreservedStateExternalIpToTerraform, true)(struct!.internalIp),
   }
 }
 
@@ -929,10 +702,10 @@ export function computePerInstanceConfigPreservedStateToHclTerraform(struct?: Co
       storageClassType: "ComputePerInstanceConfigPreservedStateExternalIpList",
     },
     internal_ip: {
-      value: cdktn.listMapperHcl(computePerInstanceConfigPreservedStateInternalIpToHclTerraform, true)(struct!.internalIp),
+      value: cdktn.listMapperHcl(computePerInstanceConfigPreservedStateExternalIpToHclTerraform, true)(struct!.internalIp),
       isBlock: true,
       type: "set",
-      storageClassType: "ComputePerInstanceConfigPreservedStateInternalIpList",
+      storageClassType: "ComputePerInstanceConfigPreservedStateExternalIpList",
     },
   };
 
@@ -1039,7 +812,7 @@ export class ComputePerInstanceConfigPreservedStateOutputReference extends cdktn
   }
 
   // internal_ip - computed: false, optional: true, required: false
-  private _internalIp = new ComputePerInstanceConfigPreservedStateInternalIpList(this, "internal_ip", true);
+  private _internalIp = new ComputePerInstanceConfigPreservedStateExternalIpList(this, "internal_ip", true);
   public get internalIp() {
     return this._internalIp;
   }
@@ -1050,7 +823,7 @@ export class ComputePerInstanceConfigPreservedStateOutputReference extends cdktn
     this._internalIp.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get internalIpInput() {
+  public get internalIpInput(): ComputePerInstanceConfigPreservedStateInternalIp[] | cdktn.IResolvable | undefined {
     return this._internalIp.internalValue;
   }
 }

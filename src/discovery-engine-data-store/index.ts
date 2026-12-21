@@ -1089,51 +1089,12 @@ export class DiscoveryEngineDataStoreDocumentProcessingConfigDefaultParsingConfi
 export interface DiscoveryEngineDataStoreDocumentProcessingConfigParsingConfigOverridesDigitalParsingConfig {
 }
 
-export function discoveryEngineDataStoreDocumentProcessingConfigParsingConfigOverridesDigitalParsingConfigToTerraform(struct?: DiscoveryEngineDataStoreDocumentProcessingConfigParsingConfigOverridesDigitalParsingConfigOutputReference | DiscoveryEngineDataStoreDocumentProcessingConfigParsingConfigOverridesDigitalParsingConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+export function discoveryEngineDataStoreDocumentProcessingConfigParsingConfigOverridesDigitalParsingConfigToTerraform(struct?: DiscoveryEngineDataStoreDocumentProcessingConfigDefaultParsingConfigDigitalParsingConfigOutputReference | DiscoveryEngineDataStoreDocumentProcessingConfigParsingConfigOverridesDigitalParsingConfig): any {
+  return discoveryEngineDataStoreDocumentProcessingConfigDefaultParsingConfigDigitalParsingConfigToTerraform(struct);
 }
 
-
-export function discoveryEngineDataStoreDocumentProcessingConfigParsingConfigOverridesDigitalParsingConfigToHclTerraform(struct?: DiscoveryEngineDataStoreDocumentProcessingConfigParsingConfigOverridesDigitalParsingConfigOutputReference | DiscoveryEngineDataStoreDocumentProcessingConfigParsingConfigOverridesDigitalParsingConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DiscoveryEngineDataStoreDocumentProcessingConfigParsingConfigOverridesDigitalParsingConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DiscoveryEngineDataStoreDocumentProcessingConfigParsingConfigOverridesDigitalParsingConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DiscoveryEngineDataStoreDocumentProcessingConfigParsingConfigOverridesDigitalParsingConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
+export function discoveryEngineDataStoreDocumentProcessingConfigParsingConfigOverridesDigitalParsingConfigToHclTerraform(struct?: DiscoveryEngineDataStoreDocumentProcessingConfigDefaultParsingConfigDigitalParsingConfigOutputReference | DiscoveryEngineDataStoreDocumentProcessingConfigParsingConfigOverridesDigitalParsingConfig): any {
+  return discoveryEngineDataStoreDocumentProcessingConfigDefaultParsingConfigDigitalParsingConfigToHclTerraform(struct);
 }
 export interface DiscoveryEngineDataStoreDocumentProcessingConfigParsingConfigOverridesLayoutParsingConfig {
   /**
@@ -1186,285 +1147,12 @@ export interface DiscoveryEngineDataStoreDocumentProcessingConfigParsingConfigOv
   readonly structuredContentTypes?: string[];
 }
 
-export function discoveryEngineDataStoreDocumentProcessingConfigParsingConfigOverridesLayoutParsingConfigToTerraform(struct?: DiscoveryEngineDataStoreDocumentProcessingConfigParsingConfigOverridesLayoutParsingConfigOutputReference | DiscoveryEngineDataStoreDocumentProcessingConfigParsingConfigOverridesLayoutParsingConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enable_get_processed_document: cdktn.booleanToTerraform(struct!.enableGetProcessedDocument),
-    enable_image_annotation: cdktn.booleanToTerraform(struct!.enableImageAnnotation),
-    enable_llm_layout_parsing: cdktn.booleanToTerraform(struct!.enableLlmLayoutParsing),
-    enable_table_annotation: cdktn.booleanToTerraform(struct!.enableTableAnnotation),
-    exclude_html_classes: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.excludeHtmlClasses),
-    exclude_html_elements: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.excludeHtmlElements),
-    exclude_html_ids: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.excludeHtmlIds),
-    structured_content_types: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.structuredContentTypes),
-  }
+export function discoveryEngineDataStoreDocumentProcessingConfigParsingConfigOverridesLayoutParsingConfigToTerraform(struct?: DiscoveryEngineDataStoreDocumentProcessingConfigDefaultParsingConfigLayoutParsingConfigOutputReference | DiscoveryEngineDataStoreDocumentProcessingConfigParsingConfigOverridesLayoutParsingConfig): any {
+  return discoveryEngineDataStoreDocumentProcessingConfigDefaultParsingConfigLayoutParsingConfigToTerraform(struct);
 }
 
-
-export function discoveryEngineDataStoreDocumentProcessingConfigParsingConfigOverridesLayoutParsingConfigToHclTerraform(struct?: DiscoveryEngineDataStoreDocumentProcessingConfigParsingConfigOverridesLayoutParsingConfigOutputReference | DiscoveryEngineDataStoreDocumentProcessingConfigParsingConfigOverridesLayoutParsingConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enable_get_processed_document: {
-      value: cdktn.booleanToHclTerraform(struct!.enableGetProcessedDocument),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    enable_image_annotation: {
-      value: cdktn.booleanToHclTerraform(struct!.enableImageAnnotation),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    enable_llm_layout_parsing: {
-      value: cdktn.booleanToHclTerraform(struct!.enableLlmLayoutParsing),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    enable_table_annotation: {
-      value: cdktn.booleanToHclTerraform(struct!.enableTableAnnotation),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    exclude_html_classes: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.excludeHtmlClasses),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    exclude_html_elements: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.excludeHtmlElements),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    exclude_html_ids: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.excludeHtmlIds),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    structured_content_types: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.structuredContentTypes),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DiscoveryEngineDataStoreDocumentProcessingConfigParsingConfigOverridesLayoutParsingConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DiscoveryEngineDataStoreDocumentProcessingConfigParsingConfigOverridesLayoutParsingConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enableGetProcessedDocument !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enableGetProcessedDocument = this._enableGetProcessedDocument;
-    }
-    if (this._enableImageAnnotation !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enableImageAnnotation = this._enableImageAnnotation;
-    }
-    if (this._enableLlmLayoutParsing !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enableLlmLayoutParsing = this._enableLlmLayoutParsing;
-    }
-    if (this._enableTableAnnotation !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enableTableAnnotation = this._enableTableAnnotation;
-    }
-    if (this._excludeHtmlClasses !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.excludeHtmlClasses = this._excludeHtmlClasses;
-    }
-    if (this._excludeHtmlElements !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.excludeHtmlElements = this._excludeHtmlElements;
-    }
-    if (this._excludeHtmlIds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.excludeHtmlIds = this._excludeHtmlIds;
-    }
-    if (this._structuredContentTypes !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.structuredContentTypes = this._structuredContentTypes;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DiscoveryEngineDataStoreDocumentProcessingConfigParsingConfigOverridesLayoutParsingConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._enableGetProcessedDocument = undefined;
-      this._enableImageAnnotation = undefined;
-      this._enableLlmLayoutParsing = undefined;
-      this._enableTableAnnotation = undefined;
-      this._excludeHtmlClasses = undefined;
-      this._excludeHtmlElements = undefined;
-      this._excludeHtmlIds = undefined;
-      this._structuredContentTypes = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._enableGetProcessedDocument = value.enableGetProcessedDocument;
-      this._enableImageAnnotation = value.enableImageAnnotation;
-      this._enableLlmLayoutParsing = value.enableLlmLayoutParsing;
-      this._enableTableAnnotation = value.enableTableAnnotation;
-      this._excludeHtmlClasses = value.excludeHtmlClasses;
-      this._excludeHtmlElements = value.excludeHtmlElements;
-      this._excludeHtmlIds = value.excludeHtmlIds;
-      this._structuredContentTypes = value.structuredContentTypes;
-    }
-  }
-
-  // enable_get_processed_document - computed: false, optional: true, required: false
-  private _enableGetProcessedDocument?: boolean | cdktn.IResolvable; 
-  public get enableGetProcessedDocument() {
-    return this.getBooleanAttribute('enable_get_processed_document');
-  }
-  public set enableGetProcessedDocument(value: boolean | cdktn.IResolvable) {
-    this._enableGetProcessedDocument = value;
-  }
-  public resetEnableGetProcessedDocument() {
-    this._enableGetProcessedDocument = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enableGetProcessedDocumentInput() {
-    return this._enableGetProcessedDocument;
-  }
-
-  // enable_image_annotation - computed: false, optional: true, required: false
-  private _enableImageAnnotation?: boolean | cdktn.IResolvable; 
-  public get enableImageAnnotation() {
-    return this.getBooleanAttribute('enable_image_annotation');
-  }
-  public set enableImageAnnotation(value: boolean | cdktn.IResolvable) {
-    this._enableImageAnnotation = value;
-  }
-  public resetEnableImageAnnotation() {
-    this._enableImageAnnotation = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enableImageAnnotationInput() {
-    return this._enableImageAnnotation;
-  }
-
-  // enable_llm_layout_parsing - computed: false, optional: true, required: false
-  private _enableLlmLayoutParsing?: boolean | cdktn.IResolvable; 
-  public get enableLlmLayoutParsing() {
-    return this.getBooleanAttribute('enable_llm_layout_parsing');
-  }
-  public set enableLlmLayoutParsing(value: boolean | cdktn.IResolvable) {
-    this._enableLlmLayoutParsing = value;
-  }
-  public resetEnableLlmLayoutParsing() {
-    this._enableLlmLayoutParsing = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enableLlmLayoutParsingInput() {
-    return this._enableLlmLayoutParsing;
-  }
-
-  // enable_table_annotation - computed: false, optional: true, required: false
-  private _enableTableAnnotation?: boolean | cdktn.IResolvable; 
-  public get enableTableAnnotation() {
-    return this.getBooleanAttribute('enable_table_annotation');
-  }
-  public set enableTableAnnotation(value: boolean | cdktn.IResolvable) {
-    this._enableTableAnnotation = value;
-  }
-  public resetEnableTableAnnotation() {
-    this._enableTableAnnotation = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enableTableAnnotationInput() {
-    return this._enableTableAnnotation;
-  }
-
-  // exclude_html_classes - computed: false, optional: true, required: false
-  private _excludeHtmlClasses?: string[]; 
-  public get excludeHtmlClasses() {
-    return this.getListAttribute('exclude_html_classes');
-  }
-  public set excludeHtmlClasses(value: string[]) {
-    this._excludeHtmlClasses = value;
-  }
-  public resetExcludeHtmlClasses() {
-    this._excludeHtmlClasses = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get excludeHtmlClassesInput() {
-    return this._excludeHtmlClasses;
-  }
-
-  // exclude_html_elements - computed: false, optional: true, required: false
-  private _excludeHtmlElements?: string[]; 
-  public get excludeHtmlElements() {
-    return this.getListAttribute('exclude_html_elements');
-  }
-  public set excludeHtmlElements(value: string[]) {
-    this._excludeHtmlElements = value;
-  }
-  public resetExcludeHtmlElements() {
-    this._excludeHtmlElements = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get excludeHtmlElementsInput() {
-    return this._excludeHtmlElements;
-  }
-
-  // exclude_html_ids - computed: false, optional: true, required: false
-  private _excludeHtmlIds?: string[]; 
-  public get excludeHtmlIds() {
-    return this.getListAttribute('exclude_html_ids');
-  }
-  public set excludeHtmlIds(value: string[]) {
-    this._excludeHtmlIds = value;
-  }
-  public resetExcludeHtmlIds() {
-    this._excludeHtmlIds = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get excludeHtmlIdsInput() {
-    return this._excludeHtmlIds;
-  }
-
-  // structured_content_types - computed: false, optional: true, required: false
-  private _structuredContentTypes?: string[]; 
-  public get structuredContentTypes() {
-    return this.getListAttribute('structured_content_types');
-  }
-  public set structuredContentTypes(value: string[]) {
-    this._structuredContentTypes = value;
-  }
-  public resetStructuredContentTypes() {
-    this._structuredContentTypes = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get structuredContentTypesInput() {
-    return this._structuredContentTypes;
-  }
+export function discoveryEngineDataStoreDocumentProcessingConfigParsingConfigOverridesLayoutParsingConfigToHclTerraform(struct?: DiscoveryEngineDataStoreDocumentProcessingConfigDefaultParsingConfigLayoutParsingConfigOutputReference | DiscoveryEngineDataStoreDocumentProcessingConfigParsingConfigOverridesLayoutParsingConfig): any {
+  return discoveryEngineDataStoreDocumentProcessingConfigDefaultParsingConfigLayoutParsingConfigToHclTerraform(struct);
 }
 export interface DiscoveryEngineDataStoreDocumentProcessingConfigParsingConfigOverridesOcrParsingConfig {
   /**
@@ -1475,82 +1163,12 @@ export interface DiscoveryEngineDataStoreDocumentProcessingConfigParsingConfigOv
   readonly useNativeText?: boolean | cdktn.IResolvable;
 }
 
-export function discoveryEngineDataStoreDocumentProcessingConfigParsingConfigOverridesOcrParsingConfigToTerraform(struct?: DiscoveryEngineDataStoreDocumentProcessingConfigParsingConfigOverridesOcrParsingConfigOutputReference | DiscoveryEngineDataStoreDocumentProcessingConfigParsingConfigOverridesOcrParsingConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    use_native_text: cdktn.booleanToTerraform(struct!.useNativeText),
-  }
+export function discoveryEngineDataStoreDocumentProcessingConfigParsingConfigOverridesOcrParsingConfigToTerraform(struct?: DiscoveryEngineDataStoreDocumentProcessingConfigDefaultParsingConfigOcrParsingConfigOutputReference | DiscoveryEngineDataStoreDocumentProcessingConfigParsingConfigOverridesOcrParsingConfig): any {
+  return discoveryEngineDataStoreDocumentProcessingConfigDefaultParsingConfigOcrParsingConfigToTerraform(struct);
 }
 
-
-export function discoveryEngineDataStoreDocumentProcessingConfigParsingConfigOverridesOcrParsingConfigToHclTerraform(struct?: DiscoveryEngineDataStoreDocumentProcessingConfigParsingConfigOverridesOcrParsingConfigOutputReference | DiscoveryEngineDataStoreDocumentProcessingConfigParsingConfigOverridesOcrParsingConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    use_native_text: {
-      value: cdktn.booleanToHclTerraform(struct!.useNativeText),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DiscoveryEngineDataStoreDocumentProcessingConfigParsingConfigOverridesOcrParsingConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DiscoveryEngineDataStoreDocumentProcessingConfigParsingConfigOverridesOcrParsingConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._useNativeText !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.useNativeText = this._useNativeText;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DiscoveryEngineDataStoreDocumentProcessingConfigParsingConfigOverridesOcrParsingConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._useNativeText = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._useNativeText = value.useNativeText;
-    }
-  }
-
-  // use_native_text - computed: false, optional: true, required: false
-  private _useNativeText?: boolean | cdktn.IResolvable; 
-  public get useNativeText() {
-    return this.getBooleanAttribute('use_native_text');
-  }
-  public set useNativeText(value: boolean | cdktn.IResolvable) {
-    this._useNativeText = value;
-  }
-  public resetUseNativeText() {
-    this._useNativeText = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get useNativeTextInput() {
-    return this._useNativeText;
-  }
+export function discoveryEngineDataStoreDocumentProcessingConfigParsingConfigOverridesOcrParsingConfigToHclTerraform(struct?: DiscoveryEngineDataStoreDocumentProcessingConfigDefaultParsingConfigOcrParsingConfigOutputReference | DiscoveryEngineDataStoreDocumentProcessingConfigParsingConfigOverridesOcrParsingConfig): any {
+  return discoveryEngineDataStoreDocumentProcessingConfigDefaultParsingConfigOcrParsingConfigToHclTerraform(struct);
 }
 export interface DiscoveryEngineDataStoreDocumentProcessingConfigParsingConfigOverrides {
   /**
@@ -1584,9 +1202,9 @@ export function discoveryEngineDataStoreDocumentProcessingConfigParsingConfigOve
   }
   return {
     file_type: cdktn.stringToTerraform(struct!.fileType),
-    digital_parsing_config: discoveryEngineDataStoreDocumentProcessingConfigParsingConfigOverridesDigitalParsingConfigToTerraform(struct!.digitalParsingConfig),
-    layout_parsing_config: discoveryEngineDataStoreDocumentProcessingConfigParsingConfigOverridesLayoutParsingConfigToTerraform(struct!.layoutParsingConfig),
-    ocr_parsing_config: discoveryEngineDataStoreDocumentProcessingConfigParsingConfigOverridesOcrParsingConfigToTerraform(struct!.ocrParsingConfig),
+    digital_parsing_config: discoveryEngineDataStoreDocumentProcessingConfigDefaultParsingConfigDigitalParsingConfigToTerraform(struct!.digitalParsingConfig),
+    layout_parsing_config: discoveryEngineDataStoreDocumentProcessingConfigDefaultParsingConfigLayoutParsingConfigToTerraform(struct!.layoutParsingConfig),
+    ocr_parsing_config: discoveryEngineDataStoreDocumentProcessingConfigDefaultParsingConfigOcrParsingConfigToTerraform(struct!.ocrParsingConfig),
   }
 }
 
@@ -1604,22 +1222,22 @@ export function discoveryEngineDataStoreDocumentProcessingConfigParsingConfigOve
       storageClassType: "string",
     },
     digital_parsing_config: {
-      value: discoveryEngineDataStoreDocumentProcessingConfigParsingConfigOverridesDigitalParsingConfigToHclTerraform(struct!.digitalParsingConfig),
+      value: discoveryEngineDataStoreDocumentProcessingConfigDefaultParsingConfigDigitalParsingConfigToHclTerraform(struct!.digitalParsingConfig),
       isBlock: true,
       type: "list",
-      storageClassType: "DiscoveryEngineDataStoreDocumentProcessingConfigParsingConfigOverridesDigitalParsingConfigList",
+      storageClassType: "DiscoveryEngineDataStoreDocumentProcessingConfigDefaultParsingConfigDigitalParsingConfigList",
     },
     layout_parsing_config: {
-      value: discoveryEngineDataStoreDocumentProcessingConfigParsingConfigOverridesLayoutParsingConfigToHclTerraform(struct!.layoutParsingConfig),
+      value: discoveryEngineDataStoreDocumentProcessingConfigDefaultParsingConfigLayoutParsingConfigToHclTerraform(struct!.layoutParsingConfig),
       isBlock: true,
       type: "list",
-      storageClassType: "DiscoveryEngineDataStoreDocumentProcessingConfigParsingConfigOverridesLayoutParsingConfigList",
+      storageClassType: "DiscoveryEngineDataStoreDocumentProcessingConfigDefaultParsingConfigLayoutParsingConfigList",
     },
     ocr_parsing_config: {
-      value: discoveryEngineDataStoreDocumentProcessingConfigParsingConfigOverridesOcrParsingConfigToHclTerraform(struct!.ocrParsingConfig),
+      value: discoveryEngineDataStoreDocumentProcessingConfigDefaultParsingConfigOcrParsingConfigToHclTerraform(struct!.ocrParsingConfig),
       isBlock: true,
       type: "list",
-      storageClassType: "DiscoveryEngineDataStoreDocumentProcessingConfigParsingConfigOverridesOcrParsingConfigList",
+      storageClassType: "DiscoveryEngineDataStoreDocumentProcessingConfigDefaultParsingConfigOcrParsingConfigList",
     },
   };
 
@@ -1703,7 +1321,7 @@ export class DiscoveryEngineDataStoreDocumentProcessingConfigParsingConfigOverri
   }
 
   // digital_parsing_config - computed: false, optional: true, required: false
-  private _digitalParsingConfig = new DiscoveryEngineDataStoreDocumentProcessingConfigParsingConfigOverridesDigitalParsingConfigOutputReference(this, "digital_parsing_config");
+  private _digitalParsingConfig = new DiscoveryEngineDataStoreDocumentProcessingConfigDefaultParsingConfigDigitalParsingConfigOutputReference(this, "digital_parsing_config");
   public get digitalParsingConfig() {
     return this._digitalParsingConfig;
   }
@@ -1714,12 +1332,12 @@ export class DiscoveryEngineDataStoreDocumentProcessingConfigParsingConfigOverri
     this._digitalParsingConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get digitalParsingConfigInput() {
+  public get digitalParsingConfigInput(): DiscoveryEngineDataStoreDocumentProcessingConfigParsingConfigOverridesDigitalParsingConfig | undefined {
     return this._digitalParsingConfig.internalValue;
   }
 
   // layout_parsing_config - computed: false, optional: true, required: false
-  private _layoutParsingConfig = new DiscoveryEngineDataStoreDocumentProcessingConfigParsingConfigOverridesLayoutParsingConfigOutputReference(this, "layout_parsing_config");
+  private _layoutParsingConfig = new DiscoveryEngineDataStoreDocumentProcessingConfigDefaultParsingConfigLayoutParsingConfigOutputReference(this, "layout_parsing_config");
   public get layoutParsingConfig() {
     return this._layoutParsingConfig;
   }
@@ -1730,12 +1348,12 @@ export class DiscoveryEngineDataStoreDocumentProcessingConfigParsingConfigOverri
     this._layoutParsingConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get layoutParsingConfigInput() {
+  public get layoutParsingConfigInput(): DiscoveryEngineDataStoreDocumentProcessingConfigParsingConfigOverridesLayoutParsingConfig | undefined {
     return this._layoutParsingConfig.internalValue;
   }
 
   // ocr_parsing_config - computed: false, optional: true, required: false
-  private _ocrParsingConfig = new DiscoveryEngineDataStoreDocumentProcessingConfigParsingConfigOverridesOcrParsingConfigOutputReference(this, "ocr_parsing_config");
+  private _ocrParsingConfig = new DiscoveryEngineDataStoreDocumentProcessingConfigDefaultParsingConfigOcrParsingConfigOutputReference(this, "ocr_parsing_config");
   public get ocrParsingConfig() {
     return this._ocrParsingConfig;
   }
@@ -1746,7 +1364,7 @@ export class DiscoveryEngineDataStoreDocumentProcessingConfigParsingConfigOverri
     this._ocrParsingConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get ocrParsingConfigInput() {
+  public get ocrParsingConfigInput(): DiscoveryEngineDataStoreDocumentProcessingConfigParsingConfigOverridesOcrParsingConfig | undefined {
     return this._ocrParsingConfig.internalValue;
   }
 }

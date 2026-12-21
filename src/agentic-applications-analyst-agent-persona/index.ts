@@ -207,140 +207,12 @@ export interface AgenticApplicationsAnalystAgentPersonaArtifactExamplesResourceB
   readonly columnDescriptions?: { [key: string]: string };
 }
 
-export function agenticApplicationsAnalystAgentPersonaArtifactExamplesResourceBigqueryResourceToTerraform(struct?: AgenticApplicationsAnalystAgentPersonaArtifactExamplesResourceBigqueryResourceOutputReference | AgenticApplicationsAnalystAgentPersonaArtifactExamplesResourceBigqueryResource): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    bigquery_dataset: cdktn.stringToTerraform(struct!.bigqueryDataset),
-    bigquery_table: cdktn.stringToTerraform(struct!.bigqueryTable),
-    column_descriptions: cdktn.hashMapper(cdktn.stringToTerraform)(struct!.columnDescriptions),
-  }
+export function agenticApplicationsAnalystAgentPersonaArtifactExamplesResourceBigqueryResourceToTerraform(struct?: AgenticApplicationsAnalystAgentPersonaResourcesBigqueryResourceOutputReference | AgenticApplicationsAnalystAgentPersonaArtifactExamplesResourceBigqueryResource): any {
+  return agenticApplicationsAnalystAgentPersonaResourcesBigqueryResourceToTerraform(struct);
 }
 
-
-export function agenticApplicationsAnalystAgentPersonaArtifactExamplesResourceBigqueryResourceToHclTerraform(struct?: AgenticApplicationsAnalystAgentPersonaArtifactExamplesResourceBigqueryResourceOutputReference | AgenticApplicationsAnalystAgentPersonaArtifactExamplesResourceBigqueryResource): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    bigquery_dataset: {
-      value: cdktn.stringToHclTerraform(struct!.bigqueryDataset),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    bigquery_table: {
-      value: cdktn.stringToHclTerraform(struct!.bigqueryTable),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    column_descriptions: {
-      value: cdktn.hashMapperHcl(cdktn.stringToHclTerraform)(struct!.columnDescriptions),
-      isBlock: false,
-      type: "map",
-      storageClassType: "stringMap",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AgenticApplicationsAnalystAgentPersonaArtifactExamplesResourceBigqueryResourceOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): AgenticApplicationsAnalystAgentPersonaArtifactExamplesResourceBigqueryResource | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._bigqueryDataset !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bigqueryDataset = this._bigqueryDataset;
-    }
-    if (this._bigqueryTable !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bigqueryTable = this._bigqueryTable;
-    }
-    if (this._columnDescriptions !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.columnDescriptions = this._columnDescriptions;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AgenticApplicationsAnalystAgentPersonaArtifactExamplesResourceBigqueryResource | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._bigqueryDataset = undefined;
-      this._bigqueryTable = undefined;
-      this._columnDescriptions = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._bigqueryDataset = value.bigqueryDataset;
-      this._bigqueryTable = value.bigqueryTable;
-      this._columnDescriptions = value.columnDescriptions;
-    }
-  }
-
-  // bigquery_dataset - computed: false, optional: true, required: false
-  private _bigqueryDataset?: string; 
-  public get bigqueryDataset() {
-    return this.getStringAttribute('bigquery_dataset');
-  }
-  public set bigqueryDataset(value: string) {
-    this._bigqueryDataset = value;
-  }
-  public resetBigqueryDataset() {
-    this._bigqueryDataset = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bigqueryDatasetInput() {
-    return this._bigqueryDataset;
-  }
-
-  // bigquery_table - computed: false, optional: true, required: false
-  private _bigqueryTable?: string; 
-  public get bigqueryTable() {
-    return this.getStringAttribute('bigquery_table');
-  }
-  public set bigqueryTable(value: string) {
-    this._bigqueryTable = value;
-  }
-  public resetBigqueryTable() {
-    this._bigqueryTable = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bigqueryTableInput() {
-    return this._bigqueryTable;
-  }
-
-  // column_descriptions - computed: false, optional: true, required: false
-  private _columnDescriptions?: { [key: string]: string }; 
-  public get columnDescriptions() {
-    return this.getStringMapAttribute('column_descriptions');
-  }
-  public set columnDescriptions(value: { [key: string]: string }) {
-    this._columnDescriptions = value;
-  }
-  public resetColumnDescriptions() {
-    this._columnDescriptions = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get columnDescriptionsInput() {
-    return this._columnDescriptions;
-  }
+export function agenticApplicationsAnalystAgentPersonaArtifactExamplesResourceBigqueryResourceToHclTerraform(struct?: AgenticApplicationsAnalystAgentPersonaResourcesBigqueryResourceOutputReference | AgenticApplicationsAnalystAgentPersonaArtifactExamplesResourceBigqueryResource): any {
+  return agenticApplicationsAnalystAgentPersonaResourcesBigqueryResourceToHclTerraform(struct);
 }
 export interface AgenticApplicationsAnalystAgentPersonaArtifactExamplesResourceF1Resource {
   /**
@@ -354,82 +226,12 @@ export interface AgenticApplicationsAnalystAgentPersonaArtifactExamplesResourceF
   readonly f1Table?: string;
 }
 
-export function agenticApplicationsAnalystAgentPersonaArtifactExamplesResourceF1ResourceToTerraform(struct?: AgenticApplicationsAnalystAgentPersonaArtifactExamplesResourceF1ResourceOutputReference | AgenticApplicationsAnalystAgentPersonaArtifactExamplesResourceF1Resource): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    f1_table: cdktn.stringToTerraform(struct!.f1Table),
-  }
+export function agenticApplicationsAnalystAgentPersonaArtifactExamplesResourceF1ResourceToTerraform(struct?: AgenticApplicationsAnalystAgentPersonaResourcesF1ResourceOutputReference | AgenticApplicationsAnalystAgentPersonaArtifactExamplesResourceF1Resource): any {
+  return agenticApplicationsAnalystAgentPersonaResourcesF1ResourceToTerraform(struct);
 }
 
-
-export function agenticApplicationsAnalystAgentPersonaArtifactExamplesResourceF1ResourceToHclTerraform(struct?: AgenticApplicationsAnalystAgentPersonaArtifactExamplesResourceF1ResourceOutputReference | AgenticApplicationsAnalystAgentPersonaArtifactExamplesResourceF1Resource): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    f1_table: {
-      value: cdktn.stringToHclTerraform(struct!.f1Table),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AgenticApplicationsAnalystAgentPersonaArtifactExamplesResourceF1ResourceOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): AgenticApplicationsAnalystAgentPersonaArtifactExamplesResourceF1Resource | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._f1Table !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.f1Table = this._f1Table;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AgenticApplicationsAnalystAgentPersonaArtifactExamplesResourceF1Resource | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._f1Table = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._f1Table = value.f1Table;
-    }
-  }
-
-  // f1_table - computed: false, optional: true, required: false
-  private _f1Table?: string; 
-  public get f1Table() {
-    return this.getStringAttribute('f1_table');
-  }
-  public set f1Table(value: string) {
-    this._f1Table = value;
-  }
-  public resetF1Table() {
-    this._f1Table = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get f1TableInput() {
-    return this._f1Table;
-  }
+export function agenticApplicationsAnalystAgentPersonaArtifactExamplesResourceF1ResourceToHclTerraform(struct?: AgenticApplicationsAnalystAgentPersonaResourcesF1ResourceOutputReference | AgenticApplicationsAnalystAgentPersonaArtifactExamplesResourceF1Resource): any {
+  return agenticApplicationsAnalystAgentPersonaResourcesF1ResourceToHclTerraform(struct);
 }
 export interface AgenticApplicationsAnalystAgentPersonaArtifactExamplesResourceGoogleCloudStorageResource {
   /**
@@ -452,108 +254,12 @@ export interface AgenticApplicationsAnalystAgentPersonaArtifactExamplesResourceG
   readonly googleCloudStorageObject: string;
 }
 
-export function agenticApplicationsAnalystAgentPersonaArtifactExamplesResourceGoogleCloudStorageResourceToTerraform(struct?: AgenticApplicationsAnalystAgentPersonaArtifactExamplesResourceGoogleCloudStorageResourceOutputReference | AgenticApplicationsAnalystAgentPersonaArtifactExamplesResourceGoogleCloudStorageResource): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    file_extension_restrictions: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.fileExtensionRestrictions),
-    google_cloud_storage_object: cdktn.stringToTerraform(struct!.googleCloudStorageObject),
-  }
+export function agenticApplicationsAnalystAgentPersonaArtifactExamplesResourceGoogleCloudStorageResourceToTerraform(struct?: AgenticApplicationsAnalystAgentPersonaResourcesGoogleCloudStorageResourceOutputReference | AgenticApplicationsAnalystAgentPersonaArtifactExamplesResourceGoogleCloudStorageResource): any {
+  return agenticApplicationsAnalystAgentPersonaResourcesGoogleCloudStorageResourceToTerraform(struct);
 }
 
-
-export function agenticApplicationsAnalystAgentPersonaArtifactExamplesResourceGoogleCloudStorageResourceToHclTerraform(struct?: AgenticApplicationsAnalystAgentPersonaArtifactExamplesResourceGoogleCloudStorageResourceOutputReference | AgenticApplicationsAnalystAgentPersonaArtifactExamplesResourceGoogleCloudStorageResource): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    file_extension_restrictions: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.fileExtensionRestrictions),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    google_cloud_storage_object: {
-      value: cdktn.stringToHclTerraform(struct!.googleCloudStorageObject),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AgenticApplicationsAnalystAgentPersonaArtifactExamplesResourceGoogleCloudStorageResourceOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): AgenticApplicationsAnalystAgentPersonaArtifactExamplesResourceGoogleCloudStorageResource | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._fileExtensionRestrictions !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.fileExtensionRestrictions = this._fileExtensionRestrictions;
-    }
-    if (this._googleCloudStorageObject !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.googleCloudStorageObject = this._googleCloudStorageObject;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AgenticApplicationsAnalystAgentPersonaArtifactExamplesResourceGoogleCloudStorageResource | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._fileExtensionRestrictions = undefined;
-      this._googleCloudStorageObject = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._fileExtensionRestrictions = value.fileExtensionRestrictions;
-      this._googleCloudStorageObject = value.googleCloudStorageObject;
-    }
-  }
-
-  // file_extension_restrictions - computed: false, optional: true, required: false
-  private _fileExtensionRestrictions?: string[]; 
-  public get fileExtensionRestrictions() {
-    return this.getListAttribute('file_extension_restrictions');
-  }
-  public set fileExtensionRestrictions(value: string[]) {
-    this._fileExtensionRestrictions = value;
-  }
-  public resetFileExtensionRestrictions() {
-    this._fileExtensionRestrictions = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get fileExtensionRestrictionsInput() {
-    return this._fileExtensionRestrictions;
-  }
-
-  // google_cloud_storage_object - computed: false, optional: false, required: true
-  private _googleCloudStorageObject?: string; 
-  public get googleCloudStorageObject() {
-    return this.getStringAttribute('google_cloud_storage_object');
-  }
-  public set googleCloudStorageObject(value: string) {
-    this._googleCloudStorageObject = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get googleCloudStorageObjectInput() {
-    return this._googleCloudStorageObject;
-  }
+export function agenticApplicationsAnalystAgentPersonaArtifactExamplesResourceGoogleCloudStorageResourceToHclTerraform(struct?: AgenticApplicationsAnalystAgentPersonaResourcesGoogleCloudStorageResourceOutputReference | AgenticApplicationsAnalystAgentPersonaArtifactExamplesResourceGoogleCloudStorageResource): any {
+  return agenticApplicationsAnalystAgentPersonaResourcesGoogleCloudStorageResourceToHclTerraform(struct);
 }
 export interface AgenticApplicationsAnalystAgentPersonaArtifactExamplesResourceGoogleDriveResource {
   /**
@@ -576,111 +282,12 @@ export interface AgenticApplicationsAnalystAgentPersonaArtifactExamplesResourceG
   readonly fileReference?: string;
 }
 
-export function agenticApplicationsAnalystAgentPersonaArtifactExamplesResourceGoogleDriveResourceToTerraform(struct?: AgenticApplicationsAnalystAgentPersonaArtifactExamplesResourceGoogleDriveResourceOutputReference | AgenticApplicationsAnalystAgentPersonaArtifactExamplesResourceGoogleDriveResource): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    file_extension_restrictions: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.fileExtensionRestrictions),
-    file_reference: cdktn.stringToTerraform(struct!.fileReference),
-  }
+export function agenticApplicationsAnalystAgentPersonaArtifactExamplesResourceGoogleDriveResourceToTerraform(struct?: AgenticApplicationsAnalystAgentPersonaResourcesGoogleDriveResourceOutputReference | AgenticApplicationsAnalystAgentPersonaArtifactExamplesResourceGoogleDriveResource): any {
+  return agenticApplicationsAnalystAgentPersonaResourcesGoogleDriveResourceToTerraform(struct);
 }
 
-
-export function agenticApplicationsAnalystAgentPersonaArtifactExamplesResourceGoogleDriveResourceToHclTerraform(struct?: AgenticApplicationsAnalystAgentPersonaArtifactExamplesResourceGoogleDriveResourceOutputReference | AgenticApplicationsAnalystAgentPersonaArtifactExamplesResourceGoogleDriveResource): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    file_extension_restrictions: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.fileExtensionRestrictions),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    file_reference: {
-      value: cdktn.stringToHclTerraform(struct!.fileReference),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AgenticApplicationsAnalystAgentPersonaArtifactExamplesResourceGoogleDriveResourceOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): AgenticApplicationsAnalystAgentPersonaArtifactExamplesResourceGoogleDriveResource | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._fileExtensionRestrictions !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.fileExtensionRestrictions = this._fileExtensionRestrictions;
-    }
-    if (this._fileReference !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.fileReference = this._fileReference;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AgenticApplicationsAnalystAgentPersonaArtifactExamplesResourceGoogleDriveResource | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._fileExtensionRestrictions = undefined;
-      this._fileReference = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._fileExtensionRestrictions = value.fileExtensionRestrictions;
-      this._fileReference = value.fileReference;
-    }
-  }
-
-  // file_extension_restrictions - computed: false, optional: true, required: false
-  private _fileExtensionRestrictions?: string[]; 
-  public get fileExtensionRestrictions() {
-    return this.getListAttribute('file_extension_restrictions');
-  }
-  public set fileExtensionRestrictions(value: string[]) {
-    this._fileExtensionRestrictions = value;
-  }
-  public resetFileExtensionRestrictions() {
-    this._fileExtensionRestrictions = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get fileExtensionRestrictionsInput() {
-    return this._fileExtensionRestrictions;
-  }
-
-  // file_reference - computed: false, optional: true, required: false
-  private _fileReference?: string; 
-  public get fileReference() {
-    return this.getStringAttribute('file_reference');
-  }
-  public set fileReference(value: string) {
-    this._fileReference = value;
-  }
-  public resetFileReference() {
-    this._fileReference = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get fileReferenceInput() {
-    return this._fileReference;
-  }
+export function agenticApplicationsAnalystAgentPersonaArtifactExamplesResourceGoogleDriveResourceToHclTerraform(struct?: AgenticApplicationsAnalystAgentPersonaResourcesGoogleDriveResourceOutputReference | AgenticApplicationsAnalystAgentPersonaArtifactExamplesResourceGoogleDriveResource): any {
+  return agenticApplicationsAnalystAgentPersonaResourcesGoogleDriveResourceToHclTerraform(struct);
 }
 export interface AgenticApplicationsAnalystAgentPersonaArtifactExamplesResourceRawFileResource {
   /**
@@ -703,131 +310,12 @@ export interface AgenticApplicationsAnalystAgentPersonaArtifactExamplesResourceR
   readonly mimeType: string;
 }
 
-export function agenticApplicationsAnalystAgentPersonaArtifactExamplesResourceRawFileResourceToTerraform(struct?: AgenticApplicationsAnalystAgentPersonaArtifactExamplesResourceRawFileResourceOutputReference | AgenticApplicationsAnalystAgentPersonaArtifactExamplesResourceRawFileResource): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    file_content: cdktn.stringToTerraform(struct!.fileContent),
-    file_title: cdktn.stringToTerraform(struct!.fileTitle),
-    mime_type: cdktn.stringToTerraform(struct!.mimeType),
-  }
+export function agenticApplicationsAnalystAgentPersonaArtifactExamplesResourceRawFileResourceToTerraform(struct?: AgenticApplicationsAnalystAgentPersonaResourcesRawFileResourceOutputReference | AgenticApplicationsAnalystAgentPersonaArtifactExamplesResourceRawFileResource): any {
+  return agenticApplicationsAnalystAgentPersonaResourcesRawFileResourceToTerraform(struct);
 }
 
-
-export function agenticApplicationsAnalystAgentPersonaArtifactExamplesResourceRawFileResourceToHclTerraform(struct?: AgenticApplicationsAnalystAgentPersonaArtifactExamplesResourceRawFileResourceOutputReference | AgenticApplicationsAnalystAgentPersonaArtifactExamplesResourceRawFileResource): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    file_content: {
-      value: cdktn.stringToHclTerraform(struct!.fileContent),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    file_title: {
-      value: cdktn.stringToHclTerraform(struct!.fileTitle),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    mime_type: {
-      value: cdktn.stringToHclTerraform(struct!.mimeType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AgenticApplicationsAnalystAgentPersonaArtifactExamplesResourceRawFileResourceOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): AgenticApplicationsAnalystAgentPersonaArtifactExamplesResourceRawFileResource | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._fileContent !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.fileContent = this._fileContent;
-    }
-    if (this._fileTitle !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.fileTitle = this._fileTitle;
-    }
-    if (this._mimeType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.mimeType = this._mimeType;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AgenticApplicationsAnalystAgentPersonaArtifactExamplesResourceRawFileResource | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._fileContent = undefined;
-      this._fileTitle = undefined;
-      this._mimeType = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._fileContent = value.fileContent;
-      this._fileTitle = value.fileTitle;
-      this._mimeType = value.mimeType;
-    }
-  }
-
-  // file_content - computed: false, optional: false, required: true
-  private _fileContent?: string; 
-  public get fileContent() {
-    return this.getStringAttribute('file_content');
-  }
-  public set fileContent(value: string) {
-    this._fileContent = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get fileContentInput() {
-    return this._fileContent;
-  }
-
-  // file_title - computed: false, optional: false, required: true
-  private _fileTitle?: string; 
-  public get fileTitle() {
-    return this.getStringAttribute('file_title');
-  }
-  public set fileTitle(value: string) {
-    this._fileTitle = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get fileTitleInput() {
-    return this._fileTitle;
-  }
-
-  // mime_type - computed: false, optional: false, required: true
-  private _mimeType?: string; 
-  public get mimeType() {
-    return this.getStringAttribute('mime_type');
-  }
-  public set mimeType(value: string) {
-    this._mimeType = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get mimeTypeInput() {
-    return this._mimeType;
-  }
+export function agenticApplicationsAnalystAgentPersonaArtifactExamplesResourceRawFileResourceToHclTerraform(struct?: AgenticApplicationsAnalystAgentPersonaResourcesRawFileResourceOutputReference | AgenticApplicationsAnalystAgentPersonaArtifactExamplesResourceRawFileResource): any {
+  return agenticApplicationsAnalystAgentPersonaResourcesRawFileResourceToHclTerraform(struct);
 }
 export interface AgenticApplicationsAnalystAgentPersonaArtifactExamplesResource {
   /**
@@ -893,11 +381,11 @@ export function agenticApplicationsAnalystAgentPersonaArtifactExamplesResourceTo
     display_label: cdktn.stringToTerraform(struct!.displayLabel),
     model_description: cdktn.stringToTerraform(struct!.modelDescription),
     use_rag: cdktn.booleanToTerraform(struct!.useRag),
-    bigquery_resource: agenticApplicationsAnalystAgentPersonaArtifactExamplesResourceBigqueryResourceToTerraform(struct!.bigqueryResource),
-    f1_resource: agenticApplicationsAnalystAgentPersonaArtifactExamplesResourceF1ResourceToTerraform(struct!.f1Resource),
-    google_cloud_storage_resource: agenticApplicationsAnalystAgentPersonaArtifactExamplesResourceGoogleCloudStorageResourceToTerraform(struct!.googleCloudStorageResource),
-    google_drive_resource: agenticApplicationsAnalystAgentPersonaArtifactExamplesResourceGoogleDriveResourceToTerraform(struct!.googleDriveResource),
-    raw_file_resource: agenticApplicationsAnalystAgentPersonaArtifactExamplesResourceRawFileResourceToTerraform(struct!.rawFileResource),
+    bigquery_resource: agenticApplicationsAnalystAgentPersonaResourcesBigqueryResourceToTerraform(struct!.bigqueryResource),
+    f1_resource: agenticApplicationsAnalystAgentPersonaResourcesF1ResourceToTerraform(struct!.f1Resource),
+    google_cloud_storage_resource: agenticApplicationsAnalystAgentPersonaResourcesGoogleCloudStorageResourceToTerraform(struct!.googleCloudStorageResource),
+    google_drive_resource: agenticApplicationsAnalystAgentPersonaResourcesGoogleDriveResourceToTerraform(struct!.googleDriveResource),
+    raw_file_resource: agenticApplicationsAnalystAgentPersonaResourcesRawFileResourceToTerraform(struct!.rawFileResource),
   }
 }
 
@@ -927,34 +415,34 @@ export function agenticApplicationsAnalystAgentPersonaArtifactExamplesResourceTo
       storageClassType: "boolean",
     },
     bigquery_resource: {
-      value: agenticApplicationsAnalystAgentPersonaArtifactExamplesResourceBigqueryResourceToHclTerraform(struct!.bigqueryResource),
+      value: agenticApplicationsAnalystAgentPersonaResourcesBigqueryResourceToHclTerraform(struct!.bigqueryResource),
       isBlock: true,
       type: "list",
-      storageClassType: "AgenticApplicationsAnalystAgentPersonaArtifactExamplesResourceBigqueryResourceList",
+      storageClassType: "AgenticApplicationsAnalystAgentPersonaResourcesBigqueryResourceList",
     },
     f1_resource: {
-      value: agenticApplicationsAnalystAgentPersonaArtifactExamplesResourceF1ResourceToHclTerraform(struct!.f1Resource),
+      value: agenticApplicationsAnalystAgentPersonaResourcesF1ResourceToHclTerraform(struct!.f1Resource),
       isBlock: true,
       type: "list",
-      storageClassType: "AgenticApplicationsAnalystAgentPersonaArtifactExamplesResourceF1ResourceList",
+      storageClassType: "AgenticApplicationsAnalystAgentPersonaResourcesF1ResourceList",
     },
     google_cloud_storage_resource: {
-      value: agenticApplicationsAnalystAgentPersonaArtifactExamplesResourceGoogleCloudStorageResourceToHclTerraform(struct!.googleCloudStorageResource),
+      value: agenticApplicationsAnalystAgentPersonaResourcesGoogleCloudStorageResourceToHclTerraform(struct!.googleCloudStorageResource),
       isBlock: true,
       type: "list",
-      storageClassType: "AgenticApplicationsAnalystAgentPersonaArtifactExamplesResourceGoogleCloudStorageResourceList",
+      storageClassType: "AgenticApplicationsAnalystAgentPersonaResourcesGoogleCloudStorageResourceList",
     },
     google_drive_resource: {
-      value: agenticApplicationsAnalystAgentPersonaArtifactExamplesResourceGoogleDriveResourceToHclTerraform(struct!.googleDriveResource),
+      value: agenticApplicationsAnalystAgentPersonaResourcesGoogleDriveResourceToHclTerraform(struct!.googleDriveResource),
       isBlock: true,
       type: "list",
-      storageClassType: "AgenticApplicationsAnalystAgentPersonaArtifactExamplesResourceGoogleDriveResourceList",
+      storageClassType: "AgenticApplicationsAnalystAgentPersonaResourcesGoogleDriveResourceList",
     },
     raw_file_resource: {
-      value: agenticApplicationsAnalystAgentPersonaArtifactExamplesResourceRawFileResourceToHclTerraform(struct!.rawFileResource),
+      value: agenticApplicationsAnalystAgentPersonaResourcesRawFileResourceToHclTerraform(struct!.rawFileResource),
       isBlock: true,
       type: "list",
-      storageClassType: "AgenticApplicationsAnalystAgentPersonaArtifactExamplesResourceRawFileResourceList",
+      storageClassType: "AgenticApplicationsAnalystAgentPersonaResourcesRawFileResourceList",
     },
   };
 
@@ -1085,7 +573,7 @@ export class AgenticApplicationsAnalystAgentPersonaArtifactExamplesResourceOutpu
   }
 
   // bigquery_resource - computed: false, optional: true, required: false
-  private _bigqueryResource = new AgenticApplicationsAnalystAgentPersonaArtifactExamplesResourceBigqueryResourceOutputReference(this, "bigquery_resource");
+  private _bigqueryResource = new AgenticApplicationsAnalystAgentPersonaResourcesBigqueryResourceOutputReference(this, "bigquery_resource");
   public get bigqueryResource() {
     return this._bigqueryResource;
   }
@@ -1096,12 +584,12 @@ export class AgenticApplicationsAnalystAgentPersonaArtifactExamplesResourceOutpu
     this._bigqueryResource.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get bigqueryResourceInput() {
+  public get bigqueryResourceInput(): AgenticApplicationsAnalystAgentPersonaArtifactExamplesResourceBigqueryResource | undefined {
     return this._bigqueryResource.internalValue;
   }
 
   // f1_resource - computed: false, optional: true, required: false
-  private _f1Resource = new AgenticApplicationsAnalystAgentPersonaArtifactExamplesResourceF1ResourceOutputReference(this, "f1_resource");
+  private _f1Resource = new AgenticApplicationsAnalystAgentPersonaResourcesF1ResourceOutputReference(this, "f1_resource");
   public get f1Resource() {
     return this._f1Resource;
   }
@@ -1112,12 +600,12 @@ export class AgenticApplicationsAnalystAgentPersonaArtifactExamplesResourceOutpu
     this._f1Resource.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get f1ResourceInput() {
+  public get f1ResourceInput(): AgenticApplicationsAnalystAgentPersonaArtifactExamplesResourceF1Resource | undefined {
     return this._f1Resource.internalValue;
   }
 
   // google_cloud_storage_resource - computed: false, optional: true, required: false
-  private _googleCloudStorageResource = new AgenticApplicationsAnalystAgentPersonaArtifactExamplesResourceGoogleCloudStorageResourceOutputReference(this, "google_cloud_storage_resource");
+  private _googleCloudStorageResource = new AgenticApplicationsAnalystAgentPersonaResourcesGoogleCloudStorageResourceOutputReference(this, "google_cloud_storage_resource");
   public get googleCloudStorageResource() {
     return this._googleCloudStorageResource;
   }
@@ -1128,12 +616,12 @@ export class AgenticApplicationsAnalystAgentPersonaArtifactExamplesResourceOutpu
     this._googleCloudStorageResource.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get googleCloudStorageResourceInput() {
+  public get googleCloudStorageResourceInput(): AgenticApplicationsAnalystAgentPersonaArtifactExamplesResourceGoogleCloudStorageResource | undefined {
     return this._googleCloudStorageResource.internalValue;
   }
 
   // google_drive_resource - computed: false, optional: true, required: false
-  private _googleDriveResource = new AgenticApplicationsAnalystAgentPersonaArtifactExamplesResourceGoogleDriveResourceOutputReference(this, "google_drive_resource");
+  private _googleDriveResource = new AgenticApplicationsAnalystAgentPersonaResourcesGoogleDriveResourceOutputReference(this, "google_drive_resource");
   public get googleDriveResource() {
     return this._googleDriveResource;
   }
@@ -1144,12 +632,12 @@ export class AgenticApplicationsAnalystAgentPersonaArtifactExamplesResourceOutpu
     this._googleDriveResource.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get googleDriveResourceInput() {
+  public get googleDriveResourceInput(): AgenticApplicationsAnalystAgentPersonaArtifactExamplesResourceGoogleDriveResource | undefined {
     return this._googleDriveResource.internalValue;
   }
 
   // raw_file_resource - computed: false, optional: true, required: false
-  private _rawFileResource = new AgenticApplicationsAnalystAgentPersonaArtifactExamplesResourceRawFileResourceOutputReference(this, "raw_file_resource");
+  private _rawFileResource = new AgenticApplicationsAnalystAgentPersonaResourcesRawFileResourceOutputReference(this, "raw_file_resource");
   public get rawFileResource() {
     return this._rawFileResource;
   }
@@ -1160,7 +648,7 @@ export class AgenticApplicationsAnalystAgentPersonaArtifactExamplesResourceOutpu
     this._rawFileResource.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get rawFileResourceInput() {
+  public get rawFileResourceInput(): AgenticApplicationsAnalystAgentPersonaArtifactExamplesResourceRawFileResource | undefined {
     return this._rawFileResource.internalValue;
   }
 }
@@ -1466,140 +954,12 @@ export interface AgenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGe
   readonly columnDescriptions?: { [key: string]: string };
 }
 
-export function agenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesResourceBigqueryResourceToTerraform(struct?: AgenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesResourceBigqueryResourceOutputReference | AgenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesResourceBigqueryResource): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    bigquery_dataset: cdktn.stringToTerraform(struct!.bigqueryDataset),
-    bigquery_table: cdktn.stringToTerraform(struct!.bigqueryTable),
-    column_descriptions: cdktn.hashMapper(cdktn.stringToTerraform)(struct!.columnDescriptions),
-  }
+export function agenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesResourceBigqueryResourceToTerraform(struct?: AgenticApplicationsAnalystAgentPersonaResourcesBigqueryResourceOutputReference | AgenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesResourceBigqueryResource): any {
+  return agenticApplicationsAnalystAgentPersonaResourcesBigqueryResourceToTerraform(struct);
 }
 
-
-export function agenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesResourceBigqueryResourceToHclTerraform(struct?: AgenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesResourceBigqueryResourceOutputReference | AgenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesResourceBigqueryResource): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    bigquery_dataset: {
-      value: cdktn.stringToHclTerraform(struct!.bigqueryDataset),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    bigquery_table: {
-      value: cdktn.stringToHclTerraform(struct!.bigqueryTable),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    column_descriptions: {
-      value: cdktn.hashMapperHcl(cdktn.stringToHclTerraform)(struct!.columnDescriptions),
-      isBlock: false,
-      type: "map",
-      storageClassType: "stringMap",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AgenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesResourceBigqueryResourceOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): AgenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesResourceBigqueryResource | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._bigqueryDataset !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bigqueryDataset = this._bigqueryDataset;
-    }
-    if (this._bigqueryTable !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bigqueryTable = this._bigqueryTable;
-    }
-    if (this._columnDescriptions !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.columnDescriptions = this._columnDescriptions;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AgenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesResourceBigqueryResource | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._bigqueryDataset = undefined;
-      this._bigqueryTable = undefined;
-      this._columnDescriptions = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._bigqueryDataset = value.bigqueryDataset;
-      this._bigqueryTable = value.bigqueryTable;
-      this._columnDescriptions = value.columnDescriptions;
-    }
-  }
-
-  // bigquery_dataset - computed: false, optional: true, required: false
-  private _bigqueryDataset?: string; 
-  public get bigqueryDataset() {
-    return this.getStringAttribute('bigquery_dataset');
-  }
-  public set bigqueryDataset(value: string) {
-    this._bigqueryDataset = value;
-  }
-  public resetBigqueryDataset() {
-    this._bigqueryDataset = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bigqueryDatasetInput() {
-    return this._bigqueryDataset;
-  }
-
-  // bigquery_table - computed: false, optional: true, required: false
-  private _bigqueryTable?: string; 
-  public get bigqueryTable() {
-    return this.getStringAttribute('bigquery_table');
-  }
-  public set bigqueryTable(value: string) {
-    this._bigqueryTable = value;
-  }
-  public resetBigqueryTable() {
-    this._bigqueryTable = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bigqueryTableInput() {
-    return this._bigqueryTable;
-  }
-
-  // column_descriptions - computed: false, optional: true, required: false
-  private _columnDescriptions?: { [key: string]: string }; 
-  public get columnDescriptions() {
-    return this.getStringMapAttribute('column_descriptions');
-  }
-  public set columnDescriptions(value: { [key: string]: string }) {
-    this._columnDescriptions = value;
-  }
-  public resetColumnDescriptions() {
-    this._columnDescriptions = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get columnDescriptionsInput() {
-    return this._columnDescriptions;
-  }
+export function agenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesResourceBigqueryResourceToHclTerraform(struct?: AgenticApplicationsAnalystAgentPersonaResourcesBigqueryResourceOutputReference | AgenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesResourceBigqueryResource): any {
+  return agenticApplicationsAnalystAgentPersonaResourcesBigqueryResourceToHclTerraform(struct);
 }
 export interface AgenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesResourceF1Resource {
   /**
@@ -1613,82 +973,12 @@ export interface AgenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGe
   readonly f1Table?: string;
 }
 
-export function agenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesResourceF1ResourceToTerraform(struct?: AgenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesResourceF1ResourceOutputReference | AgenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesResourceF1Resource): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    f1_table: cdktn.stringToTerraform(struct!.f1Table),
-  }
+export function agenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesResourceF1ResourceToTerraform(struct?: AgenticApplicationsAnalystAgentPersonaResourcesF1ResourceOutputReference | AgenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesResourceF1Resource): any {
+  return agenticApplicationsAnalystAgentPersonaResourcesF1ResourceToTerraform(struct);
 }
 
-
-export function agenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesResourceF1ResourceToHclTerraform(struct?: AgenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesResourceF1ResourceOutputReference | AgenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesResourceF1Resource): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    f1_table: {
-      value: cdktn.stringToHclTerraform(struct!.f1Table),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AgenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesResourceF1ResourceOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): AgenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesResourceF1Resource | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._f1Table !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.f1Table = this._f1Table;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AgenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesResourceF1Resource | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._f1Table = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._f1Table = value.f1Table;
-    }
-  }
-
-  // f1_table - computed: false, optional: true, required: false
-  private _f1Table?: string; 
-  public get f1Table() {
-    return this.getStringAttribute('f1_table');
-  }
-  public set f1Table(value: string) {
-    this._f1Table = value;
-  }
-  public resetF1Table() {
-    this._f1Table = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get f1TableInput() {
-    return this._f1Table;
-  }
+export function agenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesResourceF1ResourceToHclTerraform(struct?: AgenticApplicationsAnalystAgentPersonaResourcesF1ResourceOutputReference | AgenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesResourceF1Resource): any {
+  return agenticApplicationsAnalystAgentPersonaResourcesF1ResourceToHclTerraform(struct);
 }
 export interface AgenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesResourceGoogleCloudStorageResource {
   /**
@@ -1711,108 +1001,12 @@ export interface AgenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGe
   readonly googleCloudStorageObject: string;
 }
 
-export function agenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesResourceGoogleCloudStorageResourceToTerraform(struct?: AgenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesResourceGoogleCloudStorageResourceOutputReference | AgenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesResourceGoogleCloudStorageResource): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    file_extension_restrictions: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.fileExtensionRestrictions),
-    google_cloud_storage_object: cdktn.stringToTerraform(struct!.googleCloudStorageObject),
-  }
+export function agenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesResourceGoogleCloudStorageResourceToTerraform(struct?: AgenticApplicationsAnalystAgentPersonaResourcesGoogleCloudStorageResourceOutputReference | AgenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesResourceGoogleCloudStorageResource): any {
+  return agenticApplicationsAnalystAgentPersonaResourcesGoogleCloudStorageResourceToTerraform(struct);
 }
 
-
-export function agenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesResourceGoogleCloudStorageResourceToHclTerraform(struct?: AgenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesResourceGoogleCloudStorageResourceOutputReference | AgenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesResourceGoogleCloudStorageResource): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    file_extension_restrictions: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.fileExtensionRestrictions),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    google_cloud_storage_object: {
-      value: cdktn.stringToHclTerraform(struct!.googleCloudStorageObject),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AgenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesResourceGoogleCloudStorageResourceOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): AgenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesResourceGoogleCloudStorageResource | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._fileExtensionRestrictions !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.fileExtensionRestrictions = this._fileExtensionRestrictions;
-    }
-    if (this._googleCloudStorageObject !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.googleCloudStorageObject = this._googleCloudStorageObject;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AgenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesResourceGoogleCloudStorageResource | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._fileExtensionRestrictions = undefined;
-      this._googleCloudStorageObject = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._fileExtensionRestrictions = value.fileExtensionRestrictions;
-      this._googleCloudStorageObject = value.googleCloudStorageObject;
-    }
-  }
-
-  // file_extension_restrictions - computed: false, optional: true, required: false
-  private _fileExtensionRestrictions?: string[]; 
-  public get fileExtensionRestrictions() {
-    return this.getListAttribute('file_extension_restrictions');
-  }
-  public set fileExtensionRestrictions(value: string[]) {
-    this._fileExtensionRestrictions = value;
-  }
-  public resetFileExtensionRestrictions() {
-    this._fileExtensionRestrictions = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get fileExtensionRestrictionsInput() {
-    return this._fileExtensionRestrictions;
-  }
-
-  // google_cloud_storage_object - computed: false, optional: false, required: true
-  private _googleCloudStorageObject?: string; 
-  public get googleCloudStorageObject() {
-    return this.getStringAttribute('google_cloud_storage_object');
-  }
-  public set googleCloudStorageObject(value: string) {
-    this._googleCloudStorageObject = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get googleCloudStorageObjectInput() {
-    return this._googleCloudStorageObject;
-  }
+export function agenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesResourceGoogleCloudStorageResourceToHclTerraform(struct?: AgenticApplicationsAnalystAgentPersonaResourcesGoogleCloudStorageResourceOutputReference | AgenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesResourceGoogleCloudStorageResource): any {
+  return agenticApplicationsAnalystAgentPersonaResourcesGoogleCloudStorageResourceToHclTerraform(struct);
 }
 export interface AgenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesResourceGoogleDriveResource {
   /**
@@ -1835,111 +1029,12 @@ export interface AgenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGe
   readonly fileReference?: string;
 }
 
-export function agenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesResourceGoogleDriveResourceToTerraform(struct?: AgenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesResourceGoogleDriveResourceOutputReference | AgenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesResourceGoogleDriveResource): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    file_extension_restrictions: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.fileExtensionRestrictions),
-    file_reference: cdktn.stringToTerraform(struct!.fileReference),
-  }
+export function agenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesResourceGoogleDriveResourceToTerraform(struct?: AgenticApplicationsAnalystAgentPersonaResourcesGoogleDriveResourceOutputReference | AgenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesResourceGoogleDriveResource): any {
+  return agenticApplicationsAnalystAgentPersonaResourcesGoogleDriveResourceToTerraform(struct);
 }
 
-
-export function agenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesResourceGoogleDriveResourceToHclTerraform(struct?: AgenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesResourceGoogleDriveResourceOutputReference | AgenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesResourceGoogleDriveResource): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    file_extension_restrictions: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.fileExtensionRestrictions),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    file_reference: {
-      value: cdktn.stringToHclTerraform(struct!.fileReference),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AgenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesResourceGoogleDriveResourceOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): AgenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesResourceGoogleDriveResource | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._fileExtensionRestrictions !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.fileExtensionRestrictions = this._fileExtensionRestrictions;
-    }
-    if (this._fileReference !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.fileReference = this._fileReference;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AgenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesResourceGoogleDriveResource | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._fileExtensionRestrictions = undefined;
-      this._fileReference = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._fileExtensionRestrictions = value.fileExtensionRestrictions;
-      this._fileReference = value.fileReference;
-    }
-  }
-
-  // file_extension_restrictions - computed: false, optional: true, required: false
-  private _fileExtensionRestrictions?: string[]; 
-  public get fileExtensionRestrictions() {
-    return this.getListAttribute('file_extension_restrictions');
-  }
-  public set fileExtensionRestrictions(value: string[]) {
-    this._fileExtensionRestrictions = value;
-  }
-  public resetFileExtensionRestrictions() {
-    this._fileExtensionRestrictions = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get fileExtensionRestrictionsInput() {
-    return this._fileExtensionRestrictions;
-  }
-
-  // file_reference - computed: false, optional: true, required: false
-  private _fileReference?: string; 
-  public get fileReference() {
-    return this.getStringAttribute('file_reference');
-  }
-  public set fileReference(value: string) {
-    this._fileReference = value;
-  }
-  public resetFileReference() {
-    this._fileReference = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get fileReferenceInput() {
-    return this._fileReference;
-  }
+export function agenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesResourceGoogleDriveResourceToHclTerraform(struct?: AgenticApplicationsAnalystAgentPersonaResourcesGoogleDriveResourceOutputReference | AgenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesResourceGoogleDriveResource): any {
+  return agenticApplicationsAnalystAgentPersonaResourcesGoogleDriveResourceToHclTerraform(struct);
 }
 export interface AgenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesResourceRawFileResource {
   /**
@@ -1962,131 +1057,12 @@ export interface AgenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGe
   readonly mimeType: string;
 }
 
-export function agenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesResourceRawFileResourceToTerraform(struct?: AgenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesResourceRawFileResourceOutputReference | AgenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesResourceRawFileResource): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    file_content: cdktn.stringToTerraform(struct!.fileContent),
-    file_title: cdktn.stringToTerraform(struct!.fileTitle),
-    mime_type: cdktn.stringToTerraform(struct!.mimeType),
-  }
+export function agenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesResourceRawFileResourceToTerraform(struct?: AgenticApplicationsAnalystAgentPersonaResourcesRawFileResourceOutputReference | AgenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesResourceRawFileResource): any {
+  return agenticApplicationsAnalystAgentPersonaResourcesRawFileResourceToTerraform(struct);
 }
 
-
-export function agenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesResourceRawFileResourceToHclTerraform(struct?: AgenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesResourceRawFileResourceOutputReference | AgenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesResourceRawFileResource): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    file_content: {
-      value: cdktn.stringToHclTerraform(struct!.fileContent),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    file_title: {
-      value: cdktn.stringToHclTerraform(struct!.fileTitle),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    mime_type: {
-      value: cdktn.stringToHclTerraform(struct!.mimeType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AgenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesResourceRawFileResourceOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): AgenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesResourceRawFileResource | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._fileContent !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.fileContent = this._fileContent;
-    }
-    if (this._fileTitle !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.fileTitle = this._fileTitle;
-    }
-    if (this._mimeType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.mimeType = this._mimeType;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AgenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesResourceRawFileResource | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._fileContent = undefined;
-      this._fileTitle = undefined;
-      this._mimeType = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._fileContent = value.fileContent;
-      this._fileTitle = value.fileTitle;
-      this._mimeType = value.mimeType;
-    }
-  }
-
-  // file_content - computed: false, optional: false, required: true
-  private _fileContent?: string; 
-  public get fileContent() {
-    return this.getStringAttribute('file_content');
-  }
-  public set fileContent(value: string) {
-    this._fileContent = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get fileContentInput() {
-    return this._fileContent;
-  }
-
-  // file_title - computed: false, optional: false, required: true
-  private _fileTitle?: string; 
-  public get fileTitle() {
-    return this.getStringAttribute('file_title');
-  }
-  public set fileTitle(value: string) {
-    this._fileTitle = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get fileTitleInput() {
-    return this._fileTitle;
-  }
-
-  // mime_type - computed: false, optional: false, required: true
-  private _mimeType?: string; 
-  public get mimeType() {
-    return this.getStringAttribute('mime_type');
-  }
-  public set mimeType(value: string) {
-    this._mimeType = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get mimeTypeInput() {
-    return this._mimeType;
-  }
+export function agenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesResourceRawFileResourceToHclTerraform(struct?: AgenticApplicationsAnalystAgentPersonaResourcesRawFileResourceOutputReference | AgenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesResourceRawFileResource): any {
+  return agenticApplicationsAnalystAgentPersonaResourcesRawFileResourceToHclTerraform(struct);
 }
 export interface AgenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesResource {
   /**
@@ -2143,285 +1119,12 @@ export interface AgenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGe
   readonly rawFileResource?: AgenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesResourceRawFileResource;
 }
 
-export function agenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesResourceToTerraform(struct?: AgenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesResourceOutputReference | AgenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesResource): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    display_label: cdktn.stringToTerraform(struct!.displayLabel),
-    model_description: cdktn.stringToTerraform(struct!.modelDescription),
-    use_rag: cdktn.booleanToTerraform(struct!.useRag),
-    bigquery_resource: agenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesResourceBigqueryResourceToTerraform(struct!.bigqueryResource),
-    f1_resource: agenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesResourceF1ResourceToTerraform(struct!.f1Resource),
-    google_cloud_storage_resource: agenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesResourceGoogleCloudStorageResourceToTerraform(struct!.googleCloudStorageResource),
-    google_drive_resource: agenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesResourceGoogleDriveResourceToTerraform(struct!.googleDriveResource),
-    raw_file_resource: agenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesResourceRawFileResourceToTerraform(struct!.rawFileResource),
-  }
+export function agenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesResourceToTerraform(struct?: AgenticApplicationsAnalystAgentPersonaArtifactExamplesResourceOutputReference | AgenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesResource): any {
+  return agenticApplicationsAnalystAgentPersonaArtifactExamplesResourceToTerraform(struct);
 }
 
-
-export function agenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesResourceToHclTerraform(struct?: AgenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesResourceOutputReference | AgenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesResource): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    display_label: {
-      value: cdktn.stringToHclTerraform(struct!.displayLabel),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    model_description: {
-      value: cdktn.stringToHclTerraform(struct!.modelDescription),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    use_rag: {
-      value: cdktn.booleanToHclTerraform(struct!.useRag),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    bigquery_resource: {
-      value: agenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesResourceBigqueryResourceToHclTerraform(struct!.bigqueryResource),
-      isBlock: true,
-      type: "list",
-      storageClassType: "AgenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesResourceBigqueryResourceList",
-    },
-    f1_resource: {
-      value: agenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesResourceF1ResourceToHclTerraform(struct!.f1Resource),
-      isBlock: true,
-      type: "list",
-      storageClassType: "AgenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesResourceF1ResourceList",
-    },
-    google_cloud_storage_resource: {
-      value: agenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesResourceGoogleCloudStorageResourceToHclTerraform(struct!.googleCloudStorageResource),
-      isBlock: true,
-      type: "list",
-      storageClassType: "AgenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesResourceGoogleCloudStorageResourceList",
-    },
-    google_drive_resource: {
-      value: agenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesResourceGoogleDriveResourceToHclTerraform(struct!.googleDriveResource),
-      isBlock: true,
-      type: "list",
-      storageClassType: "AgenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesResourceGoogleDriveResourceList",
-    },
-    raw_file_resource: {
-      value: agenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesResourceRawFileResourceToHclTerraform(struct!.rawFileResource),
-      isBlock: true,
-      type: "list",
-      storageClassType: "AgenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesResourceRawFileResourceList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AgenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesResourceOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): AgenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesResource | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._displayLabel !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.displayLabel = this._displayLabel;
-    }
-    if (this._modelDescription !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.modelDescription = this._modelDescription;
-    }
-    if (this._useRag !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.useRag = this._useRag;
-    }
-    if (this._bigqueryResource?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bigqueryResource = this._bigqueryResource?.internalValue;
-    }
-    if (this._f1Resource?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.f1Resource = this._f1Resource?.internalValue;
-    }
-    if (this._googleCloudStorageResource?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.googleCloudStorageResource = this._googleCloudStorageResource?.internalValue;
-    }
-    if (this._googleDriveResource?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.googleDriveResource = this._googleDriveResource?.internalValue;
-    }
-    if (this._rawFileResource?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.rawFileResource = this._rawFileResource?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AgenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesResource | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._displayLabel = undefined;
-      this._modelDescription = undefined;
-      this._useRag = undefined;
-      this._bigqueryResource.internalValue = undefined;
-      this._f1Resource.internalValue = undefined;
-      this._googleCloudStorageResource.internalValue = undefined;
-      this._googleDriveResource.internalValue = undefined;
-      this._rawFileResource.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._displayLabel = value.displayLabel;
-      this._modelDescription = value.modelDescription;
-      this._useRag = value.useRag;
-      this._bigqueryResource.internalValue = value.bigqueryResource;
-      this._f1Resource.internalValue = value.f1Resource;
-      this._googleCloudStorageResource.internalValue = value.googleCloudStorageResource;
-      this._googleDriveResource.internalValue = value.googleDriveResource;
-      this._rawFileResource.internalValue = value.rawFileResource;
-    }
-  }
-
-  // display_label - computed: false, optional: true, required: false
-  private _displayLabel?: string; 
-  public get displayLabel() {
-    return this.getStringAttribute('display_label');
-  }
-  public set displayLabel(value: string) {
-    this._displayLabel = value;
-  }
-  public resetDisplayLabel() {
-    this._displayLabel = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get displayLabelInput() {
-    return this._displayLabel;
-  }
-
-  // model_description - computed: false, optional: true, required: false
-  private _modelDescription?: string; 
-  public get modelDescription() {
-    return this.getStringAttribute('model_description');
-  }
-  public set modelDescription(value: string) {
-    this._modelDescription = value;
-  }
-  public resetModelDescription() {
-    this._modelDescription = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get modelDescriptionInput() {
-    return this._modelDescription;
-  }
-
-  // use_rag - computed: false, optional: true, required: false
-  private _useRag?: boolean | cdktn.IResolvable; 
-  public get useRag() {
-    return this.getBooleanAttribute('use_rag');
-  }
-  public set useRag(value: boolean | cdktn.IResolvable) {
-    this._useRag = value;
-  }
-  public resetUseRag() {
-    this._useRag = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get useRagInput() {
-    return this._useRag;
-  }
-
-  // bigquery_resource - computed: false, optional: true, required: false
-  private _bigqueryResource = new AgenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesResourceBigqueryResourceOutputReference(this, "bigquery_resource");
-  public get bigqueryResource() {
-    return this._bigqueryResource;
-  }
-  public putBigqueryResource(value: AgenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesResourceBigqueryResource) {
-    this._bigqueryResource.internalValue = value;
-  }
-  public resetBigqueryResource() {
-    this._bigqueryResource.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bigqueryResourceInput() {
-    return this._bigqueryResource.internalValue;
-  }
-
-  // f1_resource - computed: false, optional: true, required: false
-  private _f1Resource = new AgenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesResourceF1ResourceOutputReference(this, "f1_resource");
-  public get f1Resource() {
-    return this._f1Resource;
-  }
-  public putF1Resource(value: AgenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesResourceF1Resource) {
-    this._f1Resource.internalValue = value;
-  }
-  public resetF1Resource() {
-    this._f1Resource.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get f1ResourceInput() {
-    return this._f1Resource.internalValue;
-  }
-
-  // google_cloud_storage_resource - computed: false, optional: true, required: false
-  private _googleCloudStorageResource = new AgenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesResourceGoogleCloudStorageResourceOutputReference(this, "google_cloud_storage_resource");
-  public get googleCloudStorageResource() {
-    return this._googleCloudStorageResource;
-  }
-  public putGoogleCloudStorageResource(value: AgenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesResourceGoogleCloudStorageResource) {
-    this._googleCloudStorageResource.internalValue = value;
-  }
-  public resetGoogleCloudStorageResource() {
-    this._googleCloudStorageResource.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get googleCloudStorageResourceInput() {
-    return this._googleCloudStorageResource.internalValue;
-  }
-
-  // google_drive_resource - computed: false, optional: true, required: false
-  private _googleDriveResource = new AgenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesResourceGoogleDriveResourceOutputReference(this, "google_drive_resource");
-  public get googleDriveResource() {
-    return this._googleDriveResource;
-  }
-  public putGoogleDriveResource(value: AgenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesResourceGoogleDriveResource) {
-    this._googleDriveResource.internalValue = value;
-  }
-  public resetGoogleDriveResource() {
-    this._googleDriveResource.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get googleDriveResourceInput() {
-    return this._googleDriveResource.internalValue;
-  }
-
-  // raw_file_resource - computed: false, optional: true, required: false
-  private _rawFileResource = new AgenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesResourceRawFileResourceOutputReference(this, "raw_file_resource");
-  public get rawFileResource() {
-    return this._rawFileResource;
-  }
-  public putRawFileResource(value: AgenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesResourceRawFileResource) {
-    this._rawFileResource.internalValue = value;
-  }
-  public resetRawFileResource() {
-    this._rawFileResource.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get rawFileResourceInput() {
-    return this._rawFileResource.internalValue;
-  }
+export function agenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesResourceToHclTerraform(struct?: AgenticApplicationsAnalystAgentPersonaArtifactExamplesResourceOutputReference | AgenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesResource): any {
+  return agenticApplicationsAnalystAgentPersonaArtifactExamplesResourceToHclTerraform(struct);
 }
 export interface AgenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamples {
   /**
@@ -2433,110 +1136,11 @@ export interface AgenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGe
 }
 
 export function agenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesToTerraform(struct?: AgenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamples | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    resource: agenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesResourceToTerraform(struct!.resource),
-  }
+  return agenticApplicationsAnalystAgentPersonaArtifactExamplesToTerraform(struct);
 }
-
 
 export function agenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesToHclTerraform(struct?: AgenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamples | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    resource: {
-      value: agenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesResourceToHclTerraform(struct!.resource),
-      isBlock: true,
-      type: "list",
-      storageClassType: "AgenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesResourceList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AgenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): AgenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamples | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._resource?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.resource = this._resource?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AgenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamples | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._resource.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._resource.internalValue = value.resource;
-    }
-  }
-
-  // resource - computed: false, optional: false, required: true
-  private _resource = new AgenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesResourceOutputReference(this, "resource");
-  public get resource() {
-    return this._resource;
-  }
-  public putResource(value: AgenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesResource) {
-    this._resource.internalValue = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get resourceInput() {
-    return this._resource.internalValue;
-  }
-}
-
-export class AgenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesList extends cdktn.ComplexList {
-  public internalValue? : AgenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamples[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): AgenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesOutputReference {
-    return new AgenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return agenticApplicationsAnalystAgentPersonaArtifactExamplesToHclTerraform(struct);
 }
 export interface AgenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptions {
   /**
@@ -2564,7 +1168,7 @@ export function agenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGen
   }
   return {
     export_format: cdktn.stringToTerraform(struct!.exportFormat),
-    document_examples: cdktn.listMapper(agenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesToTerraform, true)(struct!.documentExamples),
+    document_examples: cdktn.listMapper(agenticApplicationsAnalystAgentPersonaArtifactExamplesToTerraform, true)(struct!.documentExamples),
   }
 }
 
@@ -2582,10 +1186,10 @@ export function agenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGen
       storageClassType: "string",
     },
     document_examples: {
-      value: cdktn.listMapperHcl(agenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesToHclTerraform, true)(struct!.documentExamples),
+      value: cdktn.listMapperHcl(agenticApplicationsAnalystAgentPersonaArtifactExamplesToHclTerraform, true)(struct!.documentExamples),
       isBlock: true,
       type: "list",
-      storageClassType: "AgenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesList",
+      storageClassType: "AgenticApplicationsAnalystAgentPersonaArtifactExamplesList",
     },
   };
 
@@ -2648,7 +1252,7 @@ export class AgenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenera
   }
 
   // document_examples - computed: false, optional: true, required: false
-  private _documentExamples = new AgenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamplesList(this, "document_examples", false);
+  private _documentExamples = new AgenticApplicationsAnalystAgentPersonaArtifactExamplesList(this, "document_examples", false);
   public get documentExamples() {
     return this._documentExamples;
   }
@@ -2659,7 +1263,7 @@ export class AgenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenera
     this._documentExamples.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get documentExamplesInput() {
+  public get documentExamplesInput(): AgenticApplicationsAnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExamples[] | cdktn.IResolvable | undefined {
     return this._documentExamples.internalValue;
   }
 }
@@ -2850,140 +1454,12 @@ export interface AgenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGener
   readonly columnDescriptions?: { [key: string]: string };
 }
 
-export function agenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesResourceBigqueryResourceToTerraform(struct?: AgenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesResourceBigqueryResourceOutputReference | AgenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesResourceBigqueryResource): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    bigquery_dataset: cdktn.stringToTerraform(struct!.bigqueryDataset),
-    bigquery_table: cdktn.stringToTerraform(struct!.bigqueryTable),
-    column_descriptions: cdktn.hashMapper(cdktn.stringToTerraform)(struct!.columnDescriptions),
-  }
+export function agenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesResourceBigqueryResourceToTerraform(struct?: AgenticApplicationsAnalystAgentPersonaResourcesBigqueryResourceOutputReference | AgenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesResourceBigqueryResource): any {
+  return agenticApplicationsAnalystAgentPersonaResourcesBigqueryResourceToTerraform(struct);
 }
 
-
-export function agenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesResourceBigqueryResourceToHclTerraform(struct?: AgenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesResourceBigqueryResourceOutputReference | AgenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesResourceBigqueryResource): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    bigquery_dataset: {
-      value: cdktn.stringToHclTerraform(struct!.bigqueryDataset),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    bigquery_table: {
-      value: cdktn.stringToHclTerraform(struct!.bigqueryTable),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    column_descriptions: {
-      value: cdktn.hashMapperHcl(cdktn.stringToHclTerraform)(struct!.columnDescriptions),
-      isBlock: false,
-      type: "map",
-      storageClassType: "stringMap",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AgenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesResourceBigqueryResourceOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): AgenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesResourceBigqueryResource | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._bigqueryDataset !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bigqueryDataset = this._bigqueryDataset;
-    }
-    if (this._bigqueryTable !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bigqueryTable = this._bigqueryTable;
-    }
-    if (this._columnDescriptions !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.columnDescriptions = this._columnDescriptions;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AgenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesResourceBigqueryResource | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._bigqueryDataset = undefined;
-      this._bigqueryTable = undefined;
-      this._columnDescriptions = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._bigqueryDataset = value.bigqueryDataset;
-      this._bigqueryTable = value.bigqueryTable;
-      this._columnDescriptions = value.columnDescriptions;
-    }
-  }
-
-  // bigquery_dataset - computed: false, optional: true, required: false
-  private _bigqueryDataset?: string; 
-  public get bigqueryDataset() {
-    return this.getStringAttribute('bigquery_dataset');
-  }
-  public set bigqueryDataset(value: string) {
-    this._bigqueryDataset = value;
-  }
-  public resetBigqueryDataset() {
-    this._bigqueryDataset = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bigqueryDatasetInput() {
-    return this._bigqueryDataset;
-  }
-
-  // bigquery_table - computed: false, optional: true, required: false
-  private _bigqueryTable?: string; 
-  public get bigqueryTable() {
-    return this.getStringAttribute('bigquery_table');
-  }
-  public set bigqueryTable(value: string) {
-    this._bigqueryTable = value;
-  }
-  public resetBigqueryTable() {
-    this._bigqueryTable = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bigqueryTableInput() {
-    return this._bigqueryTable;
-  }
-
-  // column_descriptions - computed: false, optional: true, required: false
-  private _columnDescriptions?: { [key: string]: string }; 
-  public get columnDescriptions() {
-    return this.getStringMapAttribute('column_descriptions');
-  }
-  public set columnDescriptions(value: { [key: string]: string }) {
-    this._columnDescriptions = value;
-  }
-  public resetColumnDescriptions() {
-    this._columnDescriptions = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get columnDescriptionsInput() {
-    return this._columnDescriptions;
-  }
+export function agenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesResourceBigqueryResourceToHclTerraform(struct?: AgenticApplicationsAnalystAgentPersonaResourcesBigqueryResourceOutputReference | AgenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesResourceBigqueryResource): any {
+  return agenticApplicationsAnalystAgentPersonaResourcesBigqueryResourceToHclTerraform(struct);
 }
 export interface AgenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesResourceF1Resource {
   /**
@@ -2997,82 +1473,12 @@ export interface AgenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGener
   readonly f1Table?: string;
 }
 
-export function agenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesResourceF1ResourceToTerraform(struct?: AgenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesResourceF1ResourceOutputReference | AgenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesResourceF1Resource): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    f1_table: cdktn.stringToTerraform(struct!.f1Table),
-  }
+export function agenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesResourceF1ResourceToTerraform(struct?: AgenticApplicationsAnalystAgentPersonaResourcesF1ResourceOutputReference | AgenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesResourceF1Resource): any {
+  return agenticApplicationsAnalystAgentPersonaResourcesF1ResourceToTerraform(struct);
 }
 
-
-export function agenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesResourceF1ResourceToHclTerraform(struct?: AgenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesResourceF1ResourceOutputReference | AgenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesResourceF1Resource): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    f1_table: {
-      value: cdktn.stringToHclTerraform(struct!.f1Table),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AgenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesResourceF1ResourceOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): AgenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesResourceF1Resource | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._f1Table !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.f1Table = this._f1Table;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AgenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesResourceF1Resource | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._f1Table = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._f1Table = value.f1Table;
-    }
-  }
-
-  // f1_table - computed: false, optional: true, required: false
-  private _f1Table?: string; 
-  public get f1Table() {
-    return this.getStringAttribute('f1_table');
-  }
-  public set f1Table(value: string) {
-    this._f1Table = value;
-  }
-  public resetF1Table() {
-    this._f1Table = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get f1TableInput() {
-    return this._f1Table;
-  }
+export function agenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesResourceF1ResourceToHclTerraform(struct?: AgenticApplicationsAnalystAgentPersonaResourcesF1ResourceOutputReference | AgenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesResourceF1Resource): any {
+  return agenticApplicationsAnalystAgentPersonaResourcesF1ResourceToHclTerraform(struct);
 }
 export interface AgenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesResourceGoogleCloudStorageResource {
   /**
@@ -3095,108 +1501,12 @@ export interface AgenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGener
   readonly googleCloudStorageObject: string;
 }
 
-export function agenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesResourceGoogleCloudStorageResourceToTerraform(struct?: AgenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesResourceGoogleCloudStorageResourceOutputReference | AgenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesResourceGoogleCloudStorageResource): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    file_extension_restrictions: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.fileExtensionRestrictions),
-    google_cloud_storage_object: cdktn.stringToTerraform(struct!.googleCloudStorageObject),
-  }
+export function agenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesResourceGoogleCloudStorageResourceToTerraform(struct?: AgenticApplicationsAnalystAgentPersonaResourcesGoogleCloudStorageResourceOutputReference | AgenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesResourceGoogleCloudStorageResource): any {
+  return agenticApplicationsAnalystAgentPersonaResourcesGoogleCloudStorageResourceToTerraform(struct);
 }
 
-
-export function agenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesResourceGoogleCloudStorageResourceToHclTerraform(struct?: AgenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesResourceGoogleCloudStorageResourceOutputReference | AgenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesResourceGoogleCloudStorageResource): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    file_extension_restrictions: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.fileExtensionRestrictions),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    google_cloud_storage_object: {
-      value: cdktn.stringToHclTerraform(struct!.googleCloudStorageObject),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AgenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesResourceGoogleCloudStorageResourceOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): AgenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesResourceGoogleCloudStorageResource | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._fileExtensionRestrictions !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.fileExtensionRestrictions = this._fileExtensionRestrictions;
-    }
-    if (this._googleCloudStorageObject !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.googleCloudStorageObject = this._googleCloudStorageObject;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AgenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesResourceGoogleCloudStorageResource | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._fileExtensionRestrictions = undefined;
-      this._googleCloudStorageObject = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._fileExtensionRestrictions = value.fileExtensionRestrictions;
-      this._googleCloudStorageObject = value.googleCloudStorageObject;
-    }
-  }
-
-  // file_extension_restrictions - computed: false, optional: true, required: false
-  private _fileExtensionRestrictions?: string[]; 
-  public get fileExtensionRestrictions() {
-    return this.getListAttribute('file_extension_restrictions');
-  }
-  public set fileExtensionRestrictions(value: string[]) {
-    this._fileExtensionRestrictions = value;
-  }
-  public resetFileExtensionRestrictions() {
-    this._fileExtensionRestrictions = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get fileExtensionRestrictionsInput() {
-    return this._fileExtensionRestrictions;
-  }
-
-  // google_cloud_storage_object - computed: false, optional: false, required: true
-  private _googleCloudStorageObject?: string; 
-  public get googleCloudStorageObject() {
-    return this.getStringAttribute('google_cloud_storage_object');
-  }
-  public set googleCloudStorageObject(value: string) {
-    this._googleCloudStorageObject = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get googleCloudStorageObjectInput() {
-    return this._googleCloudStorageObject;
-  }
+export function agenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesResourceGoogleCloudStorageResourceToHclTerraform(struct?: AgenticApplicationsAnalystAgentPersonaResourcesGoogleCloudStorageResourceOutputReference | AgenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesResourceGoogleCloudStorageResource): any {
+  return agenticApplicationsAnalystAgentPersonaResourcesGoogleCloudStorageResourceToHclTerraform(struct);
 }
 export interface AgenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesResourceGoogleDriveResource {
   /**
@@ -3219,111 +1529,12 @@ export interface AgenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGener
   readonly fileReference?: string;
 }
 
-export function agenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesResourceGoogleDriveResourceToTerraform(struct?: AgenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesResourceGoogleDriveResourceOutputReference | AgenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesResourceGoogleDriveResource): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    file_extension_restrictions: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.fileExtensionRestrictions),
-    file_reference: cdktn.stringToTerraform(struct!.fileReference),
-  }
+export function agenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesResourceGoogleDriveResourceToTerraform(struct?: AgenticApplicationsAnalystAgentPersonaResourcesGoogleDriveResourceOutputReference | AgenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesResourceGoogleDriveResource): any {
+  return agenticApplicationsAnalystAgentPersonaResourcesGoogleDriveResourceToTerraform(struct);
 }
 
-
-export function agenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesResourceGoogleDriveResourceToHclTerraform(struct?: AgenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesResourceGoogleDriveResourceOutputReference | AgenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesResourceGoogleDriveResource): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    file_extension_restrictions: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.fileExtensionRestrictions),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    file_reference: {
-      value: cdktn.stringToHclTerraform(struct!.fileReference),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AgenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesResourceGoogleDriveResourceOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): AgenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesResourceGoogleDriveResource | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._fileExtensionRestrictions !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.fileExtensionRestrictions = this._fileExtensionRestrictions;
-    }
-    if (this._fileReference !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.fileReference = this._fileReference;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AgenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesResourceGoogleDriveResource | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._fileExtensionRestrictions = undefined;
-      this._fileReference = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._fileExtensionRestrictions = value.fileExtensionRestrictions;
-      this._fileReference = value.fileReference;
-    }
-  }
-
-  // file_extension_restrictions - computed: false, optional: true, required: false
-  private _fileExtensionRestrictions?: string[]; 
-  public get fileExtensionRestrictions() {
-    return this.getListAttribute('file_extension_restrictions');
-  }
-  public set fileExtensionRestrictions(value: string[]) {
-    this._fileExtensionRestrictions = value;
-  }
-  public resetFileExtensionRestrictions() {
-    this._fileExtensionRestrictions = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get fileExtensionRestrictionsInput() {
-    return this._fileExtensionRestrictions;
-  }
-
-  // file_reference - computed: false, optional: true, required: false
-  private _fileReference?: string; 
-  public get fileReference() {
-    return this.getStringAttribute('file_reference');
-  }
-  public set fileReference(value: string) {
-    this._fileReference = value;
-  }
-  public resetFileReference() {
-    this._fileReference = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get fileReferenceInput() {
-    return this._fileReference;
-  }
+export function agenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesResourceGoogleDriveResourceToHclTerraform(struct?: AgenticApplicationsAnalystAgentPersonaResourcesGoogleDriveResourceOutputReference | AgenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesResourceGoogleDriveResource): any {
+  return agenticApplicationsAnalystAgentPersonaResourcesGoogleDriveResourceToHclTerraform(struct);
 }
 export interface AgenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesResourceRawFileResource {
   /**
@@ -3346,131 +1557,12 @@ export interface AgenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGener
   readonly mimeType: string;
 }
 
-export function agenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesResourceRawFileResourceToTerraform(struct?: AgenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesResourceRawFileResourceOutputReference | AgenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesResourceRawFileResource): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    file_content: cdktn.stringToTerraform(struct!.fileContent),
-    file_title: cdktn.stringToTerraform(struct!.fileTitle),
-    mime_type: cdktn.stringToTerraform(struct!.mimeType),
-  }
+export function agenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesResourceRawFileResourceToTerraform(struct?: AgenticApplicationsAnalystAgentPersonaResourcesRawFileResourceOutputReference | AgenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesResourceRawFileResource): any {
+  return agenticApplicationsAnalystAgentPersonaResourcesRawFileResourceToTerraform(struct);
 }
 
-
-export function agenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesResourceRawFileResourceToHclTerraform(struct?: AgenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesResourceRawFileResourceOutputReference | AgenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesResourceRawFileResource): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    file_content: {
-      value: cdktn.stringToHclTerraform(struct!.fileContent),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    file_title: {
-      value: cdktn.stringToHclTerraform(struct!.fileTitle),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    mime_type: {
-      value: cdktn.stringToHclTerraform(struct!.mimeType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AgenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesResourceRawFileResourceOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): AgenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesResourceRawFileResource | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._fileContent !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.fileContent = this._fileContent;
-    }
-    if (this._fileTitle !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.fileTitle = this._fileTitle;
-    }
-    if (this._mimeType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.mimeType = this._mimeType;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AgenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesResourceRawFileResource | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._fileContent = undefined;
-      this._fileTitle = undefined;
-      this._mimeType = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._fileContent = value.fileContent;
-      this._fileTitle = value.fileTitle;
-      this._mimeType = value.mimeType;
-    }
-  }
-
-  // file_content - computed: false, optional: false, required: true
-  private _fileContent?: string; 
-  public get fileContent() {
-    return this.getStringAttribute('file_content');
-  }
-  public set fileContent(value: string) {
-    this._fileContent = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get fileContentInput() {
-    return this._fileContent;
-  }
-
-  // file_title - computed: false, optional: false, required: true
-  private _fileTitle?: string; 
-  public get fileTitle() {
-    return this.getStringAttribute('file_title');
-  }
-  public set fileTitle(value: string) {
-    this._fileTitle = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get fileTitleInput() {
-    return this._fileTitle;
-  }
-
-  // mime_type - computed: false, optional: false, required: true
-  private _mimeType?: string; 
-  public get mimeType() {
-    return this.getStringAttribute('mime_type');
-  }
-  public set mimeType(value: string) {
-    this._mimeType = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get mimeTypeInput() {
-    return this._mimeType;
-  }
+export function agenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesResourceRawFileResourceToHclTerraform(struct?: AgenticApplicationsAnalystAgentPersonaResourcesRawFileResourceOutputReference | AgenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesResourceRawFileResource): any {
+  return agenticApplicationsAnalystAgentPersonaResourcesRawFileResourceToHclTerraform(struct);
 }
 export interface AgenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesResource {
   /**
@@ -3527,285 +1619,12 @@ export interface AgenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGener
   readonly rawFileResource?: AgenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesResourceRawFileResource;
 }
 
-export function agenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesResourceToTerraform(struct?: AgenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesResourceOutputReference | AgenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesResource): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    display_label: cdktn.stringToTerraform(struct!.displayLabel),
-    model_description: cdktn.stringToTerraform(struct!.modelDescription),
-    use_rag: cdktn.booleanToTerraform(struct!.useRag),
-    bigquery_resource: agenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesResourceBigqueryResourceToTerraform(struct!.bigqueryResource),
-    f1_resource: agenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesResourceF1ResourceToTerraform(struct!.f1Resource),
-    google_cloud_storage_resource: agenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesResourceGoogleCloudStorageResourceToTerraform(struct!.googleCloudStorageResource),
-    google_drive_resource: agenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesResourceGoogleDriveResourceToTerraform(struct!.googleDriveResource),
-    raw_file_resource: agenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesResourceRawFileResourceToTerraform(struct!.rawFileResource),
-  }
+export function agenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesResourceToTerraform(struct?: AgenticApplicationsAnalystAgentPersonaArtifactExamplesResourceOutputReference | AgenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesResource): any {
+  return agenticApplicationsAnalystAgentPersonaArtifactExamplesResourceToTerraform(struct);
 }
 
-
-export function agenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesResourceToHclTerraform(struct?: AgenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesResourceOutputReference | AgenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesResource): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    display_label: {
-      value: cdktn.stringToHclTerraform(struct!.displayLabel),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    model_description: {
-      value: cdktn.stringToHclTerraform(struct!.modelDescription),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    use_rag: {
-      value: cdktn.booleanToHclTerraform(struct!.useRag),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    bigquery_resource: {
-      value: agenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesResourceBigqueryResourceToHclTerraform(struct!.bigqueryResource),
-      isBlock: true,
-      type: "list",
-      storageClassType: "AgenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesResourceBigqueryResourceList",
-    },
-    f1_resource: {
-      value: agenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesResourceF1ResourceToHclTerraform(struct!.f1Resource),
-      isBlock: true,
-      type: "list",
-      storageClassType: "AgenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesResourceF1ResourceList",
-    },
-    google_cloud_storage_resource: {
-      value: agenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesResourceGoogleCloudStorageResourceToHclTerraform(struct!.googleCloudStorageResource),
-      isBlock: true,
-      type: "list",
-      storageClassType: "AgenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesResourceGoogleCloudStorageResourceList",
-    },
-    google_drive_resource: {
-      value: agenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesResourceGoogleDriveResourceToHclTerraform(struct!.googleDriveResource),
-      isBlock: true,
-      type: "list",
-      storageClassType: "AgenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesResourceGoogleDriveResourceList",
-    },
-    raw_file_resource: {
-      value: agenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesResourceRawFileResourceToHclTerraform(struct!.rawFileResource),
-      isBlock: true,
-      type: "list",
-      storageClassType: "AgenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesResourceRawFileResourceList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AgenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesResourceOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): AgenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesResource | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._displayLabel !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.displayLabel = this._displayLabel;
-    }
-    if (this._modelDescription !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.modelDescription = this._modelDescription;
-    }
-    if (this._useRag !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.useRag = this._useRag;
-    }
-    if (this._bigqueryResource?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bigqueryResource = this._bigqueryResource?.internalValue;
-    }
-    if (this._f1Resource?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.f1Resource = this._f1Resource?.internalValue;
-    }
-    if (this._googleCloudStorageResource?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.googleCloudStorageResource = this._googleCloudStorageResource?.internalValue;
-    }
-    if (this._googleDriveResource?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.googleDriveResource = this._googleDriveResource?.internalValue;
-    }
-    if (this._rawFileResource?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.rawFileResource = this._rawFileResource?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AgenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesResource | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._displayLabel = undefined;
-      this._modelDescription = undefined;
-      this._useRag = undefined;
-      this._bigqueryResource.internalValue = undefined;
-      this._f1Resource.internalValue = undefined;
-      this._googleCloudStorageResource.internalValue = undefined;
-      this._googleDriveResource.internalValue = undefined;
-      this._rawFileResource.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._displayLabel = value.displayLabel;
-      this._modelDescription = value.modelDescription;
-      this._useRag = value.useRag;
-      this._bigqueryResource.internalValue = value.bigqueryResource;
-      this._f1Resource.internalValue = value.f1Resource;
-      this._googleCloudStorageResource.internalValue = value.googleCloudStorageResource;
-      this._googleDriveResource.internalValue = value.googleDriveResource;
-      this._rawFileResource.internalValue = value.rawFileResource;
-    }
-  }
-
-  // display_label - computed: false, optional: true, required: false
-  private _displayLabel?: string; 
-  public get displayLabel() {
-    return this.getStringAttribute('display_label');
-  }
-  public set displayLabel(value: string) {
-    this._displayLabel = value;
-  }
-  public resetDisplayLabel() {
-    this._displayLabel = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get displayLabelInput() {
-    return this._displayLabel;
-  }
-
-  // model_description - computed: false, optional: true, required: false
-  private _modelDescription?: string; 
-  public get modelDescription() {
-    return this.getStringAttribute('model_description');
-  }
-  public set modelDescription(value: string) {
-    this._modelDescription = value;
-  }
-  public resetModelDescription() {
-    this._modelDescription = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get modelDescriptionInput() {
-    return this._modelDescription;
-  }
-
-  // use_rag - computed: false, optional: true, required: false
-  private _useRag?: boolean | cdktn.IResolvable; 
-  public get useRag() {
-    return this.getBooleanAttribute('use_rag');
-  }
-  public set useRag(value: boolean | cdktn.IResolvable) {
-    this._useRag = value;
-  }
-  public resetUseRag() {
-    this._useRag = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get useRagInput() {
-    return this._useRag;
-  }
-
-  // bigquery_resource - computed: false, optional: true, required: false
-  private _bigqueryResource = new AgenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesResourceBigqueryResourceOutputReference(this, "bigquery_resource");
-  public get bigqueryResource() {
-    return this._bigqueryResource;
-  }
-  public putBigqueryResource(value: AgenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesResourceBigqueryResource) {
-    this._bigqueryResource.internalValue = value;
-  }
-  public resetBigqueryResource() {
-    this._bigqueryResource.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bigqueryResourceInput() {
-    return this._bigqueryResource.internalValue;
-  }
-
-  // f1_resource - computed: false, optional: true, required: false
-  private _f1Resource = new AgenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesResourceF1ResourceOutputReference(this, "f1_resource");
-  public get f1Resource() {
-    return this._f1Resource;
-  }
-  public putF1Resource(value: AgenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesResourceF1Resource) {
-    this._f1Resource.internalValue = value;
-  }
-  public resetF1Resource() {
-    this._f1Resource.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get f1ResourceInput() {
-    return this._f1Resource.internalValue;
-  }
-
-  // google_cloud_storage_resource - computed: false, optional: true, required: false
-  private _googleCloudStorageResource = new AgenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesResourceGoogleCloudStorageResourceOutputReference(this, "google_cloud_storage_resource");
-  public get googleCloudStorageResource() {
-    return this._googleCloudStorageResource;
-  }
-  public putGoogleCloudStorageResource(value: AgenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesResourceGoogleCloudStorageResource) {
-    this._googleCloudStorageResource.internalValue = value;
-  }
-  public resetGoogleCloudStorageResource() {
-    this._googleCloudStorageResource.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get googleCloudStorageResourceInput() {
-    return this._googleCloudStorageResource.internalValue;
-  }
-
-  // google_drive_resource - computed: false, optional: true, required: false
-  private _googleDriveResource = new AgenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesResourceGoogleDriveResourceOutputReference(this, "google_drive_resource");
-  public get googleDriveResource() {
-    return this._googleDriveResource;
-  }
-  public putGoogleDriveResource(value: AgenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesResourceGoogleDriveResource) {
-    this._googleDriveResource.internalValue = value;
-  }
-  public resetGoogleDriveResource() {
-    this._googleDriveResource.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get googleDriveResourceInput() {
-    return this._googleDriveResource.internalValue;
-  }
-
-  // raw_file_resource - computed: false, optional: true, required: false
-  private _rawFileResource = new AgenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesResourceRawFileResourceOutputReference(this, "raw_file_resource");
-  public get rawFileResource() {
-    return this._rawFileResource;
-  }
-  public putRawFileResource(value: AgenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesResourceRawFileResource) {
-    this._rawFileResource.internalValue = value;
-  }
-  public resetRawFileResource() {
-    this._rawFileResource.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get rawFileResourceInput() {
-    return this._rawFileResource.internalValue;
-  }
+export function agenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesResourceToHclTerraform(struct?: AgenticApplicationsAnalystAgentPersonaArtifactExamplesResourceOutputReference | AgenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesResource): any {
+  return agenticApplicationsAnalystAgentPersonaArtifactExamplesResourceToHclTerraform(struct);
 }
 export interface AgenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamples {
   /**
@@ -3817,110 +1636,11 @@ export interface AgenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGener
 }
 
 export function agenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesToTerraform(struct?: AgenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamples | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    resource: agenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesResourceToTerraform(struct!.resource),
-  }
+  return agenticApplicationsAnalystAgentPersonaArtifactExamplesToTerraform(struct);
 }
-
 
 export function agenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesToHclTerraform(struct?: AgenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamples | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    resource: {
-      value: agenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesResourceToHclTerraform(struct!.resource),
-      isBlock: true,
-      type: "list",
-      storageClassType: "AgenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesResourceList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AgenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): AgenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamples | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._resource?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.resource = this._resource?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AgenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamples | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._resource.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._resource.internalValue = value.resource;
-    }
-  }
-
-  // resource - computed: false, optional: false, required: true
-  private _resource = new AgenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesResourceOutputReference(this, "resource");
-  public get resource() {
-    return this._resource;
-  }
-  public putResource(value: AgenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesResource) {
-    this._resource.internalValue = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get resourceInput() {
-    return this._resource.internalValue;
-  }
-}
-
-export class AgenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesList extends cdktn.ComplexList {
-  public internalValue? : AgenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamples[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): AgenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesOutputReference {
-    return new AgenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return agenticApplicationsAnalystAgentPersonaArtifactExamplesToHclTerraform(struct);
 }
 export interface AgenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptions {
   /**
@@ -3949,7 +1669,7 @@ export function agenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenera
   }
   return {
     export_format: cdktn.stringToTerraform(struct!.exportFormat),
-    slide_examples: cdktn.listMapper(agenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesToTerraform, true)(struct!.slideExamples),
+    slide_examples: cdktn.listMapper(agenticApplicationsAnalystAgentPersonaArtifactExamplesToTerraform, true)(struct!.slideExamples),
   }
 }
 
@@ -3967,10 +1687,10 @@ export function agenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenera
       storageClassType: "string",
     },
     slide_examples: {
-      value: cdktn.listMapperHcl(agenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesToHclTerraform, true)(struct!.slideExamples),
+      value: cdktn.listMapperHcl(agenticApplicationsAnalystAgentPersonaArtifactExamplesToHclTerraform, true)(struct!.slideExamples),
       isBlock: true,
       type: "list",
-      storageClassType: "AgenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesList",
+      storageClassType: "AgenticApplicationsAnalystAgentPersonaArtifactExamplesList",
     },
   };
 
@@ -4033,7 +1753,7 @@ export class AgenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGeneratio
   }
 
   // slide_examples - computed: false, optional: true, required: false
-  private _slideExamples = new AgenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamplesList(this, "slide_examples", false);
+  private _slideExamples = new AgenticApplicationsAnalystAgentPersonaArtifactExamplesList(this, "slide_examples", false);
   public get slideExamples() {
     return this._slideExamples;
   }
@@ -4044,7 +1764,7 @@ export class AgenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGeneratio
     this._slideExamples.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get slideExamplesInput() {
+  public get slideExamplesInput(): AgenticApplicationsAnalystAgentPersonaArtifactsConfigSlideGenerationOptionsSlideExamples[] | cdktn.IResolvable | undefined {
     return this._slideExamples.internalValue;
   }
 }
@@ -4075,140 +1795,12 @@ export interface AgenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizat
   readonly columnDescriptions?: { [key: string]: string };
 }
 
-export function agenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamplesResourceBigqueryResourceToTerraform(struct?: AgenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamplesResourceBigqueryResourceOutputReference | AgenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamplesResourceBigqueryResource): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    bigquery_dataset: cdktn.stringToTerraform(struct!.bigqueryDataset),
-    bigquery_table: cdktn.stringToTerraform(struct!.bigqueryTable),
-    column_descriptions: cdktn.hashMapper(cdktn.stringToTerraform)(struct!.columnDescriptions),
-  }
+export function agenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamplesResourceBigqueryResourceToTerraform(struct?: AgenticApplicationsAnalystAgentPersonaResourcesBigqueryResourceOutputReference | AgenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamplesResourceBigqueryResource): any {
+  return agenticApplicationsAnalystAgentPersonaResourcesBigqueryResourceToTerraform(struct);
 }
 
-
-export function agenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamplesResourceBigqueryResourceToHclTerraform(struct?: AgenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamplesResourceBigqueryResourceOutputReference | AgenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamplesResourceBigqueryResource): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    bigquery_dataset: {
-      value: cdktn.stringToHclTerraform(struct!.bigqueryDataset),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    bigquery_table: {
-      value: cdktn.stringToHclTerraform(struct!.bigqueryTable),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    column_descriptions: {
-      value: cdktn.hashMapperHcl(cdktn.stringToHclTerraform)(struct!.columnDescriptions),
-      isBlock: false,
-      type: "map",
-      storageClassType: "stringMap",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AgenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamplesResourceBigqueryResourceOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): AgenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamplesResourceBigqueryResource | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._bigqueryDataset !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bigqueryDataset = this._bigqueryDataset;
-    }
-    if (this._bigqueryTable !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bigqueryTable = this._bigqueryTable;
-    }
-    if (this._columnDescriptions !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.columnDescriptions = this._columnDescriptions;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AgenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamplesResourceBigqueryResource | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._bigqueryDataset = undefined;
-      this._bigqueryTable = undefined;
-      this._columnDescriptions = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._bigqueryDataset = value.bigqueryDataset;
-      this._bigqueryTable = value.bigqueryTable;
-      this._columnDescriptions = value.columnDescriptions;
-    }
-  }
-
-  // bigquery_dataset - computed: false, optional: true, required: false
-  private _bigqueryDataset?: string; 
-  public get bigqueryDataset() {
-    return this.getStringAttribute('bigquery_dataset');
-  }
-  public set bigqueryDataset(value: string) {
-    this._bigqueryDataset = value;
-  }
-  public resetBigqueryDataset() {
-    this._bigqueryDataset = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bigqueryDatasetInput() {
-    return this._bigqueryDataset;
-  }
-
-  // bigquery_table - computed: false, optional: true, required: false
-  private _bigqueryTable?: string; 
-  public get bigqueryTable() {
-    return this.getStringAttribute('bigquery_table');
-  }
-  public set bigqueryTable(value: string) {
-    this._bigqueryTable = value;
-  }
-  public resetBigqueryTable() {
-    this._bigqueryTable = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bigqueryTableInput() {
-    return this._bigqueryTable;
-  }
-
-  // column_descriptions - computed: false, optional: true, required: false
-  private _columnDescriptions?: { [key: string]: string }; 
-  public get columnDescriptions() {
-    return this.getStringMapAttribute('column_descriptions');
-  }
-  public set columnDescriptions(value: { [key: string]: string }) {
-    this._columnDescriptions = value;
-  }
-  public resetColumnDescriptions() {
-    this._columnDescriptions = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get columnDescriptionsInput() {
-    return this._columnDescriptions;
-  }
+export function agenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamplesResourceBigqueryResourceToHclTerraform(struct?: AgenticApplicationsAnalystAgentPersonaResourcesBigqueryResourceOutputReference | AgenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamplesResourceBigqueryResource): any {
+  return agenticApplicationsAnalystAgentPersonaResourcesBigqueryResourceToHclTerraform(struct);
 }
 export interface AgenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamplesResourceF1Resource {
   /**
@@ -4222,82 +1814,12 @@ export interface AgenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizat
   readonly f1Table?: string;
 }
 
-export function agenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamplesResourceF1ResourceToTerraform(struct?: AgenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamplesResourceF1ResourceOutputReference | AgenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamplesResourceF1Resource): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    f1_table: cdktn.stringToTerraform(struct!.f1Table),
-  }
+export function agenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamplesResourceF1ResourceToTerraform(struct?: AgenticApplicationsAnalystAgentPersonaResourcesF1ResourceOutputReference | AgenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamplesResourceF1Resource): any {
+  return agenticApplicationsAnalystAgentPersonaResourcesF1ResourceToTerraform(struct);
 }
 
-
-export function agenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamplesResourceF1ResourceToHclTerraform(struct?: AgenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamplesResourceF1ResourceOutputReference | AgenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamplesResourceF1Resource): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    f1_table: {
-      value: cdktn.stringToHclTerraform(struct!.f1Table),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AgenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamplesResourceF1ResourceOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): AgenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamplesResourceF1Resource | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._f1Table !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.f1Table = this._f1Table;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AgenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamplesResourceF1Resource | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._f1Table = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._f1Table = value.f1Table;
-    }
-  }
-
-  // f1_table - computed: false, optional: true, required: false
-  private _f1Table?: string; 
-  public get f1Table() {
-    return this.getStringAttribute('f1_table');
-  }
-  public set f1Table(value: string) {
-    this._f1Table = value;
-  }
-  public resetF1Table() {
-    this._f1Table = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get f1TableInput() {
-    return this._f1Table;
-  }
+export function agenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamplesResourceF1ResourceToHclTerraform(struct?: AgenticApplicationsAnalystAgentPersonaResourcesF1ResourceOutputReference | AgenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamplesResourceF1Resource): any {
+  return agenticApplicationsAnalystAgentPersonaResourcesF1ResourceToHclTerraform(struct);
 }
 export interface AgenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamplesResourceGoogleCloudStorageResource {
   /**
@@ -4320,108 +1842,12 @@ export interface AgenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizat
   readonly googleCloudStorageObject: string;
 }
 
-export function agenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamplesResourceGoogleCloudStorageResourceToTerraform(struct?: AgenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamplesResourceGoogleCloudStorageResourceOutputReference | AgenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamplesResourceGoogleCloudStorageResource): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    file_extension_restrictions: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.fileExtensionRestrictions),
-    google_cloud_storage_object: cdktn.stringToTerraform(struct!.googleCloudStorageObject),
-  }
+export function agenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamplesResourceGoogleCloudStorageResourceToTerraform(struct?: AgenticApplicationsAnalystAgentPersonaResourcesGoogleCloudStorageResourceOutputReference | AgenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamplesResourceGoogleCloudStorageResource): any {
+  return agenticApplicationsAnalystAgentPersonaResourcesGoogleCloudStorageResourceToTerraform(struct);
 }
 
-
-export function agenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamplesResourceGoogleCloudStorageResourceToHclTerraform(struct?: AgenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamplesResourceGoogleCloudStorageResourceOutputReference | AgenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamplesResourceGoogleCloudStorageResource): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    file_extension_restrictions: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.fileExtensionRestrictions),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    google_cloud_storage_object: {
-      value: cdktn.stringToHclTerraform(struct!.googleCloudStorageObject),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AgenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamplesResourceGoogleCloudStorageResourceOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): AgenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamplesResourceGoogleCloudStorageResource | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._fileExtensionRestrictions !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.fileExtensionRestrictions = this._fileExtensionRestrictions;
-    }
-    if (this._googleCloudStorageObject !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.googleCloudStorageObject = this._googleCloudStorageObject;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AgenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamplesResourceGoogleCloudStorageResource | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._fileExtensionRestrictions = undefined;
-      this._googleCloudStorageObject = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._fileExtensionRestrictions = value.fileExtensionRestrictions;
-      this._googleCloudStorageObject = value.googleCloudStorageObject;
-    }
-  }
-
-  // file_extension_restrictions - computed: false, optional: true, required: false
-  private _fileExtensionRestrictions?: string[]; 
-  public get fileExtensionRestrictions() {
-    return this.getListAttribute('file_extension_restrictions');
-  }
-  public set fileExtensionRestrictions(value: string[]) {
-    this._fileExtensionRestrictions = value;
-  }
-  public resetFileExtensionRestrictions() {
-    this._fileExtensionRestrictions = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get fileExtensionRestrictionsInput() {
-    return this._fileExtensionRestrictions;
-  }
-
-  // google_cloud_storage_object - computed: false, optional: false, required: true
-  private _googleCloudStorageObject?: string; 
-  public get googleCloudStorageObject() {
-    return this.getStringAttribute('google_cloud_storage_object');
-  }
-  public set googleCloudStorageObject(value: string) {
-    this._googleCloudStorageObject = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get googleCloudStorageObjectInput() {
-    return this._googleCloudStorageObject;
-  }
+export function agenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamplesResourceGoogleCloudStorageResourceToHclTerraform(struct?: AgenticApplicationsAnalystAgentPersonaResourcesGoogleCloudStorageResourceOutputReference | AgenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamplesResourceGoogleCloudStorageResource): any {
+  return agenticApplicationsAnalystAgentPersonaResourcesGoogleCloudStorageResourceToHclTerraform(struct);
 }
 export interface AgenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamplesResourceGoogleDriveResource {
   /**
@@ -4444,111 +1870,12 @@ export interface AgenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizat
   readonly fileReference?: string;
 }
 
-export function agenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamplesResourceGoogleDriveResourceToTerraform(struct?: AgenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamplesResourceGoogleDriveResourceOutputReference | AgenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamplesResourceGoogleDriveResource): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    file_extension_restrictions: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.fileExtensionRestrictions),
-    file_reference: cdktn.stringToTerraform(struct!.fileReference),
-  }
+export function agenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamplesResourceGoogleDriveResourceToTerraform(struct?: AgenticApplicationsAnalystAgentPersonaResourcesGoogleDriveResourceOutputReference | AgenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamplesResourceGoogleDriveResource): any {
+  return agenticApplicationsAnalystAgentPersonaResourcesGoogleDriveResourceToTerraform(struct);
 }
 
-
-export function agenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamplesResourceGoogleDriveResourceToHclTerraform(struct?: AgenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamplesResourceGoogleDriveResourceOutputReference | AgenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamplesResourceGoogleDriveResource): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    file_extension_restrictions: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.fileExtensionRestrictions),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    file_reference: {
-      value: cdktn.stringToHclTerraform(struct!.fileReference),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AgenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamplesResourceGoogleDriveResourceOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): AgenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamplesResourceGoogleDriveResource | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._fileExtensionRestrictions !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.fileExtensionRestrictions = this._fileExtensionRestrictions;
-    }
-    if (this._fileReference !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.fileReference = this._fileReference;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AgenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamplesResourceGoogleDriveResource | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._fileExtensionRestrictions = undefined;
-      this._fileReference = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._fileExtensionRestrictions = value.fileExtensionRestrictions;
-      this._fileReference = value.fileReference;
-    }
-  }
-
-  // file_extension_restrictions - computed: false, optional: true, required: false
-  private _fileExtensionRestrictions?: string[]; 
-  public get fileExtensionRestrictions() {
-    return this.getListAttribute('file_extension_restrictions');
-  }
-  public set fileExtensionRestrictions(value: string[]) {
-    this._fileExtensionRestrictions = value;
-  }
-  public resetFileExtensionRestrictions() {
-    this._fileExtensionRestrictions = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get fileExtensionRestrictionsInput() {
-    return this._fileExtensionRestrictions;
-  }
-
-  // file_reference - computed: false, optional: true, required: false
-  private _fileReference?: string; 
-  public get fileReference() {
-    return this.getStringAttribute('file_reference');
-  }
-  public set fileReference(value: string) {
-    this._fileReference = value;
-  }
-  public resetFileReference() {
-    this._fileReference = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get fileReferenceInput() {
-    return this._fileReference;
-  }
+export function agenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamplesResourceGoogleDriveResourceToHclTerraform(struct?: AgenticApplicationsAnalystAgentPersonaResourcesGoogleDriveResourceOutputReference | AgenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamplesResourceGoogleDriveResource): any {
+  return agenticApplicationsAnalystAgentPersonaResourcesGoogleDriveResourceToHclTerraform(struct);
 }
 export interface AgenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamplesResourceRawFileResource {
   /**
@@ -4571,131 +1898,12 @@ export interface AgenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizat
   readonly mimeType: string;
 }
 
-export function agenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamplesResourceRawFileResourceToTerraform(struct?: AgenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamplesResourceRawFileResourceOutputReference | AgenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamplesResourceRawFileResource): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    file_content: cdktn.stringToTerraform(struct!.fileContent),
-    file_title: cdktn.stringToTerraform(struct!.fileTitle),
-    mime_type: cdktn.stringToTerraform(struct!.mimeType),
-  }
+export function agenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamplesResourceRawFileResourceToTerraform(struct?: AgenticApplicationsAnalystAgentPersonaResourcesRawFileResourceOutputReference | AgenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamplesResourceRawFileResource): any {
+  return agenticApplicationsAnalystAgentPersonaResourcesRawFileResourceToTerraform(struct);
 }
 
-
-export function agenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamplesResourceRawFileResourceToHclTerraform(struct?: AgenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamplesResourceRawFileResourceOutputReference | AgenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamplesResourceRawFileResource): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    file_content: {
-      value: cdktn.stringToHclTerraform(struct!.fileContent),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    file_title: {
-      value: cdktn.stringToHclTerraform(struct!.fileTitle),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    mime_type: {
-      value: cdktn.stringToHclTerraform(struct!.mimeType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AgenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamplesResourceRawFileResourceOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): AgenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamplesResourceRawFileResource | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._fileContent !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.fileContent = this._fileContent;
-    }
-    if (this._fileTitle !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.fileTitle = this._fileTitle;
-    }
-    if (this._mimeType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.mimeType = this._mimeType;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AgenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamplesResourceRawFileResource | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._fileContent = undefined;
-      this._fileTitle = undefined;
-      this._mimeType = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._fileContent = value.fileContent;
-      this._fileTitle = value.fileTitle;
-      this._mimeType = value.mimeType;
-    }
-  }
-
-  // file_content - computed: false, optional: false, required: true
-  private _fileContent?: string; 
-  public get fileContent() {
-    return this.getStringAttribute('file_content');
-  }
-  public set fileContent(value: string) {
-    this._fileContent = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get fileContentInput() {
-    return this._fileContent;
-  }
-
-  // file_title - computed: false, optional: false, required: true
-  private _fileTitle?: string; 
-  public get fileTitle() {
-    return this.getStringAttribute('file_title');
-  }
-  public set fileTitle(value: string) {
-    this._fileTitle = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get fileTitleInput() {
-    return this._fileTitle;
-  }
-
-  // mime_type - computed: false, optional: false, required: true
-  private _mimeType?: string; 
-  public get mimeType() {
-    return this.getStringAttribute('mime_type');
-  }
-  public set mimeType(value: string) {
-    this._mimeType = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get mimeTypeInput() {
-    return this._mimeType;
-  }
+export function agenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamplesResourceRawFileResourceToHclTerraform(struct?: AgenticApplicationsAnalystAgentPersonaResourcesRawFileResourceOutputReference | AgenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamplesResourceRawFileResource): any {
+  return agenticApplicationsAnalystAgentPersonaResourcesRawFileResourceToHclTerraform(struct);
 }
 export interface AgenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamplesResource {
   /**
@@ -4752,285 +1960,12 @@ export interface AgenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizat
   readonly rawFileResource?: AgenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamplesResourceRawFileResource;
 }
 
-export function agenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamplesResourceToTerraform(struct?: AgenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamplesResourceOutputReference | AgenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamplesResource): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    display_label: cdktn.stringToTerraform(struct!.displayLabel),
-    model_description: cdktn.stringToTerraform(struct!.modelDescription),
-    use_rag: cdktn.booleanToTerraform(struct!.useRag),
-    bigquery_resource: agenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamplesResourceBigqueryResourceToTerraform(struct!.bigqueryResource),
-    f1_resource: agenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamplesResourceF1ResourceToTerraform(struct!.f1Resource),
-    google_cloud_storage_resource: agenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamplesResourceGoogleCloudStorageResourceToTerraform(struct!.googleCloudStorageResource),
-    google_drive_resource: agenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamplesResourceGoogleDriveResourceToTerraform(struct!.googleDriveResource),
-    raw_file_resource: agenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamplesResourceRawFileResourceToTerraform(struct!.rawFileResource),
-  }
+export function agenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamplesResourceToTerraform(struct?: AgenticApplicationsAnalystAgentPersonaArtifactExamplesResourceOutputReference | AgenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamplesResource): any {
+  return agenticApplicationsAnalystAgentPersonaArtifactExamplesResourceToTerraform(struct);
 }
 
-
-export function agenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamplesResourceToHclTerraform(struct?: AgenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamplesResourceOutputReference | AgenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamplesResource): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    display_label: {
-      value: cdktn.stringToHclTerraform(struct!.displayLabel),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    model_description: {
-      value: cdktn.stringToHclTerraform(struct!.modelDescription),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    use_rag: {
-      value: cdktn.booleanToHclTerraform(struct!.useRag),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    bigquery_resource: {
-      value: agenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamplesResourceBigqueryResourceToHclTerraform(struct!.bigqueryResource),
-      isBlock: true,
-      type: "list",
-      storageClassType: "AgenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamplesResourceBigqueryResourceList",
-    },
-    f1_resource: {
-      value: agenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamplesResourceF1ResourceToHclTerraform(struct!.f1Resource),
-      isBlock: true,
-      type: "list",
-      storageClassType: "AgenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamplesResourceF1ResourceList",
-    },
-    google_cloud_storage_resource: {
-      value: agenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamplesResourceGoogleCloudStorageResourceToHclTerraform(struct!.googleCloudStorageResource),
-      isBlock: true,
-      type: "list",
-      storageClassType: "AgenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamplesResourceGoogleCloudStorageResourceList",
-    },
-    google_drive_resource: {
-      value: agenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamplesResourceGoogleDriveResourceToHclTerraform(struct!.googleDriveResource),
-      isBlock: true,
-      type: "list",
-      storageClassType: "AgenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamplesResourceGoogleDriveResourceList",
-    },
-    raw_file_resource: {
-      value: agenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamplesResourceRawFileResourceToHclTerraform(struct!.rawFileResource),
-      isBlock: true,
-      type: "list",
-      storageClassType: "AgenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamplesResourceRawFileResourceList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AgenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamplesResourceOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): AgenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamplesResource | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._displayLabel !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.displayLabel = this._displayLabel;
-    }
-    if (this._modelDescription !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.modelDescription = this._modelDescription;
-    }
-    if (this._useRag !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.useRag = this._useRag;
-    }
-    if (this._bigqueryResource?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bigqueryResource = this._bigqueryResource?.internalValue;
-    }
-    if (this._f1Resource?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.f1Resource = this._f1Resource?.internalValue;
-    }
-    if (this._googleCloudStorageResource?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.googleCloudStorageResource = this._googleCloudStorageResource?.internalValue;
-    }
-    if (this._googleDriveResource?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.googleDriveResource = this._googleDriveResource?.internalValue;
-    }
-    if (this._rawFileResource?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.rawFileResource = this._rawFileResource?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AgenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamplesResource | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._displayLabel = undefined;
-      this._modelDescription = undefined;
-      this._useRag = undefined;
-      this._bigqueryResource.internalValue = undefined;
-      this._f1Resource.internalValue = undefined;
-      this._googleCloudStorageResource.internalValue = undefined;
-      this._googleDriveResource.internalValue = undefined;
-      this._rawFileResource.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._displayLabel = value.displayLabel;
-      this._modelDescription = value.modelDescription;
-      this._useRag = value.useRag;
-      this._bigqueryResource.internalValue = value.bigqueryResource;
-      this._f1Resource.internalValue = value.f1Resource;
-      this._googleCloudStorageResource.internalValue = value.googleCloudStorageResource;
-      this._googleDriveResource.internalValue = value.googleDriveResource;
-      this._rawFileResource.internalValue = value.rawFileResource;
-    }
-  }
-
-  // display_label - computed: false, optional: true, required: false
-  private _displayLabel?: string; 
-  public get displayLabel() {
-    return this.getStringAttribute('display_label');
-  }
-  public set displayLabel(value: string) {
-    this._displayLabel = value;
-  }
-  public resetDisplayLabel() {
-    this._displayLabel = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get displayLabelInput() {
-    return this._displayLabel;
-  }
-
-  // model_description - computed: false, optional: true, required: false
-  private _modelDescription?: string; 
-  public get modelDescription() {
-    return this.getStringAttribute('model_description');
-  }
-  public set modelDescription(value: string) {
-    this._modelDescription = value;
-  }
-  public resetModelDescription() {
-    this._modelDescription = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get modelDescriptionInput() {
-    return this._modelDescription;
-  }
-
-  // use_rag - computed: false, optional: true, required: false
-  private _useRag?: boolean | cdktn.IResolvable; 
-  public get useRag() {
-    return this.getBooleanAttribute('use_rag');
-  }
-  public set useRag(value: boolean | cdktn.IResolvable) {
-    this._useRag = value;
-  }
-  public resetUseRag() {
-    this._useRag = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get useRagInput() {
-    return this._useRag;
-  }
-
-  // bigquery_resource - computed: false, optional: true, required: false
-  private _bigqueryResource = new AgenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamplesResourceBigqueryResourceOutputReference(this, "bigquery_resource");
-  public get bigqueryResource() {
-    return this._bigqueryResource;
-  }
-  public putBigqueryResource(value: AgenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamplesResourceBigqueryResource) {
-    this._bigqueryResource.internalValue = value;
-  }
-  public resetBigqueryResource() {
-    this._bigqueryResource.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bigqueryResourceInput() {
-    return this._bigqueryResource.internalValue;
-  }
-
-  // f1_resource - computed: false, optional: true, required: false
-  private _f1Resource = new AgenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamplesResourceF1ResourceOutputReference(this, "f1_resource");
-  public get f1Resource() {
-    return this._f1Resource;
-  }
-  public putF1Resource(value: AgenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamplesResourceF1Resource) {
-    this._f1Resource.internalValue = value;
-  }
-  public resetF1Resource() {
-    this._f1Resource.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get f1ResourceInput() {
-    return this._f1Resource.internalValue;
-  }
-
-  // google_cloud_storage_resource - computed: false, optional: true, required: false
-  private _googleCloudStorageResource = new AgenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamplesResourceGoogleCloudStorageResourceOutputReference(this, "google_cloud_storage_resource");
-  public get googleCloudStorageResource() {
-    return this._googleCloudStorageResource;
-  }
-  public putGoogleCloudStorageResource(value: AgenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamplesResourceGoogleCloudStorageResource) {
-    this._googleCloudStorageResource.internalValue = value;
-  }
-  public resetGoogleCloudStorageResource() {
-    this._googleCloudStorageResource.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get googleCloudStorageResourceInput() {
-    return this._googleCloudStorageResource.internalValue;
-  }
-
-  // google_drive_resource - computed: false, optional: true, required: false
-  private _googleDriveResource = new AgenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamplesResourceGoogleDriveResourceOutputReference(this, "google_drive_resource");
-  public get googleDriveResource() {
-    return this._googleDriveResource;
-  }
-  public putGoogleDriveResource(value: AgenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamplesResourceGoogleDriveResource) {
-    this._googleDriveResource.internalValue = value;
-  }
-  public resetGoogleDriveResource() {
-    this._googleDriveResource.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get googleDriveResourceInput() {
-    return this._googleDriveResource.internalValue;
-  }
-
-  // raw_file_resource - computed: false, optional: true, required: false
-  private _rawFileResource = new AgenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamplesResourceRawFileResourceOutputReference(this, "raw_file_resource");
-  public get rawFileResource() {
-    return this._rawFileResource;
-  }
-  public putRawFileResource(value: AgenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamplesResourceRawFileResource) {
-    this._rawFileResource.internalValue = value;
-  }
-  public resetRawFileResource() {
-    this._rawFileResource.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get rawFileResourceInput() {
-    return this._rawFileResource.internalValue;
-  }
+export function agenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamplesResourceToHclTerraform(struct?: AgenticApplicationsAnalystAgentPersonaArtifactExamplesResourceOutputReference | AgenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamplesResource): any {
+  return agenticApplicationsAnalystAgentPersonaArtifactExamplesResourceToHclTerraform(struct);
 }
 export interface AgenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamples {
   /**
@@ -5054,7 +1989,7 @@ export function agenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizati
   }
   return {
     visualization_type: cdktn.stringToTerraform(struct!.visualizationType),
-    resource: agenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamplesResourceToTerraform(struct!.resource),
+    resource: agenticApplicationsAnalystAgentPersonaArtifactExamplesResourceToTerraform(struct!.resource),
   }
 }
 
@@ -5072,10 +2007,10 @@ export function agenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizati
       storageClassType: "string",
     },
     resource: {
-      value: agenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamplesResourceToHclTerraform(struct!.resource),
+      value: agenticApplicationsAnalystAgentPersonaArtifactExamplesResourceToHclTerraform(struct!.resource),
       isBlock: true,
       type: "list",
-      storageClassType: "AgenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamplesResourceList",
+      storageClassType: "AgenticApplicationsAnalystAgentPersonaArtifactExamplesResourceList",
     },
   };
 
@@ -5147,7 +2082,7 @@ export class AgenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationO
   }
 
   // resource - computed: false, optional: false, required: true
-  private _resource = new AgenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamplesResourceOutputReference(this, "resource");
+  private _resource = new AgenticApplicationsAnalystAgentPersonaArtifactExamplesResourceOutputReference(this, "resource");
   public get resource() {
     return this._resource;
   }
@@ -5155,7 +2090,7 @@ export class AgenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationO
     this._resource.internalValue = value;
   }
   // Temporarily expose input value. Use with caution.
-  public get resourceInput() {
+  public get resourceInput(): AgenticApplicationsAnalystAgentPersonaArtifactsConfigVisualizationOptionsVisualizationExamplesResource | undefined {
     return this._resource.internalValue;
   }
 }
@@ -5534,198 +2469,42 @@ export class AgenticApplicationsAnalystAgentPersonaArtifactsConfigOutputReferenc
 export interface AgenticApplicationsAnalystAgentPersonaExternalDataSourcesAirQuality {
 }
 
-export function agenticApplicationsAnalystAgentPersonaExternalDataSourcesAirQualityToTerraform(struct?: AgenticApplicationsAnalystAgentPersonaExternalDataSourcesAirQualityOutputReference | AgenticApplicationsAnalystAgentPersonaExternalDataSourcesAirQuality): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+export function agenticApplicationsAnalystAgentPersonaExternalDataSourcesAirQualityToTerraform(struct?: AgenticApplicationsAnalystAgentPersonaExternalDataSourcesFredOutputReference | AgenticApplicationsAnalystAgentPersonaExternalDataSourcesAirQuality): any {
+  return agenticApplicationsAnalystAgentPersonaExternalDataSourcesFredToTerraform(struct);
 }
 
-
-export function agenticApplicationsAnalystAgentPersonaExternalDataSourcesAirQualityToHclTerraform(struct?: AgenticApplicationsAnalystAgentPersonaExternalDataSourcesAirQualityOutputReference | AgenticApplicationsAnalystAgentPersonaExternalDataSourcesAirQuality): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class AgenticApplicationsAnalystAgentPersonaExternalDataSourcesAirQualityOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): AgenticApplicationsAnalystAgentPersonaExternalDataSourcesAirQuality | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AgenticApplicationsAnalystAgentPersonaExternalDataSourcesAirQuality | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
+export function agenticApplicationsAnalystAgentPersonaExternalDataSourcesAirQualityToHclTerraform(struct?: AgenticApplicationsAnalystAgentPersonaExternalDataSourcesFredOutputReference | AgenticApplicationsAnalystAgentPersonaExternalDataSourcesAirQuality): any {
+  return agenticApplicationsAnalystAgentPersonaExternalDataSourcesFredToHclTerraform(struct);
 }
 export interface AgenticApplicationsAnalystAgentPersonaExternalDataSourcesBureauLaborStatistics {
 }
 
-export function agenticApplicationsAnalystAgentPersonaExternalDataSourcesBureauLaborStatisticsToTerraform(struct?: AgenticApplicationsAnalystAgentPersonaExternalDataSourcesBureauLaborStatisticsOutputReference | AgenticApplicationsAnalystAgentPersonaExternalDataSourcesBureauLaborStatistics): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+export function agenticApplicationsAnalystAgentPersonaExternalDataSourcesBureauLaborStatisticsToTerraform(struct?: AgenticApplicationsAnalystAgentPersonaExternalDataSourcesFredOutputReference | AgenticApplicationsAnalystAgentPersonaExternalDataSourcesBureauLaborStatistics): any {
+  return agenticApplicationsAnalystAgentPersonaExternalDataSourcesFredToTerraform(struct);
 }
 
-
-export function agenticApplicationsAnalystAgentPersonaExternalDataSourcesBureauLaborStatisticsToHclTerraform(struct?: AgenticApplicationsAnalystAgentPersonaExternalDataSourcesBureauLaborStatisticsOutputReference | AgenticApplicationsAnalystAgentPersonaExternalDataSourcesBureauLaborStatistics): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class AgenticApplicationsAnalystAgentPersonaExternalDataSourcesBureauLaborStatisticsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): AgenticApplicationsAnalystAgentPersonaExternalDataSourcesBureauLaborStatistics | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AgenticApplicationsAnalystAgentPersonaExternalDataSourcesBureauLaborStatistics | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
+export function agenticApplicationsAnalystAgentPersonaExternalDataSourcesBureauLaborStatisticsToHclTerraform(struct?: AgenticApplicationsAnalystAgentPersonaExternalDataSourcesFredOutputReference | AgenticApplicationsAnalystAgentPersonaExternalDataSourcesBureauLaborStatistics): any {
+  return agenticApplicationsAnalystAgentPersonaExternalDataSourcesFredToHclTerraform(struct);
 }
 export interface AgenticApplicationsAnalystAgentPersonaExternalDataSourcesCoindesk {
 }
 
-export function agenticApplicationsAnalystAgentPersonaExternalDataSourcesCoindeskToTerraform(struct?: AgenticApplicationsAnalystAgentPersonaExternalDataSourcesCoindeskOutputReference | AgenticApplicationsAnalystAgentPersonaExternalDataSourcesCoindesk): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+export function agenticApplicationsAnalystAgentPersonaExternalDataSourcesCoindeskToTerraform(struct?: AgenticApplicationsAnalystAgentPersonaExternalDataSourcesFredOutputReference | AgenticApplicationsAnalystAgentPersonaExternalDataSourcesCoindesk): any {
+  return agenticApplicationsAnalystAgentPersonaExternalDataSourcesFredToTerraform(struct);
 }
 
-
-export function agenticApplicationsAnalystAgentPersonaExternalDataSourcesCoindeskToHclTerraform(struct?: AgenticApplicationsAnalystAgentPersonaExternalDataSourcesCoindeskOutputReference | AgenticApplicationsAnalystAgentPersonaExternalDataSourcesCoindesk): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class AgenticApplicationsAnalystAgentPersonaExternalDataSourcesCoindeskOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): AgenticApplicationsAnalystAgentPersonaExternalDataSourcesCoindesk | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AgenticApplicationsAnalystAgentPersonaExternalDataSourcesCoindesk | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
+export function agenticApplicationsAnalystAgentPersonaExternalDataSourcesCoindeskToHclTerraform(struct?: AgenticApplicationsAnalystAgentPersonaExternalDataSourcesFredOutputReference | AgenticApplicationsAnalystAgentPersonaExternalDataSourcesCoindesk): any {
+  return agenticApplicationsAnalystAgentPersonaExternalDataSourcesFredToHclTerraform(struct);
 }
 export interface AgenticApplicationsAnalystAgentPersonaExternalDataSourcesFinnhub {
 }
 
-export function agenticApplicationsAnalystAgentPersonaExternalDataSourcesFinnhubToTerraform(struct?: AgenticApplicationsAnalystAgentPersonaExternalDataSourcesFinnhubOutputReference | AgenticApplicationsAnalystAgentPersonaExternalDataSourcesFinnhub): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+export function agenticApplicationsAnalystAgentPersonaExternalDataSourcesFinnhubToTerraform(struct?: AgenticApplicationsAnalystAgentPersonaExternalDataSourcesFredOutputReference | AgenticApplicationsAnalystAgentPersonaExternalDataSourcesFinnhub): any {
+  return agenticApplicationsAnalystAgentPersonaExternalDataSourcesFredToTerraform(struct);
 }
 
-
-export function agenticApplicationsAnalystAgentPersonaExternalDataSourcesFinnhubToHclTerraform(struct?: AgenticApplicationsAnalystAgentPersonaExternalDataSourcesFinnhubOutputReference | AgenticApplicationsAnalystAgentPersonaExternalDataSourcesFinnhub): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class AgenticApplicationsAnalystAgentPersonaExternalDataSourcesFinnhubOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): AgenticApplicationsAnalystAgentPersonaExternalDataSourcesFinnhub | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AgenticApplicationsAnalystAgentPersonaExternalDataSourcesFinnhub | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
+export function agenticApplicationsAnalystAgentPersonaExternalDataSourcesFinnhubToHclTerraform(struct?: AgenticApplicationsAnalystAgentPersonaExternalDataSourcesFredOutputReference | AgenticApplicationsAnalystAgentPersonaExternalDataSourcesFinnhub): any {
+  return agenticApplicationsAnalystAgentPersonaExternalDataSourcesFredToHclTerraform(struct);
 }
 export interface AgenticApplicationsAnalystAgentPersonaExternalDataSourcesFred {
 }
@@ -5779,149 +2558,32 @@ export class AgenticApplicationsAnalystAgentPersonaExternalDataSourcesFredOutput
 export interface AgenticApplicationsAnalystAgentPersonaExternalDataSourcesSecEdgar {
 }
 
-export function agenticApplicationsAnalystAgentPersonaExternalDataSourcesSecEdgarToTerraform(struct?: AgenticApplicationsAnalystAgentPersonaExternalDataSourcesSecEdgarOutputReference | AgenticApplicationsAnalystAgentPersonaExternalDataSourcesSecEdgar): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+export function agenticApplicationsAnalystAgentPersonaExternalDataSourcesSecEdgarToTerraform(struct?: AgenticApplicationsAnalystAgentPersonaExternalDataSourcesFredOutputReference | AgenticApplicationsAnalystAgentPersonaExternalDataSourcesSecEdgar): any {
+  return agenticApplicationsAnalystAgentPersonaExternalDataSourcesFredToTerraform(struct);
 }
 
-
-export function agenticApplicationsAnalystAgentPersonaExternalDataSourcesSecEdgarToHclTerraform(struct?: AgenticApplicationsAnalystAgentPersonaExternalDataSourcesSecEdgarOutputReference | AgenticApplicationsAnalystAgentPersonaExternalDataSourcesSecEdgar): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class AgenticApplicationsAnalystAgentPersonaExternalDataSourcesSecEdgarOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): AgenticApplicationsAnalystAgentPersonaExternalDataSourcesSecEdgar | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AgenticApplicationsAnalystAgentPersonaExternalDataSourcesSecEdgar | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
+export function agenticApplicationsAnalystAgentPersonaExternalDataSourcesSecEdgarToHclTerraform(struct?: AgenticApplicationsAnalystAgentPersonaExternalDataSourcesFredOutputReference | AgenticApplicationsAnalystAgentPersonaExternalDataSourcesSecEdgar): any {
+  return agenticApplicationsAnalystAgentPersonaExternalDataSourcesFredToHclTerraform(struct);
 }
 export interface AgenticApplicationsAnalystAgentPersonaExternalDataSourcesTreasurySecuritiesAuctions {
 }
 
-export function agenticApplicationsAnalystAgentPersonaExternalDataSourcesTreasurySecuritiesAuctionsToTerraform(struct?: AgenticApplicationsAnalystAgentPersonaExternalDataSourcesTreasurySecuritiesAuctionsOutputReference | AgenticApplicationsAnalystAgentPersonaExternalDataSourcesTreasurySecuritiesAuctions): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+export function agenticApplicationsAnalystAgentPersonaExternalDataSourcesTreasurySecuritiesAuctionsToTerraform(struct?: AgenticApplicationsAnalystAgentPersonaExternalDataSourcesFredOutputReference | AgenticApplicationsAnalystAgentPersonaExternalDataSourcesTreasurySecuritiesAuctions): any {
+  return agenticApplicationsAnalystAgentPersonaExternalDataSourcesFredToTerraform(struct);
 }
 
-
-export function agenticApplicationsAnalystAgentPersonaExternalDataSourcesTreasurySecuritiesAuctionsToHclTerraform(struct?: AgenticApplicationsAnalystAgentPersonaExternalDataSourcesTreasurySecuritiesAuctionsOutputReference | AgenticApplicationsAnalystAgentPersonaExternalDataSourcesTreasurySecuritiesAuctions): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class AgenticApplicationsAnalystAgentPersonaExternalDataSourcesTreasurySecuritiesAuctionsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): AgenticApplicationsAnalystAgentPersonaExternalDataSourcesTreasurySecuritiesAuctions | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AgenticApplicationsAnalystAgentPersonaExternalDataSourcesTreasurySecuritiesAuctions | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
+export function agenticApplicationsAnalystAgentPersonaExternalDataSourcesTreasurySecuritiesAuctionsToHclTerraform(struct?: AgenticApplicationsAnalystAgentPersonaExternalDataSourcesFredOutputReference | AgenticApplicationsAnalystAgentPersonaExternalDataSourcesTreasurySecuritiesAuctions): any {
+  return agenticApplicationsAnalystAgentPersonaExternalDataSourcesFredToHclTerraform(struct);
 }
 export interface AgenticApplicationsAnalystAgentPersonaExternalDataSourcesUsda {
 }
 
-export function agenticApplicationsAnalystAgentPersonaExternalDataSourcesUsdaToTerraform(struct?: AgenticApplicationsAnalystAgentPersonaExternalDataSourcesUsdaOutputReference | AgenticApplicationsAnalystAgentPersonaExternalDataSourcesUsda): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+export function agenticApplicationsAnalystAgentPersonaExternalDataSourcesUsdaToTerraform(struct?: AgenticApplicationsAnalystAgentPersonaExternalDataSourcesFredOutputReference | AgenticApplicationsAnalystAgentPersonaExternalDataSourcesUsda): any {
+  return agenticApplicationsAnalystAgentPersonaExternalDataSourcesFredToTerraform(struct);
 }
 
-
-export function agenticApplicationsAnalystAgentPersonaExternalDataSourcesUsdaToHclTerraform(struct?: AgenticApplicationsAnalystAgentPersonaExternalDataSourcesUsdaOutputReference | AgenticApplicationsAnalystAgentPersonaExternalDataSourcesUsda): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class AgenticApplicationsAnalystAgentPersonaExternalDataSourcesUsdaOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): AgenticApplicationsAnalystAgentPersonaExternalDataSourcesUsda | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AgenticApplicationsAnalystAgentPersonaExternalDataSourcesUsda | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
+export function agenticApplicationsAnalystAgentPersonaExternalDataSourcesUsdaToHclTerraform(struct?: AgenticApplicationsAnalystAgentPersonaExternalDataSourcesFredOutputReference | AgenticApplicationsAnalystAgentPersonaExternalDataSourcesUsda): any {
+  return agenticApplicationsAnalystAgentPersonaExternalDataSourcesFredToHclTerraform(struct);
 }
 export interface AgenticApplicationsAnalystAgentPersonaExternalDataSources {
   /**
@@ -5987,14 +2649,14 @@ export function agenticApplicationsAnalystAgentPersonaExternalDataSourcesToTerra
   }
   return {
     enabled: cdktn.booleanToTerraform(struct!.enabled),
-    air_quality: agenticApplicationsAnalystAgentPersonaExternalDataSourcesAirQualityToTerraform(struct!.airQuality),
-    bureau_labor_statistics: agenticApplicationsAnalystAgentPersonaExternalDataSourcesBureauLaborStatisticsToTerraform(struct!.bureauLaborStatistics),
-    coindesk: agenticApplicationsAnalystAgentPersonaExternalDataSourcesCoindeskToTerraform(struct!.coindesk),
-    finnhub: agenticApplicationsAnalystAgentPersonaExternalDataSourcesFinnhubToTerraform(struct!.finnhub),
+    air_quality: agenticApplicationsAnalystAgentPersonaExternalDataSourcesFredToTerraform(struct!.airQuality),
+    bureau_labor_statistics: agenticApplicationsAnalystAgentPersonaExternalDataSourcesFredToTerraform(struct!.bureauLaborStatistics),
+    coindesk: agenticApplicationsAnalystAgentPersonaExternalDataSourcesFredToTerraform(struct!.coindesk),
+    finnhub: agenticApplicationsAnalystAgentPersonaExternalDataSourcesFredToTerraform(struct!.finnhub),
     fred: agenticApplicationsAnalystAgentPersonaExternalDataSourcesFredToTerraform(struct!.fred),
-    sec_edgar: agenticApplicationsAnalystAgentPersonaExternalDataSourcesSecEdgarToTerraform(struct!.secEdgar),
-    treasury_securities_auctions: agenticApplicationsAnalystAgentPersonaExternalDataSourcesTreasurySecuritiesAuctionsToTerraform(struct!.treasurySecuritiesAuctions),
-    usda: agenticApplicationsAnalystAgentPersonaExternalDataSourcesUsdaToTerraform(struct!.usda),
+    sec_edgar: agenticApplicationsAnalystAgentPersonaExternalDataSourcesFredToTerraform(struct!.secEdgar),
+    treasury_securities_auctions: agenticApplicationsAnalystAgentPersonaExternalDataSourcesFredToTerraform(struct!.treasurySecuritiesAuctions),
+    usda: agenticApplicationsAnalystAgentPersonaExternalDataSourcesFredToTerraform(struct!.usda),
   }
 }
 
@@ -6012,28 +2674,28 @@ export function agenticApplicationsAnalystAgentPersonaExternalDataSourcesToHclTe
       storageClassType: "boolean",
     },
     air_quality: {
-      value: agenticApplicationsAnalystAgentPersonaExternalDataSourcesAirQualityToHclTerraform(struct!.airQuality),
+      value: agenticApplicationsAnalystAgentPersonaExternalDataSourcesFredToHclTerraform(struct!.airQuality),
       isBlock: true,
       type: "list",
-      storageClassType: "AgenticApplicationsAnalystAgentPersonaExternalDataSourcesAirQualityList",
+      storageClassType: "AgenticApplicationsAnalystAgentPersonaExternalDataSourcesFredList",
     },
     bureau_labor_statistics: {
-      value: agenticApplicationsAnalystAgentPersonaExternalDataSourcesBureauLaborStatisticsToHclTerraform(struct!.bureauLaborStatistics),
+      value: agenticApplicationsAnalystAgentPersonaExternalDataSourcesFredToHclTerraform(struct!.bureauLaborStatistics),
       isBlock: true,
       type: "list",
-      storageClassType: "AgenticApplicationsAnalystAgentPersonaExternalDataSourcesBureauLaborStatisticsList",
+      storageClassType: "AgenticApplicationsAnalystAgentPersonaExternalDataSourcesFredList",
     },
     coindesk: {
-      value: agenticApplicationsAnalystAgentPersonaExternalDataSourcesCoindeskToHclTerraform(struct!.coindesk),
+      value: agenticApplicationsAnalystAgentPersonaExternalDataSourcesFredToHclTerraform(struct!.coindesk),
       isBlock: true,
       type: "list",
-      storageClassType: "AgenticApplicationsAnalystAgentPersonaExternalDataSourcesCoindeskList",
+      storageClassType: "AgenticApplicationsAnalystAgentPersonaExternalDataSourcesFredList",
     },
     finnhub: {
-      value: agenticApplicationsAnalystAgentPersonaExternalDataSourcesFinnhubToHclTerraform(struct!.finnhub),
+      value: agenticApplicationsAnalystAgentPersonaExternalDataSourcesFredToHclTerraform(struct!.finnhub),
       isBlock: true,
       type: "list",
-      storageClassType: "AgenticApplicationsAnalystAgentPersonaExternalDataSourcesFinnhubList",
+      storageClassType: "AgenticApplicationsAnalystAgentPersonaExternalDataSourcesFredList",
     },
     fred: {
       value: agenticApplicationsAnalystAgentPersonaExternalDataSourcesFredToHclTerraform(struct!.fred),
@@ -6042,22 +2704,22 @@ export function agenticApplicationsAnalystAgentPersonaExternalDataSourcesToHclTe
       storageClassType: "AgenticApplicationsAnalystAgentPersonaExternalDataSourcesFredList",
     },
     sec_edgar: {
-      value: agenticApplicationsAnalystAgentPersonaExternalDataSourcesSecEdgarToHclTerraform(struct!.secEdgar),
+      value: agenticApplicationsAnalystAgentPersonaExternalDataSourcesFredToHclTerraform(struct!.secEdgar),
       isBlock: true,
       type: "list",
-      storageClassType: "AgenticApplicationsAnalystAgentPersonaExternalDataSourcesSecEdgarList",
+      storageClassType: "AgenticApplicationsAnalystAgentPersonaExternalDataSourcesFredList",
     },
     treasury_securities_auctions: {
-      value: agenticApplicationsAnalystAgentPersonaExternalDataSourcesTreasurySecuritiesAuctionsToHclTerraform(struct!.treasurySecuritiesAuctions),
+      value: agenticApplicationsAnalystAgentPersonaExternalDataSourcesFredToHclTerraform(struct!.treasurySecuritiesAuctions),
       isBlock: true,
       type: "list",
-      storageClassType: "AgenticApplicationsAnalystAgentPersonaExternalDataSourcesTreasurySecuritiesAuctionsList",
+      storageClassType: "AgenticApplicationsAnalystAgentPersonaExternalDataSourcesFredList",
     },
     usda: {
-      value: agenticApplicationsAnalystAgentPersonaExternalDataSourcesUsdaToHclTerraform(struct!.usda),
+      value: agenticApplicationsAnalystAgentPersonaExternalDataSourcesFredToHclTerraform(struct!.usda),
       isBlock: true,
       type: "list",
-      storageClassType: "AgenticApplicationsAnalystAgentPersonaExternalDataSourcesUsdaList",
+      storageClassType: "AgenticApplicationsAnalystAgentPersonaExternalDataSourcesFredList",
     },
   };
 
@@ -6176,7 +2838,7 @@ export class AgenticApplicationsAnalystAgentPersonaExternalDataSourcesOutputRefe
   }
 
   // air_quality - computed: false, optional: true, required: false
-  private _airQuality = new AgenticApplicationsAnalystAgentPersonaExternalDataSourcesAirQualityOutputReference(this, "air_quality");
+  private _airQuality = new AgenticApplicationsAnalystAgentPersonaExternalDataSourcesFredOutputReference(this, "air_quality");
   public get airQuality() {
     return this._airQuality;
   }
@@ -6187,12 +2849,12 @@ export class AgenticApplicationsAnalystAgentPersonaExternalDataSourcesOutputRefe
     this._airQuality.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get airQualityInput() {
+  public get airQualityInput(): AgenticApplicationsAnalystAgentPersonaExternalDataSourcesAirQuality | undefined {
     return this._airQuality.internalValue;
   }
 
   // bureau_labor_statistics - computed: false, optional: true, required: false
-  private _bureauLaborStatistics = new AgenticApplicationsAnalystAgentPersonaExternalDataSourcesBureauLaborStatisticsOutputReference(this, "bureau_labor_statistics");
+  private _bureauLaborStatistics = new AgenticApplicationsAnalystAgentPersonaExternalDataSourcesFredOutputReference(this, "bureau_labor_statistics");
   public get bureauLaborStatistics() {
     return this._bureauLaborStatistics;
   }
@@ -6203,12 +2865,12 @@ export class AgenticApplicationsAnalystAgentPersonaExternalDataSourcesOutputRefe
     this._bureauLaborStatistics.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get bureauLaborStatisticsInput() {
+  public get bureauLaborStatisticsInput(): AgenticApplicationsAnalystAgentPersonaExternalDataSourcesBureauLaborStatistics | undefined {
     return this._bureauLaborStatistics.internalValue;
   }
 
   // coindesk - computed: false, optional: true, required: false
-  private _coindesk = new AgenticApplicationsAnalystAgentPersonaExternalDataSourcesCoindeskOutputReference(this, "coindesk");
+  private _coindesk = new AgenticApplicationsAnalystAgentPersonaExternalDataSourcesFredOutputReference(this, "coindesk");
   public get coindesk() {
     return this._coindesk;
   }
@@ -6219,12 +2881,12 @@ export class AgenticApplicationsAnalystAgentPersonaExternalDataSourcesOutputRefe
     this._coindesk.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get coindeskInput() {
+  public get coindeskInput(): AgenticApplicationsAnalystAgentPersonaExternalDataSourcesCoindesk | undefined {
     return this._coindesk.internalValue;
   }
 
   // finnhub - computed: false, optional: true, required: false
-  private _finnhub = new AgenticApplicationsAnalystAgentPersonaExternalDataSourcesFinnhubOutputReference(this, "finnhub");
+  private _finnhub = new AgenticApplicationsAnalystAgentPersonaExternalDataSourcesFredOutputReference(this, "finnhub");
   public get finnhub() {
     return this._finnhub;
   }
@@ -6235,7 +2897,7 @@ export class AgenticApplicationsAnalystAgentPersonaExternalDataSourcesOutputRefe
     this._finnhub.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get finnhubInput() {
+  public get finnhubInput(): AgenticApplicationsAnalystAgentPersonaExternalDataSourcesFinnhub | undefined {
     return this._finnhub.internalValue;
   }
 
@@ -6256,7 +2918,7 @@ export class AgenticApplicationsAnalystAgentPersonaExternalDataSourcesOutputRefe
   }
 
   // sec_edgar - computed: false, optional: true, required: false
-  private _secEdgar = new AgenticApplicationsAnalystAgentPersonaExternalDataSourcesSecEdgarOutputReference(this, "sec_edgar");
+  private _secEdgar = new AgenticApplicationsAnalystAgentPersonaExternalDataSourcesFredOutputReference(this, "sec_edgar");
   public get secEdgar() {
     return this._secEdgar;
   }
@@ -6267,12 +2929,12 @@ export class AgenticApplicationsAnalystAgentPersonaExternalDataSourcesOutputRefe
     this._secEdgar.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get secEdgarInput() {
+  public get secEdgarInput(): AgenticApplicationsAnalystAgentPersonaExternalDataSourcesSecEdgar | undefined {
     return this._secEdgar.internalValue;
   }
 
   // treasury_securities_auctions - computed: false, optional: true, required: false
-  private _treasurySecuritiesAuctions = new AgenticApplicationsAnalystAgentPersonaExternalDataSourcesTreasurySecuritiesAuctionsOutputReference(this, "treasury_securities_auctions");
+  private _treasurySecuritiesAuctions = new AgenticApplicationsAnalystAgentPersonaExternalDataSourcesFredOutputReference(this, "treasury_securities_auctions");
   public get treasurySecuritiesAuctions() {
     return this._treasurySecuritiesAuctions;
   }
@@ -6283,12 +2945,12 @@ export class AgenticApplicationsAnalystAgentPersonaExternalDataSourcesOutputRefe
     this._treasurySecuritiesAuctions.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get treasurySecuritiesAuctionsInput() {
+  public get treasurySecuritiesAuctionsInput(): AgenticApplicationsAnalystAgentPersonaExternalDataSourcesTreasurySecuritiesAuctions | undefined {
     return this._treasurySecuritiesAuctions.internalValue;
   }
 
   // usda - computed: false, optional: true, required: false
-  private _usda = new AgenticApplicationsAnalystAgentPersonaExternalDataSourcesUsdaOutputReference(this, "usda");
+  private _usda = new AgenticApplicationsAnalystAgentPersonaExternalDataSourcesFredOutputReference(this, "usda");
   public get usda() {
     return this._usda;
   }
@@ -6299,7 +2961,7 @@ export class AgenticApplicationsAnalystAgentPersonaExternalDataSourcesOutputRefe
     this._usda.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get usdaInput() {
+  public get usdaInput(): AgenticApplicationsAnalystAgentPersonaExternalDataSourcesUsda | undefined {
     return this._usda.internalValue;
   }
 }

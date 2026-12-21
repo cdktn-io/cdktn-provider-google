@@ -1289,139 +1289,11 @@ export interface ComputeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusion
 }
 
 export function computeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionRequestBodyToTerraform(struct?: ComputeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionRequestBody | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    operator: cdktn.stringToTerraform(struct!.operator),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return computeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionRequestUriToTerraform(struct);
 }
-
 
 export function computeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionRequestBodyToHclTerraform(struct?: ComputeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionRequestBody | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    operator: {
-      value: cdktn.stringToHclTerraform(struct!.operator),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ComputeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionRequestBodyOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): ComputeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionRequestBody | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._operator !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.operator = this._operator;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ComputeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionRequestBody | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._operator = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._operator = value.operator;
-      this._value = value.value;
-    }
-  }
-
-  // operator - computed: false, optional: false, required: true
-  private _operator?: string; 
-  public get operator() {
-    return this.getStringAttribute('operator');
-  }
-  public set operator(value: string) {
-    this._operator = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get operatorInput() {
-    return this._operator;
-  }
-
-  // value - computed: false, optional: true, required: false
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  public resetValue() {
-    this._value = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class ComputeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionRequestBodyList extends cdktn.ComplexList {
-  public internalValue? : ComputeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionRequestBody[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): ComputeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionRequestBodyOutputReference {
-    return new ComputeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionRequestBodyOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return computeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionRequestUriToHclTerraform(struct);
 }
 export interface ComputeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionRequestCookie {
   /**
@@ -1446,139 +1318,11 @@ export interface ComputeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusion
 }
 
 export function computeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionRequestCookieToTerraform(struct?: ComputeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionRequestCookie | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    operator: cdktn.stringToTerraform(struct!.operator),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return computeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionRequestUriToTerraform(struct);
 }
-
 
 export function computeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionRequestCookieToHclTerraform(struct?: ComputeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionRequestCookie | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    operator: {
-      value: cdktn.stringToHclTerraform(struct!.operator),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ComputeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionRequestCookieOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): ComputeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionRequestCookie | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._operator !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.operator = this._operator;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ComputeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionRequestCookie | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._operator = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._operator = value.operator;
-      this._value = value.value;
-    }
-  }
-
-  // operator - computed: false, optional: false, required: true
-  private _operator?: string; 
-  public get operator() {
-    return this.getStringAttribute('operator');
-  }
-  public set operator(value: string) {
-    this._operator = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get operatorInput() {
-    return this._operator;
-  }
-
-  // value - computed: false, optional: true, required: false
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  public resetValue() {
-    this._value = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class ComputeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionRequestCookieList extends cdktn.ComplexList {
-  public internalValue? : ComputeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionRequestCookie[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): ComputeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionRequestCookieOutputReference {
-    return new ComputeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionRequestCookieOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return computeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionRequestUriToHclTerraform(struct);
 }
 export interface ComputeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionRequestHeader {
   /**
@@ -1603,139 +1347,11 @@ export interface ComputeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusion
 }
 
 export function computeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionRequestHeaderToTerraform(struct?: ComputeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionRequestHeader | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    operator: cdktn.stringToTerraform(struct!.operator),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return computeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionRequestUriToTerraform(struct);
 }
-
 
 export function computeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionRequestHeaderToHclTerraform(struct?: ComputeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionRequestHeader | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    operator: {
-      value: cdktn.stringToHclTerraform(struct!.operator),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ComputeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionRequestHeaderOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): ComputeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionRequestHeader | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._operator !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.operator = this._operator;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ComputeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionRequestHeader | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._operator = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._operator = value.operator;
-      this._value = value.value;
-    }
-  }
-
-  // operator - computed: false, optional: false, required: true
-  private _operator?: string; 
-  public get operator() {
-    return this.getStringAttribute('operator');
-  }
-  public set operator(value: string) {
-    this._operator = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get operatorInput() {
-    return this._operator;
-  }
-
-  // value - computed: false, optional: true, required: false
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  public resetValue() {
-    this._value = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class ComputeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionRequestHeaderList extends cdktn.ComplexList {
-  public internalValue? : ComputeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionRequestHeader[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): ComputeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionRequestHeaderOutputReference {
-    return new ComputeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionRequestHeaderOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return computeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionRequestUriToHclTerraform(struct);
 }
 export interface ComputeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionRequestQueryParam {
   /**
@@ -1760,139 +1376,11 @@ export interface ComputeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusion
 }
 
 export function computeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionRequestQueryParamToTerraform(struct?: ComputeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionRequestQueryParam | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    operator: cdktn.stringToTerraform(struct!.operator),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return computeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionRequestUriToTerraform(struct);
 }
-
 
 export function computeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionRequestQueryParamToHclTerraform(struct?: ComputeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionRequestQueryParam | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    operator: {
-      value: cdktn.stringToHclTerraform(struct!.operator),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ComputeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionRequestQueryParamOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): ComputeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionRequestQueryParam | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._operator !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.operator = this._operator;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ComputeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionRequestQueryParam | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._operator = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._operator = value.operator;
-      this._value = value.value;
-    }
-  }
-
-  // operator - computed: false, optional: false, required: true
-  private _operator?: string; 
-  public get operator() {
-    return this.getStringAttribute('operator');
-  }
-  public set operator(value: string) {
-    this._operator = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get operatorInput() {
-    return this._operator;
-  }
-
-  // value - computed: false, optional: true, required: false
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  public resetValue() {
-    this._value = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class ComputeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionRequestQueryParamList extends cdktn.ComplexList {
-  public internalValue? : ComputeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionRequestQueryParam[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): ComputeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionRequestQueryParamOutputReference {
-    return new ComputeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionRequestQueryParamOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return computeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionRequestUriToHclTerraform(struct);
 }
 export interface ComputeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionRequestUri {
   /**
@@ -2105,10 +1593,10 @@ export function computeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionT
   return {
     target_rule_ids: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.targetRuleIds),
     target_rule_set: cdktn.stringToTerraform(struct!.targetRuleSet),
-    request_body: cdktn.listMapper(computeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionRequestBodyToTerraform, true)(struct!.requestBody),
-    request_cookie: cdktn.listMapper(computeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionRequestCookieToTerraform, true)(struct!.requestCookie),
-    request_header: cdktn.listMapper(computeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionRequestHeaderToTerraform, true)(struct!.requestHeader),
-    request_query_param: cdktn.listMapper(computeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionRequestQueryParamToTerraform, true)(struct!.requestQueryParam),
+    request_body: cdktn.listMapper(computeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionRequestUriToTerraform, true)(struct!.requestBody),
+    request_cookie: cdktn.listMapper(computeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionRequestUriToTerraform, true)(struct!.requestCookie),
+    request_header: cdktn.listMapper(computeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionRequestUriToTerraform, true)(struct!.requestHeader),
+    request_query_param: cdktn.listMapper(computeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionRequestUriToTerraform, true)(struct!.requestQueryParam),
     request_uri: cdktn.listMapper(computeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionRequestUriToTerraform, true)(struct!.requestUri),
   }
 }
@@ -2133,28 +1621,28 @@ export function computeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionT
       storageClassType: "string",
     },
     request_body: {
-      value: cdktn.listMapperHcl(computeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionRequestBodyToHclTerraform, true)(struct!.requestBody),
+      value: cdktn.listMapperHcl(computeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionRequestUriToHclTerraform, true)(struct!.requestBody),
       isBlock: true,
       type: "list",
-      storageClassType: "ComputeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionRequestBodyList",
+      storageClassType: "ComputeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionRequestUriList",
     },
     request_cookie: {
-      value: cdktn.listMapperHcl(computeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionRequestCookieToHclTerraform, true)(struct!.requestCookie),
+      value: cdktn.listMapperHcl(computeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionRequestUriToHclTerraform, true)(struct!.requestCookie),
       isBlock: true,
       type: "list",
-      storageClassType: "ComputeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionRequestCookieList",
+      storageClassType: "ComputeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionRequestUriList",
     },
     request_header: {
-      value: cdktn.listMapperHcl(computeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionRequestHeaderToHclTerraform, true)(struct!.requestHeader),
+      value: cdktn.listMapperHcl(computeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionRequestUriToHclTerraform, true)(struct!.requestHeader),
       isBlock: true,
       type: "list",
-      storageClassType: "ComputeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionRequestHeaderList",
+      storageClassType: "ComputeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionRequestUriList",
     },
     request_query_param: {
-      value: cdktn.listMapperHcl(computeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionRequestQueryParamToHclTerraform, true)(struct!.requestQueryParam),
+      value: cdktn.listMapperHcl(computeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionRequestUriToHclTerraform, true)(struct!.requestQueryParam),
       isBlock: true,
       type: "list",
-      storageClassType: "ComputeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionRequestQueryParamList",
+      storageClassType: "ComputeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionRequestUriList",
     },
     request_uri: {
       value: cdktn.listMapperHcl(computeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionRequestUriToHclTerraform, true)(struct!.requestUri),
@@ -2278,7 +1766,7 @@ export class ComputeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionOutp
   }
 
   // request_body - computed: false, optional: true, required: false
-  private _requestBody = new ComputeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionRequestBodyList(this, "request_body", false);
+  private _requestBody = new ComputeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionRequestUriList(this, "request_body", false);
   public get requestBody() {
     return this._requestBody;
   }
@@ -2289,12 +1777,12 @@ export class ComputeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionOutp
     this._requestBody.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get requestBodyInput() {
+  public get requestBodyInput(): ComputeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionRequestBody[] | cdktn.IResolvable | undefined {
     return this._requestBody.internalValue;
   }
 
   // request_cookie - computed: false, optional: true, required: false
-  private _requestCookie = new ComputeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionRequestCookieList(this, "request_cookie", false);
+  private _requestCookie = new ComputeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionRequestUriList(this, "request_cookie", false);
   public get requestCookie() {
     return this._requestCookie;
   }
@@ -2305,12 +1793,12 @@ export class ComputeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionOutp
     this._requestCookie.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get requestCookieInput() {
+  public get requestCookieInput(): ComputeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionRequestCookie[] | cdktn.IResolvable | undefined {
     return this._requestCookie.internalValue;
   }
 
   // request_header - computed: false, optional: true, required: false
-  private _requestHeader = new ComputeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionRequestHeaderList(this, "request_header", false);
+  private _requestHeader = new ComputeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionRequestUriList(this, "request_header", false);
   public get requestHeader() {
     return this._requestHeader;
   }
@@ -2321,12 +1809,12 @@ export class ComputeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionOutp
     this._requestHeader.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get requestHeaderInput() {
+  public get requestHeaderInput(): ComputeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionRequestHeader[] | cdktn.IResolvable | undefined {
     return this._requestHeader.internalValue;
   }
 
   // request_query_param - computed: false, optional: true, required: false
-  private _requestQueryParam = new ComputeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionRequestQueryParamList(this, "request_query_param", false);
+  private _requestQueryParam = new ComputeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionRequestUriList(this, "request_query_param", false);
   public get requestQueryParam() {
     return this._requestQueryParam;
   }
@@ -2337,7 +1825,7 @@ export class ComputeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionOutp
     this._requestQueryParam.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get requestQueryParamInput() {
+  public get requestQueryParamInput(): ComputeRegionSecurityPolicyRulesPreconfiguredWafConfigExclusionRequestQueryParam[] | cdktn.IResolvable | undefined {
     return this._requestQueryParam.internalValue;
   }
 
@@ -2766,111 +2254,12 @@ export interface ComputeRegionSecurityPolicyRulesRateLimitOptionsRateLimitThresh
   readonly intervalSec?: number;
 }
 
-export function computeRegionSecurityPolicyRulesRateLimitOptionsRateLimitThresholdToTerraform(struct?: ComputeRegionSecurityPolicyRulesRateLimitOptionsRateLimitThresholdOutputReference | ComputeRegionSecurityPolicyRulesRateLimitOptionsRateLimitThreshold): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    count: cdktn.numberToTerraform(struct!.count),
-    interval_sec: cdktn.numberToTerraform(struct!.intervalSec),
-  }
+export function computeRegionSecurityPolicyRulesRateLimitOptionsRateLimitThresholdToTerraform(struct?: ComputeRegionSecurityPolicyRulesRateLimitOptionsBanThresholdOutputReference | ComputeRegionSecurityPolicyRulesRateLimitOptionsRateLimitThreshold): any {
+  return computeRegionSecurityPolicyRulesRateLimitOptionsBanThresholdToTerraform(struct);
 }
 
-
-export function computeRegionSecurityPolicyRulesRateLimitOptionsRateLimitThresholdToHclTerraform(struct?: ComputeRegionSecurityPolicyRulesRateLimitOptionsRateLimitThresholdOutputReference | ComputeRegionSecurityPolicyRulesRateLimitOptionsRateLimitThreshold): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    count: {
-      value: cdktn.numberToHclTerraform(struct!.count),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    interval_sec: {
-      value: cdktn.numberToHclTerraform(struct!.intervalSec),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ComputeRegionSecurityPolicyRulesRateLimitOptionsRateLimitThresholdOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ComputeRegionSecurityPolicyRulesRateLimitOptionsRateLimitThreshold | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._count !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.count = this._count;
-    }
-    if (this._intervalSec !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.intervalSec = this._intervalSec;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ComputeRegionSecurityPolicyRulesRateLimitOptionsRateLimitThreshold | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._count = undefined;
-      this._intervalSec = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._count = value.count;
-      this._intervalSec = value.intervalSec;
-    }
-  }
-
-  // count - computed: false, optional: true, required: false
-  private _count?: number; 
-  public get count() {
-    return this.getNumberAttribute('count');
-  }
-  public set count(value: number) {
-    this._count = value;
-  }
-  public resetCount() {
-    this._count = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get countInput() {
-    return this._count;
-  }
-
-  // interval_sec - computed: false, optional: true, required: false
-  private _intervalSec?: number; 
-  public get intervalSec() {
-    return this.getNumberAttribute('interval_sec');
-  }
-  public set intervalSec(value: number) {
-    this._intervalSec = value;
-  }
-  public resetIntervalSec() {
-    this._intervalSec = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get intervalSecInput() {
-    return this._intervalSec;
-  }
+export function computeRegionSecurityPolicyRulesRateLimitOptionsRateLimitThresholdToHclTerraform(struct?: ComputeRegionSecurityPolicyRulesRateLimitOptionsBanThresholdOutputReference | ComputeRegionSecurityPolicyRulesRateLimitOptionsRateLimitThreshold): any {
+  return computeRegionSecurityPolicyRulesRateLimitOptionsBanThresholdToHclTerraform(struct);
 }
 export interface ComputeRegionSecurityPolicyRulesRateLimitOptions {
   /**
@@ -2953,7 +2342,7 @@ export function computeRegionSecurityPolicyRulesRateLimitOptionsToTerraform(stru
     exceed_action: cdktn.stringToTerraform(struct!.exceedAction),
     ban_threshold: computeRegionSecurityPolicyRulesRateLimitOptionsBanThresholdToTerraform(struct!.banThreshold),
     enforce_on_key_configs: cdktn.listMapper(computeRegionSecurityPolicyRulesRateLimitOptionsEnforceOnKeyConfigsToTerraform, true)(struct!.enforceOnKeyConfigs),
-    rate_limit_threshold: computeRegionSecurityPolicyRulesRateLimitOptionsRateLimitThresholdToTerraform(struct!.rateLimitThreshold),
+    rate_limit_threshold: computeRegionSecurityPolicyRulesRateLimitOptionsBanThresholdToTerraform(struct!.rateLimitThreshold),
   }
 }
 
@@ -3007,10 +2396,10 @@ export function computeRegionSecurityPolicyRulesRateLimitOptionsToHclTerraform(s
       storageClassType: "ComputeRegionSecurityPolicyRulesRateLimitOptionsEnforceOnKeyConfigsList",
     },
     rate_limit_threshold: {
-      value: computeRegionSecurityPolicyRulesRateLimitOptionsRateLimitThresholdToHclTerraform(struct!.rateLimitThreshold),
+      value: computeRegionSecurityPolicyRulesRateLimitOptionsBanThresholdToHclTerraform(struct!.rateLimitThreshold),
       isBlock: true,
       type: "list",
-      storageClassType: "ComputeRegionSecurityPolicyRulesRateLimitOptionsRateLimitThresholdList",
+      storageClassType: "ComputeRegionSecurityPolicyRulesRateLimitOptionsBanThresholdList",
     },
   };
 
@@ -3205,7 +2594,7 @@ export class ComputeRegionSecurityPolicyRulesRateLimitOptionsOutputReference ext
   }
 
   // rate_limit_threshold - computed: false, optional: true, required: false
-  private _rateLimitThreshold = new ComputeRegionSecurityPolicyRulesRateLimitOptionsRateLimitThresholdOutputReference(this, "rate_limit_threshold");
+  private _rateLimitThreshold = new ComputeRegionSecurityPolicyRulesRateLimitOptionsBanThresholdOutputReference(this, "rate_limit_threshold");
   public get rateLimitThreshold() {
     return this._rateLimitThreshold;
   }
@@ -3216,7 +2605,7 @@ export class ComputeRegionSecurityPolicyRulesRateLimitOptionsOutputReference ext
     this._rateLimitThreshold.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get rateLimitThresholdInput() {
+  public get rateLimitThresholdInput(): ComputeRegionSecurityPolicyRulesRateLimitOptionsRateLimitThreshold | undefined {
     return this._rateLimitThreshold.internalValue;
   }
 }

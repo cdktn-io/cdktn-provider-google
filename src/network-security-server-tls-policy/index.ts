@@ -99,79 +99,12 @@ export interface NetworkSecurityServerTlsPolicyMtlsPolicyClientValidationCaCerti
   readonly pluginInstance: string;
 }
 
-export function networkSecurityServerTlsPolicyMtlsPolicyClientValidationCaCertificateProviderInstanceToTerraform(struct?: NetworkSecurityServerTlsPolicyMtlsPolicyClientValidationCaCertificateProviderInstanceOutputReference | NetworkSecurityServerTlsPolicyMtlsPolicyClientValidationCaCertificateProviderInstance): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    plugin_instance: cdktn.stringToTerraform(struct!.pluginInstance),
-  }
+export function networkSecurityServerTlsPolicyMtlsPolicyClientValidationCaCertificateProviderInstanceToTerraform(struct?: NetworkSecurityServerTlsPolicyServerCertificateCertificateProviderInstanceOutputReference | NetworkSecurityServerTlsPolicyMtlsPolicyClientValidationCaCertificateProviderInstance): any {
+  return networkSecurityServerTlsPolicyServerCertificateCertificateProviderInstanceToTerraform(struct);
 }
 
-
-export function networkSecurityServerTlsPolicyMtlsPolicyClientValidationCaCertificateProviderInstanceToHclTerraform(struct?: NetworkSecurityServerTlsPolicyMtlsPolicyClientValidationCaCertificateProviderInstanceOutputReference | NetworkSecurityServerTlsPolicyMtlsPolicyClientValidationCaCertificateProviderInstance): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    plugin_instance: {
-      value: cdktn.stringToHclTerraform(struct!.pluginInstance),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class NetworkSecurityServerTlsPolicyMtlsPolicyClientValidationCaCertificateProviderInstanceOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): NetworkSecurityServerTlsPolicyMtlsPolicyClientValidationCaCertificateProviderInstance | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._pluginInstance !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.pluginInstance = this._pluginInstance;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: NetworkSecurityServerTlsPolicyMtlsPolicyClientValidationCaCertificateProviderInstance | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._pluginInstance = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._pluginInstance = value.pluginInstance;
-    }
-  }
-
-  // plugin_instance - computed: false, optional: false, required: true
-  private _pluginInstance?: string; 
-  public get pluginInstance() {
-    return this.getStringAttribute('plugin_instance');
-  }
-  public set pluginInstance(value: string) {
-    this._pluginInstance = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get pluginInstanceInput() {
-    return this._pluginInstance;
-  }
+export function networkSecurityServerTlsPolicyMtlsPolicyClientValidationCaCertificateProviderInstanceToHclTerraform(struct?: NetworkSecurityServerTlsPolicyServerCertificateCertificateProviderInstanceOutputReference | NetworkSecurityServerTlsPolicyMtlsPolicyClientValidationCaCertificateProviderInstance): any {
+  return networkSecurityServerTlsPolicyServerCertificateCertificateProviderInstanceToHclTerraform(struct);
 }
 export interface NetworkSecurityServerTlsPolicyMtlsPolicyClientValidationCaGrpcEndpoint {
   /**
@@ -182,79 +115,12 @@ export interface NetworkSecurityServerTlsPolicyMtlsPolicyClientValidationCaGrpcE
   readonly targetUri: string;
 }
 
-export function networkSecurityServerTlsPolicyMtlsPolicyClientValidationCaGrpcEndpointToTerraform(struct?: NetworkSecurityServerTlsPolicyMtlsPolicyClientValidationCaGrpcEndpointOutputReference | NetworkSecurityServerTlsPolicyMtlsPolicyClientValidationCaGrpcEndpoint): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    target_uri: cdktn.stringToTerraform(struct!.targetUri),
-  }
+export function networkSecurityServerTlsPolicyMtlsPolicyClientValidationCaGrpcEndpointToTerraform(struct?: NetworkSecurityServerTlsPolicyServerCertificateGrpcEndpointOutputReference | NetworkSecurityServerTlsPolicyMtlsPolicyClientValidationCaGrpcEndpoint): any {
+  return networkSecurityServerTlsPolicyServerCertificateGrpcEndpointToTerraform(struct);
 }
 
-
-export function networkSecurityServerTlsPolicyMtlsPolicyClientValidationCaGrpcEndpointToHclTerraform(struct?: NetworkSecurityServerTlsPolicyMtlsPolicyClientValidationCaGrpcEndpointOutputReference | NetworkSecurityServerTlsPolicyMtlsPolicyClientValidationCaGrpcEndpoint): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    target_uri: {
-      value: cdktn.stringToHclTerraform(struct!.targetUri),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class NetworkSecurityServerTlsPolicyMtlsPolicyClientValidationCaGrpcEndpointOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): NetworkSecurityServerTlsPolicyMtlsPolicyClientValidationCaGrpcEndpoint | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._targetUri !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.targetUri = this._targetUri;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: NetworkSecurityServerTlsPolicyMtlsPolicyClientValidationCaGrpcEndpoint | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._targetUri = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._targetUri = value.targetUri;
-    }
-  }
-
-  // target_uri - computed: false, optional: false, required: true
-  private _targetUri?: string; 
-  public get targetUri() {
-    return this.getStringAttribute('target_uri');
-  }
-  public set targetUri(value: string) {
-    this._targetUri = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get targetUriInput() {
-    return this._targetUri;
-  }
+export function networkSecurityServerTlsPolicyMtlsPolicyClientValidationCaGrpcEndpointToHclTerraform(struct?: NetworkSecurityServerTlsPolicyServerCertificateGrpcEndpointOutputReference | NetworkSecurityServerTlsPolicyMtlsPolicyClientValidationCaGrpcEndpoint): any {
+  return networkSecurityServerTlsPolicyServerCertificateGrpcEndpointToHclTerraform(struct);
 }
 export interface NetworkSecurityServerTlsPolicyMtlsPolicyClientValidationCa {
   /**
@@ -277,8 +143,8 @@ export function networkSecurityServerTlsPolicyMtlsPolicyClientValidationCaToTerr
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    certificate_provider_instance: networkSecurityServerTlsPolicyMtlsPolicyClientValidationCaCertificateProviderInstanceToTerraform(struct!.certificateProviderInstance),
-    grpc_endpoint: networkSecurityServerTlsPolicyMtlsPolicyClientValidationCaGrpcEndpointToTerraform(struct!.grpcEndpoint),
+    certificate_provider_instance: networkSecurityServerTlsPolicyServerCertificateCertificateProviderInstanceToTerraform(struct!.certificateProviderInstance),
+    grpc_endpoint: networkSecurityServerTlsPolicyServerCertificateGrpcEndpointToTerraform(struct!.grpcEndpoint),
   }
 }
 
@@ -290,16 +156,16 @@ export function networkSecurityServerTlsPolicyMtlsPolicyClientValidationCaToHclT
   }
   const attrs = {
     certificate_provider_instance: {
-      value: networkSecurityServerTlsPolicyMtlsPolicyClientValidationCaCertificateProviderInstanceToHclTerraform(struct!.certificateProviderInstance),
+      value: networkSecurityServerTlsPolicyServerCertificateCertificateProviderInstanceToHclTerraform(struct!.certificateProviderInstance),
       isBlock: true,
       type: "list",
-      storageClassType: "NetworkSecurityServerTlsPolicyMtlsPolicyClientValidationCaCertificateProviderInstanceList",
+      storageClassType: "NetworkSecurityServerTlsPolicyServerCertificateCertificateProviderInstanceList",
     },
     grpc_endpoint: {
-      value: networkSecurityServerTlsPolicyMtlsPolicyClientValidationCaGrpcEndpointToHclTerraform(struct!.grpcEndpoint),
+      value: networkSecurityServerTlsPolicyServerCertificateGrpcEndpointToHclTerraform(struct!.grpcEndpoint),
       isBlock: true,
       type: "list",
-      storageClassType: "NetworkSecurityServerTlsPolicyMtlsPolicyClientValidationCaGrpcEndpointList",
+      storageClassType: "NetworkSecurityServerTlsPolicyServerCertificateGrpcEndpointList",
     },
   };
 
@@ -358,7 +224,7 @@ export class NetworkSecurityServerTlsPolicyMtlsPolicyClientValidationCaOutputRef
   }
 
   // certificate_provider_instance - computed: false, optional: true, required: false
-  private _certificateProviderInstance = new NetworkSecurityServerTlsPolicyMtlsPolicyClientValidationCaCertificateProviderInstanceOutputReference(this, "certificate_provider_instance");
+  private _certificateProviderInstance = new NetworkSecurityServerTlsPolicyServerCertificateCertificateProviderInstanceOutputReference(this, "certificate_provider_instance");
   public get certificateProviderInstance() {
     return this._certificateProviderInstance;
   }
@@ -369,12 +235,12 @@ export class NetworkSecurityServerTlsPolicyMtlsPolicyClientValidationCaOutputRef
     this._certificateProviderInstance.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get certificateProviderInstanceInput() {
+  public get certificateProviderInstanceInput(): NetworkSecurityServerTlsPolicyMtlsPolicyClientValidationCaCertificateProviderInstance | undefined {
     return this._certificateProviderInstance.internalValue;
   }
 
   // grpc_endpoint - computed: false, optional: true, required: false
-  private _grpcEndpoint = new NetworkSecurityServerTlsPolicyMtlsPolicyClientValidationCaGrpcEndpointOutputReference(this, "grpc_endpoint");
+  private _grpcEndpoint = new NetworkSecurityServerTlsPolicyServerCertificateGrpcEndpointOutputReference(this, "grpc_endpoint");
   public get grpcEndpoint() {
     return this._grpcEndpoint;
   }
@@ -385,7 +251,7 @@ export class NetworkSecurityServerTlsPolicyMtlsPolicyClientValidationCaOutputRef
     this._grpcEndpoint.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get grpcEndpointInput() {
+  public get grpcEndpointInput(): NetworkSecurityServerTlsPolicyMtlsPolicyClientValidationCaGrpcEndpoint | undefined {
     return this._grpcEndpoint.internalValue;
   }
 }

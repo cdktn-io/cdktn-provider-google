@@ -214,113 +214,11 @@ export interface OsConfigOsPolicyAssignmentInstanceFilterInclusionLabels {
 }
 
 export function osConfigOsPolicyAssignmentInstanceFilterInclusionLabelsToTerraform(struct?: OsConfigOsPolicyAssignmentInstanceFilterInclusionLabels | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    labels: cdktn.hashMapper(cdktn.stringToTerraform)(struct!.labels),
-  }
+  return osConfigOsPolicyAssignmentInstanceFilterExclusionLabelsToTerraform(struct);
 }
-
 
 export function osConfigOsPolicyAssignmentInstanceFilterInclusionLabelsToHclTerraform(struct?: OsConfigOsPolicyAssignmentInstanceFilterInclusionLabels | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    labels: {
-      value: cdktn.hashMapperHcl(cdktn.stringToHclTerraform)(struct!.labels),
-      isBlock: false,
-      type: "map",
-      storageClassType: "stringMap",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class OsConfigOsPolicyAssignmentInstanceFilterInclusionLabelsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): OsConfigOsPolicyAssignmentInstanceFilterInclusionLabels | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._labels !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.labels = this._labels;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: OsConfigOsPolicyAssignmentInstanceFilterInclusionLabels | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._labels = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._labels = value.labels;
-    }
-  }
-
-  // labels - computed: false, optional: true, required: false
-  private _labels?: { [key: string]: string }; 
-  public get labels() {
-    return this.getStringMapAttribute('labels');
-  }
-  public set labels(value: { [key: string]: string }) {
-    this._labels = value;
-  }
-  public resetLabels() {
-    this._labels = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get labelsInput() {
-    return this._labels;
-  }
-}
-
-export class OsConfigOsPolicyAssignmentInstanceFilterInclusionLabelsList extends cdktn.ComplexList {
-  public internalValue? : OsConfigOsPolicyAssignmentInstanceFilterInclusionLabels[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): OsConfigOsPolicyAssignmentInstanceFilterInclusionLabelsOutputReference {
-    return new OsConfigOsPolicyAssignmentInstanceFilterInclusionLabelsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return osConfigOsPolicyAssignmentInstanceFilterExclusionLabelsToHclTerraform(struct);
 }
 export interface OsConfigOsPolicyAssignmentInstanceFilterInventories {
   /**
@@ -507,7 +405,7 @@ export function osConfigOsPolicyAssignmentInstanceFilterToTerraform(struct?: OsC
   return {
     all: cdktn.booleanToTerraform(struct!.all),
     exclusion_labels: cdktn.listMapper(osConfigOsPolicyAssignmentInstanceFilterExclusionLabelsToTerraform, true)(struct!.exclusionLabels),
-    inclusion_labels: cdktn.listMapper(osConfigOsPolicyAssignmentInstanceFilterInclusionLabelsToTerraform, true)(struct!.inclusionLabels),
+    inclusion_labels: cdktn.listMapper(osConfigOsPolicyAssignmentInstanceFilterExclusionLabelsToTerraform, true)(struct!.inclusionLabels),
     inventories: cdktn.listMapper(osConfigOsPolicyAssignmentInstanceFilterInventoriesToTerraform, true)(struct!.inventories),
   }
 }
@@ -532,10 +430,10 @@ export function osConfigOsPolicyAssignmentInstanceFilterToHclTerraform(struct?: 
       storageClassType: "OsConfigOsPolicyAssignmentInstanceFilterExclusionLabelsList",
     },
     inclusion_labels: {
-      value: cdktn.listMapperHcl(osConfigOsPolicyAssignmentInstanceFilterInclusionLabelsToHclTerraform, true)(struct!.inclusionLabels),
+      value: cdktn.listMapperHcl(osConfigOsPolicyAssignmentInstanceFilterExclusionLabelsToHclTerraform, true)(struct!.inclusionLabels),
       isBlock: true,
       type: "list",
-      storageClassType: "OsConfigOsPolicyAssignmentInstanceFilterInclusionLabelsList",
+      storageClassType: "OsConfigOsPolicyAssignmentInstanceFilterExclusionLabelsList",
     },
     inventories: {
       value: cdktn.listMapperHcl(osConfigOsPolicyAssignmentInstanceFilterInventoriesToHclTerraform, true)(struct!.inventories),
@@ -632,7 +530,7 @@ export class OsConfigOsPolicyAssignmentInstanceFilterOutputReference extends cdk
   }
 
   // inclusion_labels - computed: false, optional: true, required: false
-  private _inclusionLabels = new OsConfigOsPolicyAssignmentInstanceFilterInclusionLabelsList(this, "inclusion_labels", false);
+  private _inclusionLabels = new OsConfigOsPolicyAssignmentInstanceFilterExclusionLabelsList(this, "inclusion_labels", false);
   public get inclusionLabels() {
     return this._inclusionLabels;
   }
@@ -643,7 +541,7 @@ export class OsConfigOsPolicyAssignmentInstanceFilterOutputReference extends cdk
     this._inclusionLabels.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get inclusionLabelsInput() {
+  public get inclusionLabelsInput(): OsConfigOsPolicyAssignmentInstanceFilterInclusionLabels[] | cdktn.IResolvable | undefined {
     return this._inclusionLabels.internalValue;
   }
 
@@ -681,139 +579,11 @@ export interface OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsInventoryFilt
 }
 
 export function osConfigOsPolicyAssignmentOsPoliciesResourceGroupsInventoryFiltersToTerraform(struct?: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsInventoryFilters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    os_short_name: cdktn.stringToTerraform(struct!.osShortName),
-    os_version: cdktn.stringToTerraform(struct!.osVersion),
-  }
+  return osConfigOsPolicyAssignmentInstanceFilterInventoriesToTerraform(struct);
 }
-
 
 export function osConfigOsPolicyAssignmentOsPoliciesResourceGroupsInventoryFiltersToHclTerraform(struct?: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsInventoryFilters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    os_short_name: {
-      value: cdktn.stringToHclTerraform(struct!.osShortName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    os_version: {
-      value: cdktn.stringToHclTerraform(struct!.osVersion),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsInventoryFiltersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsInventoryFilters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._osShortName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.osShortName = this._osShortName;
-    }
-    if (this._osVersion !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.osVersion = this._osVersion;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsInventoryFilters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._osShortName = undefined;
-      this._osVersion = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._osShortName = value.osShortName;
-      this._osVersion = value.osVersion;
-    }
-  }
-
-  // os_short_name - computed: false, optional: false, required: true
-  private _osShortName?: string; 
-  public get osShortName() {
-    return this.getStringAttribute('os_short_name');
-  }
-  public set osShortName(value: string) {
-    this._osShortName = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get osShortNameInput() {
-    return this._osShortName;
-  }
-
-  // os_version - computed: false, optional: true, required: false
-  private _osVersion?: string; 
-  public get osVersion() {
-    return this.getStringAttribute('os_version');
-  }
-  public set osVersion(value: string) {
-    this._osVersion = value;
-  }
-  public resetOsVersion() {
-    this._osVersion = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get osVersionInput() {
-    return this._osVersion;
-  }
-}
-
-export class OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsInventoryFiltersList extends cdktn.ComplexList {
-  public internalValue? : OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsInventoryFilters[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsInventoryFiltersOutputReference {
-    return new OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsInventoryFiltersOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return osConfigOsPolicyAssignmentInstanceFilterInventoriesToHclTerraform(struct);
 }
 export interface OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecEnforceFileGcs {
   /**
@@ -836,134 +606,12 @@ export interface OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExec
   readonly object: string;
 }
 
-export function osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecEnforceFileGcsToTerraform(struct?: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecEnforceFileGcsOutputReference | OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecEnforceFileGcs): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    bucket: cdktn.stringToTerraform(struct!.bucket),
-    generation: cdktn.numberToTerraform(struct!.generation),
-    object: cdktn.stringToTerraform(struct!.object),
-  }
+export function osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecEnforceFileGcsToTerraform(struct?: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesFileFileGcsOutputReference | OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecEnforceFileGcs): any {
+  return osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesFileFileGcsToTerraform(struct);
 }
 
-
-export function osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecEnforceFileGcsToHclTerraform(struct?: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecEnforceFileGcsOutputReference | OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecEnforceFileGcs): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    bucket: {
-      value: cdktn.stringToHclTerraform(struct!.bucket),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    generation: {
-      value: cdktn.numberToHclTerraform(struct!.generation),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    object: {
-      value: cdktn.stringToHclTerraform(struct!.object),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecEnforceFileGcsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecEnforceFileGcs | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._bucket !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bucket = this._bucket;
-    }
-    if (this._generation !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.generation = this._generation;
-    }
-    if (this._object !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.object = this._object;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecEnforceFileGcs | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._bucket = undefined;
-      this._generation = undefined;
-      this._object = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._bucket = value.bucket;
-      this._generation = value.generation;
-      this._object = value.object;
-    }
-  }
-
-  // bucket - computed: false, optional: false, required: true
-  private _bucket?: string; 
-  public get bucket() {
-    return this.getStringAttribute('bucket');
-  }
-  public set bucket(value: string) {
-    this._bucket = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bucketInput() {
-    return this._bucket;
-  }
-
-  // generation - computed: false, optional: true, required: false
-  private _generation?: number; 
-  public get generation() {
-    return this.getNumberAttribute('generation');
-  }
-  public set generation(value: number) {
-    this._generation = value;
-  }
-  public resetGeneration() {
-    this._generation = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get generationInput() {
-    return this._generation;
-  }
-
-  // object - computed: false, optional: false, required: true
-  private _object?: string; 
-  public get object() {
-    return this.getStringAttribute('object');
-  }
-  public set object(value: string) {
-    this._object = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get objectInput() {
-    return this._object;
-  }
+export function osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecEnforceFileGcsToHclTerraform(struct?: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesFileFileGcsOutputReference | OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecEnforceFileGcs): any {
+  return osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesFileFileGcsToHclTerraform(struct);
 }
 export interface OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecEnforceFileRemote {
   /**
@@ -980,108 +628,12 @@ export interface OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExec
   readonly uri: string;
 }
 
-export function osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecEnforceFileRemoteToTerraform(struct?: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecEnforceFileRemoteOutputReference | OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecEnforceFileRemote): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    sha256_checksum: cdktn.stringToTerraform(struct!.sha256Checksum),
-    uri: cdktn.stringToTerraform(struct!.uri),
-  }
+export function osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecEnforceFileRemoteToTerraform(struct?: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesFileFileRemoteOutputReference | OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecEnforceFileRemote): any {
+  return osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesFileFileRemoteToTerraform(struct);
 }
 
-
-export function osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecEnforceFileRemoteToHclTerraform(struct?: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecEnforceFileRemoteOutputReference | OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecEnforceFileRemote): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    sha256_checksum: {
-      value: cdktn.stringToHclTerraform(struct!.sha256Checksum),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    uri: {
-      value: cdktn.stringToHclTerraform(struct!.uri),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecEnforceFileRemoteOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecEnforceFileRemote | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._sha256Checksum !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sha256Checksum = this._sha256Checksum;
-    }
-    if (this._uri !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.uri = this._uri;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecEnforceFileRemote | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._sha256Checksum = undefined;
-      this._uri = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._sha256Checksum = value.sha256Checksum;
-      this._uri = value.uri;
-    }
-  }
-
-  // sha256_checksum - computed: false, optional: true, required: false
-  private _sha256Checksum?: string; 
-  public get sha256Checksum() {
-    return this.getStringAttribute('sha256_checksum');
-  }
-  public set sha256Checksum(value: string) {
-    this._sha256Checksum = value;
-  }
-  public resetSha256Checksum() {
-    this._sha256Checksum = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sha256ChecksumInput() {
-    return this._sha256Checksum;
-  }
-
-  // uri - computed: false, optional: false, required: true
-  private _uri?: string; 
-  public get uri() {
-    return this.getStringAttribute('uri');
-  }
-  public set uri(value: string) {
-    this._uri = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get uriInput() {
-    return this._uri;
-  }
+export function osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecEnforceFileRemoteToHclTerraform(struct?: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesFileFileRemoteOutputReference | OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecEnforceFileRemote): any {
+  return osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesFileFileRemoteToHclTerraform(struct);
 }
 export interface OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecEnforceFile {
   /**
@@ -1110,169 +662,12 @@ export interface OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExec
   readonly remote?: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecEnforceFileRemote;
 }
 
-export function osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecEnforceFileToTerraform(struct?: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecEnforceFileOutputReference | OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecEnforceFile): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    allow_insecure: cdktn.booleanToTerraform(struct!.allowInsecure),
-    local_path: cdktn.stringToTerraform(struct!.localPath),
-    gcs: osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecEnforceFileGcsToTerraform(struct!.gcs),
-    remote: osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecEnforceFileRemoteToTerraform(struct!.remote),
-  }
+export function osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecEnforceFileToTerraform(struct?: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesFileFileOutputReference | OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecEnforceFile): any {
+  return osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesFileFileToTerraform(struct);
 }
 
-
-export function osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecEnforceFileToHclTerraform(struct?: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecEnforceFileOutputReference | OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecEnforceFile): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    allow_insecure: {
-      value: cdktn.booleanToHclTerraform(struct!.allowInsecure),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    local_path: {
-      value: cdktn.stringToHclTerraform(struct!.localPath),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    gcs: {
-      value: osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecEnforceFileGcsToHclTerraform(struct!.gcs),
-      isBlock: true,
-      type: "list",
-      storageClassType: "OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecEnforceFileGcsList",
-    },
-    remote: {
-      value: osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecEnforceFileRemoteToHclTerraform(struct!.remote),
-      isBlock: true,
-      type: "list",
-      storageClassType: "OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecEnforceFileRemoteList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecEnforceFileOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecEnforceFile | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._allowInsecure !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.allowInsecure = this._allowInsecure;
-    }
-    if (this._localPath !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.localPath = this._localPath;
-    }
-    if (this._gcs?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.gcs = this._gcs?.internalValue;
-    }
-    if (this._remote?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.remote = this._remote?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecEnforceFile | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._allowInsecure = undefined;
-      this._localPath = undefined;
-      this._gcs.internalValue = undefined;
-      this._remote.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._allowInsecure = value.allowInsecure;
-      this._localPath = value.localPath;
-      this._gcs.internalValue = value.gcs;
-      this._remote.internalValue = value.remote;
-    }
-  }
-
-  // allow_insecure - computed: false, optional: true, required: false
-  private _allowInsecure?: boolean | cdktn.IResolvable; 
-  public get allowInsecure() {
-    return this.getBooleanAttribute('allow_insecure');
-  }
-  public set allowInsecure(value: boolean | cdktn.IResolvable) {
-    this._allowInsecure = value;
-  }
-  public resetAllowInsecure() {
-    this._allowInsecure = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get allowInsecureInput() {
-    return this._allowInsecure;
-  }
-
-  // local_path - computed: false, optional: true, required: false
-  private _localPath?: string; 
-  public get localPath() {
-    return this.getStringAttribute('local_path');
-  }
-  public set localPath(value: string) {
-    this._localPath = value;
-  }
-  public resetLocalPath() {
-    this._localPath = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get localPathInput() {
-    return this._localPath;
-  }
-
-  // gcs - computed: false, optional: true, required: false
-  private _gcs = new OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecEnforceFileGcsOutputReference(this, "gcs");
-  public get gcs() {
-    return this._gcs;
-  }
-  public putGcs(value: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecEnforceFileGcs) {
-    this._gcs.internalValue = value;
-  }
-  public resetGcs() {
-    this._gcs.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get gcsInput() {
-    return this._gcs.internalValue;
-  }
-
-  // remote - computed: false, optional: true, required: false
-  private _remote = new OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecEnforceFileRemoteOutputReference(this, "remote");
-  public get remote() {
-    return this._remote;
-  }
-  public putRemote(value: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecEnforceFileRemote) {
-    this._remote.internalValue = value;
-  }
-  public resetRemote() {
-    this._remote.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get remoteInput() {
-    return this._remote.internalValue;
-  }
+export function osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecEnforceFileToHclTerraform(struct?: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesFileFileOutputReference | OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecEnforceFile): any {
+  return osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesFileFileToHclTerraform(struct);
 }
 export interface OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecEnforce {
   /**
@@ -1317,7 +712,7 @@ export function osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecE
     interpreter: cdktn.stringToTerraform(struct!.interpreter),
     output_file_path: cdktn.stringToTerraform(struct!.outputFilePath),
     script: cdktn.stringToTerraform(struct!.script),
-    file: osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecEnforceFileToTerraform(struct!.file),
+    file: osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesFileFileToTerraform(struct!.file),
   }
 }
 
@@ -1353,10 +748,10 @@ export function osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecE
       storageClassType: "string",
     },
     file: {
-      value: osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecEnforceFileToHclTerraform(struct!.file),
+      value: osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesFileFileToHclTerraform(struct!.file),
       isBlock: true,
       type: "list",
-      storageClassType: "OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecEnforceFileList",
+      storageClassType: "OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesFileFileList",
     },
   };
 
@@ -1482,7 +877,7 @@ export class OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecEnfo
   }
 
   // file - computed: false, optional: true, required: false
-  private _file = new OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecEnforceFileOutputReference(this, "file");
+  private _file = new OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesFileFileOutputReference(this, "file");
   public get file() {
     return this._file;
   }
@@ -1493,7 +888,7 @@ export class OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecEnfo
     this._file.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get fileInput() {
+  public get fileInput(): OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecEnforceFile | undefined {
     return this._file.internalValue;
   }
 }
@@ -1518,134 +913,12 @@ export interface OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExec
   readonly object: string;
 }
 
-export function osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecValidateFileGcsToTerraform(struct?: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecValidateFileGcsOutputReference | OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecValidateFileGcs): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    bucket: cdktn.stringToTerraform(struct!.bucket),
-    generation: cdktn.numberToTerraform(struct!.generation),
-    object: cdktn.stringToTerraform(struct!.object),
-  }
+export function osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecValidateFileGcsToTerraform(struct?: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesFileFileGcsOutputReference | OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecValidateFileGcs): any {
+  return osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesFileFileGcsToTerraform(struct);
 }
 
-
-export function osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecValidateFileGcsToHclTerraform(struct?: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecValidateFileGcsOutputReference | OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecValidateFileGcs): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    bucket: {
-      value: cdktn.stringToHclTerraform(struct!.bucket),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    generation: {
-      value: cdktn.numberToHclTerraform(struct!.generation),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    object: {
-      value: cdktn.stringToHclTerraform(struct!.object),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecValidateFileGcsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecValidateFileGcs | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._bucket !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bucket = this._bucket;
-    }
-    if (this._generation !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.generation = this._generation;
-    }
-    if (this._object !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.object = this._object;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecValidateFileGcs | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._bucket = undefined;
-      this._generation = undefined;
-      this._object = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._bucket = value.bucket;
-      this._generation = value.generation;
-      this._object = value.object;
-    }
-  }
-
-  // bucket - computed: false, optional: false, required: true
-  private _bucket?: string; 
-  public get bucket() {
-    return this.getStringAttribute('bucket');
-  }
-  public set bucket(value: string) {
-    this._bucket = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bucketInput() {
-    return this._bucket;
-  }
-
-  // generation - computed: false, optional: true, required: false
-  private _generation?: number; 
-  public get generation() {
-    return this.getNumberAttribute('generation');
-  }
-  public set generation(value: number) {
-    this._generation = value;
-  }
-  public resetGeneration() {
-    this._generation = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get generationInput() {
-    return this._generation;
-  }
-
-  // object - computed: false, optional: false, required: true
-  private _object?: string; 
-  public get object() {
-    return this.getStringAttribute('object');
-  }
-  public set object(value: string) {
-    this._object = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get objectInput() {
-    return this._object;
-  }
+export function osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecValidateFileGcsToHclTerraform(struct?: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesFileFileGcsOutputReference | OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecValidateFileGcs): any {
+  return osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesFileFileGcsToHclTerraform(struct);
 }
 export interface OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecValidateFileRemote {
   /**
@@ -1662,108 +935,12 @@ export interface OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExec
   readonly uri: string;
 }
 
-export function osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecValidateFileRemoteToTerraform(struct?: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecValidateFileRemoteOutputReference | OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecValidateFileRemote): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    sha256_checksum: cdktn.stringToTerraform(struct!.sha256Checksum),
-    uri: cdktn.stringToTerraform(struct!.uri),
-  }
+export function osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecValidateFileRemoteToTerraform(struct?: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesFileFileRemoteOutputReference | OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecValidateFileRemote): any {
+  return osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesFileFileRemoteToTerraform(struct);
 }
 
-
-export function osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecValidateFileRemoteToHclTerraform(struct?: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecValidateFileRemoteOutputReference | OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecValidateFileRemote): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    sha256_checksum: {
-      value: cdktn.stringToHclTerraform(struct!.sha256Checksum),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    uri: {
-      value: cdktn.stringToHclTerraform(struct!.uri),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecValidateFileRemoteOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecValidateFileRemote | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._sha256Checksum !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sha256Checksum = this._sha256Checksum;
-    }
-    if (this._uri !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.uri = this._uri;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecValidateFileRemote | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._sha256Checksum = undefined;
-      this._uri = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._sha256Checksum = value.sha256Checksum;
-      this._uri = value.uri;
-    }
-  }
-
-  // sha256_checksum - computed: false, optional: true, required: false
-  private _sha256Checksum?: string; 
-  public get sha256Checksum() {
-    return this.getStringAttribute('sha256_checksum');
-  }
-  public set sha256Checksum(value: string) {
-    this._sha256Checksum = value;
-  }
-  public resetSha256Checksum() {
-    this._sha256Checksum = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sha256ChecksumInput() {
-    return this._sha256Checksum;
-  }
-
-  // uri - computed: false, optional: false, required: true
-  private _uri?: string; 
-  public get uri() {
-    return this.getStringAttribute('uri');
-  }
-  public set uri(value: string) {
-    this._uri = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get uriInput() {
-    return this._uri;
-  }
+export function osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecValidateFileRemoteToHclTerraform(struct?: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesFileFileRemoteOutputReference | OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecValidateFileRemote): any {
+  return osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesFileFileRemoteToHclTerraform(struct);
 }
 export interface OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecValidateFile {
   /**
@@ -1793,169 +970,12 @@ export interface OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExec
   readonly remote?: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecValidateFileRemote;
 }
 
-export function osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecValidateFileToTerraform(struct?: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecValidateFileOutputReference | OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecValidateFile): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    allow_insecure: cdktn.booleanToTerraform(struct!.allowInsecure),
-    local_path: cdktn.stringToTerraform(struct!.localPath),
-    gcs: osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecValidateFileGcsToTerraform(struct!.gcs),
-    remote: osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecValidateFileRemoteToTerraform(struct!.remote),
-  }
+export function osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecValidateFileToTerraform(struct?: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesFileFileOutputReference | OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecValidateFile): any {
+  return osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesFileFileToTerraform(struct);
 }
 
-
-export function osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecValidateFileToHclTerraform(struct?: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecValidateFileOutputReference | OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecValidateFile): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    allow_insecure: {
-      value: cdktn.booleanToHclTerraform(struct!.allowInsecure),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    local_path: {
-      value: cdktn.stringToHclTerraform(struct!.localPath),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    gcs: {
-      value: osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecValidateFileGcsToHclTerraform(struct!.gcs),
-      isBlock: true,
-      type: "list",
-      storageClassType: "OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecValidateFileGcsList",
-    },
-    remote: {
-      value: osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecValidateFileRemoteToHclTerraform(struct!.remote),
-      isBlock: true,
-      type: "list",
-      storageClassType: "OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecValidateFileRemoteList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecValidateFileOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecValidateFile | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._allowInsecure !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.allowInsecure = this._allowInsecure;
-    }
-    if (this._localPath !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.localPath = this._localPath;
-    }
-    if (this._gcs?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.gcs = this._gcs?.internalValue;
-    }
-    if (this._remote?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.remote = this._remote?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecValidateFile | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._allowInsecure = undefined;
-      this._localPath = undefined;
-      this._gcs.internalValue = undefined;
-      this._remote.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._allowInsecure = value.allowInsecure;
-      this._localPath = value.localPath;
-      this._gcs.internalValue = value.gcs;
-      this._remote.internalValue = value.remote;
-    }
-  }
-
-  // allow_insecure - computed: false, optional: true, required: false
-  private _allowInsecure?: boolean | cdktn.IResolvable; 
-  public get allowInsecure() {
-    return this.getBooleanAttribute('allow_insecure');
-  }
-  public set allowInsecure(value: boolean | cdktn.IResolvable) {
-    this._allowInsecure = value;
-  }
-  public resetAllowInsecure() {
-    this._allowInsecure = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get allowInsecureInput() {
-    return this._allowInsecure;
-  }
-
-  // local_path - computed: false, optional: true, required: false
-  private _localPath?: string; 
-  public get localPath() {
-    return this.getStringAttribute('local_path');
-  }
-  public set localPath(value: string) {
-    this._localPath = value;
-  }
-  public resetLocalPath() {
-    this._localPath = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get localPathInput() {
-    return this._localPath;
-  }
-
-  // gcs - computed: false, optional: true, required: false
-  private _gcs = new OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecValidateFileGcsOutputReference(this, "gcs");
-  public get gcs() {
-    return this._gcs;
-  }
-  public putGcs(value: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecValidateFileGcs) {
-    this._gcs.internalValue = value;
-  }
-  public resetGcs() {
-    this._gcs.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get gcsInput() {
-    return this._gcs.internalValue;
-  }
-
-  // remote - computed: false, optional: true, required: false
-  private _remote = new OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecValidateFileRemoteOutputReference(this, "remote");
-  public get remote() {
-    return this._remote;
-  }
-  public putRemote(value: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecValidateFileRemote) {
-    this._remote.internalValue = value;
-  }
-  public resetRemote() {
-    this._remote.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get remoteInput() {
-    return this._remote.internalValue;
-  }
+export function osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecValidateFileToHclTerraform(struct?: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesFileFileOutputReference | OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecValidateFile): any {
+  return osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesFileFileToHclTerraform(struct);
 }
 export interface OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecValidate {
   /**
@@ -1990,195 +1010,12 @@ export interface OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExec
   readonly file?: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecValidateFile;
 }
 
-export function osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecValidateToTerraform(struct?: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecValidateOutputReference | OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecValidate): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    args: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.args),
-    interpreter: cdktn.stringToTerraform(struct!.interpreter),
-    output_file_path: cdktn.stringToTerraform(struct!.outputFilePath),
-    script: cdktn.stringToTerraform(struct!.script),
-    file: osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecValidateFileToTerraform(struct!.file),
-  }
+export function osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecValidateToTerraform(struct?: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecEnforceOutputReference | OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecValidate): any {
+  return osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecEnforceToTerraform(struct);
 }
 
-
-export function osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecValidateToHclTerraform(struct?: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecValidateOutputReference | OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecValidate): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    args: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.args),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    interpreter: {
-      value: cdktn.stringToHclTerraform(struct!.interpreter),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    output_file_path: {
-      value: cdktn.stringToHclTerraform(struct!.outputFilePath),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    script: {
-      value: cdktn.stringToHclTerraform(struct!.script),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    file: {
-      value: osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecValidateFileToHclTerraform(struct!.file),
-      isBlock: true,
-      type: "list",
-      storageClassType: "OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecValidateFileList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecValidateOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecValidate | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._args !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.args = this._args;
-    }
-    if (this._interpreter !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.interpreter = this._interpreter;
-    }
-    if (this._outputFilePath !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.outputFilePath = this._outputFilePath;
-    }
-    if (this._script !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.script = this._script;
-    }
-    if (this._file?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.file = this._file?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecValidate | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._args = undefined;
-      this._interpreter = undefined;
-      this._outputFilePath = undefined;
-      this._script = undefined;
-      this._file.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._args = value.args;
-      this._interpreter = value.interpreter;
-      this._outputFilePath = value.outputFilePath;
-      this._script = value.script;
-      this._file.internalValue = value.file;
-    }
-  }
-
-  // args - computed: false, optional: true, required: false
-  private _args?: string[]; 
-  public get args() {
-    return this.getListAttribute('args');
-  }
-  public set args(value: string[]) {
-    this._args = value;
-  }
-  public resetArgs() {
-    this._args = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get argsInput() {
-    return this._args;
-  }
-
-  // interpreter - computed: false, optional: false, required: true
-  private _interpreter?: string; 
-  public get interpreter() {
-    return this.getStringAttribute('interpreter');
-  }
-  public set interpreter(value: string) {
-    this._interpreter = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get interpreterInput() {
-    return this._interpreter;
-  }
-
-  // output_file_path - computed: false, optional: true, required: false
-  private _outputFilePath?: string; 
-  public get outputFilePath() {
-    return this.getStringAttribute('output_file_path');
-  }
-  public set outputFilePath(value: string) {
-    this._outputFilePath = value;
-  }
-  public resetOutputFilePath() {
-    this._outputFilePath = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get outputFilePathInput() {
-    return this._outputFilePath;
-  }
-
-  // script - computed: false, optional: true, required: false
-  private _script?: string; 
-  public get script() {
-    return this.getStringAttribute('script');
-  }
-  public set script(value: string) {
-    this._script = value;
-  }
-  public resetScript() {
-    this._script = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get scriptInput() {
-    return this._script;
-  }
-
-  // file - computed: false, optional: true, required: false
-  private _file = new OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecValidateFileOutputReference(this, "file");
-  public get file() {
-    return this._file;
-  }
-  public putFile(value: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecValidateFile) {
-    this._file.internalValue = value;
-  }
-  public resetFile() {
-    this._file.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get fileInput() {
-    return this._file.internalValue;
-  }
+export function osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecValidateToHclTerraform(struct?: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecEnforceOutputReference | OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecValidate): any {
+  return osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecEnforceToHclTerraform(struct);
 }
 export interface OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExec {
   /**
@@ -2202,7 +1039,7 @@ export function osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecT
   }
   return {
     enforce: osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecEnforceToTerraform(struct!.enforce),
-    validate: osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecValidateToTerraform(struct!.validate),
+    validate: osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecEnforceToTerraform(struct!.validate),
   }
 }
 
@@ -2220,10 +1057,10 @@ export function osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecT
       storageClassType: "OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecEnforceList",
     },
     validate: {
-      value: osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecValidateToHclTerraform(struct!.validate),
+      value: osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecEnforceToHclTerraform(struct!.validate),
       isBlock: true,
       type: "list",
-      storageClassType: "OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecValidateList",
+      storageClassType: "OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecEnforceList",
     },
   };
 
@@ -2286,7 +1123,7 @@ export class OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecOutp
   }
 
   // validate - computed: false, optional: false, required: true
-  private _validate = new OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecValidateOutputReference(this, "validate");
+  private _validate = new OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecEnforceOutputReference(this, "validate");
   public get validate() {
     return this._validate;
   }
@@ -2294,7 +1131,7 @@ export class OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecOutp
     this._validate.internalValue = value;
   }
   // Temporarily expose input value. Use with caution.
-  public get validateInput() {
+  public get validateInput(): OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesExecValidate | undefined {
     return this._validate.internalValue;
   }
 }
@@ -3051,134 +1888,12 @@ export interface OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgD
   readonly object: string;
 }
 
-export function osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgDebSourceGcsToTerraform(struct?: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgDebSourceGcsOutputReference | OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgDebSourceGcs): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    bucket: cdktn.stringToTerraform(struct!.bucket),
-    generation: cdktn.numberToTerraform(struct!.generation),
-    object: cdktn.stringToTerraform(struct!.object),
-  }
+export function osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgDebSourceGcsToTerraform(struct?: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesFileFileGcsOutputReference | OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgDebSourceGcs): any {
+  return osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesFileFileGcsToTerraform(struct);
 }
 
-
-export function osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgDebSourceGcsToHclTerraform(struct?: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgDebSourceGcsOutputReference | OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgDebSourceGcs): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    bucket: {
-      value: cdktn.stringToHclTerraform(struct!.bucket),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    generation: {
-      value: cdktn.numberToHclTerraform(struct!.generation),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    object: {
-      value: cdktn.stringToHclTerraform(struct!.object),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgDebSourceGcsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgDebSourceGcs | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._bucket !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bucket = this._bucket;
-    }
-    if (this._generation !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.generation = this._generation;
-    }
-    if (this._object !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.object = this._object;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgDebSourceGcs | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._bucket = undefined;
-      this._generation = undefined;
-      this._object = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._bucket = value.bucket;
-      this._generation = value.generation;
-      this._object = value.object;
-    }
-  }
-
-  // bucket - computed: false, optional: false, required: true
-  private _bucket?: string; 
-  public get bucket() {
-    return this.getStringAttribute('bucket');
-  }
-  public set bucket(value: string) {
-    this._bucket = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bucketInput() {
-    return this._bucket;
-  }
-
-  // generation - computed: false, optional: true, required: false
-  private _generation?: number; 
-  public get generation() {
-    return this.getNumberAttribute('generation');
-  }
-  public set generation(value: number) {
-    this._generation = value;
-  }
-  public resetGeneration() {
-    this._generation = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get generationInput() {
-    return this._generation;
-  }
-
-  // object - computed: false, optional: false, required: true
-  private _object?: string; 
-  public get object() {
-    return this.getStringAttribute('object');
-  }
-  public set object(value: string) {
-    this._object = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get objectInput() {
-    return this._object;
-  }
+export function osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgDebSourceGcsToHclTerraform(struct?: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesFileFileGcsOutputReference | OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgDebSourceGcs): any {
+  return osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesFileFileGcsToHclTerraform(struct);
 }
 export interface OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgDebSourceRemote {
   /**
@@ -3195,108 +1910,12 @@ export interface OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgD
   readonly uri: string;
 }
 
-export function osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgDebSourceRemoteToTerraform(struct?: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgDebSourceRemoteOutputReference | OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgDebSourceRemote): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    sha256_checksum: cdktn.stringToTerraform(struct!.sha256Checksum),
-    uri: cdktn.stringToTerraform(struct!.uri),
-  }
+export function osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgDebSourceRemoteToTerraform(struct?: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesFileFileRemoteOutputReference | OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgDebSourceRemote): any {
+  return osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesFileFileRemoteToTerraform(struct);
 }
 
-
-export function osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgDebSourceRemoteToHclTerraform(struct?: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgDebSourceRemoteOutputReference | OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgDebSourceRemote): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    sha256_checksum: {
-      value: cdktn.stringToHclTerraform(struct!.sha256Checksum),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    uri: {
-      value: cdktn.stringToHclTerraform(struct!.uri),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgDebSourceRemoteOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgDebSourceRemote | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._sha256Checksum !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sha256Checksum = this._sha256Checksum;
-    }
-    if (this._uri !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.uri = this._uri;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgDebSourceRemote | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._sha256Checksum = undefined;
-      this._uri = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._sha256Checksum = value.sha256Checksum;
-      this._uri = value.uri;
-    }
-  }
-
-  // sha256_checksum - computed: false, optional: true, required: false
-  private _sha256Checksum?: string; 
-  public get sha256Checksum() {
-    return this.getStringAttribute('sha256_checksum');
-  }
-  public set sha256Checksum(value: string) {
-    this._sha256Checksum = value;
-  }
-  public resetSha256Checksum() {
-    this._sha256Checksum = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sha256ChecksumInput() {
-    return this._sha256Checksum;
-  }
-
-  // uri - computed: false, optional: false, required: true
-  private _uri?: string; 
-  public get uri() {
-    return this.getStringAttribute('uri');
-  }
-  public set uri(value: string) {
-    this._uri = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get uriInput() {
-    return this._uri;
-  }
+export function osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgDebSourceRemoteToHclTerraform(struct?: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesFileFileRemoteOutputReference | OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgDebSourceRemote): any {
+  return osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesFileFileRemoteToHclTerraform(struct);
 }
 export interface OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgDebSource {
   /**
@@ -3326,169 +1945,12 @@ export interface OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgD
   readonly remote?: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgDebSourceRemote;
 }
 
-export function osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgDebSourceToTerraform(struct?: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgDebSourceOutputReference | OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgDebSource): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    allow_insecure: cdktn.booleanToTerraform(struct!.allowInsecure),
-    local_path: cdktn.stringToTerraform(struct!.localPath),
-    gcs: osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgDebSourceGcsToTerraform(struct!.gcs),
-    remote: osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgDebSourceRemoteToTerraform(struct!.remote),
-  }
+export function osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgDebSourceToTerraform(struct?: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesFileFileOutputReference | OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgDebSource): any {
+  return osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesFileFileToTerraform(struct);
 }
 
-
-export function osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgDebSourceToHclTerraform(struct?: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgDebSourceOutputReference | OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgDebSource): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    allow_insecure: {
-      value: cdktn.booleanToHclTerraform(struct!.allowInsecure),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    local_path: {
-      value: cdktn.stringToHclTerraform(struct!.localPath),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    gcs: {
-      value: osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgDebSourceGcsToHclTerraform(struct!.gcs),
-      isBlock: true,
-      type: "list",
-      storageClassType: "OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgDebSourceGcsList",
-    },
-    remote: {
-      value: osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgDebSourceRemoteToHclTerraform(struct!.remote),
-      isBlock: true,
-      type: "list",
-      storageClassType: "OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgDebSourceRemoteList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgDebSourceOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgDebSource | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._allowInsecure !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.allowInsecure = this._allowInsecure;
-    }
-    if (this._localPath !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.localPath = this._localPath;
-    }
-    if (this._gcs?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.gcs = this._gcs?.internalValue;
-    }
-    if (this._remote?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.remote = this._remote?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgDebSource | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._allowInsecure = undefined;
-      this._localPath = undefined;
-      this._gcs.internalValue = undefined;
-      this._remote.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._allowInsecure = value.allowInsecure;
-      this._localPath = value.localPath;
-      this._gcs.internalValue = value.gcs;
-      this._remote.internalValue = value.remote;
-    }
-  }
-
-  // allow_insecure - computed: false, optional: true, required: false
-  private _allowInsecure?: boolean | cdktn.IResolvable; 
-  public get allowInsecure() {
-    return this.getBooleanAttribute('allow_insecure');
-  }
-  public set allowInsecure(value: boolean | cdktn.IResolvable) {
-    this._allowInsecure = value;
-  }
-  public resetAllowInsecure() {
-    this._allowInsecure = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get allowInsecureInput() {
-    return this._allowInsecure;
-  }
-
-  // local_path - computed: false, optional: true, required: false
-  private _localPath?: string; 
-  public get localPath() {
-    return this.getStringAttribute('local_path');
-  }
-  public set localPath(value: string) {
-    this._localPath = value;
-  }
-  public resetLocalPath() {
-    this._localPath = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get localPathInput() {
-    return this._localPath;
-  }
-
-  // gcs - computed: false, optional: true, required: false
-  private _gcs = new OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgDebSourceGcsOutputReference(this, "gcs");
-  public get gcs() {
-    return this._gcs;
-  }
-  public putGcs(value: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgDebSourceGcs) {
-    this._gcs.internalValue = value;
-  }
-  public resetGcs() {
-    this._gcs.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get gcsInput() {
-    return this._gcs.internalValue;
-  }
-
-  // remote - computed: false, optional: true, required: false
-  private _remote = new OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgDebSourceRemoteOutputReference(this, "remote");
-  public get remote() {
-    return this._remote;
-  }
-  public putRemote(value: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgDebSourceRemote) {
-    this._remote.internalValue = value;
-  }
-  public resetRemote() {
-    this._remote.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get remoteInput() {
-    return this._remote.internalValue;
-  }
+export function osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgDebSourceToHclTerraform(struct?: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesFileFileOutputReference | OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgDebSource): any {
+  return osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesFileFileToHclTerraform(struct);
 }
 export interface OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgDeb {
   /**
@@ -3512,7 +1974,7 @@ export function osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgDe
   }
   return {
     pull_deps: cdktn.booleanToTerraform(struct!.pullDeps),
-    source: osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgDebSourceToTerraform(struct!.source),
+    source: osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesFileFileToTerraform(struct!.source),
   }
 }
 
@@ -3530,10 +1992,10 @@ export function osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgDe
       storageClassType: "boolean",
     },
     source: {
-      value: osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgDebSourceToHclTerraform(struct!.source),
+      value: osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesFileFileToHclTerraform(struct!.source),
       isBlock: true,
       type: "list",
-      storageClassType: "OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgDebSourceList",
+      storageClassType: "OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesFileFileList",
     },
   };
 
@@ -3596,7 +2058,7 @@ export class OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgDebOu
   }
 
   // source - computed: false, optional: false, required: true
-  private _source = new OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgDebSourceOutputReference(this, "source");
+  private _source = new OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesFileFileOutputReference(this, "source");
   public get source() {
     return this._source;
   }
@@ -3604,7 +2066,7 @@ export class OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgDebOu
     this._source.internalValue = value;
   }
   // Temporarily expose input value. Use with caution.
-  public get sourceInput() {
+  public get sourceInput(): OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgDebSource | undefined {
     return this._source.internalValue;
   }
 }
@@ -3617,79 +2079,12 @@ export interface OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgG
   readonly name: string;
 }
 
-export function osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgGoogetToTerraform(struct?: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgGoogetOutputReference | OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgGooget): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    name: cdktn.stringToTerraform(struct!.name),
-  }
+export function osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgGoogetToTerraform(struct?: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgAptOutputReference | OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgGooget): any {
+  return osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgAptToTerraform(struct);
 }
 
-
-export function osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgGoogetToHclTerraform(struct?: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgGoogetOutputReference | OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgGooget): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgGoogetOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgGooget | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgGooget | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._name = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._name = value.name;
-    }
-  }
-
-  // name - computed: false, optional: false, required: true
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
+export function osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgGoogetToHclTerraform(struct?: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgAptOutputReference | OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgGooget): any {
+  return osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgAptToHclTerraform(struct);
 }
 export interface OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgMsiSourceGcs {
   /**
@@ -3712,134 +2107,12 @@ export interface OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgM
   readonly object: string;
 }
 
-export function osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgMsiSourceGcsToTerraform(struct?: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgMsiSourceGcsOutputReference | OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgMsiSourceGcs): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    bucket: cdktn.stringToTerraform(struct!.bucket),
-    generation: cdktn.numberToTerraform(struct!.generation),
-    object: cdktn.stringToTerraform(struct!.object),
-  }
+export function osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgMsiSourceGcsToTerraform(struct?: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesFileFileGcsOutputReference | OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgMsiSourceGcs): any {
+  return osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesFileFileGcsToTerraform(struct);
 }
 
-
-export function osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgMsiSourceGcsToHclTerraform(struct?: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgMsiSourceGcsOutputReference | OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgMsiSourceGcs): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    bucket: {
-      value: cdktn.stringToHclTerraform(struct!.bucket),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    generation: {
-      value: cdktn.numberToHclTerraform(struct!.generation),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    object: {
-      value: cdktn.stringToHclTerraform(struct!.object),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgMsiSourceGcsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgMsiSourceGcs | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._bucket !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bucket = this._bucket;
-    }
-    if (this._generation !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.generation = this._generation;
-    }
-    if (this._object !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.object = this._object;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgMsiSourceGcs | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._bucket = undefined;
-      this._generation = undefined;
-      this._object = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._bucket = value.bucket;
-      this._generation = value.generation;
-      this._object = value.object;
-    }
-  }
-
-  // bucket - computed: false, optional: false, required: true
-  private _bucket?: string; 
-  public get bucket() {
-    return this.getStringAttribute('bucket');
-  }
-  public set bucket(value: string) {
-    this._bucket = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bucketInput() {
-    return this._bucket;
-  }
-
-  // generation - computed: false, optional: true, required: false
-  private _generation?: number; 
-  public get generation() {
-    return this.getNumberAttribute('generation');
-  }
-  public set generation(value: number) {
-    this._generation = value;
-  }
-  public resetGeneration() {
-    this._generation = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get generationInput() {
-    return this._generation;
-  }
-
-  // object - computed: false, optional: false, required: true
-  private _object?: string; 
-  public get object() {
-    return this.getStringAttribute('object');
-  }
-  public set object(value: string) {
-    this._object = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get objectInput() {
-    return this._object;
-  }
+export function osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgMsiSourceGcsToHclTerraform(struct?: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesFileFileGcsOutputReference | OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgMsiSourceGcs): any {
+  return osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesFileFileGcsToHclTerraform(struct);
 }
 export interface OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgMsiSourceRemote {
   /**
@@ -3856,108 +2129,12 @@ export interface OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgM
   readonly uri: string;
 }
 
-export function osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgMsiSourceRemoteToTerraform(struct?: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgMsiSourceRemoteOutputReference | OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgMsiSourceRemote): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    sha256_checksum: cdktn.stringToTerraform(struct!.sha256Checksum),
-    uri: cdktn.stringToTerraform(struct!.uri),
-  }
+export function osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgMsiSourceRemoteToTerraform(struct?: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesFileFileRemoteOutputReference | OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgMsiSourceRemote): any {
+  return osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesFileFileRemoteToTerraform(struct);
 }
 
-
-export function osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgMsiSourceRemoteToHclTerraform(struct?: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgMsiSourceRemoteOutputReference | OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgMsiSourceRemote): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    sha256_checksum: {
-      value: cdktn.stringToHclTerraform(struct!.sha256Checksum),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    uri: {
-      value: cdktn.stringToHclTerraform(struct!.uri),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgMsiSourceRemoteOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgMsiSourceRemote | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._sha256Checksum !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sha256Checksum = this._sha256Checksum;
-    }
-    if (this._uri !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.uri = this._uri;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgMsiSourceRemote | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._sha256Checksum = undefined;
-      this._uri = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._sha256Checksum = value.sha256Checksum;
-      this._uri = value.uri;
-    }
-  }
-
-  // sha256_checksum - computed: false, optional: true, required: false
-  private _sha256Checksum?: string; 
-  public get sha256Checksum() {
-    return this.getStringAttribute('sha256_checksum');
-  }
-  public set sha256Checksum(value: string) {
-    this._sha256Checksum = value;
-  }
-  public resetSha256Checksum() {
-    this._sha256Checksum = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sha256ChecksumInput() {
-    return this._sha256Checksum;
-  }
-
-  // uri - computed: false, optional: false, required: true
-  private _uri?: string; 
-  public get uri() {
-    return this.getStringAttribute('uri');
-  }
-  public set uri(value: string) {
-    this._uri = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get uriInput() {
-    return this._uri;
-  }
+export function osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgMsiSourceRemoteToHclTerraform(struct?: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesFileFileRemoteOutputReference | OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgMsiSourceRemote): any {
+  return osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesFileFileRemoteToHclTerraform(struct);
 }
 export interface OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgMsiSource {
   /**
@@ -3987,169 +2164,12 @@ export interface OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgM
   readonly remote?: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgMsiSourceRemote;
 }
 
-export function osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgMsiSourceToTerraform(struct?: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgMsiSourceOutputReference | OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgMsiSource): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    allow_insecure: cdktn.booleanToTerraform(struct!.allowInsecure),
-    local_path: cdktn.stringToTerraform(struct!.localPath),
-    gcs: osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgMsiSourceGcsToTerraform(struct!.gcs),
-    remote: osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgMsiSourceRemoteToTerraform(struct!.remote),
-  }
+export function osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgMsiSourceToTerraform(struct?: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesFileFileOutputReference | OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgMsiSource): any {
+  return osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesFileFileToTerraform(struct);
 }
 
-
-export function osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgMsiSourceToHclTerraform(struct?: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgMsiSourceOutputReference | OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgMsiSource): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    allow_insecure: {
-      value: cdktn.booleanToHclTerraform(struct!.allowInsecure),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    local_path: {
-      value: cdktn.stringToHclTerraform(struct!.localPath),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    gcs: {
-      value: osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgMsiSourceGcsToHclTerraform(struct!.gcs),
-      isBlock: true,
-      type: "list",
-      storageClassType: "OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgMsiSourceGcsList",
-    },
-    remote: {
-      value: osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgMsiSourceRemoteToHclTerraform(struct!.remote),
-      isBlock: true,
-      type: "list",
-      storageClassType: "OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgMsiSourceRemoteList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgMsiSourceOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgMsiSource | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._allowInsecure !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.allowInsecure = this._allowInsecure;
-    }
-    if (this._localPath !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.localPath = this._localPath;
-    }
-    if (this._gcs?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.gcs = this._gcs?.internalValue;
-    }
-    if (this._remote?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.remote = this._remote?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgMsiSource | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._allowInsecure = undefined;
-      this._localPath = undefined;
-      this._gcs.internalValue = undefined;
-      this._remote.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._allowInsecure = value.allowInsecure;
-      this._localPath = value.localPath;
-      this._gcs.internalValue = value.gcs;
-      this._remote.internalValue = value.remote;
-    }
-  }
-
-  // allow_insecure - computed: false, optional: true, required: false
-  private _allowInsecure?: boolean | cdktn.IResolvable; 
-  public get allowInsecure() {
-    return this.getBooleanAttribute('allow_insecure');
-  }
-  public set allowInsecure(value: boolean | cdktn.IResolvable) {
-    this._allowInsecure = value;
-  }
-  public resetAllowInsecure() {
-    this._allowInsecure = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get allowInsecureInput() {
-    return this._allowInsecure;
-  }
-
-  // local_path - computed: false, optional: true, required: false
-  private _localPath?: string; 
-  public get localPath() {
-    return this.getStringAttribute('local_path');
-  }
-  public set localPath(value: string) {
-    this._localPath = value;
-  }
-  public resetLocalPath() {
-    this._localPath = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get localPathInput() {
-    return this._localPath;
-  }
-
-  // gcs - computed: false, optional: true, required: false
-  private _gcs = new OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgMsiSourceGcsOutputReference(this, "gcs");
-  public get gcs() {
-    return this._gcs;
-  }
-  public putGcs(value: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgMsiSourceGcs) {
-    this._gcs.internalValue = value;
-  }
-  public resetGcs() {
-    this._gcs.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get gcsInput() {
-    return this._gcs.internalValue;
-  }
-
-  // remote - computed: false, optional: true, required: false
-  private _remote = new OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgMsiSourceRemoteOutputReference(this, "remote");
-  public get remote() {
-    return this._remote;
-  }
-  public putRemote(value: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgMsiSourceRemote) {
-    this._remote.internalValue = value;
-  }
-  public resetRemote() {
-    this._remote.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get remoteInput() {
-    return this._remote.internalValue;
-  }
+export function osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgMsiSourceToHclTerraform(struct?: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesFileFileOutputReference | OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgMsiSource): any {
+  return osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesFileFileToHclTerraform(struct);
 }
 export interface OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgMsi {
   /**
@@ -4173,7 +2193,7 @@ export function osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgMs
   }
   return {
     properties: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.properties),
-    source: osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgMsiSourceToTerraform(struct!.source),
+    source: osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesFileFileToTerraform(struct!.source),
   }
 }
 
@@ -4191,10 +2211,10 @@ export function osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgMs
       storageClassType: "stringList",
     },
     source: {
-      value: osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgMsiSourceToHclTerraform(struct!.source),
+      value: osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesFileFileToHclTerraform(struct!.source),
       isBlock: true,
       type: "list",
-      storageClassType: "OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgMsiSourceList",
+      storageClassType: "OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesFileFileList",
     },
   };
 
@@ -4257,7 +2277,7 @@ export class OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgMsiOu
   }
 
   // source - computed: false, optional: false, required: true
-  private _source = new OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgMsiSourceOutputReference(this, "source");
+  private _source = new OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesFileFileOutputReference(this, "source");
   public get source() {
     return this._source;
   }
@@ -4265,7 +2285,7 @@ export class OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgMsiOu
     this._source.internalValue = value;
   }
   // Temporarily expose input value. Use with caution.
-  public get sourceInput() {
+  public get sourceInput(): OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgMsiSource | undefined {
     return this._source.internalValue;
   }
 }
@@ -4290,134 +2310,12 @@ export interface OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgR
   readonly object: string;
 }
 
-export function osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgRpmSourceGcsToTerraform(struct?: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgRpmSourceGcsOutputReference | OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgRpmSourceGcs): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    bucket: cdktn.stringToTerraform(struct!.bucket),
-    generation: cdktn.numberToTerraform(struct!.generation),
-    object: cdktn.stringToTerraform(struct!.object),
-  }
+export function osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgRpmSourceGcsToTerraform(struct?: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesFileFileGcsOutputReference | OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgRpmSourceGcs): any {
+  return osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesFileFileGcsToTerraform(struct);
 }
 
-
-export function osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgRpmSourceGcsToHclTerraform(struct?: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgRpmSourceGcsOutputReference | OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgRpmSourceGcs): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    bucket: {
-      value: cdktn.stringToHclTerraform(struct!.bucket),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    generation: {
-      value: cdktn.numberToHclTerraform(struct!.generation),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    object: {
-      value: cdktn.stringToHclTerraform(struct!.object),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgRpmSourceGcsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgRpmSourceGcs | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._bucket !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bucket = this._bucket;
-    }
-    if (this._generation !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.generation = this._generation;
-    }
-    if (this._object !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.object = this._object;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgRpmSourceGcs | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._bucket = undefined;
-      this._generation = undefined;
-      this._object = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._bucket = value.bucket;
-      this._generation = value.generation;
-      this._object = value.object;
-    }
-  }
-
-  // bucket - computed: false, optional: false, required: true
-  private _bucket?: string; 
-  public get bucket() {
-    return this.getStringAttribute('bucket');
-  }
-  public set bucket(value: string) {
-    this._bucket = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bucketInput() {
-    return this._bucket;
-  }
-
-  // generation - computed: false, optional: true, required: false
-  private _generation?: number; 
-  public get generation() {
-    return this.getNumberAttribute('generation');
-  }
-  public set generation(value: number) {
-    this._generation = value;
-  }
-  public resetGeneration() {
-    this._generation = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get generationInput() {
-    return this._generation;
-  }
-
-  // object - computed: false, optional: false, required: true
-  private _object?: string; 
-  public get object() {
-    return this.getStringAttribute('object');
-  }
-  public set object(value: string) {
-    this._object = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get objectInput() {
-    return this._object;
-  }
+export function osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgRpmSourceGcsToHclTerraform(struct?: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesFileFileGcsOutputReference | OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgRpmSourceGcs): any {
+  return osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesFileFileGcsToHclTerraform(struct);
 }
 export interface OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgRpmSourceRemote {
   /**
@@ -4434,108 +2332,12 @@ export interface OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgR
   readonly uri: string;
 }
 
-export function osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgRpmSourceRemoteToTerraform(struct?: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgRpmSourceRemoteOutputReference | OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgRpmSourceRemote): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    sha256_checksum: cdktn.stringToTerraform(struct!.sha256Checksum),
-    uri: cdktn.stringToTerraform(struct!.uri),
-  }
+export function osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgRpmSourceRemoteToTerraform(struct?: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesFileFileRemoteOutputReference | OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgRpmSourceRemote): any {
+  return osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesFileFileRemoteToTerraform(struct);
 }
 
-
-export function osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgRpmSourceRemoteToHclTerraform(struct?: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgRpmSourceRemoteOutputReference | OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgRpmSourceRemote): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    sha256_checksum: {
-      value: cdktn.stringToHclTerraform(struct!.sha256Checksum),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    uri: {
-      value: cdktn.stringToHclTerraform(struct!.uri),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgRpmSourceRemoteOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgRpmSourceRemote | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._sha256Checksum !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sha256Checksum = this._sha256Checksum;
-    }
-    if (this._uri !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.uri = this._uri;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgRpmSourceRemote | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._sha256Checksum = undefined;
-      this._uri = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._sha256Checksum = value.sha256Checksum;
-      this._uri = value.uri;
-    }
-  }
-
-  // sha256_checksum - computed: false, optional: true, required: false
-  private _sha256Checksum?: string; 
-  public get sha256Checksum() {
-    return this.getStringAttribute('sha256_checksum');
-  }
-  public set sha256Checksum(value: string) {
-    this._sha256Checksum = value;
-  }
-  public resetSha256Checksum() {
-    this._sha256Checksum = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sha256ChecksumInput() {
-    return this._sha256Checksum;
-  }
-
-  // uri - computed: false, optional: false, required: true
-  private _uri?: string; 
-  public get uri() {
-    return this.getStringAttribute('uri');
-  }
-  public set uri(value: string) {
-    this._uri = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get uriInput() {
-    return this._uri;
-  }
+export function osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgRpmSourceRemoteToHclTerraform(struct?: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesFileFileRemoteOutputReference | OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgRpmSourceRemote): any {
+  return osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesFileFileRemoteToHclTerraform(struct);
 }
 export interface OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgRpmSource {
   /**
@@ -4565,169 +2367,12 @@ export interface OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgR
   readonly remote?: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgRpmSourceRemote;
 }
 
-export function osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgRpmSourceToTerraform(struct?: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgRpmSourceOutputReference | OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgRpmSource): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    allow_insecure: cdktn.booleanToTerraform(struct!.allowInsecure),
-    local_path: cdktn.stringToTerraform(struct!.localPath),
-    gcs: osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgRpmSourceGcsToTerraform(struct!.gcs),
-    remote: osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgRpmSourceRemoteToTerraform(struct!.remote),
-  }
+export function osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgRpmSourceToTerraform(struct?: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesFileFileOutputReference | OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgRpmSource): any {
+  return osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesFileFileToTerraform(struct);
 }
 
-
-export function osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgRpmSourceToHclTerraform(struct?: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgRpmSourceOutputReference | OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgRpmSource): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    allow_insecure: {
-      value: cdktn.booleanToHclTerraform(struct!.allowInsecure),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    local_path: {
-      value: cdktn.stringToHclTerraform(struct!.localPath),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    gcs: {
-      value: osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgRpmSourceGcsToHclTerraform(struct!.gcs),
-      isBlock: true,
-      type: "list",
-      storageClassType: "OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgRpmSourceGcsList",
-    },
-    remote: {
-      value: osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgRpmSourceRemoteToHclTerraform(struct!.remote),
-      isBlock: true,
-      type: "list",
-      storageClassType: "OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgRpmSourceRemoteList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgRpmSourceOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgRpmSource | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._allowInsecure !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.allowInsecure = this._allowInsecure;
-    }
-    if (this._localPath !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.localPath = this._localPath;
-    }
-    if (this._gcs?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.gcs = this._gcs?.internalValue;
-    }
-    if (this._remote?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.remote = this._remote?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgRpmSource | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._allowInsecure = undefined;
-      this._localPath = undefined;
-      this._gcs.internalValue = undefined;
-      this._remote.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._allowInsecure = value.allowInsecure;
-      this._localPath = value.localPath;
-      this._gcs.internalValue = value.gcs;
-      this._remote.internalValue = value.remote;
-    }
-  }
-
-  // allow_insecure - computed: false, optional: true, required: false
-  private _allowInsecure?: boolean | cdktn.IResolvable; 
-  public get allowInsecure() {
-    return this.getBooleanAttribute('allow_insecure');
-  }
-  public set allowInsecure(value: boolean | cdktn.IResolvable) {
-    this._allowInsecure = value;
-  }
-  public resetAllowInsecure() {
-    this._allowInsecure = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get allowInsecureInput() {
-    return this._allowInsecure;
-  }
-
-  // local_path - computed: false, optional: true, required: false
-  private _localPath?: string; 
-  public get localPath() {
-    return this.getStringAttribute('local_path');
-  }
-  public set localPath(value: string) {
-    this._localPath = value;
-  }
-  public resetLocalPath() {
-    this._localPath = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get localPathInput() {
-    return this._localPath;
-  }
-
-  // gcs - computed: false, optional: true, required: false
-  private _gcs = new OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgRpmSourceGcsOutputReference(this, "gcs");
-  public get gcs() {
-    return this._gcs;
-  }
-  public putGcs(value: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgRpmSourceGcs) {
-    this._gcs.internalValue = value;
-  }
-  public resetGcs() {
-    this._gcs.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get gcsInput() {
-    return this._gcs.internalValue;
-  }
-
-  // remote - computed: false, optional: true, required: false
-  private _remote = new OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgRpmSourceRemoteOutputReference(this, "remote");
-  public get remote() {
-    return this._remote;
-  }
-  public putRemote(value: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgRpmSourceRemote) {
-    this._remote.internalValue = value;
-  }
-  public resetRemote() {
-    this._remote.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get remoteInput() {
-    return this._remote.internalValue;
-  }
+export function osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgRpmSourceToHclTerraform(struct?: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesFileFileOutputReference | OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgRpmSource): any {
+  return osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesFileFileToHclTerraform(struct);
 }
 export interface OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgRpm {
   /**
@@ -4744,108 +2389,12 @@ export interface OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgR
   readonly source: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgRpmSource;
 }
 
-export function osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgRpmToTerraform(struct?: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgRpmOutputReference | OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgRpm): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    pull_deps: cdktn.booleanToTerraform(struct!.pullDeps),
-    source: osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgRpmSourceToTerraform(struct!.source),
-  }
+export function osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgRpmToTerraform(struct?: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgDebOutputReference | OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgRpm): any {
+  return osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgDebToTerraform(struct);
 }
 
-
-export function osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgRpmToHclTerraform(struct?: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgRpmOutputReference | OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgRpm): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    pull_deps: {
-      value: cdktn.booleanToHclTerraform(struct!.pullDeps),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    source: {
-      value: osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgRpmSourceToHclTerraform(struct!.source),
-      isBlock: true,
-      type: "list",
-      storageClassType: "OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgRpmSourceList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgRpmOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgRpm | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._pullDeps !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.pullDeps = this._pullDeps;
-    }
-    if (this._source?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.source = this._source?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgRpm | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._pullDeps = undefined;
-      this._source.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._pullDeps = value.pullDeps;
-      this._source.internalValue = value.source;
-    }
-  }
-
-  // pull_deps - computed: false, optional: true, required: false
-  private _pullDeps?: boolean | cdktn.IResolvable; 
-  public get pullDeps() {
-    return this.getBooleanAttribute('pull_deps');
-  }
-  public set pullDeps(value: boolean | cdktn.IResolvable) {
-    this._pullDeps = value;
-  }
-  public resetPullDeps() {
-    this._pullDeps = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get pullDepsInput() {
-    return this._pullDeps;
-  }
-
-  // source - computed: false, optional: false, required: true
-  private _source = new OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgRpmSourceOutputReference(this, "source");
-  public get source() {
-    return this._source;
-  }
-  public putSource(value: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgRpmSource) {
-    this._source.internalValue = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sourceInput() {
-    return this._source.internalValue;
-  }
+export function osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgRpmToHclTerraform(struct?: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgDebOutputReference | OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgRpm): any {
+  return osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgDebToHclTerraform(struct);
 }
 export interface OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgYum {
   /**
@@ -4856,79 +2405,12 @@ export interface OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgY
   readonly name: string;
 }
 
-export function osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgYumToTerraform(struct?: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgYumOutputReference | OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgYum): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    name: cdktn.stringToTerraform(struct!.name),
-  }
+export function osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgYumToTerraform(struct?: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgAptOutputReference | OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgYum): any {
+  return osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgAptToTerraform(struct);
 }
 
-
-export function osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgYumToHclTerraform(struct?: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgYumOutputReference | OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgYum): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgYumOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgYum | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgYum | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._name = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._name = value.name;
-    }
-  }
-
-  // name - computed: false, optional: false, required: true
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
+export function osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgYumToHclTerraform(struct?: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgAptOutputReference | OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgYum): any {
+  return osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgAptToHclTerraform(struct);
 }
 export interface OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgZypper {
   /**
@@ -4939,79 +2421,12 @@ export interface OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgZ
   readonly name: string;
 }
 
-export function osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgZypperToTerraform(struct?: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgZypperOutputReference | OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgZypper): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    name: cdktn.stringToTerraform(struct!.name),
-  }
+export function osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgZypperToTerraform(struct?: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgAptOutputReference | OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgZypper): any {
+  return osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgAptToTerraform(struct);
 }
 
-
-export function osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgZypperToHclTerraform(struct?: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgZypperOutputReference | OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgZypper): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgZypperOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgZypper | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgZypper | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._name = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._name = value.name;
-    }
-  }
-
-  // name - computed: false, optional: false, required: true
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
+export function osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgZypperToHclTerraform(struct?: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgAptOutputReference | OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgZypper): any {
+  return osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgAptToHclTerraform(struct);
 }
 export interface OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkg {
   /**
@@ -5073,11 +2488,11 @@ export function osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgTo
     desired_state: cdktn.stringToTerraform(struct!.desiredState),
     apt: osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgAptToTerraform(struct!.apt),
     deb: osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgDebToTerraform(struct!.deb),
-    googet: osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgGoogetToTerraform(struct!.googet),
+    googet: osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgAptToTerraform(struct!.googet),
     msi: osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgMsiToTerraform(struct!.msi),
-    rpm: osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgRpmToTerraform(struct!.rpm),
-    yum: osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgYumToTerraform(struct!.yum),
-    zypper: osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgZypperToTerraform(struct!.zypper),
+    rpm: osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgDebToTerraform(struct!.rpm),
+    yum: osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgAptToTerraform(struct!.yum),
+    zypper: osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgAptToTerraform(struct!.zypper),
   }
 }
 
@@ -5107,10 +2522,10 @@ export function osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgTo
       storageClassType: "OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgDebList",
     },
     googet: {
-      value: osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgGoogetToHclTerraform(struct!.googet),
+      value: osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgAptToHclTerraform(struct!.googet),
       isBlock: true,
       type: "list",
-      storageClassType: "OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgGoogetList",
+      storageClassType: "OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgAptList",
     },
     msi: {
       value: osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgMsiToHclTerraform(struct!.msi),
@@ -5119,22 +2534,22 @@ export function osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgTo
       storageClassType: "OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgMsiList",
     },
     rpm: {
-      value: osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgRpmToHclTerraform(struct!.rpm),
+      value: osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgDebToHclTerraform(struct!.rpm),
       isBlock: true,
       type: "list",
-      storageClassType: "OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgRpmList",
+      storageClassType: "OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgDebList",
     },
     yum: {
-      value: osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgYumToHclTerraform(struct!.yum),
+      value: osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgAptToHclTerraform(struct!.yum),
       isBlock: true,
       type: "list",
-      storageClassType: "OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgYumList",
+      storageClassType: "OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgAptList",
     },
     zypper: {
-      value: osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgZypperToHclTerraform(struct!.zypper),
+      value: osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgAptToHclTerraform(struct!.zypper),
       isBlock: true,
       type: "list",
-      storageClassType: "OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgZypperList",
+      storageClassType: "OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgAptList",
     },
   };
 
@@ -5262,7 +2677,7 @@ export class OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgOutpu
   }
 
   // googet - computed: false, optional: true, required: false
-  private _googet = new OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgGoogetOutputReference(this, "googet");
+  private _googet = new OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgAptOutputReference(this, "googet");
   public get googet() {
     return this._googet;
   }
@@ -5273,7 +2688,7 @@ export class OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgOutpu
     this._googet.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get googetInput() {
+  public get googetInput(): OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgGooget | undefined {
     return this._googet.internalValue;
   }
 
@@ -5294,7 +2709,7 @@ export class OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgOutpu
   }
 
   // rpm - computed: false, optional: true, required: false
-  private _rpm = new OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgRpmOutputReference(this, "rpm");
+  private _rpm = new OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgDebOutputReference(this, "rpm");
   public get rpm() {
     return this._rpm;
   }
@@ -5305,12 +2720,12 @@ export class OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgOutpu
     this._rpm.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get rpmInput() {
+  public get rpmInput(): OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgRpm | undefined {
     return this._rpm.internalValue;
   }
 
   // yum - computed: false, optional: true, required: false
-  private _yum = new OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgYumOutputReference(this, "yum");
+  private _yum = new OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgAptOutputReference(this, "yum");
   public get yum() {
     return this._yum;
   }
@@ -5321,12 +2736,12 @@ export class OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgOutpu
     this._yum.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get yumInput() {
+  public get yumInput(): OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgYum | undefined {
     return this._yum.internalValue;
   }
 
   // zypper - computed: false, optional: true, required: false
-  private _zypper = new OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgZypperOutputReference(this, "zypper");
+  private _zypper = new OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgAptOutputReference(this, "zypper");
   public get zypper() {
     return this._zypper;
   }
@@ -5337,7 +2752,7 @@ export class OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgOutpu
     this._zypper.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get zypperInput() {
+  public get zypperInput(): OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesPkgZypper | undefined {
     return this._zypper.internalValue;
   }
 }
@@ -5888,163 +3303,12 @@ export interface OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesRepo
   readonly id: string;
 }
 
-export function osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesRepositoryZypperToTerraform(struct?: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesRepositoryZypperOutputReference | OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesRepositoryZypper): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    base_url: cdktn.stringToTerraform(struct!.baseUrl),
-    display_name: cdktn.stringToTerraform(struct!.displayName),
-    gpg_keys: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.gpgKeys),
-    id: cdktn.stringToTerraform(struct!.id),
-  }
+export function osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesRepositoryZypperToTerraform(struct?: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesRepositoryYumOutputReference | OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesRepositoryZypper): any {
+  return osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesRepositoryYumToTerraform(struct);
 }
 
-
-export function osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesRepositoryZypperToHclTerraform(struct?: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesRepositoryZypperOutputReference | OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesRepositoryZypper): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    base_url: {
-      value: cdktn.stringToHclTerraform(struct!.baseUrl),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    display_name: {
-      value: cdktn.stringToHclTerraform(struct!.displayName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    gpg_keys: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.gpgKeys),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    id: {
-      value: cdktn.stringToHclTerraform(struct!.id),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesRepositoryZypperOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesRepositoryZypper | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._baseUrl !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.baseUrl = this._baseUrl;
-    }
-    if (this._displayName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.displayName = this._displayName;
-    }
-    if (this._gpgKeys !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.gpgKeys = this._gpgKeys;
-    }
-    if (this._id !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.id = this._id;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesRepositoryZypper | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._baseUrl = undefined;
-      this._displayName = undefined;
-      this._gpgKeys = undefined;
-      this._id = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._baseUrl = value.baseUrl;
-      this._displayName = value.displayName;
-      this._gpgKeys = value.gpgKeys;
-      this._id = value.id;
-    }
-  }
-
-  // base_url - computed: false, optional: false, required: true
-  private _baseUrl?: string; 
-  public get baseUrl() {
-    return this.getStringAttribute('base_url');
-  }
-  public set baseUrl(value: string) {
-    this._baseUrl = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get baseUrlInput() {
-    return this._baseUrl;
-  }
-
-  // display_name - computed: false, optional: true, required: false
-  private _displayName?: string; 
-  public get displayName() {
-    return this.getStringAttribute('display_name');
-  }
-  public set displayName(value: string) {
-    this._displayName = value;
-  }
-  public resetDisplayName() {
-    this._displayName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get displayNameInput() {
-    return this._displayName;
-  }
-
-  // gpg_keys - computed: false, optional: true, required: false
-  private _gpgKeys?: string[]; 
-  public get gpgKeys() {
-    return this.getListAttribute('gpg_keys');
-  }
-  public set gpgKeys(value: string[]) {
-    this._gpgKeys = value;
-  }
-  public resetGpgKeys() {
-    this._gpgKeys = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get gpgKeysInput() {
-    return this._gpgKeys;
-  }
-
-  // id - computed: false, optional: false, required: true
-  private _id?: string; 
-  public get id() {
-    return this.getStringAttribute('id');
-  }
-  public set id(value: string) {
-    this._id = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get idInput() {
-    return this._id;
-  }
+export function osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesRepositoryZypperToHclTerraform(struct?: OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesRepositoryYumOutputReference | OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesRepositoryZypper): any {
+  return osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesRepositoryYumToHclTerraform(struct);
 }
 export interface OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesRepository {
   /**
@@ -6082,7 +3346,7 @@ export function osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesRepos
     apt: osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesRepositoryAptToTerraform(struct!.apt),
     goo: osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesRepositoryGooToTerraform(struct!.goo),
     yum: osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesRepositoryYumToTerraform(struct!.yum),
-    zypper: osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesRepositoryZypperToTerraform(struct!.zypper),
+    zypper: osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesRepositoryYumToTerraform(struct!.zypper),
   }
 }
 
@@ -6112,10 +3376,10 @@ export function osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesRepos
       storageClassType: "OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesRepositoryYumList",
     },
     zypper: {
-      value: osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesRepositoryZypperToHclTerraform(struct!.zypper),
+      value: osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesRepositoryYumToHclTerraform(struct!.zypper),
       isBlock: true,
       type: "list",
-      storageClassType: "OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesRepositoryZypperList",
+      storageClassType: "OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesRepositoryYumList",
     },
   };
 
@@ -6222,7 +3486,7 @@ export class OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesReposito
   }
 
   // zypper - computed: false, optional: true, required: false
-  private _zypper = new OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesRepositoryZypperOutputReference(this, "zypper");
+  private _zypper = new OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesRepositoryYumOutputReference(this, "zypper");
   public get zypper() {
     return this._zypper;
   }
@@ -6233,7 +3497,7 @@ export class OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesReposito
     this._zypper.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get zypperInput() {
+  public get zypperInput(): OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesRepositoryZypper | undefined {
     return this._zypper.internalValue;
   }
 }
@@ -6521,7 +3785,7 @@ export function osConfigOsPolicyAssignmentOsPoliciesResourceGroupsToTerraform(st
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    inventory_filters: cdktn.listMapper(osConfigOsPolicyAssignmentOsPoliciesResourceGroupsInventoryFiltersToTerraform, true)(struct!.inventoryFilters),
+    inventory_filters: cdktn.listMapper(osConfigOsPolicyAssignmentInstanceFilterInventoriesToTerraform, true)(struct!.inventoryFilters),
     resources: cdktn.listMapper(osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesToTerraform, true)(struct!.resources),
   }
 }
@@ -6534,10 +3798,10 @@ export function osConfigOsPolicyAssignmentOsPoliciesResourceGroupsToHclTerraform
   }
   const attrs = {
     inventory_filters: {
-      value: cdktn.listMapperHcl(osConfigOsPolicyAssignmentOsPoliciesResourceGroupsInventoryFiltersToHclTerraform, true)(struct!.inventoryFilters),
+      value: cdktn.listMapperHcl(osConfigOsPolicyAssignmentInstanceFilterInventoriesToHclTerraform, true)(struct!.inventoryFilters),
       isBlock: true,
       type: "list",
-      storageClassType: "OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsInventoryFiltersList",
+      storageClassType: "OsConfigOsPolicyAssignmentInstanceFilterInventoriesList",
     },
     resources: {
       value: cdktn.listMapperHcl(osConfigOsPolicyAssignmentOsPoliciesResourceGroupsResourcesToHclTerraform, true)(struct!.resources),
@@ -6602,7 +3866,7 @@ export class OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsOutputReference e
   }
 
   // inventory_filters - computed: false, optional: true, required: false
-  private _inventoryFilters = new OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsInventoryFiltersList(this, "inventory_filters", false);
+  private _inventoryFilters = new OsConfigOsPolicyAssignmentInstanceFilterInventoriesList(this, "inventory_filters", false);
   public get inventoryFilters() {
     return this._inventoryFilters;
   }
@@ -6613,7 +3877,7 @@ export class OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsOutputReference e
     this._inventoryFilters.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get inventoryFiltersInput() {
+  public get inventoryFiltersInput(): OsConfigOsPolicyAssignmentOsPoliciesResourceGroupsInventoryFilters[] | cdktn.IResolvable | undefined {
     return this._inventoryFilters.internalValue;
   }
 

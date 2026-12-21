@@ -724,108 +724,12 @@ export interface BigqueryAnalyticsHubListingDataProvider {
   readonly primaryContact?: string;
 }
 
-export function bigqueryAnalyticsHubListingDataProviderToTerraform(struct?: BigqueryAnalyticsHubListingDataProviderOutputReference | BigqueryAnalyticsHubListingDataProvider): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    name: cdktn.stringToTerraform(struct!.name),
-    primary_contact: cdktn.stringToTerraform(struct!.primaryContact),
-  }
+export function bigqueryAnalyticsHubListingDataProviderToTerraform(struct?: BigqueryAnalyticsHubListingPublisherOutputReference | BigqueryAnalyticsHubListingDataProvider): any {
+  return bigqueryAnalyticsHubListingPublisherToTerraform(struct);
 }
 
-
-export function bigqueryAnalyticsHubListingDataProviderToHclTerraform(struct?: BigqueryAnalyticsHubListingDataProviderOutputReference | BigqueryAnalyticsHubListingDataProvider): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    primary_contact: {
-      value: cdktn.stringToHclTerraform(struct!.primaryContact),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BigqueryAnalyticsHubListingDataProviderOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): BigqueryAnalyticsHubListingDataProvider | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._primaryContact !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.primaryContact = this._primaryContact;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BigqueryAnalyticsHubListingDataProvider | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._name = undefined;
-      this._primaryContact = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._name = value.name;
-      this._primaryContact = value.primaryContact;
-    }
-  }
-
-  // name - computed: false, optional: false, required: true
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // primary_contact - computed: false, optional: true, required: false
-  private _primaryContact?: string; 
-  public get primaryContact() {
-    return this.getStringAttribute('primary_contact');
-  }
-  public set primaryContact(value: string) {
-    this._primaryContact = value;
-  }
-  public resetPrimaryContact() {
-    this._primaryContact = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get primaryContactInput() {
-    return this._primaryContact;
-  }
+export function bigqueryAnalyticsHubListingDataProviderToHclTerraform(struct?: BigqueryAnalyticsHubListingPublisherOutputReference | BigqueryAnalyticsHubListingDataProvider): any {
+  return bigqueryAnalyticsHubListingPublisherToHclTerraform(struct);
 }
 export interface BigqueryAnalyticsHubListingPublisher {
   /**
@@ -1724,7 +1628,7 @@ export class BigqueryAnalyticsHubListing extends cdktn.TerraformResource {
   }
 
   // data_provider - computed: false, optional: true, required: false
-  private _dataProvider = new BigqueryAnalyticsHubListingDataProviderOutputReference(this, "data_provider");
+  private _dataProvider = new BigqueryAnalyticsHubListingPublisherOutputReference(this, "data_provider");
   public get dataProvider() {
     return this._dataProvider;
   }
@@ -1735,7 +1639,7 @@ export class BigqueryAnalyticsHubListing extends cdktn.TerraformResource {
     this._dataProvider.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get dataProviderInput() {
+  public get dataProviderInput(): BigqueryAnalyticsHubListingDataProvider | undefined {
     return this._dataProvider.internalValue;
   }
 
@@ -1827,7 +1731,7 @@ export class BigqueryAnalyticsHubListing extends cdktn.TerraformResource {
       project: cdktn.stringToTerraform(this._project),
       request_access: cdktn.stringToTerraform(this._requestAccess),
       bigquery_dataset: bigqueryAnalyticsHubListingBigqueryDatasetToTerraform(this._bigqueryDataset.internalValue),
-      data_provider: bigqueryAnalyticsHubListingDataProviderToTerraform(this._dataProvider.internalValue),
+      data_provider: bigqueryAnalyticsHubListingPublisherToTerraform(this._dataProvider.internalValue),
       publisher: bigqueryAnalyticsHubListingPublisherToTerraform(this._publisher.internalValue),
       pubsub_topic: bigqueryAnalyticsHubListingPubsubTopicToTerraform(this._pubsubTopic.internalValue),
       restricted_export_config: bigqueryAnalyticsHubListingRestrictedExportConfigToTerraform(this._restrictedExportConfig.internalValue),
@@ -1946,10 +1850,10 @@ export class BigqueryAnalyticsHubListing extends cdktn.TerraformResource {
         storageClassType: "BigqueryAnalyticsHubListingBigqueryDatasetList",
       },
       data_provider: {
-        value: bigqueryAnalyticsHubListingDataProviderToHclTerraform(this._dataProvider.internalValue),
+        value: bigqueryAnalyticsHubListingPublisherToHclTerraform(this._dataProvider.internalValue),
         isBlock: true,
         type: "list",
-        storageClassType: "BigqueryAnalyticsHubListingDataProviderList",
+        storageClassType: "BigqueryAnalyticsHubListingPublisherList",
       },
       publisher: {
         value: bigqueryAnalyticsHubListingPublisherToHclTerraform(this._publisher.internalValue),

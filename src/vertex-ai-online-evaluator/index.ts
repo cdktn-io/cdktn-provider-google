@@ -259,105 +259,12 @@ export interface VertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterDura
   readonly value: number;
 }
 
-export function vertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterDurationToTerraform(struct?: VertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterDurationOutputReference | VertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterDuration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    comparison_operator: cdktn.stringToTerraform(struct!.comparisonOperator),
-    value: cdktn.numberToTerraform(struct!.value),
-  }
+export function vertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterDurationToTerraform(struct?: VertexAiOnlineEvaluatorCloudObservabilityTraceScopeFilterDurationOutputReference | VertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterDuration): any {
+  return vertexAiOnlineEvaluatorCloudObservabilityTraceScopeFilterDurationToTerraform(struct);
 }
 
-
-export function vertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterDurationToHclTerraform(struct?: VertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterDurationOutputReference | VertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterDuration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    comparison_operator: {
-      value: cdktn.stringToHclTerraform(struct!.comparisonOperator),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.numberToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class VertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterDurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): VertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterDuration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._comparisonOperator !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.comparisonOperator = this._comparisonOperator;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: VertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterDuration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._comparisonOperator = undefined;
-      this._value = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._comparisonOperator = value.comparisonOperator;
-      this._value = value.value;
-    }
-  }
-
-  // comparison_operator - computed: false, optional: false, required: true
-  private _comparisonOperator?: string; 
-  public get comparisonOperator() {
-    return this.getStringAttribute('comparison_operator');
-  }
-  public set comparisonOperator(value: string) {
-    this._comparisonOperator = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get comparisonOperatorInput() {
-    return this._comparisonOperator;
-  }
-
-  // value - computed: false, optional: false, required: true
-  private _value?: number; 
-  public get value() {
-    return this.getNumberAttribute('value');
-  }
-  public set value(value: number) {
-    this._value = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
+export function vertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterDurationToHclTerraform(struct?: VertexAiOnlineEvaluatorCloudObservabilityTraceScopeFilterDurationOutputReference | VertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterDuration): any {
+  return vertexAiOnlineEvaluatorCloudObservabilityTraceScopeFilterDurationToHclTerraform(struct);
 }
 export interface VertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterModelCallErrors {
   /**
@@ -376,105 +283,12 @@ export interface VertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterMode
   readonly value: number;
 }
 
-export function vertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterModelCallErrorsToTerraform(struct?: VertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterModelCallErrorsOutputReference | VertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterModelCallErrors): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    comparison_operator: cdktn.stringToTerraform(struct!.comparisonOperator),
-    value: cdktn.numberToTerraform(struct!.value),
-  }
+export function vertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterModelCallErrorsToTerraform(struct?: VertexAiOnlineEvaluatorCloudObservabilityTraceScopeFilterDurationOutputReference | VertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterModelCallErrors): any {
+  return vertexAiOnlineEvaluatorCloudObservabilityTraceScopeFilterDurationToTerraform(struct);
 }
 
-
-export function vertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterModelCallErrorsToHclTerraform(struct?: VertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterModelCallErrorsOutputReference | VertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterModelCallErrors): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    comparison_operator: {
-      value: cdktn.stringToHclTerraform(struct!.comparisonOperator),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.numberToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class VertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterModelCallErrorsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): VertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterModelCallErrors | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._comparisonOperator !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.comparisonOperator = this._comparisonOperator;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: VertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterModelCallErrors | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._comparisonOperator = undefined;
-      this._value = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._comparisonOperator = value.comparisonOperator;
-      this._value = value.value;
-    }
-  }
-
-  // comparison_operator - computed: false, optional: false, required: true
-  private _comparisonOperator?: string; 
-  public get comparisonOperator() {
-    return this.getStringAttribute('comparison_operator');
-  }
-  public set comparisonOperator(value: string) {
-    this._comparisonOperator = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get comparisonOperatorInput() {
-    return this._comparisonOperator;
-  }
-
-  // value - computed: false, optional: false, required: true
-  private _value?: number; 
-  public get value() {
-    return this.getNumberAttribute('value');
-  }
-  public set value(value: number) {
-    this._value = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
+export function vertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterModelCallErrorsToHclTerraform(struct?: VertexAiOnlineEvaluatorCloudObservabilityTraceScopeFilterDurationOutputReference | VertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterModelCallErrors): any {
+  return vertexAiOnlineEvaluatorCloudObservabilityTraceScopeFilterDurationToHclTerraform(struct);
 }
 export interface VertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterModelCalls {
   /**
@@ -493,105 +307,12 @@ export interface VertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterMode
   readonly value: number;
 }
 
-export function vertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterModelCallsToTerraform(struct?: VertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterModelCallsOutputReference | VertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterModelCalls): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    comparison_operator: cdktn.stringToTerraform(struct!.comparisonOperator),
-    value: cdktn.numberToTerraform(struct!.value),
-  }
+export function vertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterModelCallsToTerraform(struct?: VertexAiOnlineEvaluatorCloudObservabilityTraceScopeFilterDurationOutputReference | VertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterModelCalls): any {
+  return vertexAiOnlineEvaluatorCloudObservabilityTraceScopeFilterDurationToTerraform(struct);
 }
 
-
-export function vertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterModelCallsToHclTerraform(struct?: VertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterModelCallsOutputReference | VertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterModelCalls): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    comparison_operator: {
-      value: cdktn.stringToHclTerraform(struct!.comparisonOperator),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.numberToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class VertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterModelCallsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): VertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterModelCalls | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._comparisonOperator !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.comparisonOperator = this._comparisonOperator;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: VertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterModelCalls | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._comparisonOperator = undefined;
-      this._value = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._comparisonOperator = value.comparisonOperator;
-      this._value = value.value;
-    }
-  }
-
-  // comparison_operator - computed: false, optional: false, required: true
-  private _comparisonOperator?: string; 
-  public get comparisonOperator() {
-    return this.getStringAttribute('comparison_operator');
-  }
-  public set comparisonOperator(value: string) {
-    this._comparisonOperator = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get comparisonOperatorInput() {
-    return this._comparisonOperator;
-  }
-
-  // value - computed: false, optional: false, required: true
-  private _value?: number; 
-  public get value() {
-    return this.getNumberAttribute('value');
-  }
-  public set value(value: number) {
-    this._value = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
+export function vertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterModelCallsToHclTerraform(struct?: VertexAiOnlineEvaluatorCloudObservabilityTraceScopeFilterDurationOutputReference | VertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterModelCalls): any {
+  return vertexAiOnlineEvaluatorCloudObservabilityTraceScopeFilterDurationToHclTerraform(struct);
 }
 export interface VertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterToolCallErrors {
   /**
@@ -610,105 +331,12 @@ export interface VertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterTool
   readonly value: number;
 }
 
-export function vertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterToolCallErrorsToTerraform(struct?: VertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterToolCallErrorsOutputReference | VertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterToolCallErrors): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    comparison_operator: cdktn.stringToTerraform(struct!.comparisonOperator),
-    value: cdktn.numberToTerraform(struct!.value),
-  }
+export function vertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterToolCallErrorsToTerraform(struct?: VertexAiOnlineEvaluatorCloudObservabilityTraceScopeFilterDurationOutputReference | VertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterToolCallErrors): any {
+  return vertexAiOnlineEvaluatorCloudObservabilityTraceScopeFilterDurationToTerraform(struct);
 }
 
-
-export function vertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterToolCallErrorsToHclTerraform(struct?: VertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterToolCallErrorsOutputReference | VertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterToolCallErrors): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    comparison_operator: {
-      value: cdktn.stringToHclTerraform(struct!.comparisonOperator),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.numberToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class VertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterToolCallErrorsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): VertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterToolCallErrors | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._comparisonOperator !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.comparisonOperator = this._comparisonOperator;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: VertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterToolCallErrors | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._comparisonOperator = undefined;
-      this._value = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._comparisonOperator = value.comparisonOperator;
-      this._value = value.value;
-    }
-  }
-
-  // comparison_operator - computed: false, optional: false, required: true
-  private _comparisonOperator?: string; 
-  public get comparisonOperator() {
-    return this.getStringAttribute('comparison_operator');
-  }
-  public set comparisonOperator(value: string) {
-    this._comparisonOperator = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get comparisonOperatorInput() {
-    return this._comparisonOperator;
-  }
-
-  // value - computed: false, optional: false, required: true
-  private _value?: number; 
-  public get value() {
-    return this.getNumberAttribute('value');
-  }
-  public set value(value: number) {
-    this._value = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
+export function vertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterToolCallErrorsToHclTerraform(struct?: VertexAiOnlineEvaluatorCloudObservabilityTraceScopeFilterDurationOutputReference | VertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterToolCallErrors): any {
+  return vertexAiOnlineEvaluatorCloudObservabilityTraceScopeFilterDurationToHclTerraform(struct);
 }
 export interface VertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterToolCalls {
   /**
@@ -727,105 +355,12 @@ export interface VertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterTool
   readonly value: number;
 }
 
-export function vertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterToolCallsToTerraform(struct?: VertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterToolCallsOutputReference | VertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterToolCalls): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    comparison_operator: cdktn.stringToTerraform(struct!.comparisonOperator),
-    value: cdktn.numberToTerraform(struct!.value),
-  }
+export function vertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterToolCallsToTerraform(struct?: VertexAiOnlineEvaluatorCloudObservabilityTraceScopeFilterDurationOutputReference | VertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterToolCalls): any {
+  return vertexAiOnlineEvaluatorCloudObservabilityTraceScopeFilterDurationToTerraform(struct);
 }
 
-
-export function vertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterToolCallsToHclTerraform(struct?: VertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterToolCallsOutputReference | VertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterToolCalls): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    comparison_operator: {
-      value: cdktn.stringToHclTerraform(struct!.comparisonOperator),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.numberToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class VertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterToolCallsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): VertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterToolCalls | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._comparisonOperator !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.comparisonOperator = this._comparisonOperator;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: VertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterToolCalls | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._comparisonOperator = undefined;
-      this._value = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._comparisonOperator = value.comparisonOperator;
-      this._value = value.value;
-    }
-  }
-
-  // comparison_operator - computed: false, optional: false, required: true
-  private _comparisonOperator?: string; 
-  public get comparisonOperator() {
-    return this.getStringAttribute('comparison_operator');
-  }
-  public set comparisonOperator(value: string) {
-    this._comparisonOperator = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get comparisonOperatorInput() {
-    return this._comparisonOperator;
-  }
-
-  // value - computed: false, optional: false, required: true
-  private _value?: number; 
-  public get value() {
-    return this.getNumberAttribute('value');
-  }
-  public set value(value: number) {
-    this._value = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
+export function vertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterToolCallsToHclTerraform(struct?: VertexAiOnlineEvaluatorCloudObservabilityTraceScopeFilterDurationOutputReference | VertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterToolCalls): any {
+  return vertexAiOnlineEvaluatorCloudObservabilityTraceScopeFilterDurationToHclTerraform(struct);
 }
 export interface VertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterTotalTokenUsage {
   /**
@@ -844,105 +379,12 @@ export interface VertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterTota
   readonly value: number;
 }
 
-export function vertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterTotalTokenUsageToTerraform(struct?: VertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterTotalTokenUsageOutputReference | VertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterTotalTokenUsage): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    comparison_operator: cdktn.stringToTerraform(struct!.comparisonOperator),
-    value: cdktn.numberToTerraform(struct!.value),
-  }
+export function vertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterTotalTokenUsageToTerraform(struct?: VertexAiOnlineEvaluatorCloudObservabilityTraceScopeFilterDurationOutputReference | VertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterTotalTokenUsage): any {
+  return vertexAiOnlineEvaluatorCloudObservabilityTraceScopeFilterDurationToTerraform(struct);
 }
 
-
-export function vertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterTotalTokenUsageToHclTerraform(struct?: VertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterTotalTokenUsageOutputReference | VertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterTotalTokenUsage): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    comparison_operator: {
-      value: cdktn.stringToHclTerraform(struct!.comparisonOperator),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.numberToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class VertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterTotalTokenUsageOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): VertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterTotalTokenUsage | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._comparisonOperator !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.comparisonOperator = this._comparisonOperator;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: VertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterTotalTokenUsage | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._comparisonOperator = undefined;
-      this._value = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._comparisonOperator = value.comparisonOperator;
-      this._value = value.value;
-    }
-  }
-
-  // comparison_operator - computed: false, optional: false, required: true
-  private _comparisonOperator?: string; 
-  public get comparisonOperator() {
-    return this.getStringAttribute('comparison_operator');
-  }
-  public set comparisonOperator(value: string) {
-    this._comparisonOperator = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get comparisonOperatorInput() {
-    return this._comparisonOperator;
-  }
-
-  // value - computed: false, optional: false, required: true
-  private _value?: number; 
-  public get value() {
-    return this.getNumberAttribute('value');
-  }
-  public set value(value: number) {
-    this._value = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
+export function vertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterTotalTokenUsageToHclTerraform(struct?: VertexAiOnlineEvaluatorCloudObservabilityTraceScopeFilterDurationOutputReference | VertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterTotalTokenUsage): any {
+  return vertexAiOnlineEvaluatorCloudObservabilityTraceScopeFilterDurationToHclTerraform(struct);
 }
 export interface VertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterUserTurns {
   /**
@@ -961,105 +403,12 @@ export interface VertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterUser
   readonly value: number;
 }
 
-export function vertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterUserTurnsToTerraform(struct?: VertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterUserTurnsOutputReference | VertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterUserTurns): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    comparison_operator: cdktn.stringToTerraform(struct!.comparisonOperator),
-    value: cdktn.numberToTerraform(struct!.value),
-  }
+export function vertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterUserTurnsToTerraform(struct?: VertexAiOnlineEvaluatorCloudObservabilityTraceScopeFilterDurationOutputReference | VertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterUserTurns): any {
+  return vertexAiOnlineEvaluatorCloudObservabilityTraceScopeFilterDurationToTerraform(struct);
 }
 
-
-export function vertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterUserTurnsToHclTerraform(struct?: VertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterUserTurnsOutputReference | VertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterUserTurns): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    comparison_operator: {
-      value: cdktn.stringToHclTerraform(struct!.comparisonOperator),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.numberToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class VertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterUserTurnsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): VertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterUserTurns | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._comparisonOperator !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.comparisonOperator = this._comparisonOperator;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: VertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterUserTurns | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._comparisonOperator = undefined;
-      this._value = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._comparisonOperator = value.comparisonOperator;
-      this._value = value.value;
-    }
-  }
-
-  // comparison_operator - computed: false, optional: false, required: true
-  private _comparisonOperator?: string; 
-  public get comparisonOperator() {
-    return this.getStringAttribute('comparison_operator');
-  }
-  public set comparisonOperator(value: string) {
-    this._comparisonOperator = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get comparisonOperatorInput() {
-    return this._comparisonOperator;
-  }
-
-  // value - computed: false, optional: false, required: true
-  private _value?: number; 
-  public get value() {
-    return this.getNumberAttribute('value');
-  }
-  public set value(value: number) {
-    this._value = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
+export function vertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterUserTurnsToHclTerraform(struct?: VertexAiOnlineEvaluatorCloudObservabilityTraceScopeFilterDurationOutputReference | VertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterUserTurns): any {
+  return vertexAiOnlineEvaluatorCloudObservabilityTraceScopeFilterDurationToHclTerraform(struct);
 }
 export interface VertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilter {
   /**
@@ -1112,13 +461,13 @@ export function vertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterToTer
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    duration: vertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterDurationToTerraform(struct!.duration),
-    model_call_errors: vertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterModelCallErrorsToTerraform(struct!.modelCallErrors),
-    model_calls: vertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterModelCallsToTerraform(struct!.modelCalls),
-    tool_call_errors: vertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterToolCallErrorsToTerraform(struct!.toolCallErrors),
-    tool_calls: vertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterToolCallsToTerraform(struct!.toolCalls),
-    total_token_usage: vertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterTotalTokenUsageToTerraform(struct!.totalTokenUsage),
-    user_turns: vertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterUserTurnsToTerraform(struct!.userTurns),
+    duration: vertexAiOnlineEvaluatorCloudObservabilityTraceScopeFilterDurationToTerraform(struct!.duration),
+    model_call_errors: vertexAiOnlineEvaluatorCloudObservabilityTraceScopeFilterDurationToTerraform(struct!.modelCallErrors),
+    model_calls: vertexAiOnlineEvaluatorCloudObservabilityTraceScopeFilterDurationToTerraform(struct!.modelCalls),
+    tool_call_errors: vertexAiOnlineEvaluatorCloudObservabilityTraceScopeFilterDurationToTerraform(struct!.toolCallErrors),
+    tool_calls: vertexAiOnlineEvaluatorCloudObservabilityTraceScopeFilterDurationToTerraform(struct!.toolCalls),
+    total_token_usage: vertexAiOnlineEvaluatorCloudObservabilityTraceScopeFilterDurationToTerraform(struct!.totalTokenUsage),
+    user_turns: vertexAiOnlineEvaluatorCloudObservabilityTraceScopeFilterDurationToTerraform(struct!.userTurns),
   }
 }
 
@@ -1130,46 +479,46 @@ export function vertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterToHcl
   }
   const attrs = {
     duration: {
-      value: vertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterDurationToHclTerraform(struct!.duration),
+      value: vertexAiOnlineEvaluatorCloudObservabilityTraceScopeFilterDurationToHclTerraform(struct!.duration),
       isBlock: true,
       type: "list",
-      storageClassType: "VertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterDurationList",
+      storageClassType: "VertexAiOnlineEvaluatorCloudObservabilityTraceScopeFilterDurationList",
     },
     model_call_errors: {
-      value: vertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterModelCallErrorsToHclTerraform(struct!.modelCallErrors),
+      value: vertexAiOnlineEvaluatorCloudObservabilityTraceScopeFilterDurationToHclTerraform(struct!.modelCallErrors),
       isBlock: true,
       type: "list",
-      storageClassType: "VertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterModelCallErrorsList",
+      storageClassType: "VertexAiOnlineEvaluatorCloudObservabilityTraceScopeFilterDurationList",
     },
     model_calls: {
-      value: vertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterModelCallsToHclTerraform(struct!.modelCalls),
+      value: vertexAiOnlineEvaluatorCloudObservabilityTraceScopeFilterDurationToHclTerraform(struct!.modelCalls),
       isBlock: true,
       type: "list",
-      storageClassType: "VertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterModelCallsList",
+      storageClassType: "VertexAiOnlineEvaluatorCloudObservabilityTraceScopeFilterDurationList",
     },
     tool_call_errors: {
-      value: vertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterToolCallErrorsToHclTerraform(struct!.toolCallErrors),
+      value: vertexAiOnlineEvaluatorCloudObservabilityTraceScopeFilterDurationToHclTerraform(struct!.toolCallErrors),
       isBlock: true,
       type: "list",
-      storageClassType: "VertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterToolCallErrorsList",
+      storageClassType: "VertexAiOnlineEvaluatorCloudObservabilityTraceScopeFilterDurationList",
     },
     tool_calls: {
-      value: vertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterToolCallsToHclTerraform(struct!.toolCalls),
+      value: vertexAiOnlineEvaluatorCloudObservabilityTraceScopeFilterDurationToHclTerraform(struct!.toolCalls),
       isBlock: true,
       type: "list",
-      storageClassType: "VertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterToolCallsList",
+      storageClassType: "VertexAiOnlineEvaluatorCloudObservabilityTraceScopeFilterDurationList",
     },
     total_token_usage: {
-      value: vertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterTotalTokenUsageToHclTerraform(struct!.totalTokenUsage),
+      value: vertexAiOnlineEvaluatorCloudObservabilityTraceScopeFilterDurationToHclTerraform(struct!.totalTokenUsage),
       isBlock: true,
       type: "list",
-      storageClassType: "VertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterTotalTokenUsageList",
+      storageClassType: "VertexAiOnlineEvaluatorCloudObservabilityTraceScopeFilterDurationList",
     },
     user_turns: {
-      value: vertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterUserTurnsToHclTerraform(struct!.userTurns),
+      value: vertexAiOnlineEvaluatorCloudObservabilityTraceScopeFilterDurationToHclTerraform(struct!.userTurns),
       isBlock: true,
       type: "list",
-      storageClassType: "VertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterUserTurnsList",
+      storageClassType: "VertexAiOnlineEvaluatorCloudObservabilityTraceScopeFilterDurationList",
     },
   };
 
@@ -1258,7 +607,7 @@ export class VertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterOutputRe
   }
 
   // duration - computed: false, optional: true, required: false
-  private _duration = new VertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterDurationOutputReference(this, "duration");
+  private _duration = new VertexAiOnlineEvaluatorCloudObservabilityTraceScopeFilterDurationOutputReference(this, "duration");
   public get duration() {
     return this._duration;
   }
@@ -1269,12 +618,12 @@ export class VertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterOutputRe
     this._duration.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get durationInput() {
+  public get durationInput(): VertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterDuration | undefined {
     return this._duration.internalValue;
   }
 
   // model_call_errors - computed: false, optional: true, required: false
-  private _modelCallErrors = new VertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterModelCallErrorsOutputReference(this, "model_call_errors");
+  private _modelCallErrors = new VertexAiOnlineEvaluatorCloudObservabilityTraceScopeFilterDurationOutputReference(this, "model_call_errors");
   public get modelCallErrors() {
     return this._modelCallErrors;
   }
@@ -1285,12 +634,12 @@ export class VertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterOutputRe
     this._modelCallErrors.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get modelCallErrorsInput() {
+  public get modelCallErrorsInput(): VertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterModelCallErrors | undefined {
     return this._modelCallErrors.internalValue;
   }
 
   // model_calls - computed: false, optional: true, required: false
-  private _modelCalls = new VertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterModelCallsOutputReference(this, "model_calls");
+  private _modelCalls = new VertexAiOnlineEvaluatorCloudObservabilityTraceScopeFilterDurationOutputReference(this, "model_calls");
   public get modelCalls() {
     return this._modelCalls;
   }
@@ -1301,12 +650,12 @@ export class VertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterOutputRe
     this._modelCalls.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get modelCallsInput() {
+  public get modelCallsInput(): VertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterModelCalls | undefined {
     return this._modelCalls.internalValue;
   }
 
   // tool_call_errors - computed: false, optional: true, required: false
-  private _toolCallErrors = new VertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterToolCallErrorsOutputReference(this, "tool_call_errors");
+  private _toolCallErrors = new VertexAiOnlineEvaluatorCloudObservabilityTraceScopeFilterDurationOutputReference(this, "tool_call_errors");
   public get toolCallErrors() {
     return this._toolCallErrors;
   }
@@ -1317,12 +666,12 @@ export class VertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterOutputRe
     this._toolCallErrors.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get toolCallErrorsInput() {
+  public get toolCallErrorsInput(): VertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterToolCallErrors | undefined {
     return this._toolCallErrors.internalValue;
   }
 
   // tool_calls - computed: false, optional: true, required: false
-  private _toolCalls = new VertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterToolCallsOutputReference(this, "tool_calls");
+  private _toolCalls = new VertexAiOnlineEvaluatorCloudObservabilityTraceScopeFilterDurationOutputReference(this, "tool_calls");
   public get toolCalls() {
     return this._toolCalls;
   }
@@ -1333,12 +682,12 @@ export class VertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterOutputRe
     this._toolCalls.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get toolCallsInput() {
+  public get toolCallsInput(): VertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterToolCalls | undefined {
     return this._toolCalls.internalValue;
   }
 
   // total_token_usage - computed: false, optional: true, required: false
-  private _totalTokenUsage = new VertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterTotalTokenUsageOutputReference(this, "total_token_usage");
+  private _totalTokenUsage = new VertexAiOnlineEvaluatorCloudObservabilityTraceScopeFilterDurationOutputReference(this, "total_token_usage");
   public get totalTokenUsage() {
     return this._totalTokenUsage;
   }
@@ -1349,12 +698,12 @@ export class VertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterOutputRe
     this._totalTokenUsage.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get totalTokenUsageInput() {
+  public get totalTokenUsageInput(): VertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterTotalTokenUsage | undefined {
     return this._totalTokenUsage.internalValue;
   }
 
   // user_turns - computed: false, optional: true, required: false
-  private _userTurns = new VertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterUserTurnsOutputReference(this, "user_turns");
+  private _userTurns = new VertexAiOnlineEvaluatorCloudObservabilityTraceScopeFilterDurationOutputReference(this, "user_turns");
   public get userTurns() {
     return this._userTurns;
   }
@@ -1365,7 +714,7 @@ export class VertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterOutputRe
     this._userTurns.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get userTurnsInput() {
+  public get userTurnsInput(): VertexAiOnlineEvaluatorCloudObservabilitySessionScopeFilterUserTurns | undefined {
     return this._userTurns.internalValue;
   }
 }
@@ -1729,105 +1078,12 @@ export interface VertexAiOnlineEvaluatorCloudObservabilityTraceScopeFilterTotalT
   readonly value: number;
 }
 
-export function vertexAiOnlineEvaluatorCloudObservabilityTraceScopeFilterTotalTokenUsageToTerraform(struct?: VertexAiOnlineEvaluatorCloudObservabilityTraceScopeFilterTotalTokenUsageOutputReference | VertexAiOnlineEvaluatorCloudObservabilityTraceScopeFilterTotalTokenUsage): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    comparison_operator: cdktn.stringToTerraform(struct!.comparisonOperator),
-    value: cdktn.numberToTerraform(struct!.value),
-  }
+export function vertexAiOnlineEvaluatorCloudObservabilityTraceScopeFilterTotalTokenUsageToTerraform(struct?: VertexAiOnlineEvaluatorCloudObservabilityTraceScopeFilterDurationOutputReference | VertexAiOnlineEvaluatorCloudObservabilityTraceScopeFilterTotalTokenUsage): any {
+  return vertexAiOnlineEvaluatorCloudObservabilityTraceScopeFilterDurationToTerraform(struct);
 }
 
-
-export function vertexAiOnlineEvaluatorCloudObservabilityTraceScopeFilterTotalTokenUsageToHclTerraform(struct?: VertexAiOnlineEvaluatorCloudObservabilityTraceScopeFilterTotalTokenUsageOutputReference | VertexAiOnlineEvaluatorCloudObservabilityTraceScopeFilterTotalTokenUsage): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    comparison_operator: {
-      value: cdktn.stringToHclTerraform(struct!.comparisonOperator),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.numberToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class VertexAiOnlineEvaluatorCloudObservabilityTraceScopeFilterTotalTokenUsageOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): VertexAiOnlineEvaluatorCloudObservabilityTraceScopeFilterTotalTokenUsage | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._comparisonOperator !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.comparisonOperator = this._comparisonOperator;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: VertexAiOnlineEvaluatorCloudObservabilityTraceScopeFilterTotalTokenUsage | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._comparisonOperator = undefined;
-      this._value = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._comparisonOperator = value.comparisonOperator;
-      this._value = value.value;
-    }
-  }
-
-  // comparison_operator - computed: false, optional: false, required: true
-  private _comparisonOperator?: string; 
-  public get comparisonOperator() {
-    return this.getStringAttribute('comparison_operator');
-  }
-  public set comparisonOperator(value: string) {
-    this._comparisonOperator = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get comparisonOperatorInput() {
-    return this._comparisonOperator;
-  }
-
-  // value - computed: false, optional: false, required: true
-  private _value?: number; 
-  public get value() {
-    return this.getNumberAttribute('value');
-  }
-  public set value(value: number) {
-    this._value = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
+export function vertexAiOnlineEvaluatorCloudObservabilityTraceScopeFilterTotalTokenUsageToHclTerraform(struct?: VertexAiOnlineEvaluatorCloudObservabilityTraceScopeFilterDurationOutputReference | VertexAiOnlineEvaluatorCloudObservabilityTraceScopeFilterTotalTokenUsage): any {
+  return vertexAiOnlineEvaluatorCloudObservabilityTraceScopeFilterDurationToHclTerraform(struct);
 }
 export interface VertexAiOnlineEvaluatorCloudObservabilityTraceScopeFilter {
   /**
@@ -1851,7 +1107,7 @@ export function vertexAiOnlineEvaluatorCloudObservabilityTraceScopeFilterToTerra
   }
   return {
     duration: vertexAiOnlineEvaluatorCloudObservabilityTraceScopeFilterDurationToTerraform(struct!.duration),
-    total_token_usage: vertexAiOnlineEvaluatorCloudObservabilityTraceScopeFilterTotalTokenUsageToTerraform(struct!.totalTokenUsage),
+    total_token_usage: vertexAiOnlineEvaluatorCloudObservabilityTraceScopeFilterDurationToTerraform(struct!.totalTokenUsage),
   }
 }
 
@@ -1869,10 +1125,10 @@ export function vertexAiOnlineEvaluatorCloudObservabilityTraceScopeFilterToHclTe
       storageClassType: "VertexAiOnlineEvaluatorCloudObservabilityTraceScopeFilterDurationList",
     },
     total_token_usage: {
-      value: vertexAiOnlineEvaluatorCloudObservabilityTraceScopeFilterTotalTokenUsageToHclTerraform(struct!.totalTokenUsage),
+      value: vertexAiOnlineEvaluatorCloudObservabilityTraceScopeFilterDurationToHclTerraform(struct!.totalTokenUsage),
       isBlock: true,
       type: "list",
-      storageClassType: "VertexAiOnlineEvaluatorCloudObservabilityTraceScopeFilterTotalTokenUsageList",
+      storageClassType: "VertexAiOnlineEvaluatorCloudObservabilityTraceScopeFilterDurationList",
     },
   };
 
@@ -1947,7 +1203,7 @@ export class VertexAiOnlineEvaluatorCloudObservabilityTraceScopeFilterOutputRefe
   }
 
   // total_token_usage - computed: false, optional: true, required: false
-  private _totalTokenUsage = new VertexAiOnlineEvaluatorCloudObservabilityTraceScopeFilterTotalTokenUsageOutputReference(this, "total_token_usage");
+  private _totalTokenUsage = new VertexAiOnlineEvaluatorCloudObservabilityTraceScopeFilterDurationOutputReference(this, "total_token_usage");
   public get totalTokenUsage() {
     return this._totalTokenUsage;
   }
@@ -1958,7 +1214,7 @@ export class VertexAiOnlineEvaluatorCloudObservabilityTraceScopeFilterOutputRefe
     this._totalTokenUsage.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get totalTokenUsageInput() {
+  public get totalTokenUsageInput(): VertexAiOnlineEvaluatorCloudObservabilityTraceScopeFilterTotalTokenUsage | undefined {
     return this._totalTokenUsage.internalValue;
   }
 }

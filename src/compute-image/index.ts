@@ -914,139 +914,11 @@ export interface ComputeImageShieldedInstanceInitialStateDbxs {
 }
 
 export function computeImageShieldedInstanceInitialStateDbxsToTerraform(struct?: ComputeImageShieldedInstanceInitialStateDbxs | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    content: cdktn.stringToTerraform(struct!.content),
-    file_type: cdktn.stringToTerraform(struct!.fileType),
-  }
+  return computeImageShieldedInstanceInitialStateDbsToTerraform(struct);
 }
-
 
 export function computeImageShieldedInstanceInitialStateDbxsToHclTerraform(struct?: ComputeImageShieldedInstanceInitialStateDbxs | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    content: {
-      value: cdktn.stringToHclTerraform(struct!.content),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    file_type: {
-      value: cdktn.stringToHclTerraform(struct!.fileType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ComputeImageShieldedInstanceInitialStateDbxsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): ComputeImageShieldedInstanceInitialStateDbxs | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._content !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.content = this._content;
-    }
-    if (this._fileType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.fileType = this._fileType;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ComputeImageShieldedInstanceInitialStateDbxs | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._content = undefined;
-      this._fileType = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._content = value.content;
-      this._fileType = value.fileType;
-    }
-  }
-
-  // content - computed: false, optional: false, required: true
-  private _content?: string; 
-  public get content() {
-    return this.getStringAttribute('content');
-  }
-  public set content(value: string) {
-    this._content = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get contentInput() {
-    return this._content;
-  }
-
-  // file_type - computed: false, optional: true, required: false
-  private _fileType?: string; 
-  public get fileType() {
-    return this.getStringAttribute('file_type');
-  }
-  public set fileType(value: string) {
-    this._fileType = value;
-  }
-  public resetFileType() {
-    this._fileType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get fileTypeInput() {
-    return this._fileType;
-  }
-}
-
-export class ComputeImageShieldedInstanceInitialStateDbxsList extends cdktn.ComplexList {
-  public internalValue? : ComputeImageShieldedInstanceInitialStateDbxs[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): ComputeImageShieldedInstanceInitialStateDbxsOutputReference {
-    return new ComputeImageShieldedInstanceInitialStateDbxsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return computeImageShieldedInstanceInitialStateDbsToHclTerraform(struct);
 }
 export interface ComputeImageShieldedInstanceInitialStateKeks {
   /**
@@ -1066,139 +938,11 @@ export interface ComputeImageShieldedInstanceInitialStateKeks {
 }
 
 export function computeImageShieldedInstanceInitialStateKeksToTerraform(struct?: ComputeImageShieldedInstanceInitialStateKeks | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    content: cdktn.stringToTerraform(struct!.content),
-    file_type: cdktn.stringToTerraform(struct!.fileType),
-  }
+  return computeImageShieldedInstanceInitialStateDbsToTerraform(struct);
 }
-
 
 export function computeImageShieldedInstanceInitialStateKeksToHclTerraform(struct?: ComputeImageShieldedInstanceInitialStateKeks | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    content: {
-      value: cdktn.stringToHclTerraform(struct!.content),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    file_type: {
-      value: cdktn.stringToHclTerraform(struct!.fileType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ComputeImageShieldedInstanceInitialStateKeksOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): ComputeImageShieldedInstanceInitialStateKeks | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._content !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.content = this._content;
-    }
-    if (this._fileType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.fileType = this._fileType;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ComputeImageShieldedInstanceInitialStateKeks | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._content = undefined;
-      this._fileType = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._content = value.content;
-      this._fileType = value.fileType;
-    }
-  }
-
-  // content - computed: false, optional: false, required: true
-  private _content?: string; 
-  public get content() {
-    return this.getStringAttribute('content');
-  }
-  public set content(value: string) {
-    this._content = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get contentInput() {
-    return this._content;
-  }
-
-  // file_type - computed: false, optional: true, required: false
-  private _fileType?: string; 
-  public get fileType() {
-    return this.getStringAttribute('file_type');
-  }
-  public set fileType(value: string) {
-    this._fileType = value;
-  }
-  public resetFileType() {
-    this._fileType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get fileTypeInput() {
-    return this._fileType;
-  }
-}
-
-export class ComputeImageShieldedInstanceInitialStateKeksList extends cdktn.ComplexList {
-  public internalValue? : ComputeImageShieldedInstanceInitialStateKeks[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): ComputeImageShieldedInstanceInitialStateKeksOutputReference {
-    return new ComputeImageShieldedInstanceInitialStateKeksOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return computeImageShieldedInstanceInitialStateDbsToHclTerraform(struct);
 }
 export interface ComputeImageShieldedInstanceInitialStatePk {
   /**
@@ -1354,8 +1098,8 @@ export function computeImageShieldedInstanceInitialStateToTerraform(struct?: Com
   }
   return {
     dbs: cdktn.listMapper(computeImageShieldedInstanceInitialStateDbsToTerraform, true)(struct!.dbs),
-    dbxs: cdktn.listMapper(computeImageShieldedInstanceInitialStateDbxsToTerraform, true)(struct!.dbxs),
-    keks: cdktn.listMapper(computeImageShieldedInstanceInitialStateKeksToTerraform, true)(struct!.keks),
+    dbxs: cdktn.listMapper(computeImageShieldedInstanceInitialStateDbsToTerraform, true)(struct!.dbxs),
+    keks: cdktn.listMapper(computeImageShieldedInstanceInitialStateDbsToTerraform, true)(struct!.keks),
     pk: computeImageShieldedInstanceInitialStatePkToTerraform(struct!.pk),
   }
 }
@@ -1374,16 +1118,16 @@ export function computeImageShieldedInstanceInitialStateToHclTerraform(struct?: 
       storageClassType: "ComputeImageShieldedInstanceInitialStateDbsList",
     },
     dbxs: {
-      value: cdktn.listMapperHcl(computeImageShieldedInstanceInitialStateDbxsToHclTerraform, true)(struct!.dbxs),
+      value: cdktn.listMapperHcl(computeImageShieldedInstanceInitialStateDbsToHclTerraform, true)(struct!.dbxs),
       isBlock: true,
       type: "list",
-      storageClassType: "ComputeImageShieldedInstanceInitialStateDbxsList",
+      storageClassType: "ComputeImageShieldedInstanceInitialStateDbsList",
     },
     keks: {
-      value: cdktn.listMapperHcl(computeImageShieldedInstanceInitialStateKeksToHclTerraform, true)(struct!.keks),
+      value: cdktn.listMapperHcl(computeImageShieldedInstanceInitialStateDbsToHclTerraform, true)(struct!.keks),
       isBlock: true,
       type: "list",
-      storageClassType: "ComputeImageShieldedInstanceInitialStateKeksList",
+      storageClassType: "ComputeImageShieldedInstanceInitialStateDbsList",
     },
     pk: {
       value: computeImageShieldedInstanceInitialStatePkToHclTerraform(struct!.pk),
@@ -1464,7 +1208,7 @@ export class ComputeImageShieldedInstanceInitialStateOutputReference extends cdk
   }
 
   // dbxs - computed: false, optional: true, required: false
-  private _dbxs = new ComputeImageShieldedInstanceInitialStateDbxsList(this, "dbxs", false);
+  private _dbxs = new ComputeImageShieldedInstanceInitialStateDbsList(this, "dbxs", false);
   public get dbxs() {
     return this._dbxs;
   }
@@ -1475,12 +1219,12 @@ export class ComputeImageShieldedInstanceInitialStateOutputReference extends cdk
     this._dbxs.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get dbxsInput() {
+  public get dbxsInput(): ComputeImageShieldedInstanceInitialStateDbxs[] | cdktn.IResolvable | undefined {
     return this._dbxs.internalValue;
   }
 
   // keks - computed: false, optional: true, required: false
-  private _keks = new ComputeImageShieldedInstanceInitialStateKeksList(this, "keks", false);
+  private _keks = new ComputeImageShieldedInstanceInitialStateDbsList(this, "keks", false);
   public get keks() {
     return this._keks;
   }
@@ -1491,7 +1235,7 @@ export class ComputeImageShieldedInstanceInitialStateOutputReference extends cdk
     this._keks.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get keksInput() {
+  public get keksInput(): ComputeImageShieldedInstanceInitialStateKeks[] | cdktn.IResolvable | undefined {
     return this._keks.internalValue;
   }
 
@@ -1547,169 +1291,12 @@ export interface ComputeImageSourceDiskEncryptionKey {
   readonly rsaEncryptedKey?: string;
 }
 
-export function computeImageSourceDiskEncryptionKeyToTerraform(struct?: ComputeImageSourceDiskEncryptionKeyOutputReference | ComputeImageSourceDiskEncryptionKey): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    kms_key_self_link: cdktn.stringToTerraform(struct!.kmsKeySelfLink),
-    kms_key_service_account: cdktn.stringToTerraform(struct!.kmsKeyServiceAccount),
-    raw_key: cdktn.stringToTerraform(struct!.rawKey),
-    rsa_encrypted_key: cdktn.stringToTerraform(struct!.rsaEncryptedKey),
-  }
+export function computeImageSourceDiskEncryptionKeyToTerraform(struct?: ComputeImageImageEncryptionKeyOutputReference | ComputeImageSourceDiskEncryptionKey): any {
+  return computeImageImageEncryptionKeyToTerraform(struct);
 }
 
-
-export function computeImageSourceDiskEncryptionKeyToHclTerraform(struct?: ComputeImageSourceDiskEncryptionKeyOutputReference | ComputeImageSourceDiskEncryptionKey): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    kms_key_self_link: {
-      value: cdktn.stringToHclTerraform(struct!.kmsKeySelfLink),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    kms_key_service_account: {
-      value: cdktn.stringToHclTerraform(struct!.kmsKeyServiceAccount),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    raw_key: {
-      value: cdktn.stringToHclTerraform(struct!.rawKey),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    rsa_encrypted_key: {
-      value: cdktn.stringToHclTerraform(struct!.rsaEncryptedKey),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ComputeImageSourceDiskEncryptionKeyOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ComputeImageSourceDiskEncryptionKey | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._kmsKeySelfLink !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.kmsKeySelfLink = this._kmsKeySelfLink;
-    }
-    if (this._kmsKeyServiceAccount !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.kmsKeyServiceAccount = this._kmsKeyServiceAccount;
-    }
-    if (this._rawKey !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.rawKey = this._rawKey;
-    }
-    if (this._rsaEncryptedKey !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.rsaEncryptedKey = this._rsaEncryptedKey;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ComputeImageSourceDiskEncryptionKey | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._kmsKeySelfLink = undefined;
-      this._kmsKeyServiceAccount = undefined;
-      this._rawKey = undefined;
-      this._rsaEncryptedKey = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._kmsKeySelfLink = value.kmsKeySelfLink;
-      this._kmsKeyServiceAccount = value.kmsKeyServiceAccount;
-      this._rawKey = value.rawKey;
-      this._rsaEncryptedKey = value.rsaEncryptedKey;
-    }
-  }
-
-  // kms_key_self_link - computed: false, optional: true, required: false
-  private _kmsKeySelfLink?: string; 
-  public get kmsKeySelfLink() {
-    return this.getStringAttribute('kms_key_self_link');
-  }
-  public set kmsKeySelfLink(value: string) {
-    this._kmsKeySelfLink = value;
-  }
-  public resetKmsKeySelfLink() {
-    this._kmsKeySelfLink = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get kmsKeySelfLinkInput() {
-    return this._kmsKeySelfLink;
-  }
-
-  // kms_key_service_account - computed: false, optional: true, required: false
-  private _kmsKeyServiceAccount?: string; 
-  public get kmsKeyServiceAccount() {
-    return this.getStringAttribute('kms_key_service_account');
-  }
-  public set kmsKeyServiceAccount(value: string) {
-    this._kmsKeyServiceAccount = value;
-  }
-  public resetKmsKeyServiceAccount() {
-    this._kmsKeyServiceAccount = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get kmsKeyServiceAccountInput() {
-    return this._kmsKeyServiceAccount;
-  }
-
-  // raw_key - computed: false, optional: true, required: false
-  private _rawKey?: string; 
-  public get rawKey() {
-    return this.getStringAttribute('raw_key');
-  }
-  public set rawKey(value: string) {
-    this._rawKey = value;
-  }
-  public resetRawKey() {
-    this._rawKey = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get rawKeyInput() {
-    return this._rawKey;
-  }
-
-  // rsa_encrypted_key - computed: false, optional: true, required: false
-  private _rsaEncryptedKey?: string; 
-  public get rsaEncryptedKey() {
-    return this.getStringAttribute('rsa_encrypted_key');
-  }
-  public set rsaEncryptedKey(value: string) {
-    this._rsaEncryptedKey = value;
-  }
-  public resetRsaEncryptedKey() {
-    this._rsaEncryptedKey = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get rsaEncryptedKeyInput() {
-    return this._rsaEncryptedKey;
-  }
+export function computeImageSourceDiskEncryptionKeyToHclTerraform(struct?: ComputeImageImageEncryptionKeyOutputReference | ComputeImageSourceDiskEncryptionKey): any {
+  return computeImageImageEncryptionKeyToHclTerraform(struct);
 }
 export interface ComputeImageSourceImageEncryptionKey {
   /**
@@ -1747,169 +1334,12 @@ export interface ComputeImageSourceImageEncryptionKey {
   readonly rsaEncryptedKey?: string;
 }
 
-export function computeImageSourceImageEncryptionKeyToTerraform(struct?: ComputeImageSourceImageEncryptionKeyOutputReference | ComputeImageSourceImageEncryptionKey): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    kms_key_self_link: cdktn.stringToTerraform(struct!.kmsKeySelfLink),
-    kms_key_service_account: cdktn.stringToTerraform(struct!.kmsKeyServiceAccount),
-    raw_key: cdktn.stringToTerraform(struct!.rawKey),
-    rsa_encrypted_key: cdktn.stringToTerraform(struct!.rsaEncryptedKey),
-  }
+export function computeImageSourceImageEncryptionKeyToTerraform(struct?: ComputeImageImageEncryptionKeyOutputReference | ComputeImageSourceImageEncryptionKey): any {
+  return computeImageImageEncryptionKeyToTerraform(struct);
 }
 
-
-export function computeImageSourceImageEncryptionKeyToHclTerraform(struct?: ComputeImageSourceImageEncryptionKeyOutputReference | ComputeImageSourceImageEncryptionKey): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    kms_key_self_link: {
-      value: cdktn.stringToHclTerraform(struct!.kmsKeySelfLink),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    kms_key_service_account: {
-      value: cdktn.stringToHclTerraform(struct!.kmsKeyServiceAccount),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    raw_key: {
-      value: cdktn.stringToHclTerraform(struct!.rawKey),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    rsa_encrypted_key: {
-      value: cdktn.stringToHclTerraform(struct!.rsaEncryptedKey),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ComputeImageSourceImageEncryptionKeyOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ComputeImageSourceImageEncryptionKey | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._kmsKeySelfLink !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.kmsKeySelfLink = this._kmsKeySelfLink;
-    }
-    if (this._kmsKeyServiceAccount !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.kmsKeyServiceAccount = this._kmsKeyServiceAccount;
-    }
-    if (this._rawKey !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.rawKey = this._rawKey;
-    }
-    if (this._rsaEncryptedKey !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.rsaEncryptedKey = this._rsaEncryptedKey;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ComputeImageSourceImageEncryptionKey | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._kmsKeySelfLink = undefined;
-      this._kmsKeyServiceAccount = undefined;
-      this._rawKey = undefined;
-      this._rsaEncryptedKey = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._kmsKeySelfLink = value.kmsKeySelfLink;
-      this._kmsKeyServiceAccount = value.kmsKeyServiceAccount;
-      this._rawKey = value.rawKey;
-      this._rsaEncryptedKey = value.rsaEncryptedKey;
-    }
-  }
-
-  // kms_key_self_link - computed: false, optional: true, required: false
-  private _kmsKeySelfLink?: string; 
-  public get kmsKeySelfLink() {
-    return this.getStringAttribute('kms_key_self_link');
-  }
-  public set kmsKeySelfLink(value: string) {
-    this._kmsKeySelfLink = value;
-  }
-  public resetKmsKeySelfLink() {
-    this._kmsKeySelfLink = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get kmsKeySelfLinkInput() {
-    return this._kmsKeySelfLink;
-  }
-
-  // kms_key_service_account - computed: false, optional: true, required: false
-  private _kmsKeyServiceAccount?: string; 
-  public get kmsKeyServiceAccount() {
-    return this.getStringAttribute('kms_key_service_account');
-  }
-  public set kmsKeyServiceAccount(value: string) {
-    this._kmsKeyServiceAccount = value;
-  }
-  public resetKmsKeyServiceAccount() {
-    this._kmsKeyServiceAccount = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get kmsKeyServiceAccountInput() {
-    return this._kmsKeyServiceAccount;
-  }
-
-  // raw_key - computed: false, optional: true, required: false
-  private _rawKey?: string; 
-  public get rawKey() {
-    return this.getStringAttribute('raw_key');
-  }
-  public set rawKey(value: string) {
-    this._rawKey = value;
-  }
-  public resetRawKey() {
-    this._rawKey = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get rawKeyInput() {
-    return this._rawKey;
-  }
-
-  // rsa_encrypted_key - computed: false, optional: true, required: false
-  private _rsaEncryptedKey?: string; 
-  public get rsaEncryptedKey() {
-    return this.getStringAttribute('rsa_encrypted_key');
-  }
-  public set rsaEncryptedKey(value: string) {
-    this._rsaEncryptedKey = value;
-  }
-  public resetRsaEncryptedKey() {
-    this._rsaEncryptedKey = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get rsaEncryptedKeyInput() {
-    return this._rsaEncryptedKey;
-  }
+export function computeImageSourceImageEncryptionKeyToHclTerraform(struct?: ComputeImageImageEncryptionKeyOutputReference | ComputeImageSourceImageEncryptionKey): any {
+  return computeImageImageEncryptionKeyToHclTerraform(struct);
 }
 export interface ComputeImageSourceSnapshotEncryptionKey {
   /**
@@ -1947,169 +1377,12 @@ export interface ComputeImageSourceSnapshotEncryptionKey {
   readonly rsaEncryptedKey?: string;
 }
 
-export function computeImageSourceSnapshotEncryptionKeyToTerraform(struct?: ComputeImageSourceSnapshotEncryptionKeyOutputReference | ComputeImageSourceSnapshotEncryptionKey): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    kms_key_self_link: cdktn.stringToTerraform(struct!.kmsKeySelfLink),
-    kms_key_service_account: cdktn.stringToTerraform(struct!.kmsKeyServiceAccount),
-    raw_key: cdktn.stringToTerraform(struct!.rawKey),
-    rsa_encrypted_key: cdktn.stringToTerraform(struct!.rsaEncryptedKey),
-  }
+export function computeImageSourceSnapshotEncryptionKeyToTerraform(struct?: ComputeImageImageEncryptionKeyOutputReference | ComputeImageSourceSnapshotEncryptionKey): any {
+  return computeImageImageEncryptionKeyToTerraform(struct);
 }
 
-
-export function computeImageSourceSnapshotEncryptionKeyToHclTerraform(struct?: ComputeImageSourceSnapshotEncryptionKeyOutputReference | ComputeImageSourceSnapshotEncryptionKey): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    kms_key_self_link: {
-      value: cdktn.stringToHclTerraform(struct!.kmsKeySelfLink),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    kms_key_service_account: {
-      value: cdktn.stringToHclTerraform(struct!.kmsKeyServiceAccount),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    raw_key: {
-      value: cdktn.stringToHclTerraform(struct!.rawKey),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    rsa_encrypted_key: {
-      value: cdktn.stringToHclTerraform(struct!.rsaEncryptedKey),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ComputeImageSourceSnapshotEncryptionKeyOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ComputeImageSourceSnapshotEncryptionKey | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._kmsKeySelfLink !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.kmsKeySelfLink = this._kmsKeySelfLink;
-    }
-    if (this._kmsKeyServiceAccount !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.kmsKeyServiceAccount = this._kmsKeyServiceAccount;
-    }
-    if (this._rawKey !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.rawKey = this._rawKey;
-    }
-    if (this._rsaEncryptedKey !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.rsaEncryptedKey = this._rsaEncryptedKey;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ComputeImageSourceSnapshotEncryptionKey | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._kmsKeySelfLink = undefined;
-      this._kmsKeyServiceAccount = undefined;
-      this._rawKey = undefined;
-      this._rsaEncryptedKey = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._kmsKeySelfLink = value.kmsKeySelfLink;
-      this._kmsKeyServiceAccount = value.kmsKeyServiceAccount;
-      this._rawKey = value.rawKey;
-      this._rsaEncryptedKey = value.rsaEncryptedKey;
-    }
-  }
-
-  // kms_key_self_link - computed: false, optional: true, required: false
-  private _kmsKeySelfLink?: string; 
-  public get kmsKeySelfLink() {
-    return this.getStringAttribute('kms_key_self_link');
-  }
-  public set kmsKeySelfLink(value: string) {
-    this._kmsKeySelfLink = value;
-  }
-  public resetKmsKeySelfLink() {
-    this._kmsKeySelfLink = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get kmsKeySelfLinkInput() {
-    return this._kmsKeySelfLink;
-  }
-
-  // kms_key_service_account - computed: false, optional: true, required: false
-  private _kmsKeyServiceAccount?: string; 
-  public get kmsKeyServiceAccount() {
-    return this.getStringAttribute('kms_key_service_account');
-  }
-  public set kmsKeyServiceAccount(value: string) {
-    this._kmsKeyServiceAccount = value;
-  }
-  public resetKmsKeyServiceAccount() {
-    this._kmsKeyServiceAccount = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get kmsKeyServiceAccountInput() {
-    return this._kmsKeyServiceAccount;
-  }
-
-  // raw_key - computed: false, optional: true, required: false
-  private _rawKey?: string; 
-  public get rawKey() {
-    return this.getStringAttribute('raw_key');
-  }
-  public set rawKey(value: string) {
-    this._rawKey = value;
-  }
-  public resetRawKey() {
-    this._rawKey = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get rawKeyInput() {
-    return this._rawKey;
-  }
-
-  // rsa_encrypted_key - computed: false, optional: true, required: false
-  private _rsaEncryptedKey?: string; 
-  public get rsaEncryptedKey() {
-    return this.getStringAttribute('rsa_encrypted_key');
-  }
-  public set rsaEncryptedKey(value: string) {
-    this._rsaEncryptedKey = value;
-  }
-  public resetRsaEncryptedKey() {
-    this._rsaEncryptedKey = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get rsaEncryptedKeyInput() {
-    return this._rsaEncryptedKey;
-  }
+export function computeImageSourceSnapshotEncryptionKeyToHclTerraform(struct?: ComputeImageImageEncryptionKeyOutputReference | ComputeImageSourceSnapshotEncryptionKey): any {
+  return computeImageImageEncryptionKeyToHclTerraform(struct);
 }
 export interface ComputeImageTimeouts {
   /**
@@ -2669,7 +1942,7 @@ export class ComputeImage extends cdktn.TerraformResource {
   }
 
   // source_disk_encryption_key - computed: false, optional: true, required: false
-  private _sourceDiskEncryptionKey = new ComputeImageSourceDiskEncryptionKeyOutputReference(this, "source_disk_encryption_key");
+  private _sourceDiskEncryptionKey = new ComputeImageImageEncryptionKeyOutputReference(this, "source_disk_encryption_key");
   public get sourceDiskEncryptionKey() {
     return this._sourceDiskEncryptionKey;
   }
@@ -2680,12 +1953,12 @@ export class ComputeImage extends cdktn.TerraformResource {
     this._sourceDiskEncryptionKey.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get sourceDiskEncryptionKeyInput() {
+  public get sourceDiskEncryptionKeyInput(): ComputeImageSourceDiskEncryptionKey | undefined {
     return this._sourceDiskEncryptionKey.internalValue;
   }
 
   // source_image_encryption_key - computed: false, optional: true, required: false
-  private _sourceImageEncryptionKey = new ComputeImageSourceImageEncryptionKeyOutputReference(this, "source_image_encryption_key");
+  private _sourceImageEncryptionKey = new ComputeImageImageEncryptionKeyOutputReference(this, "source_image_encryption_key");
   public get sourceImageEncryptionKey() {
     return this._sourceImageEncryptionKey;
   }
@@ -2696,12 +1969,12 @@ export class ComputeImage extends cdktn.TerraformResource {
     this._sourceImageEncryptionKey.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get sourceImageEncryptionKeyInput() {
+  public get sourceImageEncryptionKeyInput(): ComputeImageSourceImageEncryptionKey | undefined {
     return this._sourceImageEncryptionKey.internalValue;
   }
 
   // source_snapshot_encryption_key - computed: false, optional: true, required: false
-  private _sourceSnapshotEncryptionKey = new ComputeImageSourceSnapshotEncryptionKeyOutputReference(this, "source_snapshot_encryption_key");
+  private _sourceSnapshotEncryptionKey = new ComputeImageImageEncryptionKeyOutputReference(this, "source_snapshot_encryption_key");
   public get sourceSnapshotEncryptionKey() {
     return this._sourceSnapshotEncryptionKey;
   }
@@ -2712,7 +1985,7 @@ export class ComputeImage extends cdktn.TerraformResource {
     this._sourceSnapshotEncryptionKey.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get sourceSnapshotEncryptionKeyInput() {
+  public get sourceSnapshotEncryptionKeyInput(): ComputeImageSourceSnapshotEncryptionKey | undefined {
     return this._sourceSnapshotEncryptionKey.internalValue;
   }
 
@@ -2756,9 +2029,9 @@ export class ComputeImage extends cdktn.TerraformResource {
       params: computeImageParamsToTerraform(this._params.internalValue),
       raw_disk: computeImageRawDiskToTerraform(this._rawDisk.internalValue),
       shielded_instance_initial_state: computeImageShieldedInstanceInitialStateToTerraform(this._shieldedInstanceInitialState.internalValue),
-      source_disk_encryption_key: computeImageSourceDiskEncryptionKeyToTerraform(this._sourceDiskEncryptionKey.internalValue),
-      source_image_encryption_key: computeImageSourceImageEncryptionKeyToTerraform(this._sourceImageEncryptionKey.internalValue),
-      source_snapshot_encryption_key: computeImageSourceSnapshotEncryptionKeyToTerraform(this._sourceSnapshotEncryptionKey.internalValue),
+      source_disk_encryption_key: computeImageImageEncryptionKeyToTerraform(this._sourceDiskEncryptionKey.internalValue),
+      source_image_encryption_key: computeImageImageEncryptionKeyToTerraform(this._sourceImageEncryptionKey.internalValue),
+      source_snapshot_encryption_key: computeImageImageEncryptionKeyToTerraform(this._sourceSnapshotEncryptionKey.internalValue),
       timeouts: computeImageTimeoutsToTerraform(this._timeouts.internalValue),
     };
   }
@@ -2874,22 +2147,22 @@ export class ComputeImage extends cdktn.TerraformResource {
         storageClassType: "ComputeImageShieldedInstanceInitialStateList",
       },
       source_disk_encryption_key: {
-        value: computeImageSourceDiskEncryptionKeyToHclTerraform(this._sourceDiskEncryptionKey.internalValue),
+        value: computeImageImageEncryptionKeyToHclTerraform(this._sourceDiskEncryptionKey.internalValue),
         isBlock: true,
         type: "list",
-        storageClassType: "ComputeImageSourceDiskEncryptionKeyList",
+        storageClassType: "ComputeImageImageEncryptionKeyList",
       },
       source_image_encryption_key: {
-        value: computeImageSourceImageEncryptionKeyToHclTerraform(this._sourceImageEncryptionKey.internalValue),
+        value: computeImageImageEncryptionKeyToHclTerraform(this._sourceImageEncryptionKey.internalValue),
         isBlock: true,
         type: "list",
-        storageClassType: "ComputeImageSourceImageEncryptionKeyList",
+        storageClassType: "ComputeImageImageEncryptionKeyList",
       },
       source_snapshot_encryption_key: {
-        value: computeImageSourceSnapshotEncryptionKeyToHclTerraform(this._sourceSnapshotEncryptionKey.internalValue),
+        value: computeImageImageEncryptionKeyToHclTerraform(this._sourceSnapshotEncryptionKey.internalValue),
         isBlock: true,
         type: "list",
-        storageClassType: "ComputeImageSourceSnapshotEncryptionKeyList",
+        storageClassType: "ComputeImageImageEncryptionKeyList",
       },
       timeouts: {
         value: computeImageTimeoutsToHclTerraform(this._timeouts.internalValue),

@@ -110,142 +110,11 @@ export interface GkeBackupRestorePlanRestoreConfigClusterResourceRestoreScopeExc
 }
 
 export function gkeBackupRestorePlanRestoreConfigClusterResourceRestoreScopeExcludedGroupKindsToTerraform(struct?: GkeBackupRestorePlanRestoreConfigClusterResourceRestoreScopeExcludedGroupKinds | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    resource_group: cdktn.stringToTerraform(struct!.resourceGroup),
-    resource_kind: cdktn.stringToTerraform(struct!.resourceKind),
-  }
+  return gkeBackupRestorePlanRestoreConfigTransformationRulesResourceFilterGroupKindsToTerraform(struct);
 }
-
 
 export function gkeBackupRestorePlanRestoreConfigClusterResourceRestoreScopeExcludedGroupKindsToHclTerraform(struct?: GkeBackupRestorePlanRestoreConfigClusterResourceRestoreScopeExcludedGroupKinds | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    resource_group: {
-      value: cdktn.stringToHclTerraform(struct!.resourceGroup),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    resource_kind: {
-      value: cdktn.stringToHclTerraform(struct!.resourceKind),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GkeBackupRestorePlanRestoreConfigClusterResourceRestoreScopeExcludedGroupKindsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GkeBackupRestorePlanRestoreConfigClusterResourceRestoreScopeExcludedGroupKinds | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._resourceGroup !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.resourceGroup = this._resourceGroup;
-    }
-    if (this._resourceKind !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.resourceKind = this._resourceKind;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GkeBackupRestorePlanRestoreConfigClusterResourceRestoreScopeExcludedGroupKinds | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._resourceGroup = undefined;
-      this._resourceKind = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._resourceGroup = value.resourceGroup;
-      this._resourceKind = value.resourceKind;
-    }
-  }
-
-  // resource_group - computed: false, optional: true, required: false
-  private _resourceGroup?: string; 
-  public get resourceGroup() {
-    return this.getStringAttribute('resource_group');
-  }
-  public set resourceGroup(value: string) {
-    this._resourceGroup = value;
-  }
-  public resetResourceGroup() {
-    this._resourceGroup = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get resourceGroupInput() {
-    return this._resourceGroup;
-  }
-
-  // resource_kind - computed: false, optional: true, required: false
-  private _resourceKind?: string; 
-  public get resourceKind() {
-    return this.getStringAttribute('resource_kind');
-  }
-  public set resourceKind(value: string) {
-    this._resourceKind = value;
-  }
-  public resetResourceKind() {
-    this._resourceKind = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get resourceKindInput() {
-    return this._resourceKind;
-  }
-}
-
-export class GkeBackupRestorePlanRestoreConfigClusterResourceRestoreScopeExcludedGroupKindsList extends cdktn.ComplexList {
-  public internalValue? : GkeBackupRestorePlanRestoreConfigClusterResourceRestoreScopeExcludedGroupKinds[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GkeBackupRestorePlanRestoreConfigClusterResourceRestoreScopeExcludedGroupKindsOutputReference {
-    return new GkeBackupRestorePlanRestoreConfigClusterResourceRestoreScopeExcludedGroupKindsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return gkeBackupRestorePlanRestoreConfigTransformationRulesResourceFilterGroupKindsToHclTerraform(struct);
 }
 export interface GkeBackupRestorePlanRestoreConfigClusterResourceRestoreScopeSelectedGroupKinds {
   /**
@@ -266,142 +135,11 @@ export interface GkeBackupRestorePlanRestoreConfigClusterResourceRestoreScopeSel
 }
 
 export function gkeBackupRestorePlanRestoreConfigClusterResourceRestoreScopeSelectedGroupKindsToTerraform(struct?: GkeBackupRestorePlanRestoreConfigClusterResourceRestoreScopeSelectedGroupKinds | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    resource_group: cdktn.stringToTerraform(struct!.resourceGroup),
-    resource_kind: cdktn.stringToTerraform(struct!.resourceKind),
-  }
+  return gkeBackupRestorePlanRestoreConfigTransformationRulesResourceFilterGroupKindsToTerraform(struct);
 }
-
 
 export function gkeBackupRestorePlanRestoreConfigClusterResourceRestoreScopeSelectedGroupKindsToHclTerraform(struct?: GkeBackupRestorePlanRestoreConfigClusterResourceRestoreScopeSelectedGroupKinds | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    resource_group: {
-      value: cdktn.stringToHclTerraform(struct!.resourceGroup),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    resource_kind: {
-      value: cdktn.stringToHclTerraform(struct!.resourceKind),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GkeBackupRestorePlanRestoreConfigClusterResourceRestoreScopeSelectedGroupKindsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GkeBackupRestorePlanRestoreConfigClusterResourceRestoreScopeSelectedGroupKinds | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._resourceGroup !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.resourceGroup = this._resourceGroup;
-    }
-    if (this._resourceKind !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.resourceKind = this._resourceKind;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GkeBackupRestorePlanRestoreConfigClusterResourceRestoreScopeSelectedGroupKinds | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._resourceGroup = undefined;
-      this._resourceKind = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._resourceGroup = value.resourceGroup;
-      this._resourceKind = value.resourceKind;
-    }
-  }
-
-  // resource_group - computed: false, optional: true, required: false
-  private _resourceGroup?: string; 
-  public get resourceGroup() {
-    return this.getStringAttribute('resource_group');
-  }
-  public set resourceGroup(value: string) {
-    this._resourceGroup = value;
-  }
-  public resetResourceGroup() {
-    this._resourceGroup = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get resourceGroupInput() {
-    return this._resourceGroup;
-  }
-
-  // resource_kind - computed: false, optional: true, required: false
-  private _resourceKind?: string; 
-  public get resourceKind() {
-    return this.getStringAttribute('resource_kind');
-  }
-  public set resourceKind(value: string) {
-    this._resourceKind = value;
-  }
-  public resetResourceKind() {
-    this._resourceKind = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get resourceKindInput() {
-    return this._resourceKind;
-  }
-}
-
-export class GkeBackupRestorePlanRestoreConfigClusterResourceRestoreScopeSelectedGroupKindsList extends cdktn.ComplexList {
-  public internalValue? : GkeBackupRestorePlanRestoreConfigClusterResourceRestoreScopeSelectedGroupKinds[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GkeBackupRestorePlanRestoreConfigClusterResourceRestoreScopeSelectedGroupKindsOutputReference {
-    return new GkeBackupRestorePlanRestoreConfigClusterResourceRestoreScopeSelectedGroupKindsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return gkeBackupRestorePlanRestoreConfigTransformationRulesResourceFilterGroupKindsToHclTerraform(struct);
 }
 export interface GkeBackupRestorePlanRestoreConfigClusterResourceRestoreScope {
   /**
@@ -440,8 +178,8 @@ export function gkeBackupRestorePlanRestoreConfigClusterResourceRestoreScopeToTe
   return {
     all_group_kinds: cdktn.booleanToTerraform(struct!.allGroupKinds),
     no_group_kinds: cdktn.booleanToTerraform(struct!.noGroupKinds),
-    excluded_group_kinds: cdktn.listMapper(gkeBackupRestorePlanRestoreConfigClusterResourceRestoreScopeExcludedGroupKindsToTerraform, true)(struct!.excludedGroupKinds),
-    selected_group_kinds: cdktn.listMapper(gkeBackupRestorePlanRestoreConfigClusterResourceRestoreScopeSelectedGroupKindsToTerraform, true)(struct!.selectedGroupKinds),
+    excluded_group_kinds: cdktn.listMapper(gkeBackupRestorePlanRestoreConfigTransformationRulesResourceFilterGroupKindsToTerraform, true)(struct!.excludedGroupKinds),
+    selected_group_kinds: cdktn.listMapper(gkeBackupRestorePlanRestoreConfigTransformationRulesResourceFilterGroupKindsToTerraform, true)(struct!.selectedGroupKinds),
   }
 }
 
@@ -465,16 +203,16 @@ export function gkeBackupRestorePlanRestoreConfigClusterResourceRestoreScopeToHc
       storageClassType: "boolean",
     },
     excluded_group_kinds: {
-      value: cdktn.listMapperHcl(gkeBackupRestorePlanRestoreConfigClusterResourceRestoreScopeExcludedGroupKindsToHclTerraform, true)(struct!.excludedGroupKinds),
+      value: cdktn.listMapperHcl(gkeBackupRestorePlanRestoreConfigTransformationRulesResourceFilterGroupKindsToHclTerraform, true)(struct!.excludedGroupKinds),
       isBlock: true,
       type: "list",
-      storageClassType: "GkeBackupRestorePlanRestoreConfigClusterResourceRestoreScopeExcludedGroupKindsList",
+      storageClassType: "GkeBackupRestorePlanRestoreConfigTransformationRulesResourceFilterGroupKindsList",
     },
     selected_group_kinds: {
-      value: cdktn.listMapperHcl(gkeBackupRestorePlanRestoreConfigClusterResourceRestoreScopeSelectedGroupKindsToHclTerraform, true)(struct!.selectedGroupKinds),
+      value: cdktn.listMapperHcl(gkeBackupRestorePlanRestoreConfigTransformationRulesResourceFilterGroupKindsToHclTerraform, true)(struct!.selectedGroupKinds),
       isBlock: true,
       type: "list",
-      storageClassType: "GkeBackupRestorePlanRestoreConfigClusterResourceRestoreScopeSelectedGroupKindsList",
+      storageClassType: "GkeBackupRestorePlanRestoreConfigTransformationRulesResourceFilterGroupKindsList",
     },
   };
 
@@ -565,7 +303,7 @@ export class GkeBackupRestorePlanRestoreConfigClusterResourceRestoreScopeOutputR
   }
 
   // excluded_group_kinds - computed: false, optional: true, required: false
-  private _excludedGroupKinds = new GkeBackupRestorePlanRestoreConfigClusterResourceRestoreScopeExcludedGroupKindsList(this, "excluded_group_kinds", false);
+  private _excludedGroupKinds = new GkeBackupRestorePlanRestoreConfigTransformationRulesResourceFilterGroupKindsList(this, "excluded_group_kinds", false);
   public get excludedGroupKinds() {
     return this._excludedGroupKinds;
   }
@@ -576,12 +314,12 @@ export class GkeBackupRestorePlanRestoreConfigClusterResourceRestoreScopeOutputR
     this._excludedGroupKinds.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get excludedGroupKindsInput() {
+  public get excludedGroupKindsInput(): GkeBackupRestorePlanRestoreConfigClusterResourceRestoreScopeExcludedGroupKinds[] | cdktn.IResolvable | undefined {
     return this._excludedGroupKinds.internalValue;
   }
 
   // selected_group_kinds - computed: false, optional: true, required: false
-  private _selectedGroupKinds = new GkeBackupRestorePlanRestoreConfigClusterResourceRestoreScopeSelectedGroupKindsList(this, "selected_group_kinds", false);
+  private _selectedGroupKinds = new GkeBackupRestorePlanRestoreConfigTransformationRulesResourceFilterGroupKindsList(this, "selected_group_kinds", false);
   public get selectedGroupKinds() {
     return this._selectedGroupKinds;
   }
@@ -592,7 +330,7 @@ export class GkeBackupRestorePlanRestoreConfigClusterResourceRestoreScopeOutputR
     this._selectedGroupKinds.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get selectedGroupKindsInput() {
+  public get selectedGroupKindsInput(): GkeBackupRestorePlanRestoreConfigClusterResourceRestoreScopeSelectedGroupKinds[] | cdktn.IResolvable | undefined {
     return this._selectedGroupKinds.internalValue;
   }
 }
@@ -821,111 +559,12 @@ export interface GkeBackupRestorePlanRestoreConfigRestoreOrderGroupKindDependenc
   readonly resourceKind?: string;
 }
 
-export function gkeBackupRestorePlanRestoreConfigRestoreOrderGroupKindDependenciesSatisfyingToTerraform(struct?: GkeBackupRestorePlanRestoreConfigRestoreOrderGroupKindDependenciesSatisfyingOutputReference | GkeBackupRestorePlanRestoreConfigRestoreOrderGroupKindDependenciesSatisfying): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    resource_group: cdktn.stringToTerraform(struct!.resourceGroup),
-    resource_kind: cdktn.stringToTerraform(struct!.resourceKind),
-  }
+export function gkeBackupRestorePlanRestoreConfigRestoreOrderGroupKindDependenciesSatisfyingToTerraform(struct?: GkeBackupRestorePlanRestoreConfigRestoreOrderGroupKindDependenciesRequiringOutputReference | GkeBackupRestorePlanRestoreConfigRestoreOrderGroupKindDependenciesSatisfying): any {
+  return gkeBackupRestorePlanRestoreConfigRestoreOrderGroupKindDependenciesRequiringToTerraform(struct);
 }
 
-
-export function gkeBackupRestorePlanRestoreConfigRestoreOrderGroupKindDependenciesSatisfyingToHclTerraform(struct?: GkeBackupRestorePlanRestoreConfigRestoreOrderGroupKindDependenciesSatisfyingOutputReference | GkeBackupRestorePlanRestoreConfigRestoreOrderGroupKindDependenciesSatisfying): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    resource_group: {
-      value: cdktn.stringToHclTerraform(struct!.resourceGroup),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    resource_kind: {
-      value: cdktn.stringToHclTerraform(struct!.resourceKind),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GkeBackupRestorePlanRestoreConfigRestoreOrderGroupKindDependenciesSatisfyingOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GkeBackupRestorePlanRestoreConfigRestoreOrderGroupKindDependenciesSatisfying | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._resourceGroup !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.resourceGroup = this._resourceGroup;
-    }
-    if (this._resourceKind !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.resourceKind = this._resourceKind;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GkeBackupRestorePlanRestoreConfigRestoreOrderGroupKindDependenciesSatisfying | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._resourceGroup = undefined;
-      this._resourceKind = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._resourceGroup = value.resourceGroup;
-      this._resourceKind = value.resourceKind;
-    }
-  }
-
-  // resource_group - computed: false, optional: true, required: false
-  private _resourceGroup?: string; 
-  public get resourceGroup() {
-    return this.getStringAttribute('resource_group');
-  }
-  public set resourceGroup(value: string) {
-    this._resourceGroup = value;
-  }
-  public resetResourceGroup() {
-    this._resourceGroup = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get resourceGroupInput() {
-    return this._resourceGroup;
-  }
-
-  // resource_kind - computed: false, optional: true, required: false
-  private _resourceKind?: string; 
-  public get resourceKind() {
-    return this.getStringAttribute('resource_kind');
-  }
-  public set resourceKind(value: string) {
-    this._resourceKind = value;
-  }
-  public resetResourceKind() {
-    this._resourceKind = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get resourceKindInput() {
-    return this._resourceKind;
-  }
+export function gkeBackupRestorePlanRestoreConfigRestoreOrderGroupKindDependenciesSatisfyingToHclTerraform(struct?: GkeBackupRestorePlanRestoreConfigRestoreOrderGroupKindDependenciesRequiringOutputReference | GkeBackupRestorePlanRestoreConfigRestoreOrderGroupKindDependenciesSatisfying): any {
+  return gkeBackupRestorePlanRestoreConfigRestoreOrderGroupKindDependenciesRequiringToHclTerraform(struct);
 }
 export interface GkeBackupRestorePlanRestoreConfigRestoreOrderGroupKindDependencies {
   /**
@@ -949,7 +588,7 @@ export function gkeBackupRestorePlanRestoreConfigRestoreOrderGroupKindDependenci
   }
   return {
     requiring: gkeBackupRestorePlanRestoreConfigRestoreOrderGroupKindDependenciesRequiringToTerraform(struct!.requiring),
-    satisfying: gkeBackupRestorePlanRestoreConfigRestoreOrderGroupKindDependenciesSatisfyingToTerraform(struct!.satisfying),
+    satisfying: gkeBackupRestorePlanRestoreConfigRestoreOrderGroupKindDependenciesRequiringToTerraform(struct!.satisfying),
   }
 }
 
@@ -967,10 +606,10 @@ export function gkeBackupRestorePlanRestoreConfigRestoreOrderGroupKindDependenci
       storageClassType: "GkeBackupRestorePlanRestoreConfigRestoreOrderGroupKindDependenciesRequiringList",
     },
     satisfying: {
-      value: gkeBackupRestorePlanRestoreConfigRestoreOrderGroupKindDependenciesSatisfyingToHclTerraform(struct!.satisfying),
+      value: gkeBackupRestorePlanRestoreConfigRestoreOrderGroupKindDependenciesRequiringToHclTerraform(struct!.satisfying),
       isBlock: true,
       type: "list",
-      storageClassType: "GkeBackupRestorePlanRestoreConfigRestoreOrderGroupKindDependenciesSatisfyingList",
+      storageClassType: "GkeBackupRestorePlanRestoreConfigRestoreOrderGroupKindDependenciesRequiringList",
     },
   };
 
@@ -1042,7 +681,7 @@ export class GkeBackupRestorePlanRestoreConfigRestoreOrderGroupKindDependenciesO
   }
 
   // satisfying - computed: false, optional: false, required: true
-  private _satisfying = new GkeBackupRestorePlanRestoreConfigRestoreOrderGroupKindDependenciesSatisfyingOutputReference(this, "satisfying");
+  private _satisfying = new GkeBackupRestorePlanRestoreConfigRestoreOrderGroupKindDependenciesRequiringOutputReference(this, "satisfying");
   public get satisfying() {
     return this._satisfying;
   }
@@ -1050,7 +689,7 @@ export class GkeBackupRestorePlanRestoreConfigRestoreOrderGroupKindDependenciesO
     this._satisfying.internalValue = value;
   }
   // Temporarily expose input value. Use with caution.
-  public get satisfyingInput() {
+  public get satisfyingInput(): GkeBackupRestorePlanRestoreConfigRestoreOrderGroupKindDependenciesSatisfying | undefined {
     return this._satisfying.internalValue;
   }
 }
@@ -1396,79 +1035,12 @@ export interface GkeBackupRestorePlanRestoreConfigSelectedNamespaces {
   readonly namespaces: string[];
 }
 
-export function gkeBackupRestorePlanRestoreConfigSelectedNamespacesToTerraform(struct?: GkeBackupRestorePlanRestoreConfigSelectedNamespacesOutputReference | GkeBackupRestorePlanRestoreConfigSelectedNamespaces): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    namespaces: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.namespaces),
-  }
+export function gkeBackupRestorePlanRestoreConfigSelectedNamespacesToTerraform(struct?: GkeBackupRestorePlanRestoreConfigExcludedNamespacesOutputReference | GkeBackupRestorePlanRestoreConfigSelectedNamespaces): any {
+  return gkeBackupRestorePlanRestoreConfigExcludedNamespacesToTerraform(struct);
 }
 
-
-export function gkeBackupRestorePlanRestoreConfigSelectedNamespacesToHclTerraform(struct?: GkeBackupRestorePlanRestoreConfigSelectedNamespacesOutputReference | GkeBackupRestorePlanRestoreConfigSelectedNamespaces): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    namespaces: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.namespaces),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GkeBackupRestorePlanRestoreConfigSelectedNamespacesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GkeBackupRestorePlanRestoreConfigSelectedNamespaces | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._namespaces !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.namespaces = this._namespaces;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GkeBackupRestorePlanRestoreConfigSelectedNamespaces | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._namespaces = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._namespaces = value.namespaces;
-    }
-  }
-
-  // namespaces - computed: false, optional: false, required: true
-  private _namespaces?: string[]; 
-  public get namespaces() {
-    return this.getListAttribute('namespaces');
-  }
-  public set namespaces(value: string[]) {
-    this._namespaces = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get namespacesInput() {
-    return this._namespaces;
-  }
+export function gkeBackupRestorePlanRestoreConfigSelectedNamespacesToHclTerraform(struct?: GkeBackupRestorePlanRestoreConfigExcludedNamespacesOutputReference | GkeBackupRestorePlanRestoreConfigSelectedNamespaces): any {
+  return gkeBackupRestorePlanRestoreConfigExcludedNamespacesToHclTerraform(struct);
 }
 export interface GkeBackupRestorePlanRestoreConfigTransformationRulesFieldActions {
   /**
@@ -2457,7 +2029,7 @@ export function gkeBackupRestorePlanRestoreConfigToTerraform(struct?: GkeBackupR
     excluded_namespaces: gkeBackupRestorePlanRestoreConfigExcludedNamespacesToTerraform(struct!.excludedNamespaces),
     restore_order: gkeBackupRestorePlanRestoreConfigRestoreOrderToTerraform(struct!.restoreOrder),
     selected_applications: gkeBackupRestorePlanRestoreConfigSelectedApplicationsToTerraform(struct!.selectedApplications),
-    selected_namespaces: gkeBackupRestorePlanRestoreConfigSelectedNamespacesToTerraform(struct!.selectedNamespaces),
+    selected_namespaces: gkeBackupRestorePlanRestoreConfigExcludedNamespacesToTerraform(struct!.selectedNamespaces),
     transformation_rules: cdktn.listMapper(gkeBackupRestorePlanRestoreConfigTransformationRulesToTerraform, true)(struct!.transformationRules),
     volume_data_restore_policy_bindings: cdktn.listMapper(gkeBackupRestorePlanRestoreConfigVolumeDataRestorePolicyBindingsToTerraform, true)(struct!.volumeDataRestorePolicyBindings),
   }
@@ -2525,10 +2097,10 @@ export function gkeBackupRestorePlanRestoreConfigToHclTerraform(struct?: GkeBack
       storageClassType: "GkeBackupRestorePlanRestoreConfigSelectedApplicationsList",
     },
     selected_namespaces: {
-      value: gkeBackupRestorePlanRestoreConfigSelectedNamespacesToHclTerraform(struct!.selectedNamespaces),
+      value: gkeBackupRestorePlanRestoreConfigExcludedNamespacesToHclTerraform(struct!.selectedNamespaces),
       isBlock: true,
       type: "list",
-      storageClassType: "GkeBackupRestorePlanRestoreConfigSelectedNamespacesList",
+      storageClassType: "GkeBackupRestorePlanRestoreConfigExcludedNamespacesList",
     },
     transformation_rules: {
       value: cdktn.listMapperHcl(gkeBackupRestorePlanRestoreConfigTransformationRulesToHclTerraform, true)(struct!.transformationRules),
@@ -2791,7 +2363,7 @@ export class GkeBackupRestorePlanRestoreConfigOutputReference extends cdktn.Comp
   }
 
   // selected_namespaces - computed: false, optional: true, required: false
-  private _selectedNamespaces = new GkeBackupRestorePlanRestoreConfigSelectedNamespacesOutputReference(this, "selected_namespaces");
+  private _selectedNamespaces = new GkeBackupRestorePlanRestoreConfigExcludedNamespacesOutputReference(this, "selected_namespaces");
   public get selectedNamespaces() {
     return this._selectedNamespaces;
   }
@@ -2802,7 +2374,7 @@ export class GkeBackupRestorePlanRestoreConfigOutputReference extends cdktn.Comp
     this._selectedNamespaces.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get selectedNamespacesInput() {
+  public get selectedNamespacesInput(): GkeBackupRestorePlanRestoreConfigSelectedNamespaces | undefined {
     return this._selectedNamespaces.internalValue;
   }
 

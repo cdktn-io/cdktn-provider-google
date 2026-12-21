@@ -154,51 +154,12 @@ export class BigqueryAnalyticsHubDataExchangeSharingEnvironmentConfigDcrExchange
 export interface BigqueryAnalyticsHubDataExchangeSharingEnvironmentConfigDefaultExchangeConfig {
 }
 
-export function bigqueryAnalyticsHubDataExchangeSharingEnvironmentConfigDefaultExchangeConfigToTerraform(struct?: BigqueryAnalyticsHubDataExchangeSharingEnvironmentConfigDefaultExchangeConfigOutputReference | BigqueryAnalyticsHubDataExchangeSharingEnvironmentConfigDefaultExchangeConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+export function bigqueryAnalyticsHubDataExchangeSharingEnvironmentConfigDefaultExchangeConfigToTerraform(struct?: BigqueryAnalyticsHubDataExchangeSharingEnvironmentConfigDcrExchangeConfigOutputReference | BigqueryAnalyticsHubDataExchangeSharingEnvironmentConfigDefaultExchangeConfig): any {
+  return bigqueryAnalyticsHubDataExchangeSharingEnvironmentConfigDcrExchangeConfigToTerraform(struct);
 }
 
-
-export function bigqueryAnalyticsHubDataExchangeSharingEnvironmentConfigDefaultExchangeConfigToHclTerraform(struct?: BigqueryAnalyticsHubDataExchangeSharingEnvironmentConfigDefaultExchangeConfigOutputReference | BigqueryAnalyticsHubDataExchangeSharingEnvironmentConfigDefaultExchangeConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class BigqueryAnalyticsHubDataExchangeSharingEnvironmentConfigDefaultExchangeConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): BigqueryAnalyticsHubDataExchangeSharingEnvironmentConfigDefaultExchangeConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BigqueryAnalyticsHubDataExchangeSharingEnvironmentConfigDefaultExchangeConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
+export function bigqueryAnalyticsHubDataExchangeSharingEnvironmentConfigDefaultExchangeConfigToHclTerraform(struct?: BigqueryAnalyticsHubDataExchangeSharingEnvironmentConfigDcrExchangeConfigOutputReference | BigqueryAnalyticsHubDataExchangeSharingEnvironmentConfigDefaultExchangeConfig): any {
+  return bigqueryAnalyticsHubDataExchangeSharingEnvironmentConfigDcrExchangeConfigToHclTerraform(struct);
 }
 export interface BigqueryAnalyticsHubDataExchangeSharingEnvironmentConfig {
   /**
@@ -222,7 +183,7 @@ export function bigqueryAnalyticsHubDataExchangeSharingEnvironmentConfigToTerraf
   }
   return {
     dcr_exchange_config: bigqueryAnalyticsHubDataExchangeSharingEnvironmentConfigDcrExchangeConfigToTerraform(struct!.dcrExchangeConfig),
-    default_exchange_config: bigqueryAnalyticsHubDataExchangeSharingEnvironmentConfigDefaultExchangeConfigToTerraform(struct!.defaultExchangeConfig),
+    default_exchange_config: bigqueryAnalyticsHubDataExchangeSharingEnvironmentConfigDcrExchangeConfigToTerraform(struct!.defaultExchangeConfig),
   }
 }
 
@@ -240,10 +201,10 @@ export function bigqueryAnalyticsHubDataExchangeSharingEnvironmentConfigToHclTer
       storageClassType: "BigqueryAnalyticsHubDataExchangeSharingEnvironmentConfigDcrExchangeConfigList",
     },
     default_exchange_config: {
-      value: bigqueryAnalyticsHubDataExchangeSharingEnvironmentConfigDefaultExchangeConfigToHclTerraform(struct!.defaultExchangeConfig),
+      value: bigqueryAnalyticsHubDataExchangeSharingEnvironmentConfigDcrExchangeConfigToHclTerraform(struct!.defaultExchangeConfig),
       isBlock: true,
       type: "list",
-      storageClassType: "BigqueryAnalyticsHubDataExchangeSharingEnvironmentConfigDefaultExchangeConfigList",
+      storageClassType: "BigqueryAnalyticsHubDataExchangeSharingEnvironmentConfigDcrExchangeConfigList",
     },
   };
 
@@ -306,7 +267,7 @@ export class BigqueryAnalyticsHubDataExchangeSharingEnvironmentConfigOutputRefer
   }
 
   // default_exchange_config - computed: false, optional: true, required: false
-  private _defaultExchangeConfig = new BigqueryAnalyticsHubDataExchangeSharingEnvironmentConfigDefaultExchangeConfigOutputReference(this, "default_exchange_config");
+  private _defaultExchangeConfig = new BigqueryAnalyticsHubDataExchangeSharingEnvironmentConfigDcrExchangeConfigOutputReference(this, "default_exchange_config");
   public get defaultExchangeConfig() {
     return this._defaultExchangeConfig;
   }
@@ -317,7 +278,7 @@ export class BigqueryAnalyticsHubDataExchangeSharingEnvironmentConfigOutputRefer
     this._defaultExchangeConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get defaultExchangeConfigInput() {
+  public get defaultExchangeConfigInput(): BigqueryAnalyticsHubDataExchangeSharingEnvironmentConfigDefaultExchangeConfig | undefined {
     return this._defaultExchangeConfig.internalValue;
   }
 }

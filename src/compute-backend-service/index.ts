@@ -1170,110 +1170,11 @@ export interface ComputeBackendServiceCdnPolicyBypassCacheOnRequestHeaders {
 }
 
 export function computeBackendServiceCdnPolicyBypassCacheOnRequestHeadersToTerraform(struct?: ComputeBackendServiceCdnPolicyBypassCacheOnRequestHeaders | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    header_name: cdktn.stringToTerraform(struct!.headerName),
-  }
+  return computeBackendServiceLogConfigRequestHeadersToTerraform(struct);
 }
-
 
 export function computeBackendServiceCdnPolicyBypassCacheOnRequestHeadersToHclTerraform(struct?: ComputeBackendServiceCdnPolicyBypassCacheOnRequestHeaders | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    header_name: {
-      value: cdktn.stringToHclTerraform(struct!.headerName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ComputeBackendServiceCdnPolicyBypassCacheOnRequestHeadersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): ComputeBackendServiceCdnPolicyBypassCacheOnRequestHeaders | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._headerName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.headerName = this._headerName;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ComputeBackendServiceCdnPolicyBypassCacheOnRequestHeaders | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._headerName = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._headerName = value.headerName;
-    }
-  }
-
-  // header_name - computed: false, optional: false, required: true
-  private _headerName?: string; 
-  public get headerName() {
-    return this.getStringAttribute('header_name');
-  }
-  public set headerName(value: string) {
-    this._headerName = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get headerNameInput() {
-    return this._headerName;
-  }
-}
-
-export class ComputeBackendServiceCdnPolicyBypassCacheOnRequestHeadersList extends cdktn.ComplexList {
-  public internalValue? : ComputeBackendServiceCdnPolicyBypassCacheOnRequestHeaders[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): ComputeBackendServiceCdnPolicyBypassCacheOnRequestHeadersOutputReference {
-    return new ComputeBackendServiceCdnPolicyBypassCacheOnRequestHeadersOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return computeBackendServiceLogConfigRequestHeadersToHclTerraform(struct);
 }
 export interface ComputeBackendServiceCdnPolicyCacheKeyPolicy {
   /**
@@ -1838,7 +1739,7 @@ export function computeBackendServiceCdnPolicyToTerraform(struct?: ComputeBacken
     request_coalescing: cdktn.booleanToTerraform(struct!.requestCoalescing),
     serve_while_stale: cdktn.numberToTerraform(struct!.serveWhileStale),
     signed_url_cache_max_age_sec: cdktn.numberToTerraform(struct!.signedUrlCacheMaxAgeSec),
-    bypass_cache_on_request_headers: cdktn.listMapper(computeBackendServiceCdnPolicyBypassCacheOnRequestHeadersToTerraform, true)(struct!.bypassCacheOnRequestHeaders),
+    bypass_cache_on_request_headers: cdktn.listMapper(computeBackendServiceLogConfigRequestHeadersToTerraform, true)(struct!.bypassCacheOnRequestHeaders),
     cache_key_policy: computeBackendServiceCdnPolicyCacheKeyPolicyToTerraform(struct!.cacheKeyPolicy),
     negative_caching_policy: cdktn.listMapper(computeBackendServiceCdnPolicyNegativeCachingPolicyToTerraform, true)(struct!.negativeCachingPolicy),
   }
@@ -1900,10 +1801,10 @@ export function computeBackendServiceCdnPolicyToHclTerraform(struct?: ComputeBac
       storageClassType: "number",
     },
     bypass_cache_on_request_headers: {
-      value: cdktn.listMapperHcl(computeBackendServiceCdnPolicyBypassCacheOnRequestHeadersToHclTerraform, true)(struct!.bypassCacheOnRequestHeaders),
+      value: cdktn.listMapperHcl(computeBackendServiceLogConfigRequestHeadersToHclTerraform, true)(struct!.bypassCacheOnRequestHeaders),
       isBlock: true,
       type: "list",
-      storageClassType: "ComputeBackendServiceCdnPolicyBypassCacheOnRequestHeadersList",
+      storageClassType: "ComputeBackendServiceLogConfigRequestHeadersList",
     },
     cache_key_policy: {
       value: computeBackendServiceCdnPolicyCacheKeyPolicyToHclTerraform(struct!.cacheKeyPolicy),
@@ -2144,7 +2045,7 @@ export class ComputeBackendServiceCdnPolicyOutputReference extends cdktn.Complex
   }
 
   // bypass_cache_on_request_headers - computed: false, optional: true, required: false
-  private _bypassCacheOnRequestHeaders = new ComputeBackendServiceCdnPolicyBypassCacheOnRequestHeadersList(this, "bypass_cache_on_request_headers", false);
+  private _bypassCacheOnRequestHeaders = new ComputeBackendServiceLogConfigRequestHeadersList(this, "bypass_cache_on_request_headers", false);
   public get bypassCacheOnRequestHeaders() {
     return this._bypassCacheOnRequestHeaders;
   }
@@ -2155,7 +2056,7 @@ export class ComputeBackendServiceCdnPolicyOutputReference extends cdktn.Complex
     this._bypassCacheOnRequestHeaders.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get bypassCacheOnRequestHeadersInput() {
+  public get bypassCacheOnRequestHeadersInput(): ComputeBackendServiceCdnPolicyBypassCacheOnRequestHeaders[] | cdktn.IResolvable | undefined {
     return this._bypassCacheOnRequestHeaders.internalValue;
   }
 
@@ -2443,108 +2344,12 @@ export interface ComputeBackendServiceConsistentHashHttpCookieTtl {
   readonly seconds: number;
 }
 
-export function computeBackendServiceConsistentHashHttpCookieTtlToTerraform(struct?: ComputeBackendServiceConsistentHashHttpCookieTtlOutputReference | ComputeBackendServiceConsistentHashHttpCookieTtl): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    nanos: cdktn.numberToTerraform(struct!.nanos),
-    seconds: cdktn.numberToTerraform(struct!.seconds),
-  }
+export function computeBackendServiceConsistentHashHttpCookieTtlToTerraform(struct?: ComputeBackendServiceOutlierDetectionIntervalOutputReference | ComputeBackendServiceConsistentHashHttpCookieTtl): any {
+  return computeBackendServiceOutlierDetectionIntervalToTerraform(struct);
 }
 
-
-export function computeBackendServiceConsistentHashHttpCookieTtlToHclTerraform(struct?: ComputeBackendServiceConsistentHashHttpCookieTtlOutputReference | ComputeBackendServiceConsistentHashHttpCookieTtl): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    nanos: {
-      value: cdktn.numberToHclTerraform(struct!.nanos),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    seconds: {
-      value: cdktn.numberToHclTerraform(struct!.seconds),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ComputeBackendServiceConsistentHashHttpCookieTtlOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ComputeBackendServiceConsistentHashHttpCookieTtl | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._nanos !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.nanos = this._nanos;
-    }
-    if (this._seconds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.seconds = this._seconds;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ComputeBackendServiceConsistentHashHttpCookieTtl | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._nanos = undefined;
-      this._seconds = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._nanos = value.nanos;
-      this._seconds = value.seconds;
-    }
-  }
-
-  // nanos - computed: false, optional: true, required: false
-  private _nanos?: number; 
-  public get nanos() {
-    return this.getNumberAttribute('nanos');
-  }
-  public set nanos(value: number) {
-    this._nanos = value;
-  }
-  public resetNanos() {
-    this._nanos = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nanosInput() {
-    return this._nanos;
-  }
-
-  // seconds - computed: false, optional: false, required: true
-  private _seconds?: number; 
-  public get seconds() {
-    return this.getNumberAttribute('seconds');
-  }
-  public set seconds(value: number) {
-    this._seconds = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get secondsInput() {
-    return this._seconds;
-  }
+export function computeBackendServiceConsistentHashHttpCookieTtlToHclTerraform(struct?: ComputeBackendServiceOutlierDetectionIntervalOutputReference | ComputeBackendServiceConsistentHashHttpCookieTtl): any {
+  return computeBackendServiceOutlierDetectionIntervalToHclTerraform(struct);
 }
 export interface ComputeBackendServiceConsistentHashHttpCookie {
   /**
@@ -2575,7 +2380,7 @@ export function computeBackendServiceConsistentHashHttpCookieToTerraform(struct?
   return {
     name: cdktn.stringToTerraform(struct!.name),
     path: cdktn.stringToTerraform(struct!.path),
-    ttl: computeBackendServiceConsistentHashHttpCookieTtlToTerraform(struct!.ttl),
+    ttl: computeBackendServiceOutlierDetectionIntervalToTerraform(struct!.ttl),
   }
 }
 
@@ -2599,10 +2404,10 @@ export function computeBackendServiceConsistentHashHttpCookieToHclTerraform(stru
       storageClassType: "string",
     },
     ttl: {
-      value: computeBackendServiceConsistentHashHttpCookieTtlToHclTerraform(struct!.ttl),
+      value: computeBackendServiceOutlierDetectionIntervalToHclTerraform(struct!.ttl),
       isBlock: true,
       type: "list",
-      storageClassType: "ComputeBackendServiceConsistentHashHttpCookieTtlList",
+      storageClassType: "ComputeBackendServiceOutlierDetectionIntervalList",
     },
   };
 
@@ -2687,7 +2492,7 @@ export class ComputeBackendServiceConsistentHashHttpCookieOutputReference extend
   }
 
   // ttl - computed: false, optional: true, required: false
-  private _ttl = new ComputeBackendServiceConsistentHashHttpCookieTtlOutputReference(this, "ttl");
+  private _ttl = new ComputeBackendServiceOutlierDetectionIntervalOutputReference(this, "ttl");
   public get ttl() {
     return this._ttl;
   }
@@ -2698,7 +2503,7 @@ export class ComputeBackendServiceConsistentHashHttpCookieOutputReference extend
     this._ttl.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get ttlInput() {
+  public get ttlInput(): ComputeBackendServiceConsistentHashHttpCookieTtl | undefined {
     return this._ttl.internalValue;
   }
 }
@@ -3845,110 +3650,11 @@ export interface ComputeBackendServiceLogConfigResponseHeaders {
 }
 
 export function computeBackendServiceLogConfigResponseHeadersToTerraform(struct?: ComputeBackendServiceLogConfigResponseHeaders | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    header_name: cdktn.stringToTerraform(struct!.headerName),
-  }
+  return computeBackendServiceLogConfigRequestHeadersToTerraform(struct);
 }
-
 
 export function computeBackendServiceLogConfigResponseHeadersToHclTerraform(struct?: ComputeBackendServiceLogConfigResponseHeaders | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    header_name: {
-      value: cdktn.stringToHclTerraform(struct!.headerName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ComputeBackendServiceLogConfigResponseHeadersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): ComputeBackendServiceLogConfigResponseHeaders | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._headerName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.headerName = this._headerName;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ComputeBackendServiceLogConfigResponseHeaders | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._headerName = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._headerName = value.headerName;
-    }
-  }
-
-  // header_name - computed: false, optional: false, required: true
-  private _headerName?: string; 
-  public get headerName() {
-    return this.getStringAttribute('header_name');
-  }
-  public set headerName(value: string) {
-    this._headerName = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get headerNameInput() {
-    return this._headerName;
-  }
-}
-
-export class ComputeBackendServiceLogConfigResponseHeadersList extends cdktn.ComplexList {
-  public internalValue? : ComputeBackendServiceLogConfigResponseHeaders[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): ComputeBackendServiceLogConfigResponseHeadersOutputReference {
-    return new ComputeBackendServiceLogConfigResponseHeadersOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return computeBackendServiceLogConfigRequestHeadersToHclTerraform(struct);
 }
 export interface ComputeBackendServiceLogConfig {
   /**
@@ -4007,7 +3713,7 @@ export function computeBackendServiceLogConfigToTerraform(struct?: ComputeBacken
     optional_mode: cdktn.stringToTerraform(struct!.optionalMode),
     sample_rate: cdktn.numberToTerraform(struct!.sampleRate),
     request_headers: cdktn.listMapper(computeBackendServiceLogConfigRequestHeadersToTerraform, true)(struct!.requestHeaders),
-    response_headers: cdktn.listMapper(computeBackendServiceLogConfigResponseHeadersToTerraform, true)(struct!.responseHeaders),
+    response_headers: cdktn.listMapper(computeBackendServiceLogConfigRequestHeadersToTerraform, true)(struct!.responseHeaders),
   }
 }
 
@@ -4049,10 +3755,10 @@ export function computeBackendServiceLogConfigToHclTerraform(struct?: ComputeBac
       storageClassType: "ComputeBackendServiceLogConfigRequestHeadersList",
     },
     response_headers: {
-      value: cdktn.listMapperHcl(computeBackendServiceLogConfigResponseHeadersToHclTerraform, true)(struct!.responseHeaders),
+      value: cdktn.listMapperHcl(computeBackendServiceLogConfigRequestHeadersToHclTerraform, true)(struct!.responseHeaders),
       isBlock: true,
       type: "list",
-      storageClassType: "ComputeBackendServiceLogConfigResponseHeadersList",
+      storageClassType: "ComputeBackendServiceLogConfigRequestHeadersList",
     },
   };
 
@@ -4203,7 +3909,7 @@ export class ComputeBackendServiceLogConfigOutputReference extends cdktn.Complex
   }
 
   // response_headers - computed: false, optional: true, required: false
-  private _responseHeaders = new ComputeBackendServiceLogConfigResponseHeadersList(this, "response_headers", false);
+  private _responseHeaders = new ComputeBackendServiceLogConfigRequestHeadersList(this, "response_headers", false);
   public get responseHeaders() {
     return this._responseHeaders;
   }
@@ -4214,7 +3920,7 @@ export class ComputeBackendServiceLogConfigOutputReference extends cdktn.Complex
     this._responseHeaders.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get responseHeadersInput() {
+  public get responseHeadersInput(): ComputeBackendServiceLogConfigResponseHeaders[] | cdktn.IResolvable | undefined {
     return this._responseHeaders.internalValue;
   }
 }
@@ -4356,108 +4062,12 @@ export interface ComputeBackendServiceOutlierDetectionBaseEjectionTime {
   readonly seconds: number;
 }
 
-export function computeBackendServiceOutlierDetectionBaseEjectionTimeToTerraform(struct?: ComputeBackendServiceOutlierDetectionBaseEjectionTimeOutputReference | ComputeBackendServiceOutlierDetectionBaseEjectionTime): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    nanos: cdktn.numberToTerraform(struct!.nanos),
-    seconds: cdktn.numberToTerraform(struct!.seconds),
-  }
+export function computeBackendServiceOutlierDetectionBaseEjectionTimeToTerraform(struct?: ComputeBackendServiceOutlierDetectionIntervalOutputReference | ComputeBackendServiceOutlierDetectionBaseEjectionTime): any {
+  return computeBackendServiceOutlierDetectionIntervalToTerraform(struct);
 }
 
-
-export function computeBackendServiceOutlierDetectionBaseEjectionTimeToHclTerraform(struct?: ComputeBackendServiceOutlierDetectionBaseEjectionTimeOutputReference | ComputeBackendServiceOutlierDetectionBaseEjectionTime): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    nanos: {
-      value: cdktn.numberToHclTerraform(struct!.nanos),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    seconds: {
-      value: cdktn.numberToHclTerraform(struct!.seconds),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ComputeBackendServiceOutlierDetectionBaseEjectionTimeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ComputeBackendServiceOutlierDetectionBaseEjectionTime | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._nanos !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.nanos = this._nanos;
-    }
-    if (this._seconds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.seconds = this._seconds;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ComputeBackendServiceOutlierDetectionBaseEjectionTime | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._nanos = undefined;
-      this._seconds = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._nanos = value.nanos;
-      this._seconds = value.seconds;
-    }
-  }
-
-  // nanos - computed: false, optional: true, required: false
-  private _nanos?: number; 
-  public get nanos() {
-    return this.getNumberAttribute('nanos');
-  }
-  public set nanos(value: number) {
-    this._nanos = value;
-  }
-  public resetNanos() {
-    this._nanos = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nanosInput() {
-    return this._nanos;
-  }
-
-  // seconds - computed: false, optional: false, required: true
-  private _seconds?: number; 
-  public get seconds() {
-    return this.getNumberAttribute('seconds');
-  }
-  public set seconds(value: number) {
-    this._seconds = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get secondsInput() {
-    return this._seconds;
-  }
+export function computeBackendServiceOutlierDetectionBaseEjectionTimeToHclTerraform(struct?: ComputeBackendServiceOutlierDetectionIntervalOutputReference | ComputeBackendServiceOutlierDetectionBaseEjectionTime): any {
+  return computeBackendServiceOutlierDetectionIntervalToHclTerraform(struct);
 }
 export interface ComputeBackendServiceOutlierDetectionInterval {
   /**
@@ -4687,7 +4297,7 @@ export function computeBackendServiceOutlierDetectionToTerraform(struct?: Comput
     success_rate_minimum_hosts: cdktn.numberToTerraform(struct!.successRateMinimumHosts),
     success_rate_request_volume: cdktn.numberToTerraform(struct!.successRateRequestVolume),
     success_rate_stdev_factor: cdktn.numberToTerraform(struct!.successRateStdevFactor),
-    base_ejection_time: computeBackendServiceOutlierDetectionBaseEjectionTimeToTerraform(struct!.baseEjectionTime),
+    base_ejection_time: computeBackendServiceOutlierDetectionIntervalToTerraform(struct!.baseEjectionTime),
     interval: computeBackendServiceOutlierDetectionIntervalToTerraform(struct!.interval),
   }
 }
@@ -4754,10 +4364,10 @@ export function computeBackendServiceOutlierDetectionToHclTerraform(struct?: Com
       storageClassType: "number",
     },
     base_ejection_time: {
-      value: computeBackendServiceOutlierDetectionBaseEjectionTimeToHclTerraform(struct!.baseEjectionTime),
+      value: computeBackendServiceOutlierDetectionIntervalToHclTerraform(struct!.baseEjectionTime),
       isBlock: true,
       type: "list",
-      storageClassType: "ComputeBackendServiceOutlierDetectionBaseEjectionTimeList",
+      storageClassType: "ComputeBackendServiceOutlierDetectionIntervalList",
     },
     interval: {
       value: computeBackendServiceOutlierDetectionIntervalToHclTerraform(struct!.interval),
@@ -5008,7 +4618,7 @@ export class ComputeBackendServiceOutlierDetectionOutputReference extends cdktn.
   }
 
   // base_ejection_time - computed: false, optional: true, required: false
-  private _baseEjectionTime = new ComputeBackendServiceOutlierDetectionBaseEjectionTimeOutputReference(this, "base_ejection_time");
+  private _baseEjectionTime = new ComputeBackendServiceOutlierDetectionIntervalOutputReference(this, "base_ejection_time");
   public get baseEjectionTime() {
     return this._baseEjectionTime;
   }
@@ -5019,7 +4629,7 @@ export class ComputeBackendServiceOutlierDetectionOutputReference extends cdktn.
     this._baseEjectionTime.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get baseEjectionTimeInput() {
+  public get baseEjectionTimeInput(): ComputeBackendServiceOutlierDetectionBaseEjectionTime | undefined {
     return this._baseEjectionTime.internalValue;
   }
 
@@ -5499,108 +5109,12 @@ export interface ComputeBackendServiceStrongSessionAffinityCookieTtl {
   readonly seconds: number;
 }
 
-export function computeBackendServiceStrongSessionAffinityCookieTtlToTerraform(struct?: ComputeBackendServiceStrongSessionAffinityCookieTtlOutputReference | ComputeBackendServiceStrongSessionAffinityCookieTtl): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    nanos: cdktn.numberToTerraform(struct!.nanos),
-    seconds: cdktn.numberToTerraform(struct!.seconds),
-  }
+export function computeBackendServiceStrongSessionAffinityCookieTtlToTerraform(struct?: ComputeBackendServiceOutlierDetectionIntervalOutputReference | ComputeBackendServiceStrongSessionAffinityCookieTtl): any {
+  return computeBackendServiceOutlierDetectionIntervalToTerraform(struct);
 }
 
-
-export function computeBackendServiceStrongSessionAffinityCookieTtlToHclTerraform(struct?: ComputeBackendServiceStrongSessionAffinityCookieTtlOutputReference | ComputeBackendServiceStrongSessionAffinityCookieTtl): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    nanos: {
-      value: cdktn.numberToHclTerraform(struct!.nanos),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    seconds: {
-      value: cdktn.numberToHclTerraform(struct!.seconds),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ComputeBackendServiceStrongSessionAffinityCookieTtlOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ComputeBackendServiceStrongSessionAffinityCookieTtl | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._nanos !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.nanos = this._nanos;
-    }
-    if (this._seconds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.seconds = this._seconds;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ComputeBackendServiceStrongSessionAffinityCookieTtl | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._nanos = undefined;
-      this._seconds = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._nanos = value.nanos;
-      this._seconds = value.seconds;
-    }
-  }
-
-  // nanos - computed: false, optional: true, required: false
-  private _nanos?: number; 
-  public get nanos() {
-    return this.getNumberAttribute('nanos');
-  }
-  public set nanos(value: number) {
-    this._nanos = value;
-  }
-  public resetNanos() {
-    this._nanos = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nanosInput() {
-    return this._nanos;
-  }
-
-  // seconds - computed: false, optional: false, required: true
-  private _seconds?: number; 
-  public get seconds() {
-    return this.getNumberAttribute('seconds');
-  }
-  public set seconds(value: number) {
-    this._seconds = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get secondsInput() {
-    return this._seconds;
-  }
+export function computeBackendServiceStrongSessionAffinityCookieTtlToHclTerraform(struct?: ComputeBackendServiceOutlierDetectionIntervalOutputReference | ComputeBackendServiceStrongSessionAffinityCookieTtl): any {
+  return computeBackendServiceOutlierDetectionIntervalToHclTerraform(struct);
 }
 export interface ComputeBackendServiceStrongSessionAffinityCookie {
   /**
@@ -5623,140 +5137,12 @@ export interface ComputeBackendServiceStrongSessionAffinityCookie {
   readonly ttl?: ComputeBackendServiceStrongSessionAffinityCookieTtl;
 }
 
-export function computeBackendServiceStrongSessionAffinityCookieToTerraform(struct?: ComputeBackendServiceStrongSessionAffinityCookieOutputReference | ComputeBackendServiceStrongSessionAffinityCookie): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    name: cdktn.stringToTerraform(struct!.name),
-    path: cdktn.stringToTerraform(struct!.path),
-    ttl: computeBackendServiceStrongSessionAffinityCookieTtlToTerraform(struct!.ttl),
-  }
+export function computeBackendServiceStrongSessionAffinityCookieToTerraform(struct?: ComputeBackendServiceConsistentHashHttpCookieOutputReference | ComputeBackendServiceStrongSessionAffinityCookie): any {
+  return computeBackendServiceConsistentHashHttpCookieToTerraform(struct);
 }
 
-
-export function computeBackendServiceStrongSessionAffinityCookieToHclTerraform(struct?: ComputeBackendServiceStrongSessionAffinityCookieOutputReference | ComputeBackendServiceStrongSessionAffinityCookie): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    path: {
-      value: cdktn.stringToHclTerraform(struct!.path),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    ttl: {
-      value: computeBackendServiceStrongSessionAffinityCookieTtlToHclTerraform(struct!.ttl),
-      isBlock: true,
-      type: "list",
-      storageClassType: "ComputeBackendServiceStrongSessionAffinityCookieTtlList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ComputeBackendServiceStrongSessionAffinityCookieOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ComputeBackendServiceStrongSessionAffinityCookie | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._path !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.path = this._path;
-    }
-    if (this._ttl?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.ttl = this._ttl?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ComputeBackendServiceStrongSessionAffinityCookie | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._name = undefined;
-      this._path = undefined;
-      this._ttl.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._name = value.name;
-      this._path = value.path;
-      this._ttl.internalValue = value.ttl;
-    }
-  }
-
-  // name - computed: false, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // path - computed: false, optional: true, required: false
-  private _path?: string; 
-  public get path() {
-    return this.getStringAttribute('path');
-  }
-  public set path(value: string) {
-    this._path = value;
-  }
-  public resetPath() {
-    this._path = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get pathInput() {
-    return this._path;
-  }
-
-  // ttl - computed: false, optional: true, required: false
-  private _ttl = new ComputeBackendServiceStrongSessionAffinityCookieTtlOutputReference(this, "ttl");
-  public get ttl() {
-    return this._ttl;
-  }
-  public putTtl(value: ComputeBackendServiceStrongSessionAffinityCookieTtl) {
-    this._ttl.internalValue = value;
-  }
-  public resetTtl() {
-    this._ttl.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get ttlInput() {
-    return this._ttl.internalValue;
-  }
+export function computeBackendServiceStrongSessionAffinityCookieToHclTerraform(struct?: ComputeBackendServiceConsistentHashHttpCookieOutputReference | ComputeBackendServiceStrongSessionAffinityCookie): any {
+  return computeBackendServiceConsistentHashHttpCookieToHclTerraform(struct);
 }
 export interface ComputeBackendServiceTimeouts {
   /**
@@ -6961,7 +6347,7 @@ export class ComputeBackendService extends cdktn.TerraformResource {
   }
 
   // strong_session_affinity_cookie - computed: false, optional: true, required: false
-  private _strongSessionAffinityCookie = new ComputeBackendServiceStrongSessionAffinityCookieOutputReference(this, "strong_session_affinity_cookie");
+  private _strongSessionAffinityCookie = new ComputeBackendServiceConsistentHashHttpCookieOutputReference(this, "strong_session_affinity_cookie");
   public get strongSessionAffinityCookie() {
     return this._strongSessionAffinityCookie;
   }
@@ -6972,7 +6358,7 @@ export class ComputeBackendService extends cdktn.TerraformResource {
     this._strongSessionAffinityCookie.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get strongSessionAffinityCookieInput() {
+  public get strongSessionAffinityCookieInput(): ComputeBackendServiceStrongSessionAffinityCookie | undefined {
     return this._strongSessionAffinityCookie.internalValue;
   }
 
@@ -7050,7 +6436,7 @@ export class ComputeBackendService extends cdktn.TerraformResource {
       outlier_detection: computeBackendServiceOutlierDetectionToTerraform(this._outlierDetection.internalValue),
       params: computeBackendServiceParamsToTerraform(this._params.internalValue),
       security_settings: computeBackendServiceSecuritySettingsToTerraform(this._securitySettings.internalValue),
-      strong_session_affinity_cookie: computeBackendServiceStrongSessionAffinityCookieToTerraform(this._strongSessionAffinityCookie.internalValue),
+      strong_session_affinity_cookie: computeBackendServiceConsistentHashHttpCookieToTerraform(this._strongSessionAffinityCookie.internalValue),
       timeouts: computeBackendServiceTimeoutsToTerraform(this._timeouts.internalValue),
       tls_settings: computeBackendServiceTlsSettingsToTerraform(this._tlsSettings.internalValue),
     };
@@ -7275,10 +6661,10 @@ export class ComputeBackendService extends cdktn.TerraformResource {
         storageClassType: "ComputeBackendServiceSecuritySettingsList",
       },
       strong_session_affinity_cookie: {
-        value: computeBackendServiceStrongSessionAffinityCookieToHclTerraform(this._strongSessionAffinityCookie.internalValue),
+        value: computeBackendServiceConsistentHashHttpCookieToHclTerraform(this._strongSessionAffinityCookie.internalValue),
         isBlock: true,
         type: "list",
-        storageClassType: "ComputeBackendServiceStrongSessionAffinityCookieList",
+        storageClassType: "ComputeBackendServiceConsistentHashHttpCookieList",
       },
       timeouts: {
         value: computeBackendServiceTimeoutsToHclTerraform(this._timeouts.internalValue),

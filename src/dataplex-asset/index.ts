@@ -381,86 +381,11 @@ export interface DataplexAssetSecurityStatus {
 }
 
 export function dataplexAssetSecurityStatusToTerraform(struct?: DataplexAssetSecurityStatus): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataplexAssetResourceStatusToTerraform(struct);
 }
-
 
 export function dataplexAssetSecurityStatusToHclTerraform(struct?: DataplexAssetSecurityStatus): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataplexAssetSecurityStatusOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataplexAssetSecurityStatus | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataplexAssetSecurityStatus | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // message - computed: true, optional: false, required: false
-  public get message() {
-    return this.getStringAttribute('message');
-  }
-
-  // state - computed: true, optional: false, required: false
-  public get state() {
-    return this.getStringAttribute('state');
-  }
-
-  // update_time - computed: true, optional: false, required: false
-  public get updateTime() {
-    return this.getStringAttribute('update_time');
-  }
-}
-
-export class DataplexAssetSecurityStatusList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataplexAssetSecurityStatusOutputReference {
-    return new DataplexAssetSecurityStatusOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataplexAssetResourceStatusToHclTerraform(struct);
 }
 export interface DataplexAssetDiscoverySpecCsvOptions {
   /**
@@ -1588,7 +1513,7 @@ export class DataplexAsset extends cdktn.TerraformResource {
   }
 
   // security_status - computed: true, optional: false, required: false
-  private _securityStatus = new DataplexAssetSecurityStatusList(this, "security_status", false);
+  private _securityStatus = new DataplexAssetResourceStatusList(this, "security_status", false);
   public get securityStatus() {
     return this._securityStatus;
   }

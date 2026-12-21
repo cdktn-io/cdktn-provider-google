@@ -477,221 +477,12 @@ export interface NetworkConnectivitySpokeLinkedInterconnectAttachments {
   readonly uris: string[];
 }
 
-export function networkConnectivitySpokeLinkedInterconnectAttachmentsToTerraform(struct?: NetworkConnectivitySpokeLinkedInterconnectAttachmentsOutputReference | NetworkConnectivitySpokeLinkedInterconnectAttachments): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    exclude_export_ranges: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.excludeExportRanges),
-    exclude_import_ranges: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.excludeImportRanges),
-    include_export_ranges: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.includeExportRanges),
-    include_import_ranges: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.includeImportRanges),
-    site_to_site_data_transfer: cdktn.booleanToTerraform(struct!.siteToSiteDataTransfer),
-    uris: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.uris),
-  }
+export function networkConnectivitySpokeLinkedInterconnectAttachmentsToTerraform(struct?: NetworkConnectivitySpokeLinkedVpnTunnelsOutputReference | NetworkConnectivitySpokeLinkedInterconnectAttachments): any {
+  return networkConnectivitySpokeLinkedVpnTunnelsToTerraform(struct);
 }
 
-
-export function networkConnectivitySpokeLinkedInterconnectAttachmentsToHclTerraform(struct?: NetworkConnectivitySpokeLinkedInterconnectAttachmentsOutputReference | NetworkConnectivitySpokeLinkedInterconnectAttachments): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    exclude_export_ranges: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.excludeExportRanges),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    exclude_import_ranges: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.excludeImportRanges),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    include_export_ranges: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.includeExportRanges),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    include_import_ranges: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.includeImportRanges),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    site_to_site_data_transfer: {
-      value: cdktn.booleanToHclTerraform(struct!.siteToSiteDataTransfer),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    uris: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.uris),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class NetworkConnectivitySpokeLinkedInterconnectAttachmentsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): NetworkConnectivitySpokeLinkedInterconnectAttachments | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._excludeExportRanges !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.excludeExportRanges = this._excludeExportRanges;
-    }
-    if (this._excludeImportRanges !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.excludeImportRanges = this._excludeImportRanges;
-    }
-    if (this._includeExportRanges !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.includeExportRanges = this._includeExportRanges;
-    }
-    if (this._includeImportRanges !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.includeImportRanges = this._includeImportRanges;
-    }
-    if (this._siteToSiteDataTransfer !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.siteToSiteDataTransfer = this._siteToSiteDataTransfer;
-    }
-    if (this._uris !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.uris = this._uris;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: NetworkConnectivitySpokeLinkedInterconnectAttachments | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._excludeExportRanges = undefined;
-      this._excludeImportRanges = undefined;
-      this._includeExportRanges = undefined;
-      this._includeImportRanges = undefined;
-      this._siteToSiteDataTransfer = undefined;
-      this._uris = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._excludeExportRanges = value.excludeExportRanges;
-      this._excludeImportRanges = value.excludeImportRanges;
-      this._includeExportRanges = value.includeExportRanges;
-      this._includeImportRanges = value.includeImportRanges;
-      this._siteToSiteDataTransfer = value.siteToSiteDataTransfer;
-      this._uris = value.uris;
-    }
-  }
-
-  // exclude_export_ranges - computed: false, optional: true, required: false
-  private _excludeExportRanges?: string[]; 
-  public get excludeExportRanges() {
-    return this.getListAttribute('exclude_export_ranges');
-  }
-  public set excludeExportRanges(value: string[]) {
-    this._excludeExportRanges = value;
-  }
-  public resetExcludeExportRanges() {
-    this._excludeExportRanges = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get excludeExportRangesInput() {
-    return this._excludeExportRanges;
-  }
-
-  // exclude_import_ranges - computed: false, optional: true, required: false
-  private _excludeImportRanges?: string[]; 
-  public get excludeImportRanges() {
-    return this.getListAttribute('exclude_import_ranges');
-  }
-  public set excludeImportRanges(value: string[]) {
-    this._excludeImportRanges = value;
-  }
-  public resetExcludeImportRanges() {
-    this._excludeImportRanges = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get excludeImportRangesInput() {
-    return this._excludeImportRanges;
-  }
-
-  // include_export_ranges - computed: false, optional: true, required: false
-  private _includeExportRanges?: string[]; 
-  public get includeExportRanges() {
-    return this.getListAttribute('include_export_ranges');
-  }
-  public set includeExportRanges(value: string[]) {
-    this._includeExportRanges = value;
-  }
-  public resetIncludeExportRanges() {
-    this._includeExportRanges = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get includeExportRangesInput() {
-    return this._includeExportRanges;
-  }
-
-  // include_import_ranges - computed: false, optional: true, required: false
-  private _includeImportRanges?: string[]; 
-  public get includeImportRanges() {
-    return this.getListAttribute('include_import_ranges');
-  }
-  public set includeImportRanges(value: string[]) {
-    this._includeImportRanges = value;
-  }
-  public resetIncludeImportRanges() {
-    this._includeImportRanges = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get includeImportRangesInput() {
-    return this._includeImportRanges;
-  }
-
-  // site_to_site_data_transfer - computed: false, optional: false, required: true
-  private _siteToSiteDataTransfer?: boolean | cdktn.IResolvable; 
-  public get siteToSiteDataTransfer() {
-    return this.getBooleanAttribute('site_to_site_data_transfer');
-  }
-  public set siteToSiteDataTransfer(value: boolean | cdktn.IResolvable) {
-    this._siteToSiteDataTransfer = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get siteToSiteDataTransferInput() {
-    return this._siteToSiteDataTransfer;
-  }
-
-  // uris - computed: false, optional: false, required: true
-  private _uris?: string[]; 
-  public get uris() {
-    return this.getListAttribute('uris');
-  }
-  public set uris(value: string[]) {
-    this._uris = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get urisInput() {
-    return this._uris;
-  }
+export function networkConnectivitySpokeLinkedInterconnectAttachmentsToHclTerraform(struct?: NetworkConnectivitySpokeLinkedVpnTunnelsOutputReference | NetworkConnectivitySpokeLinkedInterconnectAttachments): any {
+  return networkConnectivitySpokeLinkedVpnTunnelsToHclTerraform(struct);
 }
 export interface NetworkConnectivitySpokeLinkedProducerVpcNetwork {
   /**
@@ -2119,7 +1910,7 @@ export class NetworkConnectivitySpoke extends cdktn.TerraformResource {
   }
 
   // linked_interconnect_attachments - computed: false, optional: true, required: false
-  private _linkedInterconnectAttachments = new NetworkConnectivitySpokeLinkedInterconnectAttachmentsOutputReference(this, "linked_interconnect_attachments");
+  private _linkedInterconnectAttachments = new NetworkConnectivitySpokeLinkedVpnTunnelsOutputReference(this, "linked_interconnect_attachments");
   public get linkedInterconnectAttachments() {
     return this._linkedInterconnectAttachments;
   }
@@ -2130,7 +1921,7 @@ export class NetworkConnectivitySpoke extends cdktn.TerraformResource {
     this._linkedInterconnectAttachments.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get linkedInterconnectAttachmentsInput() {
+  public get linkedInterconnectAttachmentsInput(): NetworkConnectivitySpokeLinkedInterconnectAttachments | undefined {
     return this._linkedInterconnectAttachments.internalValue;
   }
 
@@ -2230,7 +2021,7 @@ export class NetworkConnectivitySpoke extends cdktn.TerraformResource {
       name: cdktn.stringToTerraform(this._name),
       project: cdktn.stringToTerraform(this._project),
       gateway: networkConnectivitySpokeGatewayToTerraform(this._gateway.internalValue),
-      linked_interconnect_attachments: networkConnectivitySpokeLinkedInterconnectAttachmentsToTerraform(this._linkedInterconnectAttachments.internalValue),
+      linked_interconnect_attachments: networkConnectivitySpokeLinkedVpnTunnelsToTerraform(this._linkedInterconnectAttachments.internalValue),
       linked_producer_vpc_network: networkConnectivitySpokeLinkedProducerVpcNetworkToTerraform(this._linkedProducerVpcNetwork.internalValue),
       linked_router_appliance_instances: networkConnectivitySpokeLinkedRouterApplianceInstancesToTerraform(this._linkedRouterApplianceInstances.internalValue),
       linked_vpc_network: networkConnectivitySpokeLinkedVpcNetworkToTerraform(this._linkedVpcNetwork.internalValue),
@@ -2302,10 +2093,10 @@ export class NetworkConnectivitySpoke extends cdktn.TerraformResource {
         storageClassType: "NetworkConnectivitySpokeGatewayList",
       },
       linked_interconnect_attachments: {
-        value: networkConnectivitySpokeLinkedInterconnectAttachmentsToHclTerraform(this._linkedInterconnectAttachments.internalValue),
+        value: networkConnectivitySpokeLinkedVpnTunnelsToHclTerraform(this._linkedInterconnectAttachments.internalValue),
         isBlock: true,
         type: "list",
-        storageClassType: "NetworkConnectivitySpokeLinkedInterconnectAttachmentsList",
+        storageClassType: "NetworkConnectivitySpokeLinkedVpnTunnelsList",
       },
       linked_producer_vpc_network: {
         value: networkConnectivitySpokeLinkedProducerVpcNetworkToHclTerraform(this._linkedProducerVpcNetwork.internalValue),

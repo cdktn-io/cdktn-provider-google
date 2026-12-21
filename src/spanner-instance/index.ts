@@ -159,169 +159,12 @@ export interface SpannerInstanceAutoscalingConfigAsymmetricAutoscalingOptionsOve
   readonly minProcessingUnits?: number;
 }
 
-export function spannerInstanceAutoscalingConfigAsymmetricAutoscalingOptionsOverridesAutoscalingLimitsToTerraform(struct?: SpannerInstanceAutoscalingConfigAsymmetricAutoscalingOptionsOverridesAutoscalingLimitsOutputReference | SpannerInstanceAutoscalingConfigAsymmetricAutoscalingOptionsOverridesAutoscalingLimits): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    max_nodes: cdktn.numberToTerraform(struct!.maxNodes),
-    max_processing_units: cdktn.numberToTerraform(struct!.maxProcessingUnits),
-    min_nodes: cdktn.numberToTerraform(struct!.minNodes),
-    min_processing_units: cdktn.numberToTerraform(struct!.minProcessingUnits),
-  }
+export function spannerInstanceAutoscalingConfigAsymmetricAutoscalingOptionsOverridesAutoscalingLimitsToTerraform(struct?: SpannerInstanceAutoscalingConfigAutoscalingLimitsOutputReference | SpannerInstanceAutoscalingConfigAsymmetricAutoscalingOptionsOverridesAutoscalingLimits): any {
+  return spannerInstanceAutoscalingConfigAutoscalingLimitsToTerraform(struct);
 }
 
-
-export function spannerInstanceAutoscalingConfigAsymmetricAutoscalingOptionsOverridesAutoscalingLimitsToHclTerraform(struct?: SpannerInstanceAutoscalingConfigAsymmetricAutoscalingOptionsOverridesAutoscalingLimitsOutputReference | SpannerInstanceAutoscalingConfigAsymmetricAutoscalingOptionsOverridesAutoscalingLimits): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    max_nodes: {
-      value: cdktn.numberToHclTerraform(struct!.maxNodes),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    max_processing_units: {
-      value: cdktn.numberToHclTerraform(struct!.maxProcessingUnits),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    min_nodes: {
-      value: cdktn.numberToHclTerraform(struct!.minNodes),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    min_processing_units: {
-      value: cdktn.numberToHclTerraform(struct!.minProcessingUnits),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SpannerInstanceAutoscalingConfigAsymmetricAutoscalingOptionsOverridesAutoscalingLimitsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): SpannerInstanceAutoscalingConfigAsymmetricAutoscalingOptionsOverridesAutoscalingLimits | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._maxNodes !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.maxNodes = this._maxNodes;
-    }
-    if (this._maxProcessingUnits !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.maxProcessingUnits = this._maxProcessingUnits;
-    }
-    if (this._minNodes !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.minNodes = this._minNodes;
-    }
-    if (this._minProcessingUnits !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.minProcessingUnits = this._minProcessingUnits;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SpannerInstanceAutoscalingConfigAsymmetricAutoscalingOptionsOverridesAutoscalingLimits | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._maxNodes = undefined;
-      this._maxProcessingUnits = undefined;
-      this._minNodes = undefined;
-      this._minProcessingUnits = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._maxNodes = value.maxNodes;
-      this._maxProcessingUnits = value.maxProcessingUnits;
-      this._minNodes = value.minNodes;
-      this._minProcessingUnits = value.minProcessingUnits;
-    }
-  }
-
-  // max_nodes - computed: false, optional: true, required: false
-  private _maxNodes?: number; 
-  public get maxNodes() {
-    return this.getNumberAttribute('max_nodes');
-  }
-  public set maxNodes(value: number) {
-    this._maxNodes = value;
-  }
-  public resetMaxNodes() {
-    this._maxNodes = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get maxNodesInput() {
-    return this._maxNodes;
-  }
-
-  // max_processing_units - computed: false, optional: true, required: false
-  private _maxProcessingUnits?: number; 
-  public get maxProcessingUnits() {
-    return this.getNumberAttribute('max_processing_units');
-  }
-  public set maxProcessingUnits(value: number) {
-    this._maxProcessingUnits = value;
-  }
-  public resetMaxProcessingUnits() {
-    this._maxProcessingUnits = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get maxProcessingUnitsInput() {
-    return this._maxProcessingUnits;
-  }
-
-  // min_nodes - computed: false, optional: true, required: false
-  private _minNodes?: number; 
-  public get minNodes() {
-    return this.getNumberAttribute('min_nodes');
-  }
-  public set minNodes(value: number) {
-    this._minNodes = value;
-  }
-  public resetMinNodes() {
-    this._minNodes = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get minNodesInput() {
-    return this._minNodes;
-  }
-
-  // min_processing_units - computed: false, optional: true, required: false
-  private _minProcessingUnits?: number; 
-  public get minProcessingUnits() {
-    return this.getNumberAttribute('min_processing_units');
-  }
-  public set minProcessingUnits(value: number) {
-    this._minProcessingUnits = value;
-  }
-  public resetMinProcessingUnits() {
-    this._minProcessingUnits = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get minProcessingUnitsInput() {
-    return this._minProcessingUnits;
-  }
+export function spannerInstanceAutoscalingConfigAsymmetricAutoscalingOptionsOverridesAutoscalingLimitsToHclTerraform(struct?: SpannerInstanceAutoscalingConfigAutoscalingLimitsOutputReference | SpannerInstanceAutoscalingConfigAsymmetricAutoscalingOptionsOverridesAutoscalingLimits): any {
+  return spannerInstanceAutoscalingConfigAutoscalingLimitsToHclTerraform(struct);
 }
 export interface SpannerInstanceAutoscalingConfigAsymmetricAutoscalingOptionsOverrides {
   /**
@@ -372,7 +215,7 @@ export function spannerInstanceAutoscalingConfigAsymmetricAutoscalingOptionsOver
     autoscaling_target_total_cpu_utilization_percent: cdktn.numberToTerraform(struct!.autoscalingTargetTotalCpuUtilizationPercent),
     disable_high_priority_cpu_autoscaling: cdktn.booleanToTerraform(struct!.disableHighPriorityCpuAutoscaling),
     disable_total_cpu_autoscaling: cdktn.booleanToTerraform(struct!.disableTotalCpuAutoscaling),
-    autoscaling_limits: spannerInstanceAutoscalingConfigAsymmetricAutoscalingOptionsOverridesAutoscalingLimitsToTerraform(struct!.autoscalingLimits),
+    autoscaling_limits: spannerInstanceAutoscalingConfigAutoscalingLimitsToTerraform(struct!.autoscalingLimits),
   }
 }
 
@@ -408,10 +251,10 @@ export function spannerInstanceAutoscalingConfigAsymmetricAutoscalingOptionsOver
       storageClassType: "boolean",
     },
     autoscaling_limits: {
-      value: spannerInstanceAutoscalingConfigAsymmetricAutoscalingOptionsOverridesAutoscalingLimitsToHclTerraform(struct!.autoscalingLimits),
+      value: spannerInstanceAutoscalingConfigAutoscalingLimitsToHclTerraform(struct!.autoscalingLimits),
       isBlock: true,
       type: "list",
-      storageClassType: "SpannerInstanceAutoscalingConfigAsymmetricAutoscalingOptionsOverridesAutoscalingLimitsList",
+      storageClassType: "SpannerInstanceAutoscalingConfigAutoscalingLimitsList",
     },
   };
 
@@ -540,7 +383,7 @@ export class SpannerInstanceAutoscalingConfigAsymmetricAutoscalingOptionsOverrid
   }
 
   // autoscaling_limits - computed: false, optional: true, required: false
-  private _autoscalingLimits = new SpannerInstanceAutoscalingConfigAsymmetricAutoscalingOptionsOverridesAutoscalingLimitsOutputReference(this, "autoscaling_limits");
+  private _autoscalingLimits = new SpannerInstanceAutoscalingConfigAutoscalingLimitsOutputReference(this, "autoscaling_limits");
   public get autoscalingLimits() {
     return this._autoscalingLimits;
   }
@@ -551,7 +394,7 @@ export class SpannerInstanceAutoscalingConfigAsymmetricAutoscalingOptionsOverrid
     this._autoscalingLimits.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get autoscalingLimitsInput() {
+  public get autoscalingLimitsInput(): SpannerInstanceAutoscalingConfigAsymmetricAutoscalingOptionsOverridesAutoscalingLimits | undefined {
     return this._autoscalingLimits.internalValue;
   }
 }

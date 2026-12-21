@@ -339,136 +339,11 @@ export interface NetworkSecuritySecurityProfileThreatPreventionProfileAntivirusO
 }
 
 export function networkSecuritySecurityProfileThreatPreventionProfileAntivirusOverridesToTerraform(struct?: NetworkSecuritySecurityProfileThreatPreventionProfileAntivirusOverrides | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    action: cdktn.stringToTerraform(struct!.action),
-    protocol: cdktn.stringToTerraform(struct!.protocol),
-  }
+  return networkSecuritySecurityProfileWildfireAnalysisProfileWildfireOverridesToTerraform(struct);
 }
-
 
 export function networkSecuritySecurityProfileThreatPreventionProfileAntivirusOverridesToHclTerraform(struct?: NetworkSecuritySecurityProfileThreatPreventionProfileAntivirusOverrides | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    action: {
-      value: cdktn.stringToHclTerraform(struct!.action),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    protocol: {
-      value: cdktn.stringToHclTerraform(struct!.protocol),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class NetworkSecuritySecurityProfileThreatPreventionProfileAntivirusOverridesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): NetworkSecuritySecurityProfileThreatPreventionProfileAntivirusOverrides | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._action !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.action = this._action;
-    }
-    if (this._protocol !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.protocol = this._protocol;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: NetworkSecuritySecurityProfileThreatPreventionProfileAntivirusOverrides | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._action = undefined;
-      this._protocol = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._action = value.action;
-      this._protocol = value.protocol;
-    }
-  }
-
-  // action - computed: false, optional: false, required: true
-  private _action?: string; 
-  public get action() {
-    return this.getStringAttribute('action');
-  }
-  public set action(value: string) {
-    this._action = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get actionInput() {
-    return this._action;
-  }
-
-  // protocol - computed: false, optional: false, required: true
-  private _protocol?: string; 
-  public get protocol() {
-    return this.getStringAttribute('protocol');
-  }
-  public set protocol(value: string) {
-    this._protocol = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get protocolInput() {
-    return this._protocol;
-  }
-}
-
-export class NetworkSecuritySecurityProfileThreatPreventionProfileAntivirusOverridesList extends cdktn.ComplexList {
-  public internalValue? : NetworkSecuritySecurityProfileThreatPreventionProfileAntivirusOverrides[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): NetworkSecuritySecurityProfileThreatPreventionProfileAntivirusOverridesOutputReference {
-    return new NetworkSecuritySecurityProfileThreatPreventionProfileAntivirusOverridesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return networkSecuritySecurityProfileWildfireAnalysisProfileWildfireOverridesToHclTerraform(struct);
 }
 export interface NetworkSecuritySecurityProfileThreatPreventionProfileSeverityOverrides {
   /**
@@ -796,7 +671,7 @@ export function networkSecuritySecurityProfileThreatPreventionProfileToTerraform
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    antivirus_overrides: cdktn.listMapper(networkSecuritySecurityProfileThreatPreventionProfileAntivirusOverridesToTerraform, true)(struct!.antivirusOverrides),
+    antivirus_overrides: cdktn.listMapper(networkSecuritySecurityProfileWildfireAnalysisProfileWildfireOverridesToTerraform, true)(struct!.antivirusOverrides),
     severity_overrides: cdktn.listMapper(networkSecuritySecurityProfileThreatPreventionProfileSeverityOverridesToTerraform, true)(struct!.severityOverrides),
     threat_overrides: cdktn.listMapper(networkSecuritySecurityProfileThreatPreventionProfileThreatOverridesToTerraform, true)(struct!.threatOverrides),
   }
@@ -810,10 +685,10 @@ export function networkSecuritySecurityProfileThreatPreventionProfileToHclTerraf
   }
   const attrs = {
     antivirus_overrides: {
-      value: cdktn.listMapperHcl(networkSecuritySecurityProfileThreatPreventionProfileAntivirusOverridesToHclTerraform, true)(struct!.antivirusOverrides),
+      value: cdktn.listMapperHcl(networkSecuritySecurityProfileWildfireAnalysisProfileWildfireOverridesToHclTerraform, true)(struct!.antivirusOverrides),
       isBlock: true,
       type: "set",
-      storageClassType: "NetworkSecuritySecurityProfileThreatPreventionProfileAntivirusOverridesList",
+      storageClassType: "NetworkSecuritySecurityProfileWildfireAnalysisProfileWildfireOverridesList",
     },
     severity_overrides: {
       value: cdktn.listMapperHcl(networkSecuritySecurityProfileThreatPreventionProfileSeverityOverridesToHclTerraform, true)(struct!.severityOverrides),
@@ -878,7 +753,7 @@ export class NetworkSecuritySecurityProfileThreatPreventionProfileOutputReferenc
   }
 
   // antivirus_overrides - computed: false, optional: true, required: false
-  private _antivirusOverrides = new NetworkSecuritySecurityProfileThreatPreventionProfileAntivirusOverridesList(this, "antivirus_overrides", true);
+  private _antivirusOverrides = new NetworkSecuritySecurityProfileWildfireAnalysisProfileWildfireOverridesList(this, "antivirus_overrides", true);
   public get antivirusOverrides() {
     return this._antivirusOverrides;
   }
@@ -889,7 +764,7 @@ export class NetworkSecuritySecurityProfileThreatPreventionProfileOutputReferenc
     this._antivirusOverrides.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get antivirusOverridesInput() {
+  public get antivirusOverridesInput(): NetworkSecuritySecurityProfileThreatPreventionProfileAntivirusOverrides[] | cdktn.IResolvable | undefined {
     return this._antivirusOverrides.internalValue;
   }
 
@@ -1365,79 +1240,12 @@ export interface NetworkSecuritySecurityProfileWildfireAnalysisProfileWildfireIn
   readonly fileTypes: string[];
 }
 
-export function networkSecuritySecurityProfileWildfireAnalysisProfileWildfireInlineCloudAnalysisRulesCustomFileTypesToTerraform(struct?: NetworkSecuritySecurityProfileWildfireAnalysisProfileWildfireInlineCloudAnalysisRulesCustomFileTypesOutputReference | NetworkSecuritySecurityProfileWildfireAnalysisProfileWildfireInlineCloudAnalysisRulesCustomFileTypes): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    file_types: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.fileTypes),
-  }
+export function networkSecuritySecurityProfileWildfireAnalysisProfileWildfireInlineCloudAnalysisRulesCustomFileTypesToTerraform(struct?: NetworkSecuritySecurityProfileWildfireAnalysisProfileWildfireSubmissionRulesCustomFileTypesOutputReference | NetworkSecuritySecurityProfileWildfireAnalysisProfileWildfireInlineCloudAnalysisRulesCustomFileTypes): any {
+  return networkSecuritySecurityProfileWildfireAnalysisProfileWildfireSubmissionRulesCustomFileTypesToTerraform(struct);
 }
 
-
-export function networkSecuritySecurityProfileWildfireAnalysisProfileWildfireInlineCloudAnalysisRulesCustomFileTypesToHclTerraform(struct?: NetworkSecuritySecurityProfileWildfireAnalysisProfileWildfireInlineCloudAnalysisRulesCustomFileTypesOutputReference | NetworkSecuritySecurityProfileWildfireAnalysisProfileWildfireInlineCloudAnalysisRulesCustomFileTypes): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    file_types: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.fileTypes),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class NetworkSecuritySecurityProfileWildfireAnalysisProfileWildfireInlineCloudAnalysisRulesCustomFileTypesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): NetworkSecuritySecurityProfileWildfireAnalysisProfileWildfireInlineCloudAnalysisRulesCustomFileTypes | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._fileTypes !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.fileTypes = this._fileTypes;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: NetworkSecuritySecurityProfileWildfireAnalysisProfileWildfireInlineCloudAnalysisRulesCustomFileTypes | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._fileTypes = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._fileTypes = value.fileTypes;
-    }
-  }
-
-  // file_types - computed: false, optional: false, required: true
-  private _fileTypes?: string[]; 
-  public get fileTypes() {
-    return cdktn.Fn.tolist(this.getListAttribute('file_types'));
-  }
-  public set fileTypes(value: string[]) {
-    this._fileTypes = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get fileTypesInput() {
-    return this._fileTypes;
-  }
+export function networkSecuritySecurityProfileWildfireAnalysisProfileWildfireInlineCloudAnalysisRulesCustomFileTypesToHclTerraform(struct?: NetworkSecuritySecurityProfileWildfireAnalysisProfileWildfireSubmissionRulesCustomFileTypesOutputReference | NetworkSecuritySecurityProfileWildfireAnalysisProfileWildfireInlineCloudAnalysisRulesCustomFileTypes): any {
+  return networkSecuritySecurityProfileWildfireAnalysisProfileWildfireSubmissionRulesCustomFileTypesToHclTerraform(struct);
 }
 export interface NetworkSecuritySecurityProfileWildfireAnalysisProfileWildfireInlineCloudAnalysisRules {
   /**
@@ -1475,7 +1283,7 @@ export function networkSecuritySecurityProfileWildfireAnalysisProfileWildfireInl
     action: cdktn.stringToTerraform(struct!.action),
     direction: cdktn.stringToTerraform(struct!.direction),
     file_selection_mode: cdktn.stringToTerraform(struct!.fileSelectionMode),
-    custom_file_types: networkSecuritySecurityProfileWildfireAnalysisProfileWildfireInlineCloudAnalysisRulesCustomFileTypesToTerraform(struct!.customFileTypes),
+    custom_file_types: networkSecuritySecurityProfileWildfireAnalysisProfileWildfireSubmissionRulesCustomFileTypesToTerraform(struct!.customFileTypes),
   }
 }
 
@@ -1505,10 +1313,10 @@ export function networkSecuritySecurityProfileWildfireAnalysisProfileWildfireInl
       storageClassType: "string",
     },
     custom_file_types: {
-      value: networkSecuritySecurityProfileWildfireAnalysisProfileWildfireInlineCloudAnalysisRulesCustomFileTypesToHclTerraform(struct!.customFileTypes),
+      value: networkSecuritySecurityProfileWildfireAnalysisProfileWildfireSubmissionRulesCustomFileTypesToHclTerraform(struct!.customFileTypes),
       isBlock: true,
       type: "list",
-      storageClassType: "NetworkSecuritySecurityProfileWildfireAnalysisProfileWildfireInlineCloudAnalysisRulesCustomFileTypesList",
+      storageClassType: "NetworkSecuritySecurityProfileWildfireAnalysisProfileWildfireSubmissionRulesCustomFileTypesList",
     },
   };
 
@@ -1618,7 +1426,7 @@ export class NetworkSecuritySecurityProfileWildfireAnalysisProfileWildfireInline
   }
 
   // custom_file_types - computed: false, optional: true, required: false
-  private _customFileTypes = new NetworkSecuritySecurityProfileWildfireAnalysisProfileWildfireInlineCloudAnalysisRulesCustomFileTypesOutputReference(this, "custom_file_types");
+  private _customFileTypes = new NetworkSecuritySecurityProfileWildfireAnalysisProfileWildfireSubmissionRulesCustomFileTypesOutputReference(this, "custom_file_types");
   public get customFileTypes() {
     return this._customFileTypes;
   }
@@ -1629,7 +1437,7 @@ export class NetworkSecuritySecurityProfileWildfireAnalysisProfileWildfireInline
     this._customFileTypes.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get customFileTypesInput() {
+  public get customFileTypesInput(): NetworkSecuritySecurityProfileWildfireAnalysisProfileWildfireInlineCloudAnalysisRulesCustomFileTypes | undefined {
     return this._customFileTypes.internalValue;
   }
 }
@@ -1669,136 +1477,11 @@ export interface NetworkSecuritySecurityProfileWildfireAnalysisProfileWildfireIn
 }
 
 export function networkSecuritySecurityProfileWildfireAnalysisProfileWildfireInlineMlOverridesToTerraform(struct?: NetworkSecuritySecurityProfileWildfireAnalysisProfileWildfireInlineMlOverrides | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    action: cdktn.stringToTerraform(struct!.action),
-    protocol: cdktn.stringToTerraform(struct!.protocol),
-  }
+  return networkSecuritySecurityProfileWildfireAnalysisProfileWildfireOverridesToTerraform(struct);
 }
-
 
 export function networkSecuritySecurityProfileWildfireAnalysisProfileWildfireInlineMlOverridesToHclTerraform(struct?: NetworkSecuritySecurityProfileWildfireAnalysisProfileWildfireInlineMlOverrides | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    action: {
-      value: cdktn.stringToHclTerraform(struct!.action),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    protocol: {
-      value: cdktn.stringToHclTerraform(struct!.protocol),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class NetworkSecuritySecurityProfileWildfireAnalysisProfileWildfireInlineMlOverridesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): NetworkSecuritySecurityProfileWildfireAnalysisProfileWildfireInlineMlOverrides | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._action !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.action = this._action;
-    }
-    if (this._protocol !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.protocol = this._protocol;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: NetworkSecuritySecurityProfileWildfireAnalysisProfileWildfireInlineMlOverrides | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._action = undefined;
-      this._protocol = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._action = value.action;
-      this._protocol = value.protocol;
-    }
-  }
-
-  // action - computed: false, optional: false, required: true
-  private _action?: string; 
-  public get action() {
-    return this.getStringAttribute('action');
-  }
-  public set action(value: string) {
-    this._action = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get actionInput() {
-    return this._action;
-  }
-
-  // protocol - computed: false, optional: false, required: true
-  private _protocol?: string; 
-  public get protocol() {
-    return this.getStringAttribute('protocol');
-  }
-  public set protocol(value: string) {
-    this._protocol = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get protocolInput() {
-    return this._protocol;
-  }
-}
-
-export class NetworkSecuritySecurityProfileWildfireAnalysisProfileWildfireInlineMlOverridesList extends cdktn.ComplexList {
-  public internalValue? : NetworkSecuritySecurityProfileWildfireAnalysisProfileWildfireInlineMlOverrides[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): NetworkSecuritySecurityProfileWildfireAnalysisProfileWildfireInlineMlOverridesOutputReference {
-    return new NetworkSecuritySecurityProfileWildfireAnalysisProfileWildfireInlineMlOverridesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return networkSecuritySecurityProfileWildfireAnalysisProfileWildfireOverridesToHclTerraform(struct);
 }
 export interface NetworkSecuritySecurityProfileWildfireAnalysisProfileWildfireInlineMlSettingFileExceptions {
   /**
@@ -2830,7 +2513,7 @@ export function networkSecuritySecurityProfileWildfireAnalysisProfileToTerraform
   return {
     wildfire_realtime_lookup: cdktn.booleanToTerraform(struct!.wildfireRealtimeLookup),
     wildfire_inline_cloud_analysis_rules: cdktn.listMapper(networkSecuritySecurityProfileWildfireAnalysisProfileWildfireInlineCloudAnalysisRulesToTerraform, true)(struct!.wildfireInlineCloudAnalysisRules),
-    wildfire_inline_ml_overrides: cdktn.listMapper(networkSecuritySecurityProfileWildfireAnalysisProfileWildfireInlineMlOverridesToTerraform, true)(struct!.wildfireInlineMlOverrides),
+    wildfire_inline_ml_overrides: cdktn.listMapper(networkSecuritySecurityProfileWildfireAnalysisProfileWildfireOverridesToTerraform, true)(struct!.wildfireInlineMlOverrides),
     wildfire_inline_ml_setting: networkSecuritySecurityProfileWildfireAnalysisProfileWildfireInlineMlSettingToTerraform(struct!.wildfireInlineMlSetting),
     wildfire_overrides: cdktn.listMapper(networkSecuritySecurityProfileWildfireAnalysisProfileWildfireOverridesToTerraform, true)(struct!.wildfireOverrides),
     wildfire_submission_rules: cdktn.listMapper(networkSecuritySecurityProfileWildfireAnalysisProfileWildfireSubmissionRulesToTerraform, true)(struct!.wildfireSubmissionRules),
@@ -2858,10 +2541,10 @@ export function networkSecuritySecurityProfileWildfireAnalysisProfileToHclTerraf
       storageClassType: "NetworkSecuritySecurityProfileWildfireAnalysisProfileWildfireInlineCloudAnalysisRulesList",
     },
     wildfire_inline_ml_overrides: {
-      value: cdktn.listMapperHcl(networkSecuritySecurityProfileWildfireAnalysisProfileWildfireInlineMlOverridesToHclTerraform, true)(struct!.wildfireInlineMlOverrides),
+      value: cdktn.listMapperHcl(networkSecuritySecurityProfileWildfireAnalysisProfileWildfireOverridesToHclTerraform, true)(struct!.wildfireInlineMlOverrides),
       isBlock: true,
       type: "set",
-      storageClassType: "NetworkSecuritySecurityProfileWildfireAnalysisProfileWildfireInlineMlOverridesList",
+      storageClassType: "NetworkSecuritySecurityProfileWildfireAnalysisProfileWildfireOverridesList",
     },
     wildfire_inline_ml_setting: {
       value: networkSecuritySecurityProfileWildfireAnalysisProfileWildfireInlineMlSettingToHclTerraform(struct!.wildfireInlineMlSetting),
@@ -2994,7 +2677,7 @@ export class NetworkSecuritySecurityProfileWildfireAnalysisProfileOutputReferenc
   }
 
   // wildfire_inline_ml_overrides - computed: false, optional: true, required: false
-  private _wildfireInlineMlOverrides = new NetworkSecuritySecurityProfileWildfireAnalysisProfileWildfireInlineMlOverridesList(this, "wildfire_inline_ml_overrides", true);
+  private _wildfireInlineMlOverrides = new NetworkSecuritySecurityProfileWildfireAnalysisProfileWildfireOverridesList(this, "wildfire_inline_ml_overrides", true);
   public get wildfireInlineMlOverrides() {
     return this._wildfireInlineMlOverrides;
   }
@@ -3005,7 +2688,7 @@ export class NetworkSecuritySecurityProfileWildfireAnalysisProfileOutputReferenc
     this._wildfireInlineMlOverrides.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get wildfireInlineMlOverridesInput() {
+  public get wildfireInlineMlOverridesInput(): NetworkSecuritySecurityProfileWildfireAnalysisProfileWildfireInlineMlOverrides[] | cdktn.IResolvable | undefined {
     return this._wildfireInlineMlOverrides.internalValue;
   }
 

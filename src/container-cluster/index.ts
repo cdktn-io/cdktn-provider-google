@@ -38,9 +38,9 @@ containerClusterControlPlaneEndpointsConfigToTerraform,
 containerClusterControlPlaneEndpointsConfigToHclTerraform, 
 ContainerClusterControlPlaneEndpointsConfigOutputReference, 
 ContainerClusterCostManagementConfig, 
-containerClusterCostManagementConfigToTerraform, 
-containerClusterCostManagementConfigToHclTerraform, 
-ContainerClusterCostManagementConfigOutputReference, 
+containerClusterNodeConfigGvnicToTerraform, 
+containerClusterNodeConfigGvnicToHclTerraform, 
+ContainerClusterNodeConfigGvnicOutputReference, 
 ContainerClusterDatabaseEncryption, 
 containerClusterDatabaseEncryptionToTerraform, 
 containerClusterDatabaseEncryptionToHclTerraform, 
@@ -66,9 +66,9 @@ containerClusterFleetToTerraform,
 containerClusterFleetToHclTerraform, 
 ContainerClusterFleetOutputReference, 
 ContainerClusterGatewayApiConfig, 
-containerClusterGatewayApiConfigToTerraform, 
-containerClusterGatewayApiConfigToHclTerraform, 
-ContainerClusterGatewayApiConfigOutputReference, 
+containerClusterReleaseChannelToTerraform, 
+containerClusterReleaseChannelToHclTerraform, 
+ContainerClusterReleaseChannelOutputReference, 
 ContainerClusterGkeAutoUpgradeConfig, 
 containerClusterGkeAutoUpgradeConfigToTerraform, 
 containerClusterGkeAutoUpgradeConfigToHclTerraform, 
@@ -154,9 +154,6 @@ containerClusterRbacBindingConfigToTerraform,
 containerClusterRbacBindingConfigToHclTerraform, 
 ContainerClusterRbacBindingConfigOutputReference, 
 ContainerClusterReleaseChannel, 
-containerClusterReleaseChannelToTerraform, 
-containerClusterReleaseChannelToHclTerraform, 
-ContainerClusterReleaseChannelOutputReference, 
 ContainerClusterResourceUsageExportConfig, 
 containerClusterResourceUsageExportConfigToTerraform, 
 containerClusterResourceUsageExportConfigToHclTerraform, 
@@ -166,25 +163,16 @@ containerClusterRollbackSafeUpgradeToTerraform,
 containerClusterRollbackSafeUpgradeToHclTerraform, 
 ContainerClusterRollbackSafeUpgradeOutputReference, 
 ContainerClusterScheduleUpgradeConfig, 
-containerClusterScheduleUpgradeConfigToTerraform, 
-containerClusterScheduleUpgradeConfigToHclTerraform, 
-ContainerClusterScheduleUpgradeConfigOutputReference, 
 ContainerClusterSecretManagerConfig, 
-containerClusterSecretManagerConfigToTerraform, 
-containerClusterSecretManagerConfigToHclTerraform, 
-ContainerClusterSecretManagerConfigOutputReference, 
-ContainerClusterSecretSyncConfig, 
 containerClusterSecretSyncConfigToTerraform, 
 containerClusterSecretSyncConfigToHclTerraform, 
 ContainerClusterSecretSyncConfigOutputReference, 
+ContainerClusterSecretSyncConfig, 
 ContainerClusterSecurityPostureConfig, 
 containerClusterSecurityPostureConfigToTerraform, 
 containerClusterSecurityPostureConfigToHclTerraform, 
 ContainerClusterSecurityPostureConfigOutputReference, 
 ContainerClusterServiceExternalIpsConfig, 
-containerClusterServiceExternalIpsConfigToTerraform, 
-containerClusterServiceExternalIpsConfigToHclTerraform, 
-ContainerClusterServiceExternalIpsConfigOutputReference, 
 ContainerClusterTimeouts, 
 containerClusterTimeoutsToTerraform, 
 containerClusterTimeoutsToHclTerraform, 
@@ -194,9 +182,6 @@ containerClusterUserManagedKeysConfigToTerraform,
 containerClusterUserManagedKeysConfigToHclTerraform, 
 ContainerClusterUserManagedKeysConfigOutputReference, 
 ContainerClusterVerticalPodAutoscaling, 
-containerClusterVerticalPodAutoscalingToTerraform, 
-containerClusterVerticalPodAutoscalingToHclTerraform, 
-ContainerClusterVerticalPodAutoscalingOutputReference, 
 ContainerClusterWorkloadIdentityConfig, 
 containerClusterWorkloadIdentityConfigToTerraform, 
 containerClusterWorkloadIdentityConfigToHclTerraform, 
@@ -1715,7 +1700,7 @@ export class ContainerCluster extends cdktn.TerraformResource {
   }
 
   // cost_management_config - computed: false, optional: true, required: false
-  private _costManagementConfig = new ContainerClusterCostManagementConfigOutputReference(this, "cost_management_config");
+  private _costManagementConfig = new ContainerClusterNodeConfigGvnicOutputReference(this, "cost_management_config");
   public get costManagementConfig() {
     return this._costManagementConfig;
   }
@@ -1726,7 +1711,7 @@ export class ContainerCluster extends cdktn.TerraformResource {
     this._costManagementConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get costManagementConfigInput() {
+  public get costManagementConfigInput(): ContainerClusterCostManagementConfig | undefined {
     return this._costManagementConfig.internalValue;
   }
 
@@ -1827,7 +1812,7 @@ export class ContainerCluster extends cdktn.TerraformResource {
   }
 
   // gateway_api_config - computed: false, optional: true, required: false
-  private _gatewayApiConfig = new ContainerClusterGatewayApiConfigOutputReference(this, "gateway_api_config");
+  private _gatewayApiConfig = new ContainerClusterReleaseChannelOutputReference(this, "gateway_api_config");
   public get gatewayApiConfig() {
     return this._gatewayApiConfig;
   }
@@ -1838,7 +1823,7 @@ export class ContainerCluster extends cdktn.TerraformResource {
     this._gatewayApiConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get gatewayApiConfigInput() {
+  public get gatewayApiConfigInput(): ContainerClusterGatewayApiConfig | undefined {
     return this._gatewayApiConfig.internalValue;
   }
 
@@ -2227,7 +2212,7 @@ export class ContainerCluster extends cdktn.TerraformResource {
   }
 
   // schedule_upgrade_config - computed: false, optional: true, required: false
-  private _scheduleUpgradeConfig = new ContainerClusterScheduleUpgradeConfigOutputReference(this, "schedule_upgrade_config");
+  private _scheduleUpgradeConfig = new ContainerClusterNodeConfigGvnicOutputReference(this, "schedule_upgrade_config");
   public get scheduleUpgradeConfig() {
     return this._scheduleUpgradeConfig;
   }
@@ -2238,12 +2223,12 @@ export class ContainerCluster extends cdktn.TerraformResource {
     this._scheduleUpgradeConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get scheduleUpgradeConfigInput() {
+  public get scheduleUpgradeConfigInput(): ContainerClusterScheduleUpgradeConfig | undefined {
     return this._scheduleUpgradeConfig.internalValue;
   }
 
   // secret_manager_config - computed: false, optional: true, required: false
-  private _secretManagerConfig = new ContainerClusterSecretManagerConfigOutputReference(this, "secret_manager_config");
+  private _secretManagerConfig = new ContainerClusterSecretSyncConfigOutputReference(this, "secret_manager_config");
   public get secretManagerConfig() {
     return this._secretManagerConfig;
   }
@@ -2254,7 +2239,7 @@ export class ContainerCluster extends cdktn.TerraformResource {
     this._secretManagerConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get secretManagerConfigInput() {
+  public get secretManagerConfigInput(): ContainerClusterSecretManagerConfig | undefined {
     return this._secretManagerConfig.internalValue;
   }
 
@@ -2291,7 +2276,7 @@ export class ContainerCluster extends cdktn.TerraformResource {
   }
 
   // service_external_ips_config - computed: false, optional: true, required: false
-  private _serviceExternalIpsConfig = new ContainerClusterServiceExternalIpsConfigOutputReference(this, "service_external_ips_config");
+  private _serviceExternalIpsConfig = new ContainerClusterNodeConfigGvnicOutputReference(this, "service_external_ips_config");
   public get serviceExternalIpsConfig() {
     return this._serviceExternalIpsConfig;
   }
@@ -2302,7 +2287,7 @@ export class ContainerCluster extends cdktn.TerraformResource {
     this._serviceExternalIpsConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get serviceExternalIpsConfigInput() {
+  public get serviceExternalIpsConfigInput(): ContainerClusterServiceExternalIpsConfig | undefined {
     return this._serviceExternalIpsConfig.internalValue;
   }
 
@@ -2339,7 +2324,7 @@ export class ContainerCluster extends cdktn.TerraformResource {
   }
 
   // vertical_pod_autoscaling - computed: false, optional: true, required: false
-  private _verticalPodAutoscaling = new ContainerClusterVerticalPodAutoscalingOutputReference(this, "vertical_pod_autoscaling");
+  private _verticalPodAutoscaling = new ContainerClusterNodeConfigGvnicOutputReference(this, "vertical_pod_autoscaling");
   public get verticalPodAutoscaling() {
     return this._verticalPodAutoscaling;
   }
@@ -2350,7 +2335,7 @@ export class ContainerCluster extends cdktn.TerraformResource {
     this._verticalPodAutoscaling.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get verticalPodAutoscalingInput() {
+  public get verticalPodAutoscalingInput(): ContainerClusterVerticalPodAutoscaling | undefined {
     return this._verticalPodAutoscaling.internalValue;
   }
 
@@ -2424,14 +2409,14 @@ export class ContainerCluster extends cdktn.TerraformResource {
       cluster_autoscaling: containerClusterClusterAutoscalingToTerraform(this._clusterAutoscaling.internalValue),
       confidential_nodes: containerClusterConfidentialNodesToTerraform(this._confidentialNodes.internalValue),
       control_plane_endpoints_config: containerClusterControlPlaneEndpointsConfigToTerraform(this._controlPlaneEndpointsConfig.internalValue),
-      cost_management_config: containerClusterCostManagementConfigToTerraform(this._costManagementConfig.internalValue),
+      cost_management_config: containerClusterNodeConfigGvnicToTerraform(this._costManagementConfig.internalValue),
       database_encryption: containerClusterDatabaseEncryptionToTerraform(this._databaseEncryption.internalValue),
       default_snat_status: containerClusterDefaultSnatStatusToTerraform(this._defaultSnatStatus.internalValue),
       dns_config: containerClusterDnsConfigToTerraform(this._dnsConfig.internalValue),
       enable_k8s_beta_apis: containerClusterEnableK8SBetaApisToTerraform(this._enableK8SBetaApis.internalValue),
       enterprise_config: containerClusterEnterpriseConfigToTerraform(this._enterpriseConfig.internalValue),
       fleet: containerClusterFleetToTerraform(this._fleet.internalValue),
-      gateway_api_config: containerClusterGatewayApiConfigToTerraform(this._gatewayApiConfig.internalValue),
+      gateway_api_config: containerClusterReleaseChannelToTerraform(this._gatewayApiConfig.internalValue),
       gke_auto_upgrade_config: containerClusterGkeAutoUpgradeConfigToTerraform(this._gkeAutoUpgradeConfig.internalValue),
       identity_service_config: containerClusterIdentityServiceConfigToTerraform(this._identityServiceConfig.internalValue),
       ip_allocation_policy: containerClusterIpAllocationPolicyToTerraform(this._ipAllocationPolicy.internalValue),
@@ -2456,14 +2441,14 @@ export class ContainerCluster extends cdktn.TerraformResource {
       release_channel: containerClusterReleaseChannelToTerraform(this._releaseChannel.internalValue),
       resource_usage_export_config: containerClusterResourceUsageExportConfigToTerraform(this._resourceUsageExportConfig.internalValue),
       rollback_safe_upgrade: containerClusterRollbackSafeUpgradeToTerraform(this._rollbackSafeUpgrade.internalValue),
-      schedule_upgrade_config: containerClusterScheduleUpgradeConfigToTerraform(this._scheduleUpgradeConfig.internalValue),
-      secret_manager_config: containerClusterSecretManagerConfigToTerraform(this._secretManagerConfig.internalValue),
+      schedule_upgrade_config: containerClusterNodeConfigGvnicToTerraform(this._scheduleUpgradeConfig.internalValue),
+      secret_manager_config: containerClusterSecretSyncConfigToTerraform(this._secretManagerConfig.internalValue),
       secret_sync_config: containerClusterSecretSyncConfigToTerraform(this._secretSyncConfig.internalValue),
       security_posture_config: containerClusterSecurityPostureConfigToTerraform(this._securityPostureConfig.internalValue),
-      service_external_ips_config: containerClusterServiceExternalIpsConfigToTerraform(this._serviceExternalIpsConfig.internalValue),
+      service_external_ips_config: containerClusterNodeConfigGvnicToTerraform(this._serviceExternalIpsConfig.internalValue),
       timeouts: containerClusterTimeoutsToTerraform(this._timeouts.internalValue),
       user_managed_keys_config: containerClusterUserManagedKeysConfigToTerraform(this._userManagedKeysConfig.internalValue),
-      vertical_pod_autoscaling: containerClusterVerticalPodAutoscalingToTerraform(this._verticalPodAutoscaling.internalValue),
+      vertical_pod_autoscaling: containerClusterNodeConfigGvnicToTerraform(this._verticalPodAutoscaling.internalValue),
       workload_identity_config: containerClusterWorkloadIdentityConfigToTerraform(this._workloadIdentityConfig.internalValue),
     };
   }
@@ -2759,10 +2744,10 @@ export class ContainerCluster extends cdktn.TerraformResource {
         storageClassType: "ContainerClusterControlPlaneEndpointsConfigList",
       },
       cost_management_config: {
-        value: containerClusterCostManagementConfigToHclTerraform(this._costManagementConfig.internalValue),
+        value: containerClusterNodeConfigGvnicToHclTerraform(this._costManagementConfig.internalValue),
         isBlock: true,
         type: "list",
-        storageClassType: "ContainerClusterCostManagementConfigList",
+        storageClassType: "ContainerClusterNodeConfigGvnicList",
       },
       database_encryption: {
         value: containerClusterDatabaseEncryptionToHclTerraform(this._databaseEncryption.internalValue),
@@ -2801,10 +2786,10 @@ export class ContainerCluster extends cdktn.TerraformResource {
         storageClassType: "ContainerClusterFleetList",
       },
       gateway_api_config: {
-        value: containerClusterGatewayApiConfigToHclTerraform(this._gatewayApiConfig.internalValue),
+        value: containerClusterReleaseChannelToHclTerraform(this._gatewayApiConfig.internalValue),
         isBlock: true,
         type: "list",
-        storageClassType: "ContainerClusterGatewayApiConfigList",
+        storageClassType: "ContainerClusterReleaseChannelList",
       },
       gke_auto_upgrade_config: {
         value: containerClusterGkeAutoUpgradeConfigToHclTerraform(this._gkeAutoUpgradeConfig.internalValue),
@@ -2951,16 +2936,16 @@ export class ContainerCluster extends cdktn.TerraformResource {
         storageClassType: "ContainerClusterRollbackSafeUpgradeList",
       },
       schedule_upgrade_config: {
-        value: containerClusterScheduleUpgradeConfigToHclTerraform(this._scheduleUpgradeConfig.internalValue),
+        value: containerClusterNodeConfigGvnicToHclTerraform(this._scheduleUpgradeConfig.internalValue),
         isBlock: true,
         type: "list",
-        storageClassType: "ContainerClusterScheduleUpgradeConfigList",
+        storageClassType: "ContainerClusterNodeConfigGvnicList",
       },
       secret_manager_config: {
-        value: containerClusterSecretManagerConfigToHclTerraform(this._secretManagerConfig.internalValue),
+        value: containerClusterSecretSyncConfigToHclTerraform(this._secretManagerConfig.internalValue),
         isBlock: true,
         type: "list",
-        storageClassType: "ContainerClusterSecretManagerConfigList",
+        storageClassType: "ContainerClusterSecretSyncConfigList",
       },
       secret_sync_config: {
         value: containerClusterSecretSyncConfigToHclTerraform(this._secretSyncConfig.internalValue),
@@ -2975,10 +2960,10 @@ export class ContainerCluster extends cdktn.TerraformResource {
         storageClassType: "ContainerClusterSecurityPostureConfigList",
       },
       service_external_ips_config: {
-        value: containerClusterServiceExternalIpsConfigToHclTerraform(this._serviceExternalIpsConfig.internalValue),
+        value: containerClusterNodeConfigGvnicToHclTerraform(this._serviceExternalIpsConfig.internalValue),
         isBlock: true,
         type: "list",
-        storageClassType: "ContainerClusterServiceExternalIpsConfigList",
+        storageClassType: "ContainerClusterNodeConfigGvnicList",
       },
       timeouts: {
         value: containerClusterTimeoutsToHclTerraform(this._timeouts.internalValue),
@@ -2993,10 +2978,10 @@ export class ContainerCluster extends cdktn.TerraformResource {
         storageClassType: "ContainerClusterUserManagedKeysConfigList",
       },
       vertical_pod_autoscaling: {
-        value: containerClusterVerticalPodAutoscalingToHclTerraform(this._verticalPodAutoscaling.internalValue),
+        value: containerClusterNodeConfigGvnicToHclTerraform(this._verticalPodAutoscaling.internalValue),
         isBlock: true,
         type: "list",
-        storageClassType: "ContainerClusterVerticalPodAutoscalingList",
+        storageClassType: "ContainerClusterNodeConfigGvnicList",
       },
       workload_identity_config: {
         value: containerClusterWorkloadIdentityConfigToHclTerraform(this._workloadIdentityConfig.internalValue),

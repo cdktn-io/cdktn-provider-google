@@ -1815,140 +1815,12 @@ export interface NetworkServicesHttpRouteRulesActionResponseHeaderModifier {
   readonly set?: { [key: string]: string };
 }
 
-export function networkServicesHttpRouteRulesActionResponseHeaderModifierToTerraform(struct?: NetworkServicesHttpRouteRulesActionResponseHeaderModifierOutputReference | NetworkServicesHttpRouteRulesActionResponseHeaderModifier): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    add: cdktn.hashMapper(cdktn.stringToTerraform)(struct!.add),
-    remove: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.remove),
-    set: cdktn.hashMapper(cdktn.stringToTerraform)(struct!.set),
-  }
+export function networkServicesHttpRouteRulesActionResponseHeaderModifierToTerraform(struct?: NetworkServicesHttpRouteRulesActionRequestHeaderModifierOutputReference | NetworkServicesHttpRouteRulesActionResponseHeaderModifier): any {
+  return networkServicesHttpRouteRulesActionRequestHeaderModifierToTerraform(struct);
 }
 
-
-export function networkServicesHttpRouteRulesActionResponseHeaderModifierToHclTerraform(struct?: NetworkServicesHttpRouteRulesActionResponseHeaderModifierOutputReference | NetworkServicesHttpRouteRulesActionResponseHeaderModifier): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    add: {
-      value: cdktn.hashMapperHcl(cdktn.stringToHclTerraform)(struct!.add),
-      isBlock: false,
-      type: "map",
-      storageClassType: "stringMap",
-    },
-    remove: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.remove),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    set: {
-      value: cdktn.hashMapperHcl(cdktn.stringToHclTerraform)(struct!.set),
-      isBlock: false,
-      type: "map",
-      storageClassType: "stringMap",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class NetworkServicesHttpRouteRulesActionResponseHeaderModifierOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): NetworkServicesHttpRouteRulesActionResponseHeaderModifier | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._add !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.add = this._add;
-    }
-    if (this._remove !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.remove = this._remove;
-    }
-    if (this._set !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.set = this._set;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: NetworkServicesHttpRouteRulesActionResponseHeaderModifier | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._add = undefined;
-      this._remove = undefined;
-      this._set = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._add = value.add;
-      this._remove = value.remove;
-      this._set = value.set;
-    }
-  }
-
-  // add - computed: false, optional: true, required: false
-  private _add?: { [key: string]: string }; 
-  public get add() {
-    return this.getStringMapAttribute('add');
-  }
-  public set add(value: { [key: string]: string }) {
-    this._add = value;
-  }
-  public resetAdd() {
-    this._add = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get addInput() {
-    return this._add;
-  }
-
-  // remove - computed: false, optional: true, required: false
-  private _remove?: string[]; 
-  public get remove() {
-    return this.getListAttribute('remove');
-  }
-  public set remove(value: string[]) {
-    this._remove = value;
-  }
-  public resetRemove() {
-    this._remove = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get removeInput() {
-    return this._remove;
-  }
-
-  // set - computed: false, optional: true, required: false
-  private _set?: { [key: string]: string }; 
-  public get set() {
-    return this.getStringMapAttribute('set');
-  }
-  public set set(value: { [key: string]: string }) {
-    this._set = value;
-  }
-  public resetSet() {
-    this._set = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get setInput() {
-    return this._set;
-  }
+export function networkServicesHttpRouteRulesActionResponseHeaderModifierToHclTerraform(struct?: NetworkServicesHttpRouteRulesActionRequestHeaderModifierOutputReference | NetworkServicesHttpRouteRulesActionResponseHeaderModifier): any {
+  return networkServicesHttpRouteRulesActionRequestHeaderModifierToHclTerraform(struct);
 }
 export interface NetworkServicesHttpRouteRulesActionRetryPolicy {
   /**
@@ -2319,7 +2191,7 @@ export function networkServicesHttpRouteRulesActionToTerraform(struct?: NetworkS
     redirect: networkServicesHttpRouteRulesActionRedirectToTerraform(struct!.redirect),
     request_header_modifier: networkServicesHttpRouteRulesActionRequestHeaderModifierToTerraform(struct!.requestHeaderModifier),
     request_mirror_policy: networkServicesHttpRouteRulesActionRequestMirrorPolicyToTerraform(struct!.requestMirrorPolicy),
-    response_header_modifier: networkServicesHttpRouteRulesActionResponseHeaderModifierToTerraform(struct!.responseHeaderModifier),
+    response_header_modifier: networkServicesHttpRouteRulesActionRequestHeaderModifierToTerraform(struct!.responseHeaderModifier),
     retry_policy: networkServicesHttpRouteRulesActionRetryPolicyToTerraform(struct!.retryPolicy),
     url_rewrite: networkServicesHttpRouteRulesActionUrlRewriteToTerraform(struct!.urlRewrite),
   }
@@ -2387,10 +2259,10 @@ export function networkServicesHttpRouteRulesActionToHclTerraform(struct?: Netwo
       storageClassType: "NetworkServicesHttpRouteRulesActionRequestMirrorPolicyList",
     },
     response_header_modifier: {
-      value: networkServicesHttpRouteRulesActionResponseHeaderModifierToHclTerraform(struct!.responseHeaderModifier),
+      value: networkServicesHttpRouteRulesActionRequestHeaderModifierToHclTerraform(struct!.responseHeaderModifier),
       isBlock: true,
       type: "list",
-      storageClassType: "NetworkServicesHttpRouteRulesActionResponseHeaderModifierList",
+      storageClassType: "NetworkServicesHttpRouteRulesActionRequestHeaderModifierList",
     },
     retry_policy: {
       value: networkServicesHttpRouteRulesActionRetryPolicyToHclTerraform(struct!.retryPolicy),
@@ -2653,7 +2525,7 @@ export class NetworkServicesHttpRouteRulesActionOutputReference extends cdktn.Co
   }
 
   // response_header_modifier - computed: false, optional: true, required: false
-  private _responseHeaderModifier = new NetworkServicesHttpRouteRulesActionResponseHeaderModifierOutputReference(this, "response_header_modifier");
+  private _responseHeaderModifier = new NetworkServicesHttpRouteRulesActionRequestHeaderModifierOutputReference(this, "response_header_modifier");
   public get responseHeaderModifier() {
     return this._responseHeaderModifier;
   }
@@ -2664,7 +2536,7 @@ export class NetworkServicesHttpRouteRulesActionOutputReference extends cdktn.Co
     this._responseHeaderModifier.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get responseHeaderModifierInput() {
+  public get responseHeaderModifierInput(): NetworkServicesHttpRouteRulesActionResponseHeaderModifier | undefined {
     return this._responseHeaderModifier.internalValue;
   }
 

@@ -736,169 +736,12 @@ export interface BackupDrRestoreWorkloadComputeInstanceRestorePropertiesDisksDis
   readonly rsaEncryptedKey?: string;
 }
 
-export function backupDrRestoreWorkloadComputeInstanceRestorePropertiesDisksDiskEncryptionKeyToTerraform(struct?: BackupDrRestoreWorkloadComputeInstanceRestorePropertiesDisksDiskEncryptionKeyOutputReference | BackupDrRestoreWorkloadComputeInstanceRestorePropertiesDisksDiskEncryptionKey): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    kms_key_name: cdktn.stringToTerraform(struct!.kmsKeyName),
-    kms_key_service_account: cdktn.stringToTerraform(struct!.kmsKeyServiceAccount),
-    raw_key: cdktn.stringToTerraform(struct!.rawKey),
-    rsa_encrypted_key: cdktn.stringToTerraform(struct!.rsaEncryptedKey),
-  }
+export function backupDrRestoreWorkloadComputeInstanceRestorePropertiesDisksDiskEncryptionKeyToTerraform(struct?: BackupDrRestoreWorkloadDiskRestorePropertiesDiskEncryptionKeyOutputReference | BackupDrRestoreWorkloadComputeInstanceRestorePropertiesDisksDiskEncryptionKey): any {
+  return backupDrRestoreWorkloadDiskRestorePropertiesDiskEncryptionKeyToTerraform(struct);
 }
 
-
-export function backupDrRestoreWorkloadComputeInstanceRestorePropertiesDisksDiskEncryptionKeyToHclTerraform(struct?: BackupDrRestoreWorkloadComputeInstanceRestorePropertiesDisksDiskEncryptionKeyOutputReference | BackupDrRestoreWorkloadComputeInstanceRestorePropertiesDisksDiskEncryptionKey): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    kms_key_name: {
-      value: cdktn.stringToHclTerraform(struct!.kmsKeyName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    kms_key_service_account: {
-      value: cdktn.stringToHclTerraform(struct!.kmsKeyServiceAccount),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    raw_key: {
-      value: cdktn.stringToHclTerraform(struct!.rawKey),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    rsa_encrypted_key: {
-      value: cdktn.stringToHclTerraform(struct!.rsaEncryptedKey),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BackupDrRestoreWorkloadComputeInstanceRestorePropertiesDisksDiskEncryptionKeyOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): BackupDrRestoreWorkloadComputeInstanceRestorePropertiesDisksDiskEncryptionKey | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._kmsKeyName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.kmsKeyName = this._kmsKeyName;
-    }
-    if (this._kmsKeyServiceAccount !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.kmsKeyServiceAccount = this._kmsKeyServiceAccount;
-    }
-    if (this._rawKey !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.rawKey = this._rawKey;
-    }
-    if (this._rsaEncryptedKey !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.rsaEncryptedKey = this._rsaEncryptedKey;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BackupDrRestoreWorkloadComputeInstanceRestorePropertiesDisksDiskEncryptionKey | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._kmsKeyName = undefined;
-      this._kmsKeyServiceAccount = undefined;
-      this._rawKey = undefined;
-      this._rsaEncryptedKey = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._kmsKeyName = value.kmsKeyName;
-      this._kmsKeyServiceAccount = value.kmsKeyServiceAccount;
-      this._rawKey = value.rawKey;
-      this._rsaEncryptedKey = value.rsaEncryptedKey;
-    }
-  }
-
-  // kms_key_name - computed: false, optional: true, required: false
-  private _kmsKeyName?: string; 
-  public get kmsKeyName() {
-    return this.getStringAttribute('kms_key_name');
-  }
-  public set kmsKeyName(value: string) {
-    this._kmsKeyName = value;
-  }
-  public resetKmsKeyName() {
-    this._kmsKeyName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get kmsKeyNameInput() {
-    return this._kmsKeyName;
-  }
-
-  // kms_key_service_account - computed: false, optional: true, required: false
-  private _kmsKeyServiceAccount?: string; 
-  public get kmsKeyServiceAccount() {
-    return this.getStringAttribute('kms_key_service_account');
-  }
-  public set kmsKeyServiceAccount(value: string) {
-    this._kmsKeyServiceAccount = value;
-  }
-  public resetKmsKeyServiceAccount() {
-    this._kmsKeyServiceAccount = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get kmsKeyServiceAccountInput() {
-    return this._kmsKeyServiceAccount;
-  }
-
-  // raw_key - computed: false, optional: true, required: false
-  private _rawKey?: string; 
-  public get rawKey() {
-    return this.getStringAttribute('raw_key');
-  }
-  public set rawKey(value: string) {
-    this._rawKey = value;
-  }
-  public resetRawKey() {
-    this._rawKey = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get rawKeyInput() {
-    return this._rawKey;
-  }
-
-  // rsa_encrypted_key - computed: false, optional: true, required: false
-  private _rsaEncryptedKey?: string; 
-  public get rsaEncryptedKey() {
-    return this.getStringAttribute('rsa_encrypted_key');
-  }
-  public set rsaEncryptedKey(value: string) {
-    this._rsaEncryptedKey = value;
-  }
-  public resetRsaEncryptedKey() {
-    this._rsaEncryptedKey = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get rsaEncryptedKeyInput() {
-    return this._rsaEncryptedKey;
-  }
+export function backupDrRestoreWorkloadComputeInstanceRestorePropertiesDisksDiskEncryptionKeyToHclTerraform(struct?: BackupDrRestoreWorkloadDiskRestorePropertiesDiskEncryptionKeyOutputReference | BackupDrRestoreWorkloadComputeInstanceRestorePropertiesDisksDiskEncryptionKey): any {
+  return backupDrRestoreWorkloadDiskRestorePropertiesDiskEncryptionKeyToHclTerraform(struct);
 }
 export interface BackupDrRestoreWorkloadComputeInstanceRestorePropertiesDisksGuestOsFeature {
   /**
@@ -910,113 +753,11 @@ export interface BackupDrRestoreWorkloadComputeInstanceRestorePropertiesDisksGue
 }
 
 export function backupDrRestoreWorkloadComputeInstanceRestorePropertiesDisksGuestOsFeatureToTerraform(struct?: BackupDrRestoreWorkloadComputeInstanceRestorePropertiesDisksGuestOsFeature | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    type: cdktn.stringToTerraform(struct!.type),
-  }
+  return backupDrRestoreWorkloadDiskRestorePropertiesGuestOsFeatureToTerraform(struct);
 }
-
 
 export function backupDrRestoreWorkloadComputeInstanceRestorePropertiesDisksGuestOsFeatureToHclTerraform(struct?: BackupDrRestoreWorkloadComputeInstanceRestorePropertiesDisksGuestOsFeature | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    type: {
-      value: cdktn.stringToHclTerraform(struct!.type),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BackupDrRestoreWorkloadComputeInstanceRestorePropertiesDisksGuestOsFeatureOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): BackupDrRestoreWorkloadComputeInstanceRestorePropertiesDisksGuestOsFeature | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._type !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.type = this._type;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BackupDrRestoreWorkloadComputeInstanceRestorePropertiesDisksGuestOsFeature | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._type = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._type = value.type;
-    }
-  }
-
-  // type - computed: false, optional: true, required: false
-  private _type?: string; 
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-  public set type(value: string) {
-    this._type = value;
-  }
-  public resetType() {
-    this._type = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typeInput() {
-    return this._type;
-  }
-}
-
-export class BackupDrRestoreWorkloadComputeInstanceRestorePropertiesDisksGuestOsFeatureList extends cdktn.ComplexList {
-  public internalValue? : BackupDrRestoreWorkloadComputeInstanceRestorePropertiesDisksGuestOsFeature[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): BackupDrRestoreWorkloadComputeInstanceRestorePropertiesDisksGuestOsFeatureOutputReference {
-    return new BackupDrRestoreWorkloadComputeInstanceRestorePropertiesDisksGuestOsFeatureOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return backupDrRestoreWorkloadDiskRestorePropertiesGuestOsFeatureToHclTerraform(struct);
 }
 export interface BackupDrRestoreWorkloadComputeInstanceRestorePropertiesDisksInitializeParams {
   /**
@@ -1257,8 +998,8 @@ export function backupDrRestoreWorkloadComputeInstanceRestorePropertiesDisksToTe
     saved_state: cdktn.stringToTerraform(struct!.savedState),
     source: cdktn.stringToTerraform(struct!.source),
     type: cdktn.stringToTerraform(struct!.type),
-    disk_encryption_key: backupDrRestoreWorkloadComputeInstanceRestorePropertiesDisksDiskEncryptionKeyToTerraform(struct!.diskEncryptionKey),
-    guest_os_feature: cdktn.listMapper(backupDrRestoreWorkloadComputeInstanceRestorePropertiesDisksGuestOsFeatureToTerraform, true)(struct!.guestOsFeature),
+    disk_encryption_key: backupDrRestoreWorkloadDiskRestorePropertiesDiskEncryptionKeyToTerraform(struct!.diskEncryptionKey),
+    guest_os_feature: cdktn.listMapper(backupDrRestoreWorkloadDiskRestorePropertiesGuestOsFeatureToTerraform, true)(struct!.guestOsFeature),
     initialize_params: backupDrRestoreWorkloadComputeInstanceRestorePropertiesDisksInitializeParamsToTerraform(struct!.initializeParams),
   }
 }
@@ -1349,16 +1090,16 @@ export function backupDrRestoreWorkloadComputeInstanceRestorePropertiesDisksToHc
       storageClassType: "string",
     },
     disk_encryption_key: {
-      value: backupDrRestoreWorkloadComputeInstanceRestorePropertiesDisksDiskEncryptionKeyToHclTerraform(struct!.diskEncryptionKey),
+      value: backupDrRestoreWorkloadDiskRestorePropertiesDiskEncryptionKeyToHclTerraform(struct!.diskEncryptionKey),
       isBlock: true,
       type: "list",
-      storageClassType: "BackupDrRestoreWorkloadComputeInstanceRestorePropertiesDisksDiskEncryptionKeyList",
+      storageClassType: "BackupDrRestoreWorkloadDiskRestorePropertiesDiskEncryptionKeyList",
     },
     guest_os_feature: {
-      value: cdktn.listMapperHcl(backupDrRestoreWorkloadComputeInstanceRestorePropertiesDisksGuestOsFeatureToHclTerraform, true)(struct!.guestOsFeature),
+      value: cdktn.listMapperHcl(backupDrRestoreWorkloadDiskRestorePropertiesGuestOsFeatureToHclTerraform, true)(struct!.guestOsFeature),
       isBlock: true,
       type: "list",
-      storageClassType: "BackupDrRestoreWorkloadComputeInstanceRestorePropertiesDisksGuestOsFeatureList",
+      storageClassType: "BackupDrRestoreWorkloadDiskRestorePropertiesGuestOsFeatureList",
     },
     initialize_params: {
       value: backupDrRestoreWorkloadComputeInstanceRestorePropertiesDisksInitializeParamsToHclTerraform(struct!.initializeParams),
@@ -1715,7 +1456,7 @@ export class BackupDrRestoreWorkloadComputeInstanceRestorePropertiesDisksOutputR
   }
 
   // disk_encryption_key - computed: false, optional: true, required: false
-  private _diskEncryptionKey = new BackupDrRestoreWorkloadComputeInstanceRestorePropertiesDisksDiskEncryptionKeyOutputReference(this, "disk_encryption_key");
+  private _diskEncryptionKey = new BackupDrRestoreWorkloadDiskRestorePropertiesDiskEncryptionKeyOutputReference(this, "disk_encryption_key");
   public get diskEncryptionKey() {
     return this._diskEncryptionKey;
   }
@@ -1726,12 +1467,12 @@ export class BackupDrRestoreWorkloadComputeInstanceRestorePropertiesDisksOutputR
     this._diskEncryptionKey.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get diskEncryptionKeyInput() {
+  public get diskEncryptionKeyInput(): BackupDrRestoreWorkloadComputeInstanceRestorePropertiesDisksDiskEncryptionKey | undefined {
     return this._diskEncryptionKey.internalValue;
   }
 
   // guest_os_feature - computed: false, optional: true, required: false
-  private _guestOsFeature = new BackupDrRestoreWorkloadComputeInstanceRestorePropertiesDisksGuestOsFeatureList(this, "guest_os_feature", false);
+  private _guestOsFeature = new BackupDrRestoreWorkloadDiskRestorePropertiesGuestOsFeatureList(this, "guest_os_feature", false);
   public get guestOsFeature() {
     return this._guestOsFeature;
   }
@@ -1742,7 +1483,7 @@ export class BackupDrRestoreWorkloadComputeInstanceRestorePropertiesDisksOutputR
     this._guestOsFeature.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get guestOsFeatureInput() {
+  public get guestOsFeatureInput(): BackupDrRestoreWorkloadComputeInstanceRestorePropertiesDisksGuestOsFeature[] | cdktn.IResolvable | undefined {
     return this._guestOsFeature.internalValue;
   }
 
@@ -2040,169 +1781,12 @@ export interface BackupDrRestoreWorkloadComputeInstanceRestorePropertiesInstance
   readonly rsaEncryptedKey?: string;
 }
 
-export function backupDrRestoreWorkloadComputeInstanceRestorePropertiesInstanceEncryptionKeyToTerraform(struct?: BackupDrRestoreWorkloadComputeInstanceRestorePropertiesInstanceEncryptionKeyOutputReference | BackupDrRestoreWorkloadComputeInstanceRestorePropertiesInstanceEncryptionKey): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    kms_key_name: cdktn.stringToTerraform(struct!.kmsKeyName),
-    kms_key_service_account: cdktn.stringToTerraform(struct!.kmsKeyServiceAccount),
-    raw_key: cdktn.stringToTerraform(struct!.rawKey),
-    rsa_encrypted_key: cdktn.stringToTerraform(struct!.rsaEncryptedKey),
-  }
+export function backupDrRestoreWorkloadComputeInstanceRestorePropertiesInstanceEncryptionKeyToTerraform(struct?: BackupDrRestoreWorkloadDiskRestorePropertiesDiskEncryptionKeyOutputReference | BackupDrRestoreWorkloadComputeInstanceRestorePropertiesInstanceEncryptionKey): any {
+  return backupDrRestoreWorkloadDiskRestorePropertiesDiskEncryptionKeyToTerraform(struct);
 }
 
-
-export function backupDrRestoreWorkloadComputeInstanceRestorePropertiesInstanceEncryptionKeyToHclTerraform(struct?: BackupDrRestoreWorkloadComputeInstanceRestorePropertiesInstanceEncryptionKeyOutputReference | BackupDrRestoreWorkloadComputeInstanceRestorePropertiesInstanceEncryptionKey): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    kms_key_name: {
-      value: cdktn.stringToHclTerraform(struct!.kmsKeyName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    kms_key_service_account: {
-      value: cdktn.stringToHclTerraform(struct!.kmsKeyServiceAccount),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    raw_key: {
-      value: cdktn.stringToHclTerraform(struct!.rawKey),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    rsa_encrypted_key: {
-      value: cdktn.stringToHclTerraform(struct!.rsaEncryptedKey),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BackupDrRestoreWorkloadComputeInstanceRestorePropertiesInstanceEncryptionKeyOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): BackupDrRestoreWorkloadComputeInstanceRestorePropertiesInstanceEncryptionKey | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._kmsKeyName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.kmsKeyName = this._kmsKeyName;
-    }
-    if (this._kmsKeyServiceAccount !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.kmsKeyServiceAccount = this._kmsKeyServiceAccount;
-    }
-    if (this._rawKey !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.rawKey = this._rawKey;
-    }
-    if (this._rsaEncryptedKey !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.rsaEncryptedKey = this._rsaEncryptedKey;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BackupDrRestoreWorkloadComputeInstanceRestorePropertiesInstanceEncryptionKey | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._kmsKeyName = undefined;
-      this._kmsKeyServiceAccount = undefined;
-      this._rawKey = undefined;
-      this._rsaEncryptedKey = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._kmsKeyName = value.kmsKeyName;
-      this._kmsKeyServiceAccount = value.kmsKeyServiceAccount;
-      this._rawKey = value.rawKey;
-      this._rsaEncryptedKey = value.rsaEncryptedKey;
-    }
-  }
-
-  // kms_key_name - computed: false, optional: true, required: false
-  private _kmsKeyName?: string; 
-  public get kmsKeyName() {
-    return this.getStringAttribute('kms_key_name');
-  }
-  public set kmsKeyName(value: string) {
-    this._kmsKeyName = value;
-  }
-  public resetKmsKeyName() {
-    this._kmsKeyName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get kmsKeyNameInput() {
-    return this._kmsKeyName;
-  }
-
-  // kms_key_service_account - computed: false, optional: true, required: false
-  private _kmsKeyServiceAccount?: string; 
-  public get kmsKeyServiceAccount() {
-    return this.getStringAttribute('kms_key_service_account');
-  }
-  public set kmsKeyServiceAccount(value: string) {
-    this._kmsKeyServiceAccount = value;
-  }
-  public resetKmsKeyServiceAccount() {
-    this._kmsKeyServiceAccount = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get kmsKeyServiceAccountInput() {
-    return this._kmsKeyServiceAccount;
-  }
-
-  // raw_key - computed: false, optional: true, required: false
-  private _rawKey?: string; 
-  public get rawKey() {
-    return this.getStringAttribute('raw_key');
-  }
-  public set rawKey(value: string) {
-    this._rawKey = value;
-  }
-  public resetRawKey() {
-    this._rawKey = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get rawKeyInput() {
-    return this._rawKey;
-  }
-
-  // rsa_encrypted_key - computed: false, optional: true, required: false
-  private _rsaEncryptedKey?: string; 
-  public get rsaEncryptedKey() {
-    return this.getStringAttribute('rsa_encrypted_key');
-  }
-  public set rsaEncryptedKey(value: string) {
-    this._rsaEncryptedKey = value;
-  }
-  public resetRsaEncryptedKey() {
-    this._rsaEncryptedKey = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get rsaEncryptedKeyInput() {
-    return this._rsaEncryptedKey;
-  }
+export function backupDrRestoreWorkloadComputeInstanceRestorePropertiesInstanceEncryptionKeyToHclTerraform(struct?: BackupDrRestoreWorkloadDiskRestorePropertiesDiskEncryptionKeyOutputReference | BackupDrRestoreWorkloadComputeInstanceRestorePropertiesInstanceEncryptionKey): any {
+  return backupDrRestoreWorkloadDiskRestorePropertiesDiskEncryptionKeyToHclTerraform(struct);
 }
 export interface BackupDrRestoreWorkloadComputeInstanceRestorePropertiesLabels {
   /**
@@ -2216,139 +1800,11 @@ export interface BackupDrRestoreWorkloadComputeInstanceRestorePropertiesLabels {
 }
 
 export function backupDrRestoreWorkloadComputeInstanceRestorePropertiesLabelsToTerraform(struct?: BackupDrRestoreWorkloadComputeInstanceRestorePropertiesLabels | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    key: cdktn.stringToTerraform(struct!.key),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return backupDrRestoreWorkloadDiskRestorePropertiesLabelsToTerraform(struct);
 }
-
 
 export function backupDrRestoreWorkloadComputeInstanceRestorePropertiesLabelsToHclTerraform(struct?: BackupDrRestoreWorkloadComputeInstanceRestorePropertiesLabels | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BackupDrRestoreWorkloadComputeInstanceRestorePropertiesLabelsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): BackupDrRestoreWorkloadComputeInstanceRestorePropertiesLabels | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BackupDrRestoreWorkloadComputeInstanceRestorePropertiesLabels | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._key = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._key = value.key;
-      this._value = value.value;
-    }
-  }
-
-  // key - computed: false, optional: false, required: true
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // value - computed: false, optional: true, required: false
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  public resetValue() {
-    this._value = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class BackupDrRestoreWorkloadComputeInstanceRestorePropertiesLabelsList extends cdktn.ComplexList {
-  public internalValue? : BackupDrRestoreWorkloadComputeInstanceRestorePropertiesLabels[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): BackupDrRestoreWorkloadComputeInstanceRestorePropertiesLabelsOutputReference {
-    return new BackupDrRestoreWorkloadComputeInstanceRestorePropertiesLabelsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return backupDrRestoreWorkloadDiskRestorePropertiesLabelsToHclTerraform(struct);
 }
 export interface BackupDrRestoreWorkloadComputeInstanceRestorePropertiesMetadataItems {
   /**
@@ -3129,316 +2585,11 @@ export interface BackupDrRestoreWorkloadComputeInstanceRestorePropertiesNetworkI
 }
 
 export function backupDrRestoreWorkloadComputeInstanceRestorePropertiesNetworkInterfacesIpv6AccessConfigsToTerraform(struct?: BackupDrRestoreWorkloadComputeInstanceRestorePropertiesNetworkInterfacesIpv6AccessConfigs | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    external_ip: cdktn.stringToTerraform(struct!.externalIp),
-    external_ipv6: cdktn.stringToTerraform(struct!.externalIpv6),
-    external_ipv6_prefix_length: cdktn.numberToTerraform(struct!.externalIpv6PrefixLength),
-    name: cdktn.stringToTerraform(struct!.name),
-    network_tier: cdktn.stringToTerraform(struct!.networkTier),
-    public_ptr_domain_name: cdktn.stringToTerraform(struct!.publicPtrDomainName),
-    set_public_ptr: cdktn.booleanToTerraform(struct!.setPublicPtr),
-    type: cdktn.stringToTerraform(struct!.type),
-  }
+  return backupDrRestoreWorkloadComputeInstanceRestorePropertiesNetworkInterfacesAccessConfigsToTerraform(struct);
 }
-
 
 export function backupDrRestoreWorkloadComputeInstanceRestorePropertiesNetworkInterfacesIpv6AccessConfigsToHclTerraform(struct?: BackupDrRestoreWorkloadComputeInstanceRestorePropertiesNetworkInterfacesIpv6AccessConfigs | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    external_ip: {
-      value: cdktn.stringToHclTerraform(struct!.externalIp),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    external_ipv6: {
-      value: cdktn.stringToHclTerraform(struct!.externalIpv6),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    external_ipv6_prefix_length: {
-      value: cdktn.numberToHclTerraform(struct!.externalIpv6PrefixLength),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    network_tier: {
-      value: cdktn.stringToHclTerraform(struct!.networkTier),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    public_ptr_domain_name: {
-      value: cdktn.stringToHclTerraform(struct!.publicPtrDomainName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    set_public_ptr: {
-      value: cdktn.booleanToHclTerraform(struct!.setPublicPtr),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    type: {
-      value: cdktn.stringToHclTerraform(struct!.type),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BackupDrRestoreWorkloadComputeInstanceRestorePropertiesNetworkInterfacesIpv6AccessConfigsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): BackupDrRestoreWorkloadComputeInstanceRestorePropertiesNetworkInterfacesIpv6AccessConfigs | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._externalIp !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.externalIp = this._externalIp;
-    }
-    if (this._externalIpv6 !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.externalIpv6 = this._externalIpv6;
-    }
-    if (this._externalIpv6PrefixLength !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.externalIpv6PrefixLength = this._externalIpv6PrefixLength;
-    }
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._networkTier !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.networkTier = this._networkTier;
-    }
-    if (this._publicPtrDomainName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.publicPtrDomainName = this._publicPtrDomainName;
-    }
-    if (this._setPublicPtr !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.setPublicPtr = this._setPublicPtr;
-    }
-    if (this._type !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.type = this._type;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BackupDrRestoreWorkloadComputeInstanceRestorePropertiesNetworkInterfacesIpv6AccessConfigs | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._externalIp = undefined;
-      this._externalIpv6 = undefined;
-      this._externalIpv6PrefixLength = undefined;
-      this._name = undefined;
-      this._networkTier = undefined;
-      this._publicPtrDomainName = undefined;
-      this._setPublicPtr = undefined;
-      this._type = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._externalIp = value.externalIp;
-      this._externalIpv6 = value.externalIpv6;
-      this._externalIpv6PrefixLength = value.externalIpv6PrefixLength;
-      this._name = value.name;
-      this._networkTier = value.networkTier;
-      this._publicPtrDomainName = value.publicPtrDomainName;
-      this._setPublicPtr = value.setPublicPtr;
-      this._type = value.type;
-    }
-  }
-
-  // external_ip - computed: false, optional: true, required: false
-  private _externalIp?: string; 
-  public get externalIp() {
-    return this.getStringAttribute('external_ip');
-  }
-  public set externalIp(value: string) {
-    this._externalIp = value;
-  }
-  public resetExternalIp() {
-    this._externalIp = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get externalIpInput() {
-    return this._externalIp;
-  }
-
-  // external_ipv6 - computed: false, optional: true, required: false
-  private _externalIpv6?: string; 
-  public get externalIpv6() {
-    return this.getStringAttribute('external_ipv6');
-  }
-  public set externalIpv6(value: string) {
-    this._externalIpv6 = value;
-  }
-  public resetExternalIpv6() {
-    this._externalIpv6 = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get externalIpv6Input() {
-    return this._externalIpv6;
-  }
-
-  // external_ipv6_prefix_length - computed: false, optional: true, required: false
-  private _externalIpv6PrefixLength?: number; 
-  public get externalIpv6PrefixLength() {
-    return this.getNumberAttribute('external_ipv6_prefix_length');
-  }
-  public set externalIpv6PrefixLength(value: number) {
-    this._externalIpv6PrefixLength = value;
-  }
-  public resetExternalIpv6PrefixLength() {
-    this._externalIpv6PrefixLength = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get externalIpv6PrefixLengthInput() {
-    return this._externalIpv6PrefixLength;
-  }
-
-  // name - computed: false, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // network_tier - computed: false, optional: true, required: false
-  private _networkTier?: string; 
-  public get networkTier() {
-    return this.getStringAttribute('network_tier');
-  }
-  public set networkTier(value: string) {
-    this._networkTier = value;
-  }
-  public resetNetworkTier() {
-    this._networkTier = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get networkTierInput() {
-    return this._networkTier;
-  }
-
-  // public_ptr_domain_name - computed: false, optional: true, required: false
-  private _publicPtrDomainName?: string; 
-  public get publicPtrDomainName() {
-    return this.getStringAttribute('public_ptr_domain_name');
-  }
-  public set publicPtrDomainName(value: string) {
-    this._publicPtrDomainName = value;
-  }
-  public resetPublicPtrDomainName() {
-    this._publicPtrDomainName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get publicPtrDomainNameInput() {
-    return this._publicPtrDomainName;
-  }
-
-  // set_public_ptr - computed: false, optional: true, required: false
-  private _setPublicPtr?: boolean | cdktn.IResolvable; 
-  public get setPublicPtr() {
-    return this.getBooleanAttribute('set_public_ptr');
-  }
-  public set setPublicPtr(value: boolean | cdktn.IResolvable) {
-    this._setPublicPtr = value;
-  }
-  public resetSetPublicPtr() {
-    this._setPublicPtr = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get setPublicPtrInput() {
-    return this._setPublicPtr;
-  }
-
-  // type - computed: false, optional: true, required: false
-  private _type?: string; 
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-  public set type(value: string) {
-    this._type = value;
-  }
-  public resetType() {
-    this._type = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typeInput() {
-    return this._type;
-  }
-}
-
-export class BackupDrRestoreWorkloadComputeInstanceRestorePropertiesNetworkInterfacesIpv6AccessConfigsList extends cdktn.ComplexList {
-  public internalValue? : BackupDrRestoreWorkloadComputeInstanceRestorePropertiesNetworkInterfacesIpv6AccessConfigs[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): BackupDrRestoreWorkloadComputeInstanceRestorePropertiesNetworkInterfacesIpv6AccessConfigsOutputReference {
-    return new BackupDrRestoreWorkloadComputeInstanceRestorePropertiesNetworkInterfacesIpv6AccessConfigsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return backupDrRestoreWorkloadComputeInstanceRestorePropertiesNetworkInterfacesAccessConfigsToHclTerraform(struct);
 }
 export interface BackupDrRestoreWorkloadComputeInstanceRestorePropertiesNetworkInterfaces {
   /**
@@ -3535,7 +2686,7 @@ export function backupDrRestoreWorkloadComputeInstanceRestorePropertiesNetworkIn
     subnetwork: cdktn.stringToTerraform(struct!.subnetwork),
     access_configs: cdktn.listMapper(backupDrRestoreWorkloadComputeInstanceRestorePropertiesNetworkInterfacesAccessConfigsToTerraform, true)(struct!.accessConfigs),
     alias_ip_ranges: cdktn.listMapper(backupDrRestoreWorkloadComputeInstanceRestorePropertiesNetworkInterfacesAliasIpRangesToTerraform, true)(struct!.aliasIpRanges),
-    ipv6_access_configs: cdktn.listMapper(backupDrRestoreWorkloadComputeInstanceRestorePropertiesNetworkInterfacesIpv6AccessConfigsToTerraform, true)(struct!.ipv6AccessConfigs),
+    ipv6_access_configs: cdktn.listMapper(backupDrRestoreWorkloadComputeInstanceRestorePropertiesNetworkInterfacesAccessConfigsToTerraform, true)(struct!.ipv6AccessConfigs),
   }
 }
 
@@ -3619,10 +2770,10 @@ export function backupDrRestoreWorkloadComputeInstanceRestorePropertiesNetworkIn
       storageClassType: "BackupDrRestoreWorkloadComputeInstanceRestorePropertiesNetworkInterfacesAliasIpRangesList",
     },
     ipv6_access_configs: {
-      value: cdktn.listMapperHcl(backupDrRestoreWorkloadComputeInstanceRestorePropertiesNetworkInterfacesIpv6AccessConfigsToHclTerraform, true)(struct!.ipv6AccessConfigs),
+      value: cdktn.listMapperHcl(backupDrRestoreWorkloadComputeInstanceRestorePropertiesNetworkInterfacesAccessConfigsToHclTerraform, true)(struct!.ipv6AccessConfigs),
       isBlock: true,
       type: "list",
-      storageClassType: "BackupDrRestoreWorkloadComputeInstanceRestorePropertiesNetworkInterfacesIpv6AccessConfigsList",
+      storageClassType: "BackupDrRestoreWorkloadComputeInstanceRestorePropertiesNetworkInterfacesAccessConfigsList",
     },
   };
 
@@ -3939,7 +3090,7 @@ export class BackupDrRestoreWorkloadComputeInstanceRestorePropertiesNetworkInter
   }
 
   // ipv6_access_configs - computed: false, optional: true, required: false
-  private _ipv6AccessConfigs = new BackupDrRestoreWorkloadComputeInstanceRestorePropertiesNetworkInterfacesIpv6AccessConfigsList(this, "ipv6_access_configs", false);
+  private _ipv6AccessConfigs = new BackupDrRestoreWorkloadComputeInstanceRestorePropertiesNetworkInterfacesAccessConfigsList(this, "ipv6_access_configs", false);
   public get ipv6AccessConfigs() {
     return this._ipv6AccessConfigs;
   }
@@ -3950,7 +3101,7 @@ export class BackupDrRestoreWorkloadComputeInstanceRestorePropertiesNetworkInter
     this._ipv6AccessConfigs.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get ipv6AccessConfigsInput() {
+  public get ipv6AccessConfigsInput(): BackupDrRestoreWorkloadComputeInstanceRestorePropertiesNetworkInterfacesIpv6AccessConfigs[] | cdktn.IResolvable | undefined {
     return this._ipv6AccessConfigs.internalValue;
   }
 }
@@ -4072,139 +3223,11 @@ export interface BackupDrRestoreWorkloadComputeInstanceRestorePropertiesParamsRe
 }
 
 export function backupDrRestoreWorkloadComputeInstanceRestorePropertiesParamsResourceManagerTagsToTerraform(struct?: BackupDrRestoreWorkloadComputeInstanceRestorePropertiesParamsResourceManagerTags | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    key: cdktn.stringToTerraform(struct!.key),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return backupDrRestoreWorkloadDiskRestorePropertiesLabelsToTerraform(struct);
 }
-
 
 export function backupDrRestoreWorkloadComputeInstanceRestorePropertiesParamsResourceManagerTagsToHclTerraform(struct?: BackupDrRestoreWorkloadComputeInstanceRestorePropertiesParamsResourceManagerTags | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BackupDrRestoreWorkloadComputeInstanceRestorePropertiesParamsResourceManagerTagsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): BackupDrRestoreWorkloadComputeInstanceRestorePropertiesParamsResourceManagerTags | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BackupDrRestoreWorkloadComputeInstanceRestorePropertiesParamsResourceManagerTags | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._key = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._key = value.key;
-      this._value = value.value;
-    }
-  }
-
-  // key - computed: false, optional: false, required: true
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // value - computed: false, optional: true, required: false
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  public resetValue() {
-    this._value = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class BackupDrRestoreWorkloadComputeInstanceRestorePropertiesParamsResourceManagerTagsList extends cdktn.ComplexList {
-  public internalValue? : BackupDrRestoreWorkloadComputeInstanceRestorePropertiesParamsResourceManagerTags[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): BackupDrRestoreWorkloadComputeInstanceRestorePropertiesParamsResourceManagerTagsOutputReference {
-    return new BackupDrRestoreWorkloadComputeInstanceRestorePropertiesParamsResourceManagerTagsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return backupDrRestoreWorkloadDiskRestorePropertiesLabelsToHclTerraform(struct);
 }
 export interface BackupDrRestoreWorkloadComputeInstanceRestorePropertiesParams {
   /**
@@ -4221,7 +3244,7 @@ export function backupDrRestoreWorkloadComputeInstanceRestorePropertiesParamsToT
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    resource_manager_tags: cdktn.listMapper(backupDrRestoreWorkloadComputeInstanceRestorePropertiesParamsResourceManagerTagsToTerraform, true)(struct!.resourceManagerTags),
+    resource_manager_tags: cdktn.listMapper(backupDrRestoreWorkloadDiskRestorePropertiesLabelsToTerraform, true)(struct!.resourceManagerTags),
   }
 }
 
@@ -4233,10 +3256,10 @@ export function backupDrRestoreWorkloadComputeInstanceRestorePropertiesParamsToH
   }
   const attrs = {
     resource_manager_tags: {
-      value: cdktn.listMapperHcl(backupDrRestoreWorkloadComputeInstanceRestorePropertiesParamsResourceManagerTagsToHclTerraform, true)(struct!.resourceManagerTags),
+      value: cdktn.listMapperHcl(backupDrRestoreWorkloadDiskRestorePropertiesLabelsToHclTerraform, true)(struct!.resourceManagerTags),
       isBlock: true,
       type: "set",
-      storageClassType: "BackupDrRestoreWorkloadComputeInstanceRestorePropertiesParamsResourceManagerTagsList",
+      storageClassType: "BackupDrRestoreWorkloadDiskRestorePropertiesLabelsList",
     },
   };
 
@@ -4277,7 +3300,7 @@ export class BackupDrRestoreWorkloadComputeInstanceRestorePropertiesParamsOutput
   }
 
   // resource_manager_tags - computed: false, optional: true, required: false
-  private _resourceManagerTags = new BackupDrRestoreWorkloadComputeInstanceRestorePropertiesParamsResourceManagerTagsList(this, "resource_manager_tags", true);
+  private _resourceManagerTags = new BackupDrRestoreWorkloadDiskRestorePropertiesLabelsList(this, "resource_manager_tags", true);
   public get resourceManagerTags() {
     return this._resourceManagerTags;
   }
@@ -4288,7 +3311,7 @@ export class BackupDrRestoreWorkloadComputeInstanceRestorePropertiesParamsOutput
     this._resourceManagerTags.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get resourceManagerTagsInput() {
+  public get resourceManagerTagsInput(): BackupDrRestoreWorkloadComputeInstanceRestorePropertiesParamsResourceManagerTags[] | cdktn.IResolvable | undefined {
     return this._resourceManagerTags.internalValue;
   }
 }
@@ -4303,111 +3326,12 @@ export interface BackupDrRestoreWorkloadComputeInstanceRestorePropertiesScheduli
   readonly seconds?: number;
 }
 
-export function backupDrRestoreWorkloadComputeInstanceRestorePropertiesSchedulingLocalSsdRecoveryTimeoutToTerraform(struct?: BackupDrRestoreWorkloadComputeInstanceRestorePropertiesSchedulingLocalSsdRecoveryTimeoutOutputReference | BackupDrRestoreWorkloadComputeInstanceRestorePropertiesSchedulingLocalSsdRecoveryTimeout): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    nanos: cdktn.numberToTerraform(struct!.nanos),
-    seconds: cdktn.numberToTerraform(struct!.seconds),
-  }
+export function backupDrRestoreWorkloadComputeInstanceRestorePropertiesSchedulingLocalSsdRecoveryTimeoutToTerraform(struct?: BackupDrRestoreWorkloadComputeInstanceRestorePropertiesSchedulingMaxRunDurationOutputReference | BackupDrRestoreWorkloadComputeInstanceRestorePropertiesSchedulingLocalSsdRecoveryTimeout): any {
+  return backupDrRestoreWorkloadComputeInstanceRestorePropertiesSchedulingMaxRunDurationToTerraform(struct);
 }
 
-
-export function backupDrRestoreWorkloadComputeInstanceRestorePropertiesSchedulingLocalSsdRecoveryTimeoutToHclTerraform(struct?: BackupDrRestoreWorkloadComputeInstanceRestorePropertiesSchedulingLocalSsdRecoveryTimeoutOutputReference | BackupDrRestoreWorkloadComputeInstanceRestorePropertiesSchedulingLocalSsdRecoveryTimeout): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    nanos: {
-      value: cdktn.numberToHclTerraform(struct!.nanos),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    seconds: {
-      value: cdktn.numberToHclTerraform(struct!.seconds),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BackupDrRestoreWorkloadComputeInstanceRestorePropertiesSchedulingLocalSsdRecoveryTimeoutOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): BackupDrRestoreWorkloadComputeInstanceRestorePropertiesSchedulingLocalSsdRecoveryTimeout | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._nanos !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.nanos = this._nanos;
-    }
-    if (this._seconds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.seconds = this._seconds;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BackupDrRestoreWorkloadComputeInstanceRestorePropertiesSchedulingLocalSsdRecoveryTimeout | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._nanos = undefined;
-      this._seconds = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._nanos = value.nanos;
-      this._seconds = value.seconds;
-    }
-  }
-
-  // nanos - computed: false, optional: true, required: false
-  private _nanos?: number; 
-  public get nanos() {
-    return this.getNumberAttribute('nanos');
-  }
-  public set nanos(value: number) {
-    this._nanos = value;
-  }
-  public resetNanos() {
-    this._nanos = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nanosInput() {
-    return this._nanos;
-  }
-
-  // seconds - computed: false, optional: true, required: false
-  private _seconds?: number; 
-  public get seconds() {
-    return this.getNumberAttribute('seconds');
-  }
-  public set seconds(value: number) {
-    this._seconds = value;
-  }
-  public resetSeconds() {
-    this._seconds = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get secondsInput() {
-    return this._seconds;
-  }
+export function backupDrRestoreWorkloadComputeInstanceRestorePropertiesSchedulingLocalSsdRecoveryTimeoutToHclTerraform(struct?: BackupDrRestoreWorkloadComputeInstanceRestorePropertiesSchedulingMaxRunDurationOutputReference | BackupDrRestoreWorkloadComputeInstanceRestorePropertiesSchedulingLocalSsdRecoveryTimeout): any {
+  return backupDrRestoreWorkloadComputeInstanceRestorePropertiesSchedulingMaxRunDurationToHclTerraform(struct);
 }
 export interface BackupDrRestoreWorkloadComputeInstanceRestorePropertiesSchedulingMaxRunDuration {
   /**
@@ -4778,7 +3702,7 @@ export function backupDrRestoreWorkloadComputeInstanceRestorePropertiesSchedulin
     preemptible: cdktn.booleanToTerraform(struct!.preemptible),
     provisioning_model: cdktn.stringToTerraform(struct!.provisioningModel),
     termination_time: cdktn.stringToTerraform(struct!.terminationTime),
-    local_ssd_recovery_timeout: backupDrRestoreWorkloadComputeInstanceRestorePropertiesSchedulingLocalSsdRecoveryTimeoutToTerraform(struct!.localSsdRecoveryTimeout),
+    local_ssd_recovery_timeout: backupDrRestoreWorkloadComputeInstanceRestorePropertiesSchedulingMaxRunDurationToTerraform(struct!.localSsdRecoveryTimeout),
     max_run_duration: backupDrRestoreWorkloadComputeInstanceRestorePropertiesSchedulingMaxRunDurationToTerraform(struct!.maxRunDuration),
     node_affinities: cdktn.listMapper(backupDrRestoreWorkloadComputeInstanceRestorePropertiesSchedulingNodeAffinitiesToTerraform, true)(struct!.nodeAffinities),
   }
@@ -4834,10 +3758,10 @@ export function backupDrRestoreWorkloadComputeInstanceRestorePropertiesSchedulin
       storageClassType: "string",
     },
     local_ssd_recovery_timeout: {
-      value: backupDrRestoreWorkloadComputeInstanceRestorePropertiesSchedulingLocalSsdRecoveryTimeoutToHclTerraform(struct!.localSsdRecoveryTimeout),
+      value: backupDrRestoreWorkloadComputeInstanceRestorePropertiesSchedulingMaxRunDurationToHclTerraform(struct!.localSsdRecoveryTimeout),
       isBlock: true,
       type: "list",
-      storageClassType: "BackupDrRestoreWorkloadComputeInstanceRestorePropertiesSchedulingLocalSsdRecoveryTimeoutList",
+      storageClassType: "BackupDrRestoreWorkloadComputeInstanceRestorePropertiesSchedulingMaxRunDurationList",
     },
     max_run_duration: {
       value: backupDrRestoreWorkloadComputeInstanceRestorePropertiesSchedulingMaxRunDurationToHclTerraform(struct!.maxRunDuration),
@@ -5056,7 +3980,7 @@ export class BackupDrRestoreWorkloadComputeInstanceRestorePropertiesSchedulingOu
   }
 
   // local_ssd_recovery_timeout - computed: false, optional: true, required: false
-  private _localSsdRecoveryTimeout = new BackupDrRestoreWorkloadComputeInstanceRestorePropertiesSchedulingLocalSsdRecoveryTimeoutOutputReference(this, "local_ssd_recovery_timeout");
+  private _localSsdRecoveryTimeout = new BackupDrRestoreWorkloadComputeInstanceRestorePropertiesSchedulingMaxRunDurationOutputReference(this, "local_ssd_recovery_timeout");
   public get localSsdRecoveryTimeout() {
     return this._localSsdRecoveryTimeout;
   }
@@ -5067,7 +3991,7 @@ export class BackupDrRestoreWorkloadComputeInstanceRestorePropertiesSchedulingOu
     this._localSsdRecoveryTimeout.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get localSsdRecoveryTimeoutInput() {
+  public get localSsdRecoveryTimeoutInput(): BackupDrRestoreWorkloadComputeInstanceRestorePropertiesSchedulingLocalSsdRecoveryTimeout | undefined {
     return this._localSsdRecoveryTimeout.internalValue;
   }
 
@@ -5667,8 +4591,8 @@ export function backupDrRestoreWorkloadComputeInstanceRestorePropertiesToTerrafo
     disks: cdktn.listMapper(backupDrRestoreWorkloadComputeInstanceRestorePropertiesDisksToTerraform, true)(struct!.disks),
     display_device: backupDrRestoreWorkloadComputeInstanceRestorePropertiesDisplayDeviceToTerraform(struct!.displayDevice),
     guest_accelerators: cdktn.listMapper(backupDrRestoreWorkloadComputeInstanceRestorePropertiesGuestAcceleratorsToTerraform, true)(struct!.guestAccelerators),
-    instance_encryption_key: backupDrRestoreWorkloadComputeInstanceRestorePropertiesInstanceEncryptionKeyToTerraform(struct!.instanceEncryptionKey),
-    labels: cdktn.listMapper(backupDrRestoreWorkloadComputeInstanceRestorePropertiesLabelsToTerraform, true)(struct!.labels),
+    instance_encryption_key: backupDrRestoreWorkloadDiskRestorePropertiesDiskEncryptionKeyToTerraform(struct!.instanceEncryptionKey),
+    labels: cdktn.listMapper(backupDrRestoreWorkloadDiskRestorePropertiesLabelsToTerraform, true)(struct!.labels),
     metadata: backupDrRestoreWorkloadComputeInstanceRestorePropertiesMetadataToTerraform(struct!.metadata),
     network_interfaces: cdktn.listMapper(backupDrRestoreWorkloadComputeInstanceRestorePropertiesNetworkInterfacesToTerraform, true)(struct!.networkInterfaces),
     network_performance_config: backupDrRestoreWorkloadComputeInstanceRestorePropertiesNetworkPerformanceConfigToTerraform(struct!.networkPerformanceConfig),
@@ -5784,16 +4708,16 @@ export function backupDrRestoreWorkloadComputeInstanceRestorePropertiesToHclTerr
       storageClassType: "BackupDrRestoreWorkloadComputeInstanceRestorePropertiesGuestAcceleratorsList",
     },
     instance_encryption_key: {
-      value: backupDrRestoreWorkloadComputeInstanceRestorePropertiesInstanceEncryptionKeyToHclTerraform(struct!.instanceEncryptionKey),
+      value: backupDrRestoreWorkloadDiskRestorePropertiesDiskEncryptionKeyToHclTerraform(struct!.instanceEncryptionKey),
       isBlock: true,
       type: "list",
-      storageClassType: "BackupDrRestoreWorkloadComputeInstanceRestorePropertiesInstanceEncryptionKeyList",
+      storageClassType: "BackupDrRestoreWorkloadDiskRestorePropertiesDiskEncryptionKeyList",
     },
     labels: {
-      value: cdktn.listMapperHcl(backupDrRestoreWorkloadComputeInstanceRestorePropertiesLabelsToHclTerraform, true)(struct!.labels),
+      value: cdktn.listMapperHcl(backupDrRestoreWorkloadDiskRestorePropertiesLabelsToHclTerraform, true)(struct!.labels),
       isBlock: true,
       type: "set",
-      storageClassType: "BackupDrRestoreWorkloadComputeInstanceRestorePropertiesLabelsList",
+      storageClassType: "BackupDrRestoreWorkloadDiskRestorePropertiesLabelsList",
     },
     metadata: {
       value: backupDrRestoreWorkloadComputeInstanceRestorePropertiesMetadataToHclTerraform(struct!.metadata),
@@ -6285,7 +5209,7 @@ export class BackupDrRestoreWorkloadComputeInstanceRestorePropertiesOutputRefere
   }
 
   // instance_encryption_key - computed: false, optional: true, required: false
-  private _instanceEncryptionKey = new BackupDrRestoreWorkloadComputeInstanceRestorePropertiesInstanceEncryptionKeyOutputReference(this, "instance_encryption_key");
+  private _instanceEncryptionKey = new BackupDrRestoreWorkloadDiskRestorePropertiesDiskEncryptionKeyOutputReference(this, "instance_encryption_key");
   public get instanceEncryptionKey() {
     return this._instanceEncryptionKey;
   }
@@ -6296,12 +5220,12 @@ export class BackupDrRestoreWorkloadComputeInstanceRestorePropertiesOutputRefere
     this._instanceEncryptionKey.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get instanceEncryptionKeyInput() {
+  public get instanceEncryptionKeyInput(): BackupDrRestoreWorkloadComputeInstanceRestorePropertiesInstanceEncryptionKey | undefined {
     return this._instanceEncryptionKey.internalValue;
   }
 
   // labels - computed: false, optional: true, required: false
-  private _labels = new BackupDrRestoreWorkloadComputeInstanceRestorePropertiesLabelsList(this, "labels", true);
+  private _labels = new BackupDrRestoreWorkloadDiskRestorePropertiesLabelsList(this, "labels", true);
   public get labels() {
     return this._labels;
   }
@@ -6312,7 +5236,7 @@ export class BackupDrRestoreWorkloadComputeInstanceRestorePropertiesOutputRefere
     this._labels.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get labelsInput() {
+  public get labelsInput(): BackupDrRestoreWorkloadComputeInstanceRestorePropertiesLabels[] | cdktn.IResolvable | undefined {
     return this._labels.internalValue;
   }
 
@@ -6465,134 +5389,12 @@ export interface BackupDrRestoreWorkloadComputeInstanceTargetEnvironment {
   readonly zone: string;
 }
 
-export function backupDrRestoreWorkloadComputeInstanceTargetEnvironmentToTerraform(struct?: BackupDrRestoreWorkloadComputeInstanceTargetEnvironmentOutputReference | BackupDrRestoreWorkloadComputeInstanceTargetEnvironment): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    project: cdktn.stringToTerraform(struct!.project),
-    use_project_service_account: cdktn.booleanToTerraform(struct!.useProjectServiceAccount),
-    zone: cdktn.stringToTerraform(struct!.zone),
-  }
+export function backupDrRestoreWorkloadComputeInstanceTargetEnvironmentToTerraform(struct?: BackupDrRestoreWorkloadDiskTargetEnvironmentOutputReference | BackupDrRestoreWorkloadComputeInstanceTargetEnvironment): any {
+  return backupDrRestoreWorkloadDiskTargetEnvironmentToTerraform(struct);
 }
 
-
-export function backupDrRestoreWorkloadComputeInstanceTargetEnvironmentToHclTerraform(struct?: BackupDrRestoreWorkloadComputeInstanceTargetEnvironmentOutputReference | BackupDrRestoreWorkloadComputeInstanceTargetEnvironment): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    project: {
-      value: cdktn.stringToHclTerraform(struct!.project),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    use_project_service_account: {
-      value: cdktn.booleanToHclTerraform(struct!.useProjectServiceAccount),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    zone: {
-      value: cdktn.stringToHclTerraform(struct!.zone),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BackupDrRestoreWorkloadComputeInstanceTargetEnvironmentOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): BackupDrRestoreWorkloadComputeInstanceTargetEnvironment | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._project !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.project = this._project;
-    }
-    if (this._useProjectServiceAccount !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.useProjectServiceAccount = this._useProjectServiceAccount;
-    }
-    if (this._zone !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.zone = this._zone;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BackupDrRestoreWorkloadComputeInstanceTargetEnvironment | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._project = undefined;
-      this._useProjectServiceAccount = undefined;
-      this._zone = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._project = value.project;
-      this._useProjectServiceAccount = value.useProjectServiceAccount;
-      this._zone = value.zone;
-    }
-  }
-
-  // project - computed: false, optional: false, required: true
-  private _project?: string; 
-  public get project() {
-    return this.getStringAttribute('project');
-  }
-  public set project(value: string) {
-    this._project = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get projectInput() {
-    return this._project;
-  }
-
-  // use_project_service_account - computed: false, optional: true, required: false
-  private _useProjectServiceAccount?: boolean | cdktn.IResolvable; 
-  public get useProjectServiceAccount() {
-    return this.getBooleanAttribute('use_project_service_account');
-  }
-  public set useProjectServiceAccount(value: boolean | cdktn.IResolvable) {
-    this._useProjectServiceAccount = value;
-  }
-  public resetUseProjectServiceAccount() {
-    this._useProjectServiceAccount = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get useProjectServiceAccountInput() {
-    return this._useProjectServiceAccount;
-  }
-
-  // zone - computed: false, optional: false, required: true
-  private _zone?: string; 
-  public get zone() {
-    return this.getStringAttribute('zone');
-  }
-  public set zone(value: string) {
-    this._zone = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get zoneInput() {
-    return this._zone;
-  }
+export function backupDrRestoreWorkloadComputeInstanceTargetEnvironmentToHclTerraform(struct?: BackupDrRestoreWorkloadDiskTargetEnvironmentOutputReference | BackupDrRestoreWorkloadComputeInstanceTargetEnvironment): any {
+  return backupDrRestoreWorkloadDiskTargetEnvironmentToHclTerraform(struct);
 }
 export interface BackupDrRestoreWorkloadDiskRestorePropertiesDiskEncryptionKey {
   /**
@@ -7053,139 +5855,11 @@ export interface BackupDrRestoreWorkloadDiskRestorePropertiesResourceManagerTags
 }
 
 export function backupDrRestoreWorkloadDiskRestorePropertiesResourceManagerTagsToTerraform(struct?: BackupDrRestoreWorkloadDiskRestorePropertiesResourceManagerTags | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    key: cdktn.stringToTerraform(struct!.key),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return backupDrRestoreWorkloadDiskRestorePropertiesLabelsToTerraform(struct);
 }
-
 
 export function backupDrRestoreWorkloadDiskRestorePropertiesResourceManagerTagsToHclTerraform(struct?: BackupDrRestoreWorkloadDiskRestorePropertiesResourceManagerTags | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BackupDrRestoreWorkloadDiskRestorePropertiesResourceManagerTagsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): BackupDrRestoreWorkloadDiskRestorePropertiesResourceManagerTags | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BackupDrRestoreWorkloadDiskRestorePropertiesResourceManagerTags | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._key = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._key = value.key;
-      this._value = value.value;
-    }
-  }
-
-  // key - computed: false, optional: false, required: true
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // value - computed: false, optional: true, required: false
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  public resetValue() {
-    this._value = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class BackupDrRestoreWorkloadDiskRestorePropertiesResourceManagerTagsList extends cdktn.ComplexList {
-  public internalValue? : BackupDrRestoreWorkloadDiskRestorePropertiesResourceManagerTags[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): BackupDrRestoreWorkloadDiskRestorePropertiesResourceManagerTagsOutputReference {
-    return new BackupDrRestoreWorkloadDiskRestorePropertiesResourceManagerTagsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return backupDrRestoreWorkloadDiskRestorePropertiesLabelsToHclTerraform(struct);
 }
 export interface BackupDrRestoreWorkloadDiskRestoreProperties {
   /**
@@ -7314,7 +5988,7 @@ export function backupDrRestoreWorkloadDiskRestorePropertiesToTerraform(struct?:
     disk_encryption_key: backupDrRestoreWorkloadDiskRestorePropertiesDiskEncryptionKeyToTerraform(struct!.diskEncryptionKey),
     guest_os_feature: cdktn.listMapper(backupDrRestoreWorkloadDiskRestorePropertiesGuestOsFeatureToTerraform, true)(struct!.guestOsFeature),
     labels: cdktn.listMapper(backupDrRestoreWorkloadDiskRestorePropertiesLabelsToTerraform, true)(struct!.labels),
-    resource_manager_tags: cdktn.listMapper(backupDrRestoreWorkloadDiskRestorePropertiesResourceManagerTagsToTerraform, true)(struct!.resourceManagerTags),
+    resource_manager_tags: cdktn.listMapper(backupDrRestoreWorkloadDiskRestorePropertiesLabelsToTerraform, true)(struct!.resourceManagerTags),
   }
 }
 
@@ -7422,10 +6096,10 @@ export function backupDrRestoreWorkloadDiskRestorePropertiesToHclTerraform(struc
       storageClassType: "BackupDrRestoreWorkloadDiskRestorePropertiesLabelsList",
     },
     resource_manager_tags: {
-      value: cdktn.listMapperHcl(backupDrRestoreWorkloadDiskRestorePropertiesResourceManagerTagsToHclTerraform, true)(struct!.resourceManagerTags),
+      value: cdktn.listMapperHcl(backupDrRestoreWorkloadDiskRestorePropertiesLabelsToHclTerraform, true)(struct!.resourceManagerTags),
       isBlock: true,
       type: "set",
-      storageClassType: "BackupDrRestoreWorkloadDiskRestorePropertiesResourceManagerTagsList",
+      storageClassType: "BackupDrRestoreWorkloadDiskRestorePropertiesLabelsList",
     },
   };
 
@@ -7809,7 +6483,7 @@ export class BackupDrRestoreWorkloadDiskRestorePropertiesOutputReference extends
   }
 
   // resource_manager_tags - computed: false, optional: true, required: false
-  private _resourceManagerTags = new BackupDrRestoreWorkloadDiskRestorePropertiesResourceManagerTagsList(this, "resource_manager_tags", true);
+  private _resourceManagerTags = new BackupDrRestoreWorkloadDiskRestorePropertiesLabelsList(this, "resource_manager_tags", true);
   public get resourceManagerTags() {
     return this._resourceManagerTags;
   }
@@ -7820,7 +6494,7 @@ export class BackupDrRestoreWorkloadDiskRestorePropertiesOutputReference extends
     this._resourceManagerTags.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get resourceManagerTagsInput() {
+  public get resourceManagerTagsInput(): BackupDrRestoreWorkloadDiskRestorePropertiesResourceManagerTags[] | cdktn.IResolvable | undefined {
     return this._resourceManagerTags.internalValue;
   }
 }
@@ -8528,7 +7202,7 @@ export class BackupDrRestoreWorkload extends cdktn.TerraformResource {
   }
 
   // compute_instance_target_environment - computed: false, optional: true, required: false
-  private _computeInstanceTargetEnvironment = new BackupDrRestoreWorkloadComputeInstanceTargetEnvironmentOutputReference(this, "compute_instance_target_environment");
+  private _computeInstanceTargetEnvironment = new BackupDrRestoreWorkloadDiskTargetEnvironmentOutputReference(this, "compute_instance_target_environment");
   public get computeInstanceTargetEnvironment() {
     return this._computeInstanceTargetEnvironment;
   }
@@ -8539,7 +7213,7 @@ export class BackupDrRestoreWorkload extends cdktn.TerraformResource {
     this._computeInstanceTargetEnvironment.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get computeInstanceTargetEnvironmentInput() {
+  public get computeInstanceTargetEnvironmentInput(): BackupDrRestoreWorkloadComputeInstanceTargetEnvironment | undefined {
     return this._computeInstanceTargetEnvironment.internalValue;
   }
 
@@ -8624,7 +7298,7 @@ export class BackupDrRestoreWorkload extends cdktn.TerraformResource {
       name: cdktn.stringToTerraform(this._name),
       request_id: cdktn.stringToTerraform(this._requestId),
       compute_instance_restore_properties: backupDrRestoreWorkloadComputeInstanceRestorePropertiesToTerraform(this._computeInstanceRestoreProperties.internalValue),
-      compute_instance_target_environment: backupDrRestoreWorkloadComputeInstanceTargetEnvironmentToTerraform(this._computeInstanceTargetEnvironment.internalValue),
+      compute_instance_target_environment: backupDrRestoreWorkloadDiskTargetEnvironmentToTerraform(this._computeInstanceTargetEnvironment.internalValue),
       disk_restore_properties: backupDrRestoreWorkloadDiskRestorePropertiesToTerraform(this._diskRestoreProperties.internalValue),
       disk_target_environment: backupDrRestoreWorkloadDiskTargetEnvironmentToTerraform(this._diskTargetEnvironment.internalValue),
       region_disk_target_environment: backupDrRestoreWorkloadRegionDiskTargetEnvironmentToTerraform(this._regionDiskTargetEnvironment.internalValue),
@@ -8701,10 +7375,10 @@ export class BackupDrRestoreWorkload extends cdktn.TerraformResource {
         storageClassType: "BackupDrRestoreWorkloadComputeInstanceRestorePropertiesList",
       },
       compute_instance_target_environment: {
-        value: backupDrRestoreWorkloadComputeInstanceTargetEnvironmentToHclTerraform(this._computeInstanceTargetEnvironment.internalValue),
+        value: backupDrRestoreWorkloadDiskTargetEnvironmentToHclTerraform(this._computeInstanceTargetEnvironment.internalValue),
         isBlock: true,
         type: "list",
-        storageClassType: "BackupDrRestoreWorkloadComputeInstanceTargetEnvironmentList",
+        storageClassType: "BackupDrRestoreWorkloadDiskTargetEnvironmentList",
       },
       disk_restore_properties: {
         value: backupDrRestoreWorkloadDiskRestorePropertiesToHclTerraform(this._diskRestoreProperties.internalValue),

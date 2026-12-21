@@ -1054,79 +1054,12 @@ export interface ApihubPluginInstanceAuthConfigOauth2ClientCredentialsConfigClie
   readonly secretVersion: string;
 }
 
-export function apihubPluginInstanceAuthConfigOauth2ClientCredentialsConfigClientSecretToTerraform(struct?: ApihubPluginInstanceAuthConfigOauth2ClientCredentialsConfigClientSecretOutputReference | ApihubPluginInstanceAuthConfigOauth2ClientCredentialsConfigClientSecret): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    secret_version: cdktn.stringToTerraform(struct!.secretVersion),
-  }
+export function apihubPluginInstanceAuthConfigOauth2ClientCredentialsConfigClientSecretToTerraform(struct?: ApihubPluginInstanceAuthConfigApiKeyConfigApiKeyOutputReference | ApihubPluginInstanceAuthConfigOauth2ClientCredentialsConfigClientSecret): any {
+  return apihubPluginInstanceAuthConfigApiKeyConfigApiKeyToTerraform(struct);
 }
 
-
-export function apihubPluginInstanceAuthConfigOauth2ClientCredentialsConfigClientSecretToHclTerraform(struct?: ApihubPluginInstanceAuthConfigOauth2ClientCredentialsConfigClientSecretOutputReference | ApihubPluginInstanceAuthConfigOauth2ClientCredentialsConfigClientSecret): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    secret_version: {
-      value: cdktn.stringToHclTerraform(struct!.secretVersion),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ApihubPluginInstanceAuthConfigOauth2ClientCredentialsConfigClientSecretOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ApihubPluginInstanceAuthConfigOauth2ClientCredentialsConfigClientSecret | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._secretVersion !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.secretVersion = this._secretVersion;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ApihubPluginInstanceAuthConfigOauth2ClientCredentialsConfigClientSecret | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._secretVersion = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._secretVersion = value.secretVersion;
-    }
-  }
-
-  // secret_version - computed: false, optional: false, required: true
-  private _secretVersion?: string; 
-  public get secretVersion() {
-    return this.getStringAttribute('secret_version');
-  }
-  public set secretVersion(value: string) {
-    this._secretVersion = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get secretVersionInput() {
-    return this._secretVersion;
-  }
+export function apihubPluginInstanceAuthConfigOauth2ClientCredentialsConfigClientSecretToHclTerraform(struct?: ApihubPluginInstanceAuthConfigApiKeyConfigApiKeyOutputReference | ApihubPluginInstanceAuthConfigOauth2ClientCredentialsConfigClientSecret): any {
+  return apihubPluginInstanceAuthConfigApiKeyConfigApiKeyToHclTerraform(struct);
 }
 export interface ApihubPluginInstanceAuthConfigOauth2ClientCredentialsConfig {
   /**
@@ -1150,7 +1083,7 @@ export function apihubPluginInstanceAuthConfigOauth2ClientCredentialsConfigToTer
   }
   return {
     client_id: cdktn.stringToTerraform(struct!.clientId),
-    client_secret: apihubPluginInstanceAuthConfigOauth2ClientCredentialsConfigClientSecretToTerraform(struct!.clientSecret),
+    client_secret: apihubPluginInstanceAuthConfigApiKeyConfigApiKeyToTerraform(struct!.clientSecret),
   }
 }
 
@@ -1168,10 +1101,10 @@ export function apihubPluginInstanceAuthConfigOauth2ClientCredentialsConfigToHcl
       storageClassType: "string",
     },
     client_secret: {
-      value: apihubPluginInstanceAuthConfigOauth2ClientCredentialsConfigClientSecretToHclTerraform(struct!.clientSecret),
+      value: apihubPluginInstanceAuthConfigApiKeyConfigApiKeyToHclTerraform(struct!.clientSecret),
       isBlock: true,
       type: "list",
-      storageClassType: "ApihubPluginInstanceAuthConfigOauth2ClientCredentialsConfigClientSecretList",
+      storageClassType: "ApihubPluginInstanceAuthConfigApiKeyConfigApiKeyList",
     },
   };
 
@@ -1231,7 +1164,7 @@ export class ApihubPluginInstanceAuthConfigOauth2ClientCredentialsConfigOutputRe
   }
 
   // client_secret - computed: false, optional: false, required: true
-  private _clientSecret = new ApihubPluginInstanceAuthConfigOauth2ClientCredentialsConfigClientSecretOutputReference(this, "client_secret");
+  private _clientSecret = new ApihubPluginInstanceAuthConfigApiKeyConfigApiKeyOutputReference(this, "client_secret");
   public get clientSecret() {
     return this._clientSecret;
   }
@@ -1239,7 +1172,7 @@ export class ApihubPluginInstanceAuthConfigOauth2ClientCredentialsConfigOutputRe
     this._clientSecret.internalValue = value;
   }
   // Temporarily expose input value. Use with caution.
-  public get clientSecretInput() {
+  public get clientSecretInput(): ApihubPluginInstanceAuthConfigOauth2ClientCredentialsConfigClientSecret | undefined {
     return this._clientSecret.internalValue;
   }
 }
@@ -1255,79 +1188,12 @@ export interface ApihubPluginInstanceAuthConfigUserPasswordConfigPassword {
   readonly secretVersion: string;
 }
 
-export function apihubPluginInstanceAuthConfigUserPasswordConfigPasswordToTerraform(struct?: ApihubPluginInstanceAuthConfigUserPasswordConfigPasswordOutputReference | ApihubPluginInstanceAuthConfigUserPasswordConfigPassword): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    secret_version: cdktn.stringToTerraform(struct!.secretVersion),
-  }
+export function apihubPluginInstanceAuthConfigUserPasswordConfigPasswordToTerraform(struct?: ApihubPluginInstanceAuthConfigApiKeyConfigApiKeyOutputReference | ApihubPluginInstanceAuthConfigUserPasswordConfigPassword): any {
+  return apihubPluginInstanceAuthConfigApiKeyConfigApiKeyToTerraform(struct);
 }
 
-
-export function apihubPluginInstanceAuthConfigUserPasswordConfigPasswordToHclTerraform(struct?: ApihubPluginInstanceAuthConfigUserPasswordConfigPasswordOutputReference | ApihubPluginInstanceAuthConfigUserPasswordConfigPassword): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    secret_version: {
-      value: cdktn.stringToHclTerraform(struct!.secretVersion),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ApihubPluginInstanceAuthConfigUserPasswordConfigPasswordOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ApihubPluginInstanceAuthConfigUserPasswordConfigPassword | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._secretVersion !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.secretVersion = this._secretVersion;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ApihubPluginInstanceAuthConfigUserPasswordConfigPassword | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._secretVersion = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._secretVersion = value.secretVersion;
-    }
-  }
-
-  // secret_version - computed: false, optional: false, required: true
-  private _secretVersion?: string; 
-  public get secretVersion() {
-    return this.getStringAttribute('secret_version');
-  }
-  public set secretVersion(value: string) {
-    this._secretVersion = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get secretVersionInput() {
-    return this._secretVersion;
-  }
+export function apihubPluginInstanceAuthConfigUserPasswordConfigPasswordToHclTerraform(struct?: ApihubPluginInstanceAuthConfigApiKeyConfigApiKeyOutputReference | ApihubPluginInstanceAuthConfigUserPasswordConfigPassword): any {
+  return apihubPluginInstanceAuthConfigApiKeyConfigApiKeyToHclTerraform(struct);
 }
 export interface ApihubPluginInstanceAuthConfigUserPasswordConfig {
   /**
@@ -1351,7 +1217,7 @@ export function apihubPluginInstanceAuthConfigUserPasswordConfigToTerraform(stru
   }
   return {
     username: cdktn.stringToTerraform(struct!.username),
-    password: apihubPluginInstanceAuthConfigUserPasswordConfigPasswordToTerraform(struct!.password),
+    password: apihubPluginInstanceAuthConfigApiKeyConfigApiKeyToTerraform(struct!.password),
   }
 }
 
@@ -1369,10 +1235,10 @@ export function apihubPluginInstanceAuthConfigUserPasswordConfigToHclTerraform(s
       storageClassType: "string",
     },
     password: {
-      value: apihubPluginInstanceAuthConfigUserPasswordConfigPasswordToHclTerraform(struct!.password),
+      value: apihubPluginInstanceAuthConfigApiKeyConfigApiKeyToHclTerraform(struct!.password),
       isBlock: true,
       type: "list",
-      storageClassType: "ApihubPluginInstanceAuthConfigUserPasswordConfigPasswordList",
+      storageClassType: "ApihubPluginInstanceAuthConfigApiKeyConfigApiKeyList",
     },
   };
 
@@ -1432,7 +1298,7 @@ export class ApihubPluginInstanceAuthConfigUserPasswordConfigOutputReference ext
   }
 
   // password - computed: false, optional: false, required: true
-  private _password = new ApihubPluginInstanceAuthConfigUserPasswordConfigPasswordOutputReference(this, "password");
+  private _password = new ApihubPluginInstanceAuthConfigApiKeyConfigApiKeyOutputReference(this, "password");
   public get password() {
     return this._password;
   }
@@ -1440,7 +1306,7 @@ export class ApihubPluginInstanceAuthConfigUserPasswordConfigOutputReference ext
     this._password.internalValue = value;
   }
   // Temporarily expose input value. Use with caution.
-  public get passwordInput() {
+  public get passwordInput(): ApihubPluginInstanceAuthConfigUserPasswordConfigPassword | undefined {
     return this._password.internalValue;
   }
 }

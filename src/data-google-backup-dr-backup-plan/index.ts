@@ -398,76 +398,11 @@ export interface DataGoogleBackupDrBackupPlanComputeInstanceBackupPlanProperties
 }
 
 export function dataGoogleBackupDrBackupPlanComputeInstanceBackupPlanPropertiesToTerraform(struct?: DataGoogleBackupDrBackupPlanComputeInstanceBackupPlanProperties): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataGoogleBackupDrBackupPlanDiskBackupPlanPropertiesToTerraform(struct);
 }
-
 
 export function dataGoogleBackupDrBackupPlanComputeInstanceBackupPlanPropertiesToHclTerraform(struct?: DataGoogleBackupDrBackupPlanComputeInstanceBackupPlanProperties): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataGoogleBackupDrBackupPlanComputeInstanceBackupPlanPropertiesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataGoogleBackupDrBackupPlanComputeInstanceBackupPlanProperties | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataGoogleBackupDrBackupPlanComputeInstanceBackupPlanProperties | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // guest_flush - computed: true, optional: false, required: false
-  public get guestFlush() {
-    return this.getBooleanAttribute('guest_flush');
-  }
-}
-
-export class DataGoogleBackupDrBackupPlanComputeInstanceBackupPlanPropertiesList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataGoogleBackupDrBackupPlanComputeInstanceBackupPlanPropertiesOutputReference {
-    return new DataGoogleBackupDrBackupPlanComputeInstanceBackupPlanPropertiesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataGoogleBackupDrBackupPlanDiskBackupPlanPropertiesToHclTerraform(struct);
 }
 export interface DataGoogleBackupDrBackupPlanDiskBackupPlanProperties {
 }
@@ -636,7 +571,7 @@ export class DataGoogleBackupDrBackupPlan extends cdktn.TerraformDataSource {
   }
 
   // compute_instance_backup_plan_properties - computed: true, optional: false, required: false
-  private _computeInstanceBackupPlanProperties = new DataGoogleBackupDrBackupPlanComputeInstanceBackupPlanPropertiesList(this, "compute_instance_backup_plan_properties", false);
+  private _computeInstanceBackupPlanProperties = new DataGoogleBackupDrBackupPlanDiskBackupPlanPropertiesList(this, "compute_instance_backup_plan_properties", false);
   public get computeInstanceBackupPlanProperties() {
     return this._computeInstanceBackupPlanProperties;
   }

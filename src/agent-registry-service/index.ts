@@ -453,108 +453,12 @@ export interface AgentRegistryServiceMcpServerSpec {
   readonly type: string;
 }
 
-export function agentRegistryServiceMcpServerSpecToTerraform(struct?: AgentRegistryServiceMcpServerSpecOutputReference | AgentRegistryServiceMcpServerSpec): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    content: cdktn.stringToTerraform(struct!.content),
-    type: cdktn.stringToTerraform(struct!.type),
-  }
+export function agentRegistryServiceMcpServerSpecToTerraform(struct?: AgentRegistryServiceAgentSpecOutputReference | AgentRegistryServiceMcpServerSpec): any {
+  return agentRegistryServiceAgentSpecToTerraform(struct);
 }
 
-
-export function agentRegistryServiceMcpServerSpecToHclTerraform(struct?: AgentRegistryServiceMcpServerSpecOutputReference | AgentRegistryServiceMcpServerSpec): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    content: {
-      value: cdktn.stringToHclTerraform(struct!.content),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    type: {
-      value: cdktn.stringToHclTerraform(struct!.type),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AgentRegistryServiceMcpServerSpecOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): AgentRegistryServiceMcpServerSpec | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._content !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.content = this._content;
-    }
-    if (this._type !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.type = this._type;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AgentRegistryServiceMcpServerSpec | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._content = undefined;
-      this._type = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._content = value.content;
-      this._type = value.type;
-    }
-  }
-
-  // content - computed: false, optional: true, required: false
-  private _content?: string; 
-  public get content() {
-    return this.getStringAttribute('content');
-  }
-  public set content(value: string) {
-    this._content = value;
-  }
-  public resetContent() {
-    this._content = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get contentInput() {
-    return this._content;
-  }
-
-  // type - computed: false, optional: false, required: true
-  private _type?: string; 
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-  public set type(value: string) {
-    this._type = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typeInput() {
-    return this._type;
-  }
+export function agentRegistryServiceMcpServerSpecToHclTerraform(struct?: AgentRegistryServiceAgentSpecOutputReference | AgentRegistryServiceMcpServerSpec): any {
+  return agentRegistryServiceAgentSpecToHclTerraform(struct);
 }
 export interface AgentRegistryServiceTimeouts {
   /**
@@ -961,7 +865,7 @@ export class AgentRegistryService extends cdktn.TerraformResource {
   }
 
   // mcp_server_spec - computed: false, optional: true, required: false
-  private _mcpServerSpec = new AgentRegistryServiceMcpServerSpecOutputReference(this, "mcp_server_spec");
+  private _mcpServerSpec = new AgentRegistryServiceAgentSpecOutputReference(this, "mcp_server_spec");
   public get mcpServerSpec() {
     return this._mcpServerSpec;
   }
@@ -972,7 +876,7 @@ export class AgentRegistryService extends cdktn.TerraformResource {
     this._mcpServerSpec.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get mcpServerSpecInput() {
+  public get mcpServerSpecInput(): AgentRegistryServiceMcpServerSpec | undefined {
     return this._mcpServerSpec.internalValue;
   }
 
@@ -1008,7 +912,7 @@ export class AgentRegistryService extends cdktn.TerraformResource {
       agent_spec: agentRegistryServiceAgentSpecToTerraform(this._agentSpec.internalValue),
       endpoint_spec: agentRegistryServiceEndpointSpecToTerraform(this._endpointSpec.internalValue),
       interfaces: cdktn.listMapper(agentRegistryServiceInterfacesToTerraform, true)(this._interfaces.internalValue),
-      mcp_server_spec: agentRegistryServiceMcpServerSpecToTerraform(this._mcpServerSpec.internalValue),
+      mcp_server_spec: agentRegistryServiceAgentSpecToTerraform(this._mcpServerSpec.internalValue),
       timeouts: agentRegistryServiceTimeoutsToTerraform(this._timeouts.internalValue),
     };
   }
@@ -1076,10 +980,10 @@ export class AgentRegistryService extends cdktn.TerraformResource {
         storageClassType: "AgentRegistryServiceInterfacesList",
       },
       mcp_server_spec: {
-        value: agentRegistryServiceMcpServerSpecToHclTerraform(this._mcpServerSpec.internalValue),
+        value: agentRegistryServiceAgentSpecToHclTerraform(this._mcpServerSpec.internalValue),
         isBlock: true,
         type: "list",
-        storageClassType: "AgentRegistryServiceMcpServerSpecList",
+        storageClassType: "AgentRegistryServiceAgentSpecList",
       },
       timeouts: {
         value: agentRegistryServiceTimeoutsToHclTerraform(this._timeouts.internalValue),

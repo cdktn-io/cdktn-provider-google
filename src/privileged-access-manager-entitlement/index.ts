@@ -1237,51 +1237,12 @@ export class PrivilegedAccessManagerEntitlementRequesterJustificationConfigNotMa
 export interface PrivilegedAccessManagerEntitlementRequesterJustificationConfigUnstructured {
 }
 
-export function privilegedAccessManagerEntitlementRequesterJustificationConfigUnstructuredToTerraform(struct?: PrivilegedAccessManagerEntitlementRequesterJustificationConfigUnstructuredOutputReference | PrivilegedAccessManagerEntitlementRequesterJustificationConfigUnstructured): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+export function privilegedAccessManagerEntitlementRequesterJustificationConfigUnstructuredToTerraform(struct?: PrivilegedAccessManagerEntitlementRequesterJustificationConfigNotMandatoryOutputReference | PrivilegedAccessManagerEntitlementRequesterJustificationConfigUnstructured): any {
+  return privilegedAccessManagerEntitlementRequesterJustificationConfigNotMandatoryToTerraform(struct);
 }
 
-
-export function privilegedAccessManagerEntitlementRequesterJustificationConfigUnstructuredToHclTerraform(struct?: PrivilegedAccessManagerEntitlementRequesterJustificationConfigUnstructuredOutputReference | PrivilegedAccessManagerEntitlementRequesterJustificationConfigUnstructured): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class PrivilegedAccessManagerEntitlementRequesterJustificationConfigUnstructuredOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): PrivilegedAccessManagerEntitlementRequesterJustificationConfigUnstructured | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: PrivilegedAccessManagerEntitlementRequesterJustificationConfigUnstructured | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
+export function privilegedAccessManagerEntitlementRequesterJustificationConfigUnstructuredToHclTerraform(struct?: PrivilegedAccessManagerEntitlementRequesterJustificationConfigNotMandatoryOutputReference | PrivilegedAccessManagerEntitlementRequesterJustificationConfigUnstructured): any {
+  return privilegedAccessManagerEntitlementRequesterJustificationConfigNotMandatoryToHclTerraform(struct);
 }
 export interface PrivilegedAccessManagerEntitlementRequesterJustificationConfig {
   /**
@@ -1305,7 +1266,7 @@ export function privilegedAccessManagerEntitlementRequesterJustificationConfigTo
   }
   return {
     not_mandatory: privilegedAccessManagerEntitlementRequesterJustificationConfigNotMandatoryToTerraform(struct!.notMandatory),
-    unstructured: privilegedAccessManagerEntitlementRequesterJustificationConfigUnstructuredToTerraform(struct!.unstructured),
+    unstructured: privilegedAccessManagerEntitlementRequesterJustificationConfigNotMandatoryToTerraform(struct!.unstructured),
   }
 }
 
@@ -1323,10 +1284,10 @@ export function privilegedAccessManagerEntitlementRequesterJustificationConfigTo
       storageClassType: "PrivilegedAccessManagerEntitlementRequesterJustificationConfigNotMandatoryList",
     },
     unstructured: {
-      value: privilegedAccessManagerEntitlementRequesterJustificationConfigUnstructuredToHclTerraform(struct!.unstructured),
+      value: privilegedAccessManagerEntitlementRequesterJustificationConfigNotMandatoryToHclTerraform(struct!.unstructured),
       isBlock: true,
       type: "list",
-      storageClassType: "PrivilegedAccessManagerEntitlementRequesterJustificationConfigUnstructuredList",
+      storageClassType: "PrivilegedAccessManagerEntitlementRequesterJustificationConfigNotMandatoryList",
     },
   };
 
@@ -1389,7 +1350,7 @@ export class PrivilegedAccessManagerEntitlementRequesterJustificationConfigOutpu
   }
 
   // unstructured - computed: false, optional: true, required: false
-  private _unstructured = new PrivilegedAccessManagerEntitlementRequesterJustificationConfigUnstructuredOutputReference(this, "unstructured");
+  private _unstructured = new PrivilegedAccessManagerEntitlementRequesterJustificationConfigNotMandatoryOutputReference(this, "unstructured");
   public get unstructured() {
     return this._unstructured;
   }
@@ -1400,7 +1361,7 @@ export class PrivilegedAccessManagerEntitlementRequesterJustificationConfigOutpu
     this._unstructured.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get unstructuredInput() {
+  public get unstructuredInput(): PrivilegedAccessManagerEntitlementRequesterJustificationConfigUnstructured | undefined {
     return this._unstructured.internalValue;
   }
 }

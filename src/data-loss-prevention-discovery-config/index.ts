@@ -439,140 +439,12 @@ export interface DataLossPreventionDiscoveryConfigActionsExportDataSampleFinding
   readonly tableId?: string;
 }
 
-export function dataLossPreventionDiscoveryConfigActionsExportDataSampleFindingsTableToTerraform(struct?: DataLossPreventionDiscoveryConfigActionsExportDataSampleFindingsTableOutputReference | DataLossPreventionDiscoveryConfigActionsExportDataSampleFindingsTable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    dataset_id: cdktn.stringToTerraform(struct!.datasetId),
-    project_id: cdktn.stringToTerraform(struct!.projectId),
-    table_id: cdktn.stringToTerraform(struct!.tableId),
-  }
+export function dataLossPreventionDiscoveryConfigActionsExportDataSampleFindingsTableToTerraform(struct?: DataLossPreventionDiscoveryConfigActionsExportDataProfileTableOutputReference | DataLossPreventionDiscoveryConfigActionsExportDataSampleFindingsTable): any {
+  return dataLossPreventionDiscoveryConfigActionsExportDataProfileTableToTerraform(struct);
 }
 
-
-export function dataLossPreventionDiscoveryConfigActionsExportDataSampleFindingsTableToHclTerraform(struct?: DataLossPreventionDiscoveryConfigActionsExportDataSampleFindingsTableOutputReference | DataLossPreventionDiscoveryConfigActionsExportDataSampleFindingsTable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    dataset_id: {
-      value: cdktn.stringToHclTerraform(struct!.datasetId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    project_id: {
-      value: cdktn.stringToHclTerraform(struct!.projectId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    table_id: {
-      value: cdktn.stringToHclTerraform(struct!.tableId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DataLossPreventionDiscoveryConfigActionsExportDataSampleFindingsTableOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DataLossPreventionDiscoveryConfigActionsExportDataSampleFindingsTable | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._datasetId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.datasetId = this._datasetId;
-    }
-    if (this._projectId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.projectId = this._projectId;
-    }
-    if (this._tableId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.tableId = this._tableId;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataLossPreventionDiscoveryConfigActionsExportDataSampleFindingsTable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._datasetId = undefined;
-      this._projectId = undefined;
-      this._tableId = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._datasetId = value.datasetId;
-      this._projectId = value.projectId;
-      this._tableId = value.tableId;
-    }
-  }
-
-  // dataset_id - computed: false, optional: true, required: false
-  private _datasetId?: string; 
-  public get datasetId() {
-    return this.getStringAttribute('dataset_id');
-  }
-  public set datasetId(value: string) {
-    this._datasetId = value;
-  }
-  public resetDatasetId() {
-    this._datasetId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get datasetIdInput() {
-    return this._datasetId;
-  }
-
-  // project_id - computed: false, optional: true, required: false
-  private _projectId?: string; 
-  public get projectId() {
-    return this.getStringAttribute('project_id');
-  }
-  public set projectId(value: string) {
-    this._projectId = value;
-  }
-  public resetProjectId() {
-    this._projectId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get projectIdInput() {
-    return this._projectId;
-  }
-
-  // table_id - computed: false, optional: true, required: false
-  private _tableId?: string; 
-  public get tableId() {
-    return this.getStringAttribute('table_id');
-  }
-  public set tableId(value: string) {
-    this._tableId = value;
-  }
-  public resetTableId() {
-    this._tableId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get tableIdInput() {
-    return this._tableId;
-  }
+export function dataLossPreventionDiscoveryConfigActionsExportDataSampleFindingsTableToHclTerraform(struct?: DataLossPreventionDiscoveryConfigActionsExportDataProfileTableOutputReference | DataLossPreventionDiscoveryConfigActionsExportDataSampleFindingsTable): any {
+  return dataLossPreventionDiscoveryConfigActionsExportDataProfileTableToHclTerraform(struct);
 }
 export interface DataLossPreventionDiscoveryConfigActionsExportData {
   /**
@@ -596,7 +468,7 @@ export function dataLossPreventionDiscoveryConfigActionsExportDataToTerraform(st
   }
   return {
     profile_table: dataLossPreventionDiscoveryConfigActionsExportDataProfileTableToTerraform(struct!.profileTable),
-    sample_findings_table: dataLossPreventionDiscoveryConfigActionsExportDataSampleFindingsTableToTerraform(struct!.sampleFindingsTable),
+    sample_findings_table: dataLossPreventionDiscoveryConfigActionsExportDataProfileTableToTerraform(struct!.sampleFindingsTable),
   }
 }
 
@@ -614,10 +486,10 @@ export function dataLossPreventionDiscoveryConfigActionsExportDataToHclTerraform
       storageClassType: "DataLossPreventionDiscoveryConfigActionsExportDataProfileTableList",
     },
     sample_findings_table: {
-      value: dataLossPreventionDiscoveryConfigActionsExportDataSampleFindingsTableToHclTerraform(struct!.sampleFindingsTable),
+      value: dataLossPreventionDiscoveryConfigActionsExportDataProfileTableToHclTerraform(struct!.sampleFindingsTable),
       isBlock: true,
       type: "list",
-      storageClassType: "DataLossPreventionDiscoveryConfigActionsExportDataSampleFindingsTableList",
+      storageClassType: "DataLossPreventionDiscoveryConfigActionsExportDataProfileTableList",
     },
   };
 
@@ -680,7 +552,7 @@ export class DataLossPreventionDiscoveryConfigActionsExportDataOutputReference e
   }
 
   // sample_findings_table - computed: false, optional: true, required: false
-  private _sampleFindingsTable = new DataLossPreventionDiscoveryConfigActionsExportDataSampleFindingsTableOutputReference(this, "sample_findings_table");
+  private _sampleFindingsTable = new DataLossPreventionDiscoveryConfigActionsExportDataProfileTableOutputReference(this, "sample_findings_table");
   public get sampleFindingsTable() {
     return this._sampleFindingsTable;
   }
@@ -691,7 +563,7 @@ export class DataLossPreventionDiscoveryConfigActionsExportDataOutputReference e
     this._sampleFindingsTable.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get sampleFindingsTableInput() {
+  public get sampleFindingsTableInput(): DataLossPreventionDiscoveryConfigActionsExportDataSampleFindingsTable | undefined {
     return this._sampleFindingsTable.internalValue;
   }
 }
@@ -1249,100 +1121,22 @@ export class DataLossPreventionDiscoveryConfigActionsPubSubNotificationOutputRef
 export interface DataLossPreventionDiscoveryConfigActionsPublishToChronicle {
 }
 
-export function dataLossPreventionDiscoveryConfigActionsPublishToChronicleToTerraform(struct?: DataLossPreventionDiscoveryConfigActionsPublishToChronicleOutputReference | DataLossPreventionDiscoveryConfigActionsPublishToChronicle): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+export function dataLossPreventionDiscoveryConfigActionsPublishToChronicleToTerraform(struct?: DataLossPreventionDiscoveryConfigActionsPublishToSccOutputReference | DataLossPreventionDiscoveryConfigActionsPublishToChronicle): any {
+  return dataLossPreventionDiscoveryConfigActionsPublishToSccToTerraform(struct);
 }
 
-
-export function dataLossPreventionDiscoveryConfigActionsPublishToChronicleToHclTerraform(struct?: DataLossPreventionDiscoveryConfigActionsPublishToChronicleOutputReference | DataLossPreventionDiscoveryConfigActionsPublishToChronicle): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataLossPreventionDiscoveryConfigActionsPublishToChronicleOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DataLossPreventionDiscoveryConfigActionsPublishToChronicle | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataLossPreventionDiscoveryConfigActionsPublishToChronicle | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
+export function dataLossPreventionDiscoveryConfigActionsPublishToChronicleToHclTerraform(struct?: DataLossPreventionDiscoveryConfigActionsPublishToSccOutputReference | DataLossPreventionDiscoveryConfigActionsPublishToChronicle): any {
+  return dataLossPreventionDiscoveryConfigActionsPublishToSccToHclTerraform(struct);
 }
 export interface DataLossPreventionDiscoveryConfigActionsPublishToDataplexCatalog {
 }
 
-export function dataLossPreventionDiscoveryConfigActionsPublishToDataplexCatalogToTerraform(struct?: DataLossPreventionDiscoveryConfigActionsPublishToDataplexCatalogOutputReference | DataLossPreventionDiscoveryConfigActionsPublishToDataplexCatalog): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+export function dataLossPreventionDiscoveryConfigActionsPublishToDataplexCatalogToTerraform(struct?: DataLossPreventionDiscoveryConfigActionsPublishToSccOutputReference | DataLossPreventionDiscoveryConfigActionsPublishToDataplexCatalog): any {
+  return dataLossPreventionDiscoveryConfigActionsPublishToSccToTerraform(struct);
 }
 
-
-export function dataLossPreventionDiscoveryConfigActionsPublishToDataplexCatalogToHclTerraform(struct?: DataLossPreventionDiscoveryConfigActionsPublishToDataplexCatalogOutputReference | DataLossPreventionDiscoveryConfigActionsPublishToDataplexCatalog): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataLossPreventionDiscoveryConfigActionsPublishToDataplexCatalogOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DataLossPreventionDiscoveryConfigActionsPublishToDataplexCatalog | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataLossPreventionDiscoveryConfigActionsPublishToDataplexCatalog | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
+export function dataLossPreventionDiscoveryConfigActionsPublishToDataplexCatalogToHclTerraform(struct?: DataLossPreventionDiscoveryConfigActionsPublishToSccOutputReference | DataLossPreventionDiscoveryConfigActionsPublishToDataplexCatalog): any {
+  return dataLossPreventionDiscoveryConfigActionsPublishToSccToHclTerraform(struct);
 }
 export interface DataLossPreventionDiscoveryConfigActionsPublishToScc {
 }
@@ -1918,8 +1712,8 @@ export function dataLossPreventionDiscoveryConfigActionsToTerraform(struct?: Dat
   return {
     export_data: dataLossPreventionDiscoveryConfigActionsExportDataToTerraform(struct!.exportData),
     pub_sub_notification: dataLossPreventionDiscoveryConfigActionsPubSubNotificationToTerraform(struct!.pubSubNotification),
-    publish_to_chronicle: dataLossPreventionDiscoveryConfigActionsPublishToChronicleToTerraform(struct!.publishToChronicle),
-    publish_to_dataplex_catalog: dataLossPreventionDiscoveryConfigActionsPublishToDataplexCatalogToTerraform(struct!.publishToDataplexCatalog),
+    publish_to_chronicle: dataLossPreventionDiscoveryConfigActionsPublishToSccToTerraform(struct!.publishToChronicle),
+    publish_to_dataplex_catalog: dataLossPreventionDiscoveryConfigActionsPublishToSccToTerraform(struct!.publishToDataplexCatalog),
     publish_to_scc: dataLossPreventionDiscoveryConfigActionsPublishToSccToTerraform(struct!.publishToScc),
     tag_resources: dataLossPreventionDiscoveryConfigActionsTagResourcesToTerraform(struct!.tagResources),
   }
@@ -1945,16 +1739,16 @@ export function dataLossPreventionDiscoveryConfigActionsToHclTerraform(struct?: 
       storageClassType: "DataLossPreventionDiscoveryConfigActionsPubSubNotificationList",
     },
     publish_to_chronicle: {
-      value: dataLossPreventionDiscoveryConfigActionsPublishToChronicleToHclTerraform(struct!.publishToChronicle),
+      value: dataLossPreventionDiscoveryConfigActionsPublishToSccToHclTerraform(struct!.publishToChronicle),
       isBlock: true,
       type: "list",
-      storageClassType: "DataLossPreventionDiscoveryConfigActionsPublishToChronicleList",
+      storageClassType: "DataLossPreventionDiscoveryConfigActionsPublishToSccList",
     },
     publish_to_dataplex_catalog: {
-      value: dataLossPreventionDiscoveryConfigActionsPublishToDataplexCatalogToHclTerraform(struct!.publishToDataplexCatalog),
+      value: dataLossPreventionDiscoveryConfigActionsPublishToSccToHclTerraform(struct!.publishToDataplexCatalog),
       isBlock: true,
       type: "list",
-      storageClassType: "DataLossPreventionDiscoveryConfigActionsPublishToDataplexCatalogList",
+      storageClassType: "DataLossPreventionDiscoveryConfigActionsPublishToSccList",
     },
     publish_to_scc: {
       value: dataLossPreventionDiscoveryConfigActionsPublishToSccToHclTerraform(struct!.publishToScc),
@@ -2081,7 +1875,7 @@ export class DataLossPreventionDiscoveryConfigActionsOutputReference extends cdk
   }
 
   // publish_to_chronicle - computed: false, optional: true, required: false
-  private _publishToChronicle = new DataLossPreventionDiscoveryConfigActionsPublishToChronicleOutputReference(this, "publish_to_chronicle");
+  private _publishToChronicle = new DataLossPreventionDiscoveryConfigActionsPublishToSccOutputReference(this, "publish_to_chronicle");
   public get publishToChronicle() {
     return this._publishToChronicle;
   }
@@ -2092,12 +1886,12 @@ export class DataLossPreventionDiscoveryConfigActionsOutputReference extends cdk
     this._publishToChronicle.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get publishToChronicleInput() {
+  public get publishToChronicleInput(): DataLossPreventionDiscoveryConfigActionsPublishToChronicle | undefined {
     return this._publishToChronicle.internalValue;
   }
 
   // publish_to_dataplex_catalog - computed: false, optional: true, required: false
-  private _publishToDataplexCatalog = new DataLossPreventionDiscoveryConfigActionsPublishToDataplexCatalogOutputReference(this, "publish_to_dataplex_catalog");
+  private _publishToDataplexCatalog = new DataLossPreventionDiscoveryConfigActionsPublishToSccOutputReference(this, "publish_to_dataplex_catalog");
   public get publishToDataplexCatalog() {
     return this._publishToDataplexCatalog;
   }
@@ -2108,7 +1902,7 @@ export class DataLossPreventionDiscoveryConfigActionsOutputReference extends cdk
     this._publishToDataplexCatalog.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get publishToDataplexCatalogInput() {
+  public get publishToDataplexCatalogInput(): DataLossPreventionDiscoveryConfigActionsPublishToDataplexCatalog | undefined {
     return this._publishToDataplexCatalog.internalValue;
   }
 
@@ -2714,111 +2508,12 @@ export interface DataLossPreventionDiscoveryConfigTargetsBigQueryTargetCadenceSc
   readonly types?: string[];
 }
 
-export function dataLossPreventionDiscoveryConfigTargetsBigQueryTargetCadenceSchemaModifiedCadenceToTerraform(struct?: DataLossPreventionDiscoveryConfigTargetsBigQueryTargetCadenceSchemaModifiedCadenceOutputReference | DataLossPreventionDiscoveryConfigTargetsBigQueryTargetCadenceSchemaModifiedCadence): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    frequency: cdktn.stringToTerraform(struct!.frequency),
-    types: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.types),
-  }
+export function dataLossPreventionDiscoveryConfigTargetsBigQueryTargetCadenceSchemaModifiedCadenceToTerraform(struct?: DataLossPreventionDiscoveryConfigTargetsBigQueryTargetCadenceTableModifiedCadenceOutputReference | DataLossPreventionDiscoveryConfigTargetsBigQueryTargetCadenceSchemaModifiedCadence): any {
+  return dataLossPreventionDiscoveryConfigTargetsBigQueryTargetCadenceTableModifiedCadenceToTerraform(struct);
 }
 
-
-export function dataLossPreventionDiscoveryConfigTargetsBigQueryTargetCadenceSchemaModifiedCadenceToHclTerraform(struct?: DataLossPreventionDiscoveryConfigTargetsBigQueryTargetCadenceSchemaModifiedCadenceOutputReference | DataLossPreventionDiscoveryConfigTargetsBigQueryTargetCadenceSchemaModifiedCadence): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    frequency: {
-      value: cdktn.stringToHclTerraform(struct!.frequency),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    types: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.types),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DataLossPreventionDiscoveryConfigTargetsBigQueryTargetCadenceSchemaModifiedCadenceOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DataLossPreventionDiscoveryConfigTargetsBigQueryTargetCadenceSchemaModifiedCadence | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._frequency !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.frequency = this._frequency;
-    }
-    if (this._types !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.types = this._types;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataLossPreventionDiscoveryConfigTargetsBigQueryTargetCadenceSchemaModifiedCadence | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._frequency = undefined;
-      this._types = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._frequency = value.frequency;
-      this._types = value.types;
-    }
-  }
-
-  // frequency - computed: false, optional: true, required: false
-  private _frequency?: string; 
-  public get frequency() {
-    return this.getStringAttribute('frequency');
-  }
-  public set frequency(value: string) {
-    this._frequency = value;
-  }
-  public resetFrequency() {
-    this._frequency = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get frequencyInput() {
-    return this._frequency;
-  }
-
-  // types - computed: false, optional: true, required: false
-  private _types?: string[]; 
-  public get types() {
-    return this.getListAttribute('types');
-  }
-  public set types(value: string[]) {
-    this._types = value;
-  }
-  public resetTypes() {
-    this._types = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typesInput() {
-    return this._types;
-  }
+export function dataLossPreventionDiscoveryConfigTargetsBigQueryTargetCadenceSchemaModifiedCadenceToHclTerraform(struct?: DataLossPreventionDiscoveryConfigTargetsBigQueryTargetCadenceTableModifiedCadenceOutputReference | DataLossPreventionDiscoveryConfigTargetsBigQueryTargetCadenceSchemaModifiedCadence): any {
+  return dataLossPreventionDiscoveryConfigTargetsBigQueryTargetCadenceTableModifiedCadenceToHclTerraform(struct);
 }
 export interface DataLossPreventionDiscoveryConfigTargetsBigQueryTargetCadenceTableModifiedCadence {
   /**
@@ -2976,7 +2671,7 @@ export function dataLossPreventionDiscoveryConfigTargetsBigQueryTargetCadenceToT
   return {
     refresh_frequency: cdktn.stringToTerraform(struct!.refreshFrequency),
     inspect_template_modified_cadence: dataLossPreventionDiscoveryConfigTargetsBigQueryTargetCadenceInspectTemplateModifiedCadenceToTerraform(struct!.inspectTemplateModifiedCadence),
-    schema_modified_cadence: dataLossPreventionDiscoveryConfigTargetsBigQueryTargetCadenceSchemaModifiedCadenceToTerraform(struct!.schemaModifiedCadence),
+    schema_modified_cadence: dataLossPreventionDiscoveryConfigTargetsBigQueryTargetCadenceTableModifiedCadenceToTerraform(struct!.schemaModifiedCadence),
     table_modified_cadence: dataLossPreventionDiscoveryConfigTargetsBigQueryTargetCadenceTableModifiedCadenceToTerraform(struct!.tableModifiedCadence),
   }
 }
@@ -3001,10 +2696,10 @@ export function dataLossPreventionDiscoveryConfigTargetsBigQueryTargetCadenceToH
       storageClassType: "DataLossPreventionDiscoveryConfigTargetsBigQueryTargetCadenceInspectTemplateModifiedCadenceList",
     },
     schema_modified_cadence: {
-      value: dataLossPreventionDiscoveryConfigTargetsBigQueryTargetCadenceSchemaModifiedCadenceToHclTerraform(struct!.schemaModifiedCadence),
+      value: dataLossPreventionDiscoveryConfigTargetsBigQueryTargetCadenceTableModifiedCadenceToHclTerraform(struct!.schemaModifiedCadence),
       isBlock: true,
       type: "list",
-      storageClassType: "DataLossPreventionDiscoveryConfigTargetsBigQueryTargetCadenceSchemaModifiedCadenceList",
+      storageClassType: "DataLossPreventionDiscoveryConfigTargetsBigQueryTargetCadenceTableModifiedCadenceList",
     },
     table_modified_cadence: {
       value: dataLossPreventionDiscoveryConfigTargetsBigQueryTargetCadenceTableModifiedCadenceToHclTerraform(struct!.tableModifiedCadence),
@@ -3101,7 +2796,7 @@ export class DataLossPreventionDiscoveryConfigTargetsBigQueryTargetCadenceOutput
   }
 
   // schema_modified_cadence - computed: false, optional: true, required: false
-  private _schemaModifiedCadence = new DataLossPreventionDiscoveryConfigTargetsBigQueryTargetCadenceSchemaModifiedCadenceOutputReference(this, "schema_modified_cadence");
+  private _schemaModifiedCadence = new DataLossPreventionDiscoveryConfigTargetsBigQueryTargetCadenceTableModifiedCadenceOutputReference(this, "schema_modified_cadence");
   public get schemaModifiedCadence() {
     return this._schemaModifiedCadence;
   }
@@ -3112,7 +2807,7 @@ export class DataLossPreventionDiscoveryConfigTargetsBigQueryTargetCadenceOutput
     this._schemaModifiedCadence.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get schemaModifiedCadenceInput() {
+  public get schemaModifiedCadenceInput(): DataLossPreventionDiscoveryConfigTargetsBigQueryTargetCadenceSchemaModifiedCadence | undefined {
     return this._schemaModifiedCadence.internalValue;
   }
 
@@ -3533,100 +3228,22 @@ export class DataLossPreventionDiscoveryConfigTargetsBigQueryTargetConditionsOut
 export interface DataLossPreventionDiscoveryConfigTargetsBigQueryTargetDisabled {
 }
 
-export function dataLossPreventionDiscoveryConfigTargetsBigQueryTargetDisabledToTerraform(struct?: DataLossPreventionDiscoveryConfigTargetsBigQueryTargetDisabledOutputReference | DataLossPreventionDiscoveryConfigTargetsBigQueryTargetDisabled): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+export function dataLossPreventionDiscoveryConfigTargetsBigQueryTargetDisabledToTerraform(struct?: DataLossPreventionDiscoveryConfigActionsPublishToSccOutputReference | DataLossPreventionDiscoveryConfigTargetsBigQueryTargetDisabled): any {
+  return dataLossPreventionDiscoveryConfigActionsPublishToSccToTerraform(struct);
 }
 
-
-export function dataLossPreventionDiscoveryConfigTargetsBigQueryTargetDisabledToHclTerraform(struct?: DataLossPreventionDiscoveryConfigTargetsBigQueryTargetDisabledOutputReference | DataLossPreventionDiscoveryConfigTargetsBigQueryTargetDisabled): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataLossPreventionDiscoveryConfigTargetsBigQueryTargetDisabledOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DataLossPreventionDiscoveryConfigTargetsBigQueryTargetDisabled | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataLossPreventionDiscoveryConfigTargetsBigQueryTargetDisabled | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
+export function dataLossPreventionDiscoveryConfigTargetsBigQueryTargetDisabledToHclTerraform(struct?: DataLossPreventionDiscoveryConfigActionsPublishToSccOutputReference | DataLossPreventionDiscoveryConfigTargetsBigQueryTargetDisabled): any {
+  return dataLossPreventionDiscoveryConfigActionsPublishToSccToHclTerraform(struct);
 }
 export interface DataLossPreventionDiscoveryConfigTargetsBigQueryTargetFilterOtherTables {
 }
 
-export function dataLossPreventionDiscoveryConfigTargetsBigQueryTargetFilterOtherTablesToTerraform(struct?: DataLossPreventionDiscoveryConfigTargetsBigQueryTargetFilterOtherTablesOutputReference | DataLossPreventionDiscoveryConfigTargetsBigQueryTargetFilterOtherTables): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+export function dataLossPreventionDiscoveryConfigTargetsBigQueryTargetFilterOtherTablesToTerraform(struct?: DataLossPreventionDiscoveryConfigActionsPublishToSccOutputReference | DataLossPreventionDiscoveryConfigTargetsBigQueryTargetFilterOtherTables): any {
+  return dataLossPreventionDiscoveryConfigActionsPublishToSccToTerraform(struct);
 }
 
-
-export function dataLossPreventionDiscoveryConfigTargetsBigQueryTargetFilterOtherTablesToHclTerraform(struct?: DataLossPreventionDiscoveryConfigTargetsBigQueryTargetFilterOtherTablesOutputReference | DataLossPreventionDiscoveryConfigTargetsBigQueryTargetFilterOtherTables): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataLossPreventionDiscoveryConfigTargetsBigQueryTargetFilterOtherTablesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DataLossPreventionDiscoveryConfigTargetsBigQueryTargetFilterOtherTables | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataLossPreventionDiscoveryConfigTargetsBigQueryTargetFilterOtherTables | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
+export function dataLossPreventionDiscoveryConfigTargetsBigQueryTargetFilterOtherTablesToHclTerraform(struct?: DataLossPreventionDiscoveryConfigActionsPublishToSccOutputReference | DataLossPreventionDiscoveryConfigTargetsBigQueryTargetFilterOtherTables): any {
+  return dataLossPreventionDiscoveryConfigActionsPublishToSccToHclTerraform(struct);
 }
 export interface DataLossPreventionDiscoveryConfigTargetsBigQueryTargetFilterTableReference {
   /**
@@ -4167,7 +3784,7 @@ export function dataLossPreventionDiscoveryConfigTargetsBigQueryTargetFilterToTe
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    other_tables: dataLossPreventionDiscoveryConfigTargetsBigQueryTargetFilterOtherTablesToTerraform(struct!.otherTables),
+    other_tables: dataLossPreventionDiscoveryConfigActionsPublishToSccToTerraform(struct!.otherTables),
     table_reference: dataLossPreventionDiscoveryConfigTargetsBigQueryTargetFilterTableReferenceToTerraform(struct!.tableReference),
     tables: dataLossPreventionDiscoveryConfigTargetsBigQueryTargetFilterTablesToTerraform(struct!.tables),
   }
@@ -4181,10 +3798,10 @@ export function dataLossPreventionDiscoveryConfigTargetsBigQueryTargetFilterToHc
   }
   const attrs = {
     other_tables: {
-      value: dataLossPreventionDiscoveryConfigTargetsBigQueryTargetFilterOtherTablesToHclTerraform(struct!.otherTables),
+      value: dataLossPreventionDiscoveryConfigActionsPublishToSccToHclTerraform(struct!.otherTables),
       isBlock: true,
       type: "list",
-      storageClassType: "DataLossPreventionDiscoveryConfigTargetsBigQueryTargetFilterOtherTablesList",
+      storageClassType: "DataLossPreventionDiscoveryConfigActionsPublishToSccList",
     },
     table_reference: {
       value: dataLossPreventionDiscoveryConfigTargetsBigQueryTargetFilterTableReferenceToHclTerraform(struct!.tableReference),
@@ -4249,7 +3866,7 @@ export class DataLossPreventionDiscoveryConfigTargetsBigQueryTargetFilterOutputR
   }
 
   // other_tables - computed: false, optional: true, required: false
-  private _otherTables = new DataLossPreventionDiscoveryConfigTargetsBigQueryTargetFilterOtherTablesOutputReference(this, "other_tables");
+  private _otherTables = new DataLossPreventionDiscoveryConfigActionsPublishToSccOutputReference(this, "other_tables");
   public get otherTables() {
     return this._otherTables;
   }
@@ -4260,7 +3877,7 @@ export class DataLossPreventionDiscoveryConfigTargetsBigQueryTargetFilterOutputR
     this._otherTables.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get otherTablesInput() {
+  public get otherTablesInput(): DataLossPreventionDiscoveryConfigTargetsBigQueryTargetFilterOtherTables | undefined {
     return this._otherTables.internalValue;
   }
 
@@ -4331,7 +3948,7 @@ export function dataLossPreventionDiscoveryConfigTargetsBigQueryTargetToTerrafor
   return {
     cadence: dataLossPreventionDiscoveryConfigTargetsBigQueryTargetCadenceToTerraform(struct!.cadence),
     conditions: dataLossPreventionDiscoveryConfigTargetsBigQueryTargetConditionsToTerraform(struct!.conditions),
-    disabled: dataLossPreventionDiscoveryConfigTargetsBigQueryTargetDisabledToTerraform(struct!.disabled),
+    disabled: dataLossPreventionDiscoveryConfigActionsPublishToSccToTerraform(struct!.disabled),
     filter: dataLossPreventionDiscoveryConfigTargetsBigQueryTargetFilterToTerraform(struct!.filter),
   }
 }
@@ -4356,10 +3973,10 @@ export function dataLossPreventionDiscoveryConfigTargetsBigQueryTargetToHclTerra
       storageClassType: "DataLossPreventionDiscoveryConfigTargetsBigQueryTargetConditionsList",
     },
     disabled: {
-      value: dataLossPreventionDiscoveryConfigTargetsBigQueryTargetDisabledToHclTerraform(struct!.disabled),
+      value: dataLossPreventionDiscoveryConfigActionsPublishToSccToHclTerraform(struct!.disabled),
       isBlock: true,
       type: "list",
-      storageClassType: "DataLossPreventionDiscoveryConfigTargetsBigQueryTargetDisabledList",
+      storageClassType: "DataLossPreventionDiscoveryConfigActionsPublishToSccList",
     },
     filter: {
       value: dataLossPreventionDiscoveryConfigTargetsBigQueryTargetFilterToHclTerraform(struct!.filter),
@@ -4456,7 +4073,7 @@ export class DataLossPreventionDiscoveryConfigTargetsBigQueryTargetOutputReferen
   }
 
   // disabled - computed: false, optional: true, required: false
-  private _disabled = new DataLossPreventionDiscoveryConfigTargetsBigQueryTargetDisabledOutputReference(this, "disabled");
+  private _disabled = new DataLossPreventionDiscoveryConfigActionsPublishToSccOutputReference(this, "disabled");
   public get disabled() {
     return this._disabled;
   }
@@ -4467,7 +4084,7 @@ export class DataLossPreventionDiscoveryConfigTargetsBigQueryTargetOutputReferen
     this._disabled.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get disabledInput() {
+  public get disabledInput(): DataLossPreventionDiscoveryConfigTargetsBigQueryTargetDisabled | undefined {
     return this._disabled.internalValue;
   }
 
@@ -4611,51 +4228,12 @@ export class DataLossPreventionDiscoveryConfigTargetsCloudSqlTargetConditionsOut
 export interface DataLossPreventionDiscoveryConfigTargetsCloudSqlTargetDisabled {
 }
 
-export function dataLossPreventionDiscoveryConfigTargetsCloudSqlTargetDisabledToTerraform(struct?: DataLossPreventionDiscoveryConfigTargetsCloudSqlTargetDisabledOutputReference | DataLossPreventionDiscoveryConfigTargetsCloudSqlTargetDisabled): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+export function dataLossPreventionDiscoveryConfigTargetsCloudSqlTargetDisabledToTerraform(struct?: DataLossPreventionDiscoveryConfigActionsPublishToSccOutputReference | DataLossPreventionDiscoveryConfigTargetsCloudSqlTargetDisabled): any {
+  return dataLossPreventionDiscoveryConfigActionsPublishToSccToTerraform(struct);
 }
 
-
-export function dataLossPreventionDiscoveryConfigTargetsCloudSqlTargetDisabledToHclTerraform(struct?: DataLossPreventionDiscoveryConfigTargetsCloudSqlTargetDisabledOutputReference | DataLossPreventionDiscoveryConfigTargetsCloudSqlTargetDisabled): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataLossPreventionDiscoveryConfigTargetsCloudSqlTargetDisabledOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DataLossPreventionDiscoveryConfigTargetsCloudSqlTargetDisabled | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataLossPreventionDiscoveryConfigTargetsCloudSqlTargetDisabled | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
+export function dataLossPreventionDiscoveryConfigTargetsCloudSqlTargetDisabledToHclTerraform(struct?: DataLossPreventionDiscoveryConfigActionsPublishToSccOutputReference | DataLossPreventionDiscoveryConfigTargetsCloudSqlTargetDisabled): any {
+  return dataLossPreventionDiscoveryConfigActionsPublishToSccToHclTerraform(struct);
 }
 export interface DataLossPreventionDiscoveryConfigTargetsCloudSqlTargetFilterCollectionIncludeRegexesPatterns {
   /**
@@ -5234,51 +4812,12 @@ export class DataLossPreventionDiscoveryConfigTargetsCloudSqlTargetFilterDatabas
 export interface DataLossPreventionDiscoveryConfigTargetsCloudSqlTargetFilterOthers {
 }
 
-export function dataLossPreventionDiscoveryConfigTargetsCloudSqlTargetFilterOthersToTerraform(struct?: DataLossPreventionDiscoveryConfigTargetsCloudSqlTargetFilterOthersOutputReference | DataLossPreventionDiscoveryConfigTargetsCloudSqlTargetFilterOthers): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+export function dataLossPreventionDiscoveryConfigTargetsCloudSqlTargetFilterOthersToTerraform(struct?: DataLossPreventionDiscoveryConfigActionsPublishToSccOutputReference | DataLossPreventionDiscoveryConfigTargetsCloudSqlTargetFilterOthers): any {
+  return dataLossPreventionDiscoveryConfigActionsPublishToSccToTerraform(struct);
 }
 
-
-export function dataLossPreventionDiscoveryConfigTargetsCloudSqlTargetFilterOthersToHclTerraform(struct?: DataLossPreventionDiscoveryConfigTargetsCloudSqlTargetFilterOthersOutputReference | DataLossPreventionDiscoveryConfigTargetsCloudSqlTargetFilterOthers): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataLossPreventionDiscoveryConfigTargetsCloudSqlTargetFilterOthersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DataLossPreventionDiscoveryConfigTargetsCloudSqlTargetFilterOthers | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataLossPreventionDiscoveryConfigTargetsCloudSqlTargetFilterOthers | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
+export function dataLossPreventionDiscoveryConfigTargetsCloudSqlTargetFilterOthersToHclTerraform(struct?: DataLossPreventionDiscoveryConfigActionsPublishToSccOutputReference | DataLossPreventionDiscoveryConfigTargetsCloudSqlTargetFilterOthers): any {
+  return dataLossPreventionDiscoveryConfigActionsPublishToSccToHclTerraform(struct);
 }
 export interface DataLossPreventionDiscoveryConfigTargetsCloudSqlTargetFilter {
   /**
@@ -5309,7 +4848,7 @@ export function dataLossPreventionDiscoveryConfigTargetsCloudSqlTargetFilterToTe
   return {
     collection: dataLossPreventionDiscoveryConfigTargetsCloudSqlTargetFilterCollectionToTerraform(struct!.collection),
     database_resource_reference: dataLossPreventionDiscoveryConfigTargetsCloudSqlTargetFilterDatabaseResourceReferenceToTerraform(struct!.databaseResourceReference),
-    others: dataLossPreventionDiscoveryConfigTargetsCloudSqlTargetFilterOthersToTerraform(struct!.others),
+    others: dataLossPreventionDiscoveryConfigActionsPublishToSccToTerraform(struct!.others),
   }
 }
 
@@ -5333,10 +4872,10 @@ export function dataLossPreventionDiscoveryConfigTargetsCloudSqlTargetFilterToHc
       storageClassType: "DataLossPreventionDiscoveryConfigTargetsCloudSqlTargetFilterDatabaseResourceReferenceList",
     },
     others: {
-      value: dataLossPreventionDiscoveryConfigTargetsCloudSqlTargetFilterOthersToHclTerraform(struct!.others),
+      value: dataLossPreventionDiscoveryConfigActionsPublishToSccToHclTerraform(struct!.others),
       isBlock: true,
       type: "list",
-      storageClassType: "DataLossPreventionDiscoveryConfigTargetsCloudSqlTargetFilterOthersList",
+      storageClassType: "DataLossPreventionDiscoveryConfigActionsPublishToSccList",
     },
   };
 
@@ -5421,7 +4960,7 @@ export class DataLossPreventionDiscoveryConfigTargetsCloudSqlTargetFilterOutputR
   }
 
   // others - computed: false, optional: true, required: false
-  private _others = new DataLossPreventionDiscoveryConfigTargetsCloudSqlTargetFilterOthersOutputReference(this, "others");
+  private _others = new DataLossPreventionDiscoveryConfigActionsPublishToSccOutputReference(this, "others");
   public get others() {
     return this._others;
   }
@@ -5432,7 +4971,7 @@ export class DataLossPreventionDiscoveryConfigTargetsCloudSqlTargetFilterOutputR
     this._others.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get othersInput() {
+  public get othersInput(): DataLossPreventionDiscoveryConfigTargetsCloudSqlTargetFilterOthers | undefined {
     return this._others.internalValue;
   }
 }
@@ -5534,111 +5073,12 @@ export interface DataLossPreventionDiscoveryConfigTargetsCloudSqlTargetGeneratio
   readonly types?: string[];
 }
 
-export function dataLossPreventionDiscoveryConfigTargetsCloudSqlTargetGenerationCadenceSchemaModifiedCadenceToTerraform(struct?: DataLossPreventionDiscoveryConfigTargetsCloudSqlTargetGenerationCadenceSchemaModifiedCadenceOutputReference | DataLossPreventionDiscoveryConfigTargetsCloudSqlTargetGenerationCadenceSchemaModifiedCadence): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    frequency: cdktn.stringToTerraform(struct!.frequency),
-    types: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.types),
-  }
+export function dataLossPreventionDiscoveryConfigTargetsCloudSqlTargetGenerationCadenceSchemaModifiedCadenceToTerraform(struct?: DataLossPreventionDiscoveryConfigTargetsBigQueryTargetCadenceTableModifiedCadenceOutputReference | DataLossPreventionDiscoveryConfigTargetsCloudSqlTargetGenerationCadenceSchemaModifiedCadence): any {
+  return dataLossPreventionDiscoveryConfigTargetsBigQueryTargetCadenceTableModifiedCadenceToTerraform(struct);
 }
 
-
-export function dataLossPreventionDiscoveryConfigTargetsCloudSqlTargetGenerationCadenceSchemaModifiedCadenceToHclTerraform(struct?: DataLossPreventionDiscoveryConfigTargetsCloudSqlTargetGenerationCadenceSchemaModifiedCadenceOutputReference | DataLossPreventionDiscoveryConfigTargetsCloudSqlTargetGenerationCadenceSchemaModifiedCadence): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    frequency: {
-      value: cdktn.stringToHclTerraform(struct!.frequency),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    types: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.types),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DataLossPreventionDiscoveryConfigTargetsCloudSqlTargetGenerationCadenceSchemaModifiedCadenceOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DataLossPreventionDiscoveryConfigTargetsCloudSqlTargetGenerationCadenceSchemaModifiedCadence | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._frequency !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.frequency = this._frequency;
-    }
-    if (this._types !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.types = this._types;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataLossPreventionDiscoveryConfigTargetsCloudSqlTargetGenerationCadenceSchemaModifiedCadence | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._frequency = undefined;
-      this._types = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._frequency = value.frequency;
-      this._types = value.types;
-    }
-  }
-
-  // frequency - computed: false, optional: true, required: false
-  private _frequency?: string; 
-  public get frequency() {
-    return this.getStringAttribute('frequency');
-  }
-  public set frequency(value: string) {
-    this._frequency = value;
-  }
-  public resetFrequency() {
-    this._frequency = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get frequencyInput() {
-    return this._frequency;
-  }
-
-  // types - computed: false, optional: true, required: false
-  private _types?: string[]; 
-  public get types() {
-    return this.getListAttribute('types');
-  }
-  public set types(value: string[]) {
-    this._types = value;
-  }
-  public resetTypes() {
-    this._types = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typesInput() {
-    return this._types;
-  }
+export function dataLossPreventionDiscoveryConfigTargetsCloudSqlTargetGenerationCadenceSchemaModifiedCadenceToHclTerraform(struct?: DataLossPreventionDiscoveryConfigTargetsBigQueryTargetCadenceTableModifiedCadenceOutputReference | DataLossPreventionDiscoveryConfigTargetsCloudSqlTargetGenerationCadenceSchemaModifiedCadence): any {
+  return dataLossPreventionDiscoveryConfigTargetsBigQueryTargetCadenceTableModifiedCadenceToHclTerraform(struct);
 }
 export interface DataLossPreventionDiscoveryConfigTargetsCloudSqlTargetGenerationCadence {
   /**
@@ -5669,7 +5109,7 @@ export function dataLossPreventionDiscoveryConfigTargetsCloudSqlTargetGeneration
   return {
     refresh_frequency: cdktn.stringToTerraform(struct!.refreshFrequency),
     inspect_template_modified_cadence: dataLossPreventionDiscoveryConfigTargetsCloudSqlTargetGenerationCadenceInspectTemplateModifiedCadenceToTerraform(struct!.inspectTemplateModifiedCadence),
-    schema_modified_cadence: dataLossPreventionDiscoveryConfigTargetsCloudSqlTargetGenerationCadenceSchemaModifiedCadenceToTerraform(struct!.schemaModifiedCadence),
+    schema_modified_cadence: dataLossPreventionDiscoveryConfigTargetsBigQueryTargetCadenceTableModifiedCadenceToTerraform(struct!.schemaModifiedCadence),
   }
 }
 
@@ -5693,10 +5133,10 @@ export function dataLossPreventionDiscoveryConfigTargetsCloudSqlTargetGeneration
       storageClassType: "DataLossPreventionDiscoveryConfigTargetsCloudSqlTargetGenerationCadenceInspectTemplateModifiedCadenceList",
     },
     schema_modified_cadence: {
-      value: dataLossPreventionDiscoveryConfigTargetsCloudSqlTargetGenerationCadenceSchemaModifiedCadenceToHclTerraform(struct!.schemaModifiedCadence),
+      value: dataLossPreventionDiscoveryConfigTargetsBigQueryTargetCadenceTableModifiedCadenceToHclTerraform(struct!.schemaModifiedCadence),
       isBlock: true,
       type: "list",
-      storageClassType: "DataLossPreventionDiscoveryConfigTargetsCloudSqlTargetGenerationCadenceSchemaModifiedCadenceList",
+      storageClassType: "DataLossPreventionDiscoveryConfigTargetsBigQueryTargetCadenceTableModifiedCadenceList",
     },
   };
 
@@ -5781,7 +5221,7 @@ export class DataLossPreventionDiscoveryConfigTargetsCloudSqlTargetGenerationCad
   }
 
   // schema_modified_cadence - computed: false, optional: true, required: false
-  private _schemaModifiedCadence = new DataLossPreventionDiscoveryConfigTargetsCloudSqlTargetGenerationCadenceSchemaModifiedCadenceOutputReference(this, "schema_modified_cadence");
+  private _schemaModifiedCadence = new DataLossPreventionDiscoveryConfigTargetsBigQueryTargetCadenceTableModifiedCadenceOutputReference(this, "schema_modified_cadence");
   public get schemaModifiedCadence() {
     return this._schemaModifiedCadence;
   }
@@ -5792,7 +5232,7 @@ export class DataLossPreventionDiscoveryConfigTargetsCloudSqlTargetGenerationCad
     this._schemaModifiedCadence.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get schemaModifiedCadenceInput() {
+  public get schemaModifiedCadenceInput(): DataLossPreventionDiscoveryConfigTargetsCloudSqlTargetGenerationCadenceSchemaModifiedCadence | undefined {
     return this._schemaModifiedCadence.internalValue;
   }
 }
@@ -5830,7 +5270,7 @@ export function dataLossPreventionDiscoveryConfigTargetsCloudSqlTargetToTerrafor
   }
   return {
     conditions: dataLossPreventionDiscoveryConfigTargetsCloudSqlTargetConditionsToTerraform(struct!.conditions),
-    disabled: dataLossPreventionDiscoveryConfigTargetsCloudSqlTargetDisabledToTerraform(struct!.disabled),
+    disabled: dataLossPreventionDiscoveryConfigActionsPublishToSccToTerraform(struct!.disabled),
     filter: dataLossPreventionDiscoveryConfigTargetsCloudSqlTargetFilterToTerraform(struct!.filter),
     generation_cadence: dataLossPreventionDiscoveryConfigTargetsCloudSqlTargetGenerationCadenceToTerraform(struct!.generationCadence),
   }
@@ -5850,10 +5290,10 @@ export function dataLossPreventionDiscoveryConfigTargetsCloudSqlTargetToHclTerra
       storageClassType: "DataLossPreventionDiscoveryConfigTargetsCloudSqlTargetConditionsList",
     },
     disabled: {
-      value: dataLossPreventionDiscoveryConfigTargetsCloudSqlTargetDisabledToHclTerraform(struct!.disabled),
+      value: dataLossPreventionDiscoveryConfigActionsPublishToSccToHclTerraform(struct!.disabled),
       isBlock: true,
       type: "list",
-      storageClassType: "DataLossPreventionDiscoveryConfigTargetsCloudSqlTargetDisabledList",
+      storageClassType: "DataLossPreventionDiscoveryConfigActionsPublishToSccList",
     },
     filter: {
       value: dataLossPreventionDiscoveryConfigTargetsCloudSqlTargetFilterToHclTerraform(struct!.filter),
@@ -5940,7 +5380,7 @@ export class DataLossPreventionDiscoveryConfigTargetsCloudSqlTargetOutputReferen
   }
 
   // disabled - computed: false, optional: true, required: false
-  private _disabled = new DataLossPreventionDiscoveryConfigTargetsCloudSqlTargetDisabledOutputReference(this, "disabled");
+  private _disabled = new DataLossPreventionDiscoveryConfigActionsPublishToSccOutputReference(this, "disabled");
   public get disabled() {
     return this._disabled;
   }
@@ -5951,7 +5391,7 @@ export class DataLossPreventionDiscoveryConfigTargetsCloudSqlTargetOutputReferen
     this._disabled.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get disabledInput() {
+  public get disabledInput(): DataLossPreventionDiscoveryConfigTargetsCloudSqlTargetDisabled | undefined {
     return this._disabled.internalValue;
   }
 
@@ -6264,51 +5704,12 @@ export class DataLossPreventionDiscoveryConfigTargetsCloudStorageTargetCondition
 export interface DataLossPreventionDiscoveryConfigTargetsCloudStorageTargetDisabled {
 }
 
-export function dataLossPreventionDiscoveryConfigTargetsCloudStorageTargetDisabledToTerraform(struct?: DataLossPreventionDiscoveryConfigTargetsCloudStorageTargetDisabledOutputReference | DataLossPreventionDiscoveryConfigTargetsCloudStorageTargetDisabled): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+export function dataLossPreventionDiscoveryConfigTargetsCloudStorageTargetDisabledToTerraform(struct?: DataLossPreventionDiscoveryConfigActionsPublishToSccOutputReference | DataLossPreventionDiscoveryConfigTargetsCloudStorageTargetDisabled): any {
+  return dataLossPreventionDiscoveryConfigActionsPublishToSccToTerraform(struct);
 }
 
-
-export function dataLossPreventionDiscoveryConfigTargetsCloudStorageTargetDisabledToHclTerraform(struct?: DataLossPreventionDiscoveryConfigTargetsCloudStorageTargetDisabledOutputReference | DataLossPreventionDiscoveryConfigTargetsCloudStorageTargetDisabled): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataLossPreventionDiscoveryConfigTargetsCloudStorageTargetDisabledOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DataLossPreventionDiscoveryConfigTargetsCloudStorageTargetDisabled | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataLossPreventionDiscoveryConfigTargetsCloudStorageTargetDisabled | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
+export function dataLossPreventionDiscoveryConfigTargetsCloudStorageTargetDisabledToHclTerraform(struct?: DataLossPreventionDiscoveryConfigActionsPublishToSccOutputReference | DataLossPreventionDiscoveryConfigTargetsCloudStorageTargetDisabled): any {
+  return dataLossPreventionDiscoveryConfigActionsPublishToSccToHclTerraform(struct);
 }
 export interface DataLossPreventionDiscoveryConfigTargetsCloudStorageTargetFilterCloudStorageResourceReference {
   /**
@@ -7124,51 +6525,12 @@ export class DataLossPreventionDiscoveryConfigTargetsCloudStorageTargetFilterCol
 export interface DataLossPreventionDiscoveryConfigTargetsCloudStorageTargetFilterOthers {
 }
 
-export function dataLossPreventionDiscoveryConfigTargetsCloudStorageTargetFilterOthersToTerraform(struct?: DataLossPreventionDiscoveryConfigTargetsCloudStorageTargetFilterOthersOutputReference | DataLossPreventionDiscoveryConfigTargetsCloudStorageTargetFilterOthers): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+export function dataLossPreventionDiscoveryConfigTargetsCloudStorageTargetFilterOthersToTerraform(struct?: DataLossPreventionDiscoveryConfigActionsPublishToSccOutputReference | DataLossPreventionDiscoveryConfigTargetsCloudStorageTargetFilterOthers): any {
+  return dataLossPreventionDiscoveryConfigActionsPublishToSccToTerraform(struct);
 }
 
-
-export function dataLossPreventionDiscoveryConfigTargetsCloudStorageTargetFilterOthersToHclTerraform(struct?: DataLossPreventionDiscoveryConfigTargetsCloudStorageTargetFilterOthersOutputReference | DataLossPreventionDiscoveryConfigTargetsCloudStorageTargetFilterOthers): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataLossPreventionDiscoveryConfigTargetsCloudStorageTargetFilterOthersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DataLossPreventionDiscoveryConfigTargetsCloudStorageTargetFilterOthers | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataLossPreventionDiscoveryConfigTargetsCloudStorageTargetFilterOthers | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
+export function dataLossPreventionDiscoveryConfigTargetsCloudStorageTargetFilterOthersToHclTerraform(struct?: DataLossPreventionDiscoveryConfigActionsPublishToSccOutputReference | DataLossPreventionDiscoveryConfigTargetsCloudStorageTargetFilterOthers): any {
+  return dataLossPreventionDiscoveryConfigActionsPublishToSccToHclTerraform(struct);
 }
 export interface DataLossPreventionDiscoveryConfigTargetsCloudStorageTargetFilter {
   /**
@@ -7199,7 +6561,7 @@ export function dataLossPreventionDiscoveryConfigTargetsCloudStorageTargetFilter
   return {
     cloud_storage_resource_reference: dataLossPreventionDiscoveryConfigTargetsCloudStorageTargetFilterCloudStorageResourceReferenceToTerraform(struct!.cloudStorageResourceReference),
     collection: dataLossPreventionDiscoveryConfigTargetsCloudStorageTargetFilterCollectionToTerraform(struct!.collection),
-    others: dataLossPreventionDiscoveryConfigTargetsCloudStorageTargetFilterOthersToTerraform(struct!.others),
+    others: dataLossPreventionDiscoveryConfigActionsPublishToSccToTerraform(struct!.others),
   }
 }
 
@@ -7223,10 +6585,10 @@ export function dataLossPreventionDiscoveryConfigTargetsCloudStorageTargetFilter
       storageClassType: "DataLossPreventionDiscoveryConfigTargetsCloudStorageTargetFilterCollectionList",
     },
     others: {
-      value: dataLossPreventionDiscoveryConfigTargetsCloudStorageTargetFilterOthersToHclTerraform(struct!.others),
+      value: dataLossPreventionDiscoveryConfigActionsPublishToSccToHclTerraform(struct!.others),
       isBlock: true,
       type: "list",
-      storageClassType: "DataLossPreventionDiscoveryConfigTargetsCloudStorageTargetFilterOthersList",
+      storageClassType: "DataLossPreventionDiscoveryConfigActionsPublishToSccList",
     },
   };
 
@@ -7311,7 +6673,7 @@ export class DataLossPreventionDiscoveryConfigTargetsCloudStorageTargetFilterOut
   }
 
   // others - computed: false, optional: true, required: false
-  private _others = new DataLossPreventionDiscoveryConfigTargetsCloudStorageTargetFilterOthersOutputReference(this, "others");
+  private _others = new DataLossPreventionDiscoveryConfigActionsPublishToSccOutputReference(this, "others");
   public get others() {
     return this._others;
   }
@@ -7322,7 +6684,7 @@ export class DataLossPreventionDiscoveryConfigTargetsCloudStorageTargetFilterOut
     this._others.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get othersInput() {
+  public get othersInput(): DataLossPreventionDiscoveryConfigTargetsCloudStorageTargetFilterOthers | undefined {
     return this._others.internalValue;
   }
 }
@@ -7335,82 +6697,12 @@ export interface DataLossPreventionDiscoveryConfigTargetsCloudStorageTargetGener
   readonly frequency?: string;
 }
 
-export function dataLossPreventionDiscoveryConfigTargetsCloudStorageTargetGenerationCadenceInspectTemplateModifiedCadenceToTerraform(struct?: DataLossPreventionDiscoveryConfigTargetsCloudStorageTargetGenerationCadenceInspectTemplateModifiedCadenceOutputReference | DataLossPreventionDiscoveryConfigTargetsCloudStorageTargetGenerationCadenceInspectTemplateModifiedCadence): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    frequency: cdktn.stringToTerraform(struct!.frequency),
-  }
+export function dataLossPreventionDiscoveryConfigTargetsCloudStorageTargetGenerationCadenceInspectTemplateModifiedCadenceToTerraform(struct?: DataLossPreventionDiscoveryConfigTargetsBigQueryTargetCadenceInspectTemplateModifiedCadenceOutputReference | DataLossPreventionDiscoveryConfigTargetsCloudStorageTargetGenerationCadenceInspectTemplateModifiedCadence): any {
+  return dataLossPreventionDiscoveryConfigTargetsBigQueryTargetCadenceInspectTemplateModifiedCadenceToTerraform(struct);
 }
 
-
-export function dataLossPreventionDiscoveryConfigTargetsCloudStorageTargetGenerationCadenceInspectTemplateModifiedCadenceToHclTerraform(struct?: DataLossPreventionDiscoveryConfigTargetsCloudStorageTargetGenerationCadenceInspectTemplateModifiedCadenceOutputReference | DataLossPreventionDiscoveryConfigTargetsCloudStorageTargetGenerationCadenceInspectTemplateModifiedCadence): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    frequency: {
-      value: cdktn.stringToHclTerraform(struct!.frequency),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DataLossPreventionDiscoveryConfigTargetsCloudStorageTargetGenerationCadenceInspectTemplateModifiedCadenceOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DataLossPreventionDiscoveryConfigTargetsCloudStorageTargetGenerationCadenceInspectTemplateModifiedCadence | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._frequency !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.frequency = this._frequency;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataLossPreventionDiscoveryConfigTargetsCloudStorageTargetGenerationCadenceInspectTemplateModifiedCadence | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._frequency = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._frequency = value.frequency;
-    }
-  }
-
-  // frequency - computed: false, optional: true, required: false
-  private _frequency?: string; 
-  public get frequency() {
-    return this.getStringAttribute('frequency');
-  }
-  public set frequency(value: string) {
-    this._frequency = value;
-  }
-  public resetFrequency() {
-    this._frequency = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get frequencyInput() {
-    return this._frequency;
-  }
+export function dataLossPreventionDiscoveryConfigTargetsCloudStorageTargetGenerationCadenceInspectTemplateModifiedCadenceToHclTerraform(struct?: DataLossPreventionDiscoveryConfigTargetsBigQueryTargetCadenceInspectTemplateModifiedCadenceOutputReference | DataLossPreventionDiscoveryConfigTargetsCloudStorageTargetGenerationCadenceInspectTemplateModifiedCadence): any {
+  return dataLossPreventionDiscoveryConfigTargetsBigQueryTargetCadenceInspectTemplateModifiedCadenceToHclTerraform(struct);
 }
 export interface DataLossPreventionDiscoveryConfigTargetsCloudStorageTargetGenerationCadence {
   /**
@@ -7427,111 +6719,12 @@ export interface DataLossPreventionDiscoveryConfigTargetsCloudStorageTargetGener
   readonly inspectTemplateModifiedCadence?: DataLossPreventionDiscoveryConfigTargetsCloudStorageTargetGenerationCadenceInspectTemplateModifiedCadence;
 }
 
-export function dataLossPreventionDiscoveryConfigTargetsCloudStorageTargetGenerationCadenceToTerraform(struct?: DataLossPreventionDiscoveryConfigTargetsCloudStorageTargetGenerationCadenceOutputReference | DataLossPreventionDiscoveryConfigTargetsCloudStorageTargetGenerationCadence): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    refresh_frequency: cdktn.stringToTerraform(struct!.refreshFrequency),
-    inspect_template_modified_cadence: dataLossPreventionDiscoveryConfigTargetsCloudStorageTargetGenerationCadenceInspectTemplateModifiedCadenceToTerraform(struct!.inspectTemplateModifiedCadence),
-  }
+export function dataLossPreventionDiscoveryConfigTargetsCloudStorageTargetGenerationCadenceToTerraform(struct?: DataLossPreventionDiscoveryConfigTargetsOtherCloudTargetGenerationCadenceOutputReference | DataLossPreventionDiscoveryConfigTargetsCloudStorageTargetGenerationCadence): any {
+  return dataLossPreventionDiscoveryConfigTargetsOtherCloudTargetGenerationCadenceToTerraform(struct);
 }
 
-
-export function dataLossPreventionDiscoveryConfigTargetsCloudStorageTargetGenerationCadenceToHclTerraform(struct?: DataLossPreventionDiscoveryConfigTargetsCloudStorageTargetGenerationCadenceOutputReference | DataLossPreventionDiscoveryConfigTargetsCloudStorageTargetGenerationCadence): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    refresh_frequency: {
-      value: cdktn.stringToHclTerraform(struct!.refreshFrequency),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    inspect_template_modified_cadence: {
-      value: dataLossPreventionDiscoveryConfigTargetsCloudStorageTargetGenerationCadenceInspectTemplateModifiedCadenceToHclTerraform(struct!.inspectTemplateModifiedCadence),
-      isBlock: true,
-      type: "list",
-      storageClassType: "DataLossPreventionDiscoveryConfigTargetsCloudStorageTargetGenerationCadenceInspectTemplateModifiedCadenceList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DataLossPreventionDiscoveryConfigTargetsCloudStorageTargetGenerationCadenceOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DataLossPreventionDiscoveryConfigTargetsCloudStorageTargetGenerationCadence | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._refreshFrequency !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.refreshFrequency = this._refreshFrequency;
-    }
-    if (this._inspectTemplateModifiedCadence?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.inspectTemplateModifiedCadence = this._inspectTemplateModifiedCadence?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataLossPreventionDiscoveryConfigTargetsCloudStorageTargetGenerationCadence | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._refreshFrequency = undefined;
-      this._inspectTemplateModifiedCadence.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._refreshFrequency = value.refreshFrequency;
-      this._inspectTemplateModifiedCadence.internalValue = value.inspectTemplateModifiedCadence;
-    }
-  }
-
-  // refresh_frequency - computed: false, optional: true, required: false
-  private _refreshFrequency?: string; 
-  public get refreshFrequency() {
-    return this.getStringAttribute('refresh_frequency');
-  }
-  public set refreshFrequency(value: string) {
-    this._refreshFrequency = value;
-  }
-  public resetRefreshFrequency() {
-    this._refreshFrequency = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get refreshFrequencyInput() {
-    return this._refreshFrequency;
-  }
-
-  // inspect_template_modified_cadence - computed: false, optional: true, required: false
-  private _inspectTemplateModifiedCadence = new DataLossPreventionDiscoveryConfigTargetsCloudStorageTargetGenerationCadenceInspectTemplateModifiedCadenceOutputReference(this, "inspect_template_modified_cadence");
-  public get inspectTemplateModifiedCadence() {
-    return this._inspectTemplateModifiedCadence;
-  }
-  public putInspectTemplateModifiedCadence(value: DataLossPreventionDiscoveryConfigTargetsCloudStorageTargetGenerationCadenceInspectTemplateModifiedCadence) {
-    this._inspectTemplateModifiedCadence.internalValue = value;
-  }
-  public resetInspectTemplateModifiedCadence() {
-    this._inspectTemplateModifiedCadence.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get inspectTemplateModifiedCadenceInput() {
-    return this._inspectTemplateModifiedCadence.internalValue;
-  }
+export function dataLossPreventionDiscoveryConfigTargetsCloudStorageTargetGenerationCadenceToHclTerraform(struct?: DataLossPreventionDiscoveryConfigTargetsOtherCloudTargetGenerationCadenceOutputReference | DataLossPreventionDiscoveryConfigTargetsCloudStorageTargetGenerationCadence): any {
+  return dataLossPreventionDiscoveryConfigTargetsOtherCloudTargetGenerationCadenceToHclTerraform(struct);
 }
 export interface DataLossPreventionDiscoveryConfigTargetsCloudStorageTarget {
   /**
@@ -7567,9 +6760,9 @@ export function dataLossPreventionDiscoveryConfigTargetsCloudStorageTargetToTerr
   }
   return {
     conditions: dataLossPreventionDiscoveryConfigTargetsCloudStorageTargetConditionsToTerraform(struct!.conditions),
-    disabled: dataLossPreventionDiscoveryConfigTargetsCloudStorageTargetDisabledToTerraform(struct!.disabled),
+    disabled: dataLossPreventionDiscoveryConfigActionsPublishToSccToTerraform(struct!.disabled),
     filter: dataLossPreventionDiscoveryConfigTargetsCloudStorageTargetFilterToTerraform(struct!.filter),
-    generation_cadence: dataLossPreventionDiscoveryConfigTargetsCloudStorageTargetGenerationCadenceToTerraform(struct!.generationCadence),
+    generation_cadence: dataLossPreventionDiscoveryConfigTargetsOtherCloudTargetGenerationCadenceToTerraform(struct!.generationCadence),
   }
 }
 
@@ -7587,10 +6780,10 @@ export function dataLossPreventionDiscoveryConfigTargetsCloudStorageTargetToHclT
       storageClassType: "DataLossPreventionDiscoveryConfigTargetsCloudStorageTargetConditionsList",
     },
     disabled: {
-      value: dataLossPreventionDiscoveryConfigTargetsCloudStorageTargetDisabledToHclTerraform(struct!.disabled),
+      value: dataLossPreventionDiscoveryConfigActionsPublishToSccToHclTerraform(struct!.disabled),
       isBlock: true,
       type: "list",
-      storageClassType: "DataLossPreventionDiscoveryConfigTargetsCloudStorageTargetDisabledList",
+      storageClassType: "DataLossPreventionDiscoveryConfigActionsPublishToSccList",
     },
     filter: {
       value: dataLossPreventionDiscoveryConfigTargetsCloudStorageTargetFilterToHclTerraform(struct!.filter),
@@ -7599,10 +6792,10 @@ export function dataLossPreventionDiscoveryConfigTargetsCloudStorageTargetToHclT
       storageClassType: "DataLossPreventionDiscoveryConfigTargetsCloudStorageTargetFilterList",
     },
     generation_cadence: {
-      value: dataLossPreventionDiscoveryConfigTargetsCloudStorageTargetGenerationCadenceToHclTerraform(struct!.generationCadence),
+      value: dataLossPreventionDiscoveryConfigTargetsOtherCloudTargetGenerationCadenceToHclTerraform(struct!.generationCadence),
       isBlock: true,
       type: "list",
-      storageClassType: "DataLossPreventionDiscoveryConfigTargetsCloudStorageTargetGenerationCadenceList",
+      storageClassType: "DataLossPreventionDiscoveryConfigTargetsOtherCloudTargetGenerationCadenceList",
     },
   };
 
@@ -7677,7 +6870,7 @@ export class DataLossPreventionDiscoveryConfigTargetsCloudStorageTargetOutputRef
   }
 
   // disabled - computed: false, optional: true, required: false
-  private _disabled = new DataLossPreventionDiscoveryConfigTargetsCloudStorageTargetDisabledOutputReference(this, "disabled");
+  private _disabled = new DataLossPreventionDiscoveryConfigActionsPublishToSccOutputReference(this, "disabled");
   public get disabled() {
     return this._disabled;
   }
@@ -7688,7 +6881,7 @@ export class DataLossPreventionDiscoveryConfigTargetsCloudStorageTargetOutputRef
     this._disabled.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get disabledInput() {
+  public get disabledInput(): DataLossPreventionDiscoveryConfigTargetsCloudStorageTargetDisabled | undefined {
     return this._disabled.internalValue;
   }
 
@@ -7706,7 +6899,7 @@ export class DataLossPreventionDiscoveryConfigTargetsCloudStorageTargetOutputRef
   }
 
   // generation_cadence - computed: false, optional: true, required: false
-  private _generationCadence = new DataLossPreventionDiscoveryConfigTargetsCloudStorageTargetGenerationCadenceOutputReference(this, "generation_cadence");
+  private _generationCadence = new DataLossPreventionDiscoveryConfigTargetsOtherCloudTargetGenerationCadenceOutputReference(this, "generation_cadence");
   public get generationCadence() {
     return this._generationCadence;
   }
@@ -7717,7 +6910,7 @@ export class DataLossPreventionDiscoveryConfigTargetsCloudStorageTargetOutputRef
     this._generationCadence.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get generationCadenceInput() {
+  public get generationCadenceInput(): DataLossPreventionDiscoveryConfigTargetsCloudStorageTargetGenerationCadence | undefined {
     return this._generationCadence.internalValue;
   }
 }
@@ -8050,51 +7243,12 @@ export class DataLossPreventionDiscoveryConfigTargetsOtherCloudTargetDataSourceT
 export interface DataLossPreventionDiscoveryConfigTargetsOtherCloudTargetDisabled {
 }
 
-export function dataLossPreventionDiscoveryConfigTargetsOtherCloudTargetDisabledToTerraform(struct?: DataLossPreventionDiscoveryConfigTargetsOtherCloudTargetDisabledOutputReference | DataLossPreventionDiscoveryConfigTargetsOtherCloudTargetDisabled): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+export function dataLossPreventionDiscoveryConfigTargetsOtherCloudTargetDisabledToTerraform(struct?: DataLossPreventionDiscoveryConfigActionsPublishToSccOutputReference | DataLossPreventionDiscoveryConfigTargetsOtherCloudTargetDisabled): any {
+  return dataLossPreventionDiscoveryConfigActionsPublishToSccToTerraform(struct);
 }
 
-
-export function dataLossPreventionDiscoveryConfigTargetsOtherCloudTargetDisabledToHclTerraform(struct?: DataLossPreventionDiscoveryConfigTargetsOtherCloudTargetDisabledOutputReference | DataLossPreventionDiscoveryConfigTargetsOtherCloudTargetDisabled): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataLossPreventionDiscoveryConfigTargetsOtherCloudTargetDisabledOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DataLossPreventionDiscoveryConfigTargetsOtherCloudTargetDisabled | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataLossPreventionDiscoveryConfigTargetsOtherCloudTargetDisabled | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
+export function dataLossPreventionDiscoveryConfigTargetsOtherCloudTargetDisabledToHclTerraform(struct?: DataLossPreventionDiscoveryConfigActionsPublishToSccOutputReference | DataLossPreventionDiscoveryConfigTargetsOtherCloudTargetDisabled): any {
+  return dataLossPreventionDiscoveryConfigActionsPublishToSccToHclTerraform(struct);
 }
 export interface DataLossPreventionDiscoveryConfigTargetsOtherCloudTargetFilterCollectionIncludeRegexesPatternsAmazonS3BucketRegexAwsAccountRegex {
   /**
@@ -8596,51 +7750,12 @@ export class DataLossPreventionDiscoveryConfigTargetsOtherCloudTargetFilterColle
 export interface DataLossPreventionDiscoveryConfigTargetsOtherCloudTargetFilterOthers {
 }
 
-export function dataLossPreventionDiscoveryConfigTargetsOtherCloudTargetFilterOthersToTerraform(struct?: DataLossPreventionDiscoveryConfigTargetsOtherCloudTargetFilterOthersOutputReference | DataLossPreventionDiscoveryConfigTargetsOtherCloudTargetFilterOthers): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+export function dataLossPreventionDiscoveryConfigTargetsOtherCloudTargetFilterOthersToTerraform(struct?: DataLossPreventionDiscoveryConfigActionsPublishToSccOutputReference | DataLossPreventionDiscoveryConfigTargetsOtherCloudTargetFilterOthers): any {
+  return dataLossPreventionDiscoveryConfigActionsPublishToSccToTerraform(struct);
 }
 
-
-export function dataLossPreventionDiscoveryConfigTargetsOtherCloudTargetFilterOthersToHclTerraform(struct?: DataLossPreventionDiscoveryConfigTargetsOtherCloudTargetFilterOthersOutputReference | DataLossPreventionDiscoveryConfigTargetsOtherCloudTargetFilterOthers): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataLossPreventionDiscoveryConfigTargetsOtherCloudTargetFilterOthersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DataLossPreventionDiscoveryConfigTargetsOtherCloudTargetFilterOthers | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataLossPreventionDiscoveryConfigTargetsOtherCloudTargetFilterOthers | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
+export function dataLossPreventionDiscoveryConfigTargetsOtherCloudTargetFilterOthersToHclTerraform(struct?: DataLossPreventionDiscoveryConfigActionsPublishToSccOutputReference | DataLossPreventionDiscoveryConfigTargetsOtherCloudTargetFilterOthers): any {
+  return dataLossPreventionDiscoveryConfigActionsPublishToSccToHclTerraform(struct);
 }
 export interface DataLossPreventionDiscoveryConfigTargetsOtherCloudTargetFilterSingleResourceAmazonS3BucketAwsAccount {
   /**
@@ -8963,7 +8078,7 @@ export function dataLossPreventionDiscoveryConfigTargetsOtherCloudTargetFilterTo
   }
   return {
     collection: dataLossPreventionDiscoveryConfigTargetsOtherCloudTargetFilterCollectionToTerraform(struct!.collection),
-    others: dataLossPreventionDiscoveryConfigTargetsOtherCloudTargetFilterOthersToTerraform(struct!.others),
+    others: dataLossPreventionDiscoveryConfigActionsPublishToSccToTerraform(struct!.others),
     single_resource: dataLossPreventionDiscoveryConfigTargetsOtherCloudTargetFilterSingleResourceToTerraform(struct!.singleResource),
   }
 }
@@ -8982,10 +8097,10 @@ export function dataLossPreventionDiscoveryConfigTargetsOtherCloudTargetFilterTo
       storageClassType: "DataLossPreventionDiscoveryConfigTargetsOtherCloudTargetFilterCollectionList",
     },
     others: {
-      value: dataLossPreventionDiscoveryConfigTargetsOtherCloudTargetFilterOthersToHclTerraform(struct!.others),
+      value: dataLossPreventionDiscoveryConfigActionsPublishToSccToHclTerraform(struct!.others),
       isBlock: true,
       type: "list",
-      storageClassType: "DataLossPreventionDiscoveryConfigTargetsOtherCloudTargetFilterOthersList",
+      storageClassType: "DataLossPreventionDiscoveryConfigActionsPublishToSccList",
     },
     single_resource: {
       value: dataLossPreventionDiscoveryConfigTargetsOtherCloudTargetFilterSingleResourceToHclTerraform(struct!.singleResource),
@@ -9060,7 +8175,7 @@ export class DataLossPreventionDiscoveryConfigTargetsOtherCloudTargetFilterOutpu
   }
 
   // others - computed: false, optional: true, required: false
-  private _others = new DataLossPreventionDiscoveryConfigTargetsOtherCloudTargetFilterOthersOutputReference(this, "others");
+  private _others = new DataLossPreventionDiscoveryConfigActionsPublishToSccOutputReference(this, "others");
   public get others() {
     return this._others;
   }
@@ -9071,7 +8186,7 @@ export class DataLossPreventionDiscoveryConfigTargetsOtherCloudTargetFilterOutpu
     this._others.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get othersInput() {
+  public get othersInput(): DataLossPreventionDiscoveryConfigTargetsOtherCloudTargetFilterOthers | undefined {
     return this._others.internalValue;
   }
 
@@ -9100,82 +8215,12 @@ export interface DataLossPreventionDiscoveryConfigTargetsOtherCloudTargetGenerat
   readonly frequency?: string;
 }
 
-export function dataLossPreventionDiscoveryConfigTargetsOtherCloudTargetGenerationCadenceInspectTemplateModifiedCadenceToTerraform(struct?: DataLossPreventionDiscoveryConfigTargetsOtherCloudTargetGenerationCadenceInspectTemplateModifiedCadenceOutputReference | DataLossPreventionDiscoveryConfigTargetsOtherCloudTargetGenerationCadenceInspectTemplateModifiedCadence): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    frequency: cdktn.stringToTerraform(struct!.frequency),
-  }
+export function dataLossPreventionDiscoveryConfigTargetsOtherCloudTargetGenerationCadenceInspectTemplateModifiedCadenceToTerraform(struct?: DataLossPreventionDiscoveryConfigTargetsBigQueryTargetCadenceInspectTemplateModifiedCadenceOutputReference | DataLossPreventionDiscoveryConfigTargetsOtherCloudTargetGenerationCadenceInspectTemplateModifiedCadence): any {
+  return dataLossPreventionDiscoveryConfigTargetsBigQueryTargetCadenceInspectTemplateModifiedCadenceToTerraform(struct);
 }
 
-
-export function dataLossPreventionDiscoveryConfigTargetsOtherCloudTargetGenerationCadenceInspectTemplateModifiedCadenceToHclTerraform(struct?: DataLossPreventionDiscoveryConfigTargetsOtherCloudTargetGenerationCadenceInspectTemplateModifiedCadenceOutputReference | DataLossPreventionDiscoveryConfigTargetsOtherCloudTargetGenerationCadenceInspectTemplateModifiedCadence): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    frequency: {
-      value: cdktn.stringToHclTerraform(struct!.frequency),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DataLossPreventionDiscoveryConfigTargetsOtherCloudTargetGenerationCadenceInspectTemplateModifiedCadenceOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DataLossPreventionDiscoveryConfigTargetsOtherCloudTargetGenerationCadenceInspectTemplateModifiedCadence | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._frequency !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.frequency = this._frequency;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataLossPreventionDiscoveryConfigTargetsOtherCloudTargetGenerationCadenceInspectTemplateModifiedCadence | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._frequency = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._frequency = value.frequency;
-    }
-  }
-
-  // frequency - computed: false, optional: true, required: false
-  private _frequency?: string; 
-  public get frequency() {
-    return this.getStringAttribute('frequency');
-  }
-  public set frequency(value: string) {
-    this._frequency = value;
-  }
-  public resetFrequency() {
-    this._frequency = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get frequencyInput() {
-    return this._frequency;
-  }
+export function dataLossPreventionDiscoveryConfigTargetsOtherCloudTargetGenerationCadenceInspectTemplateModifiedCadenceToHclTerraform(struct?: DataLossPreventionDiscoveryConfigTargetsBigQueryTargetCadenceInspectTemplateModifiedCadenceOutputReference | DataLossPreventionDiscoveryConfigTargetsOtherCloudTargetGenerationCadenceInspectTemplateModifiedCadence): any {
+  return dataLossPreventionDiscoveryConfigTargetsBigQueryTargetCadenceInspectTemplateModifiedCadenceToHclTerraform(struct);
 }
 export interface DataLossPreventionDiscoveryConfigTargetsOtherCloudTargetGenerationCadence {
   /**
@@ -9199,7 +8244,7 @@ export function dataLossPreventionDiscoveryConfigTargetsOtherCloudTargetGenerati
   }
   return {
     refresh_frequency: cdktn.stringToTerraform(struct!.refreshFrequency),
-    inspect_template_modified_cadence: dataLossPreventionDiscoveryConfigTargetsOtherCloudTargetGenerationCadenceInspectTemplateModifiedCadenceToTerraform(struct!.inspectTemplateModifiedCadence),
+    inspect_template_modified_cadence: dataLossPreventionDiscoveryConfigTargetsBigQueryTargetCadenceInspectTemplateModifiedCadenceToTerraform(struct!.inspectTemplateModifiedCadence),
   }
 }
 
@@ -9217,10 +8262,10 @@ export function dataLossPreventionDiscoveryConfigTargetsOtherCloudTargetGenerati
       storageClassType: "string",
     },
     inspect_template_modified_cadence: {
-      value: dataLossPreventionDiscoveryConfigTargetsOtherCloudTargetGenerationCadenceInspectTemplateModifiedCadenceToHclTerraform(struct!.inspectTemplateModifiedCadence),
+      value: dataLossPreventionDiscoveryConfigTargetsBigQueryTargetCadenceInspectTemplateModifiedCadenceToHclTerraform(struct!.inspectTemplateModifiedCadence),
       isBlock: true,
       type: "list",
-      storageClassType: "DataLossPreventionDiscoveryConfigTargetsOtherCloudTargetGenerationCadenceInspectTemplateModifiedCadenceList",
+      storageClassType: "DataLossPreventionDiscoveryConfigTargetsBigQueryTargetCadenceInspectTemplateModifiedCadenceList",
     },
   };
 
@@ -9283,7 +8328,7 @@ export class DataLossPreventionDiscoveryConfigTargetsOtherCloudTargetGenerationC
   }
 
   // inspect_template_modified_cadence - computed: false, optional: true, required: false
-  private _inspectTemplateModifiedCadence = new DataLossPreventionDiscoveryConfigTargetsOtherCloudTargetGenerationCadenceInspectTemplateModifiedCadenceOutputReference(this, "inspect_template_modified_cadence");
+  private _inspectTemplateModifiedCadence = new DataLossPreventionDiscoveryConfigTargetsBigQueryTargetCadenceInspectTemplateModifiedCadenceOutputReference(this, "inspect_template_modified_cadence");
   public get inspectTemplateModifiedCadence() {
     return this._inspectTemplateModifiedCadence;
   }
@@ -9294,7 +8339,7 @@ export class DataLossPreventionDiscoveryConfigTargetsOtherCloudTargetGenerationC
     this._inspectTemplateModifiedCadence.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get inspectTemplateModifiedCadenceInput() {
+  public get inspectTemplateModifiedCadenceInput(): DataLossPreventionDiscoveryConfigTargetsOtherCloudTargetGenerationCadenceInspectTemplateModifiedCadence | undefined {
     return this._inspectTemplateModifiedCadence.internalValue;
   }
 }
@@ -9339,7 +8384,7 @@ export function dataLossPreventionDiscoveryConfigTargetsOtherCloudTargetToTerraf
   return {
     conditions: dataLossPreventionDiscoveryConfigTargetsOtherCloudTargetConditionsToTerraform(struct!.conditions),
     data_source_type: dataLossPreventionDiscoveryConfigTargetsOtherCloudTargetDataSourceTypeToTerraform(struct!.dataSourceType),
-    disabled: dataLossPreventionDiscoveryConfigTargetsOtherCloudTargetDisabledToTerraform(struct!.disabled),
+    disabled: dataLossPreventionDiscoveryConfigActionsPublishToSccToTerraform(struct!.disabled),
     filter: dataLossPreventionDiscoveryConfigTargetsOtherCloudTargetFilterToTerraform(struct!.filter),
     generation_cadence: dataLossPreventionDiscoveryConfigTargetsOtherCloudTargetGenerationCadenceToTerraform(struct!.generationCadence),
   }
@@ -9365,10 +8410,10 @@ export function dataLossPreventionDiscoveryConfigTargetsOtherCloudTargetToHclTer
       storageClassType: "DataLossPreventionDiscoveryConfigTargetsOtherCloudTargetDataSourceTypeList",
     },
     disabled: {
-      value: dataLossPreventionDiscoveryConfigTargetsOtherCloudTargetDisabledToHclTerraform(struct!.disabled),
+      value: dataLossPreventionDiscoveryConfigActionsPublishToSccToHclTerraform(struct!.disabled),
       isBlock: true,
       type: "list",
-      storageClassType: "DataLossPreventionDiscoveryConfigTargetsOtherCloudTargetDisabledList",
+      storageClassType: "DataLossPreventionDiscoveryConfigActionsPublishToSccList",
     },
     filter: {
       value: dataLossPreventionDiscoveryConfigTargetsOtherCloudTargetFilterToHclTerraform(struct!.filter),
@@ -9477,7 +8522,7 @@ export class DataLossPreventionDiscoveryConfigTargetsOtherCloudTargetOutputRefer
   }
 
   // disabled - computed: false, optional: true, required: false
-  private _disabled = new DataLossPreventionDiscoveryConfigTargetsOtherCloudTargetDisabledOutputReference(this, "disabled");
+  private _disabled = new DataLossPreventionDiscoveryConfigActionsPublishToSccOutputReference(this, "disabled");
   public get disabled() {
     return this._disabled;
   }
@@ -9488,7 +8533,7 @@ export class DataLossPreventionDiscoveryConfigTargetsOtherCloudTargetOutputRefer
     this._disabled.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get disabledInput() {
+  public get disabledInput(): DataLossPreventionDiscoveryConfigTargetsOtherCloudTargetDisabled | undefined {
     return this._disabled.internalValue;
   }
 
@@ -9524,51 +8569,12 @@ export class DataLossPreventionDiscoveryConfigTargetsOtherCloudTargetOutputRefer
 export interface DataLossPreventionDiscoveryConfigTargetsSecretsTarget {
 }
 
-export function dataLossPreventionDiscoveryConfigTargetsSecretsTargetToTerraform(struct?: DataLossPreventionDiscoveryConfigTargetsSecretsTargetOutputReference | DataLossPreventionDiscoveryConfigTargetsSecretsTarget): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+export function dataLossPreventionDiscoveryConfigTargetsSecretsTargetToTerraform(struct?: DataLossPreventionDiscoveryConfigActionsPublishToSccOutputReference | DataLossPreventionDiscoveryConfigTargetsSecretsTarget): any {
+  return dataLossPreventionDiscoveryConfigActionsPublishToSccToTerraform(struct);
 }
 
-
-export function dataLossPreventionDiscoveryConfigTargetsSecretsTargetToHclTerraform(struct?: DataLossPreventionDiscoveryConfigTargetsSecretsTargetOutputReference | DataLossPreventionDiscoveryConfigTargetsSecretsTarget): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataLossPreventionDiscoveryConfigTargetsSecretsTargetOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DataLossPreventionDiscoveryConfigTargetsSecretsTarget | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataLossPreventionDiscoveryConfigTargetsSecretsTarget | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
+export function dataLossPreventionDiscoveryConfigTargetsSecretsTargetToHclTerraform(struct?: DataLossPreventionDiscoveryConfigActionsPublishToSccOutputReference | DataLossPreventionDiscoveryConfigTargetsSecretsTarget): any {
+  return dataLossPreventionDiscoveryConfigActionsPublishToSccToHclTerraform(struct);
 }
 export interface DataLossPreventionDiscoveryConfigTargets {
   /**
@@ -9613,7 +8619,7 @@ export function dataLossPreventionDiscoveryConfigTargetsToTerraform(struct?: Dat
     cloud_sql_target: dataLossPreventionDiscoveryConfigTargetsCloudSqlTargetToTerraform(struct!.cloudSqlTarget),
     cloud_storage_target: dataLossPreventionDiscoveryConfigTargetsCloudStorageTargetToTerraform(struct!.cloudStorageTarget),
     other_cloud_target: dataLossPreventionDiscoveryConfigTargetsOtherCloudTargetToTerraform(struct!.otherCloudTarget),
-    secrets_target: dataLossPreventionDiscoveryConfigTargetsSecretsTargetToTerraform(struct!.secretsTarget),
+    secrets_target: dataLossPreventionDiscoveryConfigActionsPublishToSccToTerraform(struct!.secretsTarget),
   }
 }
 
@@ -9649,10 +8655,10 @@ export function dataLossPreventionDiscoveryConfigTargetsToHclTerraform(struct?: 
       storageClassType: "DataLossPreventionDiscoveryConfigTargetsOtherCloudTargetList",
     },
     secrets_target: {
-      value: dataLossPreventionDiscoveryConfigTargetsSecretsTargetToHclTerraform(struct!.secretsTarget),
+      value: dataLossPreventionDiscoveryConfigActionsPublishToSccToHclTerraform(struct!.secretsTarget),
       isBlock: true,
       type: "list",
-      storageClassType: "DataLossPreventionDiscoveryConfigTargetsSecretsTargetList",
+      storageClassType: "DataLossPreventionDiscoveryConfigActionsPublishToSccList",
     },
   };
 
@@ -9793,7 +8799,7 @@ export class DataLossPreventionDiscoveryConfigTargetsOutputReference extends cdk
   }
 
   // secrets_target - computed: false, optional: true, required: false
-  private _secretsTarget = new DataLossPreventionDiscoveryConfigTargetsSecretsTargetOutputReference(this, "secrets_target");
+  private _secretsTarget = new DataLossPreventionDiscoveryConfigActionsPublishToSccOutputReference(this, "secrets_target");
   public get secretsTarget() {
     return this._secretsTarget;
   }
@@ -9804,7 +8810,7 @@ export class DataLossPreventionDiscoveryConfigTargetsOutputReference extends cdk
     this._secretsTarget.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get secretsTargetInput() {
+  public get secretsTargetInput(): DataLossPreventionDiscoveryConfigTargetsSecretsTarget | undefined {
     return this._secretsTarget.internalValue;
   }
 }

@@ -147,81 +147,11 @@ export interface ComputeFirewallPolicyWithRulesPredefinedRulesMatchSrcSecureTag 
 }
 
 export function computeFirewallPolicyWithRulesPredefinedRulesMatchSrcSecureTagToTerraform(struct?: ComputeFirewallPolicyWithRulesPredefinedRulesMatchSrcSecureTag): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return computeFirewallPolicyWithRulesPredefinedRulesTargetSecureTagToTerraform(struct);
 }
-
 
 export function computeFirewallPolicyWithRulesPredefinedRulesMatchSrcSecureTagToHclTerraform(struct?: ComputeFirewallPolicyWithRulesPredefinedRulesMatchSrcSecureTag): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class ComputeFirewallPolicyWithRulesPredefinedRulesMatchSrcSecureTagOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): ComputeFirewallPolicyWithRulesPredefinedRulesMatchSrcSecureTag | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ComputeFirewallPolicyWithRulesPredefinedRulesMatchSrcSecureTag | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // name - computed: true, optional: false, required: false
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-
-  // state - computed: true, optional: false, required: false
-  public get state() {
-    return this.getStringAttribute('state');
-  }
-}
-
-export class ComputeFirewallPolicyWithRulesPredefinedRulesMatchSrcSecureTagList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): ComputeFirewallPolicyWithRulesPredefinedRulesMatchSrcSecureTagOutputReference {
-    return new ComputeFirewallPolicyWithRulesPredefinedRulesMatchSrcSecureTagOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return computeFirewallPolicyWithRulesPredefinedRulesTargetSecureTagToHclTerraform(struct);
 }
 export interface ComputeFirewallPolicyWithRulesPredefinedRulesMatch {
 }
@@ -326,7 +256,7 @@ export class ComputeFirewallPolicyWithRulesPredefinedRulesMatchOutputReference e
   }
 
   // src_secure_tag - computed: true, optional: false, required: false
-  private _srcSecureTag = new ComputeFirewallPolicyWithRulesPredefinedRulesMatchSrcSecureTagList(this, "src_secure_tag", false);
+  private _srcSecureTag = new ComputeFirewallPolicyWithRulesPredefinedRulesTargetSecureTagList(this, "src_secure_tag", false);
   public get srcSecureTag() {
     return this._srcSecureTag;
   }
@@ -742,118 +672,11 @@ export interface ComputeFirewallPolicyWithRulesRuleMatchSrcSecureTag {
 }
 
 export function computeFirewallPolicyWithRulesRuleMatchSrcSecureTagToTerraform(struct?: ComputeFirewallPolicyWithRulesRuleMatchSrcSecureTag | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    name: cdktn.stringToTerraform(struct!.name),
-  }
+  return computeFirewallPolicyWithRulesRuleTargetSecureTagToTerraform(struct);
 }
-
 
 export function computeFirewallPolicyWithRulesRuleMatchSrcSecureTagToHclTerraform(struct?: ComputeFirewallPolicyWithRulesRuleMatchSrcSecureTag | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ComputeFirewallPolicyWithRulesRuleMatchSrcSecureTagOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): ComputeFirewallPolicyWithRulesRuleMatchSrcSecureTag | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ComputeFirewallPolicyWithRulesRuleMatchSrcSecureTag | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._name = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._name = value.name;
-    }
-  }
-
-  // name - computed: false, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // state - computed: true, optional: false, required: false
-  public get state() {
-    return this.getStringAttribute('state');
-  }
-}
-
-export class ComputeFirewallPolicyWithRulesRuleMatchSrcSecureTagList extends cdktn.ComplexList {
-  public internalValue? : ComputeFirewallPolicyWithRulesRuleMatchSrcSecureTag[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): ComputeFirewallPolicyWithRulesRuleMatchSrcSecureTagOutputReference {
-    return new ComputeFirewallPolicyWithRulesRuleMatchSrcSecureTagOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return computeFirewallPolicyWithRulesRuleTargetSecureTagToHclTerraform(struct);
 }
 export interface ComputeFirewallPolicyWithRulesRuleMatch {
   /**
@@ -961,7 +784,7 @@ export function computeFirewallPolicyWithRulesRuleMatchToTerraform(struct?: Comp
     src_region_codes: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.srcRegionCodes),
     src_threat_intelligences: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.srcThreatIntelligences),
     layer4_config: cdktn.listMapper(computeFirewallPolicyWithRulesRuleMatchLayer4ConfigToTerraform, true)(struct!.layer4Config),
-    src_secure_tag: cdktn.listMapper(computeFirewallPolicyWithRulesRuleMatchSrcSecureTagToTerraform, true)(struct!.srcSecureTag),
+    src_secure_tag: cdktn.listMapper(computeFirewallPolicyWithRulesRuleTargetSecureTagToTerraform, true)(struct!.srcSecureTag),
   }
 }
 
@@ -1039,10 +862,10 @@ export function computeFirewallPolicyWithRulesRuleMatchToHclTerraform(struct?: C
       storageClassType: "ComputeFirewallPolicyWithRulesRuleMatchLayer4ConfigList",
     },
     src_secure_tag: {
-      value: cdktn.listMapperHcl(computeFirewallPolicyWithRulesRuleMatchSrcSecureTagToHclTerraform, true)(struct!.srcSecureTag),
+      value: cdktn.listMapperHcl(computeFirewallPolicyWithRulesRuleTargetSecureTagToHclTerraform, true)(struct!.srcSecureTag),
       isBlock: true,
       type: "list",
-      storageClassType: "ComputeFirewallPolicyWithRulesRuleMatchSrcSecureTagList",
+      storageClassType: "ComputeFirewallPolicyWithRulesRuleTargetSecureTagList",
     },
   };
 
@@ -1322,7 +1145,7 @@ export class ComputeFirewallPolicyWithRulesRuleMatchOutputReference extends cdkt
   }
 
   // src_secure_tag - computed: false, optional: true, required: false
-  private _srcSecureTag = new ComputeFirewallPolicyWithRulesRuleMatchSrcSecureTagList(this, "src_secure_tag", false);
+  private _srcSecureTag = new ComputeFirewallPolicyWithRulesRuleTargetSecureTagList(this, "src_secure_tag", false);
   public get srcSecureTag() {
     return this._srcSecureTag;
   }
@@ -1333,7 +1156,7 @@ export class ComputeFirewallPolicyWithRulesRuleMatchOutputReference extends cdkt
     this._srcSecureTag.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get srcSecureTagInput() {
+  public get srcSecureTagInput(): ComputeFirewallPolicyWithRulesRuleMatchSrcSecureTag[] | cdktn.IResolvable | undefined {
     return this._srcSecureTag.internalValue;
   }
 }

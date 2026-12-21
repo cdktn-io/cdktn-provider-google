@@ -261,76 +261,11 @@ export interface DataGoogleComputeBackendServiceCdnPolicyBypassCacheOnRequestHea
 }
 
 export function dataGoogleComputeBackendServiceCdnPolicyBypassCacheOnRequestHeadersToTerraform(struct?: DataGoogleComputeBackendServiceCdnPolicyBypassCacheOnRequestHeaders): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataGoogleComputeBackendServiceLogConfigRequestHeadersToTerraform(struct);
 }
-
 
 export function dataGoogleComputeBackendServiceCdnPolicyBypassCacheOnRequestHeadersToHclTerraform(struct?: DataGoogleComputeBackendServiceCdnPolicyBypassCacheOnRequestHeaders): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataGoogleComputeBackendServiceCdnPolicyBypassCacheOnRequestHeadersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataGoogleComputeBackendServiceCdnPolicyBypassCacheOnRequestHeaders | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataGoogleComputeBackendServiceCdnPolicyBypassCacheOnRequestHeaders | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // header_name - computed: true, optional: false, required: false
-  public get headerName() {
-    return this.getStringAttribute('header_name');
-  }
-}
-
-export class DataGoogleComputeBackendServiceCdnPolicyBypassCacheOnRequestHeadersList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataGoogleComputeBackendServiceCdnPolicyBypassCacheOnRequestHeadersOutputReference {
-    return new DataGoogleComputeBackendServiceCdnPolicyBypassCacheOnRequestHeadersOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataGoogleComputeBackendServiceLogConfigRequestHeadersToHclTerraform(struct);
 }
 export interface DataGoogleComputeBackendServiceCdnPolicyCacheKeyPolicy {
 }
@@ -569,7 +504,7 @@ export class DataGoogleComputeBackendServiceCdnPolicyOutputReference extends cdk
   }
 
   // bypass_cache_on_request_headers - computed: true, optional: false, required: false
-  private _bypassCacheOnRequestHeaders = new DataGoogleComputeBackendServiceCdnPolicyBypassCacheOnRequestHeadersList(this, "bypass_cache_on_request_headers", false);
+  private _bypassCacheOnRequestHeaders = new DataGoogleComputeBackendServiceLogConfigRequestHeadersList(this, "bypass_cache_on_request_headers", false);
   public get bypassCacheOnRequestHeaders() {
     return this._bypassCacheOnRequestHeaders;
   }
@@ -744,81 +679,11 @@ export interface DataGoogleComputeBackendServiceConsistentHashHttpCookieTtl {
 }
 
 export function dataGoogleComputeBackendServiceConsistentHashHttpCookieTtlToTerraform(struct?: DataGoogleComputeBackendServiceConsistentHashHttpCookieTtl): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataGoogleComputeBackendServiceOutlierDetectionIntervalToTerraform(struct);
 }
-
 
 export function dataGoogleComputeBackendServiceConsistentHashHttpCookieTtlToHclTerraform(struct?: DataGoogleComputeBackendServiceConsistentHashHttpCookieTtl): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataGoogleComputeBackendServiceConsistentHashHttpCookieTtlOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataGoogleComputeBackendServiceConsistentHashHttpCookieTtl | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataGoogleComputeBackendServiceConsistentHashHttpCookieTtl | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // nanos - computed: true, optional: false, required: false
-  public get nanos() {
-    return this.getNumberAttribute('nanos');
-  }
-
-  // seconds - computed: true, optional: false, required: false
-  public get seconds() {
-    return this.getNumberAttribute('seconds');
-  }
-}
-
-export class DataGoogleComputeBackendServiceConsistentHashHttpCookieTtlList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataGoogleComputeBackendServiceConsistentHashHttpCookieTtlOutputReference {
-    return new DataGoogleComputeBackendServiceConsistentHashHttpCookieTtlOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataGoogleComputeBackendServiceOutlierDetectionIntervalToHclTerraform(struct);
 }
 export interface DataGoogleComputeBackendServiceConsistentHashHttpCookie {
 }
@@ -882,7 +747,7 @@ export class DataGoogleComputeBackendServiceConsistentHashHttpCookieOutputRefere
   }
 
   // ttl - computed: true, optional: false, required: false
-  private _ttl = new DataGoogleComputeBackendServiceConsistentHashHttpCookieTtlList(this, "ttl", false);
+  private _ttl = new DataGoogleComputeBackendServiceOutlierDetectionIntervalList(this, "ttl", false);
   public get ttl() {
     return this._ttl;
   }
@@ -1498,76 +1363,11 @@ export interface DataGoogleComputeBackendServiceLogConfigResponseHeaders {
 }
 
 export function dataGoogleComputeBackendServiceLogConfigResponseHeadersToTerraform(struct?: DataGoogleComputeBackendServiceLogConfigResponseHeaders): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataGoogleComputeBackendServiceLogConfigRequestHeadersToTerraform(struct);
 }
-
 
 export function dataGoogleComputeBackendServiceLogConfigResponseHeadersToHclTerraform(struct?: DataGoogleComputeBackendServiceLogConfigResponseHeaders): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataGoogleComputeBackendServiceLogConfigResponseHeadersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataGoogleComputeBackendServiceLogConfigResponseHeaders | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataGoogleComputeBackendServiceLogConfigResponseHeaders | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // header_name - computed: true, optional: false, required: false
-  public get headerName() {
-    return this.getStringAttribute('header_name');
-  }
-}
-
-export class DataGoogleComputeBackendServiceLogConfigResponseHeadersList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataGoogleComputeBackendServiceLogConfigResponseHeadersOutputReference {
-    return new DataGoogleComputeBackendServiceLogConfigResponseHeadersOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataGoogleComputeBackendServiceLogConfigRequestHeadersToHclTerraform(struct);
 }
 export interface DataGoogleComputeBackendServiceLogConfig {
 }
@@ -1642,7 +1442,7 @@ export class DataGoogleComputeBackendServiceLogConfigOutputReference extends cdk
   }
 
   // response_headers - computed: true, optional: false, required: false
-  private _responseHeaders = new DataGoogleComputeBackendServiceLogConfigResponseHeadersList(this, "response_headers", false);
+  private _responseHeaders = new DataGoogleComputeBackendServiceLogConfigRequestHeadersList(this, "response_headers", false);
   public get responseHeaders() {
     return this._responseHeaders;
   }
@@ -1755,81 +1555,11 @@ export interface DataGoogleComputeBackendServiceOutlierDetectionBaseEjectionTime
 }
 
 export function dataGoogleComputeBackendServiceOutlierDetectionBaseEjectionTimeToTerraform(struct?: DataGoogleComputeBackendServiceOutlierDetectionBaseEjectionTime): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataGoogleComputeBackendServiceOutlierDetectionIntervalToTerraform(struct);
 }
-
 
 export function dataGoogleComputeBackendServiceOutlierDetectionBaseEjectionTimeToHclTerraform(struct?: DataGoogleComputeBackendServiceOutlierDetectionBaseEjectionTime): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataGoogleComputeBackendServiceOutlierDetectionBaseEjectionTimeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataGoogleComputeBackendServiceOutlierDetectionBaseEjectionTime | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataGoogleComputeBackendServiceOutlierDetectionBaseEjectionTime | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // nanos - computed: true, optional: false, required: false
-  public get nanos() {
-    return this.getNumberAttribute('nanos');
-  }
-
-  // seconds - computed: true, optional: false, required: false
-  public get seconds() {
-    return this.getNumberAttribute('seconds');
-  }
-}
-
-export class DataGoogleComputeBackendServiceOutlierDetectionBaseEjectionTimeList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataGoogleComputeBackendServiceOutlierDetectionBaseEjectionTimeOutputReference {
-    return new DataGoogleComputeBackendServiceOutlierDetectionBaseEjectionTimeOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataGoogleComputeBackendServiceOutlierDetectionIntervalToHclTerraform(struct);
 }
 export interface DataGoogleComputeBackendServiceOutlierDetectionInterval {
 }
@@ -1963,7 +1693,7 @@ export class DataGoogleComputeBackendServiceOutlierDetectionOutputReference exte
   }
 
   // base_ejection_time - computed: true, optional: false, required: false
-  private _baseEjectionTime = new DataGoogleComputeBackendServiceOutlierDetectionBaseEjectionTimeList(this, "base_ejection_time", false);
+  private _baseEjectionTime = new DataGoogleComputeBackendServiceOutlierDetectionIntervalList(this, "base_ejection_time", false);
   public get baseEjectionTime() {
     return this._baseEjectionTime;
   }
@@ -2294,167 +2024,21 @@ export interface DataGoogleComputeBackendServiceStrongSessionAffinityCookieTtl {
 }
 
 export function dataGoogleComputeBackendServiceStrongSessionAffinityCookieTtlToTerraform(struct?: DataGoogleComputeBackendServiceStrongSessionAffinityCookieTtl): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataGoogleComputeBackendServiceOutlierDetectionIntervalToTerraform(struct);
 }
-
 
 export function dataGoogleComputeBackendServiceStrongSessionAffinityCookieTtlToHclTerraform(struct?: DataGoogleComputeBackendServiceStrongSessionAffinityCookieTtl): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataGoogleComputeBackendServiceStrongSessionAffinityCookieTtlOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataGoogleComputeBackendServiceStrongSessionAffinityCookieTtl | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataGoogleComputeBackendServiceStrongSessionAffinityCookieTtl | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // nanos - computed: true, optional: false, required: false
-  public get nanos() {
-    return this.getNumberAttribute('nanos');
-  }
-
-  // seconds - computed: true, optional: false, required: false
-  public get seconds() {
-    return this.getNumberAttribute('seconds');
-  }
-}
-
-export class DataGoogleComputeBackendServiceStrongSessionAffinityCookieTtlList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataGoogleComputeBackendServiceStrongSessionAffinityCookieTtlOutputReference {
-    return new DataGoogleComputeBackendServiceStrongSessionAffinityCookieTtlOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataGoogleComputeBackendServiceOutlierDetectionIntervalToHclTerraform(struct);
 }
 export interface DataGoogleComputeBackendServiceStrongSessionAffinityCookie {
 }
 
 export function dataGoogleComputeBackendServiceStrongSessionAffinityCookieToTerraform(struct?: DataGoogleComputeBackendServiceStrongSessionAffinityCookie): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataGoogleComputeBackendServiceConsistentHashHttpCookieToTerraform(struct);
 }
-
 
 export function dataGoogleComputeBackendServiceStrongSessionAffinityCookieToHclTerraform(struct?: DataGoogleComputeBackendServiceStrongSessionAffinityCookie): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataGoogleComputeBackendServiceStrongSessionAffinityCookieOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataGoogleComputeBackendServiceStrongSessionAffinityCookie | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataGoogleComputeBackendServiceStrongSessionAffinityCookie | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // name - computed: true, optional: false, required: false
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-
-  // path - computed: true, optional: false, required: false
-  public get path() {
-    return this.getStringAttribute('path');
-  }
-
-  // ttl - computed: true, optional: false, required: false
-  private _ttl = new DataGoogleComputeBackendServiceStrongSessionAffinityCookieTtlList(this, "ttl", false);
-  public get ttl() {
-    return this._ttl;
-  }
-}
-
-export class DataGoogleComputeBackendServiceStrongSessionAffinityCookieList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataGoogleComputeBackendServiceStrongSessionAffinityCookieOutputReference {
-    return new DataGoogleComputeBackendServiceStrongSessionAffinityCookieOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataGoogleComputeBackendServiceConsistentHashHttpCookieToHclTerraform(struct);
 }
 export interface DataGoogleComputeBackendServiceTlsSettingsSubjectAltNames {
 }
@@ -2926,7 +2510,7 @@ export class DataGoogleComputeBackendService extends cdktn.TerraformDataSource {
   }
 
   // strong_session_affinity_cookie - computed: true, optional: false, required: false
-  private _strongSessionAffinityCookie = new DataGoogleComputeBackendServiceStrongSessionAffinityCookieList(this, "strong_session_affinity_cookie", false);
+  private _strongSessionAffinityCookie = new DataGoogleComputeBackendServiceConsistentHashHttpCookieList(this, "strong_session_affinity_cookie", false);
   public get strongSessionAffinityCookie() {
     return this._strongSessionAffinityCookie;
   }

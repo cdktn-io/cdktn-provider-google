@@ -348,82 +348,12 @@ export interface BeyondcorpSecurityGatewayProxyProtocolConfigContextualHeadersDe
   readonly outputType?: string;
 }
 
-export function beyondcorpSecurityGatewayProxyProtocolConfigContextualHeadersDeviceInfoToTerraform(struct?: BeyondcorpSecurityGatewayProxyProtocolConfigContextualHeadersDeviceInfoOutputReference | BeyondcorpSecurityGatewayProxyProtocolConfigContextualHeadersDeviceInfo): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    output_type: cdktn.stringToTerraform(struct!.outputType),
-  }
+export function beyondcorpSecurityGatewayProxyProtocolConfigContextualHeadersDeviceInfoToTerraform(struct?: BeyondcorpSecurityGatewayProxyProtocolConfigContextualHeadersUserInfoOutputReference | BeyondcorpSecurityGatewayProxyProtocolConfigContextualHeadersDeviceInfo): any {
+  return beyondcorpSecurityGatewayProxyProtocolConfigContextualHeadersUserInfoToTerraform(struct);
 }
 
-
-export function beyondcorpSecurityGatewayProxyProtocolConfigContextualHeadersDeviceInfoToHclTerraform(struct?: BeyondcorpSecurityGatewayProxyProtocolConfigContextualHeadersDeviceInfoOutputReference | BeyondcorpSecurityGatewayProxyProtocolConfigContextualHeadersDeviceInfo): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    output_type: {
-      value: cdktn.stringToHclTerraform(struct!.outputType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BeyondcorpSecurityGatewayProxyProtocolConfigContextualHeadersDeviceInfoOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): BeyondcorpSecurityGatewayProxyProtocolConfigContextualHeadersDeviceInfo | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._outputType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.outputType = this._outputType;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BeyondcorpSecurityGatewayProxyProtocolConfigContextualHeadersDeviceInfo | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._outputType = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._outputType = value.outputType;
-    }
-  }
-
-  // output_type - computed: false, optional: true, required: false
-  private _outputType?: string; 
-  public get outputType() {
-    return this.getStringAttribute('output_type');
-  }
-  public set outputType(value: string) {
-    this._outputType = value;
-  }
-  public resetOutputType() {
-    this._outputType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get outputTypeInput() {
-    return this._outputType;
-  }
+export function beyondcorpSecurityGatewayProxyProtocolConfigContextualHeadersDeviceInfoToHclTerraform(struct?: BeyondcorpSecurityGatewayProxyProtocolConfigContextualHeadersUserInfoOutputReference | BeyondcorpSecurityGatewayProxyProtocolConfigContextualHeadersDeviceInfo): any {
+  return beyondcorpSecurityGatewayProxyProtocolConfigContextualHeadersUserInfoToHclTerraform(struct);
 }
 export interface BeyondcorpSecurityGatewayProxyProtocolConfigContextualHeadersGroupInfo {
   /**
@@ -434,82 +364,12 @@ export interface BeyondcorpSecurityGatewayProxyProtocolConfigContextualHeadersGr
   readonly outputType?: string;
 }
 
-export function beyondcorpSecurityGatewayProxyProtocolConfigContextualHeadersGroupInfoToTerraform(struct?: BeyondcorpSecurityGatewayProxyProtocolConfigContextualHeadersGroupInfoOutputReference | BeyondcorpSecurityGatewayProxyProtocolConfigContextualHeadersGroupInfo): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    output_type: cdktn.stringToTerraform(struct!.outputType),
-  }
+export function beyondcorpSecurityGatewayProxyProtocolConfigContextualHeadersGroupInfoToTerraform(struct?: BeyondcorpSecurityGatewayProxyProtocolConfigContextualHeadersUserInfoOutputReference | BeyondcorpSecurityGatewayProxyProtocolConfigContextualHeadersGroupInfo): any {
+  return beyondcorpSecurityGatewayProxyProtocolConfigContextualHeadersUserInfoToTerraform(struct);
 }
 
-
-export function beyondcorpSecurityGatewayProxyProtocolConfigContextualHeadersGroupInfoToHclTerraform(struct?: BeyondcorpSecurityGatewayProxyProtocolConfigContextualHeadersGroupInfoOutputReference | BeyondcorpSecurityGatewayProxyProtocolConfigContextualHeadersGroupInfo): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    output_type: {
-      value: cdktn.stringToHclTerraform(struct!.outputType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BeyondcorpSecurityGatewayProxyProtocolConfigContextualHeadersGroupInfoOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): BeyondcorpSecurityGatewayProxyProtocolConfigContextualHeadersGroupInfo | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._outputType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.outputType = this._outputType;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BeyondcorpSecurityGatewayProxyProtocolConfigContextualHeadersGroupInfo | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._outputType = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._outputType = value.outputType;
-    }
-  }
-
-  // output_type - computed: false, optional: true, required: false
-  private _outputType?: string; 
-  public get outputType() {
-    return this.getStringAttribute('output_type');
-  }
-  public set outputType(value: string) {
-    this._outputType = value;
-  }
-  public resetOutputType() {
-    this._outputType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get outputTypeInput() {
-    return this._outputType;
-  }
+export function beyondcorpSecurityGatewayProxyProtocolConfigContextualHeadersGroupInfoToHclTerraform(struct?: BeyondcorpSecurityGatewayProxyProtocolConfigContextualHeadersUserInfoOutputReference | BeyondcorpSecurityGatewayProxyProtocolConfigContextualHeadersGroupInfo): any {
+  return beyondcorpSecurityGatewayProxyProtocolConfigContextualHeadersUserInfoToHclTerraform(struct);
 }
 export interface BeyondcorpSecurityGatewayProxyProtocolConfigContextualHeadersUserInfo {
   /**
@@ -631,8 +491,8 @@ export function beyondcorpSecurityGatewayProxyProtocolConfigContextualHeadersToT
   }
   return {
     output_type: cdktn.stringToTerraform(struct!.outputType),
-    device_info: beyondcorpSecurityGatewayProxyProtocolConfigContextualHeadersDeviceInfoToTerraform(struct!.deviceInfo),
-    group_info: beyondcorpSecurityGatewayProxyProtocolConfigContextualHeadersGroupInfoToTerraform(struct!.groupInfo),
+    device_info: beyondcorpSecurityGatewayProxyProtocolConfigContextualHeadersUserInfoToTerraform(struct!.deviceInfo),
+    group_info: beyondcorpSecurityGatewayProxyProtocolConfigContextualHeadersUserInfoToTerraform(struct!.groupInfo),
     user_info: beyondcorpSecurityGatewayProxyProtocolConfigContextualHeadersUserInfoToTerraform(struct!.userInfo),
   }
 }
@@ -651,16 +511,16 @@ export function beyondcorpSecurityGatewayProxyProtocolConfigContextualHeadersToH
       storageClassType: "string",
     },
     device_info: {
-      value: beyondcorpSecurityGatewayProxyProtocolConfigContextualHeadersDeviceInfoToHclTerraform(struct!.deviceInfo),
+      value: beyondcorpSecurityGatewayProxyProtocolConfigContextualHeadersUserInfoToHclTerraform(struct!.deviceInfo),
       isBlock: true,
       type: "list",
-      storageClassType: "BeyondcorpSecurityGatewayProxyProtocolConfigContextualHeadersDeviceInfoList",
+      storageClassType: "BeyondcorpSecurityGatewayProxyProtocolConfigContextualHeadersUserInfoList",
     },
     group_info: {
-      value: beyondcorpSecurityGatewayProxyProtocolConfigContextualHeadersGroupInfoToHclTerraform(struct!.groupInfo),
+      value: beyondcorpSecurityGatewayProxyProtocolConfigContextualHeadersUserInfoToHclTerraform(struct!.groupInfo),
       isBlock: true,
       type: "list",
-      storageClassType: "BeyondcorpSecurityGatewayProxyProtocolConfigContextualHeadersGroupInfoList",
+      storageClassType: "BeyondcorpSecurityGatewayProxyProtocolConfigContextualHeadersUserInfoList",
     },
     user_info: {
       value: beyondcorpSecurityGatewayProxyProtocolConfigContextualHeadersUserInfoToHclTerraform(struct!.userInfo),
@@ -741,7 +601,7 @@ export class BeyondcorpSecurityGatewayProxyProtocolConfigContextualHeadersOutput
   }
 
   // device_info - computed: false, optional: true, required: false
-  private _deviceInfo = new BeyondcorpSecurityGatewayProxyProtocolConfigContextualHeadersDeviceInfoOutputReference(this, "device_info");
+  private _deviceInfo = new BeyondcorpSecurityGatewayProxyProtocolConfigContextualHeadersUserInfoOutputReference(this, "device_info");
   public get deviceInfo() {
     return this._deviceInfo;
   }
@@ -752,12 +612,12 @@ export class BeyondcorpSecurityGatewayProxyProtocolConfigContextualHeadersOutput
     this._deviceInfo.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get deviceInfoInput() {
+  public get deviceInfoInput(): BeyondcorpSecurityGatewayProxyProtocolConfigContextualHeadersDeviceInfo | undefined {
     return this._deviceInfo.internalValue;
   }
 
   // group_info - computed: false, optional: true, required: false
-  private _groupInfo = new BeyondcorpSecurityGatewayProxyProtocolConfigContextualHeadersGroupInfoOutputReference(this, "group_info");
+  private _groupInfo = new BeyondcorpSecurityGatewayProxyProtocolConfigContextualHeadersUserInfoOutputReference(this, "group_info");
   public get groupInfo() {
     return this._groupInfo;
   }
@@ -768,7 +628,7 @@ export class BeyondcorpSecurityGatewayProxyProtocolConfigContextualHeadersOutput
     this._groupInfo.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get groupInfoInput() {
+  public get groupInfoInput(): BeyondcorpSecurityGatewayProxyProtocolConfigContextualHeadersGroupInfo | undefined {
     return this._groupInfo.internalValue;
   }
 

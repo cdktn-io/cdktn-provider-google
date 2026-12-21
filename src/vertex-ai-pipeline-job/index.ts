@@ -335,127 +335,11 @@ export interface VertexAiPipelineJobJobDetailPipelineRunContext {
 }
 
 export function vertexAiPipelineJobJobDetailPipelineRunContextToTerraform(struct?: VertexAiPipelineJobJobDetailPipelineRunContext): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return vertexAiPipelineJobJobDetailPipelineContextToTerraform(struct);
 }
-
 
 export function vertexAiPipelineJobJobDetailPipelineRunContextToHclTerraform(struct?: VertexAiPipelineJobJobDetailPipelineRunContext): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class VertexAiPipelineJobJobDetailPipelineRunContextOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): VertexAiPipelineJobJobDetailPipelineRunContext | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: VertexAiPipelineJobJobDetailPipelineRunContext | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // create_time - computed: true, optional: false, required: false
-  public get createTime() {
-    return this.getStringAttribute('create_time');
-  }
-
-  // description - computed: true, optional: false, required: false
-  public get description() {
-    return this.getStringAttribute('description');
-  }
-
-  // display_name - computed: true, optional: false, required: false
-  public get displayName() {
-    return this.getStringAttribute('display_name');
-  }
-
-  // etag - computed: true, optional: false, required: false
-  public get etag() {
-    return this.getStringAttribute('etag');
-  }
-
-  // labels - computed: true, optional: false, required: false
-  private _labels = new cdktn.StringMap(this, "labels");
-  public get labels() {
-    return this._labels;
-  }
-
-  // metadata - computed: true, optional: false, required: false
-  public get metadata() {
-    return this.getStringAttribute('metadata');
-  }
-
-  // name - computed: true, optional: false, required: false
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-
-  // parent_contexts - computed: true, optional: false, required: false
-  public get parentContexts() {
-    return this.getListAttribute('parent_contexts');
-  }
-
-  // schema_title - computed: true, optional: false, required: false
-  public get schemaTitle() {
-    return this.getStringAttribute('schema_title');
-  }
-
-  // schema_version - computed: true, optional: false, required: false
-  public get schemaVersion() {
-    return this.getStringAttribute('schema_version');
-  }
-
-  // update_time - computed: true, optional: false, required: false
-  public get updateTime() {
-    return this.getStringAttribute('update_time');
-  }
-}
-
-export class VertexAiPipelineJobJobDetailPipelineRunContextList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): VertexAiPipelineJobJobDetailPipelineRunContextOutputReference {
-    return new VertexAiPipelineJobJobDetailPipelineRunContextOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return vertexAiPipelineJobJobDetailPipelineContextToHclTerraform(struct);
 }
 export interface VertexAiPipelineJobJobDetailTaskDetailsError {
 }
@@ -711,7 +595,7 @@ export class VertexAiPipelineJobJobDetailOutputReference extends cdktn.ComplexOb
   }
 
   // pipeline_run_context - computed: true, optional: false, required: false
-  private _pipelineRunContext = new VertexAiPipelineJobJobDetailPipelineRunContextList(this, "pipeline_run_context", false);
+  private _pipelineRunContext = new VertexAiPipelineJobJobDetailPipelineContextList(this, "pipeline_run_context", false);
   public get pipelineRunContext() {
     return this._pipelineRunContext;
   }

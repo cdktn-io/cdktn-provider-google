@@ -1230,105 +1230,12 @@ export interface SaasRuntimeUnitKindOutputVariableMappingsFrom {
   readonly outputVariable: string;
 }
 
-export function saasRuntimeUnitKindOutputVariableMappingsFromToTerraform(struct?: SaasRuntimeUnitKindOutputVariableMappingsFromOutputReference | SaasRuntimeUnitKindOutputVariableMappingsFrom): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    dependency: cdktn.stringToTerraform(struct!.dependency),
-    output_variable: cdktn.stringToTerraform(struct!.outputVariable),
-  }
+export function saasRuntimeUnitKindOutputVariableMappingsFromToTerraform(struct?: SaasRuntimeUnitKindInputVariableMappingsFromOutputReference | SaasRuntimeUnitKindOutputVariableMappingsFrom): any {
+  return saasRuntimeUnitKindInputVariableMappingsFromToTerraform(struct);
 }
 
-
-export function saasRuntimeUnitKindOutputVariableMappingsFromToHclTerraform(struct?: SaasRuntimeUnitKindOutputVariableMappingsFromOutputReference | SaasRuntimeUnitKindOutputVariableMappingsFrom): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    dependency: {
-      value: cdktn.stringToHclTerraform(struct!.dependency),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    output_variable: {
-      value: cdktn.stringToHclTerraform(struct!.outputVariable),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SaasRuntimeUnitKindOutputVariableMappingsFromOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): SaasRuntimeUnitKindOutputVariableMappingsFrom | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._dependency !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.dependency = this._dependency;
-    }
-    if (this._outputVariable !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.outputVariable = this._outputVariable;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SaasRuntimeUnitKindOutputVariableMappingsFrom | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._dependency = undefined;
-      this._outputVariable = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._dependency = value.dependency;
-      this._outputVariable = value.outputVariable;
-    }
-  }
-
-  // dependency - computed: false, optional: false, required: true
-  private _dependency?: string; 
-  public get dependency() {
-    return this.getStringAttribute('dependency');
-  }
-  public set dependency(value: string) {
-    this._dependency = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get dependencyInput() {
-    return this._dependency;
-  }
-
-  // output_variable - computed: false, optional: false, required: true
-  private _outputVariable?: string; 
-  public get outputVariable() {
-    return this.getStringAttribute('output_variable');
-  }
-  public set outputVariable(value: string) {
-    this._outputVariable = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get outputVariableInput() {
-    return this._outputVariable;
-  }
+export function saasRuntimeUnitKindOutputVariableMappingsFromToHclTerraform(struct?: SaasRuntimeUnitKindInputVariableMappingsFromOutputReference | SaasRuntimeUnitKindOutputVariableMappingsFrom): any {
+  return saasRuntimeUnitKindInputVariableMappingsFromToHclTerraform(struct);
 }
 export interface SaasRuntimeUnitKindOutputVariableMappingsTo {
   /**
@@ -1351,134 +1258,12 @@ export interface SaasRuntimeUnitKindOutputVariableMappingsTo {
   readonly inputVariable: string;
 }
 
-export function saasRuntimeUnitKindOutputVariableMappingsToToTerraform(struct?: SaasRuntimeUnitKindOutputVariableMappingsToOutputReference | SaasRuntimeUnitKindOutputVariableMappingsTo): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    dependency: cdktn.stringToTerraform(struct!.dependency),
-    ignore_for_lookup: cdktn.booleanToTerraform(struct!.ignoreForLookup),
-    input_variable: cdktn.stringToTerraform(struct!.inputVariable),
-  }
+export function saasRuntimeUnitKindOutputVariableMappingsToToTerraform(struct?: SaasRuntimeUnitKindInputVariableMappingsToOutputReference | SaasRuntimeUnitKindOutputVariableMappingsTo): any {
+  return saasRuntimeUnitKindInputVariableMappingsToToTerraform(struct);
 }
 
-
-export function saasRuntimeUnitKindOutputVariableMappingsToToHclTerraform(struct?: SaasRuntimeUnitKindOutputVariableMappingsToOutputReference | SaasRuntimeUnitKindOutputVariableMappingsTo): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    dependency: {
-      value: cdktn.stringToHclTerraform(struct!.dependency),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    ignore_for_lookup: {
-      value: cdktn.booleanToHclTerraform(struct!.ignoreForLookup),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    input_variable: {
-      value: cdktn.stringToHclTerraform(struct!.inputVariable),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SaasRuntimeUnitKindOutputVariableMappingsToOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): SaasRuntimeUnitKindOutputVariableMappingsTo | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._dependency !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.dependency = this._dependency;
-    }
-    if (this._ignoreForLookup !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.ignoreForLookup = this._ignoreForLookup;
-    }
-    if (this._inputVariable !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.inputVariable = this._inputVariable;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SaasRuntimeUnitKindOutputVariableMappingsTo | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._dependency = undefined;
-      this._ignoreForLookup = undefined;
-      this._inputVariable = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._dependency = value.dependency;
-      this._ignoreForLookup = value.ignoreForLookup;
-      this._inputVariable = value.inputVariable;
-    }
-  }
-
-  // dependency - computed: false, optional: false, required: true
-  private _dependency?: string; 
-  public get dependency() {
-    return this.getStringAttribute('dependency');
-  }
-  public set dependency(value: string) {
-    this._dependency = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get dependencyInput() {
-    return this._dependency;
-  }
-
-  // ignore_for_lookup - computed: false, optional: true, required: false
-  private _ignoreForLookup?: boolean | cdktn.IResolvable; 
-  public get ignoreForLookup() {
-    return this.getBooleanAttribute('ignore_for_lookup');
-  }
-  public set ignoreForLookup(value: boolean | cdktn.IResolvable) {
-    this._ignoreForLookup = value;
-  }
-  public resetIgnoreForLookup() {
-    this._ignoreForLookup = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get ignoreForLookupInput() {
-    return this._ignoreForLookup;
-  }
-
-  // input_variable - computed: false, optional: false, required: true
-  private _inputVariable?: string; 
-  public get inputVariable() {
-    return this.getStringAttribute('input_variable');
-  }
-  public set inputVariable(value: string) {
-    this._inputVariable = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get inputVariableInput() {
-    return this._inputVariable;
-  }
+export function saasRuntimeUnitKindOutputVariableMappingsToToHclTerraform(struct?: SaasRuntimeUnitKindInputVariableMappingsToOutputReference | SaasRuntimeUnitKindOutputVariableMappingsTo): any {
+  return saasRuntimeUnitKindInputVariableMappingsToToHclTerraform(struct);
 }
 export interface SaasRuntimeUnitKindOutputVariableMappings {
   /**
@@ -1502,168 +1287,11 @@ export interface SaasRuntimeUnitKindOutputVariableMappings {
 }
 
 export function saasRuntimeUnitKindOutputVariableMappingsToTerraform(struct?: SaasRuntimeUnitKindOutputVariableMappings | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    variable: cdktn.stringToTerraform(struct!.variable),
-    from: saasRuntimeUnitKindOutputVariableMappingsFromToTerraform(struct!.from),
-    to: saasRuntimeUnitKindOutputVariableMappingsToToTerraform(struct!.to),
-  }
+  return saasRuntimeUnitKindInputVariableMappingsToTerraform(struct);
 }
-
 
 export function saasRuntimeUnitKindOutputVariableMappingsToHclTerraform(struct?: SaasRuntimeUnitKindOutputVariableMappings | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    variable: {
-      value: cdktn.stringToHclTerraform(struct!.variable),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    from: {
-      value: saasRuntimeUnitKindOutputVariableMappingsFromToHclTerraform(struct!.from),
-      isBlock: true,
-      type: "list",
-      storageClassType: "SaasRuntimeUnitKindOutputVariableMappingsFromList",
-    },
-    to: {
-      value: saasRuntimeUnitKindOutputVariableMappingsToToHclTerraform(struct!.to),
-      isBlock: true,
-      type: "list",
-      storageClassType: "SaasRuntimeUnitKindOutputVariableMappingsToList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SaasRuntimeUnitKindOutputVariableMappingsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): SaasRuntimeUnitKindOutputVariableMappings | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._variable !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.variable = this._variable;
-    }
-    if (this._from?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.from = this._from?.internalValue;
-    }
-    if (this._to?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.to = this._to?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SaasRuntimeUnitKindOutputVariableMappings | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._variable = undefined;
-      this._from.internalValue = undefined;
-      this._to.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._variable = value.variable;
-      this._from.internalValue = value.from;
-      this._to.internalValue = value.to;
-    }
-  }
-
-  // variable - computed: false, optional: false, required: true
-  private _variable?: string; 
-  public get variable() {
-    return this.getStringAttribute('variable');
-  }
-  public set variable(value: string) {
-    this._variable = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get variableInput() {
-    return this._variable;
-  }
-
-  // from - computed: false, optional: true, required: false
-  private _from = new SaasRuntimeUnitKindOutputVariableMappingsFromOutputReference(this, "from");
-  public get from() {
-    return this._from;
-  }
-  public putFrom(value: SaasRuntimeUnitKindOutputVariableMappingsFrom) {
-    this._from.internalValue = value;
-  }
-  public resetFrom() {
-    this._from.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get fromInput() {
-    return this._from.internalValue;
-  }
-
-  // to - computed: false, optional: true, required: false
-  private _to = new SaasRuntimeUnitKindOutputVariableMappingsToOutputReference(this, "to");
-  public get to() {
-    return this._to;
-  }
-  public putTo(value: SaasRuntimeUnitKindOutputVariableMappingsTo) {
-    this._to.internalValue = value;
-  }
-  public resetTo() {
-    this._to.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get toInput() {
-    return this._to.internalValue;
-  }
-}
-
-export class SaasRuntimeUnitKindOutputVariableMappingsList extends cdktn.ComplexList {
-  public internalValue? : SaasRuntimeUnitKindOutputVariableMappings[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): SaasRuntimeUnitKindOutputVariableMappingsOutputReference {
-    return new SaasRuntimeUnitKindOutputVariableMappingsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return saasRuntimeUnitKindInputVariableMappingsToHclTerraform(struct);
 }
 export interface SaasRuntimeUnitKindTimeouts {
   /**
@@ -2141,7 +1769,7 @@ export class SaasRuntimeUnitKind extends cdktn.TerraformResource {
   }
 
   // output_variable_mappings - computed: false, optional: true, required: false
-  private _outputVariableMappings = new SaasRuntimeUnitKindOutputVariableMappingsList(this, "output_variable_mappings", false);
+  private _outputVariableMappings = new SaasRuntimeUnitKindInputVariableMappingsList(this, "output_variable_mappings", false);
   public get outputVariableMappings() {
     return this._outputVariableMappings;
   }
@@ -2152,7 +1780,7 @@ export class SaasRuntimeUnitKind extends cdktn.TerraformResource {
     this._outputVariableMappings.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get outputVariableMappingsInput() {
+  public get outputVariableMappingsInput(): SaasRuntimeUnitKindOutputVariableMappings[] | cdktn.IResolvable | undefined {
     return this._outputVariableMappings.internalValue;
   }
 
@@ -2191,7 +1819,7 @@ export class SaasRuntimeUnitKind extends cdktn.TerraformResource {
       application_template_component: saasRuntimeUnitKindApplicationTemplateComponentToTerraform(this._applicationTemplateComponent.internalValue),
       dependencies: cdktn.listMapper(saasRuntimeUnitKindDependenciesToTerraform, true)(this._dependencies.internalValue),
       input_variable_mappings: cdktn.listMapper(saasRuntimeUnitKindInputVariableMappingsToTerraform, true)(this._inputVariableMappings.internalValue),
-      output_variable_mappings: cdktn.listMapper(saasRuntimeUnitKindOutputVariableMappingsToTerraform, true)(this._outputVariableMappings.internalValue),
+      output_variable_mappings: cdktn.listMapper(saasRuntimeUnitKindInputVariableMappingsToTerraform, true)(this._outputVariableMappings.internalValue),
       timeouts: saasRuntimeUnitKindTimeoutsToTerraform(this._timeouts.internalValue),
     };
   }
@@ -2277,10 +1905,10 @@ export class SaasRuntimeUnitKind extends cdktn.TerraformResource {
         storageClassType: "SaasRuntimeUnitKindInputVariableMappingsList",
       },
       output_variable_mappings: {
-        value: cdktn.listMapperHcl(saasRuntimeUnitKindOutputVariableMappingsToHclTerraform, true)(this._outputVariableMappings.internalValue),
+        value: cdktn.listMapperHcl(saasRuntimeUnitKindInputVariableMappingsToHclTerraform, true)(this._outputVariableMappings.internalValue),
         isBlock: true,
         type: "list",
-        storageClassType: "SaasRuntimeUnitKindOutputVariableMappingsList",
+        storageClassType: "SaasRuntimeUnitKindInputVariableMappingsList",
       },
       timeouts: {
         value: saasRuntimeUnitKindTimeoutsToHclTerraform(this._timeouts.internalValue),

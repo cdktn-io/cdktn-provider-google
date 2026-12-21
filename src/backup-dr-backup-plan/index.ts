@@ -863,79 +863,12 @@ export interface BackupDrBackupPlanComputeInstanceBackupPlanProperties {
   readonly guestFlush: boolean | cdktn.IResolvable;
 }
 
-export function backupDrBackupPlanComputeInstanceBackupPlanPropertiesToTerraform(struct?: BackupDrBackupPlanComputeInstanceBackupPlanPropertiesOutputReference | BackupDrBackupPlanComputeInstanceBackupPlanProperties): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    guest_flush: cdktn.booleanToTerraform(struct!.guestFlush),
-  }
+export function backupDrBackupPlanComputeInstanceBackupPlanPropertiesToTerraform(struct?: BackupDrBackupPlanDiskBackupPlanPropertiesOutputReference | BackupDrBackupPlanComputeInstanceBackupPlanProperties): any {
+  return backupDrBackupPlanDiskBackupPlanPropertiesToTerraform(struct);
 }
 
-
-export function backupDrBackupPlanComputeInstanceBackupPlanPropertiesToHclTerraform(struct?: BackupDrBackupPlanComputeInstanceBackupPlanPropertiesOutputReference | BackupDrBackupPlanComputeInstanceBackupPlanProperties): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    guest_flush: {
-      value: cdktn.booleanToHclTerraform(struct!.guestFlush),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BackupDrBackupPlanComputeInstanceBackupPlanPropertiesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): BackupDrBackupPlanComputeInstanceBackupPlanProperties | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._guestFlush !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.guestFlush = this._guestFlush;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BackupDrBackupPlanComputeInstanceBackupPlanProperties | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._guestFlush = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._guestFlush = value.guestFlush;
-    }
-  }
-
-  // guest_flush - computed: false, optional: false, required: true
-  private _guestFlush?: boolean | cdktn.IResolvable; 
-  public get guestFlush() {
-    return this.getBooleanAttribute('guest_flush');
-  }
-  public set guestFlush(value: boolean | cdktn.IResolvable) {
-    this._guestFlush = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get guestFlushInput() {
-    return this._guestFlush;
-  }
+export function backupDrBackupPlanComputeInstanceBackupPlanPropertiesToHclTerraform(struct?: BackupDrBackupPlanDiskBackupPlanPropertiesOutputReference | BackupDrBackupPlanComputeInstanceBackupPlanProperties): any {
+  return backupDrBackupPlanDiskBackupPlanPropertiesToHclTerraform(struct);
 }
 export interface BackupDrBackupPlanDiskBackupPlanProperties {
   /**
@@ -1474,7 +1407,7 @@ export class BackupDrBackupPlan extends cdktn.TerraformResource {
   }
 
   // compute_instance_backup_plan_properties - computed: false, optional: true, required: false
-  private _computeInstanceBackupPlanProperties = new BackupDrBackupPlanComputeInstanceBackupPlanPropertiesOutputReference(this, "compute_instance_backup_plan_properties");
+  private _computeInstanceBackupPlanProperties = new BackupDrBackupPlanDiskBackupPlanPropertiesOutputReference(this, "compute_instance_backup_plan_properties");
   public get computeInstanceBackupPlanProperties() {
     return this._computeInstanceBackupPlanProperties;
   }
@@ -1485,7 +1418,7 @@ export class BackupDrBackupPlan extends cdktn.TerraformResource {
     this._computeInstanceBackupPlanProperties.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get computeInstanceBackupPlanPropertiesInput() {
+  public get computeInstanceBackupPlanPropertiesInput(): BackupDrBackupPlanComputeInstanceBackupPlanProperties | undefined {
     return this._computeInstanceBackupPlanProperties.internalValue;
   }
 
@@ -1539,7 +1472,7 @@ export class BackupDrBackupPlan extends cdktn.TerraformResource {
       project: cdktn.stringToTerraform(this._project),
       resource_type: cdktn.stringToTerraform(this._resourceType),
       backup_rules: cdktn.listMapper(backupDrBackupPlanBackupRulesToTerraform, true)(this._backupRules.internalValue),
-      compute_instance_backup_plan_properties: backupDrBackupPlanComputeInstanceBackupPlanPropertiesToTerraform(this._computeInstanceBackupPlanProperties.internalValue),
+      compute_instance_backup_plan_properties: backupDrBackupPlanDiskBackupPlanPropertiesToTerraform(this._computeInstanceBackupPlanProperties.internalValue),
       disk_backup_plan_properties: backupDrBackupPlanDiskBackupPlanPropertiesToTerraform(this._diskBackupPlanProperties.internalValue),
       timeouts: backupDrBackupPlanTimeoutsToTerraform(this._timeouts.internalValue),
     };
@@ -1620,10 +1553,10 @@ export class BackupDrBackupPlan extends cdktn.TerraformResource {
         storageClassType: "BackupDrBackupPlanBackupRulesList",
       },
       compute_instance_backup_plan_properties: {
-        value: backupDrBackupPlanComputeInstanceBackupPlanPropertiesToHclTerraform(this._computeInstanceBackupPlanProperties.internalValue),
+        value: backupDrBackupPlanDiskBackupPlanPropertiesToHclTerraform(this._computeInstanceBackupPlanProperties.internalValue),
         isBlock: true,
         type: "list",
-        storageClassType: "BackupDrBackupPlanComputeInstanceBackupPlanPropertiesList",
+        storageClassType: "BackupDrBackupPlanDiskBackupPlanPropertiesList",
       },
       disk_backup_plan_properties: {
         value: backupDrBackupPlanDiskBackupPlanPropertiesToHclTerraform(this._diskBackupPlanProperties.internalValue),

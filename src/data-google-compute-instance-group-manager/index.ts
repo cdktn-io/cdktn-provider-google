@@ -771,81 +771,11 @@ export interface DataGoogleComputeInstanceGroupManagerStatefulInternalIp {
 }
 
 export function dataGoogleComputeInstanceGroupManagerStatefulInternalIpToTerraform(struct?: DataGoogleComputeInstanceGroupManagerStatefulInternalIp): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataGoogleComputeInstanceGroupManagerStatefulExternalIpToTerraform(struct);
 }
-
 
 export function dataGoogleComputeInstanceGroupManagerStatefulInternalIpToHclTerraform(struct?: DataGoogleComputeInstanceGroupManagerStatefulInternalIp): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataGoogleComputeInstanceGroupManagerStatefulInternalIpOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataGoogleComputeInstanceGroupManagerStatefulInternalIp | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataGoogleComputeInstanceGroupManagerStatefulInternalIp | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // delete_rule - computed: true, optional: false, required: false
-  public get deleteRule() {
-    return this.getStringAttribute('delete_rule');
-  }
-
-  // interface_name - computed: true, optional: false, required: false
-  public get interfaceName() {
-    return this.getStringAttribute('interface_name');
-  }
-}
-
-export class DataGoogleComputeInstanceGroupManagerStatefulInternalIpList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataGoogleComputeInstanceGroupManagerStatefulInternalIpOutputReference {
-    return new DataGoogleComputeInstanceGroupManagerStatefulInternalIpOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataGoogleComputeInstanceGroupManagerStatefulExternalIpToHclTerraform(struct);
 }
 export interface DataGoogleComputeInstanceGroupManagerStatusAllInstancesConfig {
 }
@@ -1823,7 +1753,7 @@ export class DataGoogleComputeInstanceGroupManager extends cdktn.TerraformDataSo
   }
 
   // stateful_internal_ip - computed: true, optional: false, required: false
-  private _statefulInternalIp = new DataGoogleComputeInstanceGroupManagerStatefulInternalIpList(this, "stateful_internal_ip", false);
+  private _statefulInternalIp = new DataGoogleComputeInstanceGroupManagerStatefulExternalIpList(this, "stateful_internal_ip", false);
   public get statefulInternalIp() {
     return this._statefulInternalIp;
   }

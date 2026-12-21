@@ -356,79 +356,12 @@ export interface SecretManagerSecretReplicationUserManagedReplicasCustomerManage
   readonly kmsKeyName: string;
 }
 
-export function secretManagerSecretReplicationUserManagedReplicasCustomerManagedEncryptionToTerraform(struct?: SecretManagerSecretReplicationUserManagedReplicasCustomerManagedEncryptionOutputReference | SecretManagerSecretReplicationUserManagedReplicasCustomerManagedEncryption): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    kms_key_name: cdktn.stringToTerraform(struct!.kmsKeyName),
-  }
+export function secretManagerSecretReplicationUserManagedReplicasCustomerManagedEncryptionToTerraform(struct?: SecretManagerSecretReplicationAutoCustomerManagedEncryptionOutputReference | SecretManagerSecretReplicationUserManagedReplicasCustomerManagedEncryption): any {
+  return secretManagerSecretReplicationAutoCustomerManagedEncryptionToTerraform(struct);
 }
 
-
-export function secretManagerSecretReplicationUserManagedReplicasCustomerManagedEncryptionToHclTerraform(struct?: SecretManagerSecretReplicationUserManagedReplicasCustomerManagedEncryptionOutputReference | SecretManagerSecretReplicationUserManagedReplicasCustomerManagedEncryption): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    kms_key_name: {
-      value: cdktn.stringToHclTerraform(struct!.kmsKeyName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SecretManagerSecretReplicationUserManagedReplicasCustomerManagedEncryptionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): SecretManagerSecretReplicationUserManagedReplicasCustomerManagedEncryption | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._kmsKeyName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.kmsKeyName = this._kmsKeyName;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SecretManagerSecretReplicationUserManagedReplicasCustomerManagedEncryption | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._kmsKeyName = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._kmsKeyName = value.kmsKeyName;
-    }
-  }
-
-  // kms_key_name - computed: false, optional: false, required: true
-  private _kmsKeyName?: string; 
-  public get kmsKeyName() {
-    return this.getStringAttribute('kms_key_name');
-  }
-  public set kmsKeyName(value: string) {
-    this._kmsKeyName = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get kmsKeyNameInput() {
-    return this._kmsKeyName;
-  }
+export function secretManagerSecretReplicationUserManagedReplicasCustomerManagedEncryptionToHclTerraform(struct?: SecretManagerSecretReplicationAutoCustomerManagedEncryptionOutputReference | SecretManagerSecretReplicationUserManagedReplicasCustomerManagedEncryption): any {
+  return secretManagerSecretReplicationAutoCustomerManagedEncryptionToHclTerraform(struct);
 }
 export interface SecretManagerSecretReplicationUserManagedReplicas {
   /**
@@ -452,7 +385,7 @@ export function secretManagerSecretReplicationUserManagedReplicasToTerraform(str
   }
   return {
     location: cdktn.stringToTerraform(struct!.location),
-    customer_managed_encryption: secretManagerSecretReplicationUserManagedReplicasCustomerManagedEncryptionToTerraform(struct!.customerManagedEncryption),
+    customer_managed_encryption: secretManagerSecretReplicationAutoCustomerManagedEncryptionToTerraform(struct!.customerManagedEncryption),
   }
 }
 
@@ -470,10 +403,10 @@ export function secretManagerSecretReplicationUserManagedReplicasToHclTerraform(
       storageClassType: "string",
     },
     customer_managed_encryption: {
-      value: secretManagerSecretReplicationUserManagedReplicasCustomerManagedEncryptionToHclTerraform(struct!.customerManagedEncryption),
+      value: secretManagerSecretReplicationAutoCustomerManagedEncryptionToHclTerraform(struct!.customerManagedEncryption),
       isBlock: true,
       type: "list",
-      storageClassType: "SecretManagerSecretReplicationUserManagedReplicasCustomerManagedEncryptionList",
+      storageClassType: "SecretManagerSecretReplicationAutoCustomerManagedEncryptionList",
     },
   };
 
@@ -545,7 +478,7 @@ export class SecretManagerSecretReplicationUserManagedReplicasOutputReference ex
   }
 
   // customer_managed_encryption - computed: false, optional: true, required: false
-  private _customerManagedEncryption = new SecretManagerSecretReplicationUserManagedReplicasCustomerManagedEncryptionOutputReference(this, "customer_managed_encryption");
+  private _customerManagedEncryption = new SecretManagerSecretReplicationAutoCustomerManagedEncryptionOutputReference(this, "customer_managed_encryption");
   public get customerManagedEncryption() {
     return this._customerManagedEncryption;
   }
@@ -556,7 +489,7 @@ export class SecretManagerSecretReplicationUserManagedReplicasOutputReference ex
     this._customerManagedEncryption.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get customerManagedEncryptionInput() {
+  public get customerManagedEncryptionInput(): SecretManagerSecretReplicationUserManagedReplicasCustomerManagedEncryption | undefined {
     return this._customerManagedEncryption.internalValue;
   }
 }

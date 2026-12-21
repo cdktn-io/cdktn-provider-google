@@ -610,256 +610,12 @@ export interface ComputeHealthCheckHttp2HealthCheck {
   readonly response?: string;
 }
 
-export function computeHealthCheckHttp2HealthCheckToTerraform(struct?: ComputeHealthCheckHttp2HealthCheckOutputReference | ComputeHealthCheckHttp2HealthCheck): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    host: cdktn.stringToTerraform(struct!.host),
-    port: cdktn.numberToTerraform(struct!.port),
-    port_name: cdktn.stringToTerraform(struct!.portName),
-    port_specification: cdktn.stringToTerraform(struct!.portSpecification),
-    proxy_header: cdktn.stringToTerraform(struct!.proxyHeader),
-    request_path: cdktn.stringToTerraform(struct!.requestPath),
-    response: cdktn.stringToTerraform(struct!.response),
-  }
+export function computeHealthCheckHttp2HealthCheckToTerraform(struct?: ComputeHealthCheckHttpHealthCheckOutputReference | ComputeHealthCheckHttp2HealthCheck): any {
+  return computeHealthCheckHttpHealthCheckToTerraform(struct);
 }
 
-
-export function computeHealthCheckHttp2HealthCheckToHclTerraform(struct?: ComputeHealthCheckHttp2HealthCheckOutputReference | ComputeHealthCheckHttp2HealthCheck): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    host: {
-      value: cdktn.stringToHclTerraform(struct!.host),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    port: {
-      value: cdktn.numberToHclTerraform(struct!.port),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    port_name: {
-      value: cdktn.stringToHclTerraform(struct!.portName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    port_specification: {
-      value: cdktn.stringToHclTerraform(struct!.portSpecification),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    proxy_header: {
-      value: cdktn.stringToHclTerraform(struct!.proxyHeader),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    request_path: {
-      value: cdktn.stringToHclTerraform(struct!.requestPath),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    response: {
-      value: cdktn.stringToHclTerraform(struct!.response),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ComputeHealthCheckHttp2HealthCheckOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ComputeHealthCheckHttp2HealthCheck | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._host !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.host = this._host;
-    }
-    if (this._port !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.port = this._port;
-    }
-    if (this._portName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.portName = this._portName;
-    }
-    if (this._portSpecification !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.portSpecification = this._portSpecification;
-    }
-    if (this._proxyHeader !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.proxyHeader = this._proxyHeader;
-    }
-    if (this._requestPath !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.requestPath = this._requestPath;
-    }
-    if (this._response !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.response = this._response;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ComputeHealthCheckHttp2HealthCheck | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._host = undefined;
-      this._port = undefined;
-      this._portName = undefined;
-      this._portSpecification = undefined;
-      this._proxyHeader = undefined;
-      this._requestPath = undefined;
-      this._response = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._host = value.host;
-      this._port = value.port;
-      this._portName = value.portName;
-      this._portSpecification = value.portSpecification;
-      this._proxyHeader = value.proxyHeader;
-      this._requestPath = value.requestPath;
-      this._response = value.response;
-    }
-  }
-
-  // host - computed: false, optional: true, required: false
-  private _host?: string; 
-  public get host() {
-    return this.getStringAttribute('host');
-  }
-  public set host(value: string) {
-    this._host = value;
-  }
-  public resetHost() {
-    this._host = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get hostInput() {
-    return this._host;
-  }
-
-  // port - computed: false, optional: true, required: false
-  private _port?: number; 
-  public get port() {
-    return this.getNumberAttribute('port');
-  }
-  public set port(value: number) {
-    this._port = value;
-  }
-  public resetPort() {
-    this._port = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get portInput() {
-    return this._port;
-  }
-
-  // port_name - computed: false, optional: true, required: false
-  private _portName?: string; 
-  public get portName() {
-    return this.getStringAttribute('port_name');
-  }
-  public set portName(value: string) {
-    this._portName = value;
-  }
-  public resetPortName() {
-    this._portName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get portNameInput() {
-    return this._portName;
-  }
-
-  // port_specification - computed: false, optional: true, required: false
-  private _portSpecification?: string; 
-  public get portSpecification() {
-    return this.getStringAttribute('port_specification');
-  }
-  public set portSpecification(value: string) {
-    this._portSpecification = value;
-  }
-  public resetPortSpecification() {
-    this._portSpecification = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get portSpecificationInput() {
-    return this._portSpecification;
-  }
-
-  // proxy_header - computed: false, optional: true, required: false
-  private _proxyHeader?: string; 
-  public get proxyHeader() {
-    return this.getStringAttribute('proxy_header');
-  }
-  public set proxyHeader(value: string) {
-    this._proxyHeader = value;
-  }
-  public resetProxyHeader() {
-    this._proxyHeader = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get proxyHeaderInput() {
-    return this._proxyHeader;
-  }
-
-  // request_path - computed: false, optional: true, required: false
-  private _requestPath?: string; 
-  public get requestPath() {
-    return this.getStringAttribute('request_path');
-  }
-  public set requestPath(value: string) {
-    this._requestPath = value;
-  }
-  public resetRequestPath() {
-    this._requestPath = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get requestPathInput() {
-    return this._requestPath;
-  }
-
-  // response - computed: false, optional: true, required: false
-  private _response?: string; 
-  public get response() {
-    return this.getStringAttribute('response');
-  }
-  public set response(value: string) {
-    this._response = value;
-  }
-  public resetResponse() {
-    this._response = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get responseInput() {
-    return this._response;
-  }
+export function computeHealthCheckHttp2HealthCheckToHclTerraform(struct?: ComputeHealthCheckHttpHealthCheckOutputReference | ComputeHealthCheckHttp2HealthCheck): any {
+  return computeHealthCheckHttpHealthCheckToHclTerraform(struct);
 }
 export interface ComputeHealthCheckHttpHealthCheck {
   /**
@@ -1244,256 +1000,12 @@ export interface ComputeHealthCheckHttpsHealthCheck {
   readonly response?: string;
 }
 
-export function computeHealthCheckHttpsHealthCheckToTerraform(struct?: ComputeHealthCheckHttpsHealthCheckOutputReference | ComputeHealthCheckHttpsHealthCheck): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    host: cdktn.stringToTerraform(struct!.host),
-    port: cdktn.numberToTerraform(struct!.port),
-    port_name: cdktn.stringToTerraform(struct!.portName),
-    port_specification: cdktn.stringToTerraform(struct!.portSpecification),
-    proxy_header: cdktn.stringToTerraform(struct!.proxyHeader),
-    request_path: cdktn.stringToTerraform(struct!.requestPath),
-    response: cdktn.stringToTerraform(struct!.response),
-  }
+export function computeHealthCheckHttpsHealthCheckToTerraform(struct?: ComputeHealthCheckHttpHealthCheckOutputReference | ComputeHealthCheckHttpsHealthCheck): any {
+  return computeHealthCheckHttpHealthCheckToTerraform(struct);
 }
 
-
-export function computeHealthCheckHttpsHealthCheckToHclTerraform(struct?: ComputeHealthCheckHttpsHealthCheckOutputReference | ComputeHealthCheckHttpsHealthCheck): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    host: {
-      value: cdktn.stringToHclTerraform(struct!.host),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    port: {
-      value: cdktn.numberToHclTerraform(struct!.port),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    port_name: {
-      value: cdktn.stringToHclTerraform(struct!.portName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    port_specification: {
-      value: cdktn.stringToHclTerraform(struct!.portSpecification),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    proxy_header: {
-      value: cdktn.stringToHclTerraform(struct!.proxyHeader),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    request_path: {
-      value: cdktn.stringToHclTerraform(struct!.requestPath),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    response: {
-      value: cdktn.stringToHclTerraform(struct!.response),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ComputeHealthCheckHttpsHealthCheckOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ComputeHealthCheckHttpsHealthCheck | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._host !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.host = this._host;
-    }
-    if (this._port !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.port = this._port;
-    }
-    if (this._portName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.portName = this._portName;
-    }
-    if (this._portSpecification !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.portSpecification = this._portSpecification;
-    }
-    if (this._proxyHeader !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.proxyHeader = this._proxyHeader;
-    }
-    if (this._requestPath !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.requestPath = this._requestPath;
-    }
-    if (this._response !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.response = this._response;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ComputeHealthCheckHttpsHealthCheck | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._host = undefined;
-      this._port = undefined;
-      this._portName = undefined;
-      this._portSpecification = undefined;
-      this._proxyHeader = undefined;
-      this._requestPath = undefined;
-      this._response = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._host = value.host;
-      this._port = value.port;
-      this._portName = value.portName;
-      this._portSpecification = value.portSpecification;
-      this._proxyHeader = value.proxyHeader;
-      this._requestPath = value.requestPath;
-      this._response = value.response;
-    }
-  }
-
-  // host - computed: false, optional: true, required: false
-  private _host?: string; 
-  public get host() {
-    return this.getStringAttribute('host');
-  }
-  public set host(value: string) {
-    this._host = value;
-  }
-  public resetHost() {
-    this._host = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get hostInput() {
-    return this._host;
-  }
-
-  // port - computed: false, optional: true, required: false
-  private _port?: number; 
-  public get port() {
-    return this.getNumberAttribute('port');
-  }
-  public set port(value: number) {
-    this._port = value;
-  }
-  public resetPort() {
-    this._port = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get portInput() {
-    return this._port;
-  }
-
-  // port_name - computed: false, optional: true, required: false
-  private _portName?: string; 
-  public get portName() {
-    return this.getStringAttribute('port_name');
-  }
-  public set portName(value: string) {
-    this._portName = value;
-  }
-  public resetPortName() {
-    this._portName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get portNameInput() {
-    return this._portName;
-  }
-
-  // port_specification - computed: false, optional: true, required: false
-  private _portSpecification?: string; 
-  public get portSpecification() {
-    return this.getStringAttribute('port_specification');
-  }
-  public set portSpecification(value: string) {
-    this._portSpecification = value;
-  }
-  public resetPortSpecification() {
-    this._portSpecification = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get portSpecificationInput() {
-    return this._portSpecification;
-  }
-
-  // proxy_header - computed: false, optional: true, required: false
-  private _proxyHeader?: string; 
-  public get proxyHeader() {
-    return this.getStringAttribute('proxy_header');
-  }
-  public set proxyHeader(value: string) {
-    this._proxyHeader = value;
-  }
-  public resetProxyHeader() {
-    this._proxyHeader = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get proxyHeaderInput() {
-    return this._proxyHeader;
-  }
-
-  // request_path - computed: false, optional: true, required: false
-  private _requestPath?: string; 
-  public get requestPath() {
-    return this.getStringAttribute('request_path');
-  }
-  public set requestPath(value: string) {
-    this._requestPath = value;
-  }
-  public resetRequestPath() {
-    this._requestPath = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get requestPathInput() {
-    return this._requestPath;
-  }
-
-  // response - computed: false, optional: true, required: false
-  private _response?: string; 
-  public get response() {
-    return this.getStringAttribute('response');
-  }
-  public set response(value: string) {
-    this._response = value;
-  }
-  public resetResponse() {
-    this._response = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get responseInput() {
-    return this._response;
-  }
+export function computeHealthCheckHttpsHealthCheckToHclTerraform(struct?: ComputeHealthCheckHttpHealthCheckOutputReference | ComputeHealthCheckHttpsHealthCheck): any {
+  return computeHealthCheckHttpHealthCheckToHclTerraform(struct);
 }
 export interface ComputeHealthCheckLogConfig {
   /**
@@ -1924,227 +1436,12 @@ export interface ComputeHealthCheckTcpHealthCheck {
   readonly response?: string;
 }
 
-export function computeHealthCheckTcpHealthCheckToTerraform(struct?: ComputeHealthCheckTcpHealthCheckOutputReference | ComputeHealthCheckTcpHealthCheck): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    port: cdktn.numberToTerraform(struct!.port),
-    port_name: cdktn.stringToTerraform(struct!.portName),
-    port_specification: cdktn.stringToTerraform(struct!.portSpecification),
-    proxy_header: cdktn.stringToTerraform(struct!.proxyHeader),
-    request: cdktn.stringToTerraform(struct!.request),
-    response: cdktn.stringToTerraform(struct!.response),
-  }
+export function computeHealthCheckTcpHealthCheckToTerraform(struct?: ComputeHealthCheckSslHealthCheckOutputReference | ComputeHealthCheckTcpHealthCheck): any {
+  return computeHealthCheckSslHealthCheckToTerraform(struct);
 }
 
-
-export function computeHealthCheckTcpHealthCheckToHclTerraform(struct?: ComputeHealthCheckTcpHealthCheckOutputReference | ComputeHealthCheckTcpHealthCheck): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    port: {
-      value: cdktn.numberToHclTerraform(struct!.port),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    port_name: {
-      value: cdktn.stringToHclTerraform(struct!.portName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    port_specification: {
-      value: cdktn.stringToHclTerraform(struct!.portSpecification),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    proxy_header: {
-      value: cdktn.stringToHclTerraform(struct!.proxyHeader),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    request: {
-      value: cdktn.stringToHclTerraform(struct!.request),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    response: {
-      value: cdktn.stringToHclTerraform(struct!.response),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ComputeHealthCheckTcpHealthCheckOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ComputeHealthCheckTcpHealthCheck | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._port !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.port = this._port;
-    }
-    if (this._portName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.portName = this._portName;
-    }
-    if (this._portSpecification !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.portSpecification = this._portSpecification;
-    }
-    if (this._proxyHeader !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.proxyHeader = this._proxyHeader;
-    }
-    if (this._request !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.request = this._request;
-    }
-    if (this._response !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.response = this._response;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ComputeHealthCheckTcpHealthCheck | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._port = undefined;
-      this._portName = undefined;
-      this._portSpecification = undefined;
-      this._proxyHeader = undefined;
-      this._request = undefined;
-      this._response = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._port = value.port;
-      this._portName = value.portName;
-      this._portSpecification = value.portSpecification;
-      this._proxyHeader = value.proxyHeader;
-      this._request = value.request;
-      this._response = value.response;
-    }
-  }
-
-  // port - computed: false, optional: true, required: false
-  private _port?: number; 
-  public get port() {
-    return this.getNumberAttribute('port');
-  }
-  public set port(value: number) {
-    this._port = value;
-  }
-  public resetPort() {
-    this._port = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get portInput() {
-    return this._port;
-  }
-
-  // port_name - computed: false, optional: true, required: false
-  private _portName?: string; 
-  public get portName() {
-    return this.getStringAttribute('port_name');
-  }
-  public set portName(value: string) {
-    this._portName = value;
-  }
-  public resetPortName() {
-    this._portName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get portNameInput() {
-    return this._portName;
-  }
-
-  // port_specification - computed: false, optional: true, required: false
-  private _portSpecification?: string; 
-  public get portSpecification() {
-    return this.getStringAttribute('port_specification');
-  }
-  public set portSpecification(value: string) {
-    this._portSpecification = value;
-  }
-  public resetPortSpecification() {
-    this._portSpecification = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get portSpecificationInput() {
-    return this._portSpecification;
-  }
-
-  // proxy_header - computed: false, optional: true, required: false
-  private _proxyHeader?: string; 
-  public get proxyHeader() {
-    return this.getStringAttribute('proxy_header');
-  }
-  public set proxyHeader(value: string) {
-    this._proxyHeader = value;
-  }
-  public resetProxyHeader() {
-    this._proxyHeader = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get proxyHeaderInput() {
-    return this._proxyHeader;
-  }
-
-  // request - computed: false, optional: true, required: false
-  private _request?: string; 
-  public get request() {
-    return this.getStringAttribute('request');
-  }
-  public set request(value: string) {
-    this._request = value;
-  }
-  public resetRequest() {
-    this._request = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get requestInput() {
-    return this._request;
-  }
-
-  // response - computed: false, optional: true, required: false
-  private _response?: string; 
-  public get response() {
-    return this.getStringAttribute('response');
-  }
-  public set response(value: string) {
-    this._response = value;
-  }
-  public resetResponse() {
-    this._response = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get responseInput() {
-    return this._response;
-  }
+export function computeHealthCheckTcpHealthCheckToHclTerraform(struct?: ComputeHealthCheckSslHealthCheckOutputReference | ComputeHealthCheckTcpHealthCheck): any {
+  return computeHealthCheckSslHealthCheckToHclTerraform(struct);
 }
 export interface ComputeHealthCheckTimeouts {
   /**
@@ -2588,7 +1885,7 @@ export class ComputeHealthCheck extends cdktn.TerraformResource {
   }
 
   // http2_health_check - computed: false, optional: true, required: false
-  private _http2HealthCheck = new ComputeHealthCheckHttp2HealthCheckOutputReference(this, "http2_health_check");
+  private _http2HealthCheck = new ComputeHealthCheckHttpHealthCheckOutputReference(this, "http2_health_check");
   public get http2HealthCheck() {
     return this._http2HealthCheck;
   }
@@ -2599,7 +1896,7 @@ export class ComputeHealthCheck extends cdktn.TerraformResource {
     this._http2HealthCheck.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get http2HealthCheckInput() {
+  public get http2HealthCheckInput(): ComputeHealthCheckHttp2HealthCheck | undefined {
     return this._http2HealthCheck.internalValue;
   }
 
@@ -2620,7 +1917,7 @@ export class ComputeHealthCheck extends cdktn.TerraformResource {
   }
 
   // https_health_check - computed: false, optional: true, required: false
-  private _httpsHealthCheck = new ComputeHealthCheckHttpsHealthCheckOutputReference(this, "https_health_check");
+  private _httpsHealthCheck = new ComputeHealthCheckHttpHealthCheckOutputReference(this, "https_health_check");
   public get httpsHealthCheck() {
     return this._httpsHealthCheck;
   }
@@ -2631,7 +1928,7 @@ export class ComputeHealthCheck extends cdktn.TerraformResource {
     this._httpsHealthCheck.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get httpsHealthCheckInput() {
+  public get httpsHealthCheckInput(): ComputeHealthCheckHttpsHealthCheck | undefined {
     return this._httpsHealthCheck.internalValue;
   }
 
@@ -2668,7 +1965,7 @@ export class ComputeHealthCheck extends cdktn.TerraformResource {
   }
 
   // tcp_health_check - computed: false, optional: true, required: false
-  private _tcpHealthCheck = new ComputeHealthCheckTcpHealthCheckOutputReference(this, "tcp_health_check");
+  private _tcpHealthCheck = new ComputeHealthCheckSslHealthCheckOutputReference(this, "tcp_health_check");
   public get tcpHealthCheck() {
     return this._tcpHealthCheck;
   }
@@ -2679,7 +1976,7 @@ export class ComputeHealthCheck extends cdktn.TerraformResource {
     this._tcpHealthCheck.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get tcpHealthCheckInput() {
+  public get tcpHealthCheckInput(): ComputeHealthCheckTcpHealthCheck | undefined {
     return this._tcpHealthCheck.internalValue;
   }
 
@@ -2717,12 +2014,12 @@ export class ComputeHealthCheck extends cdktn.TerraformResource {
       unhealthy_threshold: cdktn.numberToTerraform(this._unhealthyThreshold),
       grpc_health_check: computeHealthCheckGrpcHealthCheckToTerraform(this._grpcHealthCheck.internalValue),
       grpc_tls_health_check: computeHealthCheckGrpcTlsHealthCheckToTerraform(this._grpcTlsHealthCheck.internalValue),
-      http2_health_check: computeHealthCheckHttp2HealthCheckToTerraform(this._http2HealthCheck.internalValue),
+      http2_health_check: computeHealthCheckHttpHealthCheckToTerraform(this._http2HealthCheck.internalValue),
       http_health_check: computeHealthCheckHttpHealthCheckToTerraform(this._httpHealthCheck.internalValue),
-      https_health_check: computeHealthCheckHttpsHealthCheckToTerraform(this._httpsHealthCheck.internalValue),
+      https_health_check: computeHealthCheckHttpHealthCheckToTerraform(this._httpsHealthCheck.internalValue),
       log_config: computeHealthCheckLogConfigToTerraform(this._logConfig.internalValue),
       ssl_health_check: computeHealthCheckSslHealthCheckToTerraform(this._sslHealthCheck.internalValue),
-      tcp_health_check: computeHealthCheckTcpHealthCheckToTerraform(this._tcpHealthCheck.internalValue),
+      tcp_health_check: computeHealthCheckSslHealthCheckToTerraform(this._tcpHealthCheck.internalValue),
       timeouts: computeHealthCheckTimeoutsToTerraform(this._timeouts.internalValue),
     };
   }
@@ -2802,10 +2099,10 @@ export class ComputeHealthCheck extends cdktn.TerraformResource {
         storageClassType: "ComputeHealthCheckGrpcTlsHealthCheckList",
       },
       http2_health_check: {
-        value: computeHealthCheckHttp2HealthCheckToHclTerraform(this._http2HealthCheck.internalValue),
+        value: computeHealthCheckHttpHealthCheckToHclTerraform(this._http2HealthCheck.internalValue),
         isBlock: true,
         type: "list",
-        storageClassType: "ComputeHealthCheckHttp2HealthCheckList",
+        storageClassType: "ComputeHealthCheckHttpHealthCheckList",
       },
       http_health_check: {
         value: computeHealthCheckHttpHealthCheckToHclTerraform(this._httpHealthCheck.internalValue),
@@ -2814,10 +2111,10 @@ export class ComputeHealthCheck extends cdktn.TerraformResource {
         storageClassType: "ComputeHealthCheckHttpHealthCheckList",
       },
       https_health_check: {
-        value: computeHealthCheckHttpsHealthCheckToHclTerraform(this._httpsHealthCheck.internalValue),
+        value: computeHealthCheckHttpHealthCheckToHclTerraform(this._httpsHealthCheck.internalValue),
         isBlock: true,
         type: "list",
-        storageClassType: "ComputeHealthCheckHttpsHealthCheckList",
+        storageClassType: "ComputeHealthCheckHttpHealthCheckList",
       },
       log_config: {
         value: computeHealthCheckLogConfigToHclTerraform(this._logConfig.internalValue),
@@ -2832,10 +2129,10 @@ export class ComputeHealthCheck extends cdktn.TerraformResource {
         storageClassType: "ComputeHealthCheckSslHealthCheckList",
       },
       tcp_health_check: {
-        value: computeHealthCheckTcpHealthCheckToHclTerraform(this._tcpHealthCheck.internalValue),
+        value: computeHealthCheckSslHealthCheckToHclTerraform(this._tcpHealthCheck.internalValue),
         isBlock: true,
         type: "list",
-        storageClassType: "ComputeHealthCheckTcpHealthCheckList",
+        storageClassType: "ComputeHealthCheckSslHealthCheckList",
       },
       timeouts: {
         value: computeHealthCheckTimeoutsToHclTerraform(this._timeouts.internalValue),

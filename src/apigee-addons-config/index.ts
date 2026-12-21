@@ -59,82 +59,12 @@ export interface ApigeeAddonsConfigAddonsConfigAdvancedApiOpsConfig {
   readonly enabled?: boolean | cdktn.IResolvable;
 }
 
-export function apigeeAddonsConfigAddonsConfigAdvancedApiOpsConfigToTerraform(struct?: ApigeeAddonsConfigAddonsConfigAdvancedApiOpsConfigOutputReference | ApigeeAddonsConfigAddonsConfigAdvancedApiOpsConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-  }
+export function apigeeAddonsConfigAddonsConfigAdvancedApiOpsConfigToTerraform(struct?: ApigeeAddonsConfigAddonsConfigIntegrationConfigOutputReference | ApigeeAddonsConfigAddonsConfigAdvancedApiOpsConfig): any {
+  return apigeeAddonsConfigAddonsConfigIntegrationConfigToTerraform(struct);
 }
 
-
-export function apigeeAddonsConfigAddonsConfigAdvancedApiOpsConfigToHclTerraform(struct?: ApigeeAddonsConfigAddonsConfigAdvancedApiOpsConfigOutputReference | ApigeeAddonsConfigAddonsConfigAdvancedApiOpsConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ApigeeAddonsConfigAddonsConfigAdvancedApiOpsConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ApigeeAddonsConfigAddonsConfigAdvancedApiOpsConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ApigeeAddonsConfigAddonsConfigAdvancedApiOpsConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._enabled = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._enabled = value.enabled;
-    }
-  }
-
-  // enabled - computed: false, optional: true, required: false
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  public resetEnabled() {
-    this._enabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
+export function apigeeAddonsConfigAddonsConfigAdvancedApiOpsConfigToHclTerraform(struct?: ApigeeAddonsConfigAddonsConfigIntegrationConfigOutputReference | ApigeeAddonsConfigAddonsConfigAdvancedApiOpsConfig): any {
+  return apigeeAddonsConfigAddonsConfigIntegrationConfigToHclTerraform(struct);
 }
 export interface ApigeeAddonsConfigAddonsConfigApiSecurityConfig {
   /**
@@ -236,87 +166,12 @@ export interface ApigeeAddonsConfigAddonsConfigConnectorsPlatformConfig {
   readonly enabled?: boolean | cdktn.IResolvable;
 }
 
-export function apigeeAddonsConfigAddonsConfigConnectorsPlatformConfigToTerraform(struct?: ApigeeAddonsConfigAddonsConfigConnectorsPlatformConfigOutputReference | ApigeeAddonsConfigAddonsConfigConnectorsPlatformConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-  }
+export function apigeeAddonsConfigAddonsConfigConnectorsPlatformConfigToTerraform(struct?: ApigeeAddonsConfigAddonsConfigApiSecurityConfigOutputReference | ApigeeAddonsConfigAddonsConfigConnectorsPlatformConfig): any {
+  return apigeeAddonsConfigAddonsConfigApiSecurityConfigToTerraform(struct);
 }
 
-
-export function apigeeAddonsConfigAddonsConfigConnectorsPlatformConfigToHclTerraform(struct?: ApigeeAddonsConfigAddonsConfigConnectorsPlatformConfigOutputReference | ApigeeAddonsConfigAddonsConfigConnectorsPlatformConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ApigeeAddonsConfigAddonsConfigConnectorsPlatformConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ApigeeAddonsConfigAddonsConfigConnectorsPlatformConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ApigeeAddonsConfigAddonsConfigConnectorsPlatformConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._enabled = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._enabled = value.enabled;
-    }
-  }
-
-  // enabled - computed: false, optional: true, required: false
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  public resetEnabled() {
-    this._enabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
-
-  // expires_at - computed: true, optional: false, required: false
-  public get expiresAt() {
-    return this.getStringAttribute('expires_at');
-  }
+export function apigeeAddonsConfigAddonsConfigConnectorsPlatformConfigToHclTerraform(struct?: ApigeeAddonsConfigAddonsConfigApiSecurityConfigOutputReference | ApigeeAddonsConfigAddonsConfigConnectorsPlatformConfig): any {
+  return apigeeAddonsConfigAddonsConfigApiSecurityConfigToHclTerraform(struct);
 }
 export interface ApigeeAddonsConfigAddonsConfigIntegrationConfig {
   /**
@@ -413,82 +268,12 @@ export interface ApigeeAddonsConfigAddonsConfigMonetizationConfig {
   readonly enabled?: boolean | cdktn.IResolvable;
 }
 
-export function apigeeAddonsConfigAddonsConfigMonetizationConfigToTerraform(struct?: ApigeeAddonsConfigAddonsConfigMonetizationConfigOutputReference | ApigeeAddonsConfigAddonsConfigMonetizationConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-  }
+export function apigeeAddonsConfigAddonsConfigMonetizationConfigToTerraform(struct?: ApigeeAddonsConfigAddonsConfigIntegrationConfigOutputReference | ApigeeAddonsConfigAddonsConfigMonetizationConfig): any {
+  return apigeeAddonsConfigAddonsConfigIntegrationConfigToTerraform(struct);
 }
 
-
-export function apigeeAddonsConfigAddonsConfigMonetizationConfigToHclTerraform(struct?: ApigeeAddonsConfigAddonsConfigMonetizationConfigOutputReference | ApigeeAddonsConfigAddonsConfigMonetizationConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ApigeeAddonsConfigAddonsConfigMonetizationConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ApigeeAddonsConfigAddonsConfigMonetizationConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ApigeeAddonsConfigAddonsConfigMonetizationConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._enabled = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._enabled = value.enabled;
-    }
-  }
-
-  // enabled - computed: false, optional: true, required: false
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  public resetEnabled() {
-    this._enabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
+export function apigeeAddonsConfigAddonsConfigMonetizationConfigToHclTerraform(struct?: ApigeeAddonsConfigAddonsConfigIntegrationConfigOutputReference | ApigeeAddonsConfigAddonsConfigMonetizationConfig): any {
+  return apigeeAddonsConfigAddonsConfigIntegrationConfigToHclTerraform(struct);
 }
 export interface ApigeeAddonsConfigAddonsConfig {
   /**
@@ -529,11 +314,11 @@ export function apigeeAddonsConfigAddonsConfigToTerraform(struct?: ApigeeAddonsC
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    advanced_api_ops_config: apigeeAddonsConfigAddonsConfigAdvancedApiOpsConfigToTerraform(struct!.advancedApiOpsConfig),
+    advanced_api_ops_config: apigeeAddonsConfigAddonsConfigIntegrationConfigToTerraform(struct!.advancedApiOpsConfig),
     api_security_config: apigeeAddonsConfigAddonsConfigApiSecurityConfigToTerraform(struct!.apiSecurityConfig),
-    connectors_platform_config: apigeeAddonsConfigAddonsConfigConnectorsPlatformConfigToTerraform(struct!.connectorsPlatformConfig),
+    connectors_platform_config: apigeeAddonsConfigAddonsConfigApiSecurityConfigToTerraform(struct!.connectorsPlatformConfig),
     integration_config: apigeeAddonsConfigAddonsConfigIntegrationConfigToTerraform(struct!.integrationConfig),
-    monetization_config: apigeeAddonsConfigAddonsConfigMonetizationConfigToTerraform(struct!.monetizationConfig),
+    monetization_config: apigeeAddonsConfigAddonsConfigIntegrationConfigToTerraform(struct!.monetizationConfig),
   }
 }
 
@@ -545,10 +330,10 @@ export function apigeeAddonsConfigAddonsConfigToHclTerraform(struct?: ApigeeAddo
   }
   const attrs = {
     advanced_api_ops_config: {
-      value: apigeeAddonsConfigAddonsConfigAdvancedApiOpsConfigToHclTerraform(struct!.advancedApiOpsConfig),
+      value: apigeeAddonsConfigAddonsConfigIntegrationConfigToHclTerraform(struct!.advancedApiOpsConfig),
       isBlock: true,
       type: "list",
-      storageClassType: "ApigeeAddonsConfigAddonsConfigAdvancedApiOpsConfigList",
+      storageClassType: "ApigeeAddonsConfigAddonsConfigIntegrationConfigList",
     },
     api_security_config: {
       value: apigeeAddonsConfigAddonsConfigApiSecurityConfigToHclTerraform(struct!.apiSecurityConfig),
@@ -557,10 +342,10 @@ export function apigeeAddonsConfigAddonsConfigToHclTerraform(struct?: ApigeeAddo
       storageClassType: "ApigeeAddonsConfigAddonsConfigApiSecurityConfigList",
     },
     connectors_platform_config: {
-      value: apigeeAddonsConfigAddonsConfigConnectorsPlatformConfigToHclTerraform(struct!.connectorsPlatformConfig),
+      value: apigeeAddonsConfigAddonsConfigApiSecurityConfigToHclTerraform(struct!.connectorsPlatformConfig),
       isBlock: true,
       type: "list",
-      storageClassType: "ApigeeAddonsConfigAddonsConfigConnectorsPlatformConfigList",
+      storageClassType: "ApigeeAddonsConfigAddonsConfigApiSecurityConfigList",
     },
     integration_config: {
       value: apigeeAddonsConfigAddonsConfigIntegrationConfigToHclTerraform(struct!.integrationConfig),
@@ -569,10 +354,10 @@ export function apigeeAddonsConfigAddonsConfigToHclTerraform(struct?: ApigeeAddo
       storageClassType: "ApigeeAddonsConfigAddonsConfigIntegrationConfigList",
     },
     monetization_config: {
-      value: apigeeAddonsConfigAddonsConfigMonetizationConfigToHclTerraform(struct!.monetizationConfig),
+      value: apigeeAddonsConfigAddonsConfigIntegrationConfigToHclTerraform(struct!.monetizationConfig),
       isBlock: true,
       type: "list",
-      storageClassType: "ApigeeAddonsConfigAddonsConfigMonetizationConfigList",
+      storageClassType: "ApigeeAddonsConfigAddonsConfigIntegrationConfigList",
     },
   };
 
@@ -637,7 +422,7 @@ export class ApigeeAddonsConfigAddonsConfigOutputReference extends cdktn.Complex
   }
 
   // advanced_api_ops_config - computed: false, optional: true, required: false
-  private _advancedApiOpsConfig = new ApigeeAddonsConfigAddonsConfigAdvancedApiOpsConfigOutputReference(this, "advanced_api_ops_config");
+  private _advancedApiOpsConfig = new ApigeeAddonsConfigAddonsConfigIntegrationConfigOutputReference(this, "advanced_api_ops_config");
   public get advancedApiOpsConfig() {
     return this._advancedApiOpsConfig;
   }
@@ -648,7 +433,7 @@ export class ApigeeAddonsConfigAddonsConfigOutputReference extends cdktn.Complex
     this._advancedApiOpsConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get advancedApiOpsConfigInput() {
+  public get advancedApiOpsConfigInput(): ApigeeAddonsConfigAddonsConfigAdvancedApiOpsConfig | undefined {
     return this._advancedApiOpsConfig.internalValue;
   }
 
@@ -669,7 +454,7 @@ export class ApigeeAddonsConfigAddonsConfigOutputReference extends cdktn.Complex
   }
 
   // connectors_platform_config - computed: false, optional: true, required: false
-  private _connectorsPlatformConfig = new ApigeeAddonsConfigAddonsConfigConnectorsPlatformConfigOutputReference(this, "connectors_platform_config");
+  private _connectorsPlatformConfig = new ApigeeAddonsConfigAddonsConfigApiSecurityConfigOutputReference(this, "connectors_platform_config");
   public get connectorsPlatformConfig() {
     return this._connectorsPlatformConfig;
   }
@@ -680,7 +465,7 @@ export class ApigeeAddonsConfigAddonsConfigOutputReference extends cdktn.Complex
     this._connectorsPlatformConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get connectorsPlatformConfigInput() {
+  public get connectorsPlatformConfigInput(): ApigeeAddonsConfigAddonsConfigConnectorsPlatformConfig | undefined {
     return this._connectorsPlatformConfig.internalValue;
   }
 
@@ -701,7 +486,7 @@ export class ApigeeAddonsConfigAddonsConfigOutputReference extends cdktn.Complex
   }
 
   // monetization_config - computed: false, optional: true, required: false
-  private _monetizationConfig = new ApigeeAddonsConfigAddonsConfigMonetizationConfigOutputReference(this, "monetization_config");
+  private _monetizationConfig = new ApigeeAddonsConfigAddonsConfigIntegrationConfigOutputReference(this, "monetization_config");
   public get monetizationConfig() {
     return this._monetizationConfig;
   }
@@ -712,7 +497,7 @@ export class ApigeeAddonsConfigAddonsConfigOutputReference extends cdktn.Complex
     this._monetizationConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get monetizationConfigInput() {
+  public get monetizationConfigInput(): ApigeeAddonsConfigAddonsConfigMonetizationConfig | undefined {
     return this._monetizationConfig.internalValue;
   }
 }

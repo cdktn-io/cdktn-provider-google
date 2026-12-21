@@ -44,6 +44,14 @@ The go package is generated into the [`github.com/cdktn-io/cdktn-provider-google
 Where `<version>` is the version of the prebuilt provider you would like to use e.g. `v11`. The full module name can be found
 within the [go.mod](https://github.com/cdktn-io/cdktn-provider-google-go/blob/main/google/go.mod#L1) file.
 
+That module holds the provider itself. Resources and data sources are published as one module per group, each in its own top-level directory of the [Go repository](https://github.com/cdktn-io/cdktn-provider-google-go):
+
+`go get github.com/cdktn-io/cdktn-provider-google-go/<group>/<version>`
+
+and imported as `github.com/cdktn-io/cdktn-provider-google-go/<group>/<version>/<resource>`.
+
+Keep the provider module and every group module you use on the same version. They share the provider's JavaScript assembly, which ships in the provider module, so a group module from another release may not match it at runtime.
+
 ## Docs
 
 Find auto-generated docs for this provider here: 

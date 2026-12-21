@@ -1240,82 +1240,12 @@ export interface AccessContextManagerServicePerimetersServicePerimetersSpecIngre
   readonly forwardingRule?: string;
 }
 
-export function accessContextManagerServicePerimetersServicePerimetersSpecIngressPoliciesIngressFromSourcesPscEndpointToTerraform(struct?: AccessContextManagerServicePerimetersServicePerimetersSpecIngressPoliciesIngressFromSourcesPscEndpointOutputReference | AccessContextManagerServicePerimetersServicePerimetersSpecIngressPoliciesIngressFromSourcesPscEndpoint): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    forwarding_rule: cdktn.stringToTerraform(struct!.forwardingRule),
-  }
+export function accessContextManagerServicePerimetersServicePerimetersSpecIngressPoliciesIngressFromSourcesPscEndpointToTerraform(struct?: AccessContextManagerServicePerimetersServicePerimetersSpecEgressPoliciesEgressFromSourcesPscEndpointOutputReference | AccessContextManagerServicePerimetersServicePerimetersSpecIngressPoliciesIngressFromSourcesPscEndpoint): any {
+  return accessContextManagerServicePerimetersServicePerimetersSpecEgressPoliciesEgressFromSourcesPscEndpointToTerraform(struct);
 }
 
-
-export function accessContextManagerServicePerimetersServicePerimetersSpecIngressPoliciesIngressFromSourcesPscEndpointToHclTerraform(struct?: AccessContextManagerServicePerimetersServicePerimetersSpecIngressPoliciesIngressFromSourcesPscEndpointOutputReference | AccessContextManagerServicePerimetersServicePerimetersSpecIngressPoliciesIngressFromSourcesPscEndpoint): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    forwarding_rule: {
-      value: cdktn.stringToHclTerraform(struct!.forwardingRule),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AccessContextManagerServicePerimetersServicePerimetersSpecIngressPoliciesIngressFromSourcesPscEndpointOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): AccessContextManagerServicePerimetersServicePerimetersSpecIngressPoliciesIngressFromSourcesPscEndpoint | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._forwardingRule !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.forwardingRule = this._forwardingRule;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AccessContextManagerServicePerimetersServicePerimetersSpecIngressPoliciesIngressFromSourcesPscEndpoint | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._forwardingRule = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._forwardingRule = value.forwardingRule;
-    }
-  }
-
-  // forwarding_rule - computed: false, optional: true, required: false
-  private _forwardingRule?: string; 
-  public get forwardingRule() {
-    return this.getStringAttribute('forwarding_rule');
-  }
-  public set forwardingRule(value: string) {
-    this._forwardingRule = value;
-  }
-  public resetForwardingRule() {
-    this._forwardingRule = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get forwardingRuleInput() {
-    return this._forwardingRule;
-  }
+export function accessContextManagerServicePerimetersServicePerimetersSpecIngressPoliciesIngressFromSourcesPscEndpointToHclTerraform(struct?: AccessContextManagerServicePerimetersServicePerimetersSpecEgressPoliciesEgressFromSourcesPscEndpointOutputReference | AccessContextManagerServicePerimetersServicePerimetersSpecIngressPoliciesIngressFromSourcesPscEndpoint): any {
+  return accessContextManagerServicePerimetersServicePerimetersSpecEgressPoliciesEgressFromSourcesPscEndpointToHclTerraform(struct);
 }
 export interface AccessContextManagerServicePerimetersServicePerimetersSpecIngressPoliciesIngressFromSources {
   /**
@@ -1355,171 +1285,11 @@ export interface AccessContextManagerServicePerimetersServicePerimetersSpecIngre
 }
 
 export function accessContextManagerServicePerimetersServicePerimetersSpecIngressPoliciesIngressFromSourcesToTerraform(struct?: AccessContextManagerServicePerimetersServicePerimetersSpecIngressPoliciesIngressFromSources | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    access_level: cdktn.stringToTerraform(struct!.accessLevel),
-    resource: cdktn.stringToTerraform(struct!.resource),
-    psc_endpoint: accessContextManagerServicePerimetersServicePerimetersSpecIngressPoliciesIngressFromSourcesPscEndpointToTerraform(struct!.pscEndpoint),
-  }
+  return accessContextManagerServicePerimetersServicePerimetersSpecEgressPoliciesEgressFromSourcesToTerraform(struct);
 }
-
 
 export function accessContextManagerServicePerimetersServicePerimetersSpecIngressPoliciesIngressFromSourcesToHclTerraform(struct?: AccessContextManagerServicePerimetersServicePerimetersSpecIngressPoliciesIngressFromSources | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    access_level: {
-      value: cdktn.stringToHclTerraform(struct!.accessLevel),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    resource: {
-      value: cdktn.stringToHclTerraform(struct!.resource),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    psc_endpoint: {
-      value: accessContextManagerServicePerimetersServicePerimetersSpecIngressPoliciesIngressFromSourcesPscEndpointToHclTerraform(struct!.pscEndpoint),
-      isBlock: true,
-      type: "list",
-      storageClassType: "AccessContextManagerServicePerimetersServicePerimetersSpecIngressPoliciesIngressFromSourcesPscEndpointList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AccessContextManagerServicePerimetersServicePerimetersSpecIngressPoliciesIngressFromSourcesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): AccessContextManagerServicePerimetersServicePerimetersSpecIngressPoliciesIngressFromSources | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._accessLevel !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.accessLevel = this._accessLevel;
-    }
-    if (this._resource !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.resource = this._resource;
-    }
-    if (this._pscEndpoint?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.pscEndpoint = this._pscEndpoint?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AccessContextManagerServicePerimetersServicePerimetersSpecIngressPoliciesIngressFromSources | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._accessLevel = undefined;
-      this._resource = undefined;
-      this._pscEndpoint.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._accessLevel = value.accessLevel;
-      this._resource = value.resource;
-      this._pscEndpoint.internalValue = value.pscEndpoint;
-    }
-  }
-
-  // access_level - computed: false, optional: true, required: false
-  private _accessLevel?: string; 
-  public get accessLevel() {
-    return this.getStringAttribute('access_level');
-  }
-  public set accessLevel(value: string) {
-    this._accessLevel = value;
-  }
-  public resetAccessLevel() {
-    this._accessLevel = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get accessLevelInput() {
-    return this._accessLevel;
-  }
-
-  // resource - computed: false, optional: true, required: false
-  private _resource?: string; 
-  public get resource() {
-    return this.getStringAttribute('resource');
-  }
-  public set resource(value: string) {
-    this._resource = value;
-  }
-  public resetResource() {
-    this._resource = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get resourceInput() {
-    return this._resource;
-  }
-
-  // psc_endpoint - computed: false, optional: true, required: false
-  private _pscEndpoint = new AccessContextManagerServicePerimetersServicePerimetersSpecIngressPoliciesIngressFromSourcesPscEndpointOutputReference(this, "psc_endpoint");
-  public get pscEndpoint() {
-    return this._pscEndpoint;
-  }
-  public putPscEndpoint(value: AccessContextManagerServicePerimetersServicePerimetersSpecIngressPoliciesIngressFromSourcesPscEndpoint) {
-    this._pscEndpoint.internalValue = value;
-  }
-  public resetPscEndpoint() {
-    this._pscEndpoint.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get pscEndpointInput() {
-    return this._pscEndpoint.internalValue;
-  }
-}
-
-export class AccessContextManagerServicePerimetersServicePerimetersSpecIngressPoliciesIngressFromSourcesList extends cdktn.ComplexList {
-  public internalValue? : AccessContextManagerServicePerimetersServicePerimetersSpecIngressPoliciesIngressFromSources[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): AccessContextManagerServicePerimetersServicePerimetersSpecIngressPoliciesIngressFromSourcesOutputReference {
-    return new AccessContextManagerServicePerimetersServicePerimetersSpecIngressPoliciesIngressFromSourcesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return accessContextManagerServicePerimetersServicePerimetersSpecEgressPoliciesEgressFromSourcesToHclTerraform(struct);
 }
 export interface AccessContextManagerServicePerimetersServicePerimetersSpecIngressPoliciesIngressFrom {
   /**
@@ -1554,7 +1324,7 @@ export function accessContextManagerServicePerimetersServicePerimetersSpecIngres
   return {
     identities: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.identities),
     identity_type: cdktn.stringToTerraform(struct!.identityType),
-    sources: cdktn.listMapper(accessContextManagerServicePerimetersServicePerimetersSpecIngressPoliciesIngressFromSourcesToTerraform, true)(struct!.sources),
+    sources: cdktn.listMapper(accessContextManagerServicePerimetersServicePerimetersSpecEgressPoliciesEgressFromSourcesToTerraform, true)(struct!.sources),
   }
 }
 
@@ -1578,10 +1348,10 @@ export function accessContextManagerServicePerimetersServicePerimetersSpecIngres
       storageClassType: "string",
     },
     sources: {
-      value: cdktn.listMapperHcl(accessContextManagerServicePerimetersServicePerimetersSpecIngressPoliciesIngressFromSourcesToHclTerraform, true)(struct!.sources),
+      value: cdktn.listMapperHcl(accessContextManagerServicePerimetersServicePerimetersSpecEgressPoliciesEgressFromSourcesToHclTerraform, true)(struct!.sources),
       isBlock: true,
       type: "list",
-      storageClassType: "AccessContextManagerServicePerimetersServicePerimetersSpecIngressPoliciesIngressFromSourcesList",
+      storageClassType: "AccessContextManagerServicePerimetersServicePerimetersSpecEgressPoliciesEgressFromSourcesList",
     },
   };
 
@@ -1666,7 +1436,7 @@ export class AccessContextManagerServicePerimetersServicePerimetersSpecIngressPo
   }
 
   // sources - computed: false, optional: true, required: false
-  private _sources = new AccessContextManagerServicePerimetersServicePerimetersSpecIngressPoliciesIngressFromSourcesList(this, "sources", false);
+  private _sources = new AccessContextManagerServicePerimetersServicePerimetersSpecEgressPoliciesEgressFromSourcesList(this, "sources", false);
   public get sources() {
     return this._sources;
   }
@@ -1677,7 +1447,7 @@ export class AccessContextManagerServicePerimetersServicePerimetersSpecIngressPo
     this._sources.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get sourcesInput() {
+  public get sourcesInput(): AccessContextManagerServicePerimetersServicePerimetersSpecIngressPoliciesIngressFromSources[] | cdktn.IResolvable | undefined {
     return this._sources.internalValue;
   }
 }
@@ -1700,142 +1470,11 @@ export interface AccessContextManagerServicePerimetersServicePerimetersSpecIngre
 }
 
 export function accessContextManagerServicePerimetersServicePerimetersSpecIngressPoliciesIngressToOperationsMethodSelectorsToTerraform(struct?: AccessContextManagerServicePerimetersServicePerimetersSpecIngressPoliciesIngressToOperationsMethodSelectors | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    method: cdktn.stringToTerraform(struct!.method),
-    permission: cdktn.stringToTerraform(struct!.permission),
-  }
+  return accessContextManagerServicePerimetersServicePerimetersSpecEgressPoliciesEgressToOperationsMethodSelectorsToTerraform(struct);
 }
-
 
 export function accessContextManagerServicePerimetersServicePerimetersSpecIngressPoliciesIngressToOperationsMethodSelectorsToHclTerraform(struct?: AccessContextManagerServicePerimetersServicePerimetersSpecIngressPoliciesIngressToOperationsMethodSelectors | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    method: {
-      value: cdktn.stringToHclTerraform(struct!.method),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    permission: {
-      value: cdktn.stringToHclTerraform(struct!.permission),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AccessContextManagerServicePerimetersServicePerimetersSpecIngressPoliciesIngressToOperationsMethodSelectorsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): AccessContextManagerServicePerimetersServicePerimetersSpecIngressPoliciesIngressToOperationsMethodSelectors | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._method !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.method = this._method;
-    }
-    if (this._permission !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.permission = this._permission;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AccessContextManagerServicePerimetersServicePerimetersSpecIngressPoliciesIngressToOperationsMethodSelectors | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._method = undefined;
-      this._permission = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._method = value.method;
-      this._permission = value.permission;
-    }
-  }
-
-  // method - computed: false, optional: true, required: false
-  private _method?: string; 
-  public get method() {
-    return this.getStringAttribute('method');
-  }
-  public set method(value: string) {
-    this._method = value;
-  }
-  public resetMethod() {
-    this._method = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get methodInput() {
-    return this._method;
-  }
-
-  // permission - computed: false, optional: true, required: false
-  private _permission?: string; 
-  public get permission() {
-    return this.getStringAttribute('permission');
-  }
-  public set permission(value: string) {
-    this._permission = value;
-  }
-  public resetPermission() {
-    this._permission = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get permissionInput() {
-    return this._permission;
-  }
-}
-
-export class AccessContextManagerServicePerimetersServicePerimetersSpecIngressPoliciesIngressToOperationsMethodSelectorsList extends cdktn.ComplexList {
-  public internalValue? : AccessContextManagerServicePerimetersServicePerimetersSpecIngressPoliciesIngressToOperationsMethodSelectors[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): AccessContextManagerServicePerimetersServicePerimetersSpecIngressPoliciesIngressToOperationsMethodSelectorsOutputReference {
-    return new AccessContextManagerServicePerimetersServicePerimetersSpecIngressPoliciesIngressToOperationsMethodSelectorsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return accessContextManagerServicePerimetersServicePerimetersSpecEgressPoliciesEgressToOperationsMethodSelectorsToHclTerraform(struct);
 }
 export interface AccessContextManagerServicePerimetersServicePerimetersSpecIngressPoliciesIngressToOperations {
   /**
@@ -1855,142 +1494,11 @@ export interface AccessContextManagerServicePerimetersServicePerimetersSpecIngre
 }
 
 export function accessContextManagerServicePerimetersServicePerimetersSpecIngressPoliciesIngressToOperationsToTerraform(struct?: AccessContextManagerServicePerimetersServicePerimetersSpecIngressPoliciesIngressToOperations | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    service_name: cdktn.stringToTerraform(struct!.serviceName),
-    method_selectors: cdktn.listMapper(accessContextManagerServicePerimetersServicePerimetersSpecIngressPoliciesIngressToOperationsMethodSelectorsToTerraform, true)(struct!.methodSelectors),
-  }
+  return accessContextManagerServicePerimetersServicePerimetersSpecEgressPoliciesEgressToOperationsToTerraform(struct);
 }
-
 
 export function accessContextManagerServicePerimetersServicePerimetersSpecIngressPoliciesIngressToOperationsToHclTerraform(struct?: AccessContextManagerServicePerimetersServicePerimetersSpecIngressPoliciesIngressToOperations | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    service_name: {
-      value: cdktn.stringToHclTerraform(struct!.serviceName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    method_selectors: {
-      value: cdktn.listMapperHcl(accessContextManagerServicePerimetersServicePerimetersSpecIngressPoliciesIngressToOperationsMethodSelectorsToHclTerraform, true)(struct!.methodSelectors),
-      isBlock: true,
-      type: "list",
-      storageClassType: "AccessContextManagerServicePerimetersServicePerimetersSpecIngressPoliciesIngressToOperationsMethodSelectorsList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AccessContextManagerServicePerimetersServicePerimetersSpecIngressPoliciesIngressToOperationsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): AccessContextManagerServicePerimetersServicePerimetersSpecIngressPoliciesIngressToOperations | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._serviceName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.serviceName = this._serviceName;
-    }
-    if (this._methodSelectors?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.methodSelectors = this._methodSelectors?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AccessContextManagerServicePerimetersServicePerimetersSpecIngressPoliciesIngressToOperations | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._serviceName = undefined;
-      this._methodSelectors.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._serviceName = value.serviceName;
-      this._methodSelectors.internalValue = value.methodSelectors;
-    }
-  }
-
-  // service_name - computed: false, optional: true, required: false
-  private _serviceName?: string; 
-  public get serviceName() {
-    return this.getStringAttribute('service_name');
-  }
-  public set serviceName(value: string) {
-    this._serviceName = value;
-  }
-  public resetServiceName() {
-    this._serviceName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get serviceNameInput() {
-    return this._serviceName;
-  }
-
-  // method_selectors - computed: false, optional: true, required: false
-  private _methodSelectors = new AccessContextManagerServicePerimetersServicePerimetersSpecIngressPoliciesIngressToOperationsMethodSelectorsList(this, "method_selectors", false);
-  public get methodSelectors() {
-    return this._methodSelectors;
-  }
-  public putMethodSelectors(value: AccessContextManagerServicePerimetersServicePerimetersSpecIngressPoliciesIngressToOperationsMethodSelectors[] | cdktn.IResolvable) {
-    this._methodSelectors.internalValue = value;
-  }
-  public resetMethodSelectors() {
-    this._methodSelectors.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get methodSelectorsInput() {
-    return this._methodSelectors.internalValue;
-  }
-}
-
-export class AccessContextManagerServicePerimetersServicePerimetersSpecIngressPoliciesIngressToOperationsList extends cdktn.ComplexList {
-  public internalValue? : AccessContextManagerServicePerimetersServicePerimetersSpecIngressPoliciesIngressToOperations[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): AccessContextManagerServicePerimetersServicePerimetersSpecIngressPoliciesIngressToOperationsOutputReference {
-    return new AccessContextManagerServicePerimetersServicePerimetersSpecIngressPoliciesIngressToOperationsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return accessContextManagerServicePerimetersServicePerimetersSpecEgressPoliciesEgressToOperationsToHclTerraform(struct);
 }
 export interface AccessContextManagerServicePerimetersServicePerimetersSpecIngressPoliciesIngressTo {
   /**
@@ -2031,7 +1539,7 @@ export function accessContextManagerServicePerimetersServicePerimetersSpecIngres
   return {
     resources: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.resources),
     roles: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.roles),
-    operations: cdktn.listMapper(accessContextManagerServicePerimetersServicePerimetersSpecIngressPoliciesIngressToOperationsToTerraform, true)(struct!.operations),
+    operations: cdktn.listMapper(accessContextManagerServicePerimetersServicePerimetersSpecEgressPoliciesEgressToOperationsToTerraform, true)(struct!.operations),
   }
 }
 
@@ -2055,10 +1563,10 @@ export function accessContextManagerServicePerimetersServicePerimetersSpecIngres
       storageClassType: "stringList",
     },
     operations: {
-      value: cdktn.listMapperHcl(accessContextManagerServicePerimetersServicePerimetersSpecIngressPoliciesIngressToOperationsToHclTerraform, true)(struct!.operations),
+      value: cdktn.listMapperHcl(accessContextManagerServicePerimetersServicePerimetersSpecEgressPoliciesEgressToOperationsToHclTerraform, true)(struct!.operations),
       isBlock: true,
       type: "list",
-      storageClassType: "AccessContextManagerServicePerimetersServicePerimetersSpecIngressPoliciesIngressToOperationsList",
+      storageClassType: "AccessContextManagerServicePerimetersServicePerimetersSpecEgressPoliciesEgressToOperationsList",
     },
   };
 
@@ -2143,7 +1651,7 @@ export class AccessContextManagerServicePerimetersServicePerimetersSpecIngressPo
   }
 
   // operations - computed: false, optional: true, required: false
-  private _operations = new AccessContextManagerServicePerimetersServicePerimetersSpecIngressPoliciesIngressToOperationsList(this, "operations", false);
+  private _operations = new AccessContextManagerServicePerimetersServicePerimetersSpecEgressPoliciesEgressToOperationsList(this, "operations", false);
   public get operations() {
     return this._operations;
   }
@@ -2154,7 +1662,7 @@ export class AccessContextManagerServicePerimetersServicePerimetersSpecIngressPo
     this._operations.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get operationsInput() {
+  public get operationsInput(): AccessContextManagerServicePerimetersServicePerimetersSpecIngressPoliciesIngressToOperations[] | cdktn.IResolvable | undefined {
     return this._operations.internalValue;
   }
 }
@@ -3248,82 +2756,12 @@ export interface AccessContextManagerServicePerimetersServicePerimetersStatusEgr
   readonly forwardingRule?: string;
 }
 
-export function accessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesEgressFromSourcesPscEndpointToTerraform(struct?: AccessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesEgressFromSourcesPscEndpointOutputReference | AccessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesEgressFromSourcesPscEndpoint): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    forwarding_rule: cdktn.stringToTerraform(struct!.forwardingRule),
-  }
+export function accessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesEgressFromSourcesPscEndpointToTerraform(struct?: AccessContextManagerServicePerimetersServicePerimetersSpecEgressPoliciesEgressFromSourcesPscEndpointOutputReference | AccessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesEgressFromSourcesPscEndpoint): any {
+  return accessContextManagerServicePerimetersServicePerimetersSpecEgressPoliciesEgressFromSourcesPscEndpointToTerraform(struct);
 }
 
-
-export function accessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesEgressFromSourcesPscEndpointToHclTerraform(struct?: AccessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesEgressFromSourcesPscEndpointOutputReference | AccessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesEgressFromSourcesPscEndpoint): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    forwarding_rule: {
-      value: cdktn.stringToHclTerraform(struct!.forwardingRule),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AccessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesEgressFromSourcesPscEndpointOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): AccessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesEgressFromSourcesPscEndpoint | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._forwardingRule !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.forwardingRule = this._forwardingRule;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AccessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesEgressFromSourcesPscEndpoint | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._forwardingRule = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._forwardingRule = value.forwardingRule;
-    }
-  }
-
-  // forwarding_rule - computed: false, optional: true, required: false
-  private _forwardingRule?: string; 
-  public get forwardingRule() {
-    return this.getStringAttribute('forwarding_rule');
-  }
-  public set forwardingRule(value: string) {
-    this._forwardingRule = value;
-  }
-  public resetForwardingRule() {
-    this._forwardingRule = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get forwardingRuleInput() {
-    return this._forwardingRule;
-  }
+export function accessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesEgressFromSourcesPscEndpointToHclTerraform(struct?: AccessContextManagerServicePerimetersServicePerimetersSpecEgressPoliciesEgressFromSourcesPscEndpointOutputReference | AccessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesEgressFromSourcesPscEndpoint): any {
+  return accessContextManagerServicePerimetersServicePerimetersSpecEgressPoliciesEgressFromSourcesPscEndpointToHclTerraform(struct);
 }
 export interface AccessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesEgressFromSources {
   /**
@@ -3355,171 +2793,11 @@ export interface AccessContextManagerServicePerimetersServicePerimetersStatusEgr
 }
 
 export function accessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesEgressFromSourcesToTerraform(struct?: AccessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesEgressFromSources | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    access_level: cdktn.stringToTerraform(struct!.accessLevel),
-    resource: cdktn.stringToTerraform(struct!.resource),
-    psc_endpoint: accessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesEgressFromSourcesPscEndpointToTerraform(struct!.pscEndpoint),
-  }
+  return accessContextManagerServicePerimetersServicePerimetersSpecEgressPoliciesEgressFromSourcesToTerraform(struct);
 }
-
 
 export function accessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesEgressFromSourcesToHclTerraform(struct?: AccessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesEgressFromSources | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    access_level: {
-      value: cdktn.stringToHclTerraform(struct!.accessLevel),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    resource: {
-      value: cdktn.stringToHclTerraform(struct!.resource),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    psc_endpoint: {
-      value: accessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesEgressFromSourcesPscEndpointToHclTerraform(struct!.pscEndpoint),
-      isBlock: true,
-      type: "list",
-      storageClassType: "AccessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesEgressFromSourcesPscEndpointList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AccessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesEgressFromSourcesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): AccessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesEgressFromSources | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._accessLevel !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.accessLevel = this._accessLevel;
-    }
-    if (this._resource !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.resource = this._resource;
-    }
-    if (this._pscEndpoint?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.pscEndpoint = this._pscEndpoint?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AccessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesEgressFromSources | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._accessLevel = undefined;
-      this._resource = undefined;
-      this._pscEndpoint.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._accessLevel = value.accessLevel;
-      this._resource = value.resource;
-      this._pscEndpoint.internalValue = value.pscEndpoint;
-    }
-  }
-
-  // access_level - computed: false, optional: true, required: false
-  private _accessLevel?: string; 
-  public get accessLevel() {
-    return this.getStringAttribute('access_level');
-  }
-  public set accessLevel(value: string) {
-    this._accessLevel = value;
-  }
-  public resetAccessLevel() {
-    this._accessLevel = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get accessLevelInput() {
-    return this._accessLevel;
-  }
-
-  // resource - computed: false, optional: true, required: false
-  private _resource?: string; 
-  public get resource() {
-    return this.getStringAttribute('resource');
-  }
-  public set resource(value: string) {
-    this._resource = value;
-  }
-  public resetResource() {
-    this._resource = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get resourceInput() {
-    return this._resource;
-  }
-
-  // psc_endpoint - computed: false, optional: true, required: false
-  private _pscEndpoint = new AccessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesEgressFromSourcesPscEndpointOutputReference(this, "psc_endpoint");
-  public get pscEndpoint() {
-    return this._pscEndpoint;
-  }
-  public putPscEndpoint(value: AccessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesEgressFromSourcesPscEndpoint) {
-    this._pscEndpoint.internalValue = value;
-  }
-  public resetPscEndpoint() {
-    this._pscEndpoint.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get pscEndpointInput() {
-    return this._pscEndpoint.internalValue;
-  }
-}
-
-export class AccessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesEgressFromSourcesList extends cdktn.ComplexList {
-  public internalValue? : AccessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesEgressFromSources[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): AccessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesEgressFromSourcesOutputReference {
-    return new AccessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesEgressFromSourcesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return accessContextManagerServicePerimetersServicePerimetersSpecEgressPoliciesEgressFromSourcesToHclTerraform(struct);
 }
 export interface AccessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesEgressFrom {
   /**
@@ -3552,169 +2830,12 @@ export interface AccessContextManagerServicePerimetersServicePerimetersStatusEgr
   readonly sources?: AccessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesEgressFromSources[] | cdktn.IResolvable;
 }
 
-export function accessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesEgressFromToTerraform(struct?: AccessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesEgressFromOutputReference | AccessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesEgressFrom): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    identities: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.identities),
-    identity_type: cdktn.stringToTerraform(struct!.identityType),
-    source_restriction: cdktn.stringToTerraform(struct!.sourceRestriction),
-    sources: cdktn.listMapper(accessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesEgressFromSourcesToTerraform, true)(struct!.sources),
-  }
+export function accessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesEgressFromToTerraform(struct?: AccessContextManagerServicePerimetersServicePerimetersSpecEgressPoliciesEgressFromOutputReference | AccessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesEgressFrom): any {
+  return accessContextManagerServicePerimetersServicePerimetersSpecEgressPoliciesEgressFromToTerraform(struct);
 }
 
-
-export function accessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesEgressFromToHclTerraform(struct?: AccessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesEgressFromOutputReference | AccessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesEgressFrom): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    identities: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.identities),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-    identity_type: {
-      value: cdktn.stringToHclTerraform(struct!.identityType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    source_restriction: {
-      value: cdktn.stringToHclTerraform(struct!.sourceRestriction),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    sources: {
-      value: cdktn.listMapperHcl(accessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesEgressFromSourcesToHclTerraform, true)(struct!.sources),
-      isBlock: true,
-      type: "list",
-      storageClassType: "AccessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesEgressFromSourcesList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AccessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesEgressFromOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): AccessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesEgressFrom | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._identities !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.identities = this._identities;
-    }
-    if (this._identityType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.identityType = this._identityType;
-    }
-    if (this._sourceRestriction !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sourceRestriction = this._sourceRestriction;
-    }
-    if (this._sources?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sources = this._sources?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AccessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesEgressFrom | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._identities = undefined;
-      this._identityType = undefined;
-      this._sourceRestriction = undefined;
-      this._sources.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._identities = value.identities;
-      this._identityType = value.identityType;
-      this._sourceRestriction = value.sourceRestriction;
-      this._sources.internalValue = value.sources;
-    }
-  }
-
-  // identities - computed: false, optional: true, required: false
-  private _identities?: string[]; 
-  public get identities() {
-    return cdktn.Fn.tolist(this.getListAttribute('identities'));
-  }
-  public set identities(value: string[]) {
-    this._identities = value;
-  }
-  public resetIdentities() {
-    this._identities = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get identitiesInput() {
-    return this._identities;
-  }
-
-  // identity_type - computed: false, optional: true, required: false
-  private _identityType?: string; 
-  public get identityType() {
-    return this.getStringAttribute('identity_type');
-  }
-  public set identityType(value: string) {
-    this._identityType = value;
-  }
-  public resetIdentityType() {
-    this._identityType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get identityTypeInput() {
-    return this._identityType;
-  }
-
-  // source_restriction - computed: false, optional: true, required: false
-  private _sourceRestriction?: string; 
-  public get sourceRestriction() {
-    return this.getStringAttribute('source_restriction');
-  }
-  public set sourceRestriction(value: string) {
-    this._sourceRestriction = value;
-  }
-  public resetSourceRestriction() {
-    this._sourceRestriction = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sourceRestrictionInput() {
-    return this._sourceRestriction;
-  }
-
-  // sources - computed: false, optional: true, required: false
-  private _sources = new AccessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesEgressFromSourcesList(this, "sources", false);
-  public get sources() {
-    return this._sources;
-  }
-  public putSources(value: AccessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesEgressFromSources[] | cdktn.IResolvable) {
-    this._sources.internalValue = value;
-  }
-  public resetSources() {
-    this._sources.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sourcesInput() {
-    return this._sources.internalValue;
-  }
+export function accessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesEgressFromToHclTerraform(struct?: AccessContextManagerServicePerimetersServicePerimetersSpecEgressPoliciesEgressFromOutputReference | AccessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesEgressFrom): any {
+  return accessContextManagerServicePerimetersServicePerimetersSpecEgressPoliciesEgressFromToHclTerraform(struct);
 }
 export interface AccessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesEgressToOperationsMethodSelectors {
   /**
@@ -3735,142 +2856,11 @@ export interface AccessContextManagerServicePerimetersServicePerimetersStatusEgr
 }
 
 export function accessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesEgressToOperationsMethodSelectorsToTerraform(struct?: AccessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesEgressToOperationsMethodSelectors | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    method: cdktn.stringToTerraform(struct!.method),
-    permission: cdktn.stringToTerraform(struct!.permission),
-  }
+  return accessContextManagerServicePerimetersServicePerimetersSpecEgressPoliciesEgressToOperationsMethodSelectorsToTerraform(struct);
 }
-
 
 export function accessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesEgressToOperationsMethodSelectorsToHclTerraform(struct?: AccessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesEgressToOperationsMethodSelectors | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    method: {
-      value: cdktn.stringToHclTerraform(struct!.method),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    permission: {
-      value: cdktn.stringToHclTerraform(struct!.permission),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AccessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesEgressToOperationsMethodSelectorsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): AccessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesEgressToOperationsMethodSelectors | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._method !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.method = this._method;
-    }
-    if (this._permission !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.permission = this._permission;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AccessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesEgressToOperationsMethodSelectors | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._method = undefined;
-      this._permission = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._method = value.method;
-      this._permission = value.permission;
-    }
-  }
-
-  // method - computed: false, optional: true, required: false
-  private _method?: string; 
-  public get method() {
-    return this.getStringAttribute('method');
-  }
-  public set method(value: string) {
-    this._method = value;
-  }
-  public resetMethod() {
-    this._method = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get methodInput() {
-    return this._method;
-  }
-
-  // permission - computed: false, optional: true, required: false
-  private _permission?: string; 
-  public get permission() {
-    return this.getStringAttribute('permission');
-  }
-  public set permission(value: string) {
-    this._permission = value;
-  }
-  public resetPermission() {
-    this._permission = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get permissionInput() {
-    return this._permission;
-  }
-}
-
-export class AccessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesEgressToOperationsMethodSelectorsList extends cdktn.ComplexList {
-  public internalValue? : AccessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesEgressToOperationsMethodSelectors[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): AccessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesEgressToOperationsMethodSelectorsOutputReference {
-    return new AccessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesEgressToOperationsMethodSelectorsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return accessContextManagerServicePerimetersServicePerimetersSpecEgressPoliciesEgressToOperationsMethodSelectorsToHclTerraform(struct);
 }
 export interface AccessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesEgressToOperations {
   /**
@@ -3890,142 +2880,11 @@ export interface AccessContextManagerServicePerimetersServicePerimetersStatusEgr
 }
 
 export function accessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesEgressToOperationsToTerraform(struct?: AccessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesEgressToOperations | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    service_name: cdktn.stringToTerraform(struct!.serviceName),
-    method_selectors: cdktn.listMapper(accessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesEgressToOperationsMethodSelectorsToTerraform, true)(struct!.methodSelectors),
-  }
+  return accessContextManagerServicePerimetersServicePerimetersSpecEgressPoliciesEgressToOperationsToTerraform(struct);
 }
-
 
 export function accessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesEgressToOperationsToHclTerraform(struct?: AccessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesEgressToOperations | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    service_name: {
-      value: cdktn.stringToHclTerraform(struct!.serviceName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    method_selectors: {
-      value: cdktn.listMapperHcl(accessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesEgressToOperationsMethodSelectorsToHclTerraform, true)(struct!.methodSelectors),
-      isBlock: true,
-      type: "list",
-      storageClassType: "AccessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesEgressToOperationsMethodSelectorsList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AccessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesEgressToOperationsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): AccessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesEgressToOperations | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._serviceName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.serviceName = this._serviceName;
-    }
-    if (this._methodSelectors?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.methodSelectors = this._methodSelectors?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AccessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesEgressToOperations | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._serviceName = undefined;
-      this._methodSelectors.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._serviceName = value.serviceName;
-      this._methodSelectors.internalValue = value.methodSelectors;
-    }
-  }
-
-  // service_name - computed: false, optional: true, required: false
-  private _serviceName?: string; 
-  public get serviceName() {
-    return this.getStringAttribute('service_name');
-  }
-  public set serviceName(value: string) {
-    this._serviceName = value;
-  }
-  public resetServiceName() {
-    this._serviceName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get serviceNameInput() {
-    return this._serviceName;
-  }
-
-  // method_selectors - computed: false, optional: true, required: false
-  private _methodSelectors = new AccessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesEgressToOperationsMethodSelectorsList(this, "method_selectors", false);
-  public get methodSelectors() {
-    return this._methodSelectors;
-  }
-  public putMethodSelectors(value: AccessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesEgressToOperationsMethodSelectors[] | cdktn.IResolvable) {
-    this._methodSelectors.internalValue = value;
-  }
-  public resetMethodSelectors() {
-    this._methodSelectors.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get methodSelectorsInput() {
-    return this._methodSelectors.internalValue;
-  }
-}
-
-export class AccessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesEgressToOperationsList extends cdktn.ComplexList {
-  public internalValue? : AccessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesEgressToOperations[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): AccessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesEgressToOperationsOutputReference {
-    return new AccessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesEgressToOperationsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return accessContextManagerServicePerimetersServicePerimetersSpecEgressPoliciesEgressToOperationsToHclTerraform(struct);
 }
 export interface AccessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesEgressTo {
   /**
@@ -4063,169 +2922,12 @@ export interface AccessContextManagerServicePerimetersServicePerimetersStatusEgr
   readonly operations?: AccessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesEgressToOperations[] | cdktn.IResolvable;
 }
 
-export function accessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesEgressToToTerraform(struct?: AccessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesEgressToOutputReference | AccessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesEgressTo): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    external_resources: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.externalResources),
-    resources: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.resources),
-    roles: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.roles),
-    operations: cdktn.listMapper(accessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesEgressToOperationsToTerraform, true)(struct!.operations),
-  }
+export function accessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesEgressToToTerraform(struct?: AccessContextManagerServicePerimetersServicePerimetersSpecEgressPoliciesEgressToOutputReference | AccessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesEgressTo): any {
+  return accessContextManagerServicePerimetersServicePerimetersSpecEgressPoliciesEgressToToTerraform(struct);
 }
 
-
-export function accessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesEgressToToHclTerraform(struct?: AccessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesEgressToOutputReference | AccessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesEgressTo): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    external_resources: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.externalResources),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-    resources: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.resources),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-    roles: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.roles),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-    operations: {
-      value: cdktn.listMapperHcl(accessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesEgressToOperationsToHclTerraform, true)(struct!.operations),
-      isBlock: true,
-      type: "list",
-      storageClassType: "AccessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesEgressToOperationsList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AccessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesEgressToOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): AccessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesEgressTo | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._externalResources !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.externalResources = this._externalResources;
-    }
-    if (this._resources !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.resources = this._resources;
-    }
-    if (this._roles !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.roles = this._roles;
-    }
-    if (this._operations?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.operations = this._operations?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AccessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesEgressTo | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._externalResources = undefined;
-      this._resources = undefined;
-      this._roles = undefined;
-      this._operations.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._externalResources = value.externalResources;
-      this._resources = value.resources;
-      this._roles = value.roles;
-      this._operations.internalValue = value.operations;
-    }
-  }
-
-  // external_resources - computed: false, optional: true, required: false
-  private _externalResources?: string[]; 
-  public get externalResources() {
-    return cdktn.Fn.tolist(this.getListAttribute('external_resources'));
-  }
-  public set externalResources(value: string[]) {
-    this._externalResources = value;
-  }
-  public resetExternalResources() {
-    this._externalResources = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get externalResourcesInput() {
-    return this._externalResources;
-  }
-
-  // resources - computed: false, optional: true, required: false
-  private _resources?: string[]; 
-  public get resources() {
-    return cdktn.Fn.tolist(this.getListAttribute('resources'));
-  }
-  public set resources(value: string[]) {
-    this._resources = value;
-  }
-  public resetResources() {
-    this._resources = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get resourcesInput() {
-    return this._resources;
-  }
-
-  // roles - computed: false, optional: true, required: false
-  private _roles?: string[]; 
-  public get roles() {
-    return cdktn.Fn.tolist(this.getListAttribute('roles'));
-  }
-  public set roles(value: string[]) {
-    this._roles = value;
-  }
-  public resetRoles() {
-    this._roles = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get rolesInput() {
-    return this._roles;
-  }
-
-  // operations - computed: false, optional: true, required: false
-  private _operations = new AccessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesEgressToOperationsList(this, "operations", false);
-  public get operations() {
-    return this._operations;
-  }
-  public putOperations(value: AccessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesEgressToOperations[] | cdktn.IResolvable) {
-    this._operations.internalValue = value;
-  }
-  public resetOperations() {
-    this._operations.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get operationsInput() {
-    return this._operations.internalValue;
-  }
+export function accessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesEgressToToHclTerraform(struct?: AccessContextManagerServicePerimetersServicePerimetersSpecEgressPoliciesEgressToOutputReference | AccessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesEgressTo): any {
+  return accessContextManagerServicePerimetersServicePerimetersSpecEgressPoliciesEgressToToHclTerraform(struct);
 }
 export interface AccessContextManagerServicePerimetersServicePerimetersStatusEgressPolicies {
   /**
@@ -4249,171 +2951,11 @@ export interface AccessContextManagerServicePerimetersServicePerimetersStatusEgr
 }
 
 export function accessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesToTerraform(struct?: AccessContextManagerServicePerimetersServicePerimetersStatusEgressPolicies | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    title: cdktn.stringToTerraform(struct!.title),
-    egress_from: accessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesEgressFromToTerraform(struct!.egressFrom),
-    egress_to: accessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesEgressToToTerraform(struct!.egressTo),
-  }
+  return accessContextManagerServicePerimetersServicePerimetersSpecEgressPoliciesToTerraform(struct);
 }
-
 
 export function accessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesToHclTerraform(struct?: AccessContextManagerServicePerimetersServicePerimetersStatusEgressPolicies | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    title: {
-      value: cdktn.stringToHclTerraform(struct!.title),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    egress_from: {
-      value: accessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesEgressFromToHclTerraform(struct!.egressFrom),
-      isBlock: true,
-      type: "list",
-      storageClassType: "AccessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesEgressFromList",
-    },
-    egress_to: {
-      value: accessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesEgressToToHclTerraform(struct!.egressTo),
-      isBlock: true,
-      type: "list",
-      storageClassType: "AccessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesEgressToList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AccessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): AccessContextManagerServicePerimetersServicePerimetersStatusEgressPolicies | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._title !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.title = this._title;
-    }
-    if (this._egressFrom?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.egressFrom = this._egressFrom?.internalValue;
-    }
-    if (this._egressTo?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.egressTo = this._egressTo?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AccessContextManagerServicePerimetersServicePerimetersStatusEgressPolicies | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._title = undefined;
-      this._egressFrom.internalValue = undefined;
-      this._egressTo.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._title = value.title;
-      this._egressFrom.internalValue = value.egressFrom;
-      this._egressTo.internalValue = value.egressTo;
-    }
-  }
-
-  // title - computed: false, optional: true, required: false
-  private _title?: string; 
-  public get title() {
-    return this.getStringAttribute('title');
-  }
-  public set title(value: string) {
-    this._title = value;
-  }
-  public resetTitle() {
-    this._title = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get titleInput() {
-    return this._title;
-  }
-
-  // egress_from - computed: false, optional: true, required: false
-  private _egressFrom = new AccessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesEgressFromOutputReference(this, "egress_from");
-  public get egressFrom() {
-    return this._egressFrom;
-  }
-  public putEgressFrom(value: AccessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesEgressFrom) {
-    this._egressFrom.internalValue = value;
-  }
-  public resetEgressFrom() {
-    this._egressFrom.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get egressFromInput() {
-    return this._egressFrom.internalValue;
-  }
-
-  // egress_to - computed: false, optional: true, required: false
-  private _egressTo = new AccessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesEgressToOutputReference(this, "egress_to");
-  public get egressTo() {
-    return this._egressTo;
-  }
-  public putEgressTo(value: AccessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesEgressTo) {
-    this._egressTo.internalValue = value;
-  }
-  public resetEgressTo() {
-    this._egressTo.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get egressToInput() {
-    return this._egressTo.internalValue;
-  }
-}
-
-export class AccessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesList extends cdktn.ComplexList {
-  public internalValue? : AccessContextManagerServicePerimetersServicePerimetersStatusEgressPolicies[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): AccessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesOutputReference {
-    return new AccessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return accessContextManagerServicePerimetersServicePerimetersSpecEgressPoliciesToHclTerraform(struct);
 }
 export interface AccessContextManagerServicePerimetersServicePerimetersStatusIngressPoliciesIngressFromSourcesPscEndpoint {
   /**
@@ -4425,82 +2967,12 @@ export interface AccessContextManagerServicePerimetersServicePerimetersStatusIng
   readonly forwardingRule?: string;
 }
 
-export function accessContextManagerServicePerimetersServicePerimetersStatusIngressPoliciesIngressFromSourcesPscEndpointToTerraform(struct?: AccessContextManagerServicePerimetersServicePerimetersStatusIngressPoliciesIngressFromSourcesPscEndpointOutputReference | AccessContextManagerServicePerimetersServicePerimetersStatusIngressPoliciesIngressFromSourcesPscEndpoint): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    forwarding_rule: cdktn.stringToTerraform(struct!.forwardingRule),
-  }
+export function accessContextManagerServicePerimetersServicePerimetersStatusIngressPoliciesIngressFromSourcesPscEndpointToTerraform(struct?: AccessContextManagerServicePerimetersServicePerimetersSpecEgressPoliciesEgressFromSourcesPscEndpointOutputReference | AccessContextManagerServicePerimetersServicePerimetersStatusIngressPoliciesIngressFromSourcesPscEndpoint): any {
+  return accessContextManagerServicePerimetersServicePerimetersSpecEgressPoliciesEgressFromSourcesPscEndpointToTerraform(struct);
 }
 
-
-export function accessContextManagerServicePerimetersServicePerimetersStatusIngressPoliciesIngressFromSourcesPscEndpointToHclTerraform(struct?: AccessContextManagerServicePerimetersServicePerimetersStatusIngressPoliciesIngressFromSourcesPscEndpointOutputReference | AccessContextManagerServicePerimetersServicePerimetersStatusIngressPoliciesIngressFromSourcesPscEndpoint): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    forwarding_rule: {
-      value: cdktn.stringToHclTerraform(struct!.forwardingRule),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AccessContextManagerServicePerimetersServicePerimetersStatusIngressPoliciesIngressFromSourcesPscEndpointOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): AccessContextManagerServicePerimetersServicePerimetersStatusIngressPoliciesIngressFromSourcesPscEndpoint | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._forwardingRule !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.forwardingRule = this._forwardingRule;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AccessContextManagerServicePerimetersServicePerimetersStatusIngressPoliciesIngressFromSourcesPscEndpoint | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._forwardingRule = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._forwardingRule = value.forwardingRule;
-    }
-  }
-
-  // forwarding_rule - computed: false, optional: true, required: false
-  private _forwardingRule?: string; 
-  public get forwardingRule() {
-    return this.getStringAttribute('forwarding_rule');
-  }
-  public set forwardingRule(value: string) {
-    this._forwardingRule = value;
-  }
-  public resetForwardingRule() {
-    this._forwardingRule = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get forwardingRuleInput() {
-    return this._forwardingRule;
-  }
+export function accessContextManagerServicePerimetersServicePerimetersStatusIngressPoliciesIngressFromSourcesPscEndpointToHclTerraform(struct?: AccessContextManagerServicePerimetersServicePerimetersSpecEgressPoliciesEgressFromSourcesPscEndpointOutputReference | AccessContextManagerServicePerimetersServicePerimetersStatusIngressPoliciesIngressFromSourcesPscEndpoint): any {
+  return accessContextManagerServicePerimetersServicePerimetersSpecEgressPoliciesEgressFromSourcesPscEndpointToHclTerraform(struct);
 }
 export interface AccessContextManagerServicePerimetersServicePerimetersStatusIngressPoliciesIngressFromSources {
   /**
@@ -4540,171 +3012,11 @@ export interface AccessContextManagerServicePerimetersServicePerimetersStatusIng
 }
 
 export function accessContextManagerServicePerimetersServicePerimetersStatusIngressPoliciesIngressFromSourcesToTerraform(struct?: AccessContextManagerServicePerimetersServicePerimetersStatusIngressPoliciesIngressFromSources | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    access_level: cdktn.stringToTerraform(struct!.accessLevel),
-    resource: cdktn.stringToTerraform(struct!.resource),
-    psc_endpoint: accessContextManagerServicePerimetersServicePerimetersStatusIngressPoliciesIngressFromSourcesPscEndpointToTerraform(struct!.pscEndpoint),
-  }
+  return accessContextManagerServicePerimetersServicePerimetersSpecEgressPoliciesEgressFromSourcesToTerraform(struct);
 }
-
 
 export function accessContextManagerServicePerimetersServicePerimetersStatusIngressPoliciesIngressFromSourcesToHclTerraform(struct?: AccessContextManagerServicePerimetersServicePerimetersStatusIngressPoliciesIngressFromSources | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    access_level: {
-      value: cdktn.stringToHclTerraform(struct!.accessLevel),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    resource: {
-      value: cdktn.stringToHclTerraform(struct!.resource),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    psc_endpoint: {
-      value: accessContextManagerServicePerimetersServicePerimetersStatusIngressPoliciesIngressFromSourcesPscEndpointToHclTerraform(struct!.pscEndpoint),
-      isBlock: true,
-      type: "list",
-      storageClassType: "AccessContextManagerServicePerimetersServicePerimetersStatusIngressPoliciesIngressFromSourcesPscEndpointList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AccessContextManagerServicePerimetersServicePerimetersStatusIngressPoliciesIngressFromSourcesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): AccessContextManagerServicePerimetersServicePerimetersStatusIngressPoliciesIngressFromSources | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._accessLevel !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.accessLevel = this._accessLevel;
-    }
-    if (this._resource !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.resource = this._resource;
-    }
-    if (this._pscEndpoint?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.pscEndpoint = this._pscEndpoint?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AccessContextManagerServicePerimetersServicePerimetersStatusIngressPoliciesIngressFromSources | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._accessLevel = undefined;
-      this._resource = undefined;
-      this._pscEndpoint.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._accessLevel = value.accessLevel;
-      this._resource = value.resource;
-      this._pscEndpoint.internalValue = value.pscEndpoint;
-    }
-  }
-
-  // access_level - computed: false, optional: true, required: false
-  private _accessLevel?: string; 
-  public get accessLevel() {
-    return this.getStringAttribute('access_level');
-  }
-  public set accessLevel(value: string) {
-    this._accessLevel = value;
-  }
-  public resetAccessLevel() {
-    this._accessLevel = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get accessLevelInput() {
-    return this._accessLevel;
-  }
-
-  // resource - computed: false, optional: true, required: false
-  private _resource?: string; 
-  public get resource() {
-    return this.getStringAttribute('resource');
-  }
-  public set resource(value: string) {
-    this._resource = value;
-  }
-  public resetResource() {
-    this._resource = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get resourceInput() {
-    return this._resource;
-  }
-
-  // psc_endpoint - computed: false, optional: true, required: false
-  private _pscEndpoint = new AccessContextManagerServicePerimetersServicePerimetersStatusIngressPoliciesIngressFromSourcesPscEndpointOutputReference(this, "psc_endpoint");
-  public get pscEndpoint() {
-    return this._pscEndpoint;
-  }
-  public putPscEndpoint(value: AccessContextManagerServicePerimetersServicePerimetersStatusIngressPoliciesIngressFromSourcesPscEndpoint) {
-    this._pscEndpoint.internalValue = value;
-  }
-  public resetPscEndpoint() {
-    this._pscEndpoint.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get pscEndpointInput() {
-    return this._pscEndpoint.internalValue;
-  }
-}
-
-export class AccessContextManagerServicePerimetersServicePerimetersStatusIngressPoliciesIngressFromSourcesList extends cdktn.ComplexList {
-  public internalValue? : AccessContextManagerServicePerimetersServicePerimetersStatusIngressPoliciesIngressFromSources[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): AccessContextManagerServicePerimetersServicePerimetersStatusIngressPoliciesIngressFromSourcesOutputReference {
-    return new AccessContextManagerServicePerimetersServicePerimetersStatusIngressPoliciesIngressFromSourcesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return accessContextManagerServicePerimetersServicePerimetersSpecEgressPoliciesEgressFromSourcesToHclTerraform(struct);
 }
 export interface AccessContextManagerServicePerimetersServicePerimetersStatusIngressPoliciesIngressFrom {
   /**
@@ -4731,140 +3043,12 @@ export interface AccessContextManagerServicePerimetersServicePerimetersStatusIng
   readonly sources?: AccessContextManagerServicePerimetersServicePerimetersStatusIngressPoliciesIngressFromSources[] | cdktn.IResolvable;
 }
 
-export function accessContextManagerServicePerimetersServicePerimetersStatusIngressPoliciesIngressFromToTerraform(struct?: AccessContextManagerServicePerimetersServicePerimetersStatusIngressPoliciesIngressFromOutputReference | AccessContextManagerServicePerimetersServicePerimetersStatusIngressPoliciesIngressFrom): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    identities: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.identities),
-    identity_type: cdktn.stringToTerraform(struct!.identityType),
-    sources: cdktn.listMapper(accessContextManagerServicePerimetersServicePerimetersStatusIngressPoliciesIngressFromSourcesToTerraform, true)(struct!.sources),
-  }
+export function accessContextManagerServicePerimetersServicePerimetersStatusIngressPoliciesIngressFromToTerraform(struct?: AccessContextManagerServicePerimetersServicePerimetersSpecIngressPoliciesIngressFromOutputReference | AccessContextManagerServicePerimetersServicePerimetersStatusIngressPoliciesIngressFrom): any {
+  return accessContextManagerServicePerimetersServicePerimetersSpecIngressPoliciesIngressFromToTerraform(struct);
 }
 
-
-export function accessContextManagerServicePerimetersServicePerimetersStatusIngressPoliciesIngressFromToHclTerraform(struct?: AccessContextManagerServicePerimetersServicePerimetersStatusIngressPoliciesIngressFromOutputReference | AccessContextManagerServicePerimetersServicePerimetersStatusIngressPoliciesIngressFrom): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    identities: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.identities),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-    identity_type: {
-      value: cdktn.stringToHclTerraform(struct!.identityType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    sources: {
-      value: cdktn.listMapperHcl(accessContextManagerServicePerimetersServicePerimetersStatusIngressPoliciesIngressFromSourcesToHclTerraform, true)(struct!.sources),
-      isBlock: true,
-      type: "list",
-      storageClassType: "AccessContextManagerServicePerimetersServicePerimetersStatusIngressPoliciesIngressFromSourcesList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AccessContextManagerServicePerimetersServicePerimetersStatusIngressPoliciesIngressFromOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): AccessContextManagerServicePerimetersServicePerimetersStatusIngressPoliciesIngressFrom | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._identities !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.identities = this._identities;
-    }
-    if (this._identityType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.identityType = this._identityType;
-    }
-    if (this._sources?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sources = this._sources?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AccessContextManagerServicePerimetersServicePerimetersStatusIngressPoliciesIngressFrom | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._identities = undefined;
-      this._identityType = undefined;
-      this._sources.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._identities = value.identities;
-      this._identityType = value.identityType;
-      this._sources.internalValue = value.sources;
-    }
-  }
-
-  // identities - computed: false, optional: true, required: false
-  private _identities?: string[]; 
-  public get identities() {
-    return cdktn.Fn.tolist(this.getListAttribute('identities'));
-  }
-  public set identities(value: string[]) {
-    this._identities = value;
-  }
-  public resetIdentities() {
-    this._identities = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get identitiesInput() {
-    return this._identities;
-  }
-
-  // identity_type - computed: false, optional: true, required: false
-  private _identityType?: string; 
-  public get identityType() {
-    return this.getStringAttribute('identity_type');
-  }
-  public set identityType(value: string) {
-    this._identityType = value;
-  }
-  public resetIdentityType() {
-    this._identityType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get identityTypeInput() {
-    return this._identityType;
-  }
-
-  // sources - computed: false, optional: true, required: false
-  private _sources = new AccessContextManagerServicePerimetersServicePerimetersStatusIngressPoliciesIngressFromSourcesList(this, "sources", false);
-  public get sources() {
-    return this._sources;
-  }
-  public putSources(value: AccessContextManagerServicePerimetersServicePerimetersStatusIngressPoliciesIngressFromSources[] | cdktn.IResolvable) {
-    this._sources.internalValue = value;
-  }
-  public resetSources() {
-    this._sources.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sourcesInput() {
-    return this._sources.internalValue;
-  }
+export function accessContextManagerServicePerimetersServicePerimetersStatusIngressPoliciesIngressFromToHclTerraform(struct?: AccessContextManagerServicePerimetersServicePerimetersSpecIngressPoliciesIngressFromOutputReference | AccessContextManagerServicePerimetersServicePerimetersStatusIngressPoliciesIngressFrom): any {
+  return accessContextManagerServicePerimetersServicePerimetersSpecIngressPoliciesIngressFromToHclTerraform(struct);
 }
 export interface AccessContextManagerServicePerimetersServicePerimetersStatusIngressPoliciesIngressToOperationsMethodSelectors {
   /**
@@ -4885,142 +3069,11 @@ export interface AccessContextManagerServicePerimetersServicePerimetersStatusIng
 }
 
 export function accessContextManagerServicePerimetersServicePerimetersStatusIngressPoliciesIngressToOperationsMethodSelectorsToTerraform(struct?: AccessContextManagerServicePerimetersServicePerimetersStatusIngressPoliciesIngressToOperationsMethodSelectors | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    method: cdktn.stringToTerraform(struct!.method),
-    permission: cdktn.stringToTerraform(struct!.permission),
-  }
+  return accessContextManagerServicePerimetersServicePerimetersSpecEgressPoliciesEgressToOperationsMethodSelectorsToTerraform(struct);
 }
-
 
 export function accessContextManagerServicePerimetersServicePerimetersStatusIngressPoliciesIngressToOperationsMethodSelectorsToHclTerraform(struct?: AccessContextManagerServicePerimetersServicePerimetersStatusIngressPoliciesIngressToOperationsMethodSelectors | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    method: {
-      value: cdktn.stringToHclTerraform(struct!.method),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    permission: {
-      value: cdktn.stringToHclTerraform(struct!.permission),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AccessContextManagerServicePerimetersServicePerimetersStatusIngressPoliciesIngressToOperationsMethodSelectorsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): AccessContextManagerServicePerimetersServicePerimetersStatusIngressPoliciesIngressToOperationsMethodSelectors | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._method !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.method = this._method;
-    }
-    if (this._permission !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.permission = this._permission;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AccessContextManagerServicePerimetersServicePerimetersStatusIngressPoliciesIngressToOperationsMethodSelectors | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._method = undefined;
-      this._permission = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._method = value.method;
-      this._permission = value.permission;
-    }
-  }
-
-  // method - computed: false, optional: true, required: false
-  private _method?: string; 
-  public get method() {
-    return this.getStringAttribute('method');
-  }
-  public set method(value: string) {
-    this._method = value;
-  }
-  public resetMethod() {
-    this._method = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get methodInput() {
-    return this._method;
-  }
-
-  // permission - computed: false, optional: true, required: false
-  private _permission?: string; 
-  public get permission() {
-    return this.getStringAttribute('permission');
-  }
-  public set permission(value: string) {
-    this._permission = value;
-  }
-  public resetPermission() {
-    this._permission = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get permissionInput() {
-    return this._permission;
-  }
-}
-
-export class AccessContextManagerServicePerimetersServicePerimetersStatusIngressPoliciesIngressToOperationsMethodSelectorsList extends cdktn.ComplexList {
-  public internalValue? : AccessContextManagerServicePerimetersServicePerimetersStatusIngressPoliciesIngressToOperationsMethodSelectors[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): AccessContextManagerServicePerimetersServicePerimetersStatusIngressPoliciesIngressToOperationsMethodSelectorsOutputReference {
-    return new AccessContextManagerServicePerimetersServicePerimetersStatusIngressPoliciesIngressToOperationsMethodSelectorsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return accessContextManagerServicePerimetersServicePerimetersSpecEgressPoliciesEgressToOperationsMethodSelectorsToHclTerraform(struct);
 }
 export interface AccessContextManagerServicePerimetersServicePerimetersStatusIngressPoliciesIngressToOperations {
   /**
@@ -5040,142 +3093,11 @@ export interface AccessContextManagerServicePerimetersServicePerimetersStatusIng
 }
 
 export function accessContextManagerServicePerimetersServicePerimetersStatusIngressPoliciesIngressToOperationsToTerraform(struct?: AccessContextManagerServicePerimetersServicePerimetersStatusIngressPoliciesIngressToOperations | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    service_name: cdktn.stringToTerraform(struct!.serviceName),
-    method_selectors: cdktn.listMapper(accessContextManagerServicePerimetersServicePerimetersStatusIngressPoliciesIngressToOperationsMethodSelectorsToTerraform, true)(struct!.methodSelectors),
-  }
+  return accessContextManagerServicePerimetersServicePerimetersSpecEgressPoliciesEgressToOperationsToTerraform(struct);
 }
-
 
 export function accessContextManagerServicePerimetersServicePerimetersStatusIngressPoliciesIngressToOperationsToHclTerraform(struct?: AccessContextManagerServicePerimetersServicePerimetersStatusIngressPoliciesIngressToOperations | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    service_name: {
-      value: cdktn.stringToHclTerraform(struct!.serviceName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    method_selectors: {
-      value: cdktn.listMapperHcl(accessContextManagerServicePerimetersServicePerimetersStatusIngressPoliciesIngressToOperationsMethodSelectorsToHclTerraform, true)(struct!.methodSelectors),
-      isBlock: true,
-      type: "list",
-      storageClassType: "AccessContextManagerServicePerimetersServicePerimetersStatusIngressPoliciesIngressToOperationsMethodSelectorsList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AccessContextManagerServicePerimetersServicePerimetersStatusIngressPoliciesIngressToOperationsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): AccessContextManagerServicePerimetersServicePerimetersStatusIngressPoliciesIngressToOperations | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._serviceName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.serviceName = this._serviceName;
-    }
-    if (this._methodSelectors?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.methodSelectors = this._methodSelectors?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AccessContextManagerServicePerimetersServicePerimetersStatusIngressPoliciesIngressToOperations | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._serviceName = undefined;
-      this._methodSelectors.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._serviceName = value.serviceName;
-      this._methodSelectors.internalValue = value.methodSelectors;
-    }
-  }
-
-  // service_name - computed: false, optional: true, required: false
-  private _serviceName?: string; 
-  public get serviceName() {
-    return this.getStringAttribute('service_name');
-  }
-  public set serviceName(value: string) {
-    this._serviceName = value;
-  }
-  public resetServiceName() {
-    this._serviceName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get serviceNameInput() {
-    return this._serviceName;
-  }
-
-  // method_selectors - computed: false, optional: true, required: false
-  private _methodSelectors = new AccessContextManagerServicePerimetersServicePerimetersStatusIngressPoliciesIngressToOperationsMethodSelectorsList(this, "method_selectors", false);
-  public get methodSelectors() {
-    return this._methodSelectors;
-  }
-  public putMethodSelectors(value: AccessContextManagerServicePerimetersServicePerimetersStatusIngressPoliciesIngressToOperationsMethodSelectors[] | cdktn.IResolvable) {
-    this._methodSelectors.internalValue = value;
-  }
-  public resetMethodSelectors() {
-    this._methodSelectors.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get methodSelectorsInput() {
-    return this._methodSelectors.internalValue;
-  }
-}
-
-export class AccessContextManagerServicePerimetersServicePerimetersStatusIngressPoliciesIngressToOperationsList extends cdktn.ComplexList {
-  public internalValue? : AccessContextManagerServicePerimetersServicePerimetersStatusIngressPoliciesIngressToOperations[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): AccessContextManagerServicePerimetersServicePerimetersStatusIngressPoliciesIngressToOperationsOutputReference {
-    return new AccessContextManagerServicePerimetersServicePerimetersStatusIngressPoliciesIngressToOperationsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return accessContextManagerServicePerimetersServicePerimetersSpecEgressPoliciesEgressToOperationsToHclTerraform(struct);
 }
 export interface AccessContextManagerServicePerimetersServicePerimetersStatusIngressPoliciesIngressTo {
   /**
@@ -5208,140 +3130,12 @@ export interface AccessContextManagerServicePerimetersServicePerimetersStatusIng
   readonly operations?: AccessContextManagerServicePerimetersServicePerimetersStatusIngressPoliciesIngressToOperations[] | cdktn.IResolvable;
 }
 
-export function accessContextManagerServicePerimetersServicePerimetersStatusIngressPoliciesIngressToToTerraform(struct?: AccessContextManagerServicePerimetersServicePerimetersStatusIngressPoliciesIngressToOutputReference | AccessContextManagerServicePerimetersServicePerimetersStatusIngressPoliciesIngressTo): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    resources: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.resources),
-    roles: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.roles),
-    operations: cdktn.listMapper(accessContextManagerServicePerimetersServicePerimetersStatusIngressPoliciesIngressToOperationsToTerraform, true)(struct!.operations),
-  }
+export function accessContextManagerServicePerimetersServicePerimetersStatusIngressPoliciesIngressToToTerraform(struct?: AccessContextManagerServicePerimetersServicePerimetersSpecIngressPoliciesIngressToOutputReference | AccessContextManagerServicePerimetersServicePerimetersStatusIngressPoliciesIngressTo): any {
+  return accessContextManagerServicePerimetersServicePerimetersSpecIngressPoliciesIngressToToTerraform(struct);
 }
 
-
-export function accessContextManagerServicePerimetersServicePerimetersStatusIngressPoliciesIngressToToHclTerraform(struct?: AccessContextManagerServicePerimetersServicePerimetersStatusIngressPoliciesIngressToOutputReference | AccessContextManagerServicePerimetersServicePerimetersStatusIngressPoliciesIngressTo): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    resources: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.resources),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-    roles: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.roles),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-    operations: {
-      value: cdktn.listMapperHcl(accessContextManagerServicePerimetersServicePerimetersStatusIngressPoliciesIngressToOperationsToHclTerraform, true)(struct!.operations),
-      isBlock: true,
-      type: "list",
-      storageClassType: "AccessContextManagerServicePerimetersServicePerimetersStatusIngressPoliciesIngressToOperationsList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AccessContextManagerServicePerimetersServicePerimetersStatusIngressPoliciesIngressToOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): AccessContextManagerServicePerimetersServicePerimetersStatusIngressPoliciesIngressTo | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._resources !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.resources = this._resources;
-    }
-    if (this._roles !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.roles = this._roles;
-    }
-    if (this._operations?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.operations = this._operations?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AccessContextManagerServicePerimetersServicePerimetersStatusIngressPoliciesIngressTo | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._resources = undefined;
-      this._roles = undefined;
-      this._operations.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._resources = value.resources;
-      this._roles = value.roles;
-      this._operations.internalValue = value.operations;
-    }
-  }
-
-  // resources - computed: false, optional: true, required: false
-  private _resources?: string[]; 
-  public get resources() {
-    return cdktn.Fn.tolist(this.getListAttribute('resources'));
-  }
-  public set resources(value: string[]) {
-    this._resources = value;
-  }
-  public resetResources() {
-    this._resources = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get resourcesInput() {
-    return this._resources;
-  }
-
-  // roles - computed: false, optional: true, required: false
-  private _roles?: string[]; 
-  public get roles() {
-    return cdktn.Fn.tolist(this.getListAttribute('roles'));
-  }
-  public set roles(value: string[]) {
-    this._roles = value;
-  }
-  public resetRoles() {
-    this._roles = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get rolesInput() {
-    return this._roles;
-  }
-
-  // operations - computed: false, optional: true, required: false
-  private _operations = new AccessContextManagerServicePerimetersServicePerimetersStatusIngressPoliciesIngressToOperationsList(this, "operations", false);
-  public get operations() {
-    return this._operations;
-  }
-  public putOperations(value: AccessContextManagerServicePerimetersServicePerimetersStatusIngressPoliciesIngressToOperations[] | cdktn.IResolvable) {
-    this._operations.internalValue = value;
-  }
-  public resetOperations() {
-    this._operations.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get operationsInput() {
-    return this._operations.internalValue;
-  }
+export function accessContextManagerServicePerimetersServicePerimetersStatusIngressPoliciesIngressToToHclTerraform(struct?: AccessContextManagerServicePerimetersServicePerimetersSpecIngressPoliciesIngressToOutputReference | AccessContextManagerServicePerimetersServicePerimetersStatusIngressPoliciesIngressTo): any {
+  return accessContextManagerServicePerimetersServicePerimetersSpecIngressPoliciesIngressToToHclTerraform(struct);
 }
 export interface AccessContextManagerServicePerimetersServicePerimetersStatusIngressPolicies {
   /**
@@ -5371,8 +3165,8 @@ export function accessContextManagerServicePerimetersServicePerimetersStatusIngr
   }
   return {
     title: cdktn.stringToTerraform(struct!.title),
-    ingress_from: accessContextManagerServicePerimetersServicePerimetersStatusIngressPoliciesIngressFromToTerraform(struct!.ingressFrom),
-    ingress_to: accessContextManagerServicePerimetersServicePerimetersStatusIngressPoliciesIngressToToTerraform(struct!.ingressTo),
+    ingress_from: accessContextManagerServicePerimetersServicePerimetersSpecIngressPoliciesIngressFromToTerraform(struct!.ingressFrom),
+    ingress_to: accessContextManagerServicePerimetersServicePerimetersSpecIngressPoliciesIngressToToTerraform(struct!.ingressTo),
   }
 }
 
@@ -5390,16 +3184,16 @@ export function accessContextManagerServicePerimetersServicePerimetersStatusIngr
       storageClassType: "string",
     },
     ingress_from: {
-      value: accessContextManagerServicePerimetersServicePerimetersStatusIngressPoliciesIngressFromToHclTerraform(struct!.ingressFrom),
+      value: accessContextManagerServicePerimetersServicePerimetersSpecIngressPoliciesIngressFromToHclTerraform(struct!.ingressFrom),
       isBlock: true,
       type: "list",
-      storageClassType: "AccessContextManagerServicePerimetersServicePerimetersStatusIngressPoliciesIngressFromList",
+      storageClassType: "AccessContextManagerServicePerimetersServicePerimetersSpecIngressPoliciesIngressFromList",
     },
     ingress_to: {
-      value: accessContextManagerServicePerimetersServicePerimetersStatusIngressPoliciesIngressToToHclTerraform(struct!.ingressTo),
+      value: accessContextManagerServicePerimetersServicePerimetersSpecIngressPoliciesIngressToToHclTerraform(struct!.ingressTo),
       isBlock: true,
       type: "list",
-      storageClassType: "AccessContextManagerServicePerimetersServicePerimetersStatusIngressPoliciesIngressToList",
+      storageClassType: "AccessContextManagerServicePerimetersServicePerimetersSpecIngressPoliciesIngressToList",
     },
   };
 
@@ -5480,7 +3274,7 @@ export class AccessContextManagerServicePerimetersServicePerimetersStatusIngress
   }
 
   // ingress_from - computed: false, optional: true, required: false
-  private _ingressFrom = new AccessContextManagerServicePerimetersServicePerimetersStatusIngressPoliciesIngressFromOutputReference(this, "ingress_from");
+  private _ingressFrom = new AccessContextManagerServicePerimetersServicePerimetersSpecIngressPoliciesIngressFromOutputReference(this, "ingress_from");
   public get ingressFrom() {
     return this._ingressFrom;
   }
@@ -5491,12 +3285,12 @@ export class AccessContextManagerServicePerimetersServicePerimetersStatusIngress
     this._ingressFrom.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get ingressFromInput() {
+  public get ingressFromInput(): AccessContextManagerServicePerimetersServicePerimetersStatusIngressPoliciesIngressFrom | undefined {
     return this._ingressFrom.internalValue;
   }
 
   // ingress_to - computed: false, optional: true, required: false
-  private _ingressTo = new AccessContextManagerServicePerimetersServicePerimetersStatusIngressPoliciesIngressToOutputReference(this, "ingress_to");
+  private _ingressTo = new AccessContextManagerServicePerimetersServicePerimetersSpecIngressPoliciesIngressToOutputReference(this, "ingress_to");
   public get ingressTo() {
     return this._ingressTo;
   }
@@ -5507,7 +3301,7 @@ export class AccessContextManagerServicePerimetersServicePerimetersStatusIngress
     this._ingressTo.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get ingressToInput() {
+  public get ingressToInput(): AccessContextManagerServicePerimetersServicePerimetersStatusIngressPoliciesIngressTo | undefined {
     return this._ingressTo.internalValue;
   }
 }
@@ -5546,105 +3340,12 @@ export interface AccessContextManagerServicePerimetersServicePerimetersStatusVpc
   readonly value: string;
 }
 
-export function accessContextManagerServicePerimetersServicePerimetersStatusVpcAccessibleServicesAllowedServicePatternsModifiersAddRequestHeaderToTerraform(struct?: AccessContextManagerServicePerimetersServicePerimetersStatusVpcAccessibleServicesAllowedServicePatternsModifiersAddRequestHeaderOutputReference | AccessContextManagerServicePerimetersServicePerimetersStatusVpcAccessibleServicesAllowedServicePatternsModifiersAddRequestHeader): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    key: cdktn.stringToTerraform(struct!.key),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+export function accessContextManagerServicePerimetersServicePerimetersStatusVpcAccessibleServicesAllowedServicePatternsModifiersAddRequestHeaderToTerraform(struct?: AccessContextManagerServicePerimetersServicePerimetersSpecVpcAccessibleServicesAllowedServicePatternsModifiersAddRequestHeaderOutputReference | AccessContextManagerServicePerimetersServicePerimetersStatusVpcAccessibleServicesAllowedServicePatternsModifiersAddRequestHeader): any {
+  return accessContextManagerServicePerimetersServicePerimetersSpecVpcAccessibleServicesAllowedServicePatternsModifiersAddRequestHeaderToTerraform(struct);
 }
 
-
-export function accessContextManagerServicePerimetersServicePerimetersStatusVpcAccessibleServicesAllowedServicePatternsModifiersAddRequestHeaderToHclTerraform(struct?: AccessContextManagerServicePerimetersServicePerimetersStatusVpcAccessibleServicesAllowedServicePatternsModifiersAddRequestHeaderOutputReference | AccessContextManagerServicePerimetersServicePerimetersStatusVpcAccessibleServicesAllowedServicePatternsModifiersAddRequestHeader): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AccessContextManagerServicePerimetersServicePerimetersStatusVpcAccessibleServicesAllowedServicePatternsModifiersAddRequestHeaderOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): AccessContextManagerServicePerimetersServicePerimetersStatusVpcAccessibleServicesAllowedServicePatternsModifiersAddRequestHeader | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AccessContextManagerServicePerimetersServicePerimetersStatusVpcAccessibleServicesAllowedServicePatternsModifiersAddRequestHeader | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._key = undefined;
-      this._value = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._key = value.key;
-      this._value = value.value;
-    }
-  }
-
-  // key - computed: false, optional: false, required: true
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // value - computed: false, optional: false, required: true
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
+export function accessContextManagerServicePerimetersServicePerimetersStatusVpcAccessibleServicesAllowedServicePatternsModifiersAddRequestHeaderToHclTerraform(struct?: AccessContextManagerServicePerimetersServicePerimetersSpecVpcAccessibleServicesAllowedServicePatternsModifiersAddRequestHeaderOutputReference | AccessContextManagerServicePerimetersServicePerimetersStatusVpcAccessibleServicesAllowedServicePatternsModifiersAddRequestHeader): any {
+  return accessContextManagerServicePerimetersServicePerimetersSpecVpcAccessibleServicesAllowedServicePatternsModifiersAddRequestHeaderToHclTerraform(struct);
 }
 export interface AccessContextManagerServicePerimetersServicePerimetersStatusVpcAccessibleServicesAllowedServicePatternsModifiers {
   /**
@@ -5656,113 +3357,11 @@ export interface AccessContextManagerServicePerimetersServicePerimetersStatusVpc
 }
 
 export function accessContextManagerServicePerimetersServicePerimetersStatusVpcAccessibleServicesAllowedServicePatternsModifiersToTerraform(struct?: AccessContextManagerServicePerimetersServicePerimetersStatusVpcAccessibleServicesAllowedServicePatternsModifiers | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    add_request_header: accessContextManagerServicePerimetersServicePerimetersStatusVpcAccessibleServicesAllowedServicePatternsModifiersAddRequestHeaderToTerraform(struct!.addRequestHeader),
-  }
+  return accessContextManagerServicePerimetersServicePerimetersSpecVpcAccessibleServicesAllowedServicePatternsModifiersToTerraform(struct);
 }
-
 
 export function accessContextManagerServicePerimetersServicePerimetersStatusVpcAccessibleServicesAllowedServicePatternsModifiersToHclTerraform(struct?: AccessContextManagerServicePerimetersServicePerimetersStatusVpcAccessibleServicesAllowedServicePatternsModifiers | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    add_request_header: {
-      value: accessContextManagerServicePerimetersServicePerimetersStatusVpcAccessibleServicesAllowedServicePatternsModifiersAddRequestHeaderToHclTerraform(struct!.addRequestHeader),
-      isBlock: true,
-      type: "list",
-      storageClassType: "AccessContextManagerServicePerimetersServicePerimetersStatusVpcAccessibleServicesAllowedServicePatternsModifiersAddRequestHeaderList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AccessContextManagerServicePerimetersServicePerimetersStatusVpcAccessibleServicesAllowedServicePatternsModifiersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): AccessContextManagerServicePerimetersServicePerimetersStatusVpcAccessibleServicesAllowedServicePatternsModifiers | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._addRequestHeader?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.addRequestHeader = this._addRequestHeader?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AccessContextManagerServicePerimetersServicePerimetersStatusVpcAccessibleServicesAllowedServicePatternsModifiers | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._addRequestHeader.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._addRequestHeader.internalValue = value.addRequestHeader;
-    }
-  }
-
-  // add_request_header - computed: false, optional: true, required: false
-  private _addRequestHeader = new AccessContextManagerServicePerimetersServicePerimetersStatusVpcAccessibleServicesAllowedServicePatternsModifiersAddRequestHeaderOutputReference(this, "add_request_header");
-  public get addRequestHeader() {
-    return this._addRequestHeader;
-  }
-  public putAddRequestHeader(value: AccessContextManagerServicePerimetersServicePerimetersStatusVpcAccessibleServicesAllowedServicePatternsModifiersAddRequestHeader) {
-    this._addRequestHeader.internalValue = value;
-  }
-  public resetAddRequestHeader() {
-    this._addRequestHeader.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get addRequestHeaderInput() {
-    return this._addRequestHeader.internalValue;
-  }
-}
-
-export class AccessContextManagerServicePerimetersServicePerimetersStatusVpcAccessibleServicesAllowedServicePatternsModifiersList extends cdktn.ComplexList {
-  public internalValue? : AccessContextManagerServicePerimetersServicePerimetersStatusVpcAccessibleServicesAllowedServicePatternsModifiers[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): AccessContextManagerServicePerimetersServicePerimetersStatusVpcAccessibleServicesAllowedServicePatternsModifiersOutputReference {
-    return new AccessContextManagerServicePerimetersServicePerimetersStatusVpcAccessibleServicesAllowedServicePatternsModifiersOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return accessContextManagerServicePerimetersServicePerimetersSpecVpcAccessibleServicesAllowedServicePatternsModifiersToHclTerraform(struct);
 }
 export interface AccessContextManagerServicePerimetersServicePerimetersStatusVpcAccessibleServicesAllowedServicePatterns {
   /**
@@ -5786,171 +3385,11 @@ export interface AccessContextManagerServicePerimetersServicePerimetersStatusVpc
 }
 
 export function accessContextManagerServicePerimetersServicePerimetersStatusVpcAccessibleServicesAllowedServicePatternsToTerraform(struct?: AccessContextManagerServicePerimetersServicePerimetersStatusVpcAccessibleServicesAllowedServicePatterns | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    pattern: cdktn.stringToTerraform(struct!.pattern),
-    service: cdktn.stringToTerraform(struct!.service),
-    modifiers: cdktn.listMapper(accessContextManagerServicePerimetersServicePerimetersStatusVpcAccessibleServicesAllowedServicePatternsModifiersToTerraform, true)(struct!.modifiers),
-  }
+  return accessContextManagerServicePerimetersServicePerimetersSpecVpcAccessibleServicesAllowedServicePatternsToTerraform(struct);
 }
-
 
 export function accessContextManagerServicePerimetersServicePerimetersStatusVpcAccessibleServicesAllowedServicePatternsToHclTerraform(struct?: AccessContextManagerServicePerimetersServicePerimetersStatusVpcAccessibleServicesAllowedServicePatterns | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    pattern: {
-      value: cdktn.stringToHclTerraform(struct!.pattern),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    service: {
-      value: cdktn.stringToHclTerraform(struct!.service),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    modifiers: {
-      value: cdktn.listMapperHcl(accessContextManagerServicePerimetersServicePerimetersStatusVpcAccessibleServicesAllowedServicePatternsModifiersToHclTerraform, true)(struct!.modifiers),
-      isBlock: true,
-      type: "list",
-      storageClassType: "AccessContextManagerServicePerimetersServicePerimetersStatusVpcAccessibleServicesAllowedServicePatternsModifiersList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AccessContextManagerServicePerimetersServicePerimetersStatusVpcAccessibleServicesAllowedServicePatternsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): AccessContextManagerServicePerimetersServicePerimetersStatusVpcAccessibleServicesAllowedServicePatterns | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._pattern !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.pattern = this._pattern;
-    }
-    if (this._service !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.service = this._service;
-    }
-    if (this._modifiers?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.modifiers = this._modifiers?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AccessContextManagerServicePerimetersServicePerimetersStatusVpcAccessibleServicesAllowedServicePatterns | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._pattern = undefined;
-      this._service = undefined;
-      this._modifiers.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._pattern = value.pattern;
-      this._service = value.service;
-      this._modifiers.internalValue = value.modifiers;
-    }
-  }
-
-  // pattern - computed: false, optional: true, required: false
-  private _pattern?: string; 
-  public get pattern() {
-    return this.getStringAttribute('pattern');
-  }
-  public set pattern(value: string) {
-    this._pattern = value;
-  }
-  public resetPattern() {
-    this._pattern = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get patternInput() {
-    return this._pattern;
-  }
-
-  // service - computed: false, optional: true, required: false
-  private _service?: string; 
-  public get service() {
-    return this.getStringAttribute('service');
-  }
-  public set service(value: string) {
-    this._service = value;
-  }
-  public resetService() {
-    this._service = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get serviceInput() {
-    return this._service;
-  }
-
-  // modifiers - computed: false, optional: true, required: false
-  private _modifiers = new AccessContextManagerServicePerimetersServicePerimetersStatusVpcAccessibleServicesAllowedServicePatternsModifiersList(this, "modifiers", false);
-  public get modifiers() {
-    return this._modifiers;
-  }
-  public putModifiers(value: AccessContextManagerServicePerimetersServicePerimetersStatusVpcAccessibleServicesAllowedServicePatternsModifiers[] | cdktn.IResolvable) {
-    this._modifiers.internalValue = value;
-  }
-  public resetModifiers() {
-    this._modifiers.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get modifiersInput() {
-    return this._modifiers.internalValue;
-  }
-}
-
-export class AccessContextManagerServicePerimetersServicePerimetersStatusVpcAccessibleServicesAllowedServicePatternsList extends cdktn.ComplexList {
-  public internalValue? : AccessContextManagerServicePerimetersServicePerimetersStatusVpcAccessibleServicesAllowedServicePatterns[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): AccessContextManagerServicePerimetersServicePerimetersStatusVpcAccessibleServicesAllowedServicePatternsOutputReference {
-    return new AccessContextManagerServicePerimetersServicePerimetersStatusVpcAccessibleServicesAllowedServicePatternsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return accessContextManagerServicePerimetersServicePerimetersSpecVpcAccessibleServicesAllowedServicePatternsToHclTerraform(struct);
 }
 export interface AccessContextManagerServicePerimetersServicePerimetersStatusVpcAccessibleServices {
   /**
@@ -5981,169 +3420,12 @@ export interface AccessContextManagerServicePerimetersServicePerimetersStatusVpc
   readonly allowedServicePatterns?: AccessContextManagerServicePerimetersServicePerimetersStatusVpcAccessibleServicesAllowedServicePatterns[] | cdktn.IResolvable;
 }
 
-export function accessContextManagerServicePerimetersServicePerimetersStatusVpcAccessibleServicesToTerraform(struct?: AccessContextManagerServicePerimetersServicePerimetersStatusVpcAccessibleServicesOutputReference | AccessContextManagerServicePerimetersServicePerimetersStatusVpcAccessibleServices): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    allowed_services: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.allowedServices),
-    enable_restriction: cdktn.booleanToTerraform(struct!.enableRestriction),
-    service_patterns_enforcement_scopes: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.servicePatternsEnforcementScopes),
-    allowed_service_patterns: cdktn.listMapper(accessContextManagerServicePerimetersServicePerimetersStatusVpcAccessibleServicesAllowedServicePatternsToTerraform, true)(struct!.allowedServicePatterns),
-  }
+export function accessContextManagerServicePerimetersServicePerimetersStatusVpcAccessibleServicesToTerraform(struct?: AccessContextManagerServicePerimetersServicePerimetersSpecVpcAccessibleServicesOutputReference | AccessContextManagerServicePerimetersServicePerimetersStatusVpcAccessibleServices): any {
+  return accessContextManagerServicePerimetersServicePerimetersSpecVpcAccessibleServicesToTerraform(struct);
 }
 
-
-export function accessContextManagerServicePerimetersServicePerimetersStatusVpcAccessibleServicesToHclTerraform(struct?: AccessContextManagerServicePerimetersServicePerimetersStatusVpcAccessibleServicesOutputReference | AccessContextManagerServicePerimetersServicePerimetersStatusVpcAccessibleServices): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    allowed_services: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.allowedServices),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-    enable_restriction: {
-      value: cdktn.booleanToHclTerraform(struct!.enableRestriction),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    service_patterns_enforcement_scopes: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.servicePatternsEnforcementScopes),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    allowed_service_patterns: {
-      value: cdktn.listMapperHcl(accessContextManagerServicePerimetersServicePerimetersStatusVpcAccessibleServicesAllowedServicePatternsToHclTerraform, true)(struct!.allowedServicePatterns),
-      isBlock: true,
-      type: "list",
-      storageClassType: "AccessContextManagerServicePerimetersServicePerimetersStatusVpcAccessibleServicesAllowedServicePatternsList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AccessContextManagerServicePerimetersServicePerimetersStatusVpcAccessibleServicesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): AccessContextManagerServicePerimetersServicePerimetersStatusVpcAccessibleServices | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._allowedServices !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.allowedServices = this._allowedServices;
-    }
-    if (this._enableRestriction !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enableRestriction = this._enableRestriction;
-    }
-    if (this._servicePatternsEnforcementScopes !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.servicePatternsEnforcementScopes = this._servicePatternsEnforcementScopes;
-    }
-    if (this._allowedServicePatterns?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.allowedServicePatterns = this._allowedServicePatterns?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AccessContextManagerServicePerimetersServicePerimetersStatusVpcAccessibleServices | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._allowedServices = undefined;
-      this._enableRestriction = undefined;
-      this._servicePatternsEnforcementScopes = undefined;
-      this._allowedServicePatterns.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._allowedServices = value.allowedServices;
-      this._enableRestriction = value.enableRestriction;
-      this._servicePatternsEnforcementScopes = value.servicePatternsEnforcementScopes;
-      this._allowedServicePatterns.internalValue = value.allowedServicePatterns;
-    }
-  }
-
-  // allowed_services - computed: false, optional: true, required: false
-  private _allowedServices?: string[]; 
-  public get allowedServices() {
-    return cdktn.Fn.tolist(this.getListAttribute('allowed_services'));
-  }
-  public set allowedServices(value: string[]) {
-    this._allowedServices = value;
-  }
-  public resetAllowedServices() {
-    this._allowedServices = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get allowedServicesInput() {
-    return this._allowedServices;
-  }
-
-  // enable_restriction - computed: false, optional: true, required: false
-  private _enableRestriction?: boolean | cdktn.IResolvable; 
-  public get enableRestriction() {
-    return this.getBooleanAttribute('enable_restriction');
-  }
-  public set enableRestriction(value: boolean | cdktn.IResolvable) {
-    this._enableRestriction = value;
-  }
-  public resetEnableRestriction() {
-    this._enableRestriction = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enableRestrictionInput() {
-    return this._enableRestriction;
-  }
-
-  // service_patterns_enforcement_scopes - computed: false, optional: true, required: false
-  private _servicePatternsEnforcementScopes?: string[]; 
-  public get servicePatternsEnforcementScopes() {
-    return this.getListAttribute('service_patterns_enforcement_scopes');
-  }
-  public set servicePatternsEnforcementScopes(value: string[]) {
-    this._servicePatternsEnforcementScopes = value;
-  }
-  public resetServicePatternsEnforcementScopes() {
-    this._servicePatternsEnforcementScopes = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get servicePatternsEnforcementScopesInput() {
-    return this._servicePatternsEnforcementScopes;
-  }
-
-  // allowed_service_patterns - computed: false, optional: true, required: false
-  private _allowedServicePatterns = new AccessContextManagerServicePerimetersServicePerimetersStatusVpcAccessibleServicesAllowedServicePatternsList(this, "allowed_service_patterns", false);
-  public get allowedServicePatterns() {
-    return this._allowedServicePatterns;
-  }
-  public putAllowedServicePatterns(value: AccessContextManagerServicePerimetersServicePerimetersStatusVpcAccessibleServicesAllowedServicePatterns[] | cdktn.IResolvable) {
-    this._allowedServicePatterns.internalValue = value;
-  }
-  public resetAllowedServicePatterns() {
-    this._allowedServicePatterns.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get allowedServicePatternsInput() {
-    return this._allowedServicePatterns.internalValue;
-  }
+export function accessContextManagerServicePerimetersServicePerimetersStatusVpcAccessibleServicesToHclTerraform(struct?: AccessContextManagerServicePerimetersServicePerimetersSpecVpcAccessibleServicesOutputReference | AccessContextManagerServicePerimetersServicePerimetersStatusVpcAccessibleServices): any {
+  return accessContextManagerServicePerimetersServicePerimetersSpecVpcAccessibleServicesToHclTerraform(struct);
 }
 export interface AccessContextManagerServicePerimetersServicePerimetersStatus {
   /**
@@ -6210,9 +3492,9 @@ export function accessContextManagerServicePerimetersServicePerimetersStatusToTe
     access_levels: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.accessLevels),
     resources: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.resources),
     restricted_services: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.restrictedServices),
-    egress_policies: cdktn.listMapper(accessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesToTerraform, true)(struct!.egressPolicies),
+    egress_policies: cdktn.listMapper(accessContextManagerServicePerimetersServicePerimetersSpecEgressPoliciesToTerraform, true)(struct!.egressPolicies),
     ingress_policies: cdktn.listMapper(accessContextManagerServicePerimetersServicePerimetersStatusIngressPoliciesToTerraform, true)(struct!.ingressPolicies),
-    vpc_accessible_services: accessContextManagerServicePerimetersServicePerimetersStatusVpcAccessibleServicesToTerraform(struct!.vpcAccessibleServices),
+    vpc_accessible_services: accessContextManagerServicePerimetersServicePerimetersSpecVpcAccessibleServicesToTerraform(struct!.vpcAccessibleServices),
   }
 }
 
@@ -6242,10 +3524,10 @@ export function accessContextManagerServicePerimetersServicePerimetersStatusToHc
       storageClassType: "stringList",
     },
     egress_policies: {
-      value: cdktn.listMapperHcl(accessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesToHclTerraform, true)(struct!.egressPolicies),
+      value: cdktn.listMapperHcl(accessContextManagerServicePerimetersServicePerimetersSpecEgressPoliciesToHclTerraform, true)(struct!.egressPolicies),
       isBlock: true,
       type: "list",
-      storageClassType: "AccessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesList",
+      storageClassType: "AccessContextManagerServicePerimetersServicePerimetersSpecEgressPoliciesList",
     },
     ingress_policies: {
       value: cdktn.listMapperHcl(accessContextManagerServicePerimetersServicePerimetersStatusIngressPoliciesToHclTerraform, true)(struct!.ingressPolicies),
@@ -6254,10 +3536,10 @@ export function accessContextManagerServicePerimetersServicePerimetersStatusToHc
       storageClassType: "AccessContextManagerServicePerimetersServicePerimetersStatusIngressPoliciesList",
     },
     vpc_accessible_services: {
-      value: accessContextManagerServicePerimetersServicePerimetersStatusVpcAccessibleServicesToHclTerraform(struct!.vpcAccessibleServices),
+      value: accessContextManagerServicePerimetersServicePerimetersSpecVpcAccessibleServicesToHclTerraform(struct!.vpcAccessibleServices),
       isBlock: true,
       type: "list",
-      storageClassType: "AccessContextManagerServicePerimetersServicePerimetersStatusVpcAccessibleServicesList",
+      storageClassType: "AccessContextManagerServicePerimetersServicePerimetersSpecVpcAccessibleServicesList",
     },
   };
 
@@ -6376,7 +3658,7 @@ export class AccessContextManagerServicePerimetersServicePerimetersStatusOutputR
   }
 
   // egress_policies - computed: false, optional: true, required: false
-  private _egressPolicies = new AccessContextManagerServicePerimetersServicePerimetersStatusEgressPoliciesList(this, "egress_policies", false);
+  private _egressPolicies = new AccessContextManagerServicePerimetersServicePerimetersSpecEgressPoliciesList(this, "egress_policies", false);
   public get egressPolicies() {
     return this._egressPolicies;
   }
@@ -6387,7 +3669,7 @@ export class AccessContextManagerServicePerimetersServicePerimetersStatusOutputR
     this._egressPolicies.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get egressPoliciesInput() {
+  public get egressPoliciesInput(): AccessContextManagerServicePerimetersServicePerimetersStatusEgressPolicies[] | cdktn.IResolvable | undefined {
     return this._egressPolicies.internalValue;
   }
 
@@ -6408,7 +3690,7 @@ export class AccessContextManagerServicePerimetersServicePerimetersStatusOutputR
   }
 
   // vpc_accessible_services - computed: false, optional: true, required: false
-  private _vpcAccessibleServices = new AccessContextManagerServicePerimetersServicePerimetersStatusVpcAccessibleServicesOutputReference(this, "vpc_accessible_services");
+  private _vpcAccessibleServices = new AccessContextManagerServicePerimetersServicePerimetersSpecVpcAccessibleServicesOutputReference(this, "vpc_accessible_services");
   public get vpcAccessibleServices() {
     return this._vpcAccessibleServices;
   }
@@ -6419,7 +3701,7 @@ export class AccessContextManagerServicePerimetersServicePerimetersStatusOutputR
     this._vpcAccessibleServices.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get vpcAccessibleServicesInput() {
+  public get vpcAccessibleServicesInput(): AccessContextManagerServicePerimetersServicePerimetersStatusVpcAccessibleServices | undefined {
     return this._vpcAccessibleServices.internalValue;
   }
 }

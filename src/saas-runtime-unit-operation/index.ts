@@ -278,168 +278,11 @@ export interface SaasRuntimeUnitOperationProvisionInputVariables {
 }
 
 export function saasRuntimeUnitOperationProvisionInputVariablesToTerraform(struct?: SaasRuntimeUnitOperationProvisionInputVariables | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    type: cdktn.stringToTerraform(struct!.type),
-    value: cdktn.stringToTerraform(struct!.value),
-    variable: cdktn.stringToTerraform(struct!.variable),
-  }
+  return saasRuntimeUnitOperationUpgradeInputVariablesToTerraform(struct);
 }
-
 
 export function saasRuntimeUnitOperationProvisionInputVariablesToHclTerraform(struct?: SaasRuntimeUnitOperationProvisionInputVariables | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    type: {
-      value: cdktn.stringToHclTerraform(struct!.type),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    variable: {
-      value: cdktn.stringToHclTerraform(struct!.variable),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SaasRuntimeUnitOperationProvisionInputVariablesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): SaasRuntimeUnitOperationProvisionInputVariables | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._type !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.type = this._type;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    if (this._variable !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.variable = this._variable;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SaasRuntimeUnitOperationProvisionInputVariables | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._type = undefined;
-      this._value = undefined;
-      this._variable = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._type = value.type;
-      this._value = value.value;
-      this._variable = value.variable;
-    }
-  }
-
-  // type - computed: false, optional: true, required: false
-  private _type?: string; 
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-  public set type(value: string) {
-    this._type = value;
-  }
-  public resetType() {
-    this._type = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typeInput() {
-    return this._type;
-  }
-
-  // value - computed: false, optional: true, required: false
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  public resetValue() {
-    this._value = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-
-  // variable - computed: false, optional: false, required: true
-  private _variable?: string; 
-  public get variable() {
-    return this.getStringAttribute('variable');
-  }
-  public set variable(value: string) {
-    this._variable = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get variableInput() {
-    return this._variable;
-  }
-}
-
-export class SaasRuntimeUnitOperationProvisionInputVariablesList extends cdktn.ComplexList {
-  public internalValue? : SaasRuntimeUnitOperationProvisionInputVariables[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): SaasRuntimeUnitOperationProvisionInputVariablesOutputReference {
-    return new SaasRuntimeUnitOperationProvisionInputVariablesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return saasRuntimeUnitOperationUpgradeInputVariablesToHclTerraform(struct);
 }
 export interface SaasRuntimeUnitOperationProvision {
   /**
@@ -456,111 +299,12 @@ export interface SaasRuntimeUnitOperationProvision {
   readonly inputVariables?: SaasRuntimeUnitOperationProvisionInputVariables[] | cdktn.IResolvable;
 }
 
-export function saasRuntimeUnitOperationProvisionToTerraform(struct?: SaasRuntimeUnitOperationProvisionOutputReference | SaasRuntimeUnitOperationProvision): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    release: cdktn.stringToTerraform(struct!.release),
-    input_variables: cdktn.listMapper(saasRuntimeUnitOperationProvisionInputVariablesToTerraform, true)(struct!.inputVariables),
-  }
+export function saasRuntimeUnitOperationProvisionToTerraform(struct?: SaasRuntimeUnitOperationUpgradeOutputReference | SaasRuntimeUnitOperationProvision): any {
+  return saasRuntimeUnitOperationUpgradeToTerraform(struct);
 }
 
-
-export function saasRuntimeUnitOperationProvisionToHclTerraform(struct?: SaasRuntimeUnitOperationProvisionOutputReference | SaasRuntimeUnitOperationProvision): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    release: {
-      value: cdktn.stringToHclTerraform(struct!.release),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    input_variables: {
-      value: cdktn.listMapperHcl(saasRuntimeUnitOperationProvisionInputVariablesToHclTerraform, true)(struct!.inputVariables),
-      isBlock: true,
-      type: "list",
-      storageClassType: "SaasRuntimeUnitOperationProvisionInputVariablesList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SaasRuntimeUnitOperationProvisionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): SaasRuntimeUnitOperationProvision | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._release !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.release = this._release;
-    }
-    if (this._inputVariables?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.inputVariables = this._inputVariables?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SaasRuntimeUnitOperationProvision | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._release = undefined;
-      this._inputVariables.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._release = value.release;
-      this._inputVariables.internalValue = value.inputVariables;
-    }
-  }
-
-  // release - computed: false, optional: true, required: false
-  private _release?: string; 
-  public get release() {
-    return this.getStringAttribute('release');
-  }
-  public set release(value: string) {
-    this._release = value;
-  }
-  public resetRelease() {
-    this._release = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get releaseInput() {
-    return this._release;
-  }
-
-  // input_variables - computed: false, optional: true, required: false
-  private _inputVariables = new SaasRuntimeUnitOperationProvisionInputVariablesList(this, "input_variables", false);
-  public get inputVariables() {
-    return this._inputVariables;
-  }
-  public putInputVariables(value: SaasRuntimeUnitOperationProvisionInputVariables[] | cdktn.IResolvable) {
-    this._inputVariables.internalValue = value;
-  }
-  public resetInputVariables() {
-    this._inputVariables.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get inputVariablesInput() {
-    return this._inputVariables.internalValue;
-  }
+export function saasRuntimeUnitOperationProvisionToHclTerraform(struct?: SaasRuntimeUnitOperationUpgradeOutputReference | SaasRuntimeUnitOperationProvision): any {
+  return saasRuntimeUnitOperationUpgradeToHclTerraform(struct);
 }
 export interface SaasRuntimeUnitOperationTimeouts {
   /**
@@ -1319,7 +1063,7 @@ export class SaasRuntimeUnitOperation extends cdktn.TerraformResource {
   }
 
   // provision - computed: false, optional: true, required: false
-  private _provision = new SaasRuntimeUnitOperationProvisionOutputReference(this, "provision");
+  private _provision = new SaasRuntimeUnitOperationUpgradeOutputReference(this, "provision");
   public get provision() {
     return this._provision;
   }
@@ -1330,7 +1074,7 @@ export class SaasRuntimeUnitOperation extends cdktn.TerraformResource {
     this._provision.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get provisionInput() {
+  public get provisionInput(): SaasRuntimeUnitOperationProvision | undefined {
     return this._provision.internalValue;
   }
 
@@ -1382,7 +1126,7 @@ export class SaasRuntimeUnitOperation extends cdktn.TerraformResource {
       unit_operation_id: cdktn.stringToTerraform(this._unitOperationId),
       wait_for_completion: cdktn.booleanToTerraform(this._waitForCompletion),
       deprovision: saasRuntimeUnitOperationDeprovisionToTerraform(this._deprovision.internalValue),
-      provision: saasRuntimeUnitOperationProvisionToTerraform(this._provision.internalValue),
+      provision: saasRuntimeUnitOperationUpgradeToTerraform(this._provision.internalValue),
       timeouts: saasRuntimeUnitOperationTimeoutsToTerraform(this._timeouts.internalValue),
       upgrade: saasRuntimeUnitOperationUpgradeToTerraform(this._upgrade.internalValue),
     };
@@ -1451,10 +1195,10 @@ export class SaasRuntimeUnitOperation extends cdktn.TerraformResource {
         storageClassType: "SaasRuntimeUnitOperationDeprovisionList",
       },
       provision: {
-        value: saasRuntimeUnitOperationProvisionToHclTerraform(this._provision.internalValue),
+        value: saasRuntimeUnitOperationUpgradeToHclTerraform(this._provision.internalValue),
         isBlock: true,
         type: "list",
-        storageClassType: "SaasRuntimeUnitOperationProvisionList",
+        storageClassType: "SaasRuntimeUnitOperationUpgradeList",
       },
       timeouts: {
         value: saasRuntimeUnitOperationTimeoutsToHclTerraform(this._timeouts.internalValue),

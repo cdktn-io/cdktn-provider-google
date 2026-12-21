@@ -131,121 +131,11 @@ export interface ComputeStoragePoolResourceStatus {
 }
 
 export function computeStoragePoolResourceStatusToTerraform(struct?: ComputeStoragePoolResourceStatus): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return computeStoragePoolStatusToTerraform(struct);
 }
-
 
 export function computeStoragePoolResourceStatusToHclTerraform(struct?: ComputeStoragePoolResourceStatus): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class ComputeStoragePoolResourceStatusOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): ComputeStoragePoolResourceStatus | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ComputeStoragePoolResourceStatus | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // disk_count - computed: true, optional: false, required: false
-  public get diskCount() {
-    return this.getStringAttribute('disk_count');
-  }
-
-  // last_resize_timestamp - computed: true, optional: false, required: false
-  public get lastResizeTimestamp() {
-    return this.getStringAttribute('last_resize_timestamp');
-  }
-
-  // max_total_provisioned_disk_capacity_gb - computed: true, optional: false, required: false
-  public get maxTotalProvisionedDiskCapacityGb() {
-    return this.getStringAttribute('max_total_provisioned_disk_capacity_gb');
-  }
-
-  // pool_used_capacity_bytes - computed: true, optional: false, required: false
-  public get poolUsedCapacityBytes() {
-    return this.getStringAttribute('pool_used_capacity_bytes');
-  }
-
-  // pool_used_iops - computed: true, optional: false, required: false
-  public get poolUsedIops() {
-    return this.getStringAttribute('pool_used_iops');
-  }
-
-  // pool_used_throughput - computed: true, optional: false, required: false
-  public get poolUsedThroughput() {
-    return this.getStringAttribute('pool_used_throughput');
-  }
-
-  // pool_user_written_bytes - computed: true, optional: false, required: false
-  public get poolUserWrittenBytes() {
-    return this.getStringAttribute('pool_user_written_bytes');
-  }
-
-  // total_provisioned_disk_capacity_gb - computed: true, optional: false, required: false
-  public get totalProvisionedDiskCapacityGb() {
-    return this.getStringAttribute('total_provisioned_disk_capacity_gb');
-  }
-
-  // total_provisioned_disk_iops - computed: true, optional: false, required: false
-  public get totalProvisionedDiskIops() {
-    return this.getStringAttribute('total_provisioned_disk_iops');
-  }
-
-  // total_provisioned_disk_throughput - computed: true, optional: false, required: false
-  public get totalProvisionedDiskThroughput() {
-    return this.getStringAttribute('total_provisioned_disk_throughput');
-  }
-}
-
-export class ComputeStoragePoolResourceStatusList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): ComputeStoragePoolResourceStatusOutputReference {
-    return new ComputeStoragePoolResourceStatusOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return computeStoragePoolStatusToHclTerraform(struct);
 }
 export interface ComputeStoragePoolStatus {
 }
@@ -886,7 +776,7 @@ export class ComputeStoragePool extends cdktn.TerraformResource {
   }
 
   // resource_status - computed: true, optional: false, required: false
-  private _resourceStatus = new ComputeStoragePoolResourceStatusList(this, "resource_status", false);
+  private _resourceStatus = new ComputeStoragePoolStatusList(this, "resource_status", false);
   public get resourceStatus() {
     return this._resourceStatus;
   }

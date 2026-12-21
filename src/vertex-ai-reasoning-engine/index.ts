@@ -5282,79 +5282,12 @@ export interface VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigAgen
   readonly agentGateway: string;
 }
 
-export function vertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigAgentToAnywhereConfigToTerraform(struct?: VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigAgentToAnywhereConfigOutputReference | VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigAgentToAnywhereConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    agent_gateway: cdktn.stringToTerraform(struct!.agentGateway),
-  }
+export function vertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigAgentToAnywhereConfigToTerraform(struct?: VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigClientToAgentConfigOutputReference | VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigAgentToAnywhereConfig): any {
+  return vertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigClientToAgentConfigToTerraform(struct);
 }
 
-
-export function vertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigAgentToAnywhereConfigToHclTerraform(struct?: VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigAgentToAnywhereConfigOutputReference | VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigAgentToAnywhereConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    agent_gateway: {
-      value: cdktn.stringToHclTerraform(struct!.agentGateway),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigAgentToAnywhereConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigAgentToAnywhereConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._agentGateway !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.agentGateway = this._agentGateway;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigAgentToAnywhereConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._agentGateway = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._agentGateway = value.agentGateway;
-    }
-  }
-
-  // agent_gateway - computed: false, optional: false, required: true
-  private _agentGateway?: string; 
-  public get agentGateway() {
-    return this.getStringAttribute('agent_gateway');
-  }
-  public set agentGateway(value: string) {
-    this._agentGateway = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get agentGatewayInput() {
-    return this._agentGateway;
-  }
+export function vertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigAgentToAnywhereConfigToHclTerraform(struct?: VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigClientToAgentConfigOutputReference | VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigAgentToAnywhereConfig): any {
+  return vertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigClientToAgentConfigToHclTerraform(struct);
 }
 export interface VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigClientToAgentConfig {
   /**
@@ -5460,7 +5393,7 @@ export function vertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigToTer
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    agent_to_anywhere_config: vertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigAgentToAnywhereConfigToTerraform(struct!.agentToAnywhereConfig),
+    agent_to_anywhere_config: vertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigClientToAgentConfigToTerraform(struct!.agentToAnywhereConfig),
     client_to_agent_config: vertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigClientToAgentConfigToTerraform(struct!.clientToAgentConfig),
   }
 }
@@ -5473,10 +5406,10 @@ export function vertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigToHcl
   }
   const attrs = {
     agent_to_anywhere_config: {
-      value: vertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigAgentToAnywhereConfigToHclTerraform(struct!.agentToAnywhereConfig),
+      value: vertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigClientToAgentConfigToHclTerraform(struct!.agentToAnywhereConfig),
       isBlock: true,
       type: "list",
-      storageClassType: "VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigAgentToAnywhereConfigList",
+      storageClassType: "VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigClientToAgentConfigList",
     },
     client_to_agent_config: {
       value: vertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigClientToAgentConfigToHclTerraform(struct!.clientToAgentConfig),
@@ -5529,7 +5462,7 @@ export class VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigOutputRe
   }
 
   // agent_to_anywhere_config - computed: false, optional: true, required: false
-  private _agentToAnywhereConfig = new VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigAgentToAnywhereConfigOutputReference(this, "agent_to_anywhere_config");
+  private _agentToAnywhereConfig = new VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigClientToAgentConfigOutputReference(this, "agent_to_anywhere_config");
   public get agentToAnywhereConfig() {
     return this._agentToAnywhereConfig;
   }
@@ -5540,7 +5473,7 @@ export class VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigOutputRe
     this._agentToAnywhereConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get agentToAnywhereConfigInput() {
+  public get agentToAnywhereConfigInput(): VertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigAgentToAnywhereConfig | undefined {
     return this._agentToAnywhereConfig.internalValue;
   }
 

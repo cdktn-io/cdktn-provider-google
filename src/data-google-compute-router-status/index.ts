@@ -572,531 +572,51 @@ export interface DataGoogleComputeRouterStatusBestRoutesForRouterAsPaths {
 }
 
 export function dataGoogleComputeRouterStatusBestRoutesForRouterAsPathsToTerraform(struct?: DataGoogleComputeRouterStatusBestRoutesForRouterAsPaths): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataGoogleComputeRouterStatusBestRoutesAsPathsToTerraform(struct);
 }
-
 
 export function dataGoogleComputeRouterStatusBestRoutesForRouterAsPathsToHclTerraform(struct?: DataGoogleComputeRouterStatusBestRoutesForRouterAsPaths): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataGoogleComputeRouterStatusBestRoutesForRouterAsPathsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataGoogleComputeRouterStatusBestRoutesForRouterAsPaths | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataGoogleComputeRouterStatusBestRoutesForRouterAsPaths | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // as_lists - computed: true, optional: false, required: false
-  public get asLists() {
-    return this.getNumberListAttribute('as_lists');
-  }
-
-  // path_segment_type - computed: true, optional: false, required: false
-  public get pathSegmentType() {
-    return this.getStringAttribute('path_segment_type');
-  }
-}
-
-export class DataGoogleComputeRouterStatusBestRoutesForRouterAsPathsList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataGoogleComputeRouterStatusBestRoutesForRouterAsPathsOutputReference {
-    return new DataGoogleComputeRouterStatusBestRoutesForRouterAsPathsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataGoogleComputeRouterStatusBestRoutesAsPathsToHclTerraform(struct);
 }
 export interface DataGoogleComputeRouterStatusBestRoutesForRouterParams {
 }
 
 export function dataGoogleComputeRouterStatusBestRoutesForRouterParamsToTerraform(struct?: DataGoogleComputeRouterStatusBestRoutesForRouterParams): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataGoogleComputeRouterStatusBestRoutesParamsToTerraform(struct);
 }
-
 
 export function dataGoogleComputeRouterStatusBestRoutesForRouterParamsToHclTerraform(struct?: DataGoogleComputeRouterStatusBestRoutesForRouterParams): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataGoogleComputeRouterStatusBestRoutesForRouterParamsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataGoogleComputeRouterStatusBestRoutesForRouterParams | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataGoogleComputeRouterStatusBestRoutesForRouterParams | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // resource_manager_tags - computed: true, optional: false, required: false
-  private _resourceManagerTags = new cdktn.StringMap(this, "resource_manager_tags");
-  public get resourceManagerTags() {
-    return this._resourceManagerTags;
-  }
-}
-
-export class DataGoogleComputeRouterStatusBestRoutesForRouterParamsList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataGoogleComputeRouterStatusBestRoutesForRouterParamsOutputReference {
-    return new DataGoogleComputeRouterStatusBestRoutesForRouterParamsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataGoogleComputeRouterStatusBestRoutesParamsToHclTerraform(struct);
 }
 export interface DataGoogleComputeRouterStatusBestRoutesForRouterWarningsData {
 }
 
 export function dataGoogleComputeRouterStatusBestRoutesForRouterWarningsDataToTerraform(struct?: DataGoogleComputeRouterStatusBestRoutesForRouterWarningsData): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataGoogleComputeRouterStatusBestRoutesWarningsDataToTerraform(struct);
 }
-
 
 export function dataGoogleComputeRouterStatusBestRoutesForRouterWarningsDataToHclTerraform(struct?: DataGoogleComputeRouterStatusBestRoutesForRouterWarningsData): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataGoogleComputeRouterStatusBestRoutesForRouterWarningsDataOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataGoogleComputeRouterStatusBestRoutesForRouterWarningsData | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataGoogleComputeRouterStatusBestRoutesForRouterWarningsData | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // key - computed: true, optional: false, required: false
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-
-  // value - computed: true, optional: false, required: false
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-}
-
-export class DataGoogleComputeRouterStatusBestRoutesForRouterWarningsDataList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataGoogleComputeRouterStatusBestRoutesForRouterWarningsDataOutputReference {
-    return new DataGoogleComputeRouterStatusBestRoutesForRouterWarningsDataOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataGoogleComputeRouterStatusBestRoutesWarningsDataToHclTerraform(struct);
 }
 export interface DataGoogleComputeRouterStatusBestRoutesForRouterWarnings {
 }
 
 export function dataGoogleComputeRouterStatusBestRoutesForRouterWarningsToTerraform(struct?: DataGoogleComputeRouterStatusBestRoutesForRouterWarnings): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataGoogleComputeRouterStatusBestRoutesWarningsToTerraform(struct);
 }
-
 
 export function dataGoogleComputeRouterStatusBestRoutesForRouterWarningsToHclTerraform(struct?: DataGoogleComputeRouterStatusBestRoutesForRouterWarnings): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataGoogleComputeRouterStatusBestRoutesForRouterWarningsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataGoogleComputeRouterStatusBestRoutesForRouterWarnings | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataGoogleComputeRouterStatusBestRoutesForRouterWarnings | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // code - computed: true, optional: false, required: false
-  public get code() {
-    return this.getStringAttribute('code');
-  }
-
-  // data - computed: true, optional: false, required: false
-  private _data = new DataGoogleComputeRouterStatusBestRoutesForRouterWarningsDataList(this, "data", false);
-  public get data() {
-    return this._data;
-  }
-
-  // message - computed: true, optional: false, required: false
-  public get message() {
-    return this.getStringAttribute('message');
-  }
-}
-
-export class DataGoogleComputeRouterStatusBestRoutesForRouterWarningsList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataGoogleComputeRouterStatusBestRoutesForRouterWarningsOutputReference {
-    return new DataGoogleComputeRouterStatusBestRoutesForRouterWarningsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataGoogleComputeRouterStatusBestRoutesWarningsToHclTerraform(struct);
 }
 export interface DataGoogleComputeRouterStatusBestRoutesForRouter {
 }
 
 export function dataGoogleComputeRouterStatusBestRoutesForRouterToTerraform(struct?: DataGoogleComputeRouterStatusBestRoutesForRouter): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataGoogleComputeRouterStatusBestRoutesToTerraform(struct);
 }
-
 
 export function dataGoogleComputeRouterStatusBestRoutesForRouterToHclTerraform(struct?: DataGoogleComputeRouterStatusBestRoutesForRouter): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataGoogleComputeRouterStatusBestRoutesForRouterOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataGoogleComputeRouterStatusBestRoutesForRouter | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataGoogleComputeRouterStatusBestRoutesForRouter | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // as_paths - computed: true, optional: false, required: false
-  private _asPaths = new DataGoogleComputeRouterStatusBestRoutesForRouterAsPathsList(this, "as_paths", false);
-  public get asPaths() {
-    return this._asPaths;
-  }
-
-  // creation_timestamp - computed: true, optional: false, required: false
-  public get creationTimestamp() {
-    return this.getStringAttribute('creation_timestamp');
-  }
-
-  // deletion_policy - computed: true, optional: false, required: false
-  public get deletionPolicy() {
-    return this.getStringAttribute('deletion_policy');
-  }
-
-  // description - computed: true, optional: false, required: false
-  public get description() {
-    return this.getStringAttribute('description');
-  }
-
-  // dest_range - computed: true, optional: false, required: false
-  public get destRange() {
-    return this.getStringAttribute('dest_range');
-  }
-
-  // name - computed: true, optional: false, required: false
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-
-  // network - computed: true, optional: false, required: false
-  public get network() {
-    return this.getStringAttribute('network');
-  }
-
-  // next_hop_gateway - computed: true, optional: false, required: false
-  public get nextHopGateway() {
-    return this.getStringAttribute('next_hop_gateway');
-  }
-
-  // next_hop_hub - computed: true, optional: false, required: false
-  public get nextHopHub() {
-    return this.getStringAttribute('next_hop_hub');
-  }
-
-  // next_hop_ilb - computed: true, optional: false, required: false
-  public get nextHopIlb() {
-    return this.getStringAttribute('next_hop_ilb');
-  }
-
-  // next_hop_instance - computed: true, optional: false, required: false
-  public get nextHopInstance() {
-    return this.getStringAttribute('next_hop_instance');
-  }
-
-  // next_hop_instance_zone - computed: true, optional: false, required: false
-  public get nextHopInstanceZone() {
-    return this.getStringAttribute('next_hop_instance_zone');
-  }
-
-  // next_hop_inter_region_cost - computed: true, optional: false, required: false
-  public get nextHopInterRegionCost() {
-    return this.getStringAttribute('next_hop_inter_region_cost');
-  }
-
-  // next_hop_ip - computed: true, optional: false, required: false
-  public get nextHopIp() {
-    return this.getStringAttribute('next_hop_ip');
-  }
-
-  // next_hop_med - computed: true, optional: false, required: false
-  public get nextHopMed() {
-    return this.getStringAttribute('next_hop_med');
-  }
-
-  // next_hop_network - computed: true, optional: false, required: false
-  public get nextHopNetwork() {
-    return this.getStringAttribute('next_hop_network');
-  }
-
-  // next_hop_origin - computed: true, optional: false, required: false
-  public get nextHopOrigin() {
-    return this.getStringAttribute('next_hop_origin');
-  }
-
-  // next_hop_peering - computed: true, optional: false, required: false
-  public get nextHopPeering() {
-    return this.getStringAttribute('next_hop_peering');
-  }
-
-  // next_hop_vpn_tunnel - computed: true, optional: false, required: false
-  public get nextHopVpnTunnel() {
-    return this.getStringAttribute('next_hop_vpn_tunnel');
-  }
-
-  // params - computed: true, optional: false, required: false
-  private _params = new DataGoogleComputeRouterStatusBestRoutesForRouterParamsList(this, "params", false);
-  public get params() {
-    return this._params;
-  }
-
-  // priority - computed: true, optional: false, required: false
-  public get priority() {
-    return this.getNumberAttribute('priority');
-  }
-
-  // project - computed: true, optional: false, required: false
-  public get project() {
-    return this.getStringAttribute('project');
-  }
-
-  // route_status - computed: true, optional: false, required: false
-  public get routeStatus() {
-    return this.getStringAttribute('route_status');
-  }
-
-  // route_type - computed: true, optional: false, required: false
-  public get routeType() {
-    return this.getStringAttribute('route_type');
-  }
-
-  // self_link - computed: true, optional: false, required: false
-  public get selfLink() {
-    return this.getStringAttribute('self_link');
-  }
-
-  // tags - computed: true, optional: false, required: false
-  public get tags() {
-    return cdktn.Fn.tolist(this.getListAttribute('tags'));
-  }
-
-  // warnings - computed: true, optional: false, required: false
-  private _warnings = new DataGoogleComputeRouterStatusBestRoutesForRouterWarningsList(this, "warnings", false);
-  public get warnings() {
-    return this._warnings;
-  }
-}
-
-export class DataGoogleComputeRouterStatusBestRoutesForRouterList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataGoogleComputeRouterStatusBestRoutesForRouterOutputReference {
-    return new DataGoogleComputeRouterStatusBestRoutesForRouterOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataGoogleComputeRouterStatusBestRoutesToHclTerraform(struct);
 }
 
 /**
@@ -1167,7 +687,7 @@ export class DataGoogleComputeRouterStatus extends cdktn.TerraformDataSource {
   }
 
   // best_routes_for_router - computed: true, optional: false, required: false
-  private _bestRoutesForRouter = new DataGoogleComputeRouterStatusBestRoutesForRouterList(this, "best_routes_for_router", false);
+  private _bestRoutesForRouter = new DataGoogleComputeRouterStatusBestRoutesList(this, "best_routes_for_router", false);
   public get bestRoutesForRouter() {
     return this._bestRoutesForRouter;
   }

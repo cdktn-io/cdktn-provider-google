@@ -89,169 +89,12 @@ export interface OrgPolicyPolicyDryRunSpecRulesCondition {
   readonly title?: string;
 }
 
-export function orgPolicyPolicyDryRunSpecRulesConditionToTerraform(struct?: OrgPolicyPolicyDryRunSpecRulesConditionOutputReference | OrgPolicyPolicyDryRunSpecRulesCondition): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    description: cdktn.stringToTerraform(struct!.description),
-    expression: cdktn.stringToTerraform(struct!.expression),
-    location: cdktn.stringToTerraform(struct!.location),
-    title: cdktn.stringToTerraform(struct!.title),
-  }
+export function orgPolicyPolicyDryRunSpecRulesConditionToTerraform(struct?: OrgPolicyPolicySpecRulesConditionOutputReference | OrgPolicyPolicyDryRunSpecRulesCondition): any {
+  return orgPolicyPolicySpecRulesConditionToTerraform(struct);
 }
 
-
-export function orgPolicyPolicyDryRunSpecRulesConditionToHclTerraform(struct?: OrgPolicyPolicyDryRunSpecRulesConditionOutputReference | OrgPolicyPolicyDryRunSpecRulesCondition): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    description: {
-      value: cdktn.stringToHclTerraform(struct!.description),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    expression: {
-      value: cdktn.stringToHclTerraform(struct!.expression),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    location: {
-      value: cdktn.stringToHclTerraform(struct!.location),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    title: {
-      value: cdktn.stringToHclTerraform(struct!.title),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class OrgPolicyPolicyDryRunSpecRulesConditionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): OrgPolicyPolicyDryRunSpecRulesCondition | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._description !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.description = this._description;
-    }
-    if (this._expression !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.expression = this._expression;
-    }
-    if (this._location !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.location = this._location;
-    }
-    if (this._title !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.title = this._title;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: OrgPolicyPolicyDryRunSpecRulesCondition | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._description = undefined;
-      this._expression = undefined;
-      this._location = undefined;
-      this._title = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._description = value.description;
-      this._expression = value.expression;
-      this._location = value.location;
-      this._title = value.title;
-    }
-  }
-
-  // description - computed: false, optional: true, required: false
-  private _description?: string; 
-  public get description() {
-    return this.getStringAttribute('description');
-  }
-  public set description(value: string) {
-    this._description = value;
-  }
-  public resetDescription() {
-    this._description = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get descriptionInput() {
-    return this._description;
-  }
-
-  // expression - computed: false, optional: true, required: false
-  private _expression?: string; 
-  public get expression() {
-    return this.getStringAttribute('expression');
-  }
-  public set expression(value: string) {
-    this._expression = value;
-  }
-  public resetExpression() {
-    this._expression = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get expressionInput() {
-    return this._expression;
-  }
-
-  // location - computed: false, optional: true, required: false
-  private _location?: string; 
-  public get location() {
-    return this.getStringAttribute('location');
-  }
-  public set location(value: string) {
-    this._location = value;
-  }
-  public resetLocation() {
-    this._location = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get locationInput() {
-    return this._location;
-  }
-
-  // title - computed: false, optional: true, required: false
-  private _title?: string; 
-  public get title() {
-    return this.getStringAttribute('title');
-  }
-  public set title(value: string) {
-    this._title = value;
-  }
-  public resetTitle() {
-    this._title = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get titleInput() {
-    return this._title;
-  }
+export function orgPolicyPolicyDryRunSpecRulesConditionToHclTerraform(struct?: OrgPolicyPolicySpecRulesConditionOutputReference | OrgPolicyPolicyDryRunSpecRulesCondition): any {
+  return orgPolicyPolicySpecRulesConditionToHclTerraform(struct);
 }
 export interface OrgPolicyPolicyDryRunSpecRulesValues {
   /**
@@ -268,111 +111,12 @@ export interface OrgPolicyPolicyDryRunSpecRulesValues {
   readonly deniedValues?: string[];
 }
 
-export function orgPolicyPolicyDryRunSpecRulesValuesToTerraform(struct?: OrgPolicyPolicyDryRunSpecRulesValuesOutputReference | OrgPolicyPolicyDryRunSpecRulesValues): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    allowed_values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.allowedValues),
-    denied_values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.deniedValues),
-  }
+export function orgPolicyPolicyDryRunSpecRulesValuesToTerraform(struct?: OrgPolicyPolicySpecRulesValuesOutputReference | OrgPolicyPolicyDryRunSpecRulesValues): any {
+  return orgPolicyPolicySpecRulesValuesToTerraform(struct);
 }
 
-
-export function orgPolicyPolicyDryRunSpecRulesValuesToHclTerraform(struct?: OrgPolicyPolicyDryRunSpecRulesValuesOutputReference | OrgPolicyPolicyDryRunSpecRulesValues): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    allowed_values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.allowedValues),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    denied_values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.deniedValues),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class OrgPolicyPolicyDryRunSpecRulesValuesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): OrgPolicyPolicyDryRunSpecRulesValues | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._allowedValues !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.allowedValues = this._allowedValues;
-    }
-    if (this._deniedValues !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.deniedValues = this._deniedValues;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: OrgPolicyPolicyDryRunSpecRulesValues | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._allowedValues = undefined;
-      this._deniedValues = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._allowedValues = value.allowedValues;
-      this._deniedValues = value.deniedValues;
-    }
-  }
-
-  // allowed_values - computed: false, optional: true, required: false
-  private _allowedValues?: string[]; 
-  public get allowedValues() {
-    return this.getListAttribute('allowed_values');
-  }
-  public set allowedValues(value: string[]) {
-    this._allowedValues = value;
-  }
-  public resetAllowedValues() {
-    this._allowedValues = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get allowedValuesInput() {
-    return this._allowedValues;
-  }
-
-  // denied_values - computed: false, optional: true, required: false
-  private _deniedValues?: string[]; 
-  public get deniedValues() {
-    return this.getListAttribute('denied_values');
-  }
-  public set deniedValues(value: string[]) {
-    this._deniedValues = value;
-  }
-  public resetDeniedValues() {
-    this._deniedValues = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get deniedValuesInput() {
-    return this._deniedValues;
-  }
+export function orgPolicyPolicyDryRunSpecRulesValuesToHclTerraform(struct?: OrgPolicyPolicySpecRulesValuesOutputReference | OrgPolicyPolicyDryRunSpecRulesValues): any {
+  return orgPolicyPolicySpecRulesValuesToHclTerraform(struct);
 }
 export interface OrgPolicyPolicyDryRunSpecRules {
   /**
@@ -414,258 +158,11 @@ export interface OrgPolicyPolicyDryRunSpecRules {
 }
 
 export function orgPolicyPolicyDryRunSpecRulesToTerraform(struct?: OrgPolicyPolicyDryRunSpecRules | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    allow_all: cdktn.stringToTerraform(struct!.allowAll),
-    deny_all: cdktn.stringToTerraform(struct!.denyAll),
-    enforce: cdktn.stringToTerraform(struct!.enforce),
-    parameters: cdktn.stringToTerraform(struct!.parameters),
-    condition: orgPolicyPolicyDryRunSpecRulesConditionToTerraform(struct!.condition),
-    values: orgPolicyPolicyDryRunSpecRulesValuesToTerraform(struct!.values),
-  }
+  return orgPolicyPolicySpecRulesToTerraform(struct);
 }
-
 
 export function orgPolicyPolicyDryRunSpecRulesToHclTerraform(struct?: OrgPolicyPolicyDryRunSpecRules | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    allow_all: {
-      value: cdktn.stringToHclTerraform(struct!.allowAll),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    deny_all: {
-      value: cdktn.stringToHclTerraform(struct!.denyAll),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    enforce: {
-      value: cdktn.stringToHclTerraform(struct!.enforce),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    parameters: {
-      value: cdktn.stringToHclTerraform(struct!.parameters),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    condition: {
-      value: orgPolicyPolicyDryRunSpecRulesConditionToHclTerraform(struct!.condition),
-      isBlock: true,
-      type: "list",
-      storageClassType: "OrgPolicyPolicyDryRunSpecRulesConditionList",
-    },
-    values: {
-      value: orgPolicyPolicyDryRunSpecRulesValuesToHclTerraform(struct!.values),
-      isBlock: true,
-      type: "list",
-      storageClassType: "OrgPolicyPolicyDryRunSpecRulesValuesList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class OrgPolicyPolicyDryRunSpecRulesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): OrgPolicyPolicyDryRunSpecRules | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._allowAll !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.allowAll = this._allowAll;
-    }
-    if (this._denyAll !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.denyAll = this._denyAll;
-    }
-    if (this._enforce !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enforce = this._enforce;
-    }
-    if (this._parameters !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.parameters = this._parameters;
-    }
-    if (this._condition?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.condition = this._condition?.internalValue;
-    }
-    if (this._values?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.values = this._values?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: OrgPolicyPolicyDryRunSpecRules | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._allowAll = undefined;
-      this._denyAll = undefined;
-      this._enforce = undefined;
-      this._parameters = undefined;
-      this._condition.internalValue = undefined;
-      this._values.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._allowAll = value.allowAll;
-      this._denyAll = value.denyAll;
-      this._enforce = value.enforce;
-      this._parameters = value.parameters;
-      this._condition.internalValue = value.condition;
-      this._values.internalValue = value.values;
-    }
-  }
-
-  // allow_all - computed: false, optional: true, required: false
-  private _allowAll?: string; 
-  public get allowAll() {
-    return this.getStringAttribute('allow_all');
-  }
-  public set allowAll(value: string) {
-    this._allowAll = value;
-  }
-  public resetAllowAll() {
-    this._allowAll = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get allowAllInput() {
-    return this._allowAll;
-  }
-
-  // deny_all - computed: false, optional: true, required: false
-  private _denyAll?: string; 
-  public get denyAll() {
-    return this.getStringAttribute('deny_all');
-  }
-  public set denyAll(value: string) {
-    this._denyAll = value;
-  }
-  public resetDenyAll() {
-    this._denyAll = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get denyAllInput() {
-    return this._denyAll;
-  }
-
-  // enforce - computed: false, optional: true, required: false
-  private _enforce?: string; 
-  public get enforce() {
-    return this.getStringAttribute('enforce');
-  }
-  public set enforce(value: string) {
-    this._enforce = value;
-  }
-  public resetEnforce() {
-    this._enforce = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enforceInput() {
-    return this._enforce;
-  }
-
-  // parameters - computed: false, optional: true, required: false
-  private _parameters?: string; 
-  public get parameters() {
-    return this.getStringAttribute('parameters');
-  }
-  public set parameters(value: string) {
-    this._parameters = value;
-  }
-  public resetParameters() {
-    this._parameters = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get parametersInput() {
-    return this._parameters;
-  }
-
-  // condition - computed: false, optional: true, required: false
-  private _condition = new OrgPolicyPolicyDryRunSpecRulesConditionOutputReference(this, "condition");
-  public get condition() {
-    return this._condition;
-  }
-  public putCondition(value: OrgPolicyPolicyDryRunSpecRulesCondition) {
-    this._condition.internalValue = value;
-  }
-  public resetCondition() {
-    this._condition.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get conditionInput() {
-    return this._condition.internalValue;
-  }
-
-  // values - computed: false, optional: true, required: false
-  private _values = new OrgPolicyPolicyDryRunSpecRulesValuesOutputReference(this, "values");
-  public get values() {
-    return this._values;
-  }
-  public putValues(value: OrgPolicyPolicyDryRunSpecRulesValues) {
-    this._values.internalValue = value;
-  }
-  public resetValues() {
-    this._values.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valuesInput() {
-    return this._values.internalValue;
-  }
-}
-
-export class OrgPolicyPolicyDryRunSpecRulesList extends cdktn.ComplexList {
-  public internalValue? : OrgPolicyPolicyDryRunSpecRules[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): OrgPolicyPolicyDryRunSpecRulesOutputReference {
-    return new OrgPolicyPolicyDryRunSpecRulesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return orgPolicyPolicySpecRulesToHclTerraform(struct);
 }
 export interface OrgPolicyPolicyDryRunSpec {
   /**
@@ -688,150 +185,12 @@ export interface OrgPolicyPolicyDryRunSpec {
   readonly rules?: OrgPolicyPolicyDryRunSpecRules[] | cdktn.IResolvable;
 }
 
-export function orgPolicyPolicyDryRunSpecToTerraform(struct?: OrgPolicyPolicyDryRunSpecOutputReference | OrgPolicyPolicyDryRunSpec): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    inherit_from_parent: cdktn.booleanToTerraform(struct!.inheritFromParent),
-    reset: cdktn.booleanToTerraform(struct!.reset),
-    rules: cdktn.listMapper(orgPolicyPolicyDryRunSpecRulesToTerraform, true)(struct!.rules),
-  }
+export function orgPolicyPolicyDryRunSpecToTerraform(struct?: OrgPolicyPolicySpecOutputReference | OrgPolicyPolicyDryRunSpec): any {
+  return orgPolicyPolicySpecToTerraform(struct);
 }
 
-
-export function orgPolicyPolicyDryRunSpecToHclTerraform(struct?: OrgPolicyPolicyDryRunSpecOutputReference | OrgPolicyPolicyDryRunSpec): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    inherit_from_parent: {
-      value: cdktn.booleanToHclTerraform(struct!.inheritFromParent),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    reset: {
-      value: cdktn.booleanToHclTerraform(struct!.reset),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    rules: {
-      value: cdktn.listMapperHcl(orgPolicyPolicyDryRunSpecRulesToHclTerraform, true)(struct!.rules),
-      isBlock: true,
-      type: "list",
-      storageClassType: "OrgPolicyPolicyDryRunSpecRulesList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class OrgPolicyPolicyDryRunSpecOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): OrgPolicyPolicyDryRunSpec | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._inheritFromParent !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.inheritFromParent = this._inheritFromParent;
-    }
-    if (this._reset !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.reset = this._reset;
-    }
-    if (this._rules?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.rules = this._rules?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: OrgPolicyPolicyDryRunSpec | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._inheritFromParent = undefined;
-      this._reset = undefined;
-      this._rules.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._inheritFromParent = value.inheritFromParent;
-      this._reset = value.reset;
-      this._rules.internalValue = value.rules;
-    }
-  }
-
-  // etag - computed: true, optional: false, required: false
-  public get etag() {
-    return this.getStringAttribute('etag');
-  }
-
-  // inherit_from_parent - computed: false, optional: true, required: false
-  private _inheritFromParent?: boolean | cdktn.IResolvable; 
-  public get inheritFromParent() {
-    return this.getBooleanAttribute('inherit_from_parent');
-  }
-  public set inheritFromParent(value: boolean | cdktn.IResolvable) {
-    this._inheritFromParent = value;
-  }
-  public resetInheritFromParent() {
-    this._inheritFromParent = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get inheritFromParentInput() {
-    return this._inheritFromParent;
-  }
-
-  // reset - computed: false, optional: true, required: false
-  private _reset?: boolean | cdktn.IResolvable; 
-  public get reset() {
-    return this.getBooleanAttribute('reset');
-  }
-  public set reset(value: boolean | cdktn.IResolvable) {
-    this._reset = value;
-  }
-  public resetReset() {
-    this._reset = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get resetInput() {
-    return this._reset;
-  }
-
-  // update_time - computed: true, optional: false, required: false
-  public get updateTime() {
-    return this.getStringAttribute('update_time');
-  }
-
-  // rules - computed: false, optional: true, required: false
-  private _rules = new OrgPolicyPolicyDryRunSpecRulesList(this, "rules", false);
-  public get rules() {
-    return this._rules;
-  }
-  public putRules(value: OrgPolicyPolicyDryRunSpecRules[] | cdktn.IResolvable) {
-    this._rules.internalValue = value;
-  }
-  public resetRules() {
-    this._rules.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get rulesInput() {
-    return this._rules.internalValue;
-  }
+export function orgPolicyPolicyDryRunSpecToHclTerraform(struct?: OrgPolicyPolicySpecOutputReference | OrgPolicyPolicyDryRunSpec): any {
+  return orgPolicyPolicySpecToHclTerraform(struct);
 }
 export interface OrgPolicyPolicySpecRulesCondition {
   /**
@@ -1893,7 +1252,7 @@ export class OrgPolicyPolicy extends cdktn.TerraformResource {
   }
 
   // dry_run_spec - computed: false, optional: true, required: false
-  private _dryRunSpec = new OrgPolicyPolicyDryRunSpecOutputReference(this, "dry_run_spec");
+  private _dryRunSpec = new OrgPolicyPolicySpecOutputReference(this, "dry_run_spec");
   public get dryRunSpec() {
     return this._dryRunSpec;
   }
@@ -1904,7 +1263,7 @@ export class OrgPolicyPolicy extends cdktn.TerraformResource {
     this._dryRunSpec.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get dryRunSpecInput() {
+  public get dryRunSpecInput(): OrgPolicyPolicyDryRunSpec | undefined {
     return this._dryRunSpec.internalValue;
   }
 
@@ -1950,7 +1309,7 @@ export class OrgPolicyPolicy extends cdktn.TerraformResource {
       id: cdktn.stringToTerraform(this._id),
       name: cdktn.stringToTerraform(this._name),
       parent: cdktn.stringToTerraform(this._parent),
-      dry_run_spec: orgPolicyPolicyDryRunSpecToTerraform(this._dryRunSpec.internalValue),
+      dry_run_spec: orgPolicyPolicySpecToTerraform(this._dryRunSpec.internalValue),
       spec: orgPolicyPolicySpecToTerraform(this._spec.internalValue),
       timeouts: orgPolicyPolicyTimeoutsToTerraform(this._timeouts.internalValue),
     };
@@ -1983,10 +1342,10 @@ export class OrgPolicyPolicy extends cdktn.TerraformResource {
         storageClassType: "string",
       },
       dry_run_spec: {
-        value: orgPolicyPolicyDryRunSpecToHclTerraform(this._dryRunSpec.internalValue),
+        value: orgPolicyPolicySpecToHclTerraform(this._dryRunSpec.internalValue),
         isBlock: true,
         type: "list",
-        storageClassType: "OrgPolicyPolicyDryRunSpecList",
+        storageClassType: "OrgPolicyPolicySpecList",
       },
       spec: {
         value: orgPolicyPolicySpecToHclTerraform(this._spec.internalValue),

@@ -110,108 +110,12 @@ export interface ChronicleDataAccessScopeAllowedDataAccessLabelsIngestionLabel {
   readonly ingestionLabelValue?: string;
 }
 
-export function chronicleDataAccessScopeAllowedDataAccessLabelsIngestionLabelToTerraform(struct?: ChronicleDataAccessScopeAllowedDataAccessLabelsIngestionLabelOutputReference | ChronicleDataAccessScopeAllowedDataAccessLabelsIngestionLabel): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    ingestion_label_key: cdktn.stringToTerraform(struct!.ingestionLabelKey),
-    ingestion_label_value: cdktn.stringToTerraform(struct!.ingestionLabelValue),
-  }
+export function chronicleDataAccessScopeAllowedDataAccessLabelsIngestionLabelToTerraform(struct?: ChronicleDataAccessScopeDeniedDataAccessLabelsIngestionLabelOutputReference | ChronicleDataAccessScopeAllowedDataAccessLabelsIngestionLabel): any {
+  return chronicleDataAccessScopeDeniedDataAccessLabelsIngestionLabelToTerraform(struct);
 }
 
-
-export function chronicleDataAccessScopeAllowedDataAccessLabelsIngestionLabelToHclTerraform(struct?: ChronicleDataAccessScopeAllowedDataAccessLabelsIngestionLabelOutputReference | ChronicleDataAccessScopeAllowedDataAccessLabelsIngestionLabel): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    ingestion_label_key: {
-      value: cdktn.stringToHclTerraform(struct!.ingestionLabelKey),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    ingestion_label_value: {
-      value: cdktn.stringToHclTerraform(struct!.ingestionLabelValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ChronicleDataAccessScopeAllowedDataAccessLabelsIngestionLabelOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ChronicleDataAccessScopeAllowedDataAccessLabelsIngestionLabel | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._ingestionLabelKey !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.ingestionLabelKey = this._ingestionLabelKey;
-    }
-    if (this._ingestionLabelValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.ingestionLabelValue = this._ingestionLabelValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ChronicleDataAccessScopeAllowedDataAccessLabelsIngestionLabel | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._ingestionLabelKey = undefined;
-      this._ingestionLabelValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._ingestionLabelKey = value.ingestionLabelKey;
-      this._ingestionLabelValue = value.ingestionLabelValue;
-    }
-  }
-
-  // ingestion_label_key - computed: false, optional: false, required: true
-  private _ingestionLabelKey?: string; 
-  public get ingestionLabelKey() {
-    return this.getStringAttribute('ingestion_label_key');
-  }
-  public set ingestionLabelKey(value: string) {
-    this._ingestionLabelKey = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get ingestionLabelKeyInput() {
-    return this._ingestionLabelKey;
-  }
-
-  // ingestion_label_value - computed: false, optional: true, required: false
-  private _ingestionLabelValue?: string; 
-  public get ingestionLabelValue() {
-    return this.getStringAttribute('ingestion_label_value');
-  }
-  public set ingestionLabelValue(value: string) {
-    this._ingestionLabelValue = value;
-  }
-  public resetIngestionLabelValue() {
-    this._ingestionLabelValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get ingestionLabelValueInput() {
-    return this._ingestionLabelValue;
-  }
+export function chronicleDataAccessScopeAllowedDataAccessLabelsIngestionLabelToHclTerraform(struct?: ChronicleDataAccessScopeDeniedDataAccessLabelsIngestionLabelOutputReference | ChronicleDataAccessScopeAllowedDataAccessLabelsIngestionLabel): any {
+  return chronicleDataAccessScopeDeniedDataAccessLabelsIngestionLabelToHclTerraform(struct);
 }
 export interface ChronicleDataAccessScopeAllowedDataAccessLabels {
   /**
@@ -242,205 +146,11 @@ export interface ChronicleDataAccessScopeAllowedDataAccessLabels {
 }
 
 export function chronicleDataAccessScopeAllowedDataAccessLabelsToTerraform(struct?: ChronicleDataAccessScopeAllowedDataAccessLabels | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    asset_namespace: cdktn.stringToTerraform(struct!.assetNamespace),
-    data_access_label: cdktn.stringToTerraform(struct!.dataAccessLabel),
-    log_type: cdktn.stringToTerraform(struct!.logType),
-    ingestion_label: chronicleDataAccessScopeAllowedDataAccessLabelsIngestionLabelToTerraform(struct!.ingestionLabel),
-  }
+  return chronicleDataAccessScopeDeniedDataAccessLabelsToTerraform(struct);
 }
-
 
 export function chronicleDataAccessScopeAllowedDataAccessLabelsToHclTerraform(struct?: ChronicleDataAccessScopeAllowedDataAccessLabels | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    asset_namespace: {
-      value: cdktn.stringToHclTerraform(struct!.assetNamespace),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    data_access_label: {
-      value: cdktn.stringToHclTerraform(struct!.dataAccessLabel),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    log_type: {
-      value: cdktn.stringToHclTerraform(struct!.logType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    ingestion_label: {
-      value: chronicleDataAccessScopeAllowedDataAccessLabelsIngestionLabelToHclTerraform(struct!.ingestionLabel),
-      isBlock: true,
-      type: "list",
-      storageClassType: "ChronicleDataAccessScopeAllowedDataAccessLabelsIngestionLabelList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ChronicleDataAccessScopeAllowedDataAccessLabelsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): ChronicleDataAccessScopeAllowedDataAccessLabels | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._assetNamespace !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.assetNamespace = this._assetNamespace;
-    }
-    if (this._dataAccessLabel !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.dataAccessLabel = this._dataAccessLabel;
-    }
-    if (this._logType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.logType = this._logType;
-    }
-    if (this._ingestionLabel?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.ingestionLabel = this._ingestionLabel?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ChronicleDataAccessScopeAllowedDataAccessLabels | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._assetNamespace = undefined;
-      this._dataAccessLabel = undefined;
-      this._logType = undefined;
-      this._ingestionLabel.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._assetNamespace = value.assetNamespace;
-      this._dataAccessLabel = value.dataAccessLabel;
-      this._logType = value.logType;
-      this._ingestionLabel.internalValue = value.ingestionLabel;
-    }
-  }
-
-  // asset_namespace - computed: false, optional: true, required: false
-  private _assetNamespace?: string; 
-  public get assetNamespace() {
-    return this.getStringAttribute('asset_namespace');
-  }
-  public set assetNamespace(value: string) {
-    this._assetNamespace = value;
-  }
-  public resetAssetNamespace() {
-    this._assetNamespace = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get assetNamespaceInput() {
-    return this._assetNamespace;
-  }
-
-  // data_access_label - computed: false, optional: true, required: false
-  private _dataAccessLabel?: string; 
-  public get dataAccessLabel() {
-    return this.getStringAttribute('data_access_label');
-  }
-  public set dataAccessLabel(value: string) {
-    this._dataAccessLabel = value;
-  }
-  public resetDataAccessLabel() {
-    this._dataAccessLabel = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get dataAccessLabelInput() {
-    return this._dataAccessLabel;
-  }
-
-  // display_name - computed: true, optional: false, required: false
-  public get displayName() {
-    return this.getStringAttribute('display_name');
-  }
-
-  // log_type - computed: false, optional: true, required: false
-  private _logType?: string; 
-  public get logType() {
-    return this.getStringAttribute('log_type');
-  }
-  public set logType(value: string) {
-    this._logType = value;
-  }
-  public resetLogType() {
-    this._logType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get logTypeInput() {
-    return this._logType;
-  }
-
-  // ingestion_label - computed: false, optional: true, required: false
-  private _ingestionLabel = new ChronicleDataAccessScopeAllowedDataAccessLabelsIngestionLabelOutputReference(this, "ingestion_label");
-  public get ingestionLabel() {
-    return this._ingestionLabel;
-  }
-  public putIngestionLabel(value: ChronicleDataAccessScopeAllowedDataAccessLabelsIngestionLabel) {
-    this._ingestionLabel.internalValue = value;
-  }
-  public resetIngestionLabel() {
-    this._ingestionLabel.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get ingestionLabelInput() {
-    return this._ingestionLabel.internalValue;
-  }
-}
-
-export class ChronicleDataAccessScopeAllowedDataAccessLabelsList extends cdktn.ComplexList {
-  public internalValue? : ChronicleDataAccessScopeAllowedDataAccessLabels[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): ChronicleDataAccessScopeAllowedDataAccessLabelsOutputReference {
-    return new ChronicleDataAccessScopeAllowedDataAccessLabelsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return chronicleDataAccessScopeDeniedDataAccessLabelsToHclTerraform(struct);
 }
 export interface ChronicleDataAccessScopeDeniedDataAccessLabelsIngestionLabel {
   /**
@@ -1170,7 +880,7 @@ export class ChronicleDataAccessScope extends cdktn.TerraformResource {
   }
 
   // allowed_data_access_labels - computed: false, optional: true, required: false
-  private _allowedDataAccessLabels = new ChronicleDataAccessScopeAllowedDataAccessLabelsList(this, "allowed_data_access_labels", false);
+  private _allowedDataAccessLabels = new ChronicleDataAccessScopeDeniedDataAccessLabelsList(this, "allowed_data_access_labels", false);
   public get allowedDataAccessLabels() {
     return this._allowedDataAccessLabels;
   }
@@ -1181,7 +891,7 @@ export class ChronicleDataAccessScope extends cdktn.TerraformResource {
     this._allowedDataAccessLabels.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get allowedDataAccessLabelsInput() {
+  public get allowedDataAccessLabelsInput(): ChronicleDataAccessScopeAllowedDataAccessLabels[] | cdktn.IResolvable | undefined {
     return this._allowedDataAccessLabels.internalValue;
   }
 
@@ -1231,7 +941,7 @@ export class ChronicleDataAccessScope extends cdktn.TerraformResource {
       instance: cdktn.stringToTerraform(this._instance),
       location: cdktn.stringToTerraform(this._location),
       project: cdktn.stringToTerraform(this._project),
-      allowed_data_access_labels: cdktn.listMapper(chronicleDataAccessScopeAllowedDataAccessLabelsToTerraform, true)(this._allowedDataAccessLabels.internalValue),
+      allowed_data_access_labels: cdktn.listMapper(chronicleDataAccessScopeDeniedDataAccessLabelsToTerraform, true)(this._allowedDataAccessLabels.internalValue),
       denied_data_access_labels: cdktn.listMapper(chronicleDataAccessScopeDeniedDataAccessLabelsToTerraform, true)(this._deniedDataAccessLabels.internalValue),
       timeouts: chronicleDataAccessScopeTimeoutsToTerraform(this._timeouts.internalValue),
     };
@@ -1288,10 +998,10 @@ export class ChronicleDataAccessScope extends cdktn.TerraformResource {
         storageClassType: "string",
       },
       allowed_data_access_labels: {
-        value: cdktn.listMapperHcl(chronicleDataAccessScopeAllowedDataAccessLabelsToHclTerraform, true)(this._allowedDataAccessLabels.internalValue),
+        value: cdktn.listMapperHcl(chronicleDataAccessScopeDeniedDataAccessLabelsToHclTerraform, true)(this._allowedDataAccessLabels.internalValue),
         isBlock: true,
         type: "list",
-        storageClassType: "ChronicleDataAccessScopeAllowedDataAccessLabelsList",
+        storageClassType: "ChronicleDataAccessScopeDeniedDataAccessLabelsList",
       },
       denied_data_access_labels: {
         value: cdktn.listMapperHcl(chronicleDataAccessScopeDeniedDataAccessLabelsToHclTerraform, true)(this._deniedDataAccessLabels.internalValue),

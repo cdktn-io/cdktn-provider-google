@@ -925,169 +925,12 @@ export interface ComputeInstanceTemplateDiskSourceSnapshotEncryptionKey {
   readonly rsaEncryptedKey?: string;
 }
 
-export function computeInstanceTemplateDiskSourceSnapshotEncryptionKeyToTerraform(struct?: ComputeInstanceTemplateDiskSourceSnapshotEncryptionKeyOutputReference | ComputeInstanceTemplateDiskSourceSnapshotEncryptionKey): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    kms_key_self_link: cdktn.stringToTerraform(struct!.kmsKeySelfLink),
-    kms_key_service_account: cdktn.stringToTerraform(struct!.kmsKeyServiceAccount),
-    raw_key: cdktn.stringToTerraform(struct!.rawKey),
-    rsa_encrypted_key: cdktn.stringToTerraform(struct!.rsaEncryptedKey),
-  }
+export function computeInstanceTemplateDiskSourceSnapshotEncryptionKeyToTerraform(struct?: ComputeInstanceTemplateDiskSourceImageEncryptionKeyOutputReference | ComputeInstanceTemplateDiskSourceSnapshotEncryptionKey): any {
+  return computeInstanceTemplateDiskSourceImageEncryptionKeyToTerraform(struct);
 }
 
-
-export function computeInstanceTemplateDiskSourceSnapshotEncryptionKeyToHclTerraform(struct?: ComputeInstanceTemplateDiskSourceSnapshotEncryptionKeyOutputReference | ComputeInstanceTemplateDiskSourceSnapshotEncryptionKey): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    kms_key_self_link: {
-      value: cdktn.stringToHclTerraform(struct!.kmsKeySelfLink),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    kms_key_service_account: {
-      value: cdktn.stringToHclTerraform(struct!.kmsKeyServiceAccount),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    raw_key: {
-      value: cdktn.stringToHclTerraform(struct!.rawKey),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    rsa_encrypted_key: {
-      value: cdktn.stringToHclTerraform(struct!.rsaEncryptedKey),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ComputeInstanceTemplateDiskSourceSnapshotEncryptionKeyOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ComputeInstanceTemplateDiskSourceSnapshotEncryptionKey | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._kmsKeySelfLink !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.kmsKeySelfLink = this._kmsKeySelfLink;
-    }
-    if (this._kmsKeyServiceAccount !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.kmsKeyServiceAccount = this._kmsKeyServiceAccount;
-    }
-    if (this._rawKey !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.rawKey = this._rawKey;
-    }
-    if (this._rsaEncryptedKey !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.rsaEncryptedKey = this._rsaEncryptedKey;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ComputeInstanceTemplateDiskSourceSnapshotEncryptionKey | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._kmsKeySelfLink = undefined;
-      this._kmsKeyServiceAccount = undefined;
-      this._rawKey = undefined;
-      this._rsaEncryptedKey = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._kmsKeySelfLink = value.kmsKeySelfLink;
-      this._kmsKeyServiceAccount = value.kmsKeyServiceAccount;
-      this._rawKey = value.rawKey;
-      this._rsaEncryptedKey = value.rsaEncryptedKey;
-    }
-  }
-
-  // kms_key_self_link - computed: false, optional: true, required: false
-  private _kmsKeySelfLink?: string; 
-  public get kmsKeySelfLink() {
-    return this.getStringAttribute('kms_key_self_link');
-  }
-  public set kmsKeySelfLink(value: string) {
-    this._kmsKeySelfLink = value;
-  }
-  public resetKmsKeySelfLink() {
-    this._kmsKeySelfLink = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get kmsKeySelfLinkInput() {
-    return this._kmsKeySelfLink;
-  }
-
-  // kms_key_service_account - computed: false, optional: true, required: false
-  private _kmsKeyServiceAccount?: string; 
-  public get kmsKeyServiceAccount() {
-    return this.getStringAttribute('kms_key_service_account');
-  }
-  public set kmsKeyServiceAccount(value: string) {
-    this._kmsKeyServiceAccount = value;
-  }
-  public resetKmsKeyServiceAccount() {
-    this._kmsKeyServiceAccount = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get kmsKeyServiceAccountInput() {
-    return this._kmsKeyServiceAccount;
-  }
-
-  // raw_key - computed: false, optional: true, required: false
-  private _rawKey?: string; 
-  public get rawKey() {
-    return this.getStringAttribute('raw_key');
-  }
-  public set rawKey(value: string) {
-    this._rawKey = value;
-  }
-  public resetRawKey() {
-    this._rawKey = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get rawKeyInput() {
-    return this._rawKey;
-  }
-
-  // rsa_encrypted_key - computed: false, optional: true, required: false
-  private _rsaEncryptedKey?: string; 
-  public get rsaEncryptedKey() {
-    return this.getStringAttribute('rsa_encrypted_key');
-  }
-  public set rsaEncryptedKey(value: string) {
-    this._rsaEncryptedKey = value;
-  }
-  public resetRsaEncryptedKey() {
-    this._rsaEncryptedKey = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get rsaEncryptedKeyInput() {
-    return this._rsaEncryptedKey;
-  }
+export function computeInstanceTemplateDiskSourceSnapshotEncryptionKeyToHclTerraform(struct?: ComputeInstanceTemplateDiskSourceImageEncryptionKeyOutputReference | ComputeInstanceTemplateDiskSourceSnapshotEncryptionKey): any {
+  return computeInstanceTemplateDiskSourceImageEncryptionKeyToHclTerraform(struct);
 }
 export interface ComputeInstanceTemplateDisk {
   /**
@@ -1261,7 +1104,7 @@ export function computeInstanceTemplateDiskToTerraform(struct?: ComputeInstanceT
     type: cdktn.stringToTerraform(struct!.type),
     disk_encryption_key: computeInstanceTemplateDiskDiskEncryptionKeyToTerraform(struct!.diskEncryptionKey),
     source_image_encryption_key: computeInstanceTemplateDiskSourceImageEncryptionKeyToTerraform(struct!.sourceImageEncryptionKey),
-    source_snapshot_encryption_key: computeInstanceTemplateDiskSourceSnapshotEncryptionKeyToTerraform(struct!.sourceSnapshotEncryptionKey),
+    source_snapshot_encryption_key: computeInstanceTemplateDiskSourceImageEncryptionKeyToTerraform(struct!.sourceSnapshotEncryptionKey),
   }
 }
 
@@ -1405,10 +1248,10 @@ export function computeInstanceTemplateDiskToHclTerraform(struct?: ComputeInstan
       storageClassType: "ComputeInstanceTemplateDiskSourceImageEncryptionKeyList",
     },
     source_snapshot_encryption_key: {
-      value: computeInstanceTemplateDiskSourceSnapshotEncryptionKeyToHclTerraform(struct!.sourceSnapshotEncryptionKey),
+      value: computeInstanceTemplateDiskSourceImageEncryptionKeyToHclTerraform(struct!.sourceSnapshotEncryptionKey),
       isBlock: true,
       type: "list",
-      storageClassType: "ComputeInstanceTemplateDiskSourceSnapshotEncryptionKeyList",
+      storageClassType: "ComputeInstanceTemplateDiskSourceImageEncryptionKeyList",
     },
   };
 
@@ -1945,7 +1788,7 @@ export class ComputeInstanceTemplateDiskOutputReference extends cdktn.ComplexObj
   }
 
   // source_snapshot_encryption_key - computed: false, optional: true, required: false
-  private _sourceSnapshotEncryptionKey = new ComputeInstanceTemplateDiskSourceSnapshotEncryptionKeyOutputReference(this, "source_snapshot_encryption_key");
+  private _sourceSnapshotEncryptionKey = new ComputeInstanceTemplateDiskSourceImageEncryptionKeyOutputReference(this, "source_snapshot_encryption_key");
   public get sourceSnapshotEncryptionKey() {
     return this._sourceSnapshotEncryptionKey;
   }
@@ -1956,7 +1799,7 @@ export class ComputeInstanceTemplateDiskOutputReference extends cdktn.ComplexObj
     this._sourceSnapshotEncryptionKey.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get sourceSnapshotEncryptionKeyInput() {
+  public get sourceSnapshotEncryptionKeyInput(): ComputeInstanceTemplateDiskSourceSnapshotEncryptionKey | undefined {
     return this._sourceSnapshotEncryptionKey.internalValue;
   }
 }
@@ -4129,108 +3972,12 @@ export interface ComputeInstanceTemplateSchedulingPreemptionNoticeDuration {
   readonly seconds: number;
 }
 
-export function computeInstanceTemplateSchedulingPreemptionNoticeDurationToTerraform(struct?: ComputeInstanceTemplateSchedulingPreemptionNoticeDurationOutputReference | ComputeInstanceTemplateSchedulingPreemptionNoticeDuration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    nanos: cdktn.numberToTerraform(struct!.nanos),
-    seconds: cdktn.numberToTerraform(struct!.seconds),
-  }
+export function computeInstanceTemplateSchedulingPreemptionNoticeDurationToTerraform(struct?: ComputeInstanceTemplateSchedulingMaxRunDurationOutputReference | ComputeInstanceTemplateSchedulingPreemptionNoticeDuration): any {
+  return computeInstanceTemplateSchedulingMaxRunDurationToTerraform(struct);
 }
 
-
-export function computeInstanceTemplateSchedulingPreemptionNoticeDurationToHclTerraform(struct?: ComputeInstanceTemplateSchedulingPreemptionNoticeDurationOutputReference | ComputeInstanceTemplateSchedulingPreemptionNoticeDuration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    nanos: {
-      value: cdktn.numberToHclTerraform(struct!.nanos),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    seconds: {
-      value: cdktn.numberToHclTerraform(struct!.seconds),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ComputeInstanceTemplateSchedulingPreemptionNoticeDurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ComputeInstanceTemplateSchedulingPreemptionNoticeDuration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._nanos !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.nanos = this._nanos;
-    }
-    if (this._seconds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.seconds = this._seconds;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ComputeInstanceTemplateSchedulingPreemptionNoticeDuration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._nanos = undefined;
-      this._seconds = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._nanos = value.nanos;
-      this._seconds = value.seconds;
-    }
-  }
-
-  // nanos - computed: false, optional: true, required: false
-  private _nanos?: number; 
-  public get nanos() {
-    return this.getNumberAttribute('nanos');
-  }
-  public set nanos(value: number) {
-    this._nanos = value;
-  }
-  public resetNanos() {
-    this._nanos = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nanosInput() {
-    return this._nanos;
-  }
-
-  // seconds - computed: false, optional: false, required: true
-  private _seconds?: number; 
-  public get seconds() {
-    return this.getNumberAttribute('seconds');
-  }
-  public set seconds(value: number) {
-    this._seconds = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get secondsInput() {
-    return this._seconds;
-  }
+export function computeInstanceTemplateSchedulingPreemptionNoticeDurationToHclTerraform(struct?: ComputeInstanceTemplateSchedulingMaxRunDurationOutputReference | ComputeInstanceTemplateSchedulingPreemptionNoticeDuration): any {
+  return computeInstanceTemplateSchedulingMaxRunDurationToHclTerraform(struct);
 }
 export interface ComputeInstanceTemplateScheduling {
   /**
@@ -4340,7 +4087,7 @@ export function computeInstanceTemplateSchedulingToTerraform(struct?: ComputeIns
     max_run_duration: computeInstanceTemplateSchedulingMaxRunDurationToTerraform(struct!.maxRunDuration),
     node_affinities: cdktn.listMapper(computeInstanceTemplateSchedulingNodeAffinitiesToTerraform, true)(struct!.nodeAffinities),
     on_instance_stop_action: computeInstanceTemplateSchedulingOnInstanceStopActionToTerraform(struct!.onInstanceStopAction),
-    preemption_notice_duration: computeInstanceTemplateSchedulingPreemptionNoticeDurationToTerraform(struct!.preemptionNoticeDuration),
+    preemption_notice_duration: computeInstanceTemplateSchedulingMaxRunDurationToTerraform(struct!.preemptionNoticeDuration),
   }
 }
 
@@ -4430,10 +4177,10 @@ export function computeInstanceTemplateSchedulingToHclTerraform(struct?: Compute
       storageClassType: "ComputeInstanceTemplateSchedulingOnInstanceStopActionList",
     },
     preemption_notice_duration: {
-      value: computeInstanceTemplateSchedulingPreemptionNoticeDurationToHclTerraform(struct!.preemptionNoticeDuration),
+      value: computeInstanceTemplateSchedulingMaxRunDurationToHclTerraform(struct!.preemptionNoticeDuration),
       isBlock: true,
       type: "list",
-      storageClassType: "ComputeInstanceTemplateSchedulingPreemptionNoticeDurationList",
+      storageClassType: "ComputeInstanceTemplateSchedulingMaxRunDurationList",
     },
   };
 
@@ -4760,7 +4507,7 @@ export class ComputeInstanceTemplateSchedulingOutputReference extends cdktn.Comp
   }
 
   // preemption_notice_duration - computed: false, optional: true, required: false
-  private _preemptionNoticeDuration = new ComputeInstanceTemplateSchedulingPreemptionNoticeDurationOutputReference(this, "preemption_notice_duration");
+  private _preemptionNoticeDuration = new ComputeInstanceTemplateSchedulingMaxRunDurationOutputReference(this, "preemption_notice_duration");
   public get preemptionNoticeDuration() {
     return this._preemptionNoticeDuration;
   }
@@ -4771,7 +4518,7 @@ export class ComputeInstanceTemplateSchedulingOutputReference extends cdktn.Comp
     this._preemptionNoticeDuration.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get preemptionNoticeDurationInput() {
+  public get preemptionNoticeDurationInput(): ComputeInstanceTemplateSchedulingPreemptionNoticeDuration | undefined {
     return this._preemptionNoticeDuration.internalValue;
   }
 }

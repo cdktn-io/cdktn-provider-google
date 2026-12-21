@@ -663,140 +663,12 @@ export interface LookerInstanceDenyMaintenancePeriodStartDate {
   readonly year?: number;
 }
 
-export function lookerInstanceDenyMaintenancePeriodStartDateToTerraform(struct?: LookerInstanceDenyMaintenancePeriodStartDateOutputReference | LookerInstanceDenyMaintenancePeriodStartDate): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    day: cdktn.numberToTerraform(struct!.day),
-    month: cdktn.numberToTerraform(struct!.month),
-    year: cdktn.numberToTerraform(struct!.year),
-  }
+export function lookerInstanceDenyMaintenancePeriodStartDateToTerraform(struct?: LookerInstanceDenyMaintenancePeriodEndDateOutputReference | LookerInstanceDenyMaintenancePeriodStartDate): any {
+  return lookerInstanceDenyMaintenancePeriodEndDateToTerraform(struct);
 }
 
-
-export function lookerInstanceDenyMaintenancePeriodStartDateToHclTerraform(struct?: LookerInstanceDenyMaintenancePeriodStartDateOutputReference | LookerInstanceDenyMaintenancePeriodStartDate): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    day: {
-      value: cdktn.numberToHclTerraform(struct!.day),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    month: {
-      value: cdktn.numberToHclTerraform(struct!.month),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    year: {
-      value: cdktn.numberToHclTerraform(struct!.year),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class LookerInstanceDenyMaintenancePeriodStartDateOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): LookerInstanceDenyMaintenancePeriodStartDate | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._day !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.day = this._day;
-    }
-    if (this._month !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.month = this._month;
-    }
-    if (this._year !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.year = this._year;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: LookerInstanceDenyMaintenancePeriodStartDate | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._day = undefined;
-      this._month = undefined;
-      this._year = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._day = value.day;
-      this._month = value.month;
-      this._year = value.year;
-    }
-  }
-
-  // day - computed: false, optional: true, required: false
-  private _day?: number; 
-  public get day() {
-    return this.getNumberAttribute('day');
-  }
-  public set day(value: number) {
-    this._day = value;
-  }
-  public resetDay() {
-    this._day = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get dayInput() {
-    return this._day;
-  }
-
-  // month - computed: false, optional: true, required: false
-  private _month?: number; 
-  public get month() {
-    return this.getNumberAttribute('month');
-  }
-  public set month(value: number) {
-    this._month = value;
-  }
-  public resetMonth() {
-    this._month = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get monthInput() {
-    return this._month;
-  }
-
-  // year - computed: false, optional: true, required: false
-  private _year?: number; 
-  public get year() {
-    return this.getNumberAttribute('year');
-  }
-  public set year(value: number) {
-    this._year = value;
-  }
-  public resetYear() {
-    this._year = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get yearInput() {
-    return this._year;
-  }
+export function lookerInstanceDenyMaintenancePeriodStartDateToHclTerraform(struct?: LookerInstanceDenyMaintenancePeriodEndDateOutputReference | LookerInstanceDenyMaintenancePeriodStartDate): any {
+  return lookerInstanceDenyMaintenancePeriodEndDateToHclTerraform(struct);
 }
 export interface LookerInstanceDenyMaintenancePeriodTime {
   /**
@@ -1017,7 +889,7 @@ export function lookerInstanceDenyMaintenancePeriodToTerraform(struct?: LookerIn
   }
   return {
     end_date: lookerInstanceDenyMaintenancePeriodEndDateToTerraform(struct!.endDate),
-    start_date: lookerInstanceDenyMaintenancePeriodStartDateToTerraform(struct!.startDate),
+    start_date: lookerInstanceDenyMaintenancePeriodEndDateToTerraform(struct!.startDate),
     time: lookerInstanceDenyMaintenancePeriodTimeToTerraform(struct!.time),
   }
 }
@@ -1036,10 +908,10 @@ export function lookerInstanceDenyMaintenancePeriodToHclTerraform(struct?: Looke
       storageClassType: "LookerInstanceDenyMaintenancePeriodEndDateList",
     },
     start_date: {
-      value: lookerInstanceDenyMaintenancePeriodStartDateToHclTerraform(struct!.startDate),
+      value: lookerInstanceDenyMaintenancePeriodEndDateToHclTerraform(struct!.startDate),
       isBlock: true,
       type: "list",
-      storageClassType: "LookerInstanceDenyMaintenancePeriodStartDateList",
+      storageClassType: "LookerInstanceDenyMaintenancePeriodEndDateList",
     },
     time: {
       value: lookerInstanceDenyMaintenancePeriodTimeToHclTerraform(struct!.time),
@@ -1111,7 +983,7 @@ export class LookerInstanceDenyMaintenancePeriodOutputReference extends cdktn.Co
   }
 
   // start_date - computed: false, optional: false, required: true
-  private _startDate = new LookerInstanceDenyMaintenancePeriodStartDateOutputReference(this, "start_date");
+  private _startDate = new LookerInstanceDenyMaintenancePeriodEndDateOutputReference(this, "start_date");
   public get startDate() {
     return this._startDate;
   }
@@ -1119,7 +991,7 @@ export class LookerInstanceDenyMaintenancePeriodOutputReference extends cdktn.Co
     this._startDate.internalValue = value;
   }
   // Temporarily expose input value. Use with caution.
-  public get startDateInput() {
+  public get startDateInput(): LookerInstanceDenyMaintenancePeriodStartDate | undefined {
     return this._startDate.internalValue;
   }
 
@@ -1259,169 +1131,12 @@ export interface LookerInstanceMaintenanceWindowStartTime {
   readonly seconds?: number;
 }
 
-export function lookerInstanceMaintenanceWindowStartTimeToTerraform(struct?: LookerInstanceMaintenanceWindowStartTimeOutputReference | LookerInstanceMaintenanceWindowStartTime): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    hours: cdktn.numberToTerraform(struct!.hours),
-    minutes: cdktn.numberToTerraform(struct!.minutes),
-    nanos: cdktn.numberToTerraform(struct!.nanos),
-    seconds: cdktn.numberToTerraform(struct!.seconds),
-  }
+export function lookerInstanceMaintenanceWindowStartTimeToTerraform(struct?: LookerInstanceDenyMaintenancePeriodTimeOutputReference | LookerInstanceMaintenanceWindowStartTime): any {
+  return lookerInstanceDenyMaintenancePeriodTimeToTerraform(struct);
 }
 
-
-export function lookerInstanceMaintenanceWindowStartTimeToHclTerraform(struct?: LookerInstanceMaintenanceWindowStartTimeOutputReference | LookerInstanceMaintenanceWindowStartTime): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    hours: {
-      value: cdktn.numberToHclTerraform(struct!.hours),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    minutes: {
-      value: cdktn.numberToHclTerraform(struct!.minutes),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    nanos: {
-      value: cdktn.numberToHclTerraform(struct!.nanos),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    seconds: {
-      value: cdktn.numberToHclTerraform(struct!.seconds),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class LookerInstanceMaintenanceWindowStartTimeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): LookerInstanceMaintenanceWindowStartTime | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._hours !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.hours = this._hours;
-    }
-    if (this._minutes !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.minutes = this._minutes;
-    }
-    if (this._nanos !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.nanos = this._nanos;
-    }
-    if (this._seconds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.seconds = this._seconds;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: LookerInstanceMaintenanceWindowStartTime | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._hours = undefined;
-      this._minutes = undefined;
-      this._nanos = undefined;
-      this._seconds = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._hours = value.hours;
-      this._minutes = value.minutes;
-      this._nanos = value.nanos;
-      this._seconds = value.seconds;
-    }
-  }
-
-  // hours - computed: false, optional: true, required: false
-  private _hours?: number; 
-  public get hours() {
-    return this.getNumberAttribute('hours');
-  }
-  public set hours(value: number) {
-    this._hours = value;
-  }
-  public resetHours() {
-    this._hours = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get hoursInput() {
-    return this._hours;
-  }
-
-  // minutes - computed: false, optional: true, required: false
-  private _minutes?: number; 
-  public get minutes() {
-    return this.getNumberAttribute('minutes');
-  }
-  public set minutes(value: number) {
-    this._minutes = value;
-  }
-  public resetMinutes() {
-    this._minutes = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get minutesInput() {
-    return this._minutes;
-  }
-
-  // nanos - computed: false, optional: true, required: false
-  private _nanos?: number; 
-  public get nanos() {
-    return this.getNumberAttribute('nanos');
-  }
-  public set nanos(value: number) {
-    this._nanos = value;
-  }
-  public resetNanos() {
-    this._nanos = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nanosInput() {
-    return this._nanos;
-  }
-
-  // seconds - computed: false, optional: true, required: false
-  private _seconds?: number; 
-  public get seconds() {
-    return this.getNumberAttribute('seconds');
-  }
-  public set seconds(value: number) {
-    this._seconds = value;
-  }
-  public resetSeconds() {
-    this._seconds = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get secondsInput() {
-    return this._seconds;
-  }
+export function lookerInstanceMaintenanceWindowStartTimeToHclTerraform(struct?: LookerInstanceDenyMaintenancePeriodTimeOutputReference | LookerInstanceMaintenanceWindowStartTime): any {
+  return lookerInstanceDenyMaintenancePeriodTimeToHclTerraform(struct);
 }
 export interface LookerInstanceMaintenanceWindow {
   /**
@@ -1453,7 +1168,7 @@ export function lookerInstanceMaintenanceWindowToTerraform(struct?: LookerInstan
   }
   return {
     day_of_week: cdktn.stringToTerraform(struct!.dayOfWeek),
-    start_time: lookerInstanceMaintenanceWindowStartTimeToTerraform(struct!.startTime),
+    start_time: lookerInstanceDenyMaintenancePeriodTimeToTerraform(struct!.startTime),
   }
 }
 
@@ -1471,10 +1186,10 @@ export function lookerInstanceMaintenanceWindowToHclTerraform(struct?: LookerIns
       storageClassType: "string",
     },
     start_time: {
-      value: lookerInstanceMaintenanceWindowStartTimeToHclTerraform(struct!.startTime),
+      value: lookerInstanceDenyMaintenancePeriodTimeToHclTerraform(struct!.startTime),
       isBlock: true,
       type: "list",
-      storageClassType: "LookerInstanceMaintenanceWindowStartTimeList",
+      storageClassType: "LookerInstanceDenyMaintenancePeriodTimeList",
     },
   };
 
@@ -1534,7 +1249,7 @@ export class LookerInstanceMaintenanceWindowOutputReference extends cdktn.Comple
   }
 
   // start_time - computed: false, optional: false, required: true
-  private _startTime = new LookerInstanceMaintenanceWindowStartTimeOutputReference(this, "start_time");
+  private _startTime = new LookerInstanceDenyMaintenancePeriodTimeOutputReference(this, "start_time");
   public get startTime() {
     return this._startTime;
   }
@@ -1542,7 +1257,7 @@ export class LookerInstanceMaintenanceWindowOutputReference extends cdktn.Comple
     this._startTime.internalValue = value;
   }
   // Temporarily expose input value. Use with caution.
-  public get startTimeInput() {
+  public get startTimeInput(): LookerInstanceMaintenanceWindowStartTime | undefined {
     return this._startTime.internalValue;
   }
 }
@@ -1688,169 +1403,12 @@ export interface LookerInstancePeriodicExportConfigStartTime {
   readonly seconds?: number;
 }
 
-export function lookerInstancePeriodicExportConfigStartTimeToTerraform(struct?: LookerInstancePeriodicExportConfigStartTimeOutputReference | LookerInstancePeriodicExportConfigStartTime): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    hours: cdktn.numberToTerraform(struct!.hours),
-    minutes: cdktn.numberToTerraform(struct!.minutes),
-    nanos: cdktn.numberToTerraform(struct!.nanos),
-    seconds: cdktn.numberToTerraform(struct!.seconds),
-  }
+export function lookerInstancePeriodicExportConfigStartTimeToTerraform(struct?: LookerInstanceDenyMaintenancePeriodTimeOutputReference | LookerInstancePeriodicExportConfigStartTime): any {
+  return lookerInstanceDenyMaintenancePeriodTimeToTerraform(struct);
 }
 
-
-export function lookerInstancePeriodicExportConfigStartTimeToHclTerraform(struct?: LookerInstancePeriodicExportConfigStartTimeOutputReference | LookerInstancePeriodicExportConfigStartTime): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    hours: {
-      value: cdktn.numberToHclTerraform(struct!.hours),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    minutes: {
-      value: cdktn.numberToHclTerraform(struct!.minutes),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    nanos: {
-      value: cdktn.numberToHclTerraform(struct!.nanos),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    seconds: {
-      value: cdktn.numberToHclTerraform(struct!.seconds),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class LookerInstancePeriodicExportConfigStartTimeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): LookerInstancePeriodicExportConfigStartTime | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._hours !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.hours = this._hours;
-    }
-    if (this._minutes !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.minutes = this._minutes;
-    }
-    if (this._nanos !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.nanos = this._nanos;
-    }
-    if (this._seconds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.seconds = this._seconds;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: LookerInstancePeriodicExportConfigStartTime | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._hours = undefined;
-      this._minutes = undefined;
-      this._nanos = undefined;
-      this._seconds = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._hours = value.hours;
-      this._minutes = value.minutes;
-      this._nanos = value.nanos;
-      this._seconds = value.seconds;
-    }
-  }
-
-  // hours - computed: false, optional: true, required: false
-  private _hours?: number; 
-  public get hours() {
-    return this.getNumberAttribute('hours');
-  }
-  public set hours(value: number) {
-    this._hours = value;
-  }
-  public resetHours() {
-    this._hours = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get hoursInput() {
-    return this._hours;
-  }
-
-  // minutes - computed: false, optional: true, required: false
-  private _minutes?: number; 
-  public get minutes() {
-    return this.getNumberAttribute('minutes');
-  }
-  public set minutes(value: number) {
-    this._minutes = value;
-  }
-  public resetMinutes() {
-    this._minutes = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get minutesInput() {
-    return this._minutes;
-  }
-
-  // nanos - computed: false, optional: true, required: false
-  private _nanos?: number; 
-  public get nanos() {
-    return this.getNumberAttribute('nanos');
-  }
-  public set nanos(value: number) {
-    this._nanos = value;
-  }
-  public resetNanos() {
-    this._nanos = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nanosInput() {
-    return this._nanos;
-  }
-
-  // seconds - computed: false, optional: true, required: false
-  private _seconds?: number; 
-  public get seconds() {
-    return this.getNumberAttribute('seconds');
-  }
-  public set seconds(value: number) {
-    this._seconds = value;
-  }
-  public resetSeconds() {
-    this._seconds = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get secondsInput() {
-    return this._seconds;
-  }
+export function lookerInstancePeriodicExportConfigStartTimeToHclTerraform(struct?: LookerInstanceDenyMaintenancePeriodTimeOutputReference | LookerInstancePeriodicExportConfigStartTime): any {
+  return lookerInstanceDenyMaintenancePeriodTimeToHclTerraform(struct);
 }
 export interface LookerInstancePeriodicExportConfig {
   /**
@@ -1884,7 +1442,7 @@ export function lookerInstancePeriodicExportConfigToTerraform(struct?: LookerIns
   return {
     gcs_uri: cdktn.stringToTerraform(struct!.gcsUri),
     kms_key: cdktn.stringToTerraform(struct!.kmsKey),
-    start_time: lookerInstancePeriodicExportConfigStartTimeToTerraform(struct!.startTime),
+    start_time: lookerInstanceDenyMaintenancePeriodTimeToTerraform(struct!.startTime),
   }
 }
 
@@ -1908,10 +1466,10 @@ export function lookerInstancePeriodicExportConfigToHclTerraform(struct?: Looker
       storageClassType: "string",
     },
     start_time: {
-      value: lookerInstancePeriodicExportConfigStartTimeToHclTerraform(struct!.startTime),
+      value: lookerInstanceDenyMaintenancePeriodTimeToHclTerraform(struct!.startTime),
       isBlock: true,
       type: "list",
-      storageClassType: "LookerInstancePeriodicExportConfigStartTimeList",
+      storageClassType: "LookerInstanceDenyMaintenancePeriodTimeList",
     },
   };
 
@@ -1990,7 +1548,7 @@ export class LookerInstancePeriodicExportConfigOutputReference extends cdktn.Com
   }
 
   // start_time - computed: false, optional: false, required: true
-  private _startTime = new LookerInstancePeriodicExportConfigStartTimeOutputReference(this, "start_time");
+  private _startTime = new LookerInstanceDenyMaintenancePeriodTimeOutputReference(this, "start_time");
   public get startTime() {
     return this._startTime;
   }
@@ -1998,7 +1556,7 @@ export class LookerInstancePeriodicExportConfigOutputReference extends cdktn.Com
     this._startTime.internalValue = value;
   }
   // Temporarily expose input value. Use with caution.
-  public get startTimeInput() {
+  public get startTimeInput(): LookerInstancePeriodicExportConfigStartTime | undefined {
     return this._startTime.internalValue;
   }
 }

@@ -195,84 +195,12 @@ export interface Cloudbuildv2ConnectionBitbucketCloudConfigAuthorizerCredential 
   readonly userTokenSecretVersion: string;
 }
 
-export function cloudbuildv2ConnectionBitbucketCloudConfigAuthorizerCredentialToTerraform(struct?: Cloudbuildv2ConnectionBitbucketCloudConfigAuthorizerCredentialOutputReference | Cloudbuildv2ConnectionBitbucketCloudConfigAuthorizerCredential): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    user_token_secret_version: cdktn.stringToTerraform(struct!.userTokenSecretVersion),
-  }
+export function cloudbuildv2ConnectionBitbucketCloudConfigAuthorizerCredentialToTerraform(struct?: Cloudbuildv2ConnectionGitlabConfigAuthorizerCredentialOutputReference | Cloudbuildv2ConnectionBitbucketCloudConfigAuthorizerCredential): any {
+  return cloudbuildv2ConnectionGitlabConfigAuthorizerCredentialToTerraform(struct);
 }
 
-
-export function cloudbuildv2ConnectionBitbucketCloudConfigAuthorizerCredentialToHclTerraform(struct?: Cloudbuildv2ConnectionBitbucketCloudConfigAuthorizerCredentialOutputReference | Cloudbuildv2ConnectionBitbucketCloudConfigAuthorizerCredential): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    user_token_secret_version: {
-      value: cdktn.stringToHclTerraform(struct!.userTokenSecretVersion),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Cloudbuildv2ConnectionBitbucketCloudConfigAuthorizerCredentialOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): Cloudbuildv2ConnectionBitbucketCloudConfigAuthorizerCredential | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._userTokenSecretVersion !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.userTokenSecretVersion = this._userTokenSecretVersion;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Cloudbuildv2ConnectionBitbucketCloudConfigAuthorizerCredential | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._userTokenSecretVersion = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._userTokenSecretVersion = value.userTokenSecretVersion;
-    }
-  }
-
-  // user_token_secret_version - computed: false, optional: false, required: true
-  private _userTokenSecretVersion?: string; 
-  public get userTokenSecretVersion() {
-    return this.getStringAttribute('user_token_secret_version');
-  }
-  public set userTokenSecretVersion(value: string) {
-    this._userTokenSecretVersion = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get userTokenSecretVersionInput() {
-    return this._userTokenSecretVersion;
-  }
-
-  // username - computed: true, optional: false, required: false
-  public get username() {
-    return this.getStringAttribute('username');
-  }
+export function cloudbuildv2ConnectionBitbucketCloudConfigAuthorizerCredentialToHclTerraform(struct?: Cloudbuildv2ConnectionGitlabConfigAuthorizerCredentialOutputReference | Cloudbuildv2ConnectionBitbucketCloudConfigAuthorizerCredential): any {
+  return cloudbuildv2ConnectionGitlabConfigAuthorizerCredentialToHclTerraform(struct);
 }
 export interface Cloudbuildv2ConnectionBitbucketCloudConfigReadAuthorizerCredential {
   /**
@@ -285,84 +213,12 @@ export interface Cloudbuildv2ConnectionBitbucketCloudConfigReadAuthorizerCredent
   readonly userTokenSecretVersion: string;
 }
 
-export function cloudbuildv2ConnectionBitbucketCloudConfigReadAuthorizerCredentialToTerraform(struct?: Cloudbuildv2ConnectionBitbucketCloudConfigReadAuthorizerCredentialOutputReference | Cloudbuildv2ConnectionBitbucketCloudConfigReadAuthorizerCredential): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    user_token_secret_version: cdktn.stringToTerraform(struct!.userTokenSecretVersion),
-  }
+export function cloudbuildv2ConnectionBitbucketCloudConfigReadAuthorizerCredentialToTerraform(struct?: Cloudbuildv2ConnectionGitlabConfigAuthorizerCredentialOutputReference | Cloudbuildv2ConnectionBitbucketCloudConfigReadAuthorizerCredential): any {
+  return cloudbuildv2ConnectionGitlabConfigAuthorizerCredentialToTerraform(struct);
 }
 
-
-export function cloudbuildv2ConnectionBitbucketCloudConfigReadAuthorizerCredentialToHclTerraform(struct?: Cloudbuildv2ConnectionBitbucketCloudConfigReadAuthorizerCredentialOutputReference | Cloudbuildv2ConnectionBitbucketCloudConfigReadAuthorizerCredential): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    user_token_secret_version: {
-      value: cdktn.stringToHclTerraform(struct!.userTokenSecretVersion),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Cloudbuildv2ConnectionBitbucketCloudConfigReadAuthorizerCredentialOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): Cloudbuildv2ConnectionBitbucketCloudConfigReadAuthorizerCredential | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._userTokenSecretVersion !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.userTokenSecretVersion = this._userTokenSecretVersion;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Cloudbuildv2ConnectionBitbucketCloudConfigReadAuthorizerCredential | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._userTokenSecretVersion = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._userTokenSecretVersion = value.userTokenSecretVersion;
-    }
-  }
-
-  // user_token_secret_version - computed: false, optional: false, required: true
-  private _userTokenSecretVersion?: string; 
-  public get userTokenSecretVersion() {
-    return this.getStringAttribute('user_token_secret_version');
-  }
-  public set userTokenSecretVersion(value: string) {
-    this._userTokenSecretVersion = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get userTokenSecretVersionInput() {
-    return this._userTokenSecretVersion;
-  }
-
-  // username - computed: true, optional: false, required: false
-  public get username() {
-    return this.getStringAttribute('username');
-  }
+export function cloudbuildv2ConnectionBitbucketCloudConfigReadAuthorizerCredentialToHclTerraform(struct?: Cloudbuildv2ConnectionGitlabConfigAuthorizerCredentialOutputReference | Cloudbuildv2ConnectionBitbucketCloudConfigReadAuthorizerCredential): any {
+  return cloudbuildv2ConnectionGitlabConfigAuthorizerCredentialToHclTerraform(struct);
 }
 export interface Cloudbuildv2ConnectionBitbucketCloudConfig {
   /**
@@ -401,8 +257,8 @@ export function cloudbuildv2ConnectionBitbucketCloudConfigToTerraform(struct?: C
   return {
     webhook_secret_secret_version: cdktn.stringToTerraform(struct!.webhookSecretSecretVersion),
     workspace: cdktn.stringToTerraform(struct!.workspace),
-    authorizer_credential: cloudbuildv2ConnectionBitbucketCloudConfigAuthorizerCredentialToTerraform(struct!.authorizerCredential),
-    read_authorizer_credential: cloudbuildv2ConnectionBitbucketCloudConfigReadAuthorizerCredentialToTerraform(struct!.readAuthorizerCredential),
+    authorizer_credential: cloudbuildv2ConnectionGitlabConfigAuthorizerCredentialToTerraform(struct!.authorizerCredential),
+    read_authorizer_credential: cloudbuildv2ConnectionGitlabConfigAuthorizerCredentialToTerraform(struct!.readAuthorizerCredential),
   }
 }
 
@@ -426,16 +282,16 @@ export function cloudbuildv2ConnectionBitbucketCloudConfigToHclTerraform(struct?
       storageClassType: "string",
     },
     authorizer_credential: {
-      value: cloudbuildv2ConnectionBitbucketCloudConfigAuthorizerCredentialToHclTerraform(struct!.authorizerCredential),
+      value: cloudbuildv2ConnectionGitlabConfigAuthorizerCredentialToHclTerraform(struct!.authorizerCredential),
       isBlock: true,
       type: "list",
-      storageClassType: "Cloudbuildv2ConnectionBitbucketCloudConfigAuthorizerCredentialList",
+      storageClassType: "Cloudbuildv2ConnectionGitlabConfigAuthorizerCredentialList",
     },
     read_authorizer_credential: {
-      value: cloudbuildv2ConnectionBitbucketCloudConfigReadAuthorizerCredentialToHclTerraform(struct!.readAuthorizerCredential),
+      value: cloudbuildv2ConnectionGitlabConfigAuthorizerCredentialToHclTerraform(struct!.readAuthorizerCredential),
       isBlock: true,
       type: "list",
-      storageClassType: "Cloudbuildv2ConnectionBitbucketCloudConfigReadAuthorizerCredentialList",
+      storageClassType: "Cloudbuildv2ConnectionGitlabConfigAuthorizerCredentialList",
     },
   };
 
@@ -520,7 +376,7 @@ export class Cloudbuildv2ConnectionBitbucketCloudConfigOutputReference extends c
   }
 
   // authorizer_credential - computed: false, optional: false, required: true
-  private _authorizerCredential = new Cloudbuildv2ConnectionBitbucketCloudConfigAuthorizerCredentialOutputReference(this, "authorizer_credential");
+  private _authorizerCredential = new Cloudbuildv2ConnectionGitlabConfigAuthorizerCredentialOutputReference(this, "authorizer_credential");
   public get authorizerCredential() {
     return this._authorizerCredential;
   }
@@ -528,12 +384,12 @@ export class Cloudbuildv2ConnectionBitbucketCloudConfigOutputReference extends c
     this._authorizerCredential.internalValue = value;
   }
   // Temporarily expose input value. Use with caution.
-  public get authorizerCredentialInput() {
+  public get authorizerCredentialInput(): Cloudbuildv2ConnectionBitbucketCloudConfigAuthorizerCredential | undefined {
     return this._authorizerCredential.internalValue;
   }
 
   // read_authorizer_credential - computed: false, optional: false, required: true
-  private _readAuthorizerCredential = new Cloudbuildv2ConnectionBitbucketCloudConfigReadAuthorizerCredentialOutputReference(this, "read_authorizer_credential");
+  private _readAuthorizerCredential = new Cloudbuildv2ConnectionGitlabConfigAuthorizerCredentialOutputReference(this, "read_authorizer_credential");
   public get readAuthorizerCredential() {
     return this._readAuthorizerCredential;
   }
@@ -541,7 +397,7 @@ export class Cloudbuildv2ConnectionBitbucketCloudConfigOutputReference extends c
     this._readAuthorizerCredential.internalValue = value;
   }
   // Temporarily expose input value. Use with caution.
-  public get readAuthorizerCredentialInput() {
+  public get readAuthorizerCredentialInput(): Cloudbuildv2ConnectionBitbucketCloudConfigReadAuthorizerCredential | undefined {
     return this._readAuthorizerCredential.internalValue;
   }
 }
@@ -556,84 +412,12 @@ export interface Cloudbuildv2ConnectionBitbucketDataCenterConfigAuthorizerCreden
   readonly userTokenSecretVersion: string;
 }
 
-export function cloudbuildv2ConnectionBitbucketDataCenterConfigAuthorizerCredentialToTerraform(struct?: Cloudbuildv2ConnectionBitbucketDataCenterConfigAuthorizerCredentialOutputReference | Cloudbuildv2ConnectionBitbucketDataCenterConfigAuthorizerCredential): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    user_token_secret_version: cdktn.stringToTerraform(struct!.userTokenSecretVersion),
-  }
+export function cloudbuildv2ConnectionBitbucketDataCenterConfigAuthorizerCredentialToTerraform(struct?: Cloudbuildv2ConnectionGitlabConfigAuthorizerCredentialOutputReference | Cloudbuildv2ConnectionBitbucketDataCenterConfigAuthorizerCredential): any {
+  return cloudbuildv2ConnectionGitlabConfigAuthorizerCredentialToTerraform(struct);
 }
 
-
-export function cloudbuildv2ConnectionBitbucketDataCenterConfigAuthorizerCredentialToHclTerraform(struct?: Cloudbuildv2ConnectionBitbucketDataCenterConfigAuthorizerCredentialOutputReference | Cloudbuildv2ConnectionBitbucketDataCenterConfigAuthorizerCredential): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    user_token_secret_version: {
-      value: cdktn.stringToHclTerraform(struct!.userTokenSecretVersion),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Cloudbuildv2ConnectionBitbucketDataCenterConfigAuthorizerCredentialOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): Cloudbuildv2ConnectionBitbucketDataCenterConfigAuthorizerCredential | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._userTokenSecretVersion !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.userTokenSecretVersion = this._userTokenSecretVersion;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Cloudbuildv2ConnectionBitbucketDataCenterConfigAuthorizerCredential | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._userTokenSecretVersion = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._userTokenSecretVersion = value.userTokenSecretVersion;
-    }
-  }
-
-  // user_token_secret_version - computed: false, optional: false, required: true
-  private _userTokenSecretVersion?: string; 
-  public get userTokenSecretVersion() {
-    return this.getStringAttribute('user_token_secret_version');
-  }
-  public set userTokenSecretVersion(value: string) {
-    this._userTokenSecretVersion = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get userTokenSecretVersionInput() {
-    return this._userTokenSecretVersion;
-  }
-
-  // username - computed: true, optional: false, required: false
-  public get username() {
-    return this.getStringAttribute('username');
-  }
+export function cloudbuildv2ConnectionBitbucketDataCenterConfigAuthorizerCredentialToHclTerraform(struct?: Cloudbuildv2ConnectionGitlabConfigAuthorizerCredentialOutputReference | Cloudbuildv2ConnectionBitbucketDataCenterConfigAuthorizerCredential): any {
+  return cloudbuildv2ConnectionGitlabConfigAuthorizerCredentialToHclTerraform(struct);
 }
 export interface Cloudbuildv2ConnectionBitbucketDataCenterConfigReadAuthorizerCredential {
   /**
@@ -646,84 +430,12 @@ export interface Cloudbuildv2ConnectionBitbucketDataCenterConfigReadAuthorizerCr
   readonly userTokenSecretVersion: string;
 }
 
-export function cloudbuildv2ConnectionBitbucketDataCenterConfigReadAuthorizerCredentialToTerraform(struct?: Cloudbuildv2ConnectionBitbucketDataCenterConfigReadAuthorizerCredentialOutputReference | Cloudbuildv2ConnectionBitbucketDataCenterConfigReadAuthorizerCredential): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    user_token_secret_version: cdktn.stringToTerraform(struct!.userTokenSecretVersion),
-  }
+export function cloudbuildv2ConnectionBitbucketDataCenterConfigReadAuthorizerCredentialToTerraform(struct?: Cloudbuildv2ConnectionGitlabConfigAuthorizerCredentialOutputReference | Cloudbuildv2ConnectionBitbucketDataCenterConfigReadAuthorizerCredential): any {
+  return cloudbuildv2ConnectionGitlabConfigAuthorizerCredentialToTerraform(struct);
 }
 
-
-export function cloudbuildv2ConnectionBitbucketDataCenterConfigReadAuthorizerCredentialToHclTerraform(struct?: Cloudbuildv2ConnectionBitbucketDataCenterConfigReadAuthorizerCredentialOutputReference | Cloudbuildv2ConnectionBitbucketDataCenterConfigReadAuthorizerCredential): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    user_token_secret_version: {
-      value: cdktn.stringToHclTerraform(struct!.userTokenSecretVersion),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Cloudbuildv2ConnectionBitbucketDataCenterConfigReadAuthorizerCredentialOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): Cloudbuildv2ConnectionBitbucketDataCenterConfigReadAuthorizerCredential | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._userTokenSecretVersion !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.userTokenSecretVersion = this._userTokenSecretVersion;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Cloudbuildv2ConnectionBitbucketDataCenterConfigReadAuthorizerCredential | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._userTokenSecretVersion = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._userTokenSecretVersion = value.userTokenSecretVersion;
-    }
-  }
-
-  // user_token_secret_version - computed: false, optional: false, required: true
-  private _userTokenSecretVersion?: string; 
-  public get userTokenSecretVersion() {
-    return this.getStringAttribute('user_token_secret_version');
-  }
-  public set userTokenSecretVersion(value: string) {
-    this._userTokenSecretVersion = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get userTokenSecretVersionInput() {
-    return this._userTokenSecretVersion;
-  }
-
-  // username - computed: true, optional: false, required: false
-  public get username() {
-    return this.getStringAttribute('username');
-  }
+export function cloudbuildv2ConnectionBitbucketDataCenterConfigReadAuthorizerCredentialToHclTerraform(struct?: Cloudbuildv2ConnectionGitlabConfigAuthorizerCredentialOutputReference | Cloudbuildv2ConnectionBitbucketDataCenterConfigReadAuthorizerCredential): any {
+  return cloudbuildv2ConnectionGitlabConfigAuthorizerCredentialToHclTerraform(struct);
 }
 export interface Cloudbuildv2ConnectionBitbucketDataCenterConfigServiceDirectoryConfig {
   /**
@@ -734,79 +446,12 @@ export interface Cloudbuildv2ConnectionBitbucketDataCenterConfigServiceDirectory
   readonly service: string;
 }
 
-export function cloudbuildv2ConnectionBitbucketDataCenterConfigServiceDirectoryConfigToTerraform(struct?: Cloudbuildv2ConnectionBitbucketDataCenterConfigServiceDirectoryConfigOutputReference | Cloudbuildv2ConnectionBitbucketDataCenterConfigServiceDirectoryConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    service: cdktn.stringToTerraform(struct!.service),
-  }
+export function cloudbuildv2ConnectionBitbucketDataCenterConfigServiceDirectoryConfigToTerraform(struct?: Cloudbuildv2ConnectionGitlabConfigServiceDirectoryConfigOutputReference | Cloudbuildv2ConnectionBitbucketDataCenterConfigServiceDirectoryConfig): any {
+  return cloudbuildv2ConnectionGitlabConfigServiceDirectoryConfigToTerraform(struct);
 }
 
-
-export function cloudbuildv2ConnectionBitbucketDataCenterConfigServiceDirectoryConfigToHclTerraform(struct?: Cloudbuildv2ConnectionBitbucketDataCenterConfigServiceDirectoryConfigOutputReference | Cloudbuildv2ConnectionBitbucketDataCenterConfigServiceDirectoryConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    service: {
-      value: cdktn.stringToHclTerraform(struct!.service),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Cloudbuildv2ConnectionBitbucketDataCenterConfigServiceDirectoryConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): Cloudbuildv2ConnectionBitbucketDataCenterConfigServiceDirectoryConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._service !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.service = this._service;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Cloudbuildv2ConnectionBitbucketDataCenterConfigServiceDirectoryConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._service = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._service = value.service;
-    }
-  }
-
-  // service - computed: false, optional: false, required: true
-  private _service?: string; 
-  public get service() {
-    return this.getStringAttribute('service');
-  }
-  public set service(value: string) {
-    this._service = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get serviceInput() {
-    return this._service;
-  }
+export function cloudbuildv2ConnectionBitbucketDataCenterConfigServiceDirectoryConfigToHclTerraform(struct?: Cloudbuildv2ConnectionGitlabConfigServiceDirectoryConfigOutputReference | Cloudbuildv2ConnectionBitbucketDataCenterConfigServiceDirectoryConfig): any {
+  return cloudbuildv2ConnectionGitlabConfigServiceDirectoryConfigToHclTerraform(struct);
 }
 export interface Cloudbuildv2ConnectionBitbucketDataCenterConfig {
   /**
@@ -858,9 +503,9 @@ export function cloudbuildv2ConnectionBitbucketDataCenterConfigToTerraform(struc
     host_uri: cdktn.stringToTerraform(struct!.hostUri),
     ssl_ca: cdktn.stringToTerraform(struct!.sslCa),
     webhook_secret_secret_version: cdktn.stringToTerraform(struct!.webhookSecretSecretVersion),
-    authorizer_credential: cloudbuildv2ConnectionBitbucketDataCenterConfigAuthorizerCredentialToTerraform(struct!.authorizerCredential),
-    read_authorizer_credential: cloudbuildv2ConnectionBitbucketDataCenterConfigReadAuthorizerCredentialToTerraform(struct!.readAuthorizerCredential),
-    service_directory_config: cloudbuildv2ConnectionBitbucketDataCenterConfigServiceDirectoryConfigToTerraform(struct!.serviceDirectoryConfig),
+    authorizer_credential: cloudbuildv2ConnectionGitlabConfigAuthorizerCredentialToTerraform(struct!.authorizerCredential),
+    read_authorizer_credential: cloudbuildv2ConnectionGitlabConfigAuthorizerCredentialToTerraform(struct!.readAuthorizerCredential),
+    service_directory_config: cloudbuildv2ConnectionGitlabConfigServiceDirectoryConfigToTerraform(struct!.serviceDirectoryConfig),
   }
 }
 
@@ -890,22 +535,22 @@ export function cloudbuildv2ConnectionBitbucketDataCenterConfigToHclTerraform(st
       storageClassType: "string",
     },
     authorizer_credential: {
-      value: cloudbuildv2ConnectionBitbucketDataCenterConfigAuthorizerCredentialToHclTerraform(struct!.authorizerCredential),
+      value: cloudbuildv2ConnectionGitlabConfigAuthorizerCredentialToHclTerraform(struct!.authorizerCredential),
       isBlock: true,
       type: "list",
-      storageClassType: "Cloudbuildv2ConnectionBitbucketDataCenterConfigAuthorizerCredentialList",
+      storageClassType: "Cloudbuildv2ConnectionGitlabConfigAuthorizerCredentialList",
     },
     read_authorizer_credential: {
-      value: cloudbuildv2ConnectionBitbucketDataCenterConfigReadAuthorizerCredentialToHclTerraform(struct!.readAuthorizerCredential),
+      value: cloudbuildv2ConnectionGitlabConfigAuthorizerCredentialToHclTerraform(struct!.readAuthorizerCredential),
       isBlock: true,
       type: "list",
-      storageClassType: "Cloudbuildv2ConnectionBitbucketDataCenterConfigReadAuthorizerCredentialList",
+      storageClassType: "Cloudbuildv2ConnectionGitlabConfigAuthorizerCredentialList",
     },
     service_directory_config: {
-      value: cloudbuildv2ConnectionBitbucketDataCenterConfigServiceDirectoryConfigToHclTerraform(struct!.serviceDirectoryConfig),
+      value: cloudbuildv2ConnectionGitlabConfigServiceDirectoryConfigToHclTerraform(struct!.serviceDirectoryConfig),
       isBlock: true,
       type: "list",
-      storageClassType: "Cloudbuildv2ConnectionBitbucketDataCenterConfigServiceDirectoryConfigList",
+      storageClassType: "Cloudbuildv2ConnectionGitlabConfigServiceDirectoryConfigList",
     },
   };
 
@@ -1023,7 +668,7 @@ export class Cloudbuildv2ConnectionBitbucketDataCenterConfigOutputReference exte
   }
 
   // authorizer_credential - computed: false, optional: false, required: true
-  private _authorizerCredential = new Cloudbuildv2ConnectionBitbucketDataCenterConfigAuthorizerCredentialOutputReference(this, "authorizer_credential");
+  private _authorizerCredential = new Cloudbuildv2ConnectionGitlabConfigAuthorizerCredentialOutputReference(this, "authorizer_credential");
   public get authorizerCredential() {
     return this._authorizerCredential;
   }
@@ -1031,12 +676,12 @@ export class Cloudbuildv2ConnectionBitbucketDataCenterConfigOutputReference exte
     this._authorizerCredential.internalValue = value;
   }
   // Temporarily expose input value. Use with caution.
-  public get authorizerCredentialInput() {
+  public get authorizerCredentialInput(): Cloudbuildv2ConnectionBitbucketDataCenterConfigAuthorizerCredential | undefined {
     return this._authorizerCredential.internalValue;
   }
 
   // read_authorizer_credential - computed: false, optional: false, required: true
-  private _readAuthorizerCredential = new Cloudbuildv2ConnectionBitbucketDataCenterConfigReadAuthorizerCredentialOutputReference(this, "read_authorizer_credential");
+  private _readAuthorizerCredential = new Cloudbuildv2ConnectionGitlabConfigAuthorizerCredentialOutputReference(this, "read_authorizer_credential");
   public get readAuthorizerCredential() {
     return this._readAuthorizerCredential;
   }
@@ -1044,12 +689,12 @@ export class Cloudbuildv2ConnectionBitbucketDataCenterConfigOutputReference exte
     this._readAuthorizerCredential.internalValue = value;
   }
   // Temporarily expose input value. Use with caution.
-  public get readAuthorizerCredentialInput() {
+  public get readAuthorizerCredentialInput(): Cloudbuildv2ConnectionBitbucketDataCenterConfigReadAuthorizerCredential | undefined {
     return this._readAuthorizerCredential.internalValue;
   }
 
   // service_directory_config - computed: false, optional: true, required: false
-  private _serviceDirectoryConfig = new Cloudbuildv2ConnectionBitbucketDataCenterConfigServiceDirectoryConfigOutputReference(this, "service_directory_config");
+  private _serviceDirectoryConfig = new Cloudbuildv2ConnectionGitlabConfigServiceDirectoryConfigOutputReference(this, "service_directory_config");
   public get serviceDirectoryConfig() {
     return this._serviceDirectoryConfig;
   }
@@ -1060,7 +705,7 @@ export class Cloudbuildv2ConnectionBitbucketDataCenterConfigOutputReference exte
     this._serviceDirectoryConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get serviceDirectoryConfigInput() {
+  public get serviceDirectoryConfigInput(): Cloudbuildv2ConnectionBitbucketDataCenterConfigServiceDirectoryConfig | undefined {
     return this._serviceDirectoryConfig.internalValue;
   }
 }
@@ -1287,79 +932,12 @@ export interface Cloudbuildv2ConnectionGithubEnterpriseConfigServiceDirectoryCon
   readonly service: string;
 }
 
-export function cloudbuildv2ConnectionGithubEnterpriseConfigServiceDirectoryConfigToTerraform(struct?: Cloudbuildv2ConnectionGithubEnterpriseConfigServiceDirectoryConfigOutputReference | Cloudbuildv2ConnectionGithubEnterpriseConfigServiceDirectoryConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    service: cdktn.stringToTerraform(struct!.service),
-  }
+export function cloudbuildv2ConnectionGithubEnterpriseConfigServiceDirectoryConfigToTerraform(struct?: Cloudbuildv2ConnectionGitlabConfigServiceDirectoryConfigOutputReference | Cloudbuildv2ConnectionGithubEnterpriseConfigServiceDirectoryConfig): any {
+  return cloudbuildv2ConnectionGitlabConfigServiceDirectoryConfigToTerraform(struct);
 }
 
-
-export function cloudbuildv2ConnectionGithubEnterpriseConfigServiceDirectoryConfigToHclTerraform(struct?: Cloudbuildv2ConnectionGithubEnterpriseConfigServiceDirectoryConfigOutputReference | Cloudbuildv2ConnectionGithubEnterpriseConfigServiceDirectoryConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    service: {
-      value: cdktn.stringToHclTerraform(struct!.service),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Cloudbuildv2ConnectionGithubEnterpriseConfigServiceDirectoryConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): Cloudbuildv2ConnectionGithubEnterpriseConfigServiceDirectoryConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._service !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.service = this._service;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Cloudbuildv2ConnectionGithubEnterpriseConfigServiceDirectoryConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._service = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._service = value.service;
-    }
-  }
-
-  // service - computed: false, optional: false, required: true
-  private _service?: string; 
-  public get service() {
-    return this.getStringAttribute('service');
-  }
-  public set service(value: string) {
-    this._service = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get serviceInput() {
-    return this._service;
-  }
+export function cloudbuildv2ConnectionGithubEnterpriseConfigServiceDirectoryConfigToHclTerraform(struct?: Cloudbuildv2ConnectionGitlabConfigServiceDirectoryConfigOutputReference | Cloudbuildv2ConnectionGithubEnterpriseConfigServiceDirectoryConfig): any {
+  return cloudbuildv2ConnectionGitlabConfigServiceDirectoryConfigToHclTerraform(struct);
 }
 export interface Cloudbuildv2ConnectionGithubEnterpriseConfig {
   /**
@@ -1429,7 +1007,7 @@ export function cloudbuildv2ConnectionGithubEnterpriseConfigToTerraform(struct?:
     private_key_secret_version: cdktn.stringToTerraform(struct!.privateKeySecretVersion),
     ssl_ca: cdktn.stringToTerraform(struct!.sslCa),
     webhook_secret_secret_version: cdktn.stringToTerraform(struct!.webhookSecretSecretVersion),
-    service_directory_config: cloudbuildv2ConnectionGithubEnterpriseConfigServiceDirectoryConfigToTerraform(struct!.serviceDirectoryConfig),
+    service_directory_config: cloudbuildv2ConnectionGitlabConfigServiceDirectoryConfigToTerraform(struct!.serviceDirectoryConfig),
   }
 }
 
@@ -1483,10 +1061,10 @@ export function cloudbuildv2ConnectionGithubEnterpriseConfigToHclTerraform(struc
       storageClassType: "string",
     },
     service_directory_config: {
-      value: cloudbuildv2ConnectionGithubEnterpriseConfigServiceDirectoryConfigToHclTerraform(struct!.serviceDirectoryConfig),
+      value: cloudbuildv2ConnectionGitlabConfigServiceDirectoryConfigToHclTerraform(struct!.serviceDirectoryConfig),
       isBlock: true,
       type: "list",
-      storageClassType: "Cloudbuildv2ConnectionGithubEnterpriseConfigServiceDirectoryConfigList",
+      storageClassType: "Cloudbuildv2ConnectionGitlabConfigServiceDirectoryConfigList",
     },
   };
 
@@ -1678,7 +1256,7 @@ export class Cloudbuildv2ConnectionGithubEnterpriseConfigOutputReference extends
   }
 
   // service_directory_config - computed: false, optional: true, required: false
-  private _serviceDirectoryConfig = new Cloudbuildv2ConnectionGithubEnterpriseConfigServiceDirectoryConfigOutputReference(this, "service_directory_config");
+  private _serviceDirectoryConfig = new Cloudbuildv2ConnectionGitlabConfigServiceDirectoryConfigOutputReference(this, "service_directory_config");
   public get serviceDirectoryConfig() {
     return this._serviceDirectoryConfig;
   }
@@ -1689,7 +1267,7 @@ export class Cloudbuildv2ConnectionGithubEnterpriseConfigOutputReference extends
     this._serviceDirectoryConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get serviceDirectoryConfigInput() {
+  public get serviceDirectoryConfigInput(): Cloudbuildv2ConnectionGithubEnterpriseConfigServiceDirectoryConfig | undefined {
     return this._serviceDirectoryConfig.internalValue;
   }
 }
@@ -1794,84 +1372,12 @@ export interface Cloudbuildv2ConnectionGitlabConfigReadAuthorizerCredential {
   readonly userTokenSecretVersion: string;
 }
 
-export function cloudbuildv2ConnectionGitlabConfigReadAuthorizerCredentialToTerraform(struct?: Cloudbuildv2ConnectionGitlabConfigReadAuthorizerCredentialOutputReference | Cloudbuildv2ConnectionGitlabConfigReadAuthorizerCredential): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    user_token_secret_version: cdktn.stringToTerraform(struct!.userTokenSecretVersion),
-  }
+export function cloudbuildv2ConnectionGitlabConfigReadAuthorizerCredentialToTerraform(struct?: Cloudbuildv2ConnectionGitlabConfigAuthorizerCredentialOutputReference | Cloudbuildv2ConnectionGitlabConfigReadAuthorizerCredential): any {
+  return cloudbuildv2ConnectionGitlabConfigAuthorizerCredentialToTerraform(struct);
 }
 
-
-export function cloudbuildv2ConnectionGitlabConfigReadAuthorizerCredentialToHclTerraform(struct?: Cloudbuildv2ConnectionGitlabConfigReadAuthorizerCredentialOutputReference | Cloudbuildv2ConnectionGitlabConfigReadAuthorizerCredential): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    user_token_secret_version: {
-      value: cdktn.stringToHclTerraform(struct!.userTokenSecretVersion),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Cloudbuildv2ConnectionGitlabConfigReadAuthorizerCredentialOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): Cloudbuildv2ConnectionGitlabConfigReadAuthorizerCredential | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._userTokenSecretVersion !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.userTokenSecretVersion = this._userTokenSecretVersion;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Cloudbuildv2ConnectionGitlabConfigReadAuthorizerCredential | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._userTokenSecretVersion = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._userTokenSecretVersion = value.userTokenSecretVersion;
-    }
-  }
-
-  // user_token_secret_version - computed: false, optional: false, required: true
-  private _userTokenSecretVersion?: string; 
-  public get userTokenSecretVersion() {
-    return this.getStringAttribute('user_token_secret_version');
-  }
-  public set userTokenSecretVersion(value: string) {
-    this._userTokenSecretVersion = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get userTokenSecretVersionInput() {
-    return this._userTokenSecretVersion;
-  }
-
-  // username - computed: true, optional: false, required: false
-  public get username() {
-    return this.getStringAttribute('username');
-  }
+export function cloudbuildv2ConnectionGitlabConfigReadAuthorizerCredentialToHclTerraform(struct?: Cloudbuildv2ConnectionGitlabConfigAuthorizerCredentialOutputReference | Cloudbuildv2ConnectionGitlabConfigReadAuthorizerCredential): any {
+  return cloudbuildv2ConnectionGitlabConfigAuthorizerCredentialToHclTerraform(struct);
 }
 export interface Cloudbuildv2ConnectionGitlabConfigServiceDirectoryConfig {
   /**
@@ -2007,7 +1513,7 @@ export function cloudbuildv2ConnectionGitlabConfigToTerraform(struct?: Cloudbuil
     ssl_ca: cdktn.stringToTerraform(struct!.sslCa),
     webhook_secret_secret_version: cdktn.stringToTerraform(struct!.webhookSecretSecretVersion),
     authorizer_credential: cloudbuildv2ConnectionGitlabConfigAuthorizerCredentialToTerraform(struct!.authorizerCredential),
-    read_authorizer_credential: cloudbuildv2ConnectionGitlabConfigReadAuthorizerCredentialToTerraform(struct!.readAuthorizerCredential),
+    read_authorizer_credential: cloudbuildv2ConnectionGitlabConfigAuthorizerCredentialToTerraform(struct!.readAuthorizerCredential),
     service_directory_config: cloudbuildv2ConnectionGitlabConfigServiceDirectoryConfigToTerraform(struct!.serviceDirectoryConfig),
   }
 }
@@ -2044,10 +1550,10 @@ export function cloudbuildv2ConnectionGitlabConfigToHclTerraform(struct?: Cloudb
       storageClassType: "Cloudbuildv2ConnectionGitlabConfigAuthorizerCredentialList",
     },
     read_authorizer_credential: {
-      value: cloudbuildv2ConnectionGitlabConfigReadAuthorizerCredentialToHclTerraform(struct!.readAuthorizerCredential),
+      value: cloudbuildv2ConnectionGitlabConfigAuthorizerCredentialToHclTerraform(struct!.readAuthorizerCredential),
       isBlock: true,
       type: "list",
-      storageClassType: "Cloudbuildv2ConnectionGitlabConfigReadAuthorizerCredentialList",
+      storageClassType: "Cloudbuildv2ConnectionGitlabConfigAuthorizerCredentialList",
     },
     service_directory_config: {
       value: cloudbuildv2ConnectionGitlabConfigServiceDirectoryConfigToHclTerraform(struct!.serviceDirectoryConfig),
@@ -2187,7 +1693,7 @@ export class Cloudbuildv2ConnectionGitlabConfigOutputReference extends cdktn.Com
   }
 
   // read_authorizer_credential - computed: false, optional: false, required: true
-  private _readAuthorizerCredential = new Cloudbuildv2ConnectionGitlabConfigReadAuthorizerCredentialOutputReference(this, "read_authorizer_credential");
+  private _readAuthorizerCredential = new Cloudbuildv2ConnectionGitlabConfigAuthorizerCredentialOutputReference(this, "read_authorizer_credential");
   public get readAuthorizerCredential() {
     return this._readAuthorizerCredential;
   }
@@ -2195,7 +1701,7 @@ export class Cloudbuildv2ConnectionGitlabConfigOutputReference extends cdktn.Com
     this._readAuthorizerCredential.internalValue = value;
   }
   // Temporarily expose input value. Use with caution.
-  public get readAuthorizerCredentialInput() {
+  public get readAuthorizerCredentialInput(): Cloudbuildv2ConnectionGitlabConfigReadAuthorizerCredential | undefined {
     return this._readAuthorizerCredential.internalValue;
   }
 

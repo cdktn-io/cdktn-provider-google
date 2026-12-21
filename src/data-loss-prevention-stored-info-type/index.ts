@@ -812,79 +812,12 @@ export interface DataLossPreventionStoredInfoTypeLargeCustomDictionaryOutputPath
   readonly path: string;
 }
 
-export function dataLossPreventionStoredInfoTypeLargeCustomDictionaryOutputPathToTerraform(struct?: DataLossPreventionStoredInfoTypeLargeCustomDictionaryOutputPathOutputReference | DataLossPreventionStoredInfoTypeLargeCustomDictionaryOutputPath): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    path: cdktn.stringToTerraform(struct!.path),
-  }
+export function dataLossPreventionStoredInfoTypeLargeCustomDictionaryOutputPathToTerraform(struct?: DataLossPreventionStoredInfoTypeDictionaryCloudStoragePathOutputReference | DataLossPreventionStoredInfoTypeLargeCustomDictionaryOutputPath): any {
+  return dataLossPreventionStoredInfoTypeDictionaryCloudStoragePathToTerraform(struct);
 }
 
-
-export function dataLossPreventionStoredInfoTypeLargeCustomDictionaryOutputPathToHclTerraform(struct?: DataLossPreventionStoredInfoTypeLargeCustomDictionaryOutputPathOutputReference | DataLossPreventionStoredInfoTypeLargeCustomDictionaryOutputPath): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    path: {
-      value: cdktn.stringToHclTerraform(struct!.path),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DataLossPreventionStoredInfoTypeLargeCustomDictionaryOutputPathOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DataLossPreventionStoredInfoTypeLargeCustomDictionaryOutputPath | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._path !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.path = this._path;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataLossPreventionStoredInfoTypeLargeCustomDictionaryOutputPath | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._path = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._path = value.path;
-    }
-  }
-
-  // path - computed: false, optional: false, required: true
-  private _path?: string; 
-  public get path() {
-    return this.getStringAttribute('path');
-  }
-  public set path(value: string) {
-    this._path = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get pathInput() {
-    return this._path;
-  }
+export function dataLossPreventionStoredInfoTypeLargeCustomDictionaryOutputPathToHclTerraform(struct?: DataLossPreventionStoredInfoTypeDictionaryCloudStoragePathOutputReference | DataLossPreventionStoredInfoTypeLargeCustomDictionaryOutputPath): any {
+  return dataLossPreventionStoredInfoTypeDictionaryCloudStoragePathToHclTerraform(struct);
 }
 export interface DataLossPreventionStoredInfoTypeLargeCustomDictionary {
   /**
@@ -915,7 +848,7 @@ export function dataLossPreventionStoredInfoTypeLargeCustomDictionaryToTerraform
   return {
     big_query_field: dataLossPreventionStoredInfoTypeLargeCustomDictionaryBigQueryFieldToTerraform(struct!.bigQueryField),
     cloud_storage_file_set: dataLossPreventionStoredInfoTypeLargeCustomDictionaryCloudStorageFileSetToTerraform(struct!.cloudStorageFileSet),
-    output_path: dataLossPreventionStoredInfoTypeLargeCustomDictionaryOutputPathToTerraform(struct!.outputPath),
+    output_path: dataLossPreventionStoredInfoTypeDictionaryCloudStoragePathToTerraform(struct!.outputPath),
   }
 }
 
@@ -939,10 +872,10 @@ export function dataLossPreventionStoredInfoTypeLargeCustomDictionaryToHclTerraf
       storageClassType: "DataLossPreventionStoredInfoTypeLargeCustomDictionaryCloudStorageFileSetList",
     },
     output_path: {
-      value: dataLossPreventionStoredInfoTypeLargeCustomDictionaryOutputPathToHclTerraform(struct!.outputPath),
+      value: dataLossPreventionStoredInfoTypeDictionaryCloudStoragePathToHclTerraform(struct!.outputPath),
       isBlock: true,
       type: "list",
-      storageClassType: "DataLossPreventionStoredInfoTypeLargeCustomDictionaryOutputPathList",
+      storageClassType: "DataLossPreventionStoredInfoTypeDictionaryCloudStoragePathList",
     },
   };
 
@@ -1027,7 +960,7 @@ export class DataLossPreventionStoredInfoTypeLargeCustomDictionaryOutputReferenc
   }
 
   // output_path - computed: false, optional: false, required: true
-  private _outputPath = new DataLossPreventionStoredInfoTypeLargeCustomDictionaryOutputPathOutputReference(this, "output_path");
+  private _outputPath = new DataLossPreventionStoredInfoTypeDictionaryCloudStoragePathOutputReference(this, "output_path");
   public get outputPath() {
     return this._outputPath;
   }
@@ -1035,7 +968,7 @@ export class DataLossPreventionStoredInfoTypeLargeCustomDictionaryOutputReferenc
     this._outputPath.internalValue = value;
   }
   // Temporarily expose input value. Use with caution.
-  public get outputPathInput() {
+  public get outputPathInput(): DataLossPreventionStoredInfoTypeLargeCustomDictionaryOutputPath | undefined {
     return this._outputPath.internalValue;
   }
 }

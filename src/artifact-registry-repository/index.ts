@@ -1389,82 +1389,12 @@ export interface ArtifactRegistryRepositoryRemoteRepositoryConfigDockerRepositor
   readonly uri?: string;
 }
 
-export function artifactRegistryRepositoryRemoteRepositoryConfigDockerRepositoryCustomRepositoryToTerraform(struct?: ArtifactRegistryRepositoryRemoteRepositoryConfigDockerRepositoryCustomRepositoryOutputReference | ArtifactRegistryRepositoryRemoteRepositoryConfigDockerRepositoryCustomRepository): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    uri: cdktn.stringToTerraform(struct!.uri),
-  }
+export function artifactRegistryRepositoryRemoteRepositoryConfigDockerRepositoryCustomRepositoryToTerraform(struct?: ArtifactRegistryRepositoryRemoteRepositoryConfigNpmRepositoryCustomRepositoryOutputReference | ArtifactRegistryRepositoryRemoteRepositoryConfigDockerRepositoryCustomRepository): any {
+  return artifactRegistryRepositoryRemoteRepositoryConfigNpmRepositoryCustomRepositoryToTerraform(struct);
 }
 
-
-export function artifactRegistryRepositoryRemoteRepositoryConfigDockerRepositoryCustomRepositoryToHclTerraform(struct?: ArtifactRegistryRepositoryRemoteRepositoryConfigDockerRepositoryCustomRepositoryOutputReference | ArtifactRegistryRepositoryRemoteRepositoryConfigDockerRepositoryCustomRepository): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    uri: {
-      value: cdktn.stringToHclTerraform(struct!.uri),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ArtifactRegistryRepositoryRemoteRepositoryConfigDockerRepositoryCustomRepositoryOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ArtifactRegistryRepositoryRemoteRepositoryConfigDockerRepositoryCustomRepository | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._uri !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.uri = this._uri;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ArtifactRegistryRepositoryRemoteRepositoryConfigDockerRepositoryCustomRepository | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._uri = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._uri = value.uri;
-    }
-  }
-
-  // uri - computed: false, optional: true, required: false
-  private _uri?: string; 
-  public get uri() {
-    return this.getStringAttribute('uri');
-  }
-  public set uri(value: string) {
-    this._uri = value;
-  }
-  public resetUri() {
-    this._uri = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get uriInput() {
-    return this._uri;
-  }
+export function artifactRegistryRepositoryRemoteRepositoryConfigDockerRepositoryCustomRepositoryToHclTerraform(struct?: ArtifactRegistryRepositoryRemoteRepositoryConfigNpmRepositoryCustomRepositoryOutputReference | ArtifactRegistryRepositoryRemoteRepositoryConfigDockerRepositoryCustomRepository): any {
+  return artifactRegistryRepositoryRemoteRepositoryConfigNpmRepositoryCustomRepositoryToHclTerraform(struct);
 }
 export interface ArtifactRegistryRepositoryRemoteRepositoryConfigDockerRepository {
   /**
@@ -1481,111 +1411,12 @@ export interface ArtifactRegistryRepositoryRemoteRepositoryConfigDockerRepositor
   readonly customRepository?: ArtifactRegistryRepositoryRemoteRepositoryConfigDockerRepositoryCustomRepository;
 }
 
-export function artifactRegistryRepositoryRemoteRepositoryConfigDockerRepositoryToTerraform(struct?: ArtifactRegistryRepositoryRemoteRepositoryConfigDockerRepositoryOutputReference | ArtifactRegistryRepositoryRemoteRepositoryConfigDockerRepository): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    public_repository: cdktn.stringToTerraform(struct!.publicRepository),
-    custom_repository: artifactRegistryRepositoryRemoteRepositoryConfigDockerRepositoryCustomRepositoryToTerraform(struct!.customRepository),
-  }
+export function artifactRegistryRepositoryRemoteRepositoryConfigDockerRepositoryToTerraform(struct?: ArtifactRegistryRepositoryRemoteRepositoryConfigNpmRepositoryOutputReference | ArtifactRegistryRepositoryRemoteRepositoryConfigDockerRepository): any {
+  return artifactRegistryRepositoryRemoteRepositoryConfigNpmRepositoryToTerraform(struct);
 }
 
-
-export function artifactRegistryRepositoryRemoteRepositoryConfigDockerRepositoryToHclTerraform(struct?: ArtifactRegistryRepositoryRemoteRepositoryConfigDockerRepositoryOutputReference | ArtifactRegistryRepositoryRemoteRepositoryConfigDockerRepository): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    public_repository: {
-      value: cdktn.stringToHclTerraform(struct!.publicRepository),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    custom_repository: {
-      value: artifactRegistryRepositoryRemoteRepositoryConfigDockerRepositoryCustomRepositoryToHclTerraform(struct!.customRepository),
-      isBlock: true,
-      type: "list",
-      storageClassType: "ArtifactRegistryRepositoryRemoteRepositoryConfigDockerRepositoryCustomRepositoryList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ArtifactRegistryRepositoryRemoteRepositoryConfigDockerRepositoryOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ArtifactRegistryRepositoryRemoteRepositoryConfigDockerRepository | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._publicRepository !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.publicRepository = this._publicRepository;
-    }
-    if (this._customRepository?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.customRepository = this._customRepository?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ArtifactRegistryRepositoryRemoteRepositoryConfigDockerRepository | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._publicRepository = undefined;
-      this._customRepository.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._publicRepository = value.publicRepository;
-      this._customRepository.internalValue = value.customRepository;
-    }
-  }
-
-  // public_repository - computed: false, optional: true, required: false
-  private _publicRepository?: string; 
-  public get publicRepository() {
-    return this.getStringAttribute('public_repository');
-  }
-  public set publicRepository(value: string) {
-    this._publicRepository = value;
-  }
-  public resetPublicRepository() {
-    this._publicRepository = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get publicRepositoryInput() {
-    return this._publicRepository;
-  }
-
-  // custom_repository - computed: false, optional: true, required: false
-  private _customRepository = new ArtifactRegistryRepositoryRemoteRepositoryConfigDockerRepositoryCustomRepositoryOutputReference(this, "custom_repository");
-  public get customRepository() {
-    return this._customRepository;
-  }
-  public putCustomRepository(value: ArtifactRegistryRepositoryRemoteRepositoryConfigDockerRepositoryCustomRepository) {
-    this._customRepository.internalValue = value;
-  }
-  public resetCustomRepository() {
-    this._customRepository.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get customRepositoryInput() {
-    return this._customRepository.internalValue;
-  }
+export function artifactRegistryRepositoryRemoteRepositoryConfigDockerRepositoryToHclTerraform(struct?: ArtifactRegistryRepositoryRemoteRepositoryConfigNpmRepositoryOutputReference | ArtifactRegistryRepositoryRemoteRepositoryConfigDockerRepository): any {
+  return artifactRegistryRepositoryRemoteRepositoryConfigNpmRepositoryToHclTerraform(struct);
 }
 export interface ArtifactRegistryRepositoryRemoteRepositoryConfigMavenRepositoryCustomRepository {
   /**
@@ -1596,82 +1427,12 @@ export interface ArtifactRegistryRepositoryRemoteRepositoryConfigMavenRepository
   readonly uri?: string;
 }
 
-export function artifactRegistryRepositoryRemoteRepositoryConfigMavenRepositoryCustomRepositoryToTerraform(struct?: ArtifactRegistryRepositoryRemoteRepositoryConfigMavenRepositoryCustomRepositoryOutputReference | ArtifactRegistryRepositoryRemoteRepositoryConfigMavenRepositoryCustomRepository): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    uri: cdktn.stringToTerraform(struct!.uri),
-  }
+export function artifactRegistryRepositoryRemoteRepositoryConfigMavenRepositoryCustomRepositoryToTerraform(struct?: ArtifactRegistryRepositoryRemoteRepositoryConfigNpmRepositoryCustomRepositoryOutputReference | ArtifactRegistryRepositoryRemoteRepositoryConfigMavenRepositoryCustomRepository): any {
+  return artifactRegistryRepositoryRemoteRepositoryConfigNpmRepositoryCustomRepositoryToTerraform(struct);
 }
 
-
-export function artifactRegistryRepositoryRemoteRepositoryConfigMavenRepositoryCustomRepositoryToHclTerraform(struct?: ArtifactRegistryRepositoryRemoteRepositoryConfigMavenRepositoryCustomRepositoryOutputReference | ArtifactRegistryRepositoryRemoteRepositoryConfigMavenRepositoryCustomRepository): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    uri: {
-      value: cdktn.stringToHclTerraform(struct!.uri),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ArtifactRegistryRepositoryRemoteRepositoryConfigMavenRepositoryCustomRepositoryOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ArtifactRegistryRepositoryRemoteRepositoryConfigMavenRepositoryCustomRepository | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._uri !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.uri = this._uri;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ArtifactRegistryRepositoryRemoteRepositoryConfigMavenRepositoryCustomRepository | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._uri = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._uri = value.uri;
-    }
-  }
-
-  // uri - computed: false, optional: true, required: false
-  private _uri?: string; 
-  public get uri() {
-    return this.getStringAttribute('uri');
-  }
-  public set uri(value: string) {
-    this._uri = value;
-  }
-  public resetUri() {
-    this._uri = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get uriInput() {
-    return this._uri;
-  }
+export function artifactRegistryRepositoryRemoteRepositoryConfigMavenRepositoryCustomRepositoryToHclTerraform(struct?: ArtifactRegistryRepositoryRemoteRepositoryConfigNpmRepositoryCustomRepositoryOutputReference | ArtifactRegistryRepositoryRemoteRepositoryConfigMavenRepositoryCustomRepository): any {
+  return artifactRegistryRepositoryRemoteRepositoryConfigNpmRepositoryCustomRepositoryToHclTerraform(struct);
 }
 export interface ArtifactRegistryRepositoryRemoteRepositoryConfigMavenRepository {
   /**
@@ -1688,111 +1449,12 @@ export interface ArtifactRegistryRepositoryRemoteRepositoryConfigMavenRepository
   readonly customRepository?: ArtifactRegistryRepositoryRemoteRepositoryConfigMavenRepositoryCustomRepository;
 }
 
-export function artifactRegistryRepositoryRemoteRepositoryConfigMavenRepositoryToTerraform(struct?: ArtifactRegistryRepositoryRemoteRepositoryConfigMavenRepositoryOutputReference | ArtifactRegistryRepositoryRemoteRepositoryConfigMavenRepository): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    public_repository: cdktn.stringToTerraform(struct!.publicRepository),
-    custom_repository: artifactRegistryRepositoryRemoteRepositoryConfigMavenRepositoryCustomRepositoryToTerraform(struct!.customRepository),
-  }
+export function artifactRegistryRepositoryRemoteRepositoryConfigMavenRepositoryToTerraform(struct?: ArtifactRegistryRepositoryRemoteRepositoryConfigNpmRepositoryOutputReference | ArtifactRegistryRepositoryRemoteRepositoryConfigMavenRepository): any {
+  return artifactRegistryRepositoryRemoteRepositoryConfigNpmRepositoryToTerraform(struct);
 }
 
-
-export function artifactRegistryRepositoryRemoteRepositoryConfigMavenRepositoryToHclTerraform(struct?: ArtifactRegistryRepositoryRemoteRepositoryConfigMavenRepositoryOutputReference | ArtifactRegistryRepositoryRemoteRepositoryConfigMavenRepository): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    public_repository: {
-      value: cdktn.stringToHclTerraform(struct!.publicRepository),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    custom_repository: {
-      value: artifactRegistryRepositoryRemoteRepositoryConfigMavenRepositoryCustomRepositoryToHclTerraform(struct!.customRepository),
-      isBlock: true,
-      type: "list",
-      storageClassType: "ArtifactRegistryRepositoryRemoteRepositoryConfigMavenRepositoryCustomRepositoryList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ArtifactRegistryRepositoryRemoteRepositoryConfigMavenRepositoryOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ArtifactRegistryRepositoryRemoteRepositoryConfigMavenRepository | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._publicRepository !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.publicRepository = this._publicRepository;
-    }
-    if (this._customRepository?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.customRepository = this._customRepository?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ArtifactRegistryRepositoryRemoteRepositoryConfigMavenRepository | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._publicRepository = undefined;
-      this._customRepository.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._publicRepository = value.publicRepository;
-      this._customRepository.internalValue = value.customRepository;
-    }
-  }
-
-  // public_repository - computed: false, optional: true, required: false
-  private _publicRepository?: string; 
-  public get publicRepository() {
-    return this.getStringAttribute('public_repository');
-  }
-  public set publicRepository(value: string) {
-    this._publicRepository = value;
-  }
-  public resetPublicRepository() {
-    this._publicRepository = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get publicRepositoryInput() {
-    return this._publicRepository;
-  }
-
-  // custom_repository - computed: false, optional: true, required: false
-  private _customRepository = new ArtifactRegistryRepositoryRemoteRepositoryConfigMavenRepositoryCustomRepositoryOutputReference(this, "custom_repository");
-  public get customRepository() {
-    return this._customRepository;
-  }
-  public putCustomRepository(value: ArtifactRegistryRepositoryRemoteRepositoryConfigMavenRepositoryCustomRepository) {
-    this._customRepository.internalValue = value;
-  }
-  public resetCustomRepository() {
-    this._customRepository.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get customRepositoryInput() {
-    return this._customRepository.internalValue;
-  }
+export function artifactRegistryRepositoryRemoteRepositoryConfigMavenRepositoryToHclTerraform(struct?: ArtifactRegistryRepositoryRemoteRepositoryConfigNpmRepositoryOutputReference | ArtifactRegistryRepositoryRemoteRepositoryConfigMavenRepository): any {
+  return artifactRegistryRepositoryRemoteRepositoryConfigNpmRepositoryToHclTerraform(struct);
 }
 export interface ArtifactRegistryRepositoryRemoteRepositoryConfigNoCache {
 }
@@ -2059,82 +1721,12 @@ export interface ArtifactRegistryRepositoryRemoteRepositoryConfigPythonRepositor
   readonly uri?: string;
 }
 
-export function artifactRegistryRepositoryRemoteRepositoryConfigPythonRepositoryCustomRepositoryToTerraform(struct?: ArtifactRegistryRepositoryRemoteRepositoryConfigPythonRepositoryCustomRepositoryOutputReference | ArtifactRegistryRepositoryRemoteRepositoryConfigPythonRepositoryCustomRepository): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    uri: cdktn.stringToTerraform(struct!.uri),
-  }
+export function artifactRegistryRepositoryRemoteRepositoryConfigPythonRepositoryCustomRepositoryToTerraform(struct?: ArtifactRegistryRepositoryRemoteRepositoryConfigNpmRepositoryCustomRepositoryOutputReference | ArtifactRegistryRepositoryRemoteRepositoryConfigPythonRepositoryCustomRepository): any {
+  return artifactRegistryRepositoryRemoteRepositoryConfigNpmRepositoryCustomRepositoryToTerraform(struct);
 }
 
-
-export function artifactRegistryRepositoryRemoteRepositoryConfigPythonRepositoryCustomRepositoryToHclTerraform(struct?: ArtifactRegistryRepositoryRemoteRepositoryConfigPythonRepositoryCustomRepositoryOutputReference | ArtifactRegistryRepositoryRemoteRepositoryConfigPythonRepositoryCustomRepository): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    uri: {
-      value: cdktn.stringToHclTerraform(struct!.uri),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ArtifactRegistryRepositoryRemoteRepositoryConfigPythonRepositoryCustomRepositoryOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ArtifactRegistryRepositoryRemoteRepositoryConfigPythonRepositoryCustomRepository | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._uri !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.uri = this._uri;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ArtifactRegistryRepositoryRemoteRepositoryConfigPythonRepositoryCustomRepository | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._uri = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._uri = value.uri;
-    }
-  }
-
-  // uri - computed: false, optional: true, required: false
-  private _uri?: string; 
-  public get uri() {
-    return this.getStringAttribute('uri');
-  }
-  public set uri(value: string) {
-    this._uri = value;
-  }
-  public resetUri() {
-    this._uri = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get uriInput() {
-    return this._uri;
-  }
+export function artifactRegistryRepositoryRemoteRepositoryConfigPythonRepositoryCustomRepositoryToHclTerraform(struct?: ArtifactRegistryRepositoryRemoteRepositoryConfigNpmRepositoryCustomRepositoryOutputReference | ArtifactRegistryRepositoryRemoteRepositoryConfigPythonRepositoryCustomRepository): any {
+  return artifactRegistryRepositoryRemoteRepositoryConfigNpmRepositoryCustomRepositoryToHclTerraform(struct);
 }
 export interface ArtifactRegistryRepositoryRemoteRepositoryConfigPythonRepository {
   /**
@@ -2151,111 +1743,12 @@ export interface ArtifactRegistryRepositoryRemoteRepositoryConfigPythonRepositor
   readonly customRepository?: ArtifactRegistryRepositoryRemoteRepositoryConfigPythonRepositoryCustomRepository;
 }
 
-export function artifactRegistryRepositoryRemoteRepositoryConfigPythonRepositoryToTerraform(struct?: ArtifactRegistryRepositoryRemoteRepositoryConfigPythonRepositoryOutputReference | ArtifactRegistryRepositoryRemoteRepositoryConfigPythonRepository): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    public_repository: cdktn.stringToTerraform(struct!.publicRepository),
-    custom_repository: artifactRegistryRepositoryRemoteRepositoryConfigPythonRepositoryCustomRepositoryToTerraform(struct!.customRepository),
-  }
+export function artifactRegistryRepositoryRemoteRepositoryConfigPythonRepositoryToTerraform(struct?: ArtifactRegistryRepositoryRemoteRepositoryConfigNpmRepositoryOutputReference | ArtifactRegistryRepositoryRemoteRepositoryConfigPythonRepository): any {
+  return artifactRegistryRepositoryRemoteRepositoryConfigNpmRepositoryToTerraform(struct);
 }
 
-
-export function artifactRegistryRepositoryRemoteRepositoryConfigPythonRepositoryToHclTerraform(struct?: ArtifactRegistryRepositoryRemoteRepositoryConfigPythonRepositoryOutputReference | ArtifactRegistryRepositoryRemoteRepositoryConfigPythonRepository): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    public_repository: {
-      value: cdktn.stringToHclTerraform(struct!.publicRepository),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    custom_repository: {
-      value: artifactRegistryRepositoryRemoteRepositoryConfigPythonRepositoryCustomRepositoryToHclTerraform(struct!.customRepository),
-      isBlock: true,
-      type: "list",
-      storageClassType: "ArtifactRegistryRepositoryRemoteRepositoryConfigPythonRepositoryCustomRepositoryList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ArtifactRegistryRepositoryRemoteRepositoryConfigPythonRepositoryOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ArtifactRegistryRepositoryRemoteRepositoryConfigPythonRepository | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._publicRepository !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.publicRepository = this._publicRepository;
-    }
-    if (this._customRepository?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.customRepository = this._customRepository?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ArtifactRegistryRepositoryRemoteRepositoryConfigPythonRepository | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._publicRepository = undefined;
-      this._customRepository.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._publicRepository = value.publicRepository;
-      this._customRepository.internalValue = value.customRepository;
-    }
-  }
-
-  // public_repository - computed: false, optional: true, required: false
-  private _publicRepository?: string; 
-  public get publicRepository() {
-    return this.getStringAttribute('public_repository');
-  }
-  public set publicRepository(value: string) {
-    this._publicRepository = value;
-  }
-  public resetPublicRepository() {
-    this._publicRepository = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get publicRepositoryInput() {
-    return this._publicRepository;
-  }
-
-  // custom_repository - computed: false, optional: true, required: false
-  private _customRepository = new ArtifactRegistryRepositoryRemoteRepositoryConfigPythonRepositoryCustomRepositoryOutputReference(this, "custom_repository");
-  public get customRepository() {
-    return this._customRepository;
-  }
-  public putCustomRepository(value: ArtifactRegistryRepositoryRemoteRepositoryConfigPythonRepositoryCustomRepository) {
-    this._customRepository.internalValue = value;
-  }
-  public resetCustomRepository() {
-    this._customRepository.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get customRepositoryInput() {
-    return this._customRepository.internalValue;
-  }
+export function artifactRegistryRepositoryRemoteRepositoryConfigPythonRepositoryToHclTerraform(struct?: ArtifactRegistryRepositoryRemoteRepositoryConfigNpmRepositoryOutputReference | ArtifactRegistryRepositoryRemoteRepositoryConfigPythonRepository): any {
+  return artifactRegistryRepositoryRemoteRepositoryConfigNpmRepositoryToHclTerraform(struct);
 }
 export interface ArtifactRegistryRepositoryRemoteRepositoryConfigUpstreamCredentialsUsernamePasswordCredentials {
   /**
@@ -2481,105 +1974,12 @@ export interface ArtifactRegistryRepositoryRemoteRepositoryConfigYumRepositoryPu
   readonly repositoryPath: string;
 }
 
-export function artifactRegistryRepositoryRemoteRepositoryConfigYumRepositoryPublicRepositoryToTerraform(struct?: ArtifactRegistryRepositoryRemoteRepositoryConfigYumRepositoryPublicRepositoryOutputReference | ArtifactRegistryRepositoryRemoteRepositoryConfigYumRepositoryPublicRepository): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    repository_base: cdktn.stringToTerraform(struct!.repositoryBase),
-    repository_path: cdktn.stringToTerraform(struct!.repositoryPath),
-  }
+export function artifactRegistryRepositoryRemoteRepositoryConfigYumRepositoryPublicRepositoryToTerraform(struct?: ArtifactRegistryRepositoryRemoteRepositoryConfigAptRepositoryPublicRepositoryOutputReference | ArtifactRegistryRepositoryRemoteRepositoryConfigYumRepositoryPublicRepository): any {
+  return artifactRegistryRepositoryRemoteRepositoryConfigAptRepositoryPublicRepositoryToTerraform(struct);
 }
 
-
-export function artifactRegistryRepositoryRemoteRepositoryConfigYumRepositoryPublicRepositoryToHclTerraform(struct?: ArtifactRegistryRepositoryRemoteRepositoryConfigYumRepositoryPublicRepositoryOutputReference | ArtifactRegistryRepositoryRemoteRepositoryConfigYumRepositoryPublicRepository): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    repository_base: {
-      value: cdktn.stringToHclTerraform(struct!.repositoryBase),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    repository_path: {
-      value: cdktn.stringToHclTerraform(struct!.repositoryPath),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ArtifactRegistryRepositoryRemoteRepositoryConfigYumRepositoryPublicRepositoryOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ArtifactRegistryRepositoryRemoteRepositoryConfigYumRepositoryPublicRepository | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._repositoryBase !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.repositoryBase = this._repositoryBase;
-    }
-    if (this._repositoryPath !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.repositoryPath = this._repositoryPath;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ArtifactRegistryRepositoryRemoteRepositoryConfigYumRepositoryPublicRepository | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._repositoryBase = undefined;
-      this._repositoryPath = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._repositoryBase = value.repositoryBase;
-      this._repositoryPath = value.repositoryPath;
-    }
-  }
-
-  // repository_base - computed: false, optional: false, required: true
-  private _repositoryBase?: string; 
-  public get repositoryBase() {
-    return this.getStringAttribute('repository_base');
-  }
-  public set repositoryBase(value: string) {
-    this._repositoryBase = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get repositoryBaseInput() {
-    return this._repositoryBase;
-  }
-
-  // repository_path - computed: false, optional: false, required: true
-  private _repositoryPath?: string; 
-  public get repositoryPath() {
-    return this.getStringAttribute('repository_path');
-  }
-  public set repositoryPath(value: string) {
-    this._repositoryPath = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get repositoryPathInput() {
-    return this._repositoryPath;
-  }
+export function artifactRegistryRepositoryRemoteRepositoryConfigYumRepositoryPublicRepositoryToHclTerraform(struct?: ArtifactRegistryRepositoryRemoteRepositoryConfigAptRepositoryPublicRepositoryOutputReference | ArtifactRegistryRepositoryRemoteRepositoryConfigYumRepositoryPublicRepository): any {
+  return artifactRegistryRepositoryRemoteRepositoryConfigAptRepositoryPublicRepositoryToHclTerraform(struct);
 }
 export interface ArtifactRegistryRepositoryRemoteRepositoryConfigYumRepository {
   /**
@@ -2590,82 +1990,12 @@ export interface ArtifactRegistryRepositoryRemoteRepositoryConfigYumRepository {
   readonly publicRepository?: ArtifactRegistryRepositoryRemoteRepositoryConfigYumRepositoryPublicRepository;
 }
 
-export function artifactRegistryRepositoryRemoteRepositoryConfigYumRepositoryToTerraform(struct?: ArtifactRegistryRepositoryRemoteRepositoryConfigYumRepositoryOutputReference | ArtifactRegistryRepositoryRemoteRepositoryConfigYumRepository): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    public_repository: artifactRegistryRepositoryRemoteRepositoryConfigYumRepositoryPublicRepositoryToTerraform(struct!.publicRepository),
-  }
+export function artifactRegistryRepositoryRemoteRepositoryConfigYumRepositoryToTerraform(struct?: ArtifactRegistryRepositoryRemoteRepositoryConfigAptRepositoryOutputReference | ArtifactRegistryRepositoryRemoteRepositoryConfigYumRepository): any {
+  return artifactRegistryRepositoryRemoteRepositoryConfigAptRepositoryToTerraform(struct);
 }
 
-
-export function artifactRegistryRepositoryRemoteRepositoryConfigYumRepositoryToHclTerraform(struct?: ArtifactRegistryRepositoryRemoteRepositoryConfigYumRepositoryOutputReference | ArtifactRegistryRepositoryRemoteRepositoryConfigYumRepository): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    public_repository: {
-      value: artifactRegistryRepositoryRemoteRepositoryConfigYumRepositoryPublicRepositoryToHclTerraform(struct!.publicRepository),
-      isBlock: true,
-      type: "list",
-      storageClassType: "ArtifactRegistryRepositoryRemoteRepositoryConfigYumRepositoryPublicRepositoryList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ArtifactRegistryRepositoryRemoteRepositoryConfigYumRepositoryOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ArtifactRegistryRepositoryRemoteRepositoryConfigYumRepository | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._publicRepository?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.publicRepository = this._publicRepository?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ArtifactRegistryRepositoryRemoteRepositoryConfigYumRepository | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._publicRepository.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._publicRepository.internalValue = value.publicRepository;
-    }
-  }
-
-  // public_repository - computed: false, optional: true, required: false
-  private _publicRepository = new ArtifactRegistryRepositoryRemoteRepositoryConfigYumRepositoryPublicRepositoryOutputReference(this, "public_repository");
-  public get publicRepository() {
-    return this._publicRepository;
-  }
-  public putPublicRepository(value: ArtifactRegistryRepositoryRemoteRepositoryConfigYumRepositoryPublicRepository) {
-    this._publicRepository.internalValue = value;
-  }
-  public resetPublicRepository() {
-    this._publicRepository.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get publicRepositoryInput() {
-    return this._publicRepository.internalValue;
-  }
+export function artifactRegistryRepositoryRemoteRepositoryConfigYumRepositoryToHclTerraform(struct?: ArtifactRegistryRepositoryRemoteRepositoryConfigAptRepositoryOutputReference | ArtifactRegistryRepositoryRemoteRepositoryConfigYumRepository): any {
+  return artifactRegistryRepositoryRemoteRepositoryConfigAptRepositoryToHclTerraform(struct);
 }
 export interface ArtifactRegistryRepositoryRemoteRepositoryConfig {
   /**
@@ -2747,13 +2077,13 @@ export function artifactRegistryRepositoryRemoteRepositoryConfigToTerraform(stru
     disable_upstream_validation: cdktn.booleanToTerraform(struct!.disableUpstreamValidation),
     apt_repository: artifactRegistryRepositoryRemoteRepositoryConfigAptRepositoryToTerraform(struct!.aptRepository),
     common_repository: artifactRegistryRepositoryRemoteRepositoryConfigCommonRepositoryToTerraform(struct!.commonRepository),
-    docker_repository: artifactRegistryRepositoryRemoteRepositoryConfigDockerRepositoryToTerraform(struct!.dockerRepository),
-    maven_repository: artifactRegistryRepositoryRemoteRepositoryConfigMavenRepositoryToTerraform(struct!.mavenRepository),
+    docker_repository: artifactRegistryRepositoryRemoteRepositoryConfigNpmRepositoryToTerraform(struct!.dockerRepository),
+    maven_repository: artifactRegistryRepositoryRemoteRepositoryConfigNpmRepositoryToTerraform(struct!.mavenRepository),
     no_cache: artifactRegistryRepositoryRemoteRepositoryConfigNoCacheToTerraform(struct!.noCache),
     npm_repository: artifactRegistryRepositoryRemoteRepositoryConfigNpmRepositoryToTerraform(struct!.npmRepository),
-    python_repository: artifactRegistryRepositoryRemoteRepositoryConfigPythonRepositoryToTerraform(struct!.pythonRepository),
+    python_repository: artifactRegistryRepositoryRemoteRepositoryConfigNpmRepositoryToTerraform(struct!.pythonRepository),
     upstream_credentials: artifactRegistryRepositoryRemoteRepositoryConfigUpstreamCredentialsToTerraform(struct!.upstreamCredentials),
-    yum_repository: artifactRegistryRepositoryRemoteRepositoryConfigYumRepositoryToTerraform(struct!.yumRepository),
+    yum_repository: artifactRegistryRepositoryRemoteRepositoryConfigAptRepositoryToTerraform(struct!.yumRepository),
   }
 }
 
@@ -2789,16 +2119,16 @@ export function artifactRegistryRepositoryRemoteRepositoryConfigToHclTerraform(s
       storageClassType: "ArtifactRegistryRepositoryRemoteRepositoryConfigCommonRepositoryList",
     },
     docker_repository: {
-      value: artifactRegistryRepositoryRemoteRepositoryConfigDockerRepositoryToHclTerraform(struct!.dockerRepository),
+      value: artifactRegistryRepositoryRemoteRepositoryConfigNpmRepositoryToHclTerraform(struct!.dockerRepository),
       isBlock: true,
       type: "list",
-      storageClassType: "ArtifactRegistryRepositoryRemoteRepositoryConfigDockerRepositoryList",
+      storageClassType: "ArtifactRegistryRepositoryRemoteRepositoryConfigNpmRepositoryList",
     },
     maven_repository: {
-      value: artifactRegistryRepositoryRemoteRepositoryConfigMavenRepositoryToHclTerraform(struct!.mavenRepository),
+      value: artifactRegistryRepositoryRemoteRepositoryConfigNpmRepositoryToHclTerraform(struct!.mavenRepository),
       isBlock: true,
       type: "list",
-      storageClassType: "ArtifactRegistryRepositoryRemoteRepositoryConfigMavenRepositoryList",
+      storageClassType: "ArtifactRegistryRepositoryRemoteRepositoryConfigNpmRepositoryList",
     },
     no_cache: {
       value: artifactRegistryRepositoryRemoteRepositoryConfigNoCacheToHclTerraform(struct!.noCache),
@@ -2813,10 +2143,10 @@ export function artifactRegistryRepositoryRemoteRepositoryConfigToHclTerraform(s
       storageClassType: "ArtifactRegistryRepositoryRemoteRepositoryConfigNpmRepositoryList",
     },
     python_repository: {
-      value: artifactRegistryRepositoryRemoteRepositoryConfigPythonRepositoryToHclTerraform(struct!.pythonRepository),
+      value: artifactRegistryRepositoryRemoteRepositoryConfigNpmRepositoryToHclTerraform(struct!.pythonRepository),
       isBlock: true,
       type: "list",
-      storageClassType: "ArtifactRegistryRepositoryRemoteRepositoryConfigPythonRepositoryList",
+      storageClassType: "ArtifactRegistryRepositoryRemoteRepositoryConfigNpmRepositoryList",
     },
     upstream_credentials: {
       value: artifactRegistryRepositoryRemoteRepositoryConfigUpstreamCredentialsToHclTerraform(struct!.upstreamCredentials),
@@ -2825,10 +2155,10 @@ export function artifactRegistryRepositoryRemoteRepositoryConfigToHclTerraform(s
       storageClassType: "ArtifactRegistryRepositoryRemoteRepositoryConfigUpstreamCredentialsList",
     },
     yum_repository: {
-      value: artifactRegistryRepositoryRemoteRepositoryConfigYumRepositoryToHclTerraform(struct!.yumRepository),
+      value: artifactRegistryRepositoryRemoteRepositoryConfigAptRepositoryToHclTerraform(struct!.yumRepository),
       isBlock: true,
       type: "list",
-      storageClassType: "ArtifactRegistryRepositoryRemoteRepositoryConfigYumRepositoryList",
+      storageClassType: "ArtifactRegistryRepositoryRemoteRepositoryConfigAptRepositoryList",
     },
   };
 
@@ -2993,7 +2323,7 @@ export class ArtifactRegistryRepositoryRemoteRepositoryConfigOutputReference ext
   }
 
   // docker_repository - computed: false, optional: true, required: false
-  private _dockerRepository = new ArtifactRegistryRepositoryRemoteRepositoryConfigDockerRepositoryOutputReference(this, "docker_repository");
+  private _dockerRepository = new ArtifactRegistryRepositoryRemoteRepositoryConfigNpmRepositoryOutputReference(this, "docker_repository");
   public get dockerRepository() {
     return this._dockerRepository;
   }
@@ -3004,12 +2334,12 @@ export class ArtifactRegistryRepositoryRemoteRepositoryConfigOutputReference ext
     this._dockerRepository.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get dockerRepositoryInput() {
+  public get dockerRepositoryInput(): ArtifactRegistryRepositoryRemoteRepositoryConfigDockerRepository | undefined {
     return this._dockerRepository.internalValue;
   }
 
   // maven_repository - computed: false, optional: true, required: false
-  private _mavenRepository = new ArtifactRegistryRepositoryRemoteRepositoryConfigMavenRepositoryOutputReference(this, "maven_repository");
+  private _mavenRepository = new ArtifactRegistryRepositoryRemoteRepositoryConfigNpmRepositoryOutputReference(this, "maven_repository");
   public get mavenRepository() {
     return this._mavenRepository;
   }
@@ -3020,7 +2350,7 @@ export class ArtifactRegistryRepositoryRemoteRepositoryConfigOutputReference ext
     this._mavenRepository.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get mavenRepositoryInput() {
+  public get mavenRepositoryInput(): ArtifactRegistryRepositoryRemoteRepositoryConfigMavenRepository | undefined {
     return this._mavenRepository.internalValue;
   }
 
@@ -3057,7 +2387,7 @@ export class ArtifactRegistryRepositoryRemoteRepositoryConfigOutputReference ext
   }
 
   // python_repository - computed: false, optional: true, required: false
-  private _pythonRepository = new ArtifactRegistryRepositoryRemoteRepositoryConfigPythonRepositoryOutputReference(this, "python_repository");
+  private _pythonRepository = new ArtifactRegistryRepositoryRemoteRepositoryConfigNpmRepositoryOutputReference(this, "python_repository");
   public get pythonRepository() {
     return this._pythonRepository;
   }
@@ -3068,7 +2398,7 @@ export class ArtifactRegistryRepositoryRemoteRepositoryConfigOutputReference ext
     this._pythonRepository.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get pythonRepositoryInput() {
+  public get pythonRepositoryInput(): ArtifactRegistryRepositoryRemoteRepositoryConfigPythonRepository | undefined {
     return this._pythonRepository.internalValue;
   }
 
@@ -3089,7 +2419,7 @@ export class ArtifactRegistryRepositoryRemoteRepositoryConfigOutputReference ext
   }
 
   // yum_repository - computed: false, optional: true, required: false
-  private _yumRepository = new ArtifactRegistryRepositoryRemoteRepositoryConfigYumRepositoryOutputReference(this, "yum_repository");
+  private _yumRepository = new ArtifactRegistryRepositoryRemoteRepositoryConfigAptRepositoryOutputReference(this, "yum_repository");
   public get yumRepository() {
     return this._yumRepository;
   }
@@ -3100,7 +2430,7 @@ export class ArtifactRegistryRepositoryRemoteRepositoryConfigOutputReference ext
     this._yumRepository.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get yumRepositoryInput() {
+  public get yumRepositoryInput(): ArtifactRegistryRepositoryRemoteRepositoryConfigYumRepository | undefined {
     return this._yumRepository.internalValue;
   }
 }

@@ -572,108 +572,12 @@ export interface StorageTransferJobReplicationSpecGcsDataSink {
   readonly path?: string;
 }
 
-export function storageTransferJobReplicationSpecGcsDataSinkToTerraform(struct?: StorageTransferJobReplicationSpecGcsDataSinkOutputReference | StorageTransferJobReplicationSpecGcsDataSink): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    bucket_name: cdktn.stringToTerraform(struct!.bucketName),
-    path: cdktn.stringToTerraform(struct!.path),
-  }
+export function storageTransferJobReplicationSpecGcsDataSinkToTerraform(struct?: StorageTransferJobTransferSpecGcsDataSinkOutputReference | StorageTransferJobReplicationSpecGcsDataSink): any {
+  return storageTransferJobTransferSpecGcsDataSinkToTerraform(struct);
 }
 
-
-export function storageTransferJobReplicationSpecGcsDataSinkToHclTerraform(struct?: StorageTransferJobReplicationSpecGcsDataSinkOutputReference | StorageTransferJobReplicationSpecGcsDataSink): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    bucket_name: {
-      value: cdktn.stringToHclTerraform(struct!.bucketName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    path: {
-      value: cdktn.stringToHclTerraform(struct!.path),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class StorageTransferJobReplicationSpecGcsDataSinkOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): StorageTransferJobReplicationSpecGcsDataSink | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._bucketName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bucketName = this._bucketName;
-    }
-    if (this._path !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.path = this._path;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: StorageTransferJobReplicationSpecGcsDataSink | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._bucketName = undefined;
-      this._path = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._bucketName = value.bucketName;
-      this._path = value.path;
-    }
-  }
-
-  // bucket_name - computed: false, optional: false, required: true
-  private _bucketName?: string; 
-  public get bucketName() {
-    return this.getStringAttribute('bucket_name');
-  }
-  public set bucketName(value: string) {
-    this._bucketName = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bucketNameInput() {
-    return this._bucketName;
-  }
-
-  // path - computed: false, optional: true, required: false
-  private _path?: string; 
-  public get path() {
-    return this.getStringAttribute('path');
-  }
-  public set path(value: string) {
-    this._path = value;
-  }
-  public resetPath() {
-    this._path = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get pathInput() {
-    return this._path;
-  }
+export function storageTransferJobReplicationSpecGcsDataSinkToHclTerraform(struct?: StorageTransferJobTransferSpecGcsDataSinkOutputReference | StorageTransferJobReplicationSpecGcsDataSink): any {
+  return storageTransferJobTransferSpecGcsDataSinkToHclTerraform(struct);
 }
 export interface StorageTransferJobReplicationSpecGcsDataSource {
   /**
@@ -690,108 +594,12 @@ export interface StorageTransferJobReplicationSpecGcsDataSource {
   readonly path?: string;
 }
 
-export function storageTransferJobReplicationSpecGcsDataSourceToTerraform(struct?: StorageTransferJobReplicationSpecGcsDataSourceOutputReference | StorageTransferJobReplicationSpecGcsDataSource): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    bucket_name: cdktn.stringToTerraform(struct!.bucketName),
-    path: cdktn.stringToTerraform(struct!.path),
-  }
+export function storageTransferJobReplicationSpecGcsDataSourceToTerraform(struct?: StorageTransferJobTransferSpecGcsDataSinkOutputReference | StorageTransferJobReplicationSpecGcsDataSource): any {
+  return storageTransferJobTransferSpecGcsDataSinkToTerraform(struct);
 }
 
-
-export function storageTransferJobReplicationSpecGcsDataSourceToHclTerraform(struct?: StorageTransferJobReplicationSpecGcsDataSourceOutputReference | StorageTransferJobReplicationSpecGcsDataSource): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    bucket_name: {
-      value: cdktn.stringToHclTerraform(struct!.bucketName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    path: {
-      value: cdktn.stringToHclTerraform(struct!.path),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class StorageTransferJobReplicationSpecGcsDataSourceOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): StorageTransferJobReplicationSpecGcsDataSource | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._bucketName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bucketName = this._bucketName;
-    }
-    if (this._path !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.path = this._path;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: StorageTransferJobReplicationSpecGcsDataSource | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._bucketName = undefined;
-      this._path = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._bucketName = value.bucketName;
-      this._path = value.path;
-    }
-  }
-
-  // bucket_name - computed: false, optional: false, required: true
-  private _bucketName?: string; 
-  public get bucketName() {
-    return this.getStringAttribute('bucket_name');
-  }
-  public set bucketName(value: string) {
-    this._bucketName = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bucketNameInput() {
-    return this._bucketName;
-  }
-
-  // path - computed: false, optional: true, required: false
-  private _path?: string; 
-  public get path() {
-    return this.getStringAttribute('path');
-  }
-  public set path(value: string) {
-    this._path = value;
-  }
-  public resetPath() {
-    this._path = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get pathInput() {
-    return this._path;
-  }
+export function storageTransferJobReplicationSpecGcsDataSourceToHclTerraform(struct?: StorageTransferJobTransferSpecGcsDataSinkOutputReference | StorageTransferJobReplicationSpecGcsDataSource): any {
+  return storageTransferJobTransferSpecGcsDataSinkToHclTerraform(struct);
 }
 export interface StorageTransferJobReplicationSpecObjectConditions {
   /**
@@ -832,227 +640,12 @@ export interface StorageTransferJobReplicationSpecObjectConditions {
   readonly minTimeElapsedSinceLastModification?: string;
 }
 
-export function storageTransferJobReplicationSpecObjectConditionsToTerraform(struct?: StorageTransferJobReplicationSpecObjectConditionsOutputReference | StorageTransferJobReplicationSpecObjectConditions): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    exclude_prefixes: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.excludePrefixes),
-    include_prefixes: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.includePrefixes),
-    last_modified_before: cdktn.stringToTerraform(struct!.lastModifiedBefore),
-    last_modified_since: cdktn.stringToTerraform(struct!.lastModifiedSince),
-    max_time_elapsed_since_last_modification: cdktn.stringToTerraform(struct!.maxTimeElapsedSinceLastModification),
-    min_time_elapsed_since_last_modification: cdktn.stringToTerraform(struct!.minTimeElapsedSinceLastModification),
-  }
+export function storageTransferJobReplicationSpecObjectConditionsToTerraform(struct?: StorageTransferJobTransferSpecObjectConditionsOutputReference | StorageTransferJobReplicationSpecObjectConditions): any {
+  return storageTransferJobTransferSpecObjectConditionsToTerraform(struct);
 }
 
-
-export function storageTransferJobReplicationSpecObjectConditionsToHclTerraform(struct?: StorageTransferJobReplicationSpecObjectConditionsOutputReference | StorageTransferJobReplicationSpecObjectConditions): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    exclude_prefixes: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.excludePrefixes),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    include_prefixes: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.includePrefixes),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    last_modified_before: {
-      value: cdktn.stringToHclTerraform(struct!.lastModifiedBefore),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    last_modified_since: {
-      value: cdktn.stringToHclTerraform(struct!.lastModifiedSince),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    max_time_elapsed_since_last_modification: {
-      value: cdktn.stringToHclTerraform(struct!.maxTimeElapsedSinceLastModification),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    min_time_elapsed_since_last_modification: {
-      value: cdktn.stringToHclTerraform(struct!.minTimeElapsedSinceLastModification),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class StorageTransferJobReplicationSpecObjectConditionsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): StorageTransferJobReplicationSpecObjectConditions | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._excludePrefixes !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.excludePrefixes = this._excludePrefixes;
-    }
-    if (this._includePrefixes !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.includePrefixes = this._includePrefixes;
-    }
-    if (this._lastModifiedBefore !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.lastModifiedBefore = this._lastModifiedBefore;
-    }
-    if (this._lastModifiedSince !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.lastModifiedSince = this._lastModifiedSince;
-    }
-    if (this._maxTimeElapsedSinceLastModification !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.maxTimeElapsedSinceLastModification = this._maxTimeElapsedSinceLastModification;
-    }
-    if (this._minTimeElapsedSinceLastModification !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.minTimeElapsedSinceLastModification = this._minTimeElapsedSinceLastModification;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: StorageTransferJobReplicationSpecObjectConditions | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._excludePrefixes = undefined;
-      this._includePrefixes = undefined;
-      this._lastModifiedBefore = undefined;
-      this._lastModifiedSince = undefined;
-      this._maxTimeElapsedSinceLastModification = undefined;
-      this._minTimeElapsedSinceLastModification = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._excludePrefixes = value.excludePrefixes;
-      this._includePrefixes = value.includePrefixes;
-      this._lastModifiedBefore = value.lastModifiedBefore;
-      this._lastModifiedSince = value.lastModifiedSince;
-      this._maxTimeElapsedSinceLastModification = value.maxTimeElapsedSinceLastModification;
-      this._minTimeElapsedSinceLastModification = value.minTimeElapsedSinceLastModification;
-    }
-  }
-
-  // exclude_prefixes - computed: false, optional: true, required: false
-  private _excludePrefixes?: string[]; 
-  public get excludePrefixes() {
-    return this.getListAttribute('exclude_prefixes');
-  }
-  public set excludePrefixes(value: string[]) {
-    this._excludePrefixes = value;
-  }
-  public resetExcludePrefixes() {
-    this._excludePrefixes = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get excludePrefixesInput() {
-    return this._excludePrefixes;
-  }
-
-  // include_prefixes - computed: false, optional: true, required: false
-  private _includePrefixes?: string[]; 
-  public get includePrefixes() {
-    return this.getListAttribute('include_prefixes');
-  }
-  public set includePrefixes(value: string[]) {
-    this._includePrefixes = value;
-  }
-  public resetIncludePrefixes() {
-    this._includePrefixes = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get includePrefixesInput() {
-    return this._includePrefixes;
-  }
-
-  // last_modified_before - computed: false, optional: true, required: false
-  private _lastModifiedBefore?: string; 
-  public get lastModifiedBefore() {
-    return this.getStringAttribute('last_modified_before');
-  }
-  public set lastModifiedBefore(value: string) {
-    this._lastModifiedBefore = value;
-  }
-  public resetLastModifiedBefore() {
-    this._lastModifiedBefore = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get lastModifiedBeforeInput() {
-    return this._lastModifiedBefore;
-  }
-
-  // last_modified_since - computed: false, optional: true, required: false
-  private _lastModifiedSince?: string; 
-  public get lastModifiedSince() {
-    return this.getStringAttribute('last_modified_since');
-  }
-  public set lastModifiedSince(value: string) {
-    this._lastModifiedSince = value;
-  }
-  public resetLastModifiedSince() {
-    this._lastModifiedSince = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get lastModifiedSinceInput() {
-    return this._lastModifiedSince;
-  }
-
-  // max_time_elapsed_since_last_modification - computed: false, optional: true, required: false
-  private _maxTimeElapsedSinceLastModification?: string; 
-  public get maxTimeElapsedSinceLastModification() {
-    return this.getStringAttribute('max_time_elapsed_since_last_modification');
-  }
-  public set maxTimeElapsedSinceLastModification(value: string) {
-    this._maxTimeElapsedSinceLastModification = value;
-  }
-  public resetMaxTimeElapsedSinceLastModification() {
-    this._maxTimeElapsedSinceLastModification = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get maxTimeElapsedSinceLastModificationInput() {
-    return this._maxTimeElapsedSinceLastModification;
-  }
-
-  // min_time_elapsed_since_last_modification - computed: false, optional: true, required: false
-  private _minTimeElapsedSinceLastModification?: string; 
-  public get minTimeElapsedSinceLastModification() {
-    return this.getStringAttribute('min_time_elapsed_since_last_modification');
-  }
-  public set minTimeElapsedSinceLastModification(value: string) {
-    this._minTimeElapsedSinceLastModification = value;
-  }
-  public resetMinTimeElapsedSinceLastModification() {
-    this._minTimeElapsedSinceLastModification = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get minTimeElapsedSinceLastModificationInput() {
-    return this._minTimeElapsedSinceLastModification;
-  }
+export function storageTransferJobReplicationSpecObjectConditionsToHclTerraform(struct?: StorageTransferJobTransferSpecObjectConditionsOutputReference | StorageTransferJobReplicationSpecObjectConditions): any {
+  return storageTransferJobTransferSpecObjectConditionsToHclTerraform(struct);
 }
 export interface StorageTransferJobReplicationSpecTransferOptionsMetadataOptions {
   /**
@@ -1111,314 +704,12 @@ export interface StorageTransferJobReplicationSpecTransferOptionsMetadataOptions
   readonly uid?: string;
 }
 
-export function storageTransferJobReplicationSpecTransferOptionsMetadataOptionsToTerraform(struct?: StorageTransferJobReplicationSpecTransferOptionsMetadataOptionsOutputReference | StorageTransferJobReplicationSpecTransferOptionsMetadataOptions): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    acl: cdktn.stringToTerraform(struct!.acl),
-    gid: cdktn.stringToTerraform(struct!.gid),
-    kms_key: cdktn.stringToTerraform(struct!.kmsKey),
-    mode: cdktn.stringToTerraform(struct!.mode),
-    storage_class: cdktn.stringToTerraform(struct!.storageClass),
-    symlink: cdktn.stringToTerraform(struct!.symlink),
-    temporary_hold: cdktn.stringToTerraform(struct!.temporaryHold),
-    time_created: cdktn.stringToTerraform(struct!.timeCreated),
-    uid: cdktn.stringToTerraform(struct!.uid),
-  }
+export function storageTransferJobReplicationSpecTransferOptionsMetadataOptionsToTerraform(struct?: StorageTransferJobTransferSpecTransferOptionsMetadataOptionsOutputReference | StorageTransferJobReplicationSpecTransferOptionsMetadataOptions): any {
+  return storageTransferJobTransferSpecTransferOptionsMetadataOptionsToTerraform(struct);
 }
 
-
-export function storageTransferJobReplicationSpecTransferOptionsMetadataOptionsToHclTerraform(struct?: StorageTransferJobReplicationSpecTransferOptionsMetadataOptionsOutputReference | StorageTransferJobReplicationSpecTransferOptionsMetadataOptions): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    acl: {
-      value: cdktn.stringToHclTerraform(struct!.acl),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    gid: {
-      value: cdktn.stringToHclTerraform(struct!.gid),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    kms_key: {
-      value: cdktn.stringToHclTerraform(struct!.kmsKey),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    mode: {
-      value: cdktn.stringToHclTerraform(struct!.mode),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    storage_class: {
-      value: cdktn.stringToHclTerraform(struct!.storageClass),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    symlink: {
-      value: cdktn.stringToHclTerraform(struct!.symlink),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    temporary_hold: {
-      value: cdktn.stringToHclTerraform(struct!.temporaryHold),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    time_created: {
-      value: cdktn.stringToHclTerraform(struct!.timeCreated),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    uid: {
-      value: cdktn.stringToHclTerraform(struct!.uid),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class StorageTransferJobReplicationSpecTransferOptionsMetadataOptionsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): StorageTransferJobReplicationSpecTransferOptionsMetadataOptions | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._acl !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.acl = this._acl;
-    }
-    if (this._gid !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.gid = this._gid;
-    }
-    if (this._kmsKey !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.kmsKey = this._kmsKey;
-    }
-    if (this._mode !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.mode = this._mode;
-    }
-    if (this._storageClass !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.storageClass = this._storageClass;
-    }
-    if (this._symlink !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.symlink = this._symlink;
-    }
-    if (this._temporaryHold !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.temporaryHold = this._temporaryHold;
-    }
-    if (this._timeCreated !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.timeCreated = this._timeCreated;
-    }
-    if (this._uid !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.uid = this._uid;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: StorageTransferJobReplicationSpecTransferOptionsMetadataOptions | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._acl = undefined;
-      this._gid = undefined;
-      this._kmsKey = undefined;
-      this._mode = undefined;
-      this._storageClass = undefined;
-      this._symlink = undefined;
-      this._temporaryHold = undefined;
-      this._timeCreated = undefined;
-      this._uid = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._acl = value.acl;
-      this._gid = value.gid;
-      this._kmsKey = value.kmsKey;
-      this._mode = value.mode;
-      this._storageClass = value.storageClass;
-      this._symlink = value.symlink;
-      this._temporaryHold = value.temporaryHold;
-      this._timeCreated = value.timeCreated;
-      this._uid = value.uid;
-    }
-  }
-
-  // acl - computed: false, optional: true, required: false
-  private _acl?: string; 
-  public get acl() {
-    return this.getStringAttribute('acl');
-  }
-  public set acl(value: string) {
-    this._acl = value;
-  }
-  public resetAcl() {
-    this._acl = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get aclInput() {
-    return this._acl;
-  }
-
-  // gid - computed: false, optional: true, required: false
-  private _gid?: string; 
-  public get gid() {
-    return this.getStringAttribute('gid');
-  }
-  public set gid(value: string) {
-    this._gid = value;
-  }
-  public resetGid() {
-    this._gid = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get gidInput() {
-    return this._gid;
-  }
-
-  // kms_key - computed: false, optional: true, required: false
-  private _kmsKey?: string; 
-  public get kmsKey() {
-    return this.getStringAttribute('kms_key');
-  }
-  public set kmsKey(value: string) {
-    this._kmsKey = value;
-  }
-  public resetKmsKey() {
-    this._kmsKey = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get kmsKeyInput() {
-    return this._kmsKey;
-  }
-
-  // mode - computed: false, optional: true, required: false
-  private _mode?: string; 
-  public get mode() {
-    return this.getStringAttribute('mode');
-  }
-  public set mode(value: string) {
-    this._mode = value;
-  }
-  public resetMode() {
-    this._mode = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get modeInput() {
-    return this._mode;
-  }
-
-  // storage_class - computed: false, optional: true, required: false
-  private _storageClass?: string; 
-  public get storageClass() {
-    return this.getStringAttribute('storage_class');
-  }
-  public set storageClass(value: string) {
-    this._storageClass = value;
-  }
-  public resetStorageClass() {
-    this._storageClass = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get storageClassInput() {
-    return this._storageClass;
-  }
-
-  // symlink - computed: false, optional: true, required: false
-  private _symlink?: string; 
-  public get symlink() {
-    return this.getStringAttribute('symlink');
-  }
-  public set symlink(value: string) {
-    this._symlink = value;
-  }
-  public resetSymlink() {
-    this._symlink = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get symlinkInput() {
-    return this._symlink;
-  }
-
-  // temporary_hold - computed: false, optional: true, required: false
-  private _temporaryHold?: string; 
-  public get temporaryHold() {
-    return this.getStringAttribute('temporary_hold');
-  }
-  public set temporaryHold(value: string) {
-    this._temporaryHold = value;
-  }
-  public resetTemporaryHold() {
-    this._temporaryHold = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get temporaryHoldInput() {
-    return this._temporaryHold;
-  }
-
-  // time_created - computed: false, optional: true, required: false
-  private _timeCreated?: string; 
-  public get timeCreated() {
-    return this.getStringAttribute('time_created');
-  }
-  public set timeCreated(value: string) {
-    this._timeCreated = value;
-  }
-  public resetTimeCreated() {
-    this._timeCreated = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get timeCreatedInput() {
-    return this._timeCreated;
-  }
-
-  // uid - computed: false, optional: true, required: false
-  private _uid?: string; 
-  public get uid() {
-    return this.getStringAttribute('uid');
-  }
-  public set uid(value: string) {
-    this._uid = value;
-  }
-  public resetUid() {
-    this._uid = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get uidInput() {
-    return this._uid;
-  }
+export function storageTransferJobReplicationSpecTransferOptionsMetadataOptionsToHclTerraform(struct?: StorageTransferJobTransferSpecTransferOptionsMetadataOptionsOutputReference | StorageTransferJobReplicationSpecTransferOptionsMetadataOptions): any {
+  return storageTransferJobTransferSpecTransferOptionsMetadataOptionsToHclTerraform(struct);
 }
 export interface StorageTransferJobReplicationSpecTransferOptions {
   /**
@@ -1453,198 +744,12 @@ export interface StorageTransferJobReplicationSpecTransferOptions {
   readonly metadataOptions?: StorageTransferJobReplicationSpecTransferOptionsMetadataOptions;
 }
 
-export function storageTransferJobReplicationSpecTransferOptionsToTerraform(struct?: StorageTransferJobReplicationSpecTransferOptionsOutputReference | StorageTransferJobReplicationSpecTransferOptions): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    delete_objects_from_source_after_transfer: cdktn.booleanToTerraform(struct!.deleteObjectsFromSourceAfterTransfer),
-    delete_objects_unique_in_sink: cdktn.booleanToTerraform(struct!.deleteObjectsUniqueInSink),
-    overwrite_objects_already_existing_in_sink: cdktn.booleanToTerraform(struct!.overwriteObjectsAlreadyExistingInSink),
-    overwrite_when: cdktn.stringToTerraform(struct!.overwriteWhen),
-    metadata_options: storageTransferJobReplicationSpecTransferOptionsMetadataOptionsToTerraform(struct!.metadataOptions),
-  }
+export function storageTransferJobReplicationSpecTransferOptionsToTerraform(struct?: StorageTransferJobTransferSpecTransferOptionsOutputReference | StorageTransferJobReplicationSpecTransferOptions): any {
+  return storageTransferJobTransferSpecTransferOptionsToTerraform(struct);
 }
 
-
-export function storageTransferJobReplicationSpecTransferOptionsToHclTerraform(struct?: StorageTransferJobReplicationSpecTransferOptionsOutputReference | StorageTransferJobReplicationSpecTransferOptions): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    delete_objects_from_source_after_transfer: {
-      value: cdktn.booleanToHclTerraform(struct!.deleteObjectsFromSourceAfterTransfer),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    delete_objects_unique_in_sink: {
-      value: cdktn.booleanToHclTerraform(struct!.deleteObjectsUniqueInSink),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    overwrite_objects_already_existing_in_sink: {
-      value: cdktn.booleanToHclTerraform(struct!.overwriteObjectsAlreadyExistingInSink),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    overwrite_when: {
-      value: cdktn.stringToHclTerraform(struct!.overwriteWhen),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    metadata_options: {
-      value: storageTransferJobReplicationSpecTransferOptionsMetadataOptionsToHclTerraform(struct!.metadataOptions),
-      isBlock: true,
-      type: "list",
-      storageClassType: "StorageTransferJobReplicationSpecTransferOptionsMetadataOptionsList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class StorageTransferJobReplicationSpecTransferOptionsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): StorageTransferJobReplicationSpecTransferOptions | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._deleteObjectsFromSourceAfterTransfer !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.deleteObjectsFromSourceAfterTransfer = this._deleteObjectsFromSourceAfterTransfer;
-    }
-    if (this._deleteObjectsUniqueInSink !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.deleteObjectsUniqueInSink = this._deleteObjectsUniqueInSink;
-    }
-    if (this._overwriteObjectsAlreadyExistingInSink !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.overwriteObjectsAlreadyExistingInSink = this._overwriteObjectsAlreadyExistingInSink;
-    }
-    if (this._overwriteWhen !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.overwriteWhen = this._overwriteWhen;
-    }
-    if (this._metadataOptions?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.metadataOptions = this._metadataOptions?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: StorageTransferJobReplicationSpecTransferOptions | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._deleteObjectsFromSourceAfterTransfer = undefined;
-      this._deleteObjectsUniqueInSink = undefined;
-      this._overwriteObjectsAlreadyExistingInSink = undefined;
-      this._overwriteWhen = undefined;
-      this._metadataOptions.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._deleteObjectsFromSourceAfterTransfer = value.deleteObjectsFromSourceAfterTransfer;
-      this._deleteObjectsUniqueInSink = value.deleteObjectsUniqueInSink;
-      this._overwriteObjectsAlreadyExistingInSink = value.overwriteObjectsAlreadyExistingInSink;
-      this._overwriteWhen = value.overwriteWhen;
-      this._metadataOptions.internalValue = value.metadataOptions;
-    }
-  }
-
-  // delete_objects_from_source_after_transfer - computed: false, optional: true, required: false
-  private _deleteObjectsFromSourceAfterTransfer?: boolean | cdktn.IResolvable; 
-  public get deleteObjectsFromSourceAfterTransfer() {
-    return this.getBooleanAttribute('delete_objects_from_source_after_transfer');
-  }
-  public set deleteObjectsFromSourceAfterTransfer(value: boolean | cdktn.IResolvable) {
-    this._deleteObjectsFromSourceAfterTransfer = value;
-  }
-  public resetDeleteObjectsFromSourceAfterTransfer() {
-    this._deleteObjectsFromSourceAfterTransfer = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get deleteObjectsFromSourceAfterTransferInput() {
-    return this._deleteObjectsFromSourceAfterTransfer;
-  }
-
-  // delete_objects_unique_in_sink - computed: false, optional: true, required: false
-  private _deleteObjectsUniqueInSink?: boolean | cdktn.IResolvable; 
-  public get deleteObjectsUniqueInSink() {
-    return this.getBooleanAttribute('delete_objects_unique_in_sink');
-  }
-  public set deleteObjectsUniqueInSink(value: boolean | cdktn.IResolvable) {
-    this._deleteObjectsUniqueInSink = value;
-  }
-  public resetDeleteObjectsUniqueInSink() {
-    this._deleteObjectsUniqueInSink = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get deleteObjectsUniqueInSinkInput() {
-    return this._deleteObjectsUniqueInSink;
-  }
-
-  // overwrite_objects_already_existing_in_sink - computed: false, optional: true, required: false
-  private _overwriteObjectsAlreadyExistingInSink?: boolean | cdktn.IResolvable; 
-  public get overwriteObjectsAlreadyExistingInSink() {
-    return this.getBooleanAttribute('overwrite_objects_already_existing_in_sink');
-  }
-  public set overwriteObjectsAlreadyExistingInSink(value: boolean | cdktn.IResolvable) {
-    this._overwriteObjectsAlreadyExistingInSink = value;
-  }
-  public resetOverwriteObjectsAlreadyExistingInSink() {
-    this._overwriteObjectsAlreadyExistingInSink = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get overwriteObjectsAlreadyExistingInSinkInput() {
-    return this._overwriteObjectsAlreadyExistingInSink;
-  }
-
-  // overwrite_when - computed: false, optional: true, required: false
-  private _overwriteWhen?: string; 
-  public get overwriteWhen() {
-    return this.getStringAttribute('overwrite_when');
-  }
-  public set overwriteWhen(value: string) {
-    this._overwriteWhen = value;
-  }
-  public resetOverwriteWhen() {
-    this._overwriteWhen = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get overwriteWhenInput() {
-    return this._overwriteWhen;
-  }
-
-  // metadata_options - computed: false, optional: true, required: false
-  private _metadataOptions = new StorageTransferJobReplicationSpecTransferOptionsMetadataOptionsOutputReference(this, "metadata_options");
-  public get metadataOptions() {
-    return this._metadataOptions;
-  }
-  public putMetadataOptions(value: StorageTransferJobReplicationSpecTransferOptionsMetadataOptions) {
-    this._metadataOptions.internalValue = value;
-  }
-  public resetMetadataOptions() {
-    this._metadataOptions.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get metadataOptionsInput() {
-    return this._metadataOptions.internalValue;
-  }
+export function storageTransferJobReplicationSpecTransferOptionsToHclTerraform(struct?: StorageTransferJobTransferSpecTransferOptionsOutputReference | StorageTransferJobReplicationSpecTransferOptions): any {
+  return storageTransferJobTransferSpecTransferOptionsToHclTerraform(struct);
 }
 export interface StorageTransferJobReplicationSpec {
   /**
@@ -1679,10 +784,10 @@ export function storageTransferJobReplicationSpecToTerraform(struct?: StorageTra
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    gcs_data_sink: storageTransferJobReplicationSpecGcsDataSinkToTerraform(struct!.gcsDataSink),
-    gcs_data_source: storageTransferJobReplicationSpecGcsDataSourceToTerraform(struct!.gcsDataSource),
-    object_conditions: storageTransferJobReplicationSpecObjectConditionsToTerraform(struct!.objectConditions),
-    transfer_options: storageTransferJobReplicationSpecTransferOptionsToTerraform(struct!.transferOptions),
+    gcs_data_sink: storageTransferJobTransferSpecGcsDataSinkToTerraform(struct!.gcsDataSink),
+    gcs_data_source: storageTransferJobTransferSpecGcsDataSinkToTerraform(struct!.gcsDataSource),
+    object_conditions: storageTransferJobTransferSpecObjectConditionsToTerraform(struct!.objectConditions),
+    transfer_options: storageTransferJobTransferSpecTransferOptionsToTerraform(struct!.transferOptions),
   }
 }
 
@@ -1694,28 +799,28 @@ export function storageTransferJobReplicationSpecToHclTerraform(struct?: Storage
   }
   const attrs = {
     gcs_data_sink: {
-      value: storageTransferJobReplicationSpecGcsDataSinkToHclTerraform(struct!.gcsDataSink),
+      value: storageTransferJobTransferSpecGcsDataSinkToHclTerraform(struct!.gcsDataSink),
       isBlock: true,
       type: "list",
-      storageClassType: "StorageTransferJobReplicationSpecGcsDataSinkList",
+      storageClassType: "StorageTransferJobTransferSpecGcsDataSinkList",
     },
     gcs_data_source: {
-      value: storageTransferJobReplicationSpecGcsDataSourceToHclTerraform(struct!.gcsDataSource),
+      value: storageTransferJobTransferSpecGcsDataSinkToHclTerraform(struct!.gcsDataSource),
       isBlock: true,
       type: "list",
-      storageClassType: "StorageTransferJobReplicationSpecGcsDataSourceList",
+      storageClassType: "StorageTransferJobTransferSpecGcsDataSinkList",
     },
     object_conditions: {
-      value: storageTransferJobReplicationSpecObjectConditionsToHclTerraform(struct!.objectConditions),
+      value: storageTransferJobTransferSpecObjectConditionsToHclTerraform(struct!.objectConditions),
       isBlock: true,
       type: "list",
-      storageClassType: "StorageTransferJobReplicationSpecObjectConditionsList",
+      storageClassType: "StorageTransferJobTransferSpecObjectConditionsList",
     },
     transfer_options: {
-      value: storageTransferJobReplicationSpecTransferOptionsToHclTerraform(struct!.transferOptions),
+      value: storageTransferJobTransferSpecTransferOptionsToHclTerraform(struct!.transferOptions),
       isBlock: true,
       type: "list",
-      storageClassType: "StorageTransferJobReplicationSpecTransferOptionsList",
+      storageClassType: "StorageTransferJobTransferSpecTransferOptionsList",
     },
   };
 
@@ -1774,7 +879,7 @@ export class StorageTransferJobReplicationSpecOutputReference extends cdktn.Comp
   }
 
   // gcs_data_sink - computed: false, optional: true, required: false
-  private _gcsDataSink = new StorageTransferJobReplicationSpecGcsDataSinkOutputReference(this, "gcs_data_sink");
+  private _gcsDataSink = new StorageTransferJobTransferSpecGcsDataSinkOutputReference(this, "gcs_data_sink");
   public get gcsDataSink() {
     return this._gcsDataSink;
   }
@@ -1785,12 +890,12 @@ export class StorageTransferJobReplicationSpecOutputReference extends cdktn.Comp
     this._gcsDataSink.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get gcsDataSinkInput() {
+  public get gcsDataSinkInput(): StorageTransferJobReplicationSpecGcsDataSink | undefined {
     return this._gcsDataSink.internalValue;
   }
 
   // gcs_data_source - computed: false, optional: true, required: false
-  private _gcsDataSource = new StorageTransferJobReplicationSpecGcsDataSourceOutputReference(this, "gcs_data_source");
+  private _gcsDataSource = new StorageTransferJobTransferSpecGcsDataSinkOutputReference(this, "gcs_data_source");
   public get gcsDataSource() {
     return this._gcsDataSource;
   }
@@ -1801,12 +906,12 @@ export class StorageTransferJobReplicationSpecOutputReference extends cdktn.Comp
     this._gcsDataSource.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get gcsDataSourceInput() {
+  public get gcsDataSourceInput(): StorageTransferJobReplicationSpecGcsDataSource | undefined {
     return this._gcsDataSource.internalValue;
   }
 
   // object_conditions - computed: false, optional: true, required: false
-  private _objectConditions = new StorageTransferJobReplicationSpecObjectConditionsOutputReference(this, "object_conditions");
+  private _objectConditions = new StorageTransferJobTransferSpecObjectConditionsOutputReference(this, "object_conditions");
   public get objectConditions() {
     return this._objectConditions;
   }
@@ -1817,12 +922,12 @@ export class StorageTransferJobReplicationSpecOutputReference extends cdktn.Comp
     this._objectConditions.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get objectConditionsInput() {
+  public get objectConditionsInput(): StorageTransferJobReplicationSpecObjectConditions | undefined {
     return this._objectConditions.internalValue;
   }
 
   // transfer_options - computed: false, optional: true, required: false
-  private _transferOptions = new StorageTransferJobReplicationSpecTransferOptionsOutputReference(this, "transfer_options");
+  private _transferOptions = new StorageTransferJobTransferSpecTransferOptionsOutputReference(this, "transfer_options");
   public get transferOptions() {
     return this._transferOptions;
   }
@@ -1833,7 +938,7 @@ export class StorageTransferJobReplicationSpecOutputReference extends cdktn.Comp
     this._transferOptions.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get transferOptionsInput() {
+  public get transferOptionsInput(): StorageTransferJobReplicationSpecTransferOptions | undefined {
     return this._transferOptions.internalValue;
   }
 }
@@ -2005,131 +1110,12 @@ export interface StorageTransferJobScheduleScheduleStartDate {
   readonly year: number;
 }
 
-export function storageTransferJobScheduleScheduleStartDateToTerraform(struct?: StorageTransferJobScheduleScheduleStartDateOutputReference | StorageTransferJobScheduleScheduleStartDate): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    day: cdktn.numberToTerraform(struct!.day),
-    month: cdktn.numberToTerraform(struct!.month),
-    year: cdktn.numberToTerraform(struct!.year),
-  }
+export function storageTransferJobScheduleScheduleStartDateToTerraform(struct?: StorageTransferJobScheduleScheduleEndDateOutputReference | StorageTransferJobScheduleScheduleStartDate): any {
+  return storageTransferJobScheduleScheduleEndDateToTerraform(struct);
 }
 
-
-export function storageTransferJobScheduleScheduleStartDateToHclTerraform(struct?: StorageTransferJobScheduleScheduleStartDateOutputReference | StorageTransferJobScheduleScheduleStartDate): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    day: {
-      value: cdktn.numberToHclTerraform(struct!.day),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    month: {
-      value: cdktn.numberToHclTerraform(struct!.month),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    year: {
-      value: cdktn.numberToHclTerraform(struct!.year),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class StorageTransferJobScheduleScheduleStartDateOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): StorageTransferJobScheduleScheduleStartDate | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._day !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.day = this._day;
-    }
-    if (this._month !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.month = this._month;
-    }
-    if (this._year !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.year = this._year;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: StorageTransferJobScheduleScheduleStartDate | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._day = undefined;
-      this._month = undefined;
-      this._year = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._day = value.day;
-      this._month = value.month;
-      this._year = value.year;
-    }
-  }
-
-  // day - computed: false, optional: false, required: true
-  private _day?: number; 
-  public get day() {
-    return this.getNumberAttribute('day');
-  }
-  public set day(value: number) {
-    this._day = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get dayInput() {
-    return this._day;
-  }
-
-  // month - computed: false, optional: false, required: true
-  private _month?: number; 
-  public get month() {
-    return this.getNumberAttribute('month');
-  }
-  public set month(value: number) {
-    this._month = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get monthInput() {
-    return this._month;
-  }
-
-  // year - computed: false, optional: false, required: true
-  private _year?: number; 
-  public get year() {
-    return this.getNumberAttribute('year');
-  }
-  public set year(value: number) {
-    this._year = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get yearInput() {
-    return this._year;
-  }
+export function storageTransferJobScheduleScheduleStartDateToHclTerraform(struct?: StorageTransferJobScheduleScheduleEndDateOutputReference | StorageTransferJobScheduleScheduleStartDate): any {
+  return storageTransferJobScheduleScheduleEndDateToHclTerraform(struct);
 }
 export interface StorageTransferJobScheduleStartTimeOfDay {
   /**
@@ -2345,7 +1331,7 @@ export function storageTransferJobScheduleToTerraform(struct?: StorageTransferJo
   return {
     repeat_interval: cdktn.stringToTerraform(struct!.repeatInterval),
     schedule_end_date: storageTransferJobScheduleScheduleEndDateToTerraform(struct!.scheduleEndDate),
-    schedule_start_date: storageTransferJobScheduleScheduleStartDateToTerraform(struct!.scheduleStartDate),
+    schedule_start_date: storageTransferJobScheduleScheduleEndDateToTerraform(struct!.scheduleStartDate),
     start_time_of_day: storageTransferJobScheduleStartTimeOfDayToTerraform(struct!.startTimeOfDay),
   }
 }
@@ -2370,10 +1356,10 @@ export function storageTransferJobScheduleToHclTerraform(struct?: StorageTransfe
       storageClassType: "StorageTransferJobScheduleScheduleEndDateList",
     },
     schedule_start_date: {
-      value: storageTransferJobScheduleScheduleStartDateToHclTerraform(struct!.scheduleStartDate),
+      value: storageTransferJobScheduleScheduleEndDateToHclTerraform(struct!.scheduleStartDate),
       isBlock: true,
       type: "list",
-      storageClassType: "StorageTransferJobScheduleScheduleStartDateList",
+      storageClassType: "StorageTransferJobScheduleScheduleEndDateList",
     },
     start_time_of_day: {
       value: storageTransferJobScheduleStartTimeOfDayToHclTerraform(struct!.startTimeOfDay),
@@ -2470,7 +1456,7 @@ export class StorageTransferJobScheduleOutputReference extends cdktn.ComplexObje
   }
 
   // schedule_start_date - computed: false, optional: false, required: true
-  private _scheduleStartDate = new StorageTransferJobScheduleScheduleStartDateOutputReference(this, "schedule_start_date");
+  private _scheduleStartDate = new StorageTransferJobScheduleScheduleEndDateOutputReference(this, "schedule_start_date");
   public get scheduleStartDate() {
     return this._scheduleStartDate;
   }
@@ -2478,7 +1464,7 @@ export class StorageTransferJobScheduleOutputReference extends cdktn.ComplexObje
     this._scheduleStartDate.internalValue = value;
   }
   // Temporarily expose input value. Use with caution.
-  public get scheduleStartDateInput() {
+  public get scheduleStartDateInput(): StorageTransferJobScheduleScheduleStartDate | undefined {
     return this._scheduleStartDate.internalValue;
   }
 
@@ -3938,108 +2924,12 @@ export interface StorageTransferJobTransferSpecGcsDataSource {
   readonly path?: string;
 }
 
-export function storageTransferJobTransferSpecGcsDataSourceToTerraform(struct?: StorageTransferJobTransferSpecGcsDataSourceOutputReference | StorageTransferJobTransferSpecGcsDataSource): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    bucket_name: cdktn.stringToTerraform(struct!.bucketName),
-    path: cdktn.stringToTerraform(struct!.path),
-  }
+export function storageTransferJobTransferSpecGcsDataSourceToTerraform(struct?: StorageTransferJobTransferSpecGcsDataSinkOutputReference | StorageTransferJobTransferSpecGcsDataSource): any {
+  return storageTransferJobTransferSpecGcsDataSinkToTerraform(struct);
 }
 
-
-export function storageTransferJobTransferSpecGcsDataSourceToHclTerraform(struct?: StorageTransferJobTransferSpecGcsDataSourceOutputReference | StorageTransferJobTransferSpecGcsDataSource): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    bucket_name: {
-      value: cdktn.stringToHclTerraform(struct!.bucketName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    path: {
-      value: cdktn.stringToHclTerraform(struct!.path),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class StorageTransferJobTransferSpecGcsDataSourceOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): StorageTransferJobTransferSpecGcsDataSource | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._bucketName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bucketName = this._bucketName;
-    }
-    if (this._path !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.path = this._path;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: StorageTransferJobTransferSpecGcsDataSource | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._bucketName = undefined;
-      this._path = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._bucketName = value.bucketName;
-      this._path = value.path;
-    }
-  }
-
-  // bucket_name - computed: false, optional: false, required: true
-  private _bucketName?: string; 
-  public get bucketName() {
-    return this.getStringAttribute('bucket_name');
-  }
-  public set bucketName(value: string) {
-    this._bucketName = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bucketNameInput() {
-    return this._bucketName;
-  }
-
-  // path - computed: false, optional: true, required: false
-  private _path?: string; 
-  public get path() {
-    return this.getStringAttribute('path');
-  }
-  public set path(value: string) {
-    this._path = value;
-  }
-  public resetPath() {
-    this._path = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get pathInput() {
-    return this._path;
-  }
+export function storageTransferJobTransferSpecGcsDataSourceToHclTerraform(struct?: StorageTransferJobTransferSpecGcsDataSinkOutputReference | StorageTransferJobTransferSpecGcsDataSource): any {
+  return storageTransferJobTransferSpecGcsDataSinkToHclTerraform(struct);
 }
 export interface StorageTransferJobTransferSpecHdfsDataSource {
   /**
@@ -4560,79 +3450,12 @@ export interface StorageTransferJobTransferSpecPosixDataSource {
   readonly rootDirectory: string;
 }
 
-export function storageTransferJobTransferSpecPosixDataSourceToTerraform(struct?: StorageTransferJobTransferSpecPosixDataSourceOutputReference | StorageTransferJobTransferSpecPosixDataSource): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    root_directory: cdktn.stringToTerraform(struct!.rootDirectory),
-  }
+export function storageTransferJobTransferSpecPosixDataSourceToTerraform(struct?: StorageTransferJobTransferSpecPosixDataSinkOutputReference | StorageTransferJobTransferSpecPosixDataSource): any {
+  return storageTransferJobTransferSpecPosixDataSinkToTerraform(struct);
 }
 
-
-export function storageTransferJobTransferSpecPosixDataSourceToHclTerraform(struct?: StorageTransferJobTransferSpecPosixDataSourceOutputReference | StorageTransferJobTransferSpecPosixDataSource): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    root_directory: {
-      value: cdktn.stringToHclTerraform(struct!.rootDirectory),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class StorageTransferJobTransferSpecPosixDataSourceOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): StorageTransferJobTransferSpecPosixDataSource | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._rootDirectory !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.rootDirectory = this._rootDirectory;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: StorageTransferJobTransferSpecPosixDataSource | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._rootDirectory = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._rootDirectory = value.rootDirectory;
-    }
-  }
-
-  // root_directory - computed: false, optional: false, required: true
-  private _rootDirectory?: string; 
-  public get rootDirectory() {
-    return this.getStringAttribute('root_directory');
-  }
-  public set rootDirectory(value: string) {
-    this._rootDirectory = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get rootDirectoryInput() {
-    return this._rootDirectory;
-  }
+export function storageTransferJobTransferSpecPosixDataSourceToHclTerraform(struct?: StorageTransferJobTransferSpecPosixDataSinkOutputReference | StorageTransferJobTransferSpecPosixDataSource): any {
+  return storageTransferJobTransferSpecPosixDataSinkToHclTerraform(struct);
 }
 export interface StorageTransferJobTransferSpecTransferManifest {
   /**
@@ -5408,12 +4231,12 @@ export function storageTransferJobTransferSpecToTerraform(struct?: StorageTransf
     aws_s3_data_source: storageTransferJobTransferSpecAwsS3DataSourceToTerraform(struct!.awsS3DataSource),
     azure_blob_storage_data_source: storageTransferJobTransferSpecAzureBlobStorageDataSourceToTerraform(struct!.azureBlobStorageDataSource),
     gcs_data_sink: storageTransferJobTransferSpecGcsDataSinkToTerraform(struct!.gcsDataSink),
-    gcs_data_source: storageTransferJobTransferSpecGcsDataSourceToTerraform(struct!.gcsDataSource),
+    gcs_data_source: storageTransferJobTransferSpecGcsDataSinkToTerraform(struct!.gcsDataSource),
     hdfs_data_source: storageTransferJobTransferSpecHdfsDataSourceToTerraform(struct!.hdfsDataSource),
     http_data_source: storageTransferJobTransferSpecHttpDataSourceToTerraform(struct!.httpDataSource),
     object_conditions: storageTransferJobTransferSpecObjectConditionsToTerraform(struct!.objectConditions),
     posix_data_sink: storageTransferJobTransferSpecPosixDataSinkToTerraform(struct!.posixDataSink),
-    posix_data_source: storageTransferJobTransferSpecPosixDataSourceToTerraform(struct!.posixDataSource),
+    posix_data_source: storageTransferJobTransferSpecPosixDataSinkToTerraform(struct!.posixDataSource),
     transfer_manifest: storageTransferJobTransferSpecTransferManifestToTerraform(struct!.transferManifest),
     transfer_options: storageTransferJobTransferSpecTransferOptionsToTerraform(struct!.transferOptions),
   }
@@ -5463,10 +4286,10 @@ export function storageTransferJobTransferSpecToHclTerraform(struct?: StorageTra
       storageClassType: "StorageTransferJobTransferSpecGcsDataSinkList",
     },
     gcs_data_source: {
-      value: storageTransferJobTransferSpecGcsDataSourceToHclTerraform(struct!.gcsDataSource),
+      value: storageTransferJobTransferSpecGcsDataSinkToHclTerraform(struct!.gcsDataSource),
       isBlock: true,
       type: "list",
-      storageClassType: "StorageTransferJobTransferSpecGcsDataSourceList",
+      storageClassType: "StorageTransferJobTransferSpecGcsDataSinkList",
     },
     hdfs_data_source: {
       value: storageTransferJobTransferSpecHdfsDataSourceToHclTerraform(struct!.hdfsDataSource),
@@ -5493,10 +4316,10 @@ export function storageTransferJobTransferSpecToHclTerraform(struct?: StorageTra
       storageClassType: "StorageTransferJobTransferSpecPosixDataSinkList",
     },
     posix_data_source: {
-      value: storageTransferJobTransferSpecPosixDataSourceToHclTerraform(struct!.posixDataSource),
+      value: storageTransferJobTransferSpecPosixDataSinkToHclTerraform(struct!.posixDataSource),
       isBlock: true,
       type: "list",
-      storageClassType: "StorageTransferJobTransferSpecPosixDataSourceList",
+      storageClassType: "StorageTransferJobTransferSpecPosixDataSinkList",
     },
     transfer_manifest: {
       value: storageTransferJobTransferSpecTransferManifestToHclTerraform(struct!.transferManifest),
@@ -5723,7 +4546,7 @@ export class StorageTransferJobTransferSpecOutputReference extends cdktn.Complex
   }
 
   // gcs_data_source - computed: false, optional: true, required: false
-  private _gcsDataSource = new StorageTransferJobTransferSpecGcsDataSourceOutputReference(this, "gcs_data_source");
+  private _gcsDataSource = new StorageTransferJobTransferSpecGcsDataSinkOutputReference(this, "gcs_data_source");
   public get gcsDataSource() {
     return this._gcsDataSource;
   }
@@ -5734,7 +4557,7 @@ export class StorageTransferJobTransferSpecOutputReference extends cdktn.Complex
     this._gcsDataSource.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get gcsDataSourceInput() {
+  public get gcsDataSourceInput(): StorageTransferJobTransferSpecGcsDataSource | undefined {
     return this._gcsDataSource.internalValue;
   }
 
@@ -5803,7 +4626,7 @@ export class StorageTransferJobTransferSpecOutputReference extends cdktn.Complex
   }
 
   // posix_data_source - computed: false, optional: true, required: false
-  private _posixDataSource = new StorageTransferJobTransferSpecPosixDataSourceOutputReference(this, "posix_data_source");
+  private _posixDataSource = new StorageTransferJobTransferSpecPosixDataSinkOutputReference(this, "posix_data_source");
   public get posixDataSource() {
     return this._posixDataSource;
   }
@@ -5814,7 +4637,7 @@ export class StorageTransferJobTransferSpecOutputReference extends cdktn.Complex
     this._posixDataSource.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get posixDataSourceInput() {
+  public get posixDataSourceInput(): StorageTransferJobTransferSpecPosixDataSource | undefined {
     return this._posixDataSource.internalValue;
   }
 

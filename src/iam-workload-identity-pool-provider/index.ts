@@ -780,113 +780,11 @@ export interface IamWorkloadIdentityPoolProviderX509TrustStoreIntermediateCas {
 }
 
 export function iamWorkloadIdentityPoolProviderX509TrustStoreIntermediateCasToTerraform(struct?: IamWorkloadIdentityPoolProviderX509TrustStoreIntermediateCas | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    pem_certificate: cdktn.stringToTerraform(struct!.pemCertificate),
-  }
+  return iamWorkloadIdentityPoolProviderX509TrustStoreTrustAnchorsToTerraform(struct);
 }
-
 
 export function iamWorkloadIdentityPoolProviderX509TrustStoreIntermediateCasToHclTerraform(struct?: IamWorkloadIdentityPoolProviderX509TrustStoreIntermediateCas | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    pem_certificate: {
-      value: cdktn.stringToHclTerraform(struct!.pemCertificate),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class IamWorkloadIdentityPoolProviderX509TrustStoreIntermediateCasOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): IamWorkloadIdentityPoolProviderX509TrustStoreIntermediateCas | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._pemCertificate !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.pemCertificate = this._pemCertificate;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: IamWorkloadIdentityPoolProviderX509TrustStoreIntermediateCas | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._pemCertificate = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._pemCertificate = value.pemCertificate;
-    }
-  }
-
-  // pem_certificate - computed: false, optional: true, required: false
-  private _pemCertificate?: string; 
-  public get pemCertificate() {
-    return this.getStringAttribute('pem_certificate');
-  }
-  public set pemCertificate(value: string) {
-    this._pemCertificate = value;
-  }
-  public resetPemCertificate() {
-    this._pemCertificate = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get pemCertificateInput() {
-    return this._pemCertificate;
-  }
-}
-
-export class IamWorkloadIdentityPoolProviderX509TrustStoreIntermediateCasList extends cdktn.ComplexList {
-  public internalValue? : IamWorkloadIdentityPoolProviderX509TrustStoreIntermediateCas[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): IamWorkloadIdentityPoolProviderX509TrustStoreIntermediateCasOutputReference {
-    return new IamWorkloadIdentityPoolProviderX509TrustStoreIntermediateCasOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return iamWorkloadIdentityPoolProviderX509TrustStoreTrustAnchorsToHclTerraform(struct);
 }
 export interface IamWorkloadIdentityPoolProviderX509TrustStoreTrustAnchors {
   /**
@@ -1028,7 +926,7 @@ export function iamWorkloadIdentityPoolProviderX509TrustStoreToTerraform(struct?
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    intermediate_cas: cdktn.listMapper(iamWorkloadIdentityPoolProviderX509TrustStoreIntermediateCasToTerraform, true)(struct!.intermediateCas),
+    intermediate_cas: cdktn.listMapper(iamWorkloadIdentityPoolProviderX509TrustStoreTrustAnchorsToTerraform, true)(struct!.intermediateCas),
     trust_anchors: cdktn.listMapper(iamWorkloadIdentityPoolProviderX509TrustStoreTrustAnchorsToTerraform, true)(struct!.trustAnchors),
   }
 }
@@ -1041,10 +939,10 @@ export function iamWorkloadIdentityPoolProviderX509TrustStoreToHclTerraform(stru
   }
   const attrs = {
     intermediate_cas: {
-      value: cdktn.listMapperHcl(iamWorkloadIdentityPoolProviderX509TrustStoreIntermediateCasToHclTerraform, true)(struct!.intermediateCas),
+      value: cdktn.listMapperHcl(iamWorkloadIdentityPoolProviderX509TrustStoreTrustAnchorsToHclTerraform, true)(struct!.intermediateCas),
       isBlock: true,
       type: "list",
-      storageClassType: "IamWorkloadIdentityPoolProviderX509TrustStoreIntermediateCasList",
+      storageClassType: "IamWorkloadIdentityPoolProviderX509TrustStoreTrustAnchorsList",
     },
     trust_anchors: {
       value: cdktn.listMapperHcl(iamWorkloadIdentityPoolProviderX509TrustStoreTrustAnchorsToHclTerraform, true)(struct!.trustAnchors),
@@ -1097,7 +995,7 @@ export class IamWorkloadIdentityPoolProviderX509TrustStoreOutputReference extend
   }
 
   // intermediate_cas - computed: false, optional: true, required: false
-  private _intermediateCas = new IamWorkloadIdentityPoolProviderX509TrustStoreIntermediateCasList(this, "intermediate_cas", false);
+  private _intermediateCas = new IamWorkloadIdentityPoolProviderX509TrustStoreTrustAnchorsList(this, "intermediate_cas", false);
   public get intermediateCas() {
     return this._intermediateCas;
   }
@@ -1108,7 +1006,7 @@ export class IamWorkloadIdentityPoolProviderX509TrustStoreOutputReference extend
     this._intermediateCas.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get intermediateCasInput() {
+  public get intermediateCasInput(): IamWorkloadIdentityPoolProviderX509TrustStoreIntermediateCas[] | cdktn.IResolvable | undefined {
     return this._intermediateCas.internalValue;
   }
 

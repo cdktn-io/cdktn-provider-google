@@ -1395,165 +1395,11 @@ export interface DialogflowCompanionAgentToolsetToolsParameterOverrides {
 }
 
 export function dialogflowCompanionAgentToolsetToolsParameterOverridesToTerraform(struct?: DialogflowCompanionAgentToolsetToolsParameterOverrides | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    context_reference_key: cdktn.stringToTerraform(struct!.contextReferenceKey),
-    field_path: cdktn.stringToTerraform(struct!.fieldPath),
-    parameter_name: cdktn.stringToTerraform(struct!.parameterName),
-  }
+  return dialogflowCompanionAgentCesToolSpecsParameterOverridesToTerraform(struct);
 }
-
 
 export function dialogflowCompanionAgentToolsetToolsParameterOverridesToHclTerraform(struct?: DialogflowCompanionAgentToolsetToolsParameterOverrides | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    context_reference_key: {
-      value: cdktn.stringToHclTerraform(struct!.contextReferenceKey),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    field_path: {
-      value: cdktn.stringToHclTerraform(struct!.fieldPath),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    parameter_name: {
-      value: cdktn.stringToHclTerraform(struct!.parameterName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DialogflowCompanionAgentToolsetToolsParameterOverridesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DialogflowCompanionAgentToolsetToolsParameterOverrides | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._contextReferenceKey !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.contextReferenceKey = this._contextReferenceKey;
-    }
-    if (this._fieldPath !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.fieldPath = this._fieldPath;
-    }
-    if (this._parameterName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.parameterName = this._parameterName;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DialogflowCompanionAgentToolsetToolsParameterOverrides | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._contextReferenceKey = undefined;
-      this._fieldPath = undefined;
-      this._parameterName = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._contextReferenceKey = value.contextReferenceKey;
-      this._fieldPath = value.fieldPath;
-      this._parameterName = value.parameterName;
-    }
-  }
-
-  // context_reference_key - computed: false, optional: false, required: true
-  private _contextReferenceKey?: string; 
-  public get contextReferenceKey() {
-    return this.getStringAttribute('context_reference_key');
-  }
-  public set contextReferenceKey(value: string) {
-    this._contextReferenceKey = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get contextReferenceKeyInput() {
-    return this._contextReferenceKey;
-  }
-
-  // field_path - computed: false, optional: true, required: false
-  private _fieldPath?: string; 
-  public get fieldPath() {
-    return this.getStringAttribute('field_path');
-  }
-  public set fieldPath(value: string) {
-    this._fieldPath = value;
-  }
-  public resetFieldPath() {
-    this._fieldPath = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get fieldPathInput() {
-    return this._fieldPath;
-  }
-
-  // parameter_name - computed: false, optional: false, required: true
-  private _parameterName?: string; 
-  public get parameterName() {
-    return this.getStringAttribute('parameter_name');
-  }
-  public set parameterName(value: string) {
-    this._parameterName = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get parameterNameInput() {
-    return this._parameterName;
-  }
-}
-
-export class DialogflowCompanionAgentToolsetToolsParameterOverridesList extends cdktn.ComplexList {
-  public internalValue? : DialogflowCompanionAgentToolsetToolsParameterOverrides[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DialogflowCompanionAgentToolsetToolsParameterOverridesOutputReference {
-    return new DialogflowCompanionAgentToolsetToolsParameterOverridesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dialogflowCompanionAgentCesToolSpecsParameterOverridesToHclTerraform(struct);
 }
 export interface DialogflowCompanionAgentToolsetTools {
   /**
@@ -1608,7 +1454,7 @@ export function dialogflowCompanionAgentToolsetToolsToTerraform(struct?: Dialogf
     proactive_enabled: cdktn.booleanToTerraform(struct!.proactiveEnabled),
     reactive_enabled: cdktn.booleanToTerraform(struct!.reactiveEnabled),
     toolset: cdktn.stringToTerraform(struct!.toolset),
-    parameter_overrides: cdktn.listMapper(dialogflowCompanionAgentToolsetToolsParameterOverridesToTerraform, true)(struct!.parameterOverrides),
+    parameter_overrides: cdktn.listMapper(dialogflowCompanionAgentCesToolSpecsParameterOverridesToTerraform, true)(struct!.parameterOverrides),
   }
 }
 
@@ -1650,10 +1496,10 @@ export function dialogflowCompanionAgentToolsetToolsToHclTerraform(struct?: Dial
       storageClassType: "string",
     },
     parameter_overrides: {
-      value: cdktn.listMapperHcl(dialogflowCompanionAgentToolsetToolsParameterOverridesToHclTerraform, true)(struct!.parameterOverrides),
+      value: cdktn.listMapperHcl(dialogflowCompanionAgentCesToolSpecsParameterOverridesToHclTerraform, true)(struct!.parameterOverrides),
       isBlock: true,
       type: "list",
-      storageClassType: "DialogflowCompanionAgentToolsetToolsParameterOverridesList",
+      storageClassType: "DialogflowCompanionAgentCesToolSpecsParameterOverridesList",
     },
   };
 
@@ -1813,7 +1659,7 @@ export class DialogflowCompanionAgentToolsetToolsOutputReference extends cdktn.C
   }
 
   // parameter_overrides - computed: false, optional: true, required: false
-  private _parameterOverrides = new DialogflowCompanionAgentToolsetToolsParameterOverridesList(this, "parameter_overrides", false);
+  private _parameterOverrides = new DialogflowCompanionAgentCesToolSpecsParameterOverridesList(this, "parameter_overrides", false);
   public get parameterOverrides() {
     return this._parameterOverrides;
   }
@@ -1824,7 +1670,7 @@ export class DialogflowCompanionAgentToolsetToolsOutputReference extends cdktn.C
     this._parameterOverrides.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get parameterOverridesInput() {
+  public get parameterOverridesInput(): DialogflowCompanionAgentToolsetToolsParameterOverrides[] | cdktn.IResolvable | undefined {
     return this._parameterOverrides.internalValue;
   }
 }

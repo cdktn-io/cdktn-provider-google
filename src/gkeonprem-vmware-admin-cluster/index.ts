@@ -415,79 +415,12 @@ export interface GkeonpremVmwareAdminClusterAddonNodeAutoResizeConfig {
   readonly enabled: boolean | cdktn.IResolvable;
 }
 
-export function gkeonpremVmwareAdminClusterAddonNodeAutoResizeConfigToTerraform(struct?: GkeonpremVmwareAdminClusterAddonNodeAutoResizeConfigOutputReference | GkeonpremVmwareAdminClusterAddonNodeAutoResizeConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-  }
+export function gkeonpremVmwareAdminClusterAddonNodeAutoResizeConfigToTerraform(struct?: GkeonpremVmwareAdminClusterAutoRepairConfigOutputReference | GkeonpremVmwareAdminClusterAddonNodeAutoResizeConfig): any {
+  return gkeonpremVmwareAdminClusterAutoRepairConfigToTerraform(struct);
 }
 
-
-export function gkeonpremVmwareAdminClusterAddonNodeAutoResizeConfigToHclTerraform(struct?: GkeonpremVmwareAdminClusterAddonNodeAutoResizeConfigOutputReference | GkeonpremVmwareAdminClusterAddonNodeAutoResizeConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GkeonpremVmwareAdminClusterAddonNodeAutoResizeConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GkeonpremVmwareAdminClusterAddonNodeAutoResizeConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GkeonpremVmwareAdminClusterAddonNodeAutoResizeConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._enabled = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._enabled = value.enabled;
-    }
-  }
-
-  // enabled - computed: false, optional: false, required: true
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
+export function gkeonpremVmwareAdminClusterAddonNodeAutoResizeConfigToHclTerraform(struct?: GkeonpremVmwareAdminClusterAutoRepairConfigOutputReference | GkeonpremVmwareAdminClusterAddonNodeAutoResizeConfig): any {
+  return gkeonpremVmwareAdminClusterAutoRepairConfigToHclTerraform(struct);
 }
 export interface GkeonpremVmwareAdminClusterAddonNode {
   /**
@@ -504,7 +437,7 @@ export function gkeonpremVmwareAdminClusterAddonNodeToTerraform(struct?: Gkeonpr
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    auto_resize_config: gkeonpremVmwareAdminClusterAddonNodeAutoResizeConfigToTerraform(struct!.autoResizeConfig),
+    auto_resize_config: gkeonpremVmwareAdminClusterAutoRepairConfigToTerraform(struct!.autoResizeConfig),
   }
 }
 
@@ -516,10 +449,10 @@ export function gkeonpremVmwareAdminClusterAddonNodeToHclTerraform(struct?: Gkeo
   }
   const attrs = {
     auto_resize_config: {
-      value: gkeonpremVmwareAdminClusterAddonNodeAutoResizeConfigToHclTerraform(struct!.autoResizeConfig),
+      value: gkeonpremVmwareAdminClusterAutoRepairConfigToHclTerraform(struct!.autoResizeConfig),
       isBlock: true,
       type: "list",
-      storageClassType: "GkeonpremVmwareAdminClusterAddonNodeAutoResizeConfigList",
+      storageClassType: "GkeonpremVmwareAdminClusterAutoRepairConfigList",
     },
   };
 
@@ -560,7 +493,7 @@ export class GkeonpremVmwareAdminClusterAddonNodeOutputReference extends cdktn.C
   }
 
   // auto_resize_config - computed: false, optional: true, required: false
-  private _autoResizeConfig = new GkeonpremVmwareAdminClusterAddonNodeAutoResizeConfigOutputReference(this, "auto_resize_config");
+  private _autoResizeConfig = new GkeonpremVmwareAdminClusterAutoRepairConfigOutputReference(this, "auto_resize_config");
   public get autoResizeConfig() {
     return this._autoResizeConfig;
   }
@@ -571,7 +504,7 @@ export class GkeonpremVmwareAdminClusterAddonNodeOutputReference extends cdktn.C
     this._autoResizeConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get autoResizeConfigInput() {
+  public get autoResizeConfigInput(): GkeonpremVmwareAdminClusterAddonNodeAutoResizeConfig | undefined {
     return this._autoResizeConfig.internalValue;
   }
 }
@@ -1891,79 +1824,12 @@ export interface GkeonpremVmwareAdminClusterNetworkConfigDhcpIpConfig {
   readonly enabled: boolean | cdktn.IResolvable;
 }
 
-export function gkeonpremVmwareAdminClusterNetworkConfigDhcpIpConfigToTerraform(struct?: GkeonpremVmwareAdminClusterNetworkConfigDhcpIpConfigOutputReference | GkeonpremVmwareAdminClusterNetworkConfigDhcpIpConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-  }
+export function gkeonpremVmwareAdminClusterNetworkConfigDhcpIpConfigToTerraform(struct?: GkeonpremVmwareAdminClusterAutoRepairConfigOutputReference | GkeonpremVmwareAdminClusterNetworkConfigDhcpIpConfig): any {
+  return gkeonpremVmwareAdminClusterAutoRepairConfigToTerraform(struct);
 }
 
-
-export function gkeonpremVmwareAdminClusterNetworkConfigDhcpIpConfigToHclTerraform(struct?: GkeonpremVmwareAdminClusterNetworkConfigDhcpIpConfigOutputReference | GkeonpremVmwareAdminClusterNetworkConfigDhcpIpConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GkeonpremVmwareAdminClusterNetworkConfigDhcpIpConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GkeonpremVmwareAdminClusterNetworkConfigDhcpIpConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GkeonpremVmwareAdminClusterNetworkConfigDhcpIpConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._enabled = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._enabled = value.enabled;
-    }
-  }
-
-  // enabled - computed: false, optional: false, required: true
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
+export function gkeonpremVmwareAdminClusterNetworkConfigDhcpIpConfigToHclTerraform(struct?: GkeonpremVmwareAdminClusterAutoRepairConfigOutputReference | GkeonpremVmwareAdminClusterNetworkConfigDhcpIpConfig): any {
+  return gkeonpremVmwareAdminClusterAutoRepairConfigToHclTerraform(struct);
 }
 export interface GkeonpremVmwareAdminClusterNetworkConfigHaControlPlaneConfigControlPlaneIpBlockIps {
   /**
@@ -1981,139 +1847,11 @@ export interface GkeonpremVmwareAdminClusterNetworkConfigHaControlPlaneConfigCon
 }
 
 export function gkeonpremVmwareAdminClusterNetworkConfigHaControlPlaneConfigControlPlaneIpBlockIpsToTerraform(struct?: GkeonpremVmwareAdminClusterNetworkConfigHaControlPlaneConfigControlPlaneIpBlockIps | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    hostname: cdktn.stringToTerraform(struct!.hostname),
-    ip: cdktn.stringToTerraform(struct!.ip),
-  }
+  return gkeonpremVmwareAdminClusterNetworkConfigStaticIpConfigIpBlocksIpsToTerraform(struct);
 }
-
 
 export function gkeonpremVmwareAdminClusterNetworkConfigHaControlPlaneConfigControlPlaneIpBlockIpsToHclTerraform(struct?: GkeonpremVmwareAdminClusterNetworkConfigHaControlPlaneConfigControlPlaneIpBlockIps | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    hostname: {
-      value: cdktn.stringToHclTerraform(struct!.hostname),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    ip: {
-      value: cdktn.stringToHclTerraform(struct!.ip),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GkeonpremVmwareAdminClusterNetworkConfigHaControlPlaneConfigControlPlaneIpBlockIpsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GkeonpremVmwareAdminClusterNetworkConfigHaControlPlaneConfigControlPlaneIpBlockIps | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._hostname !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.hostname = this._hostname;
-    }
-    if (this._ip !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.ip = this._ip;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GkeonpremVmwareAdminClusterNetworkConfigHaControlPlaneConfigControlPlaneIpBlockIps | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._hostname = undefined;
-      this._ip = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._hostname = value.hostname;
-      this._ip = value.ip;
-    }
-  }
-
-  // hostname - computed: true, optional: true, required: false
-  private _hostname?: string; 
-  public get hostname() {
-    return this.getStringAttribute('hostname');
-  }
-  public set hostname(value: string) {
-    this._hostname = value;
-  }
-  public resetHostname() {
-    this._hostname = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get hostnameInput() {
-    return this._hostname;
-  }
-
-  // ip - computed: false, optional: false, required: true
-  private _ip?: string; 
-  public get ip() {
-    return this.getStringAttribute('ip');
-  }
-  public set ip(value: string) {
-    this._ip = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get ipInput() {
-    return this._ip;
-  }
-}
-
-export class GkeonpremVmwareAdminClusterNetworkConfigHaControlPlaneConfigControlPlaneIpBlockIpsList extends cdktn.ComplexList {
-  public internalValue? : GkeonpremVmwareAdminClusterNetworkConfigHaControlPlaneConfigControlPlaneIpBlockIps[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GkeonpremVmwareAdminClusterNetworkConfigHaControlPlaneConfigControlPlaneIpBlockIpsOutputReference {
-    return new GkeonpremVmwareAdminClusterNetworkConfigHaControlPlaneConfigControlPlaneIpBlockIpsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return gkeonpremVmwareAdminClusterNetworkConfigStaticIpConfigIpBlocksIpsToHclTerraform(struct);
 }
 export interface GkeonpremVmwareAdminClusterNetworkConfigHaControlPlaneConfigControlPlaneIpBlock {
   /**
@@ -2144,7 +1882,7 @@ export function gkeonpremVmwareAdminClusterNetworkConfigHaControlPlaneConfigCont
   return {
     gateway: cdktn.stringToTerraform(struct!.gateway),
     netmask: cdktn.stringToTerraform(struct!.netmask),
-    ips: cdktn.listMapper(gkeonpremVmwareAdminClusterNetworkConfigHaControlPlaneConfigControlPlaneIpBlockIpsToTerraform, true)(struct!.ips),
+    ips: cdktn.listMapper(gkeonpremVmwareAdminClusterNetworkConfigStaticIpConfigIpBlocksIpsToTerraform, true)(struct!.ips),
   }
 }
 
@@ -2168,10 +1906,10 @@ export function gkeonpremVmwareAdminClusterNetworkConfigHaControlPlaneConfigCont
       storageClassType: "string",
     },
     ips: {
-      value: cdktn.listMapperHcl(gkeonpremVmwareAdminClusterNetworkConfigHaControlPlaneConfigControlPlaneIpBlockIpsToHclTerraform, true)(struct!.ips),
+      value: cdktn.listMapperHcl(gkeonpremVmwareAdminClusterNetworkConfigStaticIpConfigIpBlocksIpsToHclTerraform, true)(struct!.ips),
       isBlock: true,
       type: "list",
-      storageClassType: "GkeonpremVmwareAdminClusterNetworkConfigHaControlPlaneConfigControlPlaneIpBlockIpsList",
+      storageClassType: "GkeonpremVmwareAdminClusterNetworkConfigStaticIpConfigIpBlocksIpsList",
     },
   };
 
@@ -2250,7 +1988,7 @@ export class GkeonpremVmwareAdminClusterNetworkConfigHaControlPlaneConfigControl
   }
 
   // ips - computed: false, optional: false, required: true
-  private _ips = new GkeonpremVmwareAdminClusterNetworkConfigHaControlPlaneConfigControlPlaneIpBlockIpsList(this, "ips", false);
+  private _ips = new GkeonpremVmwareAdminClusterNetworkConfigStaticIpConfigIpBlocksIpsList(this, "ips", false);
   public get ips() {
     return this._ips;
   }
@@ -2258,7 +1996,7 @@ export class GkeonpremVmwareAdminClusterNetworkConfigHaControlPlaneConfigControl
     this._ips.internalValue = value;
   }
   // Temporarily expose input value. Use with caution.
-  public get ipsInput() {
+  public get ipsInput(): GkeonpremVmwareAdminClusterNetworkConfigHaControlPlaneConfigControlPlaneIpBlockIps[] | cdktn.IResolvable | undefined {
     return this._ips.internalValue;
   }
 }
@@ -2976,7 +2714,7 @@ export function gkeonpremVmwareAdminClusterNetworkConfigToTerraform(struct?: Gke
     pod_address_cidr_blocks: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.podAddressCidrBlocks),
     service_address_cidr_blocks: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.serviceAddressCidrBlocks),
     vcenter_network: cdktn.stringToTerraform(struct!.vcenterNetwork),
-    dhcp_ip_config: gkeonpremVmwareAdminClusterNetworkConfigDhcpIpConfigToTerraform(struct!.dhcpIpConfig),
+    dhcp_ip_config: gkeonpremVmwareAdminClusterAutoRepairConfigToTerraform(struct!.dhcpIpConfig),
     ha_control_plane_config: gkeonpremVmwareAdminClusterNetworkConfigHaControlPlaneConfigToTerraform(struct!.haControlPlaneConfig),
     host_config: gkeonpremVmwareAdminClusterNetworkConfigHostConfigToTerraform(struct!.hostConfig),
     static_ip_config: gkeonpremVmwareAdminClusterNetworkConfigStaticIpConfigToTerraform(struct!.staticIpConfig),
@@ -3009,10 +2747,10 @@ export function gkeonpremVmwareAdminClusterNetworkConfigToHclTerraform(struct?: 
       storageClassType: "string",
     },
     dhcp_ip_config: {
-      value: gkeonpremVmwareAdminClusterNetworkConfigDhcpIpConfigToHclTerraform(struct!.dhcpIpConfig),
+      value: gkeonpremVmwareAdminClusterAutoRepairConfigToHclTerraform(struct!.dhcpIpConfig),
       isBlock: true,
       type: "list",
-      storageClassType: "GkeonpremVmwareAdminClusterNetworkConfigDhcpIpConfigList",
+      storageClassType: "GkeonpremVmwareAdminClusterAutoRepairConfigList",
     },
     ha_control_plane_config: {
       value: gkeonpremVmwareAdminClusterNetworkConfigHaControlPlaneConfigToHclTerraform(struct!.haControlPlaneConfig),
@@ -3149,7 +2887,7 @@ export class GkeonpremVmwareAdminClusterNetworkConfigOutputReference extends cdk
   }
 
   // dhcp_ip_config - computed: false, optional: true, required: false
-  private _dhcpIpConfig = new GkeonpremVmwareAdminClusterNetworkConfigDhcpIpConfigOutputReference(this, "dhcp_ip_config");
+  private _dhcpIpConfig = new GkeonpremVmwareAdminClusterAutoRepairConfigOutputReference(this, "dhcp_ip_config");
   public get dhcpIpConfig() {
     return this._dhcpIpConfig;
   }
@@ -3160,7 +2898,7 @@ export class GkeonpremVmwareAdminClusterNetworkConfigOutputReference extends cdk
     this._dhcpIpConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get dhcpIpConfigInput() {
+  public get dhcpIpConfigInput(): GkeonpremVmwareAdminClusterNetworkConfigDhcpIpConfig | undefined {
     return this._dhcpIpConfig.internalValue;
   }
 
@@ -3216,177 +2954,21 @@ export interface GkeonpremVmwareAdminClusterPlatformConfigBundlesStatusCondition
 }
 
 export function gkeonpremVmwareAdminClusterPlatformConfigBundlesStatusConditionsToTerraform(struct?: GkeonpremVmwareAdminClusterPlatformConfigBundlesStatusConditions): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return gkeonpremVmwareAdminClusterStatusConditionsToTerraform(struct);
 }
-
 
 export function gkeonpremVmwareAdminClusterPlatformConfigBundlesStatusConditionsToHclTerraform(struct?: GkeonpremVmwareAdminClusterPlatformConfigBundlesStatusConditions): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class GkeonpremVmwareAdminClusterPlatformConfigBundlesStatusConditionsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GkeonpremVmwareAdminClusterPlatformConfigBundlesStatusConditions | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GkeonpremVmwareAdminClusterPlatformConfigBundlesStatusConditions | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // last_transition_time - computed: true, optional: false, required: false
-  public get lastTransitionTime() {
-    return this.getStringAttribute('last_transition_time');
-  }
-
-  // message - computed: true, optional: false, required: false
-  public get message() {
-    return this.getStringAttribute('message');
-  }
-
-  // reason - computed: true, optional: false, required: false
-  public get reason() {
-    return this.getStringAttribute('reason');
-  }
-
-  // state - computed: true, optional: false, required: false
-  public get state() {
-    return this.getStringAttribute('state');
-  }
-
-  // type - computed: true, optional: false, required: false
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-}
-
-export class GkeonpremVmwareAdminClusterPlatformConfigBundlesStatusConditionsList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GkeonpremVmwareAdminClusterPlatformConfigBundlesStatusConditionsOutputReference {
-    return new GkeonpremVmwareAdminClusterPlatformConfigBundlesStatusConditionsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return gkeonpremVmwareAdminClusterStatusConditionsToHclTerraform(struct);
 }
 export interface GkeonpremVmwareAdminClusterPlatformConfigBundlesStatus {
 }
 
 export function gkeonpremVmwareAdminClusterPlatformConfigBundlesStatusToTerraform(struct?: GkeonpremVmwareAdminClusterPlatformConfigBundlesStatus): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return gkeonpremVmwareAdminClusterStatusToTerraform(struct);
 }
-
 
 export function gkeonpremVmwareAdminClusterPlatformConfigBundlesStatusToHclTerraform(struct?: GkeonpremVmwareAdminClusterPlatformConfigBundlesStatus): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class GkeonpremVmwareAdminClusterPlatformConfigBundlesStatusOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GkeonpremVmwareAdminClusterPlatformConfigBundlesStatus | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GkeonpremVmwareAdminClusterPlatformConfigBundlesStatus | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // conditions - computed: true, optional: false, required: false
-  private _conditions = new GkeonpremVmwareAdminClusterPlatformConfigBundlesStatusConditionsList(this, "conditions", false);
-  public get conditions() {
-    return this._conditions;
-  }
-
-  // error_message - computed: true, optional: false, required: false
-  public get errorMessage() {
-    return this.getStringAttribute('error_message');
-  }
-}
-
-export class GkeonpremVmwareAdminClusterPlatformConfigBundlesStatusList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GkeonpremVmwareAdminClusterPlatformConfigBundlesStatusOutputReference {
-    return new GkeonpremVmwareAdminClusterPlatformConfigBundlesStatusOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return gkeonpremVmwareAdminClusterStatusToHclTerraform(struct);
 }
 export interface GkeonpremVmwareAdminClusterPlatformConfigBundles {
 }
@@ -3440,7 +3022,7 @@ export class GkeonpremVmwareAdminClusterPlatformConfigBundlesOutputReference ext
   }
 
   // status - computed: true, optional: false, required: false
-  private _status = new GkeonpremVmwareAdminClusterPlatformConfigBundlesStatusList(this, "status", false);
+  private _status = new GkeonpremVmwareAdminClusterStatusList(this, "status", false);
   public get status() {
     return this._status;
   }
@@ -3473,177 +3055,21 @@ export interface GkeonpremVmwareAdminClusterPlatformConfigStatusConditions {
 }
 
 export function gkeonpremVmwareAdminClusterPlatformConfigStatusConditionsToTerraform(struct?: GkeonpremVmwareAdminClusterPlatformConfigStatusConditions): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return gkeonpremVmwareAdminClusterStatusConditionsToTerraform(struct);
 }
-
 
 export function gkeonpremVmwareAdminClusterPlatformConfigStatusConditionsToHclTerraform(struct?: GkeonpremVmwareAdminClusterPlatformConfigStatusConditions): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class GkeonpremVmwareAdminClusterPlatformConfigStatusConditionsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GkeonpremVmwareAdminClusterPlatformConfigStatusConditions | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GkeonpremVmwareAdminClusterPlatformConfigStatusConditions | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // last_transition_time - computed: true, optional: false, required: false
-  public get lastTransitionTime() {
-    return this.getStringAttribute('last_transition_time');
-  }
-
-  // message - computed: true, optional: false, required: false
-  public get message() {
-    return this.getStringAttribute('message');
-  }
-
-  // reason - computed: true, optional: false, required: false
-  public get reason() {
-    return this.getStringAttribute('reason');
-  }
-
-  // state - computed: true, optional: false, required: false
-  public get state() {
-    return this.getStringAttribute('state');
-  }
-
-  // type - computed: true, optional: false, required: false
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-}
-
-export class GkeonpremVmwareAdminClusterPlatformConfigStatusConditionsList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GkeonpremVmwareAdminClusterPlatformConfigStatusConditionsOutputReference {
-    return new GkeonpremVmwareAdminClusterPlatformConfigStatusConditionsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return gkeonpremVmwareAdminClusterStatusConditionsToHclTerraform(struct);
 }
 export interface GkeonpremVmwareAdminClusterPlatformConfigStatus {
 }
 
 export function gkeonpremVmwareAdminClusterPlatformConfigStatusToTerraform(struct?: GkeonpremVmwareAdminClusterPlatformConfigStatus): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return gkeonpremVmwareAdminClusterStatusToTerraform(struct);
 }
-
 
 export function gkeonpremVmwareAdminClusterPlatformConfigStatusToHclTerraform(struct?: GkeonpremVmwareAdminClusterPlatformConfigStatus): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class GkeonpremVmwareAdminClusterPlatformConfigStatusOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GkeonpremVmwareAdminClusterPlatformConfigStatus | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GkeonpremVmwareAdminClusterPlatformConfigStatus | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // conditions - computed: true, optional: false, required: false
-  private _conditions = new GkeonpremVmwareAdminClusterPlatformConfigStatusConditionsList(this, "conditions", false);
-  public get conditions() {
-    return this._conditions;
-  }
-
-  // error_message - computed: true, optional: false, required: false
-  public get errorMessage() {
-    return this.getStringAttribute('error_message');
-  }
-}
-
-export class GkeonpremVmwareAdminClusterPlatformConfigStatusList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GkeonpremVmwareAdminClusterPlatformConfigStatusOutputReference {
-    return new GkeonpremVmwareAdminClusterPlatformConfigStatusOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return gkeonpremVmwareAdminClusterStatusToHclTerraform(struct);
 }
 export interface GkeonpremVmwareAdminClusterPlatformConfig {
   /**
@@ -3747,7 +3173,7 @@ export class GkeonpremVmwareAdminClusterPlatformConfigOutputReference extends cd
   }
 
   // status - computed: true, optional: false, required: false
-  private _status = new GkeonpremVmwareAdminClusterPlatformConfigStatusList(this, "status", false);
+  private _status = new GkeonpremVmwareAdminClusterStatusList(this, "status", false);
   public get status() {
     return this._status;
   }

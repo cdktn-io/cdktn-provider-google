@@ -758,105 +758,12 @@ export interface HealthcarePipelineJobReconciliationPipelineJobMergeConfigWhistl
   readonly uri: string;
 }
 
-export function healthcarePipelineJobReconciliationPipelineJobMergeConfigWhistleConfigSourceToTerraform(struct?: HealthcarePipelineJobReconciliationPipelineJobMergeConfigWhistleConfigSourceOutputReference | HealthcarePipelineJobReconciliationPipelineJobMergeConfigWhistleConfigSource): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    import_uri_prefix: cdktn.stringToTerraform(struct!.importUriPrefix),
-    uri: cdktn.stringToTerraform(struct!.uri),
-  }
+export function healthcarePipelineJobReconciliationPipelineJobMergeConfigWhistleConfigSourceToTerraform(struct?: HealthcarePipelineJobMappingPipelineJobMappingConfigWhistleConfigSourceOutputReference | HealthcarePipelineJobReconciliationPipelineJobMergeConfigWhistleConfigSource): any {
+  return healthcarePipelineJobMappingPipelineJobMappingConfigWhistleConfigSourceToTerraform(struct);
 }
 
-
-export function healthcarePipelineJobReconciliationPipelineJobMergeConfigWhistleConfigSourceToHclTerraform(struct?: HealthcarePipelineJobReconciliationPipelineJobMergeConfigWhistleConfigSourceOutputReference | HealthcarePipelineJobReconciliationPipelineJobMergeConfigWhistleConfigSource): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    import_uri_prefix: {
-      value: cdktn.stringToHclTerraform(struct!.importUriPrefix),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    uri: {
-      value: cdktn.stringToHclTerraform(struct!.uri),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class HealthcarePipelineJobReconciliationPipelineJobMergeConfigWhistleConfigSourceOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): HealthcarePipelineJobReconciliationPipelineJobMergeConfigWhistleConfigSource | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._importUriPrefix !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.importUriPrefix = this._importUriPrefix;
-    }
-    if (this._uri !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.uri = this._uri;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: HealthcarePipelineJobReconciliationPipelineJobMergeConfigWhistleConfigSource | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._importUriPrefix = undefined;
-      this._uri = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._importUriPrefix = value.importUriPrefix;
-      this._uri = value.uri;
-    }
-  }
-
-  // import_uri_prefix - computed: false, optional: false, required: true
-  private _importUriPrefix?: string; 
-  public get importUriPrefix() {
-    return this.getStringAttribute('import_uri_prefix');
-  }
-  public set importUriPrefix(value: string) {
-    this._importUriPrefix = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get importUriPrefixInput() {
-    return this._importUriPrefix;
-  }
-
-  // uri - computed: false, optional: false, required: true
-  private _uri?: string; 
-  public get uri() {
-    return this.getStringAttribute('uri');
-  }
-  public set uri(value: string) {
-    this._uri = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get uriInput() {
-    return this._uri;
-  }
+export function healthcarePipelineJobReconciliationPipelineJobMergeConfigWhistleConfigSourceToHclTerraform(struct?: HealthcarePipelineJobMappingPipelineJobMappingConfigWhistleConfigSourceOutputReference | HealthcarePipelineJobReconciliationPipelineJobMergeConfigWhistleConfigSource): any {
+  return healthcarePipelineJobMappingPipelineJobMappingConfigWhistleConfigSourceToHclTerraform(struct);
 }
 export interface HealthcarePipelineJobReconciliationPipelineJobMergeConfig {
   /**
@@ -880,7 +787,7 @@ export function healthcarePipelineJobReconciliationPipelineJobMergeConfigToTerra
   }
   return {
     description: cdktn.stringToTerraform(struct!.description),
-    whistle_config_source: healthcarePipelineJobReconciliationPipelineJobMergeConfigWhistleConfigSourceToTerraform(struct!.whistleConfigSource),
+    whistle_config_source: healthcarePipelineJobMappingPipelineJobMappingConfigWhistleConfigSourceToTerraform(struct!.whistleConfigSource),
   }
 }
 
@@ -898,10 +805,10 @@ export function healthcarePipelineJobReconciliationPipelineJobMergeConfigToHclTe
       storageClassType: "string",
     },
     whistle_config_source: {
-      value: healthcarePipelineJobReconciliationPipelineJobMergeConfigWhistleConfigSourceToHclTerraform(struct!.whistleConfigSource),
+      value: healthcarePipelineJobMappingPipelineJobMappingConfigWhistleConfigSourceToHclTerraform(struct!.whistleConfigSource),
       isBlock: true,
       type: "list",
-      storageClassType: "HealthcarePipelineJobReconciliationPipelineJobMergeConfigWhistleConfigSourceList",
+      storageClassType: "HealthcarePipelineJobMappingPipelineJobMappingConfigWhistleConfigSourceList",
     },
   };
 
@@ -964,7 +871,7 @@ export class HealthcarePipelineJobReconciliationPipelineJobMergeConfigOutputRefe
   }
 
   // whistle_config_source - computed: false, optional: false, required: true
-  private _whistleConfigSource = new HealthcarePipelineJobReconciliationPipelineJobMergeConfigWhistleConfigSourceOutputReference(this, "whistle_config_source");
+  private _whistleConfigSource = new HealthcarePipelineJobMappingPipelineJobMappingConfigWhistleConfigSourceOutputReference(this, "whistle_config_source");
   public get whistleConfigSource() {
     return this._whistleConfigSource;
   }
@@ -972,7 +879,7 @@ export class HealthcarePipelineJobReconciliationPipelineJobMergeConfigOutputRefe
     this._whistleConfigSource.internalValue = value;
   }
   // Temporarily expose input value. Use with caution.
-  public get whistleConfigSourceInput() {
+  public get whistleConfigSourceInput(): HealthcarePipelineJobReconciliationPipelineJobMergeConfigWhistleConfigSource | undefined {
     return this._whistleConfigSource.internalValue;
   }
 }

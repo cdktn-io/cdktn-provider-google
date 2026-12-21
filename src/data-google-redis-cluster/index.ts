@@ -273,161 +273,21 @@ export interface DataGoogleRedisClusterCrossClusterReplicationConfigMembershipPr
 }
 
 export function dataGoogleRedisClusterCrossClusterReplicationConfigMembershipPrimaryClusterToTerraform(struct?: DataGoogleRedisClusterCrossClusterReplicationConfigMembershipPrimaryCluster): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataGoogleRedisClusterCrossClusterReplicationConfigPrimaryClusterToTerraform(struct);
 }
-
 
 export function dataGoogleRedisClusterCrossClusterReplicationConfigMembershipPrimaryClusterToHclTerraform(struct?: DataGoogleRedisClusterCrossClusterReplicationConfigMembershipPrimaryCluster): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataGoogleRedisClusterCrossClusterReplicationConfigMembershipPrimaryClusterOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataGoogleRedisClusterCrossClusterReplicationConfigMembershipPrimaryCluster | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataGoogleRedisClusterCrossClusterReplicationConfigMembershipPrimaryCluster | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // cluster - computed: true, optional: false, required: false
-  public get cluster() {
-    return this.getStringAttribute('cluster');
-  }
-
-  // uid - computed: true, optional: false, required: false
-  public get uid() {
-    return this.getStringAttribute('uid');
-  }
-}
-
-export class DataGoogleRedisClusterCrossClusterReplicationConfigMembershipPrimaryClusterList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataGoogleRedisClusterCrossClusterReplicationConfigMembershipPrimaryClusterOutputReference {
-    return new DataGoogleRedisClusterCrossClusterReplicationConfigMembershipPrimaryClusterOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataGoogleRedisClusterCrossClusterReplicationConfigPrimaryClusterToHclTerraform(struct);
 }
 export interface DataGoogleRedisClusterCrossClusterReplicationConfigMembershipSecondaryClusters {
 }
 
 export function dataGoogleRedisClusterCrossClusterReplicationConfigMembershipSecondaryClustersToTerraform(struct?: DataGoogleRedisClusterCrossClusterReplicationConfigMembershipSecondaryClusters): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataGoogleRedisClusterCrossClusterReplicationConfigPrimaryClusterToTerraform(struct);
 }
-
 
 export function dataGoogleRedisClusterCrossClusterReplicationConfigMembershipSecondaryClustersToHclTerraform(struct?: DataGoogleRedisClusterCrossClusterReplicationConfigMembershipSecondaryClusters): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataGoogleRedisClusterCrossClusterReplicationConfigMembershipSecondaryClustersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataGoogleRedisClusterCrossClusterReplicationConfigMembershipSecondaryClusters | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataGoogleRedisClusterCrossClusterReplicationConfigMembershipSecondaryClusters | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // cluster - computed: true, optional: false, required: false
-  public get cluster() {
-    return this.getStringAttribute('cluster');
-  }
-
-  // uid - computed: true, optional: false, required: false
-  public get uid() {
-    return this.getStringAttribute('uid');
-  }
-}
-
-export class DataGoogleRedisClusterCrossClusterReplicationConfigMembershipSecondaryClustersList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataGoogleRedisClusterCrossClusterReplicationConfigMembershipSecondaryClustersOutputReference {
-    return new DataGoogleRedisClusterCrossClusterReplicationConfigMembershipSecondaryClustersOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataGoogleRedisClusterCrossClusterReplicationConfigPrimaryClusterToHclTerraform(struct);
 }
 export interface DataGoogleRedisClusterCrossClusterReplicationConfigMembership {
 }
@@ -481,13 +341,13 @@ export class DataGoogleRedisClusterCrossClusterReplicationConfigMembershipOutput
   }
 
   // primary_cluster - computed: true, optional: false, required: false
-  private _primaryCluster = new DataGoogleRedisClusterCrossClusterReplicationConfigMembershipPrimaryClusterList(this, "primary_cluster", false);
+  private _primaryCluster = new DataGoogleRedisClusterCrossClusterReplicationConfigPrimaryClusterList(this, "primary_cluster", false);
   public get primaryCluster() {
     return this._primaryCluster;
   }
 
   // secondary_clusters - computed: true, optional: false, required: false
-  private _secondaryClusters = new DataGoogleRedisClusterCrossClusterReplicationConfigMembershipSecondaryClustersList(this, "secondary_clusters", false);
+  private _secondaryClusters = new DataGoogleRedisClusterCrossClusterReplicationConfigPrimaryClusterList(this, "secondary_clusters", false);
   public get secondaryClusters() {
     return this._secondaryClusters;
   }
@@ -595,81 +455,11 @@ export interface DataGoogleRedisClusterCrossClusterReplicationConfigSecondaryClu
 }
 
 export function dataGoogleRedisClusterCrossClusterReplicationConfigSecondaryClustersToTerraform(struct?: DataGoogleRedisClusterCrossClusterReplicationConfigSecondaryClusters): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataGoogleRedisClusterCrossClusterReplicationConfigPrimaryClusterToTerraform(struct);
 }
-
 
 export function dataGoogleRedisClusterCrossClusterReplicationConfigSecondaryClustersToHclTerraform(struct?: DataGoogleRedisClusterCrossClusterReplicationConfigSecondaryClusters): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataGoogleRedisClusterCrossClusterReplicationConfigSecondaryClustersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataGoogleRedisClusterCrossClusterReplicationConfigSecondaryClusters | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataGoogleRedisClusterCrossClusterReplicationConfigSecondaryClusters | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // cluster - computed: true, optional: false, required: false
-  public get cluster() {
-    return this.getStringAttribute('cluster');
-  }
-
-  // uid - computed: true, optional: false, required: false
-  public get uid() {
-    return this.getStringAttribute('uid');
-  }
-}
-
-export class DataGoogleRedisClusterCrossClusterReplicationConfigSecondaryClustersList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataGoogleRedisClusterCrossClusterReplicationConfigSecondaryClustersOutputReference {
-    return new DataGoogleRedisClusterCrossClusterReplicationConfigSecondaryClustersOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataGoogleRedisClusterCrossClusterReplicationConfigPrimaryClusterToHclTerraform(struct);
 }
 export interface DataGoogleRedisClusterCrossClusterReplicationConfig {
 }
@@ -740,7 +530,7 @@ export class DataGoogleRedisClusterCrossClusterReplicationConfigOutputReference 
   }
 
   // secondary_clusters - computed: true, optional: false, required: false
-  private _secondaryClusters = new DataGoogleRedisClusterCrossClusterReplicationConfigSecondaryClustersList(this, "secondary_clusters", false);
+  private _secondaryClusters = new DataGoogleRedisClusterCrossClusterReplicationConfigPrimaryClusterList(this, "secondary_clusters", false);
   public get secondaryClusters() {
     return this._secondaryClusters;
   }
@@ -773,76 +563,11 @@ export interface DataGoogleRedisClusterDiscoveryEndpointsPscConfig {
 }
 
 export function dataGoogleRedisClusterDiscoveryEndpointsPscConfigToTerraform(struct?: DataGoogleRedisClusterDiscoveryEndpointsPscConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataGoogleRedisClusterPscConfigsToTerraform(struct);
 }
-
 
 export function dataGoogleRedisClusterDiscoveryEndpointsPscConfigToHclTerraform(struct?: DataGoogleRedisClusterDiscoveryEndpointsPscConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataGoogleRedisClusterDiscoveryEndpointsPscConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataGoogleRedisClusterDiscoveryEndpointsPscConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataGoogleRedisClusterDiscoveryEndpointsPscConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // network - computed: true, optional: false, required: false
-  public get network() {
-    return this.getStringAttribute('network');
-  }
-}
-
-export class DataGoogleRedisClusterDiscoveryEndpointsPscConfigList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataGoogleRedisClusterDiscoveryEndpointsPscConfigOutputReference {
-    return new DataGoogleRedisClusterDiscoveryEndpointsPscConfigOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataGoogleRedisClusterPscConfigsToHclTerraform(struct);
 }
 export interface DataGoogleRedisClusterDiscoveryEndpoints {
 }
@@ -906,7 +631,7 @@ export class DataGoogleRedisClusterDiscoveryEndpointsOutputReference extends cdk
   }
 
   // psc_config - computed: true, optional: false, required: false
-  private _pscConfig = new DataGoogleRedisClusterDiscoveryEndpointsPscConfigList(this, "psc_config", false);
+  private _pscConfig = new DataGoogleRedisClusterPscConfigsList(this, "psc_config", false);
   public get pscConfig() {
     return this._pscConfig;
   }

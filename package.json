@@ -11,6 +11,7 @@
     "bump": "projen bump",
     "bump:releasable-commits": "projen bump:releasable-commits",
     "check-if-new-provider-version": "projen check-if-new-provider-version",
+    "check-struct-registry": "projen check-struct-registry",
     "clobber": "projen clobber",
     "compat": "projen compat",
     "compile": "jsii --silence-warnings=reserved-word",

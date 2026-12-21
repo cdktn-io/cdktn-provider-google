@@ -81,79 +81,12 @@ export interface VertexAiFeaturestoreEntitytypeMonitoringConfigCategoricalThresh
   readonly value: number;
 }
 
-export function vertexAiFeaturestoreEntitytypeMonitoringConfigCategoricalThresholdConfigToTerraform(struct?: VertexAiFeaturestoreEntitytypeMonitoringConfigCategoricalThresholdConfigOutputReference | VertexAiFeaturestoreEntitytypeMonitoringConfigCategoricalThresholdConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    value: cdktn.numberToTerraform(struct!.value),
-  }
+export function vertexAiFeaturestoreEntitytypeMonitoringConfigCategoricalThresholdConfigToTerraform(struct?: VertexAiFeaturestoreEntitytypeMonitoringConfigNumericalThresholdConfigOutputReference | VertexAiFeaturestoreEntitytypeMonitoringConfigCategoricalThresholdConfig): any {
+  return vertexAiFeaturestoreEntitytypeMonitoringConfigNumericalThresholdConfigToTerraform(struct);
 }
 
-
-export function vertexAiFeaturestoreEntitytypeMonitoringConfigCategoricalThresholdConfigToHclTerraform(struct?: VertexAiFeaturestoreEntitytypeMonitoringConfigCategoricalThresholdConfigOutputReference | VertexAiFeaturestoreEntitytypeMonitoringConfigCategoricalThresholdConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    value: {
-      value: cdktn.numberToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class VertexAiFeaturestoreEntitytypeMonitoringConfigCategoricalThresholdConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): VertexAiFeaturestoreEntitytypeMonitoringConfigCategoricalThresholdConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: VertexAiFeaturestoreEntitytypeMonitoringConfigCategoricalThresholdConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._value = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._value = value.value;
-    }
-  }
-
-  // value - computed: false, optional: false, required: true
-  private _value?: number; 
-  public get value() {
-    return this.getNumberAttribute('value');
-  }
-  public set value(value: number) {
-    this._value = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
+export function vertexAiFeaturestoreEntitytypeMonitoringConfigCategoricalThresholdConfigToHclTerraform(struct?: VertexAiFeaturestoreEntitytypeMonitoringConfigNumericalThresholdConfigOutputReference | VertexAiFeaturestoreEntitytypeMonitoringConfigCategoricalThresholdConfig): any {
+  return vertexAiFeaturestoreEntitytypeMonitoringConfigNumericalThresholdConfigToHclTerraform(struct);
 }
 export interface VertexAiFeaturestoreEntitytypeMonitoringConfigImportFeaturesAnalysis {
   /**
@@ -555,7 +488,7 @@ export function vertexAiFeaturestoreEntitytypeMonitoringConfigToTerraform(struct
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    categorical_threshold_config: vertexAiFeaturestoreEntitytypeMonitoringConfigCategoricalThresholdConfigToTerraform(struct!.categoricalThresholdConfig),
+    categorical_threshold_config: vertexAiFeaturestoreEntitytypeMonitoringConfigNumericalThresholdConfigToTerraform(struct!.categoricalThresholdConfig),
     import_features_analysis: vertexAiFeaturestoreEntitytypeMonitoringConfigImportFeaturesAnalysisToTerraform(struct!.importFeaturesAnalysis),
     numerical_threshold_config: vertexAiFeaturestoreEntitytypeMonitoringConfigNumericalThresholdConfigToTerraform(struct!.numericalThresholdConfig),
     snapshot_analysis: vertexAiFeaturestoreEntitytypeMonitoringConfigSnapshotAnalysisToTerraform(struct!.snapshotAnalysis),
@@ -570,10 +503,10 @@ export function vertexAiFeaturestoreEntitytypeMonitoringConfigToHclTerraform(str
   }
   const attrs = {
     categorical_threshold_config: {
-      value: vertexAiFeaturestoreEntitytypeMonitoringConfigCategoricalThresholdConfigToHclTerraform(struct!.categoricalThresholdConfig),
+      value: vertexAiFeaturestoreEntitytypeMonitoringConfigNumericalThresholdConfigToHclTerraform(struct!.categoricalThresholdConfig),
       isBlock: true,
       type: "list",
-      storageClassType: "VertexAiFeaturestoreEntitytypeMonitoringConfigCategoricalThresholdConfigList",
+      storageClassType: "VertexAiFeaturestoreEntitytypeMonitoringConfigNumericalThresholdConfigList",
     },
     import_features_analysis: {
       value: vertexAiFeaturestoreEntitytypeMonitoringConfigImportFeaturesAnalysisToHclTerraform(struct!.importFeaturesAnalysis),
@@ -650,7 +583,7 @@ export class VertexAiFeaturestoreEntitytypeMonitoringConfigOutputReference exten
   }
 
   // categorical_threshold_config - computed: false, optional: true, required: false
-  private _categoricalThresholdConfig = new VertexAiFeaturestoreEntitytypeMonitoringConfigCategoricalThresholdConfigOutputReference(this, "categorical_threshold_config");
+  private _categoricalThresholdConfig = new VertexAiFeaturestoreEntitytypeMonitoringConfigNumericalThresholdConfigOutputReference(this, "categorical_threshold_config");
   public get categoricalThresholdConfig() {
     return this._categoricalThresholdConfig;
   }
@@ -661,7 +594,7 @@ export class VertexAiFeaturestoreEntitytypeMonitoringConfigOutputReference exten
     this._categoricalThresholdConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get categoricalThresholdConfigInput() {
+  public get categoricalThresholdConfigInput(): VertexAiFeaturestoreEntitytypeMonitoringConfigCategoricalThresholdConfig | undefined {
     return this._categoricalThresholdConfig.internalValue;
   }
 

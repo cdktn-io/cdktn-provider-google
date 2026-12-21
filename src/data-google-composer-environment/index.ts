@@ -1602,91 +1602,11 @@ export interface DataGoogleComposerEnvironmentConfigWorkloadsConfigDagProcessor 
 }
 
 export function dataGoogleComposerEnvironmentConfigWorkloadsConfigDagProcessorToTerraform(struct?: DataGoogleComposerEnvironmentConfigWorkloadsConfigDagProcessor): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataGoogleComposerEnvironmentConfigWorkloadsConfigSchedulerToTerraform(struct);
 }
-
 
 export function dataGoogleComposerEnvironmentConfigWorkloadsConfigDagProcessorToHclTerraform(struct?: DataGoogleComposerEnvironmentConfigWorkloadsConfigDagProcessor): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataGoogleComposerEnvironmentConfigWorkloadsConfigDagProcessorOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataGoogleComposerEnvironmentConfigWorkloadsConfigDagProcessor | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataGoogleComposerEnvironmentConfigWorkloadsConfigDagProcessor | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // count - computed: true, optional: false, required: false
-  public get count() {
-    return this.getNumberAttribute('count');
-  }
-
-  // cpu - computed: true, optional: false, required: false
-  public get cpu() {
-    return this.getNumberAttribute('cpu');
-  }
-
-  // memory_gb - computed: true, optional: false, required: false
-  public get memoryGb() {
-    return this.getNumberAttribute('memory_gb');
-  }
-
-  // storage_gb - computed: true, optional: false, required: false
-  public get storageGb() {
-    return this.getNumberAttribute('storage_gb');
-  }
-}
-
-export class DataGoogleComposerEnvironmentConfigWorkloadsConfigDagProcessorList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataGoogleComposerEnvironmentConfigWorkloadsConfigDagProcessorOutputReference {
-    return new DataGoogleComposerEnvironmentConfigWorkloadsConfigDagProcessorOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataGoogleComposerEnvironmentConfigWorkloadsConfigSchedulerToHclTerraform(struct);
 }
 export interface DataGoogleComposerEnvironmentConfigWorkloadsConfigScheduler {
 }
@@ -2095,7 +2015,7 @@ export class DataGoogleComposerEnvironmentConfigWorkloadsConfigOutputReference e
   }
 
   // dag_processor - computed: true, optional: false, required: false
-  private _dagProcessor = new DataGoogleComposerEnvironmentConfigWorkloadsConfigDagProcessorList(this, "dag_processor", false);
+  private _dagProcessor = new DataGoogleComposerEnvironmentConfigWorkloadsConfigSchedulerList(this, "dag_processor", false);
   public get dagProcessor() {
     return this._dagProcessor;
   }

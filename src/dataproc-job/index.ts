@@ -230,79 +230,12 @@ export interface DataprocJobHadoopConfigLoggingConfig {
   readonly driverLogLevels: { [key: string]: string };
 }
 
-export function dataprocJobHadoopConfigLoggingConfigToTerraform(struct?: DataprocJobHadoopConfigLoggingConfigOutputReference | DataprocJobHadoopConfigLoggingConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    driver_log_levels: cdktn.hashMapper(cdktn.stringToTerraform)(struct!.driverLogLevels),
-  }
+export function dataprocJobHadoopConfigLoggingConfigToTerraform(struct?: DataprocJobPigConfigLoggingConfigOutputReference | DataprocJobHadoopConfigLoggingConfig): any {
+  return dataprocJobPigConfigLoggingConfigToTerraform(struct);
 }
 
-
-export function dataprocJobHadoopConfigLoggingConfigToHclTerraform(struct?: DataprocJobHadoopConfigLoggingConfigOutputReference | DataprocJobHadoopConfigLoggingConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    driver_log_levels: {
-      value: cdktn.hashMapperHcl(cdktn.stringToHclTerraform)(struct!.driverLogLevels),
-      isBlock: false,
-      type: "map",
-      storageClassType: "stringMap",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DataprocJobHadoopConfigLoggingConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DataprocJobHadoopConfigLoggingConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._driverLogLevels !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.driverLogLevels = this._driverLogLevels;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataprocJobHadoopConfigLoggingConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._driverLogLevels = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._driverLogLevels = value.driverLogLevels;
-    }
-  }
-
-  // driver_log_levels - computed: false, optional: false, required: true
-  private _driverLogLevels?: { [key: string]: string }; 
-  public get driverLogLevels() {
-    return this.getStringMapAttribute('driver_log_levels');
-  }
-  public set driverLogLevels(value: { [key: string]: string }) {
-    this._driverLogLevels = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get driverLogLevelsInput() {
-    return this._driverLogLevels;
-  }
+export function dataprocJobHadoopConfigLoggingConfigToHclTerraform(struct?: DataprocJobPigConfigLoggingConfigOutputReference | DataprocJobHadoopConfigLoggingConfig): any {
+  return dataprocJobPigConfigLoggingConfigToHclTerraform(struct);
 }
 export interface DataprocJobHadoopConfig {
   /**
@@ -355,285 +288,12 @@ export interface DataprocJobHadoopConfig {
   readonly loggingConfig?: DataprocJobHadoopConfigLoggingConfig;
 }
 
-export function dataprocJobHadoopConfigToTerraform(struct?: DataprocJobHadoopConfigOutputReference | DataprocJobHadoopConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    archive_uris: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.archiveUris),
-    args: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.args),
-    file_uris: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.fileUris),
-    jar_file_uris: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.jarFileUris),
-    main_class: cdktn.stringToTerraform(struct!.mainClass),
-    main_jar_file_uri: cdktn.stringToTerraform(struct!.mainJarFileUri),
-    properties: cdktn.hashMapper(cdktn.stringToTerraform)(struct!.properties),
-    logging_config: dataprocJobHadoopConfigLoggingConfigToTerraform(struct!.loggingConfig),
-  }
+export function dataprocJobHadoopConfigToTerraform(struct?: DataprocJobSparkConfigOutputReference | DataprocJobHadoopConfig): any {
+  return dataprocJobSparkConfigToTerraform(struct);
 }
 
-
-export function dataprocJobHadoopConfigToHclTerraform(struct?: DataprocJobHadoopConfigOutputReference | DataprocJobHadoopConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    archive_uris: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.archiveUris),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    args: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.args),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    file_uris: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.fileUris),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    jar_file_uris: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.jarFileUris),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    main_class: {
-      value: cdktn.stringToHclTerraform(struct!.mainClass),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    main_jar_file_uri: {
-      value: cdktn.stringToHclTerraform(struct!.mainJarFileUri),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    properties: {
-      value: cdktn.hashMapperHcl(cdktn.stringToHclTerraform)(struct!.properties),
-      isBlock: false,
-      type: "map",
-      storageClassType: "stringMap",
-    },
-    logging_config: {
-      value: dataprocJobHadoopConfigLoggingConfigToHclTerraform(struct!.loggingConfig),
-      isBlock: true,
-      type: "list",
-      storageClassType: "DataprocJobHadoopConfigLoggingConfigList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DataprocJobHadoopConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DataprocJobHadoopConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._archiveUris !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.archiveUris = this._archiveUris;
-    }
-    if (this._args !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.args = this._args;
-    }
-    if (this._fileUris !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.fileUris = this._fileUris;
-    }
-    if (this._jarFileUris !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.jarFileUris = this._jarFileUris;
-    }
-    if (this._mainClass !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.mainClass = this._mainClass;
-    }
-    if (this._mainJarFileUri !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.mainJarFileUri = this._mainJarFileUri;
-    }
-    if (this._properties !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.properties = this._properties;
-    }
-    if (this._loggingConfig?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.loggingConfig = this._loggingConfig?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataprocJobHadoopConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._archiveUris = undefined;
-      this._args = undefined;
-      this._fileUris = undefined;
-      this._jarFileUris = undefined;
-      this._mainClass = undefined;
-      this._mainJarFileUri = undefined;
-      this._properties = undefined;
-      this._loggingConfig.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._archiveUris = value.archiveUris;
-      this._args = value.args;
-      this._fileUris = value.fileUris;
-      this._jarFileUris = value.jarFileUris;
-      this._mainClass = value.mainClass;
-      this._mainJarFileUri = value.mainJarFileUri;
-      this._properties = value.properties;
-      this._loggingConfig.internalValue = value.loggingConfig;
-    }
-  }
-
-  // archive_uris - computed: false, optional: true, required: false
-  private _archiveUris?: string[]; 
-  public get archiveUris() {
-    return this.getListAttribute('archive_uris');
-  }
-  public set archiveUris(value: string[]) {
-    this._archiveUris = value;
-  }
-  public resetArchiveUris() {
-    this._archiveUris = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get archiveUrisInput() {
-    return this._archiveUris;
-  }
-
-  // args - computed: false, optional: true, required: false
-  private _args?: string[]; 
-  public get args() {
-    return this.getListAttribute('args');
-  }
-  public set args(value: string[]) {
-    this._args = value;
-  }
-  public resetArgs() {
-    this._args = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get argsInput() {
-    return this._args;
-  }
-
-  // file_uris - computed: false, optional: true, required: false
-  private _fileUris?: string[]; 
-  public get fileUris() {
-    return this.getListAttribute('file_uris');
-  }
-  public set fileUris(value: string[]) {
-    this._fileUris = value;
-  }
-  public resetFileUris() {
-    this._fileUris = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get fileUrisInput() {
-    return this._fileUris;
-  }
-
-  // jar_file_uris - computed: false, optional: true, required: false
-  private _jarFileUris?: string[]; 
-  public get jarFileUris() {
-    return this.getListAttribute('jar_file_uris');
-  }
-  public set jarFileUris(value: string[]) {
-    this._jarFileUris = value;
-  }
-  public resetJarFileUris() {
-    this._jarFileUris = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get jarFileUrisInput() {
-    return this._jarFileUris;
-  }
-
-  // main_class - computed: false, optional: true, required: false
-  private _mainClass?: string; 
-  public get mainClass() {
-    return this.getStringAttribute('main_class');
-  }
-  public set mainClass(value: string) {
-    this._mainClass = value;
-  }
-  public resetMainClass() {
-    this._mainClass = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get mainClassInput() {
-    return this._mainClass;
-  }
-
-  // main_jar_file_uri - computed: false, optional: true, required: false
-  private _mainJarFileUri?: string; 
-  public get mainJarFileUri() {
-    return this.getStringAttribute('main_jar_file_uri');
-  }
-  public set mainJarFileUri(value: string) {
-    this._mainJarFileUri = value;
-  }
-  public resetMainJarFileUri() {
-    this._mainJarFileUri = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get mainJarFileUriInput() {
-    return this._mainJarFileUri;
-  }
-
-  // properties - computed: false, optional: true, required: false
-  private _properties?: { [key: string]: string }; 
-  public get properties() {
-    return this.getStringMapAttribute('properties');
-  }
-  public set properties(value: { [key: string]: string }) {
-    this._properties = value;
-  }
-  public resetProperties() {
-    this._properties = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get propertiesInput() {
-    return this._properties;
-  }
-
-  // logging_config - computed: false, optional: true, required: false
-  private _loggingConfig = new DataprocJobHadoopConfigLoggingConfigOutputReference(this, "logging_config");
-  public get loggingConfig() {
-    return this._loggingConfig;
-  }
-  public putLoggingConfig(value: DataprocJobHadoopConfigLoggingConfig) {
-    this._loggingConfig.internalValue = value;
-  }
-  public resetLoggingConfig() {
-    this._loggingConfig.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get loggingConfigInput() {
-    return this._loggingConfig.internalValue;
-  }
+export function dataprocJobHadoopConfigToHclTerraform(struct?: DataprocJobSparkConfigOutputReference | DataprocJobHadoopConfig): any {
+  return dataprocJobSparkConfigToHclTerraform(struct);
 }
 export interface DataprocJobHiveConfig {
   /**
@@ -1372,79 +1032,12 @@ export interface DataprocJobPrestoConfigLoggingConfig {
   readonly driverLogLevels: { [key: string]: string };
 }
 
-export function dataprocJobPrestoConfigLoggingConfigToTerraform(struct?: DataprocJobPrestoConfigLoggingConfigOutputReference | DataprocJobPrestoConfigLoggingConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    driver_log_levels: cdktn.hashMapper(cdktn.stringToTerraform)(struct!.driverLogLevels),
-  }
+export function dataprocJobPrestoConfigLoggingConfigToTerraform(struct?: DataprocJobPigConfigLoggingConfigOutputReference | DataprocJobPrestoConfigLoggingConfig): any {
+  return dataprocJobPigConfigLoggingConfigToTerraform(struct);
 }
 
-
-export function dataprocJobPrestoConfigLoggingConfigToHclTerraform(struct?: DataprocJobPrestoConfigLoggingConfigOutputReference | DataprocJobPrestoConfigLoggingConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    driver_log_levels: {
-      value: cdktn.hashMapperHcl(cdktn.stringToHclTerraform)(struct!.driverLogLevels),
-      isBlock: false,
-      type: "map",
-      storageClassType: "stringMap",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DataprocJobPrestoConfigLoggingConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DataprocJobPrestoConfigLoggingConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._driverLogLevels !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.driverLogLevels = this._driverLogLevels;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataprocJobPrestoConfigLoggingConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._driverLogLevels = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._driverLogLevels = value.driverLogLevels;
-    }
-  }
-
-  // driver_log_levels - computed: false, optional: false, required: true
-  private _driverLogLevels?: { [key: string]: string }; 
-  public get driverLogLevels() {
-    return this.getStringMapAttribute('driver_log_levels');
-  }
-  public set driverLogLevels(value: { [key: string]: string }) {
-    this._driverLogLevels = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get driverLogLevelsInput() {
-    return this._driverLogLevels;
-  }
+export function dataprocJobPrestoConfigLoggingConfigToHclTerraform(struct?: DataprocJobPigConfigLoggingConfigOutputReference | DataprocJobPrestoConfigLoggingConfig): any {
+  return dataprocJobPigConfigLoggingConfigToHclTerraform(struct);
 }
 export interface DataprocJobPrestoConfig {
   /**
@@ -1503,7 +1096,7 @@ export function dataprocJobPrestoConfigToTerraform(struct?: DataprocJobPrestoCon
     properties: cdktn.hashMapper(cdktn.stringToTerraform)(struct!.properties),
     query_file_uri: cdktn.stringToTerraform(struct!.queryFileUri),
     query_list: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.queryList),
-    logging_config: dataprocJobPrestoConfigLoggingConfigToTerraform(struct!.loggingConfig),
+    logging_config: dataprocJobPigConfigLoggingConfigToTerraform(struct!.loggingConfig),
   }
 }
 
@@ -1551,10 +1144,10 @@ export function dataprocJobPrestoConfigToHclTerraform(struct?: DataprocJobPresto
       storageClassType: "stringList",
     },
     logging_config: {
-      value: dataprocJobPrestoConfigLoggingConfigToHclTerraform(struct!.loggingConfig),
+      value: dataprocJobPigConfigLoggingConfigToHclTerraform(struct!.loggingConfig),
       isBlock: true,
       type: "list",
-      storageClassType: "DataprocJobPrestoConfigLoggingConfigList",
+      storageClassType: "DataprocJobPigConfigLoggingConfigList",
     },
   };
 
@@ -1727,7 +1320,7 @@ export class DataprocJobPrestoConfigOutputReference extends cdktn.ComplexObject 
   }
 
   // logging_config - computed: false, optional: true, required: false
-  private _loggingConfig = new DataprocJobPrestoConfigLoggingConfigOutputReference(this, "logging_config");
+  private _loggingConfig = new DataprocJobPigConfigLoggingConfigOutputReference(this, "logging_config");
   public get loggingConfig() {
     return this._loggingConfig;
   }
@@ -1738,7 +1331,7 @@ export class DataprocJobPrestoConfigOutputReference extends cdktn.ComplexObject 
     this._loggingConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get loggingConfigInput() {
+  public get loggingConfigInput(): DataprocJobPrestoConfigLoggingConfig | undefined {
     return this._loggingConfig.internalValue;
   }
 }
@@ -1751,79 +1344,12 @@ export interface DataprocJobPysparkConfigLoggingConfig {
   readonly driverLogLevels: { [key: string]: string };
 }
 
-export function dataprocJobPysparkConfigLoggingConfigToTerraform(struct?: DataprocJobPysparkConfigLoggingConfigOutputReference | DataprocJobPysparkConfigLoggingConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    driver_log_levels: cdktn.hashMapper(cdktn.stringToTerraform)(struct!.driverLogLevels),
-  }
+export function dataprocJobPysparkConfigLoggingConfigToTerraform(struct?: DataprocJobPigConfigLoggingConfigOutputReference | DataprocJobPysparkConfigLoggingConfig): any {
+  return dataprocJobPigConfigLoggingConfigToTerraform(struct);
 }
 
-
-export function dataprocJobPysparkConfigLoggingConfigToHclTerraform(struct?: DataprocJobPysparkConfigLoggingConfigOutputReference | DataprocJobPysparkConfigLoggingConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    driver_log_levels: {
-      value: cdktn.hashMapperHcl(cdktn.stringToHclTerraform)(struct!.driverLogLevels),
-      isBlock: false,
-      type: "map",
-      storageClassType: "stringMap",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DataprocJobPysparkConfigLoggingConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DataprocJobPysparkConfigLoggingConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._driverLogLevels !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.driverLogLevels = this._driverLogLevels;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataprocJobPysparkConfigLoggingConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._driverLogLevels = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._driverLogLevels = value.driverLogLevels;
-    }
-  }
-
-  // driver_log_levels - computed: false, optional: false, required: true
-  private _driverLogLevels?: { [key: string]: string }; 
-  public get driverLogLevels() {
-    return this.getStringMapAttribute('driver_log_levels');
-  }
-  public set driverLogLevels(value: { [key: string]: string }) {
-    this._driverLogLevels = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get driverLogLevelsInput() {
-    return this._driverLogLevels;
-  }
+export function dataprocJobPysparkConfigLoggingConfigToHclTerraform(struct?: DataprocJobPigConfigLoggingConfigOutputReference | DataprocJobPysparkConfigLoggingConfig): any {
+  return dataprocJobPigConfigLoggingConfigToHclTerraform(struct);
 }
 export interface DataprocJobPysparkConfig {
   /**
@@ -1889,7 +1415,7 @@ export function dataprocJobPysparkConfigToTerraform(struct?: DataprocJobPysparkC
     main_python_file_uri: cdktn.stringToTerraform(struct!.mainPythonFileUri),
     properties: cdktn.hashMapper(cdktn.stringToTerraform)(struct!.properties),
     python_file_uris: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.pythonFileUris),
-    logging_config: dataprocJobPysparkConfigLoggingConfigToTerraform(struct!.loggingConfig),
+    logging_config: dataprocJobPigConfigLoggingConfigToTerraform(struct!.loggingConfig),
   }
 }
 
@@ -1943,10 +1469,10 @@ export function dataprocJobPysparkConfigToHclTerraform(struct?: DataprocJobPyspa
       storageClassType: "stringList",
     },
     logging_config: {
-      value: dataprocJobPysparkConfigLoggingConfigToHclTerraform(struct!.loggingConfig),
+      value: dataprocJobPigConfigLoggingConfigToHclTerraform(struct!.loggingConfig),
       isBlock: true,
       type: "list",
-      storageClassType: "DataprocJobPysparkConfigLoggingConfigList",
+      storageClassType: "DataprocJobPigConfigLoggingConfigList",
     },
   };
 
@@ -2138,7 +1664,7 @@ export class DataprocJobPysparkConfigOutputReference extends cdktn.ComplexObject
   }
 
   // logging_config - computed: false, optional: true, required: false
-  private _loggingConfig = new DataprocJobPysparkConfigLoggingConfigOutputReference(this, "logging_config");
+  private _loggingConfig = new DataprocJobPigConfigLoggingConfigOutputReference(this, "logging_config");
   public get loggingConfig() {
     return this._loggingConfig;
   }
@@ -2149,7 +1675,7 @@ export class DataprocJobPysparkConfigOutputReference extends cdktn.ComplexObject
     this._loggingConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get loggingConfigInput() {
+  public get loggingConfigInput(): DataprocJobPysparkConfigLoggingConfig | undefined {
     return this._loggingConfig.internalValue;
   }
 }
@@ -2363,79 +1889,12 @@ export interface DataprocJobSparkConfigLoggingConfig {
   readonly driverLogLevels: { [key: string]: string };
 }
 
-export function dataprocJobSparkConfigLoggingConfigToTerraform(struct?: DataprocJobSparkConfigLoggingConfigOutputReference | DataprocJobSparkConfigLoggingConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    driver_log_levels: cdktn.hashMapper(cdktn.stringToTerraform)(struct!.driverLogLevels),
-  }
+export function dataprocJobSparkConfigLoggingConfigToTerraform(struct?: DataprocJobPigConfigLoggingConfigOutputReference | DataprocJobSparkConfigLoggingConfig): any {
+  return dataprocJobPigConfigLoggingConfigToTerraform(struct);
 }
 
-
-export function dataprocJobSparkConfigLoggingConfigToHclTerraform(struct?: DataprocJobSparkConfigLoggingConfigOutputReference | DataprocJobSparkConfigLoggingConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    driver_log_levels: {
-      value: cdktn.hashMapperHcl(cdktn.stringToHclTerraform)(struct!.driverLogLevels),
-      isBlock: false,
-      type: "map",
-      storageClassType: "stringMap",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DataprocJobSparkConfigLoggingConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DataprocJobSparkConfigLoggingConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._driverLogLevels !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.driverLogLevels = this._driverLogLevels;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataprocJobSparkConfigLoggingConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._driverLogLevels = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._driverLogLevels = value.driverLogLevels;
-    }
-  }
-
-  // driver_log_levels - computed: false, optional: false, required: true
-  private _driverLogLevels?: { [key: string]: string }; 
-  public get driverLogLevels() {
-    return this.getStringMapAttribute('driver_log_levels');
-  }
-  public set driverLogLevels(value: { [key: string]: string }) {
-    this._driverLogLevels = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get driverLogLevelsInput() {
-    return this._driverLogLevels;
-  }
+export function dataprocJobSparkConfigLoggingConfigToHclTerraform(struct?: DataprocJobPigConfigLoggingConfigOutputReference | DataprocJobSparkConfigLoggingConfig): any {
+  return dataprocJobPigConfigLoggingConfigToHclTerraform(struct);
 }
 export interface DataprocJobSparkConfig {
   /**
@@ -2501,7 +1960,7 @@ export function dataprocJobSparkConfigToTerraform(struct?: DataprocJobSparkConfi
     main_class: cdktn.stringToTerraform(struct!.mainClass),
     main_jar_file_uri: cdktn.stringToTerraform(struct!.mainJarFileUri),
     properties: cdktn.hashMapper(cdktn.stringToTerraform)(struct!.properties),
-    logging_config: dataprocJobSparkConfigLoggingConfigToTerraform(struct!.loggingConfig),
+    logging_config: dataprocJobPigConfigLoggingConfigToTerraform(struct!.loggingConfig),
   }
 }
 
@@ -2555,10 +2014,10 @@ export function dataprocJobSparkConfigToHclTerraform(struct?: DataprocJobSparkCo
       storageClassType: "stringMap",
     },
     logging_config: {
-      value: dataprocJobSparkConfigLoggingConfigToHclTerraform(struct!.loggingConfig),
+      value: dataprocJobPigConfigLoggingConfigToHclTerraform(struct!.loggingConfig),
       isBlock: true,
       type: "list",
-      storageClassType: "DataprocJobSparkConfigLoggingConfigList",
+      storageClassType: "DataprocJobPigConfigLoggingConfigList",
     },
   };
 
@@ -2753,7 +2212,7 @@ export class DataprocJobSparkConfigOutputReference extends cdktn.ComplexObject {
   }
 
   // logging_config - computed: false, optional: true, required: false
-  private _loggingConfig = new DataprocJobSparkConfigLoggingConfigOutputReference(this, "logging_config");
+  private _loggingConfig = new DataprocJobPigConfigLoggingConfigOutputReference(this, "logging_config");
   public get loggingConfig() {
     return this._loggingConfig;
   }
@@ -2764,7 +2223,7 @@ export class DataprocJobSparkConfigOutputReference extends cdktn.ComplexObject {
     this._loggingConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get loggingConfigInput() {
+  public get loggingConfigInput(): DataprocJobSparkConfigLoggingConfig | undefined {
     return this._loggingConfig.internalValue;
   }
 }
@@ -2777,79 +2236,12 @@ export interface DataprocJobSparksqlConfigLoggingConfig {
   readonly driverLogLevels: { [key: string]: string };
 }
 
-export function dataprocJobSparksqlConfigLoggingConfigToTerraform(struct?: DataprocJobSparksqlConfigLoggingConfigOutputReference | DataprocJobSparksqlConfigLoggingConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    driver_log_levels: cdktn.hashMapper(cdktn.stringToTerraform)(struct!.driverLogLevels),
-  }
+export function dataprocJobSparksqlConfigLoggingConfigToTerraform(struct?: DataprocJobPigConfigLoggingConfigOutputReference | DataprocJobSparksqlConfigLoggingConfig): any {
+  return dataprocJobPigConfigLoggingConfigToTerraform(struct);
 }
 
-
-export function dataprocJobSparksqlConfigLoggingConfigToHclTerraform(struct?: DataprocJobSparksqlConfigLoggingConfigOutputReference | DataprocJobSparksqlConfigLoggingConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    driver_log_levels: {
-      value: cdktn.hashMapperHcl(cdktn.stringToHclTerraform)(struct!.driverLogLevels),
-      isBlock: false,
-      type: "map",
-      storageClassType: "stringMap",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DataprocJobSparksqlConfigLoggingConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DataprocJobSparksqlConfigLoggingConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._driverLogLevels !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.driverLogLevels = this._driverLogLevels;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataprocJobSparksqlConfigLoggingConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._driverLogLevels = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._driverLogLevels = value.driverLogLevels;
-    }
-  }
-
-  // driver_log_levels - computed: false, optional: false, required: true
-  private _driverLogLevels?: { [key: string]: string }; 
-  public get driverLogLevels() {
-    return this.getStringMapAttribute('driver_log_levels');
-  }
-  public set driverLogLevels(value: { [key: string]: string }) {
-    this._driverLogLevels = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get driverLogLevelsInput() {
-    return this._driverLogLevels;
-  }
+export function dataprocJobSparksqlConfigLoggingConfigToHclTerraform(struct?: DataprocJobPigConfigLoggingConfigOutputReference | DataprocJobSparksqlConfigLoggingConfig): any {
+  return dataprocJobPigConfigLoggingConfigToHclTerraform(struct);
 }
 export interface DataprocJobSparksqlConfig {
   /**
@@ -2901,7 +2293,7 @@ export function dataprocJobSparksqlConfigToTerraform(struct?: DataprocJobSparksq
     query_file_uri: cdktn.stringToTerraform(struct!.queryFileUri),
     query_list: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.queryList),
     script_variables: cdktn.hashMapper(cdktn.stringToTerraform)(struct!.scriptVariables),
-    logging_config: dataprocJobSparksqlConfigLoggingConfigToTerraform(struct!.loggingConfig),
+    logging_config: dataprocJobPigConfigLoggingConfigToTerraform(struct!.loggingConfig),
   }
 }
 
@@ -2943,10 +2335,10 @@ export function dataprocJobSparksqlConfigToHclTerraform(struct?: DataprocJobSpar
       storageClassType: "stringMap",
     },
     logging_config: {
-      value: dataprocJobSparksqlConfigLoggingConfigToHclTerraform(struct!.loggingConfig),
+      value: dataprocJobPigConfigLoggingConfigToHclTerraform(struct!.loggingConfig),
       isBlock: true,
       type: "list",
-      storageClassType: "DataprocJobSparksqlConfigLoggingConfigList",
+      storageClassType: "DataprocJobPigConfigLoggingConfigList",
     },
   };
 
@@ -3097,7 +2489,7 @@ export class DataprocJobSparksqlConfigOutputReference extends cdktn.ComplexObjec
   }
 
   // logging_config - computed: false, optional: true, required: false
-  private _loggingConfig = new DataprocJobSparksqlConfigLoggingConfigOutputReference(this, "logging_config");
+  private _loggingConfig = new DataprocJobPigConfigLoggingConfigOutputReference(this, "logging_config");
   public get loggingConfig() {
     return this._loggingConfig;
   }
@@ -3108,7 +2500,7 @@ export class DataprocJobSparksqlConfigOutputReference extends cdktn.ComplexObjec
     this._loggingConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get loggingConfigInput() {
+  public get loggingConfigInput(): DataprocJobSparksqlConfigLoggingConfig | undefined {
     return this._loggingConfig.internalValue;
   }
 }
@@ -3456,7 +2848,7 @@ export class DataprocJob extends cdktn.TerraformResource {
   }
 
   // hadoop_config - computed: false, optional: true, required: false
-  private _hadoopConfig = new DataprocJobHadoopConfigOutputReference(this, "hadoop_config");
+  private _hadoopConfig = new DataprocJobSparkConfigOutputReference(this, "hadoop_config");
   public get hadoopConfig() {
     return this._hadoopConfig;
   }
@@ -3467,7 +2859,7 @@ export class DataprocJob extends cdktn.TerraformResource {
     this._hadoopConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get hadoopConfigInput() {
+  public get hadoopConfigInput(): DataprocJobHadoopConfig | undefined {
     return this._hadoopConfig.internalValue;
   }
 
@@ -3641,7 +3033,7 @@ export class DataprocJob extends cdktn.TerraformResource {
       project: cdktn.stringToTerraform(this._project),
       region: cdktn.stringToTerraform(this._region),
       wait_for_completion: cdktn.booleanToTerraform(this._waitForCompletion),
-      hadoop_config: dataprocJobHadoopConfigToTerraform(this._hadoopConfig.internalValue),
+      hadoop_config: dataprocJobSparkConfigToTerraform(this._hadoopConfig.internalValue),
       hive_config: dataprocJobHiveConfigToTerraform(this._hiveConfig.internalValue),
       pig_config: dataprocJobPigConfigToTerraform(this._pigConfig.internalValue),
       placement: dataprocJobPlacementToTerraform(this._placement.internalValue),
@@ -3700,10 +3092,10 @@ export class DataprocJob extends cdktn.TerraformResource {
         storageClassType: "boolean",
       },
       hadoop_config: {
-        value: dataprocJobHadoopConfigToHclTerraform(this._hadoopConfig.internalValue),
+        value: dataprocJobSparkConfigToHclTerraform(this._hadoopConfig.internalValue),
         isBlock: true,
         type: "list",
-        storageClassType: "DataprocJobHadoopConfigList",
+        storageClassType: "DataprocJobSparkConfigList",
       },
       hive_config: {
         value: dataprocJobHiveConfigToHclTerraform(this._hiveConfig.internalValue),

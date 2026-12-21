@@ -364,79 +364,12 @@ export interface GkeHubRolloutSequenceIgnoredClustersSelector {
   readonly labelSelector: string;
 }
 
-export function gkeHubRolloutSequenceIgnoredClustersSelectorToTerraform(struct?: GkeHubRolloutSequenceIgnoredClustersSelectorOutputReference | GkeHubRolloutSequenceIgnoredClustersSelector): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    label_selector: cdktn.stringToTerraform(struct!.labelSelector),
-  }
+export function gkeHubRolloutSequenceIgnoredClustersSelectorToTerraform(struct?: GkeHubRolloutSequenceStagesClusterSelectorOutputReference | GkeHubRolloutSequenceIgnoredClustersSelector): any {
+  return gkeHubRolloutSequenceStagesClusterSelectorToTerraform(struct);
 }
 
-
-export function gkeHubRolloutSequenceIgnoredClustersSelectorToHclTerraform(struct?: GkeHubRolloutSequenceIgnoredClustersSelectorOutputReference | GkeHubRolloutSequenceIgnoredClustersSelector): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    label_selector: {
-      value: cdktn.stringToHclTerraform(struct!.labelSelector),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GkeHubRolloutSequenceIgnoredClustersSelectorOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GkeHubRolloutSequenceIgnoredClustersSelector | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._labelSelector !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.labelSelector = this._labelSelector;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GkeHubRolloutSequenceIgnoredClustersSelector | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._labelSelector = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._labelSelector = value.labelSelector;
-    }
-  }
-
-  // label_selector - computed: false, optional: false, required: true
-  private _labelSelector?: string; 
-  public get labelSelector() {
-    return this.getStringAttribute('label_selector');
-  }
-  public set labelSelector(value: string) {
-    this._labelSelector = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get labelSelectorInput() {
-    return this._labelSelector;
-  }
+export function gkeHubRolloutSequenceIgnoredClustersSelectorToHclTerraform(struct?: GkeHubRolloutSequenceStagesClusterSelectorOutputReference | GkeHubRolloutSequenceIgnoredClustersSelector): any {
+  return gkeHubRolloutSequenceStagesClusterSelectorToHclTerraform(struct);
 }
 export interface GkeHubRolloutSequenceStagesClusterSelector {
   /**
@@ -1139,7 +1072,7 @@ export class GkeHubRolloutSequence extends cdktn.TerraformResource {
   }
 
   // ignored_clusters_selector - computed: false, optional: true, required: false
-  private _ignoredClustersSelector = new GkeHubRolloutSequenceIgnoredClustersSelectorOutputReference(this, "ignored_clusters_selector");
+  private _ignoredClustersSelector = new GkeHubRolloutSequenceStagesClusterSelectorOutputReference(this, "ignored_clusters_selector");
   public get ignoredClustersSelector() {
     return this._ignoredClustersSelector;
   }
@@ -1150,7 +1083,7 @@ export class GkeHubRolloutSequence extends cdktn.TerraformResource {
     this._ignoredClustersSelector.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get ignoredClustersSelectorInput() {
+  public get ignoredClustersSelectorInput(): GkeHubRolloutSequenceIgnoredClustersSelector | undefined {
     return this._ignoredClustersSelector.internalValue;
   }
 
@@ -1198,7 +1131,7 @@ export class GkeHubRolloutSequence extends cdktn.TerraformResource {
       project: cdktn.stringToTerraform(this._project),
       rollout_sequence_id: cdktn.stringToTerraform(this._rolloutSequenceId),
       auto_upgrade_config: gkeHubRolloutSequenceAutoUpgradeConfigToTerraform(this._autoUpgradeConfig.internalValue),
-      ignored_clusters_selector: gkeHubRolloutSequenceIgnoredClustersSelectorToTerraform(this._ignoredClustersSelector.internalValue),
+      ignored_clusters_selector: gkeHubRolloutSequenceStagesClusterSelectorToTerraform(this._ignoredClustersSelector.internalValue),
       stages: cdktn.listMapper(gkeHubRolloutSequenceStagesToTerraform, true)(this._stages.internalValue),
       timeouts: gkeHubRolloutSequenceTimeoutsToTerraform(this._timeouts.internalValue),
     };
@@ -1261,10 +1194,10 @@ export class GkeHubRolloutSequence extends cdktn.TerraformResource {
         storageClassType: "GkeHubRolloutSequenceAutoUpgradeConfigList",
       },
       ignored_clusters_selector: {
-        value: gkeHubRolloutSequenceIgnoredClustersSelectorToHclTerraform(this._ignoredClustersSelector.internalValue),
+        value: gkeHubRolloutSequenceStagesClusterSelectorToHclTerraform(this._ignoredClustersSelector.internalValue),
         isBlock: true,
         type: "list",
-        storageClassType: "GkeHubRolloutSequenceIgnoredClustersSelectorList",
+        storageClassType: "GkeHubRolloutSequenceStagesClusterSelectorList",
       },
       stages: {
         value: cdktn.listMapperHcl(gkeHubRolloutSequenceStagesToHclTerraform, true)(this._stages.internalValue),

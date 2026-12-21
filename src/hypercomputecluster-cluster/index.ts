@@ -1757,136 +1757,11 @@ export interface HypercomputeclusterClusterOrchestratorSlurmLoginNodesStorageCon
 }
 
 export function hypercomputeclusterClusterOrchestratorSlurmLoginNodesStorageConfigsToTerraform(struct?: HypercomputeclusterClusterOrchestratorSlurmLoginNodesStorageConfigs | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    id: cdktn.stringToTerraform(struct!.id),
-    local_mount: cdktn.stringToTerraform(struct!.localMount),
-  }
+  return hypercomputeclusterClusterOrchestratorSlurmNodeSetsStorageConfigsToTerraform(struct);
 }
-
 
 export function hypercomputeclusterClusterOrchestratorSlurmLoginNodesStorageConfigsToHclTerraform(struct?: HypercomputeclusterClusterOrchestratorSlurmLoginNodesStorageConfigs | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    id: {
-      value: cdktn.stringToHclTerraform(struct!.id),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    local_mount: {
-      value: cdktn.stringToHclTerraform(struct!.localMount),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class HypercomputeclusterClusterOrchestratorSlurmLoginNodesStorageConfigsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): HypercomputeclusterClusterOrchestratorSlurmLoginNodesStorageConfigs | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._id !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.id = this._id;
-    }
-    if (this._localMount !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.localMount = this._localMount;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: HypercomputeclusterClusterOrchestratorSlurmLoginNodesStorageConfigs | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._id = undefined;
-      this._localMount = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._id = value.id;
-      this._localMount = value.localMount;
-    }
-  }
-
-  // id - computed: false, optional: false, required: true
-  private _id?: string; 
-  public get id() {
-    return this.getStringAttribute('id');
-  }
-  public set id(value: string) {
-    this._id = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get idInput() {
-    return this._id;
-  }
-
-  // local_mount - computed: false, optional: false, required: true
-  private _localMount?: string; 
-  public get localMount() {
-    return this.getStringAttribute('local_mount');
-  }
-  public set localMount(value: string) {
-    this._localMount = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get localMountInput() {
-    return this._localMount;
-  }
-}
-
-export class HypercomputeclusterClusterOrchestratorSlurmLoginNodesStorageConfigsList extends cdktn.ComplexList {
-  public internalValue? : HypercomputeclusterClusterOrchestratorSlurmLoginNodesStorageConfigs[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): HypercomputeclusterClusterOrchestratorSlurmLoginNodesStorageConfigsOutputReference {
-    return new HypercomputeclusterClusterOrchestratorSlurmLoginNodesStorageConfigsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return hypercomputeclusterClusterOrchestratorSlurmNodeSetsStorageConfigsToHclTerraform(struct);
 }
 export interface HypercomputeclusterClusterOrchestratorSlurmLoginNodes {
   /**
@@ -1971,7 +1846,7 @@ export function hypercomputeclusterClusterOrchestratorSlurmLoginNodesToTerraform
     startup_script: cdktn.stringToTerraform(struct!.startupScript),
     zone: cdktn.stringToTerraform(struct!.zone),
     boot_disk: hypercomputeclusterClusterOrchestratorSlurmLoginNodesBootDiskToTerraform(struct!.bootDisk),
-    storage_configs: cdktn.listMapper(hypercomputeclusterClusterOrchestratorSlurmLoginNodesStorageConfigsToTerraform, true)(struct!.storageConfigs),
+    storage_configs: cdktn.listMapper(hypercomputeclusterClusterOrchestratorSlurmNodeSetsStorageConfigsToTerraform, true)(struct!.storageConfigs),
   }
 }
 
@@ -2031,10 +1906,10 @@ export function hypercomputeclusterClusterOrchestratorSlurmLoginNodesToHclTerraf
       storageClassType: "HypercomputeclusterClusterOrchestratorSlurmLoginNodesBootDiskList",
     },
     storage_configs: {
-      value: cdktn.listMapperHcl(hypercomputeclusterClusterOrchestratorSlurmLoginNodesStorageConfigsToHclTerraform, true)(struct!.storageConfigs),
+      value: cdktn.listMapperHcl(hypercomputeclusterClusterOrchestratorSlurmNodeSetsStorageConfigsToHclTerraform, true)(struct!.storageConfigs),
       isBlock: true,
       type: "list",
-      storageClassType: "HypercomputeclusterClusterOrchestratorSlurmLoginNodesStorageConfigsList",
+      storageClassType: "HypercomputeclusterClusterOrchestratorSlurmNodeSetsStorageConfigsList",
     },
   };
 
@@ -2248,7 +2123,7 @@ export class HypercomputeclusterClusterOrchestratorSlurmLoginNodesOutputReferenc
   }
 
   // storage_configs - computed: false, optional: true, required: false
-  private _storageConfigs = new HypercomputeclusterClusterOrchestratorSlurmLoginNodesStorageConfigsList(this, "storage_configs", false);
+  private _storageConfigs = new HypercomputeclusterClusterOrchestratorSlurmNodeSetsStorageConfigsList(this, "storage_configs", false);
   public get storageConfigs() {
     return this._storageConfigs;
   }
@@ -2259,7 +2134,7 @@ export class HypercomputeclusterClusterOrchestratorSlurmLoginNodesOutputReferenc
     this._storageConfigs.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get storageConfigsInput() {
+  public get storageConfigsInput(): HypercomputeclusterClusterOrchestratorSlurmLoginNodesStorageConfigs[] | cdktn.IResolvable | undefined {
     return this._storageConfigs.internalValue;
   }
 }
@@ -2280,105 +2155,12 @@ export interface HypercomputeclusterClusterOrchestratorSlurmNodeSetsComputeInsta
   readonly type: string;
 }
 
-export function hypercomputeclusterClusterOrchestratorSlurmNodeSetsComputeInstanceBootDiskToTerraform(struct?: HypercomputeclusterClusterOrchestratorSlurmNodeSetsComputeInstanceBootDiskOutputReference | HypercomputeclusterClusterOrchestratorSlurmNodeSetsComputeInstanceBootDisk): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    size_gb: cdktn.stringToTerraform(struct!.sizeGb),
-    type: cdktn.stringToTerraform(struct!.type),
-  }
+export function hypercomputeclusterClusterOrchestratorSlurmNodeSetsComputeInstanceBootDiskToTerraform(struct?: HypercomputeclusterClusterOrchestratorSlurmLoginNodesBootDiskOutputReference | HypercomputeclusterClusterOrchestratorSlurmNodeSetsComputeInstanceBootDisk): any {
+  return hypercomputeclusterClusterOrchestratorSlurmLoginNodesBootDiskToTerraform(struct);
 }
 
-
-export function hypercomputeclusterClusterOrchestratorSlurmNodeSetsComputeInstanceBootDiskToHclTerraform(struct?: HypercomputeclusterClusterOrchestratorSlurmNodeSetsComputeInstanceBootDiskOutputReference | HypercomputeclusterClusterOrchestratorSlurmNodeSetsComputeInstanceBootDisk): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    size_gb: {
-      value: cdktn.stringToHclTerraform(struct!.sizeGb),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    type: {
-      value: cdktn.stringToHclTerraform(struct!.type),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class HypercomputeclusterClusterOrchestratorSlurmNodeSetsComputeInstanceBootDiskOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): HypercomputeclusterClusterOrchestratorSlurmNodeSetsComputeInstanceBootDisk | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._sizeGb !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sizeGb = this._sizeGb;
-    }
-    if (this._type !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.type = this._type;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: HypercomputeclusterClusterOrchestratorSlurmNodeSetsComputeInstanceBootDisk | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._sizeGb = undefined;
-      this._type = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._sizeGb = value.sizeGb;
-      this._type = value.type;
-    }
-  }
-
-  // size_gb - computed: false, optional: false, required: true
-  private _sizeGb?: string; 
-  public get sizeGb() {
-    return this.getStringAttribute('size_gb');
-  }
-  public set sizeGb(value: string) {
-    this._sizeGb = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sizeGbInput() {
-    return this._sizeGb;
-  }
-
-  // type - computed: false, optional: false, required: true
-  private _type?: string; 
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-  public set type(value: string) {
-    this._type = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typeInput() {
-    return this._type;
-  }
+export function hypercomputeclusterClusterOrchestratorSlurmNodeSetsComputeInstanceBootDiskToHclTerraform(struct?: HypercomputeclusterClusterOrchestratorSlurmLoginNodesBootDiskOutputReference | HypercomputeclusterClusterOrchestratorSlurmNodeSetsComputeInstanceBootDisk): any {
+  return hypercomputeclusterClusterOrchestratorSlurmLoginNodesBootDiskToHclTerraform(struct);
 }
 export interface HypercomputeclusterClusterOrchestratorSlurmNodeSetsComputeInstance {
   /**
@@ -2412,7 +2194,7 @@ export function hypercomputeclusterClusterOrchestratorSlurmNodeSetsComputeInstan
   return {
     labels: cdktn.hashMapper(cdktn.stringToTerraform)(struct!.labels),
     startup_script: cdktn.stringToTerraform(struct!.startupScript),
-    boot_disk: hypercomputeclusterClusterOrchestratorSlurmNodeSetsComputeInstanceBootDiskToTerraform(struct!.bootDisk),
+    boot_disk: hypercomputeclusterClusterOrchestratorSlurmLoginNodesBootDiskToTerraform(struct!.bootDisk),
   }
 }
 
@@ -2436,10 +2218,10 @@ export function hypercomputeclusterClusterOrchestratorSlurmNodeSetsComputeInstan
       storageClassType: "string",
     },
     boot_disk: {
-      value: hypercomputeclusterClusterOrchestratorSlurmNodeSetsComputeInstanceBootDiskToHclTerraform(struct!.bootDisk),
+      value: hypercomputeclusterClusterOrchestratorSlurmLoginNodesBootDiskToHclTerraform(struct!.bootDisk),
       isBlock: true,
       type: "list",
-      storageClassType: "HypercomputeclusterClusterOrchestratorSlurmNodeSetsComputeInstanceBootDiskList",
+      storageClassType: "HypercomputeclusterClusterOrchestratorSlurmLoginNodesBootDiskList",
     },
   };
 
@@ -2524,7 +2306,7 @@ export class HypercomputeclusterClusterOrchestratorSlurmNodeSetsComputeInstanceO
   }
 
   // boot_disk - computed: false, optional: true, required: false
-  private _bootDisk = new HypercomputeclusterClusterOrchestratorSlurmNodeSetsComputeInstanceBootDiskOutputReference(this, "boot_disk");
+  private _bootDisk = new HypercomputeclusterClusterOrchestratorSlurmLoginNodesBootDiskOutputReference(this, "boot_disk");
   public get bootDisk() {
     return this._bootDisk;
   }
@@ -2535,7 +2317,7 @@ export class HypercomputeclusterClusterOrchestratorSlurmNodeSetsComputeInstanceO
     this._bootDisk.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get bootDiskInput() {
+  public get bootDiskInput(): HypercomputeclusterClusterOrchestratorSlurmNodeSetsComputeInstanceBootDisk | undefined {
     return this._bootDisk.internalValue;
   }
 }

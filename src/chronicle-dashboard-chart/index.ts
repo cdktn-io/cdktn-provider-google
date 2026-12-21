@@ -1450,108 +1450,12 @@ export interface ChronicleDashboardChartDashboardChartDrillDownConfigRightDrillD
   readonly link: string;
 }
 
-export function chronicleDashboardChartDashboardChartDrillDownConfigRightDrillDownsCustomSettingsExternalLinkToTerraform(struct?: ChronicleDashboardChartDashboardChartDrillDownConfigRightDrillDownsCustomSettingsExternalLinkOutputReference | ChronicleDashboardChartDashboardChartDrillDownConfigRightDrillDownsCustomSettingsExternalLink): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    description: cdktn.stringToTerraform(struct!.description),
-    link: cdktn.stringToTerraform(struct!.link),
-  }
+export function chronicleDashboardChartDashboardChartDrillDownConfigRightDrillDownsCustomSettingsExternalLinkToTerraform(struct?: ChronicleDashboardChartDashboardChartDrillDownConfigLeftDrillDownsCustomSettingsExternalLinkOutputReference | ChronicleDashboardChartDashboardChartDrillDownConfigRightDrillDownsCustomSettingsExternalLink): any {
+  return chronicleDashboardChartDashboardChartDrillDownConfigLeftDrillDownsCustomSettingsExternalLinkToTerraform(struct);
 }
 
-
-export function chronicleDashboardChartDashboardChartDrillDownConfigRightDrillDownsCustomSettingsExternalLinkToHclTerraform(struct?: ChronicleDashboardChartDashboardChartDrillDownConfigRightDrillDownsCustomSettingsExternalLinkOutputReference | ChronicleDashboardChartDashboardChartDrillDownConfigRightDrillDownsCustomSettingsExternalLink): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    description: {
-      value: cdktn.stringToHclTerraform(struct!.description),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    link: {
-      value: cdktn.stringToHclTerraform(struct!.link),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ChronicleDashboardChartDashboardChartDrillDownConfigRightDrillDownsCustomSettingsExternalLinkOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ChronicleDashboardChartDashboardChartDrillDownConfigRightDrillDownsCustomSettingsExternalLink | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._description !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.description = this._description;
-    }
-    if (this._link !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.link = this._link;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ChronicleDashboardChartDashboardChartDrillDownConfigRightDrillDownsCustomSettingsExternalLink | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._description = undefined;
-      this._link = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._description = value.description;
-      this._link = value.link;
-    }
-  }
-
-  // description - computed: false, optional: true, required: false
-  private _description?: string; 
-  public get description() {
-    return this.getStringAttribute('description');
-  }
-  public set description(value: string) {
-    this._description = value;
-  }
-  public resetDescription() {
-    this._description = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get descriptionInput() {
-    return this._description;
-  }
-
-  // link - computed: false, optional: false, required: true
-  private _link?: string; 
-  public get link() {
-    return this.getStringAttribute('link');
-  }
-  public set link(value: string) {
-    this._link = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get linkInput() {
-    return this._link;
-  }
+export function chronicleDashboardChartDashboardChartDrillDownConfigRightDrillDownsCustomSettingsExternalLinkToHclTerraform(struct?: ChronicleDashboardChartDashboardChartDrillDownConfigLeftDrillDownsCustomSettingsExternalLinkOutputReference | ChronicleDashboardChartDashboardChartDrillDownConfigRightDrillDownsCustomSettingsExternalLink): any {
+  return chronicleDashboardChartDashboardChartDrillDownConfigLeftDrillDownsCustomSettingsExternalLinkToHclTerraform(struct);
 }
 export interface ChronicleDashboardChartDashboardChartDrillDownConfigRightDrillDownsCustomSettingsFilterDashboardFiltersFilterOperatorAndValues {
   /**
@@ -1567,142 +1471,11 @@ export interface ChronicleDashboardChartDashboardChartDrillDownConfigRightDrillD
 }
 
 export function chronicleDashboardChartDashboardChartDrillDownConfigRightDrillDownsCustomSettingsFilterDashboardFiltersFilterOperatorAndValuesToTerraform(struct?: ChronicleDashboardChartDashboardChartDrillDownConfigRightDrillDownsCustomSettingsFilterDashboardFiltersFilterOperatorAndValues | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    field_values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.fieldValues),
-    filter_operator: cdktn.stringToTerraform(struct!.filterOperator),
-  }
+  return chronicleDashboardChartDashboardChartDrillDownConfigLeftDrillDownsCustomSettingsFilterDashboardFiltersFilterOperatorAndValuesToTerraform(struct);
 }
-
 
 export function chronicleDashboardChartDashboardChartDrillDownConfigRightDrillDownsCustomSettingsFilterDashboardFiltersFilterOperatorAndValuesToHclTerraform(struct?: ChronicleDashboardChartDashboardChartDrillDownConfigRightDrillDownsCustomSettingsFilterDashboardFiltersFilterOperatorAndValues | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    field_values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.fieldValues),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    filter_operator: {
-      value: cdktn.stringToHclTerraform(struct!.filterOperator),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ChronicleDashboardChartDashboardChartDrillDownConfigRightDrillDownsCustomSettingsFilterDashboardFiltersFilterOperatorAndValuesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): ChronicleDashboardChartDashboardChartDrillDownConfigRightDrillDownsCustomSettingsFilterDashboardFiltersFilterOperatorAndValues | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._fieldValues !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.fieldValues = this._fieldValues;
-    }
-    if (this._filterOperator !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.filterOperator = this._filterOperator;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ChronicleDashboardChartDashboardChartDrillDownConfigRightDrillDownsCustomSettingsFilterDashboardFiltersFilterOperatorAndValues | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._fieldValues = undefined;
-      this._filterOperator = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._fieldValues = value.fieldValues;
-      this._filterOperator = value.filterOperator;
-    }
-  }
-
-  // field_values - computed: false, optional: true, required: false
-  private _fieldValues?: string[]; 
-  public get fieldValues() {
-    return this.getListAttribute('field_values');
-  }
-  public set fieldValues(value: string[]) {
-    this._fieldValues = value;
-  }
-  public resetFieldValues() {
-    this._fieldValues = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get fieldValuesInput() {
-    return this._fieldValues;
-  }
-
-  // filter_operator - computed: false, optional: true, required: false
-  private _filterOperator?: string; 
-  public get filterOperator() {
-    return this.getStringAttribute('filter_operator');
-  }
-  public set filterOperator(value: string) {
-    this._filterOperator = value;
-  }
-  public resetFilterOperator() {
-    this._filterOperator = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get filterOperatorInput() {
-    return this._filterOperator;
-  }
-}
-
-export class ChronicleDashboardChartDashboardChartDrillDownConfigRightDrillDownsCustomSettingsFilterDashboardFiltersFilterOperatorAndValuesList extends cdktn.ComplexList {
-  public internalValue? : ChronicleDashboardChartDashboardChartDrillDownConfigRightDrillDownsCustomSettingsFilterDashboardFiltersFilterOperatorAndValues[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): ChronicleDashboardChartDashboardChartDrillDownConfigRightDrillDownsCustomSettingsFilterDashboardFiltersFilterOperatorAndValuesOutputReference {
-    return new ChronicleDashboardChartDashboardChartDrillDownConfigRightDrillDownsCustomSettingsFilterDashboardFiltersFilterOperatorAndValuesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return chronicleDashboardChartDashboardChartDrillDownConfigLeftDrillDownsCustomSettingsFilterDashboardFiltersFilterOperatorAndValuesToHclTerraform(struct);
 }
 export interface ChronicleDashboardChartDashboardChartDrillDownConfigRightDrillDownsCustomSettingsFilterDashboardFilters {
   /**
@@ -1718,136 +1491,11 @@ export interface ChronicleDashboardChartDashboardChartDrillDownConfigRightDrillD
 }
 
 export function chronicleDashboardChartDashboardChartDrillDownConfigRightDrillDownsCustomSettingsFilterDashboardFiltersToTerraform(struct?: ChronicleDashboardChartDashboardChartDrillDownConfigRightDrillDownsCustomSettingsFilterDashboardFilters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    dashboard_filter_id: cdktn.stringToTerraform(struct!.dashboardFilterId),
-    filter_operator_and_values: cdktn.listMapper(chronicleDashboardChartDashboardChartDrillDownConfigRightDrillDownsCustomSettingsFilterDashboardFiltersFilterOperatorAndValuesToTerraform, true)(struct!.filterOperatorAndValues),
-  }
+  return chronicleDashboardChartDashboardChartDrillDownConfigLeftDrillDownsCustomSettingsFilterDashboardFiltersToTerraform(struct);
 }
-
 
 export function chronicleDashboardChartDashboardChartDrillDownConfigRightDrillDownsCustomSettingsFilterDashboardFiltersToHclTerraform(struct?: ChronicleDashboardChartDashboardChartDrillDownConfigRightDrillDownsCustomSettingsFilterDashboardFilters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    dashboard_filter_id: {
-      value: cdktn.stringToHclTerraform(struct!.dashboardFilterId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    filter_operator_and_values: {
-      value: cdktn.listMapperHcl(chronicleDashboardChartDashboardChartDrillDownConfigRightDrillDownsCustomSettingsFilterDashboardFiltersFilterOperatorAndValuesToHclTerraform, true)(struct!.filterOperatorAndValues),
-      isBlock: true,
-      type: "list",
-      storageClassType: "ChronicleDashboardChartDashboardChartDrillDownConfigRightDrillDownsCustomSettingsFilterDashboardFiltersFilterOperatorAndValuesList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ChronicleDashboardChartDashboardChartDrillDownConfigRightDrillDownsCustomSettingsFilterDashboardFiltersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): ChronicleDashboardChartDashboardChartDrillDownConfigRightDrillDownsCustomSettingsFilterDashboardFilters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._dashboardFilterId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.dashboardFilterId = this._dashboardFilterId;
-    }
-    if (this._filterOperatorAndValues?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.filterOperatorAndValues = this._filterOperatorAndValues?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ChronicleDashboardChartDashboardChartDrillDownConfigRightDrillDownsCustomSettingsFilterDashboardFilters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._dashboardFilterId = undefined;
-      this._filterOperatorAndValues.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._dashboardFilterId = value.dashboardFilterId;
-      this._filterOperatorAndValues.internalValue = value.filterOperatorAndValues;
-    }
-  }
-
-  // dashboard_filter_id - computed: false, optional: false, required: true
-  private _dashboardFilterId?: string; 
-  public get dashboardFilterId() {
-    return this.getStringAttribute('dashboard_filter_id');
-  }
-  public set dashboardFilterId(value: string) {
-    this._dashboardFilterId = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get dashboardFilterIdInput() {
-    return this._dashboardFilterId;
-  }
-
-  // filter_operator_and_values - computed: false, optional: false, required: true
-  private _filterOperatorAndValues = new ChronicleDashboardChartDashboardChartDrillDownConfigRightDrillDownsCustomSettingsFilterDashboardFiltersFilterOperatorAndValuesList(this, "filter_operator_and_values", false);
-  public get filterOperatorAndValues() {
-    return this._filterOperatorAndValues;
-  }
-  public putFilterOperatorAndValues(value: ChronicleDashboardChartDashboardChartDrillDownConfigRightDrillDownsCustomSettingsFilterDashboardFiltersFilterOperatorAndValues[] | cdktn.IResolvable) {
-    this._filterOperatorAndValues.internalValue = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get filterOperatorAndValuesInput() {
-    return this._filterOperatorAndValues.internalValue;
-  }
-}
-
-export class ChronicleDashboardChartDashboardChartDrillDownConfigRightDrillDownsCustomSettingsFilterDashboardFiltersList extends cdktn.ComplexList {
-  public internalValue? : ChronicleDashboardChartDashboardChartDrillDownConfigRightDrillDownsCustomSettingsFilterDashboardFilters[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): ChronicleDashboardChartDashboardChartDrillDownConfigRightDrillDownsCustomSettingsFilterDashboardFiltersOutputReference {
-    return new ChronicleDashboardChartDashboardChartDrillDownConfigRightDrillDownsCustomSettingsFilterDashboardFiltersOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return chronicleDashboardChartDashboardChartDrillDownConfigLeftDrillDownsCustomSettingsFilterDashboardFiltersToHclTerraform(struct);
 }
 export interface ChronicleDashboardChartDashboardChartDrillDownConfigRightDrillDownsCustomSettingsFilter {
   /**
@@ -1858,79 +1506,12 @@ export interface ChronicleDashboardChartDashboardChartDrillDownConfigRightDrillD
   readonly dashboardFilters: ChronicleDashboardChartDashboardChartDrillDownConfigRightDrillDownsCustomSettingsFilterDashboardFilters[] | cdktn.IResolvable;
 }
 
-export function chronicleDashboardChartDashboardChartDrillDownConfigRightDrillDownsCustomSettingsFilterToTerraform(struct?: ChronicleDashboardChartDashboardChartDrillDownConfigRightDrillDownsCustomSettingsFilterOutputReference | ChronicleDashboardChartDashboardChartDrillDownConfigRightDrillDownsCustomSettingsFilter): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    dashboard_filters: cdktn.listMapper(chronicleDashboardChartDashboardChartDrillDownConfigRightDrillDownsCustomSettingsFilterDashboardFiltersToTerraform, true)(struct!.dashboardFilters),
-  }
+export function chronicleDashboardChartDashboardChartDrillDownConfigRightDrillDownsCustomSettingsFilterToTerraform(struct?: ChronicleDashboardChartDashboardChartDrillDownConfigLeftDrillDownsCustomSettingsFilterOutputReference | ChronicleDashboardChartDashboardChartDrillDownConfigRightDrillDownsCustomSettingsFilter): any {
+  return chronicleDashboardChartDashboardChartDrillDownConfigLeftDrillDownsCustomSettingsFilterToTerraform(struct);
 }
 
-
-export function chronicleDashboardChartDashboardChartDrillDownConfigRightDrillDownsCustomSettingsFilterToHclTerraform(struct?: ChronicleDashboardChartDashboardChartDrillDownConfigRightDrillDownsCustomSettingsFilterOutputReference | ChronicleDashboardChartDashboardChartDrillDownConfigRightDrillDownsCustomSettingsFilter): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    dashboard_filters: {
-      value: cdktn.listMapperHcl(chronicleDashboardChartDashboardChartDrillDownConfigRightDrillDownsCustomSettingsFilterDashboardFiltersToHclTerraform, true)(struct!.dashboardFilters),
-      isBlock: true,
-      type: "list",
-      storageClassType: "ChronicleDashboardChartDashboardChartDrillDownConfigRightDrillDownsCustomSettingsFilterDashboardFiltersList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ChronicleDashboardChartDashboardChartDrillDownConfigRightDrillDownsCustomSettingsFilterOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ChronicleDashboardChartDashboardChartDrillDownConfigRightDrillDownsCustomSettingsFilter | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._dashboardFilters?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.dashboardFilters = this._dashboardFilters?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ChronicleDashboardChartDashboardChartDrillDownConfigRightDrillDownsCustomSettingsFilter | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._dashboardFilters.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._dashboardFilters.internalValue = value.dashboardFilters;
-    }
-  }
-
-  // dashboard_filters - computed: false, optional: false, required: true
-  private _dashboardFilters = new ChronicleDashboardChartDashboardChartDrillDownConfigRightDrillDownsCustomSettingsFilterDashboardFiltersList(this, "dashboard_filters", false);
-  public get dashboardFilters() {
-    return this._dashboardFilters;
-  }
-  public putDashboardFilters(value: ChronicleDashboardChartDashboardChartDrillDownConfigRightDrillDownsCustomSettingsFilterDashboardFilters[] | cdktn.IResolvable) {
-    this._dashboardFilters.internalValue = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get dashboardFiltersInput() {
-    return this._dashboardFilters.internalValue;
-  }
+export function chronicleDashboardChartDashboardChartDrillDownConfigRightDrillDownsCustomSettingsFilterToHclTerraform(struct?: ChronicleDashboardChartDashboardChartDrillDownConfigLeftDrillDownsCustomSettingsFilterOutputReference | ChronicleDashboardChartDashboardChartDrillDownConfigRightDrillDownsCustomSettingsFilter): any {
+  return chronicleDashboardChartDashboardChartDrillDownConfigLeftDrillDownsCustomSettingsFilterToHclTerraform(struct);
 }
 export interface ChronicleDashboardChartDashboardChartDrillDownConfigRightDrillDownsCustomSettingsQuery {
   /**
@@ -1939,79 +1520,12 @@ export interface ChronicleDashboardChartDashboardChartDrillDownConfigRightDrillD
   readonly query: string;
 }
 
-export function chronicleDashboardChartDashboardChartDrillDownConfigRightDrillDownsCustomSettingsQueryToTerraform(struct?: ChronicleDashboardChartDashboardChartDrillDownConfigRightDrillDownsCustomSettingsQueryOutputReference | ChronicleDashboardChartDashboardChartDrillDownConfigRightDrillDownsCustomSettingsQuery): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    query: cdktn.stringToTerraform(struct!.query),
-  }
+export function chronicleDashboardChartDashboardChartDrillDownConfigRightDrillDownsCustomSettingsQueryToTerraform(struct?: ChronicleDashboardChartDashboardChartDrillDownConfigLeftDrillDownsCustomSettingsQueryOutputReference | ChronicleDashboardChartDashboardChartDrillDownConfigRightDrillDownsCustomSettingsQuery): any {
+  return chronicleDashboardChartDashboardChartDrillDownConfigLeftDrillDownsCustomSettingsQueryToTerraform(struct);
 }
 
-
-export function chronicleDashboardChartDashboardChartDrillDownConfigRightDrillDownsCustomSettingsQueryToHclTerraform(struct?: ChronicleDashboardChartDashboardChartDrillDownConfigRightDrillDownsCustomSettingsQueryOutputReference | ChronicleDashboardChartDashboardChartDrillDownConfigRightDrillDownsCustomSettingsQuery): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    query: {
-      value: cdktn.stringToHclTerraform(struct!.query),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ChronicleDashboardChartDashboardChartDrillDownConfigRightDrillDownsCustomSettingsQueryOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ChronicleDashboardChartDashboardChartDrillDownConfigRightDrillDownsCustomSettingsQuery | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._query !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.query = this._query;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ChronicleDashboardChartDashboardChartDrillDownConfigRightDrillDownsCustomSettingsQuery | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._query = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._query = value.query;
-    }
-  }
-
-  // query - computed: false, optional: false, required: true
-  private _query?: string; 
-  public get query() {
-    return this.getStringAttribute('query');
-  }
-  public set query(value: string) {
-    this._query = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get queryInput() {
-    return this._query;
-  }
+export function chronicleDashboardChartDashboardChartDrillDownConfigRightDrillDownsCustomSettingsQueryToHclTerraform(struct?: ChronicleDashboardChartDashboardChartDrillDownConfigLeftDrillDownsCustomSettingsQueryOutputReference | ChronicleDashboardChartDashboardChartDrillDownConfigRightDrillDownsCustomSettingsQuery): any {
+  return chronicleDashboardChartDashboardChartDrillDownConfigLeftDrillDownsCustomSettingsQueryToHclTerraform(struct);
 }
 export interface ChronicleDashboardChartDashboardChartDrillDownConfigRightDrillDownsCustomSettings {
   /**
@@ -2045,9 +1559,9 @@ export function chronicleDashboardChartDashboardChartDrillDownConfigRightDrillDo
   }
   return {
     new_tab: cdktn.booleanToTerraform(struct!.newTab),
-    external_link: chronicleDashboardChartDashboardChartDrillDownConfigRightDrillDownsCustomSettingsExternalLinkToTerraform(struct!.externalLink),
-    filter: chronicleDashboardChartDashboardChartDrillDownConfigRightDrillDownsCustomSettingsFilterToTerraform(struct!.filter),
-    query: chronicleDashboardChartDashboardChartDrillDownConfigRightDrillDownsCustomSettingsQueryToTerraform(struct!.query),
+    external_link: chronicleDashboardChartDashboardChartDrillDownConfigLeftDrillDownsCustomSettingsExternalLinkToTerraform(struct!.externalLink),
+    filter: chronicleDashboardChartDashboardChartDrillDownConfigLeftDrillDownsCustomSettingsFilterToTerraform(struct!.filter),
+    query: chronicleDashboardChartDashboardChartDrillDownConfigLeftDrillDownsCustomSettingsQueryToTerraform(struct!.query),
   }
 }
 
@@ -2065,22 +1579,22 @@ export function chronicleDashboardChartDashboardChartDrillDownConfigRightDrillDo
       storageClassType: "boolean",
     },
     external_link: {
-      value: chronicleDashboardChartDashboardChartDrillDownConfigRightDrillDownsCustomSettingsExternalLinkToHclTerraform(struct!.externalLink),
+      value: chronicleDashboardChartDashboardChartDrillDownConfigLeftDrillDownsCustomSettingsExternalLinkToHclTerraform(struct!.externalLink),
       isBlock: true,
       type: "list",
-      storageClassType: "ChronicleDashboardChartDashboardChartDrillDownConfigRightDrillDownsCustomSettingsExternalLinkList",
+      storageClassType: "ChronicleDashboardChartDashboardChartDrillDownConfigLeftDrillDownsCustomSettingsExternalLinkList",
     },
     filter: {
-      value: chronicleDashboardChartDashboardChartDrillDownConfigRightDrillDownsCustomSettingsFilterToHclTerraform(struct!.filter),
+      value: chronicleDashboardChartDashboardChartDrillDownConfigLeftDrillDownsCustomSettingsFilterToHclTerraform(struct!.filter),
       isBlock: true,
       type: "list",
-      storageClassType: "ChronicleDashboardChartDashboardChartDrillDownConfigRightDrillDownsCustomSettingsFilterList",
+      storageClassType: "ChronicleDashboardChartDashboardChartDrillDownConfigLeftDrillDownsCustomSettingsFilterList",
     },
     query: {
-      value: chronicleDashboardChartDashboardChartDrillDownConfigRightDrillDownsCustomSettingsQueryToHclTerraform(struct!.query),
+      value: chronicleDashboardChartDashboardChartDrillDownConfigLeftDrillDownsCustomSettingsQueryToHclTerraform(struct!.query),
       isBlock: true,
       type: "list",
-      storageClassType: "ChronicleDashboardChartDashboardChartDrillDownConfigRightDrillDownsCustomSettingsQueryList",
+      storageClassType: "ChronicleDashboardChartDashboardChartDrillDownConfigLeftDrillDownsCustomSettingsQueryList",
     },
   };
 
@@ -2152,7 +1666,7 @@ export class ChronicleDashboardChartDashboardChartDrillDownConfigRightDrillDowns
   }
 
   // external_link - computed: false, optional: true, required: false
-  private _externalLink = new ChronicleDashboardChartDashboardChartDrillDownConfigRightDrillDownsCustomSettingsExternalLinkOutputReference(this, "external_link");
+  private _externalLink = new ChronicleDashboardChartDashboardChartDrillDownConfigLeftDrillDownsCustomSettingsExternalLinkOutputReference(this, "external_link");
   public get externalLink() {
     return this._externalLink;
   }
@@ -2163,12 +1677,12 @@ export class ChronicleDashboardChartDashboardChartDrillDownConfigRightDrillDowns
     this._externalLink.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get externalLinkInput() {
+  public get externalLinkInput(): ChronicleDashboardChartDashboardChartDrillDownConfigRightDrillDownsCustomSettingsExternalLink | undefined {
     return this._externalLink.internalValue;
   }
 
   // filter - computed: false, optional: true, required: false
-  private _filter = new ChronicleDashboardChartDashboardChartDrillDownConfigRightDrillDownsCustomSettingsFilterOutputReference(this, "filter");
+  private _filter = new ChronicleDashboardChartDashboardChartDrillDownConfigLeftDrillDownsCustomSettingsFilterOutputReference(this, "filter");
   public get filter() {
     return this._filter;
   }
@@ -2179,12 +1693,12 @@ export class ChronicleDashboardChartDashboardChartDrillDownConfigRightDrillDowns
     this._filter.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get filterInput() {
+  public get filterInput(): ChronicleDashboardChartDashboardChartDrillDownConfigRightDrillDownsCustomSettingsFilter | undefined {
     return this._filter.internalValue;
   }
 
   // query - computed: false, optional: true, required: false
-  private _query = new ChronicleDashboardChartDashboardChartDrillDownConfigRightDrillDownsCustomSettingsQueryOutputReference(this, "query");
+  private _query = new ChronicleDashboardChartDashboardChartDrillDownConfigLeftDrillDownsCustomSettingsQueryOutputReference(this, "query");
   public get query() {
     return this._query;
   }
@@ -2195,7 +1709,7 @@ export class ChronicleDashboardChartDashboardChartDrillDownConfigRightDrillDowns
     this._query.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get queryInput() {
+  public get queryInput(): ChronicleDashboardChartDashboardChartDrillDownConfigRightDrillDownsCustomSettingsQuery | undefined {
     return this._query.internalValue;
   }
 }
@@ -2206,79 +1720,12 @@ export interface ChronicleDashboardChartDashboardChartDrillDownConfigRightDrillD
   readonly enabled: boolean | cdktn.IResolvable;
 }
 
-export function chronicleDashboardChartDashboardChartDrillDownConfigRightDrillDownsDefaultSettingsToTerraform(struct?: ChronicleDashboardChartDashboardChartDrillDownConfigRightDrillDownsDefaultSettingsOutputReference | ChronicleDashboardChartDashboardChartDrillDownConfigRightDrillDownsDefaultSettings): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-  }
+export function chronicleDashboardChartDashboardChartDrillDownConfigRightDrillDownsDefaultSettingsToTerraform(struct?: ChronicleDashboardChartDashboardChartDrillDownConfigLeftDrillDownsDefaultSettingsOutputReference | ChronicleDashboardChartDashboardChartDrillDownConfigRightDrillDownsDefaultSettings): any {
+  return chronicleDashboardChartDashboardChartDrillDownConfigLeftDrillDownsDefaultSettingsToTerraform(struct);
 }
 
-
-export function chronicleDashboardChartDashboardChartDrillDownConfigRightDrillDownsDefaultSettingsToHclTerraform(struct?: ChronicleDashboardChartDashboardChartDrillDownConfigRightDrillDownsDefaultSettingsOutputReference | ChronicleDashboardChartDashboardChartDrillDownConfigRightDrillDownsDefaultSettings): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ChronicleDashboardChartDashboardChartDrillDownConfigRightDrillDownsDefaultSettingsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ChronicleDashboardChartDashboardChartDrillDownConfigRightDrillDownsDefaultSettings | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ChronicleDashboardChartDashboardChartDrillDownConfigRightDrillDownsDefaultSettings | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._enabled = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._enabled = value.enabled;
-    }
-  }
-
-  // enabled - computed: false, optional: false, required: true
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
+export function chronicleDashboardChartDashboardChartDrillDownConfigRightDrillDownsDefaultSettingsToHclTerraform(struct?: ChronicleDashboardChartDashboardChartDrillDownConfigLeftDrillDownsDefaultSettingsOutputReference | ChronicleDashboardChartDashboardChartDrillDownConfigRightDrillDownsDefaultSettings): any {
+  return chronicleDashboardChartDashboardChartDrillDownConfigLeftDrillDownsDefaultSettingsToHclTerraform(struct);
 }
 export interface ChronicleDashboardChartDashboardChartDrillDownConfigRightDrillDowns {
   /**
@@ -2315,7 +1762,7 @@ export function chronicleDashboardChartDashboardChartDrillDownConfigRightDrillDo
     display_name: cdktn.stringToTerraform(struct!.displayName),
     id: cdktn.stringToTerraform(struct!.id),
     custom_settings: chronicleDashboardChartDashboardChartDrillDownConfigRightDrillDownsCustomSettingsToTerraform(struct!.customSettings),
-    default_settings: chronicleDashboardChartDashboardChartDrillDownConfigRightDrillDownsDefaultSettingsToTerraform(struct!.defaultSettings),
+    default_settings: chronicleDashboardChartDashboardChartDrillDownConfigLeftDrillDownsDefaultSettingsToTerraform(struct!.defaultSettings),
   }
 }
 
@@ -2345,10 +1792,10 @@ export function chronicleDashboardChartDashboardChartDrillDownConfigRightDrillDo
       storageClassType: "ChronicleDashboardChartDashboardChartDrillDownConfigRightDrillDownsCustomSettingsList",
     },
     default_settings: {
-      value: chronicleDashboardChartDashboardChartDrillDownConfigRightDrillDownsDefaultSettingsToHclTerraform(struct!.defaultSettings),
+      value: chronicleDashboardChartDashboardChartDrillDownConfigLeftDrillDownsDefaultSettingsToHclTerraform(struct!.defaultSettings),
       isBlock: true,
       type: "list",
-      storageClassType: "ChronicleDashboardChartDashboardChartDrillDownConfigRightDrillDownsDefaultSettingsList",
+      storageClassType: "ChronicleDashboardChartDashboardChartDrillDownConfigLeftDrillDownsDefaultSettingsList",
     },
   };
 
@@ -2461,7 +1908,7 @@ export class ChronicleDashboardChartDashboardChartDrillDownConfigRightDrillDowns
   }
 
   // default_settings - computed: false, optional: true, required: false
-  private _defaultSettings = new ChronicleDashboardChartDashboardChartDrillDownConfigRightDrillDownsDefaultSettingsOutputReference(this, "default_settings");
+  private _defaultSettings = new ChronicleDashboardChartDashboardChartDrillDownConfigLeftDrillDownsDefaultSettingsOutputReference(this, "default_settings");
   public get defaultSettings() {
     return this._defaultSettings;
   }
@@ -2472,7 +1919,7 @@ export class ChronicleDashboardChartDashboardChartDrillDownConfigRightDrillDowns
     this._defaultSettings.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get defaultSettingsInput() {
+  public get defaultSettingsInput(): ChronicleDashboardChartDashboardChartDrillDownConfigRightDrillDownsDefaultSettings | undefined {
     return this._defaultSettings.internalValue;
   }
 }
@@ -5072,111 +4519,12 @@ export interface ChronicleDashboardChartDashboardChartVisualizationSeriesGaugeCo
   readonly value?: number;
 }
 
-export function chronicleDashboardChartDashboardChartVisualizationSeriesGaugeConfigLimitValueToTerraform(struct?: ChronicleDashboardChartDashboardChartVisualizationSeriesGaugeConfigLimitValueOutputReference | ChronicleDashboardChartDashboardChartVisualizationSeriesGaugeConfigLimitValue): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    color: cdktn.stringToTerraform(struct!.color),
-    value: cdktn.numberToTerraform(struct!.value),
-  }
+export function chronicleDashboardChartDashboardChartVisualizationSeriesGaugeConfigLimitValueToTerraform(struct?: ChronicleDashboardChartDashboardChartVisualizationSeriesGaugeConfigBaseValueOutputReference | ChronicleDashboardChartDashboardChartVisualizationSeriesGaugeConfigLimitValue): any {
+  return chronicleDashboardChartDashboardChartVisualizationSeriesGaugeConfigBaseValueToTerraform(struct);
 }
 
-
-export function chronicleDashboardChartDashboardChartVisualizationSeriesGaugeConfigLimitValueToHclTerraform(struct?: ChronicleDashboardChartDashboardChartVisualizationSeriesGaugeConfigLimitValueOutputReference | ChronicleDashboardChartDashboardChartVisualizationSeriesGaugeConfigLimitValue): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    color: {
-      value: cdktn.stringToHclTerraform(struct!.color),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.numberToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ChronicleDashboardChartDashboardChartVisualizationSeriesGaugeConfigLimitValueOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ChronicleDashboardChartDashboardChartVisualizationSeriesGaugeConfigLimitValue | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._color !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.color = this._color;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ChronicleDashboardChartDashboardChartVisualizationSeriesGaugeConfigLimitValue | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._color = undefined;
-      this._value = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._color = value.color;
-      this._value = value.value;
-    }
-  }
-
-  // color - computed: false, optional: true, required: false
-  private _color?: string; 
-  public get color() {
-    return this.getStringAttribute('color');
-  }
-  public set color(value: string) {
-    this._color = value;
-  }
-  public resetColor() {
-    this._color = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get colorInput() {
-    return this._color;
-  }
-
-  // value - computed: false, optional: true, required: false
-  private _value?: number; 
-  public get value() {
-    return this.getNumberAttribute('value');
-  }
-  public set value(value: number) {
-    this._value = value;
-  }
-  public resetValue() {
-    this._value = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
+export function chronicleDashboardChartDashboardChartVisualizationSeriesGaugeConfigLimitValueToHclTerraform(struct?: ChronicleDashboardChartDashboardChartVisualizationSeriesGaugeConfigBaseValueOutputReference | ChronicleDashboardChartDashboardChartVisualizationSeriesGaugeConfigLimitValue): any {
+  return chronicleDashboardChartDashboardChartVisualizationSeriesGaugeConfigBaseValueToHclTerraform(struct);
 }
 export interface ChronicleDashboardChartDashboardChartVisualizationSeriesGaugeConfigThresholdValues {
   /**
@@ -5355,7 +4703,7 @@ export function chronicleDashboardChartDashboardChartVisualizationSeriesGaugeCon
   }
   return {
     base_value: chronicleDashboardChartDashboardChartVisualizationSeriesGaugeConfigBaseValueToTerraform(struct!.baseValue),
-    limit_value: chronicleDashboardChartDashboardChartVisualizationSeriesGaugeConfigLimitValueToTerraform(struct!.limitValue),
+    limit_value: chronicleDashboardChartDashboardChartVisualizationSeriesGaugeConfigBaseValueToTerraform(struct!.limitValue),
     threshold_values: cdktn.listMapper(chronicleDashboardChartDashboardChartVisualizationSeriesGaugeConfigThresholdValuesToTerraform, true)(struct!.thresholdValues),
   }
 }
@@ -5374,10 +4722,10 @@ export function chronicleDashboardChartDashboardChartVisualizationSeriesGaugeCon
       storageClassType: "ChronicleDashboardChartDashboardChartVisualizationSeriesGaugeConfigBaseValueList",
     },
     limit_value: {
-      value: chronicleDashboardChartDashboardChartVisualizationSeriesGaugeConfigLimitValueToHclTerraform(struct!.limitValue),
+      value: chronicleDashboardChartDashboardChartVisualizationSeriesGaugeConfigBaseValueToHclTerraform(struct!.limitValue),
       isBlock: true,
       type: "list",
-      storageClassType: "ChronicleDashboardChartDashboardChartVisualizationSeriesGaugeConfigLimitValueList",
+      storageClassType: "ChronicleDashboardChartDashboardChartVisualizationSeriesGaugeConfigBaseValueList",
     },
     threshold_values: {
       value: cdktn.listMapperHcl(chronicleDashboardChartDashboardChartVisualizationSeriesGaugeConfigThresholdValuesToHclTerraform, true)(struct!.thresholdValues),
@@ -5452,7 +4800,7 @@ export class ChronicleDashboardChartDashboardChartVisualizationSeriesGaugeConfig
   }
 
   // limit_value - computed: false, optional: true, required: false
-  private _limitValue = new ChronicleDashboardChartDashboardChartVisualizationSeriesGaugeConfigLimitValueOutputReference(this, "limit_value");
+  private _limitValue = new ChronicleDashboardChartDashboardChartVisualizationSeriesGaugeConfigBaseValueOutputReference(this, "limit_value");
   public get limitValue() {
     return this._limitValue;
   }
@@ -5463,7 +4811,7 @@ export class ChronicleDashboardChartDashboardChartVisualizationSeriesGaugeConfig
     this._limitValue.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get limitValueInput() {
+  public get limitValueInput(): ChronicleDashboardChartDashboardChartVisualizationSeriesGaugeConfigLimitValue | undefined {
     return this._limitValue.internalValue;
   }
 
@@ -8050,200 +7398,11 @@ export interface ChronicleDashboardChartDashboardChartVisualizationYAxes {
 }
 
 export function chronicleDashboardChartDashboardChartVisualizationYAxesToTerraform(struct?: ChronicleDashboardChartDashboardChartVisualizationYAxes | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    axis_type: cdktn.stringToTerraform(struct!.axisType),
-    display_name: cdktn.stringToTerraform(struct!.displayName),
-    max: cdktn.numberToTerraform(struct!.max),
-    min: cdktn.numberToTerraform(struct!.min),
-  }
+  return chronicleDashboardChartDashboardChartVisualizationXAxesToTerraform(struct);
 }
-
 
 export function chronicleDashboardChartDashboardChartVisualizationYAxesToHclTerraform(struct?: ChronicleDashboardChartDashboardChartVisualizationYAxes | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    axis_type: {
-      value: cdktn.stringToHclTerraform(struct!.axisType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    display_name: {
-      value: cdktn.stringToHclTerraform(struct!.displayName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    max: {
-      value: cdktn.numberToHclTerraform(struct!.max),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    min: {
-      value: cdktn.numberToHclTerraform(struct!.min),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ChronicleDashboardChartDashboardChartVisualizationYAxesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): ChronicleDashboardChartDashboardChartVisualizationYAxes | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._axisType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.axisType = this._axisType;
-    }
-    if (this._displayName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.displayName = this._displayName;
-    }
-    if (this._max !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.max = this._max;
-    }
-    if (this._min !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.min = this._min;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ChronicleDashboardChartDashboardChartVisualizationYAxes | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._axisType = undefined;
-      this._displayName = undefined;
-      this._max = undefined;
-      this._min = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._axisType = value.axisType;
-      this._displayName = value.displayName;
-      this._max = value.max;
-      this._min = value.min;
-    }
-  }
-
-  // axis_type - computed: false, optional: true, required: false
-  private _axisType?: string; 
-  public get axisType() {
-    return this.getStringAttribute('axis_type');
-  }
-  public set axisType(value: string) {
-    this._axisType = value;
-  }
-  public resetAxisType() {
-    this._axisType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get axisTypeInput() {
-    return this._axisType;
-  }
-
-  // display_name - computed: false, optional: true, required: false
-  private _displayName?: string; 
-  public get displayName() {
-    return this.getStringAttribute('display_name');
-  }
-  public set displayName(value: string) {
-    this._displayName = value;
-  }
-  public resetDisplayName() {
-    this._displayName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get displayNameInput() {
-    return this._displayName;
-  }
-
-  // max - computed: true, optional: true, required: false
-  private _max?: number; 
-  public get max() {
-    return this.getNumberAttribute('max');
-  }
-  public set max(value: number) {
-    this._max = value;
-  }
-  public resetMax() {
-    this._max = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get maxInput() {
-    return this._max;
-  }
-
-  // min - computed: true, optional: true, required: false
-  private _min?: number; 
-  public get min() {
-    return this.getNumberAttribute('min');
-  }
-  public set min(value: number) {
-    this._min = value;
-  }
-  public resetMin() {
-    this._min = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get minInput() {
-    return this._min;
-  }
-}
-
-export class ChronicleDashboardChartDashboardChartVisualizationYAxesList extends cdktn.ComplexList {
-  public internalValue? : ChronicleDashboardChartDashboardChartVisualizationYAxes[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): ChronicleDashboardChartDashboardChartVisualizationYAxesOutputReference {
-    return new ChronicleDashboardChartDashboardChartVisualizationYAxesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return chronicleDashboardChartDashboardChartVisualizationXAxesToHclTerraform(struct);
 }
 export interface ChronicleDashboardChartDashboardChartVisualization {
   /**
@@ -8345,7 +7504,7 @@ export function chronicleDashboardChartDashboardChartVisualizationToTerraform(st
     tooltip: chronicleDashboardChartDashboardChartVisualizationTooltipToTerraform(struct!.tooltip),
     visual_maps: cdktn.listMapper(chronicleDashboardChartDashboardChartVisualizationVisualMapsToTerraform, true)(struct!.visualMaps),
     x_axes: cdktn.listMapper(chronicleDashboardChartDashboardChartVisualizationXAxesToTerraform, true)(struct!.xAxes),
-    y_axes: cdktn.listMapper(chronicleDashboardChartDashboardChartVisualizationYAxesToTerraform, true)(struct!.yAxes),
+    y_axes: cdktn.listMapper(chronicleDashboardChartDashboardChartVisualizationXAxesToTerraform, true)(struct!.yAxes),
   }
 }
 
@@ -8435,10 +7594,10 @@ export function chronicleDashboardChartDashboardChartVisualizationToHclTerraform
       storageClassType: "ChronicleDashboardChartDashboardChartVisualizationXAxesList",
     },
     y_axes: {
-      value: cdktn.listMapperHcl(chronicleDashboardChartDashboardChartVisualizationYAxesToHclTerraform, true)(struct!.yAxes),
+      value: cdktn.listMapperHcl(chronicleDashboardChartDashboardChartVisualizationXAxesToHclTerraform, true)(struct!.yAxes),
       isBlock: true,
       type: "list",
-      storageClassType: "ChronicleDashboardChartDashboardChartVisualizationYAxesList",
+      storageClassType: "ChronicleDashboardChartDashboardChartVisualizationXAxesList",
     },
   };
 
@@ -8765,7 +7924,7 @@ export class ChronicleDashboardChartDashboardChartVisualizationOutputReference e
   }
 
   // y_axes - computed: false, optional: true, required: false
-  private _yAxes = new ChronicleDashboardChartDashboardChartVisualizationYAxesList(this, "y_axes", false);
+  private _yAxes = new ChronicleDashboardChartDashboardChartVisualizationXAxesList(this, "y_axes", false);
   public get yAxes() {
     return this._yAxes;
   }
@@ -8776,7 +7935,7 @@ export class ChronicleDashboardChartDashboardChartVisualizationOutputReference e
     this._yAxes.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get yAxesInput() {
+  public get yAxesInput(): ChronicleDashboardChartDashboardChartVisualizationYAxes[] | cdktn.IResolvable | undefined {
     return this._yAxes.internalValue;
   }
 }

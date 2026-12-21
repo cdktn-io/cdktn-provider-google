@@ -300,165 +300,11 @@ export interface BiglakeHiveTableStorageDescriptorColumns {
 }
 
 export function biglakeHiveTableStorageDescriptorColumnsToTerraform(struct?: BiglakeHiveTableStorageDescriptorColumns | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    comment: cdktn.stringToTerraform(struct!.comment),
-    name: cdktn.stringToTerraform(struct!.name),
-    type: cdktn.stringToTerraform(struct!.type),
-  }
+  return biglakeHiveTablePartitionKeysToTerraform(struct);
 }
-
 
 export function biglakeHiveTableStorageDescriptorColumnsToHclTerraform(struct?: BiglakeHiveTableStorageDescriptorColumns | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    comment: {
-      value: cdktn.stringToHclTerraform(struct!.comment),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    type: {
-      value: cdktn.stringToHclTerraform(struct!.type),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BiglakeHiveTableStorageDescriptorColumnsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): BiglakeHiveTableStorageDescriptorColumns | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._comment !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.comment = this._comment;
-    }
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._type !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.type = this._type;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BiglakeHiveTableStorageDescriptorColumns | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._comment = undefined;
-      this._name = undefined;
-      this._type = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._comment = value.comment;
-      this._name = value.name;
-      this._type = value.type;
-    }
-  }
-
-  // comment - computed: false, optional: true, required: false
-  private _comment?: string; 
-  public get comment() {
-    return this.getStringAttribute('comment');
-  }
-  public set comment(value: string) {
-    this._comment = value;
-  }
-  public resetComment() {
-    this._comment = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get commentInput() {
-    return this._comment;
-  }
-
-  // name - computed: false, optional: false, required: true
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // type - computed: false, optional: false, required: true
-  private _type?: string; 
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-  public set type(value: string) {
-    this._type = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typeInput() {
-    return this._type;
-  }
-}
-
-export class BiglakeHiveTableStorageDescriptorColumnsList extends cdktn.ComplexList {
-  public internalValue? : BiglakeHiveTableStorageDescriptorColumns[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): BiglakeHiveTableStorageDescriptorColumnsOutputReference {
-    return new BiglakeHiveTableStorageDescriptorColumnsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return biglakeHiveTablePartitionKeysToHclTerraform(struct);
 }
 export interface BiglakeHiveTableStorageDescriptorSerdeInfo {
   /**
@@ -1389,7 +1235,7 @@ export function biglakeHiveTableStorageDescriptorToTerraform(struct?: BiglakeHiv
     output_format: cdktn.stringToTerraform(struct!.outputFormat),
     parameters: cdktn.hashMapper(cdktn.stringToTerraform)(struct!.parameters),
     stored_as_sub_dirs: cdktn.booleanToTerraform(struct!.storedAsSubDirs),
-    columns: cdktn.listMapper(biglakeHiveTableStorageDescriptorColumnsToTerraform, true)(struct!.columns),
+    columns: cdktn.listMapper(biglakeHiveTablePartitionKeysToTerraform, true)(struct!.columns),
     serde_info: biglakeHiveTableStorageDescriptorSerdeInfoToTerraform(struct!.serdeInfo),
     skewed_info: biglakeHiveTableStorageDescriptorSkewedInfoToTerraform(struct!.skewedInfo),
     sort_cols: cdktn.listMapper(biglakeHiveTableStorageDescriptorSortColsToTerraform, true)(struct!.sortCols),
@@ -1452,10 +1298,10 @@ export function biglakeHiveTableStorageDescriptorToHclTerraform(struct?: Biglake
       storageClassType: "boolean",
     },
     columns: {
-      value: cdktn.listMapperHcl(biglakeHiveTableStorageDescriptorColumnsToHclTerraform, true)(struct!.columns),
+      value: cdktn.listMapperHcl(biglakeHiveTablePartitionKeysToHclTerraform, true)(struct!.columns),
       isBlock: true,
       type: "list",
-      storageClassType: "BiglakeHiveTableStorageDescriptorColumnsList",
+      storageClassType: "BiglakeHiveTablePartitionKeysList",
     },
     serde_info: {
       value: biglakeHiveTableStorageDescriptorSerdeInfoToHclTerraform(struct!.serdeInfo),
@@ -1708,7 +1554,7 @@ export class BiglakeHiveTableStorageDescriptorOutputReference extends cdktn.Comp
   }
 
   // columns - computed: false, optional: false, required: true
-  private _columns = new BiglakeHiveTableStorageDescriptorColumnsList(this, "columns", false);
+  private _columns = new BiglakeHiveTablePartitionKeysList(this, "columns", false);
   public get columns() {
     return this._columns;
   }
@@ -1716,7 +1562,7 @@ export class BiglakeHiveTableStorageDescriptorOutputReference extends cdktn.Comp
     this._columns.internalValue = value;
   }
   // Temporarily expose input value. Use with caution.
-  public get columnsInput() {
+  public get columnsInput(): BiglakeHiveTableStorageDescriptorColumns[] | cdktn.IResolvable | undefined {
     return this._columns.internalValue;
   }
 
