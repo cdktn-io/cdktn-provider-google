@@ -785,108 +785,12 @@ export interface CesExampleMessagesChunksToolResponseToolsetTool {
   readonly toolset: string;
 }
 
-export function cesExampleMessagesChunksToolResponseToolsetToolToTerraform(struct?: CesExampleMessagesChunksToolResponseToolsetToolOutputReference | CesExampleMessagesChunksToolResponseToolsetTool): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    tool_id: cdktn.stringToTerraform(struct!.toolId),
-    toolset: cdktn.stringToTerraform(struct!.toolset),
-  }
+export function cesExampleMessagesChunksToolResponseToolsetToolToTerraform(struct?: CesExampleMessagesChunksToolCallToolsetToolOutputReference | CesExampleMessagesChunksToolResponseToolsetTool): any {
+  return cesExampleMessagesChunksToolCallToolsetToolToTerraform(struct);
 }
 
-
-export function cesExampleMessagesChunksToolResponseToolsetToolToHclTerraform(struct?: CesExampleMessagesChunksToolResponseToolsetToolOutputReference | CesExampleMessagesChunksToolResponseToolsetTool): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    tool_id: {
-      value: cdktn.stringToHclTerraform(struct!.toolId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    toolset: {
-      value: cdktn.stringToHclTerraform(struct!.toolset),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CesExampleMessagesChunksToolResponseToolsetToolOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): CesExampleMessagesChunksToolResponseToolsetTool | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._toolId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.toolId = this._toolId;
-    }
-    if (this._toolset !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.toolset = this._toolset;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CesExampleMessagesChunksToolResponseToolsetTool | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._toolId = undefined;
-      this._toolset = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._toolId = value.toolId;
-      this._toolset = value.toolset;
-    }
-  }
-
-  // tool_id - computed: false, optional: true, required: false
-  private _toolId?: string; 
-  public get toolId() {
-    return this.getStringAttribute('tool_id');
-  }
-  public set toolId(value: string) {
-    this._toolId = value;
-  }
-  public resetToolId() {
-    this._toolId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get toolIdInput() {
-    return this._toolId;
-  }
-
-  // toolset - computed: false, optional: false, required: true
-  private _toolset?: string; 
-  public get toolset() {
-    return this.getStringAttribute('toolset');
-  }
-  public set toolset(value: string) {
-    this._toolset = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get toolsetInput() {
-    return this._toolset;
-  }
+export function cesExampleMessagesChunksToolResponseToolsetToolToHclTerraform(struct?: CesExampleMessagesChunksToolCallToolsetToolOutputReference | CesExampleMessagesChunksToolResponseToolsetTool): any {
+  return cesExampleMessagesChunksToolCallToolsetToolToHclTerraform(struct);
 }
 export interface CesExampleMessagesChunksToolResponse {
   /**
@@ -931,7 +835,7 @@ export function cesExampleMessagesChunksToolResponseToTerraform(struct?: CesExam
     id: cdktn.stringToTerraform(struct!.id),
     response: cdktn.stringToTerraform(struct!.response),
     tool: cdktn.stringToTerraform(struct!.tool),
-    toolset_tool: cesExampleMessagesChunksToolResponseToolsetToolToTerraform(struct!.toolsetTool),
+    toolset_tool: cesExampleMessagesChunksToolCallToolsetToolToTerraform(struct!.toolsetTool),
   }
 }
 
@@ -961,10 +865,10 @@ export function cesExampleMessagesChunksToolResponseToHclTerraform(struct?: CesE
       storageClassType: "string",
     },
     toolset_tool: {
-      value: cesExampleMessagesChunksToolResponseToolsetToolToHclTerraform(struct!.toolsetTool),
+      value: cesExampleMessagesChunksToolCallToolsetToolToHclTerraform(struct!.toolsetTool),
       isBlock: true,
       type: "list",
-      storageClassType: "CesExampleMessagesChunksToolResponseToolsetToolList",
+      storageClassType: "CesExampleMessagesChunksToolCallToolsetToolList",
     },
   };
 
@@ -1073,7 +977,7 @@ export class CesExampleMessagesChunksToolResponseOutputReference extends cdktn.C
   }
 
   // toolset_tool - computed: false, optional: true, required: false
-  private _toolsetTool = new CesExampleMessagesChunksToolResponseToolsetToolOutputReference(this, "toolset_tool");
+  private _toolsetTool = new CesExampleMessagesChunksToolCallToolsetToolOutputReference(this, "toolset_tool");
   public get toolsetTool() {
     return this._toolsetTool;
   }
@@ -1084,7 +988,7 @@ export class CesExampleMessagesChunksToolResponseOutputReference extends cdktn.C
     this._toolsetTool.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get toolsetToolInput() {
+  public get toolsetToolInput(): CesExampleMessagesChunksToolResponseToolsetTool | undefined {
     return this._toolsetTool.internalValue;
   }
 }

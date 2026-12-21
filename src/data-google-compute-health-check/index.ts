@@ -215,106 +215,11 @@ export interface DataGoogleComputeHealthCheckHttp2HealthCheck {
 }
 
 export function dataGoogleComputeHealthCheckHttp2HealthCheckToTerraform(struct?: DataGoogleComputeHealthCheckHttp2HealthCheck): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataGoogleComputeHealthCheckHttpHealthCheckToTerraform(struct);
 }
-
 
 export function dataGoogleComputeHealthCheckHttp2HealthCheckToHclTerraform(struct?: DataGoogleComputeHealthCheckHttp2HealthCheck): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataGoogleComputeHealthCheckHttp2HealthCheckOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataGoogleComputeHealthCheckHttp2HealthCheck | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataGoogleComputeHealthCheckHttp2HealthCheck | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // host - computed: true, optional: false, required: false
-  public get host() {
-    return this.getStringAttribute('host');
-  }
-
-  // port - computed: true, optional: false, required: false
-  public get port() {
-    return this.getNumberAttribute('port');
-  }
-
-  // port_name - computed: true, optional: false, required: false
-  public get portName() {
-    return this.getStringAttribute('port_name');
-  }
-
-  // port_specification - computed: true, optional: false, required: false
-  public get portSpecification() {
-    return this.getStringAttribute('port_specification');
-  }
-
-  // proxy_header - computed: true, optional: false, required: false
-  public get proxyHeader() {
-    return this.getStringAttribute('proxy_header');
-  }
-
-  // request_path - computed: true, optional: false, required: false
-  public get requestPath() {
-    return this.getStringAttribute('request_path');
-  }
-
-  // response - computed: true, optional: false, required: false
-  public get response() {
-    return this.getStringAttribute('response');
-  }
-}
-
-export class DataGoogleComputeHealthCheckHttp2HealthCheckList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataGoogleComputeHealthCheckHttp2HealthCheckOutputReference {
-    return new DataGoogleComputeHealthCheckHttp2HealthCheckOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataGoogleComputeHealthCheckHttpHealthCheckToHclTerraform(struct);
 }
 export interface DataGoogleComputeHealthCheckHttpHealthCheck {
 }
@@ -425,106 +330,11 @@ export interface DataGoogleComputeHealthCheckHttpsHealthCheck {
 }
 
 export function dataGoogleComputeHealthCheckHttpsHealthCheckToTerraform(struct?: DataGoogleComputeHealthCheckHttpsHealthCheck): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataGoogleComputeHealthCheckHttpHealthCheckToTerraform(struct);
 }
-
 
 export function dataGoogleComputeHealthCheckHttpsHealthCheckToHclTerraform(struct?: DataGoogleComputeHealthCheckHttpsHealthCheck): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataGoogleComputeHealthCheckHttpsHealthCheckOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataGoogleComputeHealthCheckHttpsHealthCheck | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataGoogleComputeHealthCheckHttpsHealthCheck | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // host - computed: true, optional: false, required: false
-  public get host() {
-    return this.getStringAttribute('host');
-  }
-
-  // port - computed: true, optional: false, required: false
-  public get port() {
-    return this.getNumberAttribute('port');
-  }
-
-  // port_name - computed: true, optional: false, required: false
-  public get portName() {
-    return this.getStringAttribute('port_name');
-  }
-
-  // port_specification - computed: true, optional: false, required: false
-  public get portSpecification() {
-    return this.getStringAttribute('port_specification');
-  }
-
-  // proxy_header - computed: true, optional: false, required: false
-  public get proxyHeader() {
-    return this.getStringAttribute('proxy_header');
-  }
-
-  // request_path - computed: true, optional: false, required: false
-  public get requestPath() {
-    return this.getStringAttribute('request_path');
-  }
-
-  // response - computed: true, optional: false, required: false
-  public get response() {
-    return this.getStringAttribute('response');
-  }
-}
-
-export class DataGoogleComputeHealthCheckHttpsHealthCheckList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataGoogleComputeHealthCheckHttpsHealthCheckOutputReference {
-    return new DataGoogleComputeHealthCheckHttpsHealthCheckOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataGoogleComputeHealthCheckHttpHealthCheckToHclTerraform(struct);
 }
 export interface DataGoogleComputeHealthCheckLogConfig {
 }
@@ -705,101 +515,11 @@ export interface DataGoogleComputeHealthCheckTcpHealthCheck {
 }
 
 export function dataGoogleComputeHealthCheckTcpHealthCheckToTerraform(struct?: DataGoogleComputeHealthCheckTcpHealthCheck): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataGoogleComputeHealthCheckSslHealthCheckToTerraform(struct);
 }
-
 
 export function dataGoogleComputeHealthCheckTcpHealthCheckToHclTerraform(struct?: DataGoogleComputeHealthCheckTcpHealthCheck): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataGoogleComputeHealthCheckTcpHealthCheckOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataGoogleComputeHealthCheckTcpHealthCheck | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataGoogleComputeHealthCheckTcpHealthCheck | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // port - computed: true, optional: false, required: false
-  public get port() {
-    return this.getNumberAttribute('port');
-  }
-
-  // port_name - computed: true, optional: false, required: false
-  public get portName() {
-    return this.getStringAttribute('port_name');
-  }
-
-  // port_specification - computed: true, optional: false, required: false
-  public get portSpecification() {
-    return this.getStringAttribute('port_specification');
-  }
-
-  // proxy_header - computed: true, optional: false, required: false
-  public get proxyHeader() {
-    return this.getStringAttribute('proxy_header');
-  }
-
-  // request - computed: true, optional: false, required: false
-  public get request() {
-    return this.getStringAttribute('request');
-  }
-
-  // response - computed: true, optional: false, required: false
-  public get response() {
-    return this.getStringAttribute('response');
-  }
-}
-
-export class DataGoogleComputeHealthCheckTcpHealthCheckList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataGoogleComputeHealthCheckTcpHealthCheckOutputReference {
-    return new DataGoogleComputeHealthCheckTcpHealthCheckOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataGoogleComputeHealthCheckSslHealthCheckToHclTerraform(struct);
 }
 
 /**
@@ -900,7 +620,7 @@ export class DataGoogleComputeHealthCheck extends cdktn.TerraformDataSource {
   }
 
   // http2_health_check - computed: true, optional: false, required: false
-  private _http2HealthCheck = new DataGoogleComputeHealthCheckHttp2HealthCheckList(this, "http2_health_check", false);
+  private _http2HealthCheck = new DataGoogleComputeHealthCheckHttpHealthCheckList(this, "http2_health_check", false);
   public get http2HealthCheck() {
     return this._http2HealthCheck;
   }
@@ -912,7 +632,7 @@ export class DataGoogleComputeHealthCheck extends cdktn.TerraformDataSource {
   }
 
   // https_health_check - computed: true, optional: false, required: false
-  private _httpsHealthCheck = new DataGoogleComputeHealthCheckHttpsHealthCheckList(this, "https_health_check", false);
+  private _httpsHealthCheck = new DataGoogleComputeHealthCheckHttpHealthCheckList(this, "https_health_check", false);
   public get httpsHealthCheck() {
     return this._httpsHealthCheck;
   }
@@ -985,7 +705,7 @@ export class DataGoogleComputeHealthCheck extends cdktn.TerraformDataSource {
   }
 
   // tcp_health_check - computed: true, optional: false, required: false
-  private _tcpHealthCheck = new DataGoogleComputeHealthCheckTcpHealthCheckList(this, "tcp_health_check", false);
+  private _tcpHealthCheck = new DataGoogleComputeHealthCheckSslHealthCheckList(this, "tcp_health_check", false);
   public get tcpHealthCheck() {
     return this._tcpHealthCheck;
   }

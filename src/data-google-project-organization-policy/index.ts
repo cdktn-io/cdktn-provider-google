@@ -111,81 +111,11 @@ export interface DataGoogleProjectOrganizationPolicyListPolicyAllow {
 }
 
 export function dataGoogleProjectOrganizationPolicyListPolicyAllowToTerraform(struct?: DataGoogleProjectOrganizationPolicyListPolicyAllow): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataGoogleProjectOrganizationPolicyListPolicyDenyToTerraform(struct);
 }
-
 
 export function dataGoogleProjectOrganizationPolicyListPolicyAllowToHclTerraform(struct?: DataGoogleProjectOrganizationPolicyListPolicyAllow): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataGoogleProjectOrganizationPolicyListPolicyAllowOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataGoogleProjectOrganizationPolicyListPolicyAllow | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataGoogleProjectOrganizationPolicyListPolicyAllow | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // all - computed: true, optional: false, required: false
-  public get all() {
-    return this.getBooleanAttribute('all');
-  }
-
-  // values - computed: true, optional: false, required: false
-  public get values() {
-    return cdktn.Fn.tolist(this.getListAttribute('values'));
-  }
-}
-
-export class DataGoogleProjectOrganizationPolicyListPolicyAllowList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataGoogleProjectOrganizationPolicyListPolicyAllowOutputReference {
-    return new DataGoogleProjectOrganizationPolicyListPolicyAllowOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataGoogleProjectOrganizationPolicyListPolicyDenyToHclTerraform(struct);
 }
 export interface DataGoogleProjectOrganizationPolicyListPolicyDeny {
 }
@@ -319,7 +249,7 @@ export class DataGoogleProjectOrganizationPolicyListPolicyOutputReference extend
   }
 
   // allow - computed: true, optional: false, required: false
-  private _allow = new DataGoogleProjectOrganizationPolicyListPolicyAllowList(this, "allow", false);
+  private _allow = new DataGoogleProjectOrganizationPolicyListPolicyDenyList(this, "allow", false);
   public get allow() {
     return this._allow;
   }

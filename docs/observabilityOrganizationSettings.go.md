@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.observabilityOrganizationSettings.ObservabilityOrganizationSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/observabilityorganizationsettings"
+import "github.com/cdktn-io/cdktn-provider-google-go/observability/v23/observabilityorganizationsettings"
 
 observabilityorganizationsettings.NewObservabilityOrganizationSettings(scope Construct, id *string, config ObservabilityOrganizationSettingsConfig) ObservabilityOrganizationSettings
 ```
@@ -476,7 +476,7 @@ func ResetTimeouts()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.observabilityOrganizationSettings.ObservabilityOrganizationSettings.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/observabilityorganizationsettings"
+import "github.com/cdktn-io/cdktn-provider-google-go/observability/v23/observabilityorganizationsettings"
 
 observabilityorganizationsettings.ObservabilityOrganizationSettings_IsConstruct(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.observabilityOrganizationSettings.ObservabilityOrganizationSettings.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/observabilityorganizationsettings"
+import "github.com/cdktn-io/cdktn-provider-google-go/observability/v23/observabilityorganizationsettings"
 
 observabilityorganizationsettings.ObservabilityOrganizationSettings_IsTerraformElement(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ observabilityorganizationsettings.ObservabilityOrganizationSettings_IsTerraformE
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.observabilityOrganizationSettings.ObservabilityOrganizationSettings.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/observabilityorganizationsettings"
+import "github.com/cdktn-io/cdktn-provider-google-go/observability/v23/observabilityorganizationsettings"
 
 observabilityorganizationsettings.ObservabilityOrganizationSettings_IsTerraformResource(x interface{}) *bool
 ```
@@ -536,7 +536,7 @@ observabilityorganizationsettings.ObservabilityOrganizationSettings_IsTerraformR
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.observabilityOrganizationSettings.ObservabilityOrganizationSettings.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/observabilityorganizationsettings"
+import "github.com/cdktn-io/cdktn-provider-google-go/observability/v23/observabilityorganizationsettings"
 
 observabilityorganizationsettings.ObservabilityOrganizationSettings_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -919,7 +919,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.observabilityOrganizationSettings.ObservabilityOrganizationSettingsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/observabilityorganizationsettings"
+import "github.com/cdktn-io/cdktn-provider-google-go/observability/v23/observabilityorganizationsettings"
 
 &observabilityorganizationsettings.ObservabilityOrganizationSettingsConfig {
 	Connection: interface{},
@@ -934,7 +934,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/observabilityorg
 	DefaultStorageLocation: *string,
 	Id: *string,
 	KmsKeyName: *string,
-	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/google/v22.observabilityOrganizationSettings.ObservabilityOrganizationSettingsTimeouts,
+	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/observability/v23.observabilityOrganizationSettings.ObservabilityOrganizationSettingsTimeouts,
 }
 ```
 
@@ -1118,7 +1118,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.observabilityOrganizationSettings.ObservabilityOrganizationSettingsTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/observabilityorganizationsettings"
+import "github.com/cdktn-io/cdktn-provider-google-go/observability/v23/observabilityorganizationsettings"
 
 &observabilityorganizationsettings.ObservabilityOrganizationSettingsTimeouts {
 	Create: *string,
@@ -1180,7 +1180,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.observabilityOrganizationSettings.ObservabilityOrganizationSettingsTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/observabilityorganizationsettings"
+import "github.com/cdktn-io/cdktn-provider-google-go/observability/v23/observabilityorganizationsettings"
 
 observabilityorganizationsettings.NewObservabilityOrganizationSettingsTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ObservabilityOrganizationSettingsTimeoutsOutputReference
 ```

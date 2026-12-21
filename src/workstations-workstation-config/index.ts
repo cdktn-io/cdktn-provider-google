@@ -1295,136 +1295,11 @@ export interface WorkstationsWorkstationConfigHostGceInstanceBoostConfigsAcceler
 }
 
 export function workstationsWorkstationConfigHostGceInstanceBoostConfigsAcceleratorsToTerraform(struct?: WorkstationsWorkstationConfigHostGceInstanceBoostConfigsAccelerators | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    count: cdktn.numberToTerraform(struct!.count),
-    type: cdktn.stringToTerraform(struct!.type),
-  }
+  return workstationsWorkstationConfigHostGceInstanceAcceleratorsToTerraform(struct);
 }
-
 
 export function workstationsWorkstationConfigHostGceInstanceBoostConfigsAcceleratorsToHclTerraform(struct?: WorkstationsWorkstationConfigHostGceInstanceBoostConfigsAccelerators | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    count: {
-      value: cdktn.numberToHclTerraform(struct!.count),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    type: {
-      value: cdktn.stringToHclTerraform(struct!.type),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class WorkstationsWorkstationConfigHostGceInstanceBoostConfigsAcceleratorsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): WorkstationsWorkstationConfigHostGceInstanceBoostConfigsAccelerators | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._count !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.count = this._count;
-    }
-    if (this._type !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.type = this._type;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: WorkstationsWorkstationConfigHostGceInstanceBoostConfigsAccelerators | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._count = undefined;
-      this._type = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._count = value.count;
-      this._type = value.type;
-    }
-  }
-
-  // count - computed: false, optional: false, required: true
-  private _count?: number; 
-  public get count() {
-    return this.getNumberAttribute('count');
-  }
-  public set count(value: number) {
-    this._count = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get countInput() {
-    return this._count;
-  }
-
-  // type - computed: false, optional: false, required: true
-  private _type?: string; 
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-  public set type(value: string) {
-    this._type = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typeInput() {
-    return this._type;
-  }
-}
-
-export class WorkstationsWorkstationConfigHostGceInstanceBoostConfigsAcceleratorsList extends cdktn.ComplexList {
-  public internalValue? : WorkstationsWorkstationConfigHostGceInstanceBoostConfigsAccelerators[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): WorkstationsWorkstationConfigHostGceInstanceBoostConfigsAcceleratorsOutputReference {
-    return new WorkstationsWorkstationConfigHostGceInstanceBoostConfigsAcceleratorsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return workstationsWorkstationConfigHostGceInstanceAcceleratorsToHclTerraform(struct);
 }
 export interface WorkstationsWorkstationConfigHostGceInstanceBoostConfigs {
   /**
@@ -1481,7 +1356,7 @@ export function workstationsWorkstationConfigHostGceInstanceBoostConfigsToTerraf
     id: cdktn.stringToTerraform(struct!.id),
     machine_type: cdktn.stringToTerraform(struct!.machineType),
     pool_size: cdktn.numberToTerraform(struct!.poolSize),
-    accelerators: cdktn.listMapper(workstationsWorkstationConfigHostGceInstanceBoostConfigsAcceleratorsToTerraform, true)(struct!.accelerators),
+    accelerators: cdktn.listMapper(workstationsWorkstationConfigHostGceInstanceAcceleratorsToTerraform, true)(struct!.accelerators),
   }
 }
 
@@ -1523,10 +1398,10 @@ export function workstationsWorkstationConfigHostGceInstanceBoostConfigsToHclTer
       storageClassType: "number",
     },
     accelerators: {
-      value: cdktn.listMapperHcl(workstationsWorkstationConfigHostGceInstanceBoostConfigsAcceleratorsToHclTerraform, true)(struct!.accelerators),
+      value: cdktn.listMapperHcl(workstationsWorkstationConfigHostGceInstanceAcceleratorsToHclTerraform, true)(struct!.accelerators),
       isBlock: true,
       type: "list",
-      storageClassType: "WorkstationsWorkstationConfigHostGceInstanceBoostConfigsAcceleratorsList",
+      storageClassType: "WorkstationsWorkstationConfigHostGceInstanceAcceleratorsList",
     },
   };
 
@@ -1686,7 +1561,7 @@ export class WorkstationsWorkstationConfigHostGceInstanceBoostConfigsOutputRefer
   }
 
   // accelerators - computed: false, optional: true, required: false
-  private _accelerators = new WorkstationsWorkstationConfigHostGceInstanceBoostConfigsAcceleratorsList(this, "accelerators", false);
+  private _accelerators = new WorkstationsWorkstationConfigHostGceInstanceAcceleratorsList(this, "accelerators", false);
   public get accelerators() {
     return this._accelerators;
   }
@@ -1697,7 +1572,7 @@ export class WorkstationsWorkstationConfigHostGceInstanceBoostConfigsOutputRefer
     this._accelerators.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get acceleratorsInput() {
+  public get acceleratorsInput(): WorkstationsWorkstationConfigHostGceInstanceBoostConfigsAccelerators[] | cdktn.IResolvable | undefined {
     return this._accelerators.internalValue;
   }
 }

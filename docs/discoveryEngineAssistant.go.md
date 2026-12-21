@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.discoveryEngineAssistant.DiscoveryEngineAssistant.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/discoveryengineassistant"
+import "github.com/cdktn-io/cdktn-provider-google-go/discoveryengine/v23/discoveryengineassistant"
 
 discoveryengineassistant.NewDiscoveryEngineAssistant(scope Construct, id *string, config DiscoveryEngineAssistantConfig) DiscoveryEngineAssistant
 ```
@@ -537,7 +537,7 @@ func ResetWebGroundingType()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.discoveryEngineAssistant.DiscoveryEngineAssistant.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/discoveryengineassistant"
+import "github.com/cdktn-io/cdktn-provider-google-go/discoveryengine/v23/discoveryengineassistant"
 
 discoveryengineassistant.DiscoveryEngineAssistant_IsConstruct(x interface{}) *bool
 ```
@@ -569,7 +569,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.discoveryEngineAssistant.DiscoveryEngineAssistant.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/discoveryengineassistant"
+import "github.com/cdktn-io/cdktn-provider-google-go/discoveryengine/v23/discoveryengineassistant"
 
 discoveryengineassistant.DiscoveryEngineAssistant_IsTerraformElement(x interface{}) *bool
 ```
@@ -583,7 +583,7 @@ discoveryengineassistant.DiscoveryEngineAssistant_IsTerraformElement(x interface
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.discoveryEngineAssistant.DiscoveryEngineAssistant.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/discoveryengineassistant"
+import "github.com/cdktn-io/cdktn-provider-google-go/discoveryengine/v23/discoveryengineassistant"
 
 discoveryengineassistant.DiscoveryEngineAssistant_IsTerraformResource(x interface{}) *bool
 ```
@@ -597,7 +597,7 @@ discoveryengineassistant.DiscoveryEngineAssistant_IsTerraformResource(x interfac
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.discoveryEngineAssistant.DiscoveryEngineAssistant.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/discoveryengineassistant"
+import "github.com/cdktn-io/cdktn-provider-google-go/discoveryengine/v23/discoveryengineassistant"
 
 discoveryengineassistant.DiscoveryEngineAssistant_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1145,7 +1145,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.discoveryEngineAssistant.DiscoveryEngineAssistantConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/discoveryengineassistant"
+import "github.com/cdktn-io/cdktn-provider-google-go/discoveryengine/v23/discoveryengineassistant"
 
 &discoveryengineassistant.DiscoveryEngineAssistantConfig {
 	Connection: interface{},
@@ -1160,14 +1160,14 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/discoveryenginea
 	DisplayName: *string,
 	EngineId: *string,
 	Location: *string,
-	CustomerPolicy: github.com/cdktn-io/cdktn-provider-google-go/google/v22.discoveryEngineAssistant.DiscoveryEngineAssistantCustomerPolicy,
+	CustomerPolicy: github.com/cdktn-io/cdktn-provider-google-go/discoveryengine/v23.discoveryEngineAssistant.DiscoveryEngineAssistantCustomerPolicy,
 	DefaultWebGroundingToggleOff: interface{},
 	DeletionPolicy: *string,
 	Description: *string,
-	GenerationConfig: github.com/cdktn-io/cdktn-provider-google-go/google/v22.discoveryEngineAssistant.DiscoveryEngineAssistantGenerationConfig,
+	GenerationConfig: github.com/cdktn-io/cdktn-provider-google-go/discoveryengine/v23.discoveryEngineAssistant.DiscoveryEngineAssistantGenerationConfig,
 	Id: *string,
 	Project: *string,
-	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/google/v22.discoveryEngineAssistant.DiscoveryEngineAssistantTimeouts,
+	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/discoveryengine/v23.discoveryEngineAssistant.DiscoveryEngineAssistantTimeouts,
 	WebGroundingType: *string,
 }
 ```
@@ -1486,11 +1486,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.discoveryEngineAssistant.DiscoveryEngineAssistantCustomerPolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/discoveryengineassistant"
+import "github.com/cdktn-io/cdktn-provider-google-go/discoveryengine/v23/discoveryengineassistant"
 
 &discoveryengineassistant.DiscoveryEngineAssistantCustomerPolicy {
 	BannedPhrases: interface{},
-	ModelArmorConfig: github.com/cdktn-io/cdktn-provider-google-go/google/v22.discoveryEngineAssistant.DiscoveryEngineAssistantCustomerPolicyModelArmorConfig,
+	ModelArmorConfig: github.com/cdktn-io/cdktn-provider-google-go/discoveryengine/v23.discoveryEngineAssistant.DiscoveryEngineAssistantCustomerPolicyModelArmorConfig,
 }
 ```
 
@@ -1536,7 +1536,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.discoveryEngineAssistant.DiscoveryEngineAssistantCustomerPolicyBannedPhrases.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/discoveryengineassistant"
+import "github.com/cdktn-io/cdktn-provider-google-go/discoveryengine/v23/discoveryengineassistant"
 
 &discoveryengineassistant.DiscoveryEngineAssistantCustomerPolicyBannedPhrases {
 	Phrase: *string,
@@ -1602,7 +1602,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.discoveryEngineAssistant.DiscoveryEngineAssistantCustomerPolicyModelArmorConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/discoveryengineassistant"
+import "github.com/cdktn-io/cdktn-provider-google-go/discoveryengine/v23/discoveryengineassistant"
 
 &discoveryengineassistant.DiscoveryEngineAssistantCustomerPolicyModelArmorConfig {
 	ResponseTemplate: *string,
@@ -1673,11 +1673,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.discoveryEngineAssistant.DiscoveryEngineAssistantGenerationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/discoveryengineassistant"
+import "github.com/cdktn-io/cdktn-provider-google-go/discoveryengine/v23/discoveryengineassistant"
 
 &discoveryengineassistant.DiscoveryEngineAssistantGenerationConfig {
 	DefaultLanguage: *string,
-	SystemInstruction: github.com/cdktn-io/cdktn-provider-google-go/google/v22.discoveryEngineAssistant.DiscoveryEngineAssistantGenerationConfigSystemInstruction,
+	SystemInstruction: github.com/cdktn-io/cdktn-provider-google-go/discoveryengine/v23.discoveryEngineAssistant.DiscoveryEngineAssistantGenerationConfigSystemInstruction,
 }
 ```
 
@@ -1726,7 +1726,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.discoveryEngineAssistant.DiscoveryEngineAssistantGenerationConfigSystemInstruction.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/discoveryengineassistant"
+import "github.com/cdktn-io/cdktn-provider-google-go/discoveryengine/v23/discoveryengineassistant"
 
 &discoveryengineassistant.DiscoveryEngineAssistantGenerationConfigSystemInstruction {
 	AdditionalSystemInstruction: *string,
@@ -1760,7 +1760,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.discoveryEngineAssistant.DiscoveryEngineAssistantTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/discoveryengineassistant"
+import "github.com/cdktn-io/cdktn-provider-google-go/discoveryengine/v23/discoveryengineassistant"
 
 &discoveryengineassistant.DiscoveryEngineAssistantTimeouts {
 	Create: *string,
@@ -1822,7 +1822,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.discoveryEngineAssistant.DiscoveryEngineAssistantCustomerPolicyBannedPhrasesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/discoveryengineassistant"
+import "github.com/cdktn-io/cdktn-provider-google-go/discoveryengine/v23/discoveryengineassistant"
 
 discoveryengineassistant.NewDiscoveryEngineAssistantCustomerPolicyBannedPhrasesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DiscoveryEngineAssistantCustomerPolicyBannedPhrasesList
 ```
@@ -1982,7 +1982,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.discoveryEngineAssistant.DiscoveryEngineAssistantCustomerPolicyBannedPhrasesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/discoveryengineassistant"
+import "github.com/cdktn-io/cdktn-provider-google-go/discoveryengine/v23/discoveryengineassistant"
 
 discoveryengineassistant.NewDiscoveryEngineAssistantCustomerPolicyBannedPhrasesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DiscoveryEngineAssistantCustomerPolicyBannedPhrasesOutputReference
 ```
@@ -2329,7 +2329,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.discoveryEngineAssistant.DiscoveryEngineAssistantCustomerPolicyModelArmorConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/discoveryengineassistant"
+import "github.com/cdktn-io/cdktn-provider-google-go/discoveryengine/v23/discoveryengineassistant"
 
 discoveryengineassistant.NewDiscoveryEngineAssistantCustomerPolicyModelArmorConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DiscoveryEngineAssistantCustomerPolicyModelArmorConfigOutputReference
 ```
@@ -2651,7 +2651,7 @@ func InternalValue() DiscoveryEngineAssistantCustomerPolicyModelArmorConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.discoveryEngineAssistant.DiscoveryEngineAssistantCustomerPolicyOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/discoveryengineassistant"
+import "github.com/cdktn-io/cdktn-provider-google-go/discoveryengine/v23/discoveryengineassistant"
 
 discoveryengineassistant.NewDiscoveryEngineAssistantCustomerPolicyOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DiscoveryEngineAssistantCustomerPolicyOutputReference
 ```
@@ -2984,7 +2984,7 @@ func InternalValue() DiscoveryEngineAssistantCustomerPolicy
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.discoveryEngineAssistant.DiscoveryEngineAssistantGenerationConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/discoveryengineassistant"
+import "github.com/cdktn-io/cdktn-provider-google-go/discoveryengine/v23/discoveryengineassistant"
 
 discoveryengineassistant.NewDiscoveryEngineAssistantGenerationConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DiscoveryEngineAssistantGenerationConfigOutputReference
 ```
@@ -3304,7 +3304,7 @@ func InternalValue() DiscoveryEngineAssistantGenerationConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.discoveryEngineAssistant.DiscoveryEngineAssistantGenerationConfigSystemInstructionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/discoveryengineassistant"
+import "github.com/cdktn-io/cdktn-provider-google-go/discoveryengine/v23/discoveryengineassistant"
 
 discoveryengineassistant.NewDiscoveryEngineAssistantGenerationConfigSystemInstructionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DiscoveryEngineAssistantGenerationConfigSystemInstructionOutputReference
 ```
@@ -3582,7 +3582,7 @@ func InternalValue() DiscoveryEngineAssistantGenerationConfigSystemInstruction
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.discoveryEngineAssistant.DiscoveryEngineAssistantTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/discoveryengineassistant"
+import "github.com/cdktn-io/cdktn-provider-google-go/discoveryengine/v23/discoveryengineassistant"
 
 discoveryengineassistant.NewDiscoveryEngineAssistantTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DiscoveryEngineAssistantTimeoutsOutputReference
 ```

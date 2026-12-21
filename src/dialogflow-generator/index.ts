@@ -2055,171 +2055,11 @@ export interface DialogflowGeneratorSummarizationContextFewShotExamplesSummariza
 }
 
 export function dialogflowGeneratorSummarizationContextFewShotExamplesSummarizationSectionListSummarizationSectionsToTerraform(struct?: DialogflowGeneratorSummarizationContextFewShotExamplesSummarizationSectionListSummarizationSections | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    definition: cdktn.stringToTerraform(struct!.definition),
-    key: cdktn.stringToTerraform(struct!.key),
-    type: cdktn.stringToTerraform(struct!.type),
-  }
+  return dialogflowGeneratorSummarizationContextSummarizationSectionsToTerraform(struct);
 }
-
 
 export function dialogflowGeneratorSummarizationContextFewShotExamplesSummarizationSectionListSummarizationSectionsToHclTerraform(struct?: DialogflowGeneratorSummarizationContextFewShotExamplesSummarizationSectionListSummarizationSections | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    definition: {
-      value: cdktn.stringToHclTerraform(struct!.definition),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    type: {
-      value: cdktn.stringToHclTerraform(struct!.type),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DialogflowGeneratorSummarizationContextFewShotExamplesSummarizationSectionListSummarizationSectionsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DialogflowGeneratorSummarizationContextFewShotExamplesSummarizationSectionListSummarizationSections | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._definition !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.definition = this._definition;
-    }
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._type !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.type = this._type;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DialogflowGeneratorSummarizationContextFewShotExamplesSummarizationSectionListSummarizationSections | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._definition = undefined;
-      this._key = undefined;
-      this._type = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._definition = value.definition;
-      this._key = value.key;
-      this._type = value.type;
-    }
-  }
-
-  // definition - computed: false, optional: true, required: false
-  private _definition?: string; 
-  public get definition() {
-    return this.getStringAttribute('definition');
-  }
-  public set definition(value: string) {
-    this._definition = value;
-  }
-  public resetDefinition() {
-    this._definition = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get definitionInput() {
-    return this._definition;
-  }
-
-  // key - computed: false, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // type - computed: false, optional: true, required: false
-  private _type?: string; 
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-  public set type(value: string) {
-    this._type = value;
-  }
-  public resetType() {
-    this._type = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typeInput() {
-    return this._type;
-  }
-}
-
-export class DialogflowGeneratorSummarizationContextFewShotExamplesSummarizationSectionListSummarizationSectionsList extends cdktn.ComplexList {
-  public internalValue? : DialogflowGeneratorSummarizationContextFewShotExamplesSummarizationSectionListSummarizationSections[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DialogflowGeneratorSummarizationContextFewShotExamplesSummarizationSectionListSummarizationSectionsOutputReference {
-    return new DialogflowGeneratorSummarizationContextFewShotExamplesSummarizationSectionListSummarizationSectionsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dialogflowGeneratorSummarizationContextSummarizationSectionsToHclTerraform(struct);
 }
 export interface DialogflowGeneratorSummarizationContextFewShotExamplesSummarizationSectionListStruct {
   /**
@@ -2236,7 +2076,7 @@ export function dialogflowGeneratorSummarizationContextFewShotExamplesSummarizat
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    summarization_sections: cdktn.listMapper(dialogflowGeneratorSummarizationContextFewShotExamplesSummarizationSectionListSummarizationSectionsToTerraform, true)(struct!.summarizationSections),
+    summarization_sections: cdktn.listMapper(dialogflowGeneratorSummarizationContextSummarizationSectionsToTerraform, true)(struct!.summarizationSections),
   }
 }
 
@@ -2248,10 +2088,10 @@ export function dialogflowGeneratorSummarizationContextFewShotExamplesSummarizat
   }
   const attrs = {
     summarization_sections: {
-      value: cdktn.listMapperHcl(dialogflowGeneratorSummarizationContextFewShotExamplesSummarizationSectionListSummarizationSectionsToHclTerraform, true)(struct!.summarizationSections),
+      value: cdktn.listMapperHcl(dialogflowGeneratorSummarizationContextSummarizationSectionsToHclTerraform, true)(struct!.summarizationSections),
       isBlock: true,
       type: "list",
-      storageClassType: "DialogflowGeneratorSummarizationContextFewShotExamplesSummarizationSectionListSummarizationSectionsList",
+      storageClassType: "DialogflowGeneratorSummarizationContextSummarizationSectionsList",
     },
   };
 
@@ -2292,7 +2132,7 @@ export class DialogflowGeneratorSummarizationContextFewShotExamplesSummarization
   }
 
   // summarization_sections - computed: false, optional: true, required: false
-  private _summarizationSections = new DialogflowGeneratorSummarizationContextFewShotExamplesSummarizationSectionListSummarizationSectionsList(this, "summarization_sections", false);
+  private _summarizationSections = new DialogflowGeneratorSummarizationContextSummarizationSectionsList(this, "summarization_sections", false);
   public get summarizationSections() {
     return this._summarizationSections;
   }
@@ -2303,7 +2143,7 @@ export class DialogflowGeneratorSummarizationContextFewShotExamplesSummarization
     this._summarizationSections.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get summarizationSectionsInput() {
+  public get summarizationSectionsInput(): DialogflowGeneratorSummarizationContextFewShotExamplesSummarizationSectionListSummarizationSections[] | cdktn.IResolvable | undefined {
     return this._summarizationSections.internalValue;
   }
 }

@@ -316,82 +316,12 @@ export interface DiscoveryEngineWidgetConfigHomepageSettingShortcutsIcon {
   readonly url?: string;
 }
 
-export function discoveryEngineWidgetConfigHomepageSettingShortcutsIconToTerraform(struct?: DiscoveryEngineWidgetConfigHomepageSettingShortcutsIconOutputReference | DiscoveryEngineWidgetConfigHomepageSettingShortcutsIcon): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    url: cdktn.stringToTerraform(struct!.url),
-  }
+export function discoveryEngineWidgetConfigHomepageSettingShortcutsIconToTerraform(struct?: DiscoveryEngineWidgetConfigUiBrandingLogoOutputReference | DiscoveryEngineWidgetConfigHomepageSettingShortcutsIcon): any {
+  return discoveryEngineWidgetConfigUiBrandingLogoToTerraform(struct);
 }
 
-
-export function discoveryEngineWidgetConfigHomepageSettingShortcutsIconToHclTerraform(struct?: DiscoveryEngineWidgetConfigHomepageSettingShortcutsIconOutputReference | DiscoveryEngineWidgetConfigHomepageSettingShortcutsIcon): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    url: {
-      value: cdktn.stringToHclTerraform(struct!.url),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DiscoveryEngineWidgetConfigHomepageSettingShortcutsIconOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DiscoveryEngineWidgetConfigHomepageSettingShortcutsIcon | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._url !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.url = this._url;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DiscoveryEngineWidgetConfigHomepageSettingShortcutsIcon | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._url = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._url = value.url;
-    }
-  }
-
-  // url - computed: false, optional: true, required: false
-  private _url?: string; 
-  public get url() {
-    return this.getStringAttribute('url');
-  }
-  public set url(value: string) {
-    this._url = value;
-  }
-  public resetUrl() {
-    this._url = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get urlInput() {
-    return this._url;
-  }
+export function discoveryEngineWidgetConfigHomepageSettingShortcutsIconToHclTerraform(struct?: DiscoveryEngineWidgetConfigUiBrandingLogoOutputReference | DiscoveryEngineWidgetConfigHomepageSettingShortcutsIcon): any {
+  return discoveryEngineWidgetConfigUiBrandingLogoToHclTerraform(struct);
 }
 export interface DiscoveryEngineWidgetConfigHomepageSettingShortcuts {
   /**
@@ -422,7 +352,7 @@ export function discoveryEngineWidgetConfigHomepageSettingShortcutsToTerraform(s
   return {
     destination_uri: cdktn.stringToTerraform(struct!.destinationUri),
     title: cdktn.stringToTerraform(struct!.title),
-    icon: discoveryEngineWidgetConfigHomepageSettingShortcutsIconToTerraform(struct!.icon),
+    icon: discoveryEngineWidgetConfigUiBrandingLogoToTerraform(struct!.icon),
   }
 }
 
@@ -446,10 +376,10 @@ export function discoveryEngineWidgetConfigHomepageSettingShortcutsToHclTerrafor
       storageClassType: "string",
     },
     icon: {
-      value: discoveryEngineWidgetConfigHomepageSettingShortcutsIconToHclTerraform(struct!.icon),
+      value: discoveryEngineWidgetConfigUiBrandingLogoToHclTerraform(struct!.icon),
       isBlock: true,
       type: "list",
-      storageClassType: "DiscoveryEngineWidgetConfigHomepageSettingShortcutsIconList",
+      storageClassType: "DiscoveryEngineWidgetConfigUiBrandingLogoList",
     },
   };
 
@@ -546,7 +476,7 @@ export class DiscoveryEngineWidgetConfigHomepageSettingShortcutsOutputReference 
   }
 
   // icon - computed: false, optional: true, required: false
-  private _icon = new DiscoveryEngineWidgetConfigHomepageSettingShortcutsIconOutputReference(this, "icon");
+  private _icon = new DiscoveryEngineWidgetConfigUiBrandingLogoOutputReference(this, "icon");
   public get icon() {
     return this._icon;
   }
@@ -557,7 +487,7 @@ export class DiscoveryEngineWidgetConfigHomepageSettingShortcutsOutputReference 
     this._icon.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get iconInput() {
+  public get iconInput(): DiscoveryEngineWidgetConfigHomepageSettingShortcutsIcon | undefined {
     return this._icon.internalValue;
   }
 }

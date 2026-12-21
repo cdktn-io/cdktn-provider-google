@@ -4,6 +4,9 @@
  */
 
 import * as cdktn from 'cdktn';
+import { containerClusterReleaseChannelToTerraform,
+containerClusterReleaseChannelToHclTerraform,
+ContainerClusterReleaseChannelOutputReference } from './structs400';
 export interface ContainerClusterAddonsConfigAgentSandboxConfig {
   /**
   * Whether the Agent Sandbox feature is enabled.
@@ -13,79 +16,12 @@ export interface ContainerClusterAddonsConfigAgentSandboxConfig {
   readonly enabled: boolean | cdktn.IResolvable;
 }
 
-export function containerClusterAddonsConfigAgentSandboxConfigToTerraform(struct?: ContainerClusterAddonsConfigAgentSandboxConfigOutputReference | ContainerClusterAddonsConfigAgentSandboxConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-  }
+export function containerClusterAddonsConfigAgentSandboxConfigToTerraform(struct?: ContainerClusterNodeConfigGvnicOutputReference | ContainerClusterAddonsConfigAgentSandboxConfig): any {
+  return containerClusterNodeConfigGvnicToTerraform(struct);
 }
 
-
-export function containerClusterAddonsConfigAgentSandboxConfigToHclTerraform(struct?: ContainerClusterAddonsConfigAgentSandboxConfigOutputReference | ContainerClusterAddonsConfigAgentSandboxConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ContainerClusterAddonsConfigAgentSandboxConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ContainerClusterAddonsConfigAgentSandboxConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ContainerClusterAddonsConfigAgentSandboxConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._enabled = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._enabled = value.enabled;
-    }
-  }
-
-  // enabled - computed: false, optional: false, required: true
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
+export function containerClusterAddonsConfigAgentSandboxConfigToHclTerraform(struct?: ContainerClusterNodeConfigGvnicOutputReference | ContainerClusterAddonsConfigAgentSandboxConfig): any {
+  return containerClusterNodeConfigGvnicToHclTerraform(struct);
 }
 export interface ContainerClusterAddonsConfigCloudrunConfig {
   /**
@@ -208,79 +144,12 @@ export interface ContainerClusterAddonsConfigConfigConnectorConfig {
   readonly enabled: boolean | cdktn.IResolvable;
 }
 
-export function containerClusterAddonsConfigConfigConnectorConfigToTerraform(struct?: ContainerClusterAddonsConfigConfigConnectorConfigOutputReference | ContainerClusterAddonsConfigConfigConnectorConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-  }
+export function containerClusterAddonsConfigConfigConnectorConfigToTerraform(struct?: ContainerClusterNodeConfigGvnicOutputReference | ContainerClusterAddonsConfigConfigConnectorConfig): any {
+  return containerClusterNodeConfigGvnicToTerraform(struct);
 }
 
-
-export function containerClusterAddonsConfigConfigConnectorConfigToHclTerraform(struct?: ContainerClusterAddonsConfigConfigConnectorConfigOutputReference | ContainerClusterAddonsConfigConfigConnectorConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ContainerClusterAddonsConfigConfigConnectorConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ContainerClusterAddonsConfigConfigConnectorConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ContainerClusterAddonsConfigConfigConnectorConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._enabled = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._enabled = value.enabled;
-    }
-  }
-
-  // enabled - computed: false, optional: false, required: true
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
+export function containerClusterAddonsConfigConfigConnectorConfigToHclTerraform(struct?: ContainerClusterNodeConfigGvnicOutputReference | ContainerClusterAddonsConfigConfigConnectorConfig): any {
+  return containerClusterNodeConfigGvnicToHclTerraform(struct);
 }
 export interface ContainerClusterAddonsConfigDnsCacheConfig {
   /**
@@ -289,79 +158,12 @@ export interface ContainerClusterAddonsConfigDnsCacheConfig {
   readonly enabled: boolean | cdktn.IResolvable;
 }
 
-export function containerClusterAddonsConfigDnsCacheConfigToTerraform(struct?: ContainerClusterAddonsConfigDnsCacheConfigOutputReference | ContainerClusterAddonsConfigDnsCacheConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-  }
+export function containerClusterAddonsConfigDnsCacheConfigToTerraform(struct?: ContainerClusterNodeConfigGvnicOutputReference | ContainerClusterAddonsConfigDnsCacheConfig): any {
+  return containerClusterNodeConfigGvnicToTerraform(struct);
 }
 
-
-export function containerClusterAddonsConfigDnsCacheConfigToHclTerraform(struct?: ContainerClusterAddonsConfigDnsCacheConfigOutputReference | ContainerClusterAddonsConfigDnsCacheConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ContainerClusterAddonsConfigDnsCacheConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ContainerClusterAddonsConfigDnsCacheConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ContainerClusterAddonsConfigDnsCacheConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._enabled = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._enabled = value.enabled;
-    }
-  }
-
-  // enabled - computed: false, optional: false, required: true
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
+export function containerClusterAddonsConfigDnsCacheConfigToHclTerraform(struct?: ContainerClusterNodeConfigGvnicOutputReference | ContainerClusterAddonsConfigDnsCacheConfig): any {
+  return containerClusterNodeConfigGvnicToHclTerraform(struct);
 }
 export interface ContainerClusterAddonsConfigGcePersistentDiskCsiDriverConfig {
   /**
@@ -370,79 +172,12 @@ export interface ContainerClusterAddonsConfigGcePersistentDiskCsiDriverConfig {
   readonly enabled: boolean | cdktn.IResolvable;
 }
 
-export function containerClusterAddonsConfigGcePersistentDiskCsiDriverConfigToTerraform(struct?: ContainerClusterAddonsConfigGcePersistentDiskCsiDriverConfigOutputReference | ContainerClusterAddonsConfigGcePersistentDiskCsiDriverConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-  }
+export function containerClusterAddonsConfigGcePersistentDiskCsiDriverConfigToTerraform(struct?: ContainerClusterNodeConfigGvnicOutputReference | ContainerClusterAddonsConfigGcePersistentDiskCsiDriverConfig): any {
+  return containerClusterNodeConfigGvnicToTerraform(struct);
 }
 
-
-export function containerClusterAddonsConfigGcePersistentDiskCsiDriverConfigToHclTerraform(struct?: ContainerClusterAddonsConfigGcePersistentDiskCsiDriverConfigOutputReference | ContainerClusterAddonsConfigGcePersistentDiskCsiDriverConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ContainerClusterAddonsConfigGcePersistentDiskCsiDriverConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ContainerClusterAddonsConfigGcePersistentDiskCsiDriverConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ContainerClusterAddonsConfigGcePersistentDiskCsiDriverConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._enabled = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._enabled = value.enabled;
-    }
-  }
-
-  // enabled - computed: false, optional: false, required: true
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
+export function containerClusterAddonsConfigGcePersistentDiskCsiDriverConfigToHclTerraform(struct?: ContainerClusterNodeConfigGvnicOutputReference | ContainerClusterAddonsConfigGcePersistentDiskCsiDriverConfig): any {
+  return containerClusterNodeConfigGvnicToHclTerraform(struct);
 }
 export interface ContainerClusterAddonsConfigGcpFilestoreCsiDriverConfig {
   /**
@@ -451,79 +186,12 @@ export interface ContainerClusterAddonsConfigGcpFilestoreCsiDriverConfig {
   readonly enabled: boolean | cdktn.IResolvable;
 }
 
-export function containerClusterAddonsConfigGcpFilestoreCsiDriverConfigToTerraform(struct?: ContainerClusterAddonsConfigGcpFilestoreCsiDriverConfigOutputReference | ContainerClusterAddonsConfigGcpFilestoreCsiDriverConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-  }
+export function containerClusterAddonsConfigGcpFilestoreCsiDriverConfigToTerraform(struct?: ContainerClusterNodeConfigGvnicOutputReference | ContainerClusterAddonsConfigGcpFilestoreCsiDriverConfig): any {
+  return containerClusterNodeConfigGvnicToTerraform(struct);
 }
 
-
-export function containerClusterAddonsConfigGcpFilestoreCsiDriverConfigToHclTerraform(struct?: ContainerClusterAddonsConfigGcpFilestoreCsiDriverConfigOutputReference | ContainerClusterAddonsConfigGcpFilestoreCsiDriverConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ContainerClusterAddonsConfigGcpFilestoreCsiDriverConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ContainerClusterAddonsConfigGcpFilestoreCsiDriverConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ContainerClusterAddonsConfigGcpFilestoreCsiDriverConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._enabled = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._enabled = value.enabled;
-    }
-  }
-
-  // enabled - computed: false, optional: false, required: true
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
+export function containerClusterAddonsConfigGcpFilestoreCsiDriverConfigToHclTerraform(struct?: ContainerClusterNodeConfigGvnicOutputReference | ContainerClusterAddonsConfigGcpFilestoreCsiDriverConfig): any {
+  return containerClusterNodeConfigGvnicToHclTerraform(struct);
 }
 export interface ContainerClusterAddonsConfigGcsFuseCsiDriverConfig {
   /**
@@ -532,79 +200,12 @@ export interface ContainerClusterAddonsConfigGcsFuseCsiDriverConfig {
   readonly enabled: boolean | cdktn.IResolvable;
 }
 
-export function containerClusterAddonsConfigGcsFuseCsiDriverConfigToTerraform(struct?: ContainerClusterAddonsConfigGcsFuseCsiDriverConfigOutputReference | ContainerClusterAddonsConfigGcsFuseCsiDriverConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-  }
+export function containerClusterAddonsConfigGcsFuseCsiDriverConfigToTerraform(struct?: ContainerClusterNodeConfigGvnicOutputReference | ContainerClusterAddonsConfigGcsFuseCsiDriverConfig): any {
+  return containerClusterNodeConfigGvnicToTerraform(struct);
 }
 
-
-export function containerClusterAddonsConfigGcsFuseCsiDriverConfigToHclTerraform(struct?: ContainerClusterAddonsConfigGcsFuseCsiDriverConfigOutputReference | ContainerClusterAddonsConfigGcsFuseCsiDriverConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ContainerClusterAddonsConfigGcsFuseCsiDriverConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ContainerClusterAddonsConfigGcsFuseCsiDriverConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ContainerClusterAddonsConfigGcsFuseCsiDriverConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._enabled = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._enabled = value.enabled;
-    }
-  }
-
-  // enabled - computed: false, optional: false, required: true
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
+export function containerClusterAddonsConfigGcsFuseCsiDriverConfigToHclTerraform(struct?: ContainerClusterNodeConfigGvnicOutputReference | ContainerClusterAddonsConfigGcsFuseCsiDriverConfig): any {
+  return containerClusterNodeConfigGvnicToHclTerraform(struct);
 }
 export interface ContainerClusterAddonsConfigGkeBackupAgentConfig {
   /**
@@ -613,79 +214,12 @@ export interface ContainerClusterAddonsConfigGkeBackupAgentConfig {
   readonly enabled: boolean | cdktn.IResolvable;
 }
 
-export function containerClusterAddonsConfigGkeBackupAgentConfigToTerraform(struct?: ContainerClusterAddonsConfigGkeBackupAgentConfigOutputReference | ContainerClusterAddonsConfigGkeBackupAgentConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-  }
+export function containerClusterAddonsConfigGkeBackupAgentConfigToTerraform(struct?: ContainerClusterNodeConfigGvnicOutputReference | ContainerClusterAddonsConfigGkeBackupAgentConfig): any {
+  return containerClusterNodeConfigGvnicToTerraform(struct);
 }
 
-
-export function containerClusterAddonsConfigGkeBackupAgentConfigToHclTerraform(struct?: ContainerClusterAddonsConfigGkeBackupAgentConfigOutputReference | ContainerClusterAddonsConfigGkeBackupAgentConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ContainerClusterAddonsConfigGkeBackupAgentConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ContainerClusterAddonsConfigGkeBackupAgentConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ContainerClusterAddonsConfigGkeBackupAgentConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._enabled = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._enabled = value.enabled;
-    }
-  }
-
-  // enabled - computed: false, optional: false, required: true
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
+export function containerClusterAddonsConfigGkeBackupAgentConfigToHclTerraform(struct?: ContainerClusterNodeConfigGvnicOutputReference | ContainerClusterAddonsConfigGkeBackupAgentConfig): any {
+  return containerClusterNodeConfigGvnicToHclTerraform(struct);
 }
 export interface ContainerClusterAddonsConfigHighScaleCheckpointingConfig {
   /**
@@ -694,79 +228,12 @@ export interface ContainerClusterAddonsConfigHighScaleCheckpointingConfig {
   readonly enabled: boolean | cdktn.IResolvable;
 }
 
-export function containerClusterAddonsConfigHighScaleCheckpointingConfigToTerraform(struct?: ContainerClusterAddonsConfigHighScaleCheckpointingConfigOutputReference | ContainerClusterAddonsConfigHighScaleCheckpointingConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-  }
+export function containerClusterAddonsConfigHighScaleCheckpointingConfigToTerraform(struct?: ContainerClusterNodeConfigGvnicOutputReference | ContainerClusterAddonsConfigHighScaleCheckpointingConfig): any {
+  return containerClusterNodeConfigGvnicToTerraform(struct);
 }
 
-
-export function containerClusterAddonsConfigHighScaleCheckpointingConfigToHclTerraform(struct?: ContainerClusterAddonsConfigHighScaleCheckpointingConfigOutputReference | ContainerClusterAddonsConfigHighScaleCheckpointingConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ContainerClusterAddonsConfigHighScaleCheckpointingConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ContainerClusterAddonsConfigHighScaleCheckpointingConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ContainerClusterAddonsConfigHighScaleCheckpointingConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._enabled = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._enabled = value.enabled;
-    }
-  }
-
-  // enabled - computed: false, optional: false, required: true
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
+export function containerClusterAddonsConfigHighScaleCheckpointingConfigToHclTerraform(struct?: ContainerClusterNodeConfigGvnicOutputReference | ContainerClusterAddonsConfigHighScaleCheckpointingConfig): any {
+  return containerClusterNodeConfigGvnicToHclTerraform(struct);
 }
 export interface ContainerClusterAddonsConfigHorizontalPodAutoscaling {
   /**
@@ -775,79 +242,12 @@ export interface ContainerClusterAddonsConfigHorizontalPodAutoscaling {
   readonly disabled: boolean | cdktn.IResolvable;
 }
 
-export function containerClusterAddonsConfigHorizontalPodAutoscalingToTerraform(struct?: ContainerClusterAddonsConfigHorizontalPodAutoscalingOutputReference | ContainerClusterAddonsConfigHorizontalPodAutoscaling): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    disabled: cdktn.booleanToTerraform(struct!.disabled),
-  }
+export function containerClusterAddonsConfigHorizontalPodAutoscalingToTerraform(struct?: ContainerClusterDefaultSnatStatusOutputReference | ContainerClusterAddonsConfigHorizontalPodAutoscaling): any {
+  return containerClusterDefaultSnatStatusToTerraform(struct);
 }
 
-
-export function containerClusterAddonsConfigHorizontalPodAutoscalingToHclTerraform(struct?: ContainerClusterAddonsConfigHorizontalPodAutoscalingOutputReference | ContainerClusterAddonsConfigHorizontalPodAutoscaling): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    disabled: {
-      value: cdktn.booleanToHclTerraform(struct!.disabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ContainerClusterAddonsConfigHorizontalPodAutoscalingOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ContainerClusterAddonsConfigHorizontalPodAutoscaling | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._disabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.disabled = this._disabled;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ContainerClusterAddonsConfigHorizontalPodAutoscaling | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._disabled = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._disabled = value.disabled;
-    }
-  }
-
-  // disabled - computed: false, optional: false, required: true
-  private _disabled?: boolean | cdktn.IResolvable; 
-  public get disabled() {
-    return this.getBooleanAttribute('disabled');
-  }
-  public set disabled(value: boolean | cdktn.IResolvable) {
-    this._disabled = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get disabledInput() {
-    return this._disabled;
-  }
+export function containerClusterAddonsConfigHorizontalPodAutoscalingToHclTerraform(struct?: ContainerClusterDefaultSnatStatusOutputReference | ContainerClusterAddonsConfigHorizontalPodAutoscaling): any {
+  return containerClusterDefaultSnatStatusToHclTerraform(struct);
 }
 export interface ContainerClusterAddonsConfigHttpLoadBalancing {
   /**
@@ -856,79 +256,12 @@ export interface ContainerClusterAddonsConfigHttpLoadBalancing {
   readonly disabled: boolean | cdktn.IResolvable;
 }
 
-export function containerClusterAddonsConfigHttpLoadBalancingToTerraform(struct?: ContainerClusterAddonsConfigHttpLoadBalancingOutputReference | ContainerClusterAddonsConfigHttpLoadBalancing): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    disabled: cdktn.booleanToTerraform(struct!.disabled),
-  }
+export function containerClusterAddonsConfigHttpLoadBalancingToTerraform(struct?: ContainerClusterDefaultSnatStatusOutputReference | ContainerClusterAddonsConfigHttpLoadBalancing): any {
+  return containerClusterDefaultSnatStatusToTerraform(struct);
 }
 
-
-export function containerClusterAddonsConfigHttpLoadBalancingToHclTerraform(struct?: ContainerClusterAddonsConfigHttpLoadBalancingOutputReference | ContainerClusterAddonsConfigHttpLoadBalancing): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    disabled: {
-      value: cdktn.booleanToHclTerraform(struct!.disabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ContainerClusterAddonsConfigHttpLoadBalancingOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ContainerClusterAddonsConfigHttpLoadBalancing | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._disabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.disabled = this._disabled;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ContainerClusterAddonsConfigHttpLoadBalancing | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._disabled = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._disabled = value.disabled;
-    }
-  }
-
-  // disabled - computed: false, optional: false, required: true
-  private _disabled?: boolean | cdktn.IResolvable; 
-  public get disabled() {
-    return this.getBooleanAttribute('disabled');
-  }
-  public set disabled(value: boolean | cdktn.IResolvable) {
-    this._disabled = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get disabledInput() {
-    return this._disabled;
-  }
+export function containerClusterAddonsConfigHttpLoadBalancingToHclTerraform(struct?: ContainerClusterDefaultSnatStatusOutputReference | ContainerClusterAddonsConfigHttpLoadBalancing): any {
+  return containerClusterDefaultSnatStatusToHclTerraform(struct);
 }
 export interface ContainerClusterAddonsConfigLustreCsiDriverConfig {
   /**
@@ -1092,79 +425,12 @@ export interface ContainerClusterAddonsConfigNetworkPolicyConfig {
   readonly disabled: boolean | cdktn.IResolvable;
 }
 
-export function containerClusterAddonsConfigNetworkPolicyConfigToTerraform(struct?: ContainerClusterAddonsConfigNetworkPolicyConfigOutputReference | ContainerClusterAddonsConfigNetworkPolicyConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    disabled: cdktn.booleanToTerraform(struct!.disabled),
-  }
+export function containerClusterAddonsConfigNetworkPolicyConfigToTerraform(struct?: ContainerClusterDefaultSnatStatusOutputReference | ContainerClusterAddonsConfigNetworkPolicyConfig): any {
+  return containerClusterDefaultSnatStatusToTerraform(struct);
 }
 
-
-export function containerClusterAddonsConfigNetworkPolicyConfigToHclTerraform(struct?: ContainerClusterAddonsConfigNetworkPolicyConfigOutputReference | ContainerClusterAddonsConfigNetworkPolicyConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    disabled: {
-      value: cdktn.booleanToHclTerraform(struct!.disabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ContainerClusterAddonsConfigNetworkPolicyConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ContainerClusterAddonsConfigNetworkPolicyConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._disabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.disabled = this._disabled;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ContainerClusterAddonsConfigNetworkPolicyConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._disabled = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._disabled = value.disabled;
-    }
-  }
-
-  // disabled - computed: false, optional: false, required: true
-  private _disabled?: boolean | cdktn.IResolvable; 
-  public get disabled() {
-    return this.getBooleanAttribute('disabled');
-  }
-  public set disabled(value: boolean | cdktn.IResolvable) {
-    this._disabled = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get disabledInput() {
-    return this._disabled;
-  }
+export function containerClusterAddonsConfigNetworkPolicyConfigToHclTerraform(struct?: ContainerClusterDefaultSnatStatusOutputReference | ContainerClusterAddonsConfigNetworkPolicyConfig): any {
+  return containerClusterDefaultSnatStatusToHclTerraform(struct);
 }
 export interface ContainerClusterAddonsConfigNodeReadinessConfig {
   /**
@@ -1173,79 +439,12 @@ export interface ContainerClusterAddonsConfigNodeReadinessConfig {
   readonly enabled: boolean | cdktn.IResolvable;
 }
 
-export function containerClusterAddonsConfigNodeReadinessConfigToTerraform(struct?: ContainerClusterAddonsConfigNodeReadinessConfigOutputReference | ContainerClusterAddonsConfigNodeReadinessConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-  }
+export function containerClusterAddonsConfigNodeReadinessConfigToTerraform(struct?: ContainerClusterNodeConfigGvnicOutputReference | ContainerClusterAddonsConfigNodeReadinessConfig): any {
+  return containerClusterNodeConfigGvnicToTerraform(struct);
 }
 
-
-export function containerClusterAddonsConfigNodeReadinessConfigToHclTerraform(struct?: ContainerClusterAddonsConfigNodeReadinessConfigOutputReference | ContainerClusterAddonsConfigNodeReadinessConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ContainerClusterAddonsConfigNodeReadinessConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ContainerClusterAddonsConfigNodeReadinessConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ContainerClusterAddonsConfigNodeReadinessConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._enabled = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._enabled = value.enabled;
-    }
-  }
-
-  // enabled - computed: false, optional: false, required: true
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
+export function containerClusterAddonsConfigNodeReadinessConfigToHclTerraform(struct?: ContainerClusterNodeConfigGvnicOutputReference | ContainerClusterAddonsConfigNodeReadinessConfig): any {
+  return containerClusterNodeConfigGvnicToHclTerraform(struct);
 }
 export interface ContainerClusterAddonsConfigParallelstoreCsiDriverConfig {
   /**
@@ -1254,79 +453,12 @@ export interface ContainerClusterAddonsConfigParallelstoreCsiDriverConfig {
   readonly enabled: boolean | cdktn.IResolvable;
 }
 
-export function containerClusterAddonsConfigParallelstoreCsiDriverConfigToTerraform(struct?: ContainerClusterAddonsConfigParallelstoreCsiDriverConfigOutputReference | ContainerClusterAddonsConfigParallelstoreCsiDriverConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-  }
+export function containerClusterAddonsConfigParallelstoreCsiDriverConfigToTerraform(struct?: ContainerClusterNodeConfigGvnicOutputReference | ContainerClusterAddonsConfigParallelstoreCsiDriverConfig): any {
+  return containerClusterNodeConfigGvnicToTerraform(struct);
 }
 
-
-export function containerClusterAddonsConfigParallelstoreCsiDriverConfigToHclTerraform(struct?: ContainerClusterAddonsConfigParallelstoreCsiDriverConfigOutputReference | ContainerClusterAddonsConfigParallelstoreCsiDriverConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ContainerClusterAddonsConfigParallelstoreCsiDriverConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ContainerClusterAddonsConfigParallelstoreCsiDriverConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ContainerClusterAddonsConfigParallelstoreCsiDriverConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._enabled = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._enabled = value.enabled;
-    }
-  }
-
-  // enabled - computed: false, optional: false, required: true
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
+export function containerClusterAddonsConfigParallelstoreCsiDriverConfigToHclTerraform(struct?: ContainerClusterNodeConfigGvnicOutputReference | ContainerClusterAddonsConfigParallelstoreCsiDriverConfig): any {
+  return containerClusterNodeConfigGvnicToHclTerraform(struct);
 }
 export interface ContainerClusterAddonsConfigPodSnapshotConfig {
   /**
@@ -1337,79 +469,12 @@ export interface ContainerClusterAddonsConfigPodSnapshotConfig {
   readonly enabled: boolean | cdktn.IResolvable;
 }
 
-export function containerClusterAddonsConfigPodSnapshotConfigToTerraform(struct?: ContainerClusterAddonsConfigPodSnapshotConfigOutputReference | ContainerClusterAddonsConfigPodSnapshotConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-  }
+export function containerClusterAddonsConfigPodSnapshotConfigToTerraform(struct?: ContainerClusterNodeConfigGvnicOutputReference | ContainerClusterAddonsConfigPodSnapshotConfig): any {
+  return containerClusterNodeConfigGvnicToTerraform(struct);
 }
 
-
-export function containerClusterAddonsConfigPodSnapshotConfigToHclTerraform(struct?: ContainerClusterAddonsConfigPodSnapshotConfigOutputReference | ContainerClusterAddonsConfigPodSnapshotConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ContainerClusterAddonsConfigPodSnapshotConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ContainerClusterAddonsConfigPodSnapshotConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ContainerClusterAddonsConfigPodSnapshotConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._enabled = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._enabled = value.enabled;
-    }
-  }
-
-  // enabled - computed: false, optional: false, required: true
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
+export function containerClusterAddonsConfigPodSnapshotConfigToHclTerraform(struct?: ContainerClusterNodeConfigGvnicOutputReference | ContainerClusterAddonsConfigPodSnapshotConfig): any {
+  return containerClusterNodeConfigGvnicToHclTerraform(struct);
 }
 export interface ContainerClusterAddonsConfigRayOperatorConfigRayClusterLoggingConfig {
   /**
@@ -1418,79 +483,12 @@ export interface ContainerClusterAddonsConfigRayOperatorConfigRayClusterLoggingC
   readonly enabled: boolean | cdktn.IResolvable;
 }
 
-export function containerClusterAddonsConfigRayOperatorConfigRayClusterLoggingConfigToTerraform(struct?: ContainerClusterAddonsConfigRayOperatorConfigRayClusterLoggingConfigOutputReference | ContainerClusterAddonsConfigRayOperatorConfigRayClusterLoggingConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-  }
+export function containerClusterAddonsConfigRayOperatorConfigRayClusterLoggingConfigToTerraform(struct?: ContainerClusterNodeConfigGvnicOutputReference | ContainerClusterAddonsConfigRayOperatorConfigRayClusterLoggingConfig): any {
+  return containerClusterNodeConfigGvnicToTerraform(struct);
 }
 
-
-export function containerClusterAddonsConfigRayOperatorConfigRayClusterLoggingConfigToHclTerraform(struct?: ContainerClusterAddonsConfigRayOperatorConfigRayClusterLoggingConfigOutputReference | ContainerClusterAddonsConfigRayOperatorConfigRayClusterLoggingConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ContainerClusterAddonsConfigRayOperatorConfigRayClusterLoggingConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ContainerClusterAddonsConfigRayOperatorConfigRayClusterLoggingConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ContainerClusterAddonsConfigRayOperatorConfigRayClusterLoggingConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._enabled = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._enabled = value.enabled;
-    }
-  }
-
-  // enabled - computed: false, optional: false, required: true
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
+export function containerClusterAddonsConfigRayOperatorConfigRayClusterLoggingConfigToHclTerraform(struct?: ContainerClusterNodeConfigGvnicOutputReference | ContainerClusterAddonsConfigRayOperatorConfigRayClusterLoggingConfig): any {
+  return containerClusterNodeConfigGvnicToHclTerraform(struct);
 }
 export interface ContainerClusterAddonsConfigRayOperatorConfigRayClusterMonitoringConfig {
   /**
@@ -1499,79 +497,12 @@ export interface ContainerClusterAddonsConfigRayOperatorConfigRayClusterMonitori
   readonly enabled: boolean | cdktn.IResolvable;
 }
 
-export function containerClusterAddonsConfigRayOperatorConfigRayClusterMonitoringConfigToTerraform(struct?: ContainerClusterAddonsConfigRayOperatorConfigRayClusterMonitoringConfigOutputReference | ContainerClusterAddonsConfigRayOperatorConfigRayClusterMonitoringConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-  }
+export function containerClusterAddonsConfigRayOperatorConfigRayClusterMonitoringConfigToTerraform(struct?: ContainerClusterNodeConfigGvnicOutputReference | ContainerClusterAddonsConfigRayOperatorConfigRayClusterMonitoringConfig): any {
+  return containerClusterNodeConfigGvnicToTerraform(struct);
 }
 
-
-export function containerClusterAddonsConfigRayOperatorConfigRayClusterMonitoringConfigToHclTerraform(struct?: ContainerClusterAddonsConfigRayOperatorConfigRayClusterMonitoringConfigOutputReference | ContainerClusterAddonsConfigRayOperatorConfigRayClusterMonitoringConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ContainerClusterAddonsConfigRayOperatorConfigRayClusterMonitoringConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ContainerClusterAddonsConfigRayOperatorConfigRayClusterMonitoringConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ContainerClusterAddonsConfigRayOperatorConfigRayClusterMonitoringConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._enabled = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._enabled = value.enabled;
-    }
-  }
-
-  // enabled - computed: false, optional: false, required: true
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
+export function containerClusterAddonsConfigRayOperatorConfigRayClusterMonitoringConfigToHclTerraform(struct?: ContainerClusterNodeConfigGvnicOutputReference | ContainerClusterAddonsConfigRayOperatorConfigRayClusterMonitoringConfig): any {
+  return containerClusterNodeConfigGvnicToHclTerraform(struct);
 }
 export interface ContainerClusterAddonsConfigRayOperatorConfig {
   /**
@@ -1599,8 +530,8 @@ export function containerClusterAddonsConfigRayOperatorConfigToTerraform(struct?
   }
   return {
     enabled: cdktn.booleanToTerraform(struct!.enabled),
-    ray_cluster_logging_config: containerClusterAddonsConfigRayOperatorConfigRayClusterLoggingConfigToTerraform(struct!.rayClusterLoggingConfig),
-    ray_cluster_monitoring_config: containerClusterAddonsConfigRayOperatorConfigRayClusterMonitoringConfigToTerraform(struct!.rayClusterMonitoringConfig),
+    ray_cluster_logging_config: containerClusterNodeConfigGvnicToTerraform(struct!.rayClusterLoggingConfig),
+    ray_cluster_monitoring_config: containerClusterNodeConfigGvnicToTerraform(struct!.rayClusterMonitoringConfig),
   }
 }
 
@@ -1618,16 +549,16 @@ export function containerClusterAddonsConfigRayOperatorConfigToHclTerraform(stru
       storageClassType: "boolean",
     },
     ray_cluster_logging_config: {
-      value: containerClusterAddonsConfigRayOperatorConfigRayClusterLoggingConfigToHclTerraform(struct!.rayClusterLoggingConfig),
+      value: containerClusterNodeConfigGvnicToHclTerraform(struct!.rayClusterLoggingConfig),
       isBlock: true,
       type: "list",
-      storageClassType: "ContainerClusterAddonsConfigRayOperatorConfigRayClusterLoggingConfigList",
+      storageClassType: "ContainerClusterNodeConfigGvnicList",
     },
     ray_cluster_monitoring_config: {
-      value: containerClusterAddonsConfigRayOperatorConfigRayClusterMonitoringConfigToHclTerraform(struct!.rayClusterMonitoringConfig),
+      value: containerClusterNodeConfigGvnicToHclTerraform(struct!.rayClusterMonitoringConfig),
       isBlock: true,
       type: "list",
-      storageClassType: "ContainerClusterAddonsConfigRayOperatorConfigRayClusterMonitoringConfigList",
+      storageClassType: "ContainerClusterNodeConfigGvnicList",
     },
   };
 
@@ -1705,7 +636,7 @@ export class ContainerClusterAddonsConfigRayOperatorConfigOutputReference extend
   }
 
   // ray_cluster_logging_config - computed: false, optional: true, required: false
-  private _rayClusterLoggingConfig = new ContainerClusterAddonsConfigRayOperatorConfigRayClusterLoggingConfigOutputReference(this, "ray_cluster_logging_config");
+  private _rayClusterLoggingConfig = new ContainerClusterNodeConfigGvnicOutputReference(this, "ray_cluster_logging_config");
   public get rayClusterLoggingConfig() {
     return this._rayClusterLoggingConfig;
   }
@@ -1716,12 +647,12 @@ export class ContainerClusterAddonsConfigRayOperatorConfigOutputReference extend
     this._rayClusterLoggingConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get rayClusterLoggingConfigInput() {
+  public get rayClusterLoggingConfigInput(): ContainerClusterAddonsConfigRayOperatorConfigRayClusterLoggingConfig | undefined {
     return this._rayClusterLoggingConfig.internalValue;
   }
 
   // ray_cluster_monitoring_config - computed: false, optional: true, required: false
-  private _rayClusterMonitoringConfig = new ContainerClusterAddonsConfigRayOperatorConfigRayClusterMonitoringConfigOutputReference(this, "ray_cluster_monitoring_config");
+  private _rayClusterMonitoringConfig = new ContainerClusterNodeConfigGvnicOutputReference(this, "ray_cluster_monitoring_config");
   public get rayClusterMonitoringConfig() {
     return this._rayClusterMonitoringConfig;
   }
@@ -1732,7 +663,7 @@ export class ContainerClusterAddonsConfigRayOperatorConfigOutputReference extend
     this._rayClusterMonitoringConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get rayClusterMonitoringConfigInput() {
+  public get rayClusterMonitoringConfigInput(): ContainerClusterAddonsConfigRayOperatorConfigRayClusterMonitoringConfig | undefined {
     return this._rayClusterMonitoringConfig.internalValue;
   }
 }
@@ -1763,79 +694,12 @@ export interface ContainerClusterAddonsConfigSliceControllerConfig {
   readonly enabled: boolean | cdktn.IResolvable;
 }
 
-export function containerClusterAddonsConfigSliceControllerConfigToTerraform(struct?: ContainerClusterAddonsConfigSliceControllerConfigOutputReference | ContainerClusterAddonsConfigSliceControllerConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-  }
+export function containerClusterAddonsConfigSliceControllerConfigToTerraform(struct?: ContainerClusterNodeConfigGvnicOutputReference | ContainerClusterAddonsConfigSliceControllerConfig): any {
+  return containerClusterNodeConfigGvnicToTerraform(struct);
 }
 
-
-export function containerClusterAddonsConfigSliceControllerConfigToHclTerraform(struct?: ContainerClusterAddonsConfigSliceControllerConfigOutputReference | ContainerClusterAddonsConfigSliceControllerConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ContainerClusterAddonsConfigSliceControllerConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ContainerClusterAddonsConfigSliceControllerConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ContainerClusterAddonsConfigSliceControllerConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._enabled = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._enabled = value.enabled;
-    }
-  }
-
-  // enabled - computed: false, optional: false, required: true
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
+export function containerClusterAddonsConfigSliceControllerConfigToHclTerraform(struct?: ContainerClusterNodeConfigGvnicOutputReference | ContainerClusterAddonsConfigSliceControllerConfig): any {
+  return containerClusterNodeConfigGvnicToHclTerraform(struct);
 }
 export interface ContainerClusterAddonsConfigSlurmOperatorConfig {
   /**
@@ -1844,79 +708,12 @@ export interface ContainerClusterAddonsConfigSlurmOperatorConfig {
   readonly enabled: boolean | cdktn.IResolvable;
 }
 
-export function containerClusterAddonsConfigSlurmOperatorConfigToTerraform(struct?: ContainerClusterAddonsConfigSlurmOperatorConfigOutputReference | ContainerClusterAddonsConfigSlurmOperatorConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-  }
+export function containerClusterAddonsConfigSlurmOperatorConfigToTerraform(struct?: ContainerClusterNodeConfigGvnicOutputReference | ContainerClusterAddonsConfigSlurmOperatorConfig): any {
+  return containerClusterNodeConfigGvnicToTerraform(struct);
 }
 
-
-export function containerClusterAddonsConfigSlurmOperatorConfigToHclTerraform(struct?: ContainerClusterAddonsConfigSlurmOperatorConfigOutputReference | ContainerClusterAddonsConfigSlurmOperatorConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ContainerClusterAddonsConfigSlurmOperatorConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ContainerClusterAddonsConfigSlurmOperatorConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ContainerClusterAddonsConfigSlurmOperatorConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._enabled = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._enabled = value.enabled;
-    }
-  }
-
-  // enabled - computed: false, optional: false, required: true
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
+export function containerClusterAddonsConfigSlurmOperatorConfigToHclTerraform(struct?: ContainerClusterNodeConfigGvnicOutputReference | ContainerClusterAddonsConfigSlurmOperatorConfig): any {
+  return containerClusterNodeConfigGvnicToHclTerraform(struct);
 }
 export interface ContainerClusterAddonsConfigStatefulHaConfig {
   /**
@@ -1925,79 +722,12 @@ export interface ContainerClusterAddonsConfigStatefulHaConfig {
   readonly enabled: boolean | cdktn.IResolvable;
 }
 
-export function containerClusterAddonsConfigStatefulHaConfigToTerraform(struct?: ContainerClusterAddonsConfigStatefulHaConfigOutputReference | ContainerClusterAddonsConfigStatefulHaConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-  }
+export function containerClusterAddonsConfigStatefulHaConfigToTerraform(struct?: ContainerClusterNodeConfigGvnicOutputReference | ContainerClusterAddonsConfigStatefulHaConfig): any {
+  return containerClusterNodeConfigGvnicToTerraform(struct);
 }
 
-
-export function containerClusterAddonsConfigStatefulHaConfigToHclTerraform(struct?: ContainerClusterAddonsConfigStatefulHaConfigOutputReference | ContainerClusterAddonsConfigStatefulHaConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ContainerClusterAddonsConfigStatefulHaConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ContainerClusterAddonsConfigStatefulHaConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ContainerClusterAddonsConfigStatefulHaConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._enabled = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._enabled = value.enabled;
-    }
-  }
-
-  // enabled - computed: false, optional: false, required: true
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
+export function containerClusterAddonsConfigStatefulHaConfigToHclTerraform(struct?: ContainerClusterNodeConfigGvnicOutputReference | ContainerClusterAddonsConfigStatefulHaConfig): any {
+  return containerClusterNodeConfigGvnicToHclTerraform(struct);
 }
 export interface ContainerClusterAddonsConfig {
   /**
@@ -2128,26 +858,26 @@ export function containerClusterAddonsConfigToTerraform(struct?: ContainerCluste
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    agent_sandbox_config: containerClusterAddonsConfigAgentSandboxConfigToTerraform(struct!.agentSandboxConfig),
+    agent_sandbox_config: containerClusterNodeConfigGvnicToTerraform(struct!.agentSandboxConfig),
     cloudrun_config: containerClusterAddonsConfigCloudrunConfigToTerraform(struct!.cloudrunConfig),
-    config_connector_config: containerClusterAddonsConfigConfigConnectorConfigToTerraform(struct!.configConnectorConfig),
-    dns_cache_config: containerClusterAddonsConfigDnsCacheConfigToTerraform(struct!.dnsCacheConfig),
-    gce_persistent_disk_csi_driver_config: containerClusterAddonsConfigGcePersistentDiskCsiDriverConfigToTerraform(struct!.gcePersistentDiskCsiDriverConfig),
-    gcp_filestore_csi_driver_config: containerClusterAddonsConfigGcpFilestoreCsiDriverConfigToTerraform(struct!.gcpFilestoreCsiDriverConfig),
-    gcs_fuse_csi_driver_config: containerClusterAddonsConfigGcsFuseCsiDriverConfigToTerraform(struct!.gcsFuseCsiDriverConfig),
-    gke_backup_agent_config: containerClusterAddonsConfigGkeBackupAgentConfigToTerraform(struct!.gkeBackupAgentConfig),
-    high_scale_checkpointing_config: containerClusterAddonsConfigHighScaleCheckpointingConfigToTerraform(struct!.highScaleCheckpointingConfig),
-    horizontal_pod_autoscaling: containerClusterAddonsConfigHorizontalPodAutoscalingToTerraform(struct!.horizontalPodAutoscaling),
-    http_load_balancing: containerClusterAddonsConfigHttpLoadBalancingToTerraform(struct!.httpLoadBalancing),
+    config_connector_config: containerClusterNodeConfigGvnicToTerraform(struct!.configConnectorConfig),
+    dns_cache_config: containerClusterNodeConfigGvnicToTerraform(struct!.dnsCacheConfig),
+    gce_persistent_disk_csi_driver_config: containerClusterNodeConfigGvnicToTerraform(struct!.gcePersistentDiskCsiDriverConfig),
+    gcp_filestore_csi_driver_config: containerClusterNodeConfigGvnicToTerraform(struct!.gcpFilestoreCsiDriverConfig),
+    gcs_fuse_csi_driver_config: containerClusterNodeConfigGvnicToTerraform(struct!.gcsFuseCsiDriverConfig),
+    gke_backup_agent_config: containerClusterNodeConfigGvnicToTerraform(struct!.gkeBackupAgentConfig),
+    high_scale_checkpointing_config: containerClusterNodeConfigGvnicToTerraform(struct!.highScaleCheckpointingConfig),
+    horizontal_pod_autoscaling: containerClusterDefaultSnatStatusToTerraform(struct!.horizontalPodAutoscaling),
+    http_load_balancing: containerClusterDefaultSnatStatusToTerraform(struct!.httpLoadBalancing),
     lustre_csi_driver_config: containerClusterAddonsConfigLustreCsiDriverConfigToTerraform(struct!.lustreCsiDriverConfig),
-    network_policy_config: containerClusterAddonsConfigNetworkPolicyConfigToTerraform(struct!.networkPolicyConfig),
-    node_readiness_config: containerClusterAddonsConfigNodeReadinessConfigToTerraform(struct!.nodeReadinessConfig),
-    parallelstore_csi_driver_config: containerClusterAddonsConfigParallelstoreCsiDriverConfigToTerraform(struct!.parallelstoreCsiDriverConfig),
-    pod_snapshot_config: containerClusterAddonsConfigPodSnapshotConfigToTerraform(struct!.podSnapshotConfig),
+    network_policy_config: containerClusterDefaultSnatStatusToTerraform(struct!.networkPolicyConfig),
+    node_readiness_config: containerClusterNodeConfigGvnicToTerraform(struct!.nodeReadinessConfig),
+    parallelstore_csi_driver_config: containerClusterNodeConfigGvnicToTerraform(struct!.parallelstoreCsiDriverConfig),
+    pod_snapshot_config: containerClusterNodeConfigGvnicToTerraform(struct!.podSnapshotConfig),
     ray_operator_config: cdktn.listMapper(containerClusterAddonsConfigRayOperatorConfigToTerraform, true)(struct!.rayOperatorConfig),
-    slice_controller_config: containerClusterAddonsConfigSliceControllerConfigToTerraform(struct!.sliceControllerConfig),
-    slurm_operator_config: containerClusterAddonsConfigSlurmOperatorConfigToTerraform(struct!.slurmOperatorConfig),
-    stateful_ha_config: containerClusterAddonsConfigStatefulHaConfigToTerraform(struct!.statefulHaConfig),
+    slice_controller_config: containerClusterNodeConfigGvnicToTerraform(struct!.sliceControllerConfig),
+    slurm_operator_config: containerClusterNodeConfigGvnicToTerraform(struct!.slurmOperatorConfig),
+    stateful_ha_config: containerClusterNodeConfigGvnicToTerraform(struct!.statefulHaConfig),
   }
 }
 
@@ -2159,10 +889,10 @@ export function containerClusterAddonsConfigToHclTerraform(struct?: ContainerClu
   }
   const attrs = {
     agent_sandbox_config: {
-      value: containerClusterAddonsConfigAgentSandboxConfigToHclTerraform(struct!.agentSandboxConfig),
+      value: containerClusterNodeConfigGvnicToHclTerraform(struct!.agentSandboxConfig),
       isBlock: true,
       type: "list",
-      storageClassType: "ContainerClusterAddonsConfigAgentSandboxConfigList",
+      storageClassType: "ContainerClusterNodeConfigGvnicList",
     },
     cloudrun_config: {
       value: containerClusterAddonsConfigCloudrunConfigToHclTerraform(struct!.cloudrunConfig),
@@ -2171,58 +901,58 @@ export function containerClusterAddonsConfigToHclTerraform(struct?: ContainerClu
       storageClassType: "ContainerClusterAddonsConfigCloudrunConfigList",
     },
     config_connector_config: {
-      value: containerClusterAddonsConfigConfigConnectorConfigToHclTerraform(struct!.configConnectorConfig),
+      value: containerClusterNodeConfigGvnicToHclTerraform(struct!.configConnectorConfig),
       isBlock: true,
       type: "list",
-      storageClassType: "ContainerClusterAddonsConfigConfigConnectorConfigList",
+      storageClassType: "ContainerClusterNodeConfigGvnicList",
     },
     dns_cache_config: {
-      value: containerClusterAddonsConfigDnsCacheConfigToHclTerraform(struct!.dnsCacheConfig),
+      value: containerClusterNodeConfigGvnicToHclTerraform(struct!.dnsCacheConfig),
       isBlock: true,
       type: "list",
-      storageClassType: "ContainerClusterAddonsConfigDnsCacheConfigList",
+      storageClassType: "ContainerClusterNodeConfigGvnicList",
     },
     gce_persistent_disk_csi_driver_config: {
-      value: containerClusterAddonsConfigGcePersistentDiskCsiDriverConfigToHclTerraform(struct!.gcePersistentDiskCsiDriverConfig),
+      value: containerClusterNodeConfigGvnicToHclTerraform(struct!.gcePersistentDiskCsiDriverConfig),
       isBlock: true,
       type: "list",
-      storageClassType: "ContainerClusterAddonsConfigGcePersistentDiskCsiDriverConfigList",
+      storageClassType: "ContainerClusterNodeConfigGvnicList",
     },
     gcp_filestore_csi_driver_config: {
-      value: containerClusterAddonsConfigGcpFilestoreCsiDriverConfigToHclTerraform(struct!.gcpFilestoreCsiDriverConfig),
+      value: containerClusterNodeConfigGvnicToHclTerraform(struct!.gcpFilestoreCsiDriverConfig),
       isBlock: true,
       type: "list",
-      storageClassType: "ContainerClusterAddonsConfigGcpFilestoreCsiDriverConfigList",
+      storageClassType: "ContainerClusterNodeConfigGvnicList",
     },
     gcs_fuse_csi_driver_config: {
-      value: containerClusterAddonsConfigGcsFuseCsiDriverConfigToHclTerraform(struct!.gcsFuseCsiDriverConfig),
+      value: containerClusterNodeConfigGvnicToHclTerraform(struct!.gcsFuseCsiDriverConfig),
       isBlock: true,
       type: "list",
-      storageClassType: "ContainerClusterAddonsConfigGcsFuseCsiDriverConfigList",
+      storageClassType: "ContainerClusterNodeConfigGvnicList",
     },
     gke_backup_agent_config: {
-      value: containerClusterAddonsConfigGkeBackupAgentConfigToHclTerraform(struct!.gkeBackupAgentConfig),
+      value: containerClusterNodeConfigGvnicToHclTerraform(struct!.gkeBackupAgentConfig),
       isBlock: true,
       type: "list",
-      storageClassType: "ContainerClusterAddonsConfigGkeBackupAgentConfigList",
+      storageClassType: "ContainerClusterNodeConfigGvnicList",
     },
     high_scale_checkpointing_config: {
-      value: containerClusterAddonsConfigHighScaleCheckpointingConfigToHclTerraform(struct!.highScaleCheckpointingConfig),
+      value: containerClusterNodeConfigGvnicToHclTerraform(struct!.highScaleCheckpointingConfig),
       isBlock: true,
       type: "list",
-      storageClassType: "ContainerClusterAddonsConfigHighScaleCheckpointingConfigList",
+      storageClassType: "ContainerClusterNodeConfigGvnicList",
     },
     horizontal_pod_autoscaling: {
-      value: containerClusterAddonsConfigHorizontalPodAutoscalingToHclTerraform(struct!.horizontalPodAutoscaling),
+      value: containerClusterDefaultSnatStatusToHclTerraform(struct!.horizontalPodAutoscaling),
       isBlock: true,
       type: "list",
-      storageClassType: "ContainerClusterAddonsConfigHorizontalPodAutoscalingList",
+      storageClassType: "ContainerClusterDefaultSnatStatusList",
     },
     http_load_balancing: {
-      value: containerClusterAddonsConfigHttpLoadBalancingToHclTerraform(struct!.httpLoadBalancing),
+      value: containerClusterDefaultSnatStatusToHclTerraform(struct!.httpLoadBalancing),
       isBlock: true,
       type: "list",
-      storageClassType: "ContainerClusterAddonsConfigHttpLoadBalancingList",
+      storageClassType: "ContainerClusterDefaultSnatStatusList",
     },
     lustre_csi_driver_config: {
       value: containerClusterAddonsConfigLustreCsiDriverConfigToHclTerraform(struct!.lustreCsiDriverConfig),
@@ -2231,28 +961,28 @@ export function containerClusterAddonsConfigToHclTerraform(struct?: ContainerClu
       storageClassType: "ContainerClusterAddonsConfigLustreCsiDriverConfigList",
     },
     network_policy_config: {
-      value: containerClusterAddonsConfigNetworkPolicyConfigToHclTerraform(struct!.networkPolicyConfig),
+      value: containerClusterDefaultSnatStatusToHclTerraform(struct!.networkPolicyConfig),
       isBlock: true,
       type: "list",
-      storageClassType: "ContainerClusterAddonsConfigNetworkPolicyConfigList",
+      storageClassType: "ContainerClusterDefaultSnatStatusList",
     },
     node_readiness_config: {
-      value: containerClusterAddonsConfigNodeReadinessConfigToHclTerraform(struct!.nodeReadinessConfig),
+      value: containerClusterNodeConfigGvnicToHclTerraform(struct!.nodeReadinessConfig),
       isBlock: true,
       type: "list",
-      storageClassType: "ContainerClusterAddonsConfigNodeReadinessConfigList",
+      storageClassType: "ContainerClusterNodeConfigGvnicList",
     },
     parallelstore_csi_driver_config: {
-      value: containerClusterAddonsConfigParallelstoreCsiDriverConfigToHclTerraform(struct!.parallelstoreCsiDriverConfig),
+      value: containerClusterNodeConfigGvnicToHclTerraform(struct!.parallelstoreCsiDriverConfig),
       isBlock: true,
       type: "list",
-      storageClassType: "ContainerClusterAddonsConfigParallelstoreCsiDriverConfigList",
+      storageClassType: "ContainerClusterNodeConfigGvnicList",
     },
     pod_snapshot_config: {
-      value: containerClusterAddonsConfigPodSnapshotConfigToHclTerraform(struct!.podSnapshotConfig),
+      value: containerClusterNodeConfigGvnicToHclTerraform(struct!.podSnapshotConfig),
       isBlock: true,
       type: "list",
-      storageClassType: "ContainerClusterAddonsConfigPodSnapshotConfigList",
+      storageClassType: "ContainerClusterNodeConfigGvnicList",
     },
     ray_operator_config: {
       value: cdktn.listMapperHcl(containerClusterAddonsConfigRayOperatorConfigToHclTerraform, true)(struct!.rayOperatorConfig),
@@ -2261,22 +991,22 @@ export function containerClusterAddonsConfigToHclTerraform(struct?: ContainerClu
       storageClassType: "ContainerClusterAddonsConfigRayOperatorConfigList",
     },
     slice_controller_config: {
-      value: containerClusterAddonsConfigSliceControllerConfigToHclTerraform(struct!.sliceControllerConfig),
+      value: containerClusterNodeConfigGvnicToHclTerraform(struct!.sliceControllerConfig),
       isBlock: true,
       type: "list",
-      storageClassType: "ContainerClusterAddonsConfigSliceControllerConfigList",
+      storageClassType: "ContainerClusterNodeConfigGvnicList",
     },
     slurm_operator_config: {
-      value: containerClusterAddonsConfigSlurmOperatorConfigToHclTerraform(struct!.slurmOperatorConfig),
+      value: containerClusterNodeConfigGvnicToHclTerraform(struct!.slurmOperatorConfig),
       isBlock: true,
       type: "list",
-      storageClassType: "ContainerClusterAddonsConfigSlurmOperatorConfigList",
+      storageClassType: "ContainerClusterNodeConfigGvnicList",
     },
     stateful_ha_config: {
-      value: containerClusterAddonsConfigStatefulHaConfigToHclTerraform(struct!.statefulHaConfig),
+      value: containerClusterNodeConfigGvnicToHclTerraform(struct!.statefulHaConfig),
       isBlock: true,
       type: "list",
-      storageClassType: "ContainerClusterAddonsConfigStatefulHaConfigList",
+      storageClassType: "ContainerClusterNodeConfigGvnicList",
     },
   };
 
@@ -2431,7 +1161,7 @@ export class ContainerClusterAddonsConfigOutputReference extends cdktn.ComplexOb
   }
 
   // agent_sandbox_config - computed: false, optional: true, required: false
-  private _agentSandboxConfig = new ContainerClusterAddonsConfigAgentSandboxConfigOutputReference(this, "agent_sandbox_config");
+  private _agentSandboxConfig = new ContainerClusterNodeConfigGvnicOutputReference(this, "agent_sandbox_config");
   public get agentSandboxConfig() {
     return this._agentSandboxConfig;
   }
@@ -2442,7 +1172,7 @@ export class ContainerClusterAddonsConfigOutputReference extends cdktn.ComplexOb
     this._agentSandboxConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get agentSandboxConfigInput() {
+  public get agentSandboxConfigInput(): ContainerClusterAddonsConfigAgentSandboxConfig | undefined {
     return this._agentSandboxConfig.internalValue;
   }
 
@@ -2463,7 +1193,7 @@ export class ContainerClusterAddonsConfigOutputReference extends cdktn.ComplexOb
   }
 
   // config_connector_config - computed: false, optional: true, required: false
-  private _configConnectorConfig = new ContainerClusterAddonsConfigConfigConnectorConfigOutputReference(this, "config_connector_config");
+  private _configConnectorConfig = new ContainerClusterNodeConfigGvnicOutputReference(this, "config_connector_config");
   public get configConnectorConfig() {
     return this._configConnectorConfig;
   }
@@ -2474,12 +1204,12 @@ export class ContainerClusterAddonsConfigOutputReference extends cdktn.ComplexOb
     this._configConnectorConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get configConnectorConfigInput() {
+  public get configConnectorConfigInput(): ContainerClusterAddonsConfigConfigConnectorConfig | undefined {
     return this._configConnectorConfig.internalValue;
   }
 
   // dns_cache_config - computed: false, optional: true, required: false
-  private _dnsCacheConfig = new ContainerClusterAddonsConfigDnsCacheConfigOutputReference(this, "dns_cache_config");
+  private _dnsCacheConfig = new ContainerClusterNodeConfigGvnicOutputReference(this, "dns_cache_config");
   public get dnsCacheConfig() {
     return this._dnsCacheConfig;
   }
@@ -2490,12 +1220,12 @@ export class ContainerClusterAddonsConfigOutputReference extends cdktn.ComplexOb
     this._dnsCacheConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get dnsCacheConfigInput() {
+  public get dnsCacheConfigInput(): ContainerClusterAddonsConfigDnsCacheConfig | undefined {
     return this._dnsCacheConfig.internalValue;
   }
 
   // gce_persistent_disk_csi_driver_config - computed: false, optional: true, required: false
-  private _gcePersistentDiskCsiDriverConfig = new ContainerClusterAddonsConfigGcePersistentDiskCsiDriverConfigOutputReference(this, "gce_persistent_disk_csi_driver_config");
+  private _gcePersistentDiskCsiDriverConfig = new ContainerClusterNodeConfigGvnicOutputReference(this, "gce_persistent_disk_csi_driver_config");
   public get gcePersistentDiskCsiDriverConfig() {
     return this._gcePersistentDiskCsiDriverConfig;
   }
@@ -2506,12 +1236,12 @@ export class ContainerClusterAddonsConfigOutputReference extends cdktn.ComplexOb
     this._gcePersistentDiskCsiDriverConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get gcePersistentDiskCsiDriverConfigInput() {
+  public get gcePersistentDiskCsiDriverConfigInput(): ContainerClusterAddonsConfigGcePersistentDiskCsiDriverConfig | undefined {
     return this._gcePersistentDiskCsiDriverConfig.internalValue;
   }
 
   // gcp_filestore_csi_driver_config - computed: false, optional: true, required: false
-  private _gcpFilestoreCsiDriverConfig = new ContainerClusterAddonsConfigGcpFilestoreCsiDriverConfigOutputReference(this, "gcp_filestore_csi_driver_config");
+  private _gcpFilestoreCsiDriverConfig = new ContainerClusterNodeConfigGvnicOutputReference(this, "gcp_filestore_csi_driver_config");
   public get gcpFilestoreCsiDriverConfig() {
     return this._gcpFilestoreCsiDriverConfig;
   }
@@ -2522,12 +1252,12 @@ export class ContainerClusterAddonsConfigOutputReference extends cdktn.ComplexOb
     this._gcpFilestoreCsiDriverConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get gcpFilestoreCsiDriverConfigInput() {
+  public get gcpFilestoreCsiDriverConfigInput(): ContainerClusterAddonsConfigGcpFilestoreCsiDriverConfig | undefined {
     return this._gcpFilestoreCsiDriverConfig.internalValue;
   }
 
   // gcs_fuse_csi_driver_config - computed: false, optional: true, required: false
-  private _gcsFuseCsiDriverConfig = new ContainerClusterAddonsConfigGcsFuseCsiDriverConfigOutputReference(this, "gcs_fuse_csi_driver_config");
+  private _gcsFuseCsiDriverConfig = new ContainerClusterNodeConfigGvnicOutputReference(this, "gcs_fuse_csi_driver_config");
   public get gcsFuseCsiDriverConfig() {
     return this._gcsFuseCsiDriverConfig;
   }
@@ -2538,12 +1268,12 @@ export class ContainerClusterAddonsConfigOutputReference extends cdktn.ComplexOb
     this._gcsFuseCsiDriverConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get gcsFuseCsiDriverConfigInput() {
+  public get gcsFuseCsiDriverConfigInput(): ContainerClusterAddonsConfigGcsFuseCsiDriverConfig | undefined {
     return this._gcsFuseCsiDriverConfig.internalValue;
   }
 
   // gke_backup_agent_config - computed: false, optional: true, required: false
-  private _gkeBackupAgentConfig = new ContainerClusterAddonsConfigGkeBackupAgentConfigOutputReference(this, "gke_backup_agent_config");
+  private _gkeBackupAgentConfig = new ContainerClusterNodeConfigGvnicOutputReference(this, "gke_backup_agent_config");
   public get gkeBackupAgentConfig() {
     return this._gkeBackupAgentConfig;
   }
@@ -2554,12 +1284,12 @@ export class ContainerClusterAddonsConfigOutputReference extends cdktn.ComplexOb
     this._gkeBackupAgentConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get gkeBackupAgentConfigInput() {
+  public get gkeBackupAgentConfigInput(): ContainerClusterAddonsConfigGkeBackupAgentConfig | undefined {
     return this._gkeBackupAgentConfig.internalValue;
   }
 
   // high_scale_checkpointing_config - computed: false, optional: true, required: false
-  private _highScaleCheckpointingConfig = new ContainerClusterAddonsConfigHighScaleCheckpointingConfigOutputReference(this, "high_scale_checkpointing_config");
+  private _highScaleCheckpointingConfig = new ContainerClusterNodeConfigGvnicOutputReference(this, "high_scale_checkpointing_config");
   public get highScaleCheckpointingConfig() {
     return this._highScaleCheckpointingConfig;
   }
@@ -2570,12 +1300,12 @@ export class ContainerClusterAddonsConfigOutputReference extends cdktn.ComplexOb
     this._highScaleCheckpointingConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get highScaleCheckpointingConfigInput() {
+  public get highScaleCheckpointingConfigInput(): ContainerClusterAddonsConfigHighScaleCheckpointingConfig | undefined {
     return this._highScaleCheckpointingConfig.internalValue;
   }
 
   // horizontal_pod_autoscaling - computed: false, optional: true, required: false
-  private _horizontalPodAutoscaling = new ContainerClusterAddonsConfigHorizontalPodAutoscalingOutputReference(this, "horizontal_pod_autoscaling");
+  private _horizontalPodAutoscaling = new ContainerClusterDefaultSnatStatusOutputReference(this, "horizontal_pod_autoscaling");
   public get horizontalPodAutoscaling() {
     return this._horizontalPodAutoscaling;
   }
@@ -2586,12 +1316,12 @@ export class ContainerClusterAddonsConfigOutputReference extends cdktn.ComplexOb
     this._horizontalPodAutoscaling.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get horizontalPodAutoscalingInput() {
+  public get horizontalPodAutoscalingInput(): ContainerClusterAddonsConfigHorizontalPodAutoscaling | undefined {
     return this._horizontalPodAutoscaling.internalValue;
   }
 
   // http_load_balancing - computed: false, optional: true, required: false
-  private _httpLoadBalancing = new ContainerClusterAddonsConfigHttpLoadBalancingOutputReference(this, "http_load_balancing");
+  private _httpLoadBalancing = new ContainerClusterDefaultSnatStatusOutputReference(this, "http_load_balancing");
   public get httpLoadBalancing() {
     return this._httpLoadBalancing;
   }
@@ -2602,7 +1332,7 @@ export class ContainerClusterAddonsConfigOutputReference extends cdktn.ComplexOb
     this._httpLoadBalancing.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get httpLoadBalancingInput() {
+  public get httpLoadBalancingInput(): ContainerClusterAddonsConfigHttpLoadBalancing | undefined {
     return this._httpLoadBalancing.internalValue;
   }
 
@@ -2623,7 +1353,7 @@ export class ContainerClusterAddonsConfigOutputReference extends cdktn.ComplexOb
   }
 
   // network_policy_config - computed: false, optional: true, required: false
-  private _networkPolicyConfig = new ContainerClusterAddonsConfigNetworkPolicyConfigOutputReference(this, "network_policy_config");
+  private _networkPolicyConfig = new ContainerClusterDefaultSnatStatusOutputReference(this, "network_policy_config");
   public get networkPolicyConfig() {
     return this._networkPolicyConfig;
   }
@@ -2634,12 +1364,12 @@ export class ContainerClusterAddonsConfigOutputReference extends cdktn.ComplexOb
     this._networkPolicyConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get networkPolicyConfigInput() {
+  public get networkPolicyConfigInput(): ContainerClusterAddonsConfigNetworkPolicyConfig | undefined {
     return this._networkPolicyConfig.internalValue;
   }
 
   // node_readiness_config - computed: false, optional: true, required: false
-  private _nodeReadinessConfig = new ContainerClusterAddonsConfigNodeReadinessConfigOutputReference(this, "node_readiness_config");
+  private _nodeReadinessConfig = new ContainerClusterNodeConfigGvnicOutputReference(this, "node_readiness_config");
   public get nodeReadinessConfig() {
     return this._nodeReadinessConfig;
   }
@@ -2650,12 +1380,12 @@ export class ContainerClusterAddonsConfigOutputReference extends cdktn.ComplexOb
     this._nodeReadinessConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get nodeReadinessConfigInput() {
+  public get nodeReadinessConfigInput(): ContainerClusterAddonsConfigNodeReadinessConfig | undefined {
     return this._nodeReadinessConfig.internalValue;
   }
 
   // parallelstore_csi_driver_config - computed: false, optional: true, required: false
-  private _parallelstoreCsiDriverConfig = new ContainerClusterAddonsConfigParallelstoreCsiDriverConfigOutputReference(this, "parallelstore_csi_driver_config");
+  private _parallelstoreCsiDriverConfig = new ContainerClusterNodeConfigGvnicOutputReference(this, "parallelstore_csi_driver_config");
   public get parallelstoreCsiDriverConfig() {
     return this._parallelstoreCsiDriverConfig;
   }
@@ -2666,12 +1396,12 @@ export class ContainerClusterAddonsConfigOutputReference extends cdktn.ComplexOb
     this._parallelstoreCsiDriverConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get parallelstoreCsiDriverConfigInput() {
+  public get parallelstoreCsiDriverConfigInput(): ContainerClusterAddonsConfigParallelstoreCsiDriverConfig | undefined {
     return this._parallelstoreCsiDriverConfig.internalValue;
   }
 
   // pod_snapshot_config - computed: false, optional: true, required: false
-  private _podSnapshotConfig = new ContainerClusterAddonsConfigPodSnapshotConfigOutputReference(this, "pod_snapshot_config");
+  private _podSnapshotConfig = new ContainerClusterNodeConfigGvnicOutputReference(this, "pod_snapshot_config");
   public get podSnapshotConfig() {
     return this._podSnapshotConfig;
   }
@@ -2682,7 +1412,7 @@ export class ContainerClusterAddonsConfigOutputReference extends cdktn.ComplexOb
     this._podSnapshotConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get podSnapshotConfigInput() {
+  public get podSnapshotConfigInput(): ContainerClusterAddonsConfigPodSnapshotConfig | undefined {
     return this._podSnapshotConfig.internalValue;
   }
 
@@ -2703,7 +1433,7 @@ export class ContainerClusterAddonsConfigOutputReference extends cdktn.ComplexOb
   }
 
   // slice_controller_config - computed: false, optional: true, required: false
-  private _sliceControllerConfig = new ContainerClusterAddonsConfigSliceControllerConfigOutputReference(this, "slice_controller_config");
+  private _sliceControllerConfig = new ContainerClusterNodeConfigGvnicOutputReference(this, "slice_controller_config");
   public get sliceControllerConfig() {
     return this._sliceControllerConfig;
   }
@@ -2714,12 +1444,12 @@ export class ContainerClusterAddonsConfigOutputReference extends cdktn.ComplexOb
     this._sliceControllerConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get sliceControllerConfigInput() {
+  public get sliceControllerConfigInput(): ContainerClusterAddonsConfigSliceControllerConfig | undefined {
     return this._sliceControllerConfig.internalValue;
   }
 
   // slurm_operator_config - computed: false, optional: true, required: false
-  private _slurmOperatorConfig = new ContainerClusterAddonsConfigSlurmOperatorConfigOutputReference(this, "slurm_operator_config");
+  private _slurmOperatorConfig = new ContainerClusterNodeConfigGvnicOutputReference(this, "slurm_operator_config");
   public get slurmOperatorConfig() {
     return this._slurmOperatorConfig;
   }
@@ -2730,12 +1460,12 @@ export class ContainerClusterAddonsConfigOutputReference extends cdktn.ComplexOb
     this._slurmOperatorConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get slurmOperatorConfigInput() {
+  public get slurmOperatorConfigInput(): ContainerClusterAddonsConfigSlurmOperatorConfig | undefined {
     return this._slurmOperatorConfig.internalValue;
   }
 
   // stateful_ha_config - computed: false, optional: true, required: false
-  private _statefulHaConfig = new ContainerClusterAddonsConfigStatefulHaConfigOutputReference(this, "stateful_ha_config");
+  private _statefulHaConfig = new ContainerClusterNodeConfigGvnicOutputReference(this, "stateful_ha_config");
   public get statefulHaConfig() {
     return this._statefulHaConfig;
   }
@@ -2746,7 +1476,7 @@ export class ContainerClusterAddonsConfigOutputReference extends cdktn.ComplexOb
     this._statefulHaConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get statefulHaConfigInput() {
+  public get statefulHaConfigInput(): ContainerClusterAddonsConfigStatefulHaConfig | undefined {
     return this._statefulHaConfig.internalValue;
   }
 }
@@ -3453,111 +2183,12 @@ export interface ContainerClusterClusterAutoscalingAutoProvisioningDefaultsShiel
   readonly enableSecureBoot?: boolean | cdktn.IResolvable;
 }
 
-export function containerClusterClusterAutoscalingAutoProvisioningDefaultsShieldedInstanceConfigToTerraform(struct?: ContainerClusterClusterAutoscalingAutoProvisioningDefaultsShieldedInstanceConfigOutputReference | ContainerClusterClusterAutoscalingAutoProvisioningDefaultsShieldedInstanceConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enable_integrity_monitoring: cdktn.booleanToTerraform(struct!.enableIntegrityMonitoring),
-    enable_secure_boot: cdktn.booleanToTerraform(struct!.enableSecureBoot),
-  }
+export function containerClusterClusterAutoscalingAutoProvisioningDefaultsShieldedInstanceConfigToTerraform(struct?: ContainerClusterNodeConfigShieldedInstanceConfigOutputReference | ContainerClusterClusterAutoscalingAutoProvisioningDefaultsShieldedInstanceConfig): any {
+  return containerClusterNodeConfigShieldedInstanceConfigToTerraform(struct);
 }
 
-
-export function containerClusterClusterAutoscalingAutoProvisioningDefaultsShieldedInstanceConfigToHclTerraform(struct?: ContainerClusterClusterAutoscalingAutoProvisioningDefaultsShieldedInstanceConfigOutputReference | ContainerClusterClusterAutoscalingAutoProvisioningDefaultsShieldedInstanceConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enable_integrity_monitoring: {
-      value: cdktn.booleanToHclTerraform(struct!.enableIntegrityMonitoring),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    enable_secure_boot: {
-      value: cdktn.booleanToHclTerraform(struct!.enableSecureBoot),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ContainerClusterClusterAutoscalingAutoProvisioningDefaultsShieldedInstanceConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ContainerClusterClusterAutoscalingAutoProvisioningDefaultsShieldedInstanceConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enableIntegrityMonitoring !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enableIntegrityMonitoring = this._enableIntegrityMonitoring;
-    }
-    if (this._enableSecureBoot !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enableSecureBoot = this._enableSecureBoot;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ContainerClusterClusterAutoscalingAutoProvisioningDefaultsShieldedInstanceConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._enableIntegrityMonitoring = undefined;
-      this._enableSecureBoot = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._enableIntegrityMonitoring = value.enableIntegrityMonitoring;
-      this._enableSecureBoot = value.enableSecureBoot;
-    }
-  }
-
-  // enable_integrity_monitoring - computed: false, optional: true, required: false
-  private _enableIntegrityMonitoring?: boolean | cdktn.IResolvable; 
-  public get enableIntegrityMonitoring() {
-    return this.getBooleanAttribute('enable_integrity_monitoring');
-  }
-  public set enableIntegrityMonitoring(value: boolean | cdktn.IResolvable) {
-    this._enableIntegrityMonitoring = value;
-  }
-  public resetEnableIntegrityMonitoring() {
-    this._enableIntegrityMonitoring = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enableIntegrityMonitoringInput() {
-    return this._enableIntegrityMonitoring;
-  }
-
-  // enable_secure_boot - computed: false, optional: true, required: false
-  private _enableSecureBoot?: boolean | cdktn.IResolvable; 
-  public get enableSecureBoot() {
-    return this.getBooleanAttribute('enable_secure_boot');
-  }
-  public set enableSecureBoot(value: boolean | cdktn.IResolvable) {
-    this._enableSecureBoot = value;
-  }
-  public resetEnableSecureBoot() {
-    this._enableSecureBoot = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enableSecureBootInput() {
-    return this._enableSecureBoot;
-  }
+export function containerClusterClusterAutoscalingAutoProvisioningDefaultsShieldedInstanceConfigToHclTerraform(struct?: ContainerClusterNodeConfigShieldedInstanceConfigOutputReference | ContainerClusterClusterAutoscalingAutoProvisioningDefaultsShieldedInstanceConfig): any {
+  return containerClusterNodeConfigShieldedInstanceConfigToHclTerraform(struct);
 }
 export interface ContainerClusterClusterAutoscalingAutoProvisioningDefaultsUpgradeSettingsBlueGreenSettingsStandardRolloutPolicy {
   /**
@@ -4108,7 +2739,7 @@ export function containerClusterClusterAutoscalingAutoProvisioningDefaultsToTerr
     oauth_scopes: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.oauthScopes),
     service_account: cdktn.stringToTerraform(struct!.serviceAccount),
     management: containerClusterClusterAutoscalingAutoProvisioningDefaultsManagementToTerraform(struct!.management),
-    shielded_instance_config: containerClusterClusterAutoscalingAutoProvisioningDefaultsShieldedInstanceConfigToTerraform(struct!.shieldedInstanceConfig),
+    shielded_instance_config: containerClusterNodeConfigShieldedInstanceConfigToTerraform(struct!.shieldedInstanceConfig),
     upgrade_settings: containerClusterClusterAutoscalingAutoProvisioningDefaultsUpgradeSettingsToTerraform(struct!.upgradeSettings),
   }
 }
@@ -4169,10 +2800,10 @@ export function containerClusterClusterAutoscalingAutoProvisioningDefaultsToHclT
       storageClassType: "ContainerClusterClusterAutoscalingAutoProvisioningDefaultsManagementList",
     },
     shielded_instance_config: {
-      value: containerClusterClusterAutoscalingAutoProvisioningDefaultsShieldedInstanceConfigToHclTerraform(struct!.shieldedInstanceConfig),
+      value: containerClusterNodeConfigShieldedInstanceConfigToHclTerraform(struct!.shieldedInstanceConfig),
       isBlock: true,
       type: "list",
-      storageClassType: "ContainerClusterClusterAutoscalingAutoProvisioningDefaultsShieldedInstanceConfigList",
+      storageClassType: "ContainerClusterNodeConfigShieldedInstanceConfigList",
     },
     upgrade_settings: {
       value: containerClusterClusterAutoscalingAutoProvisioningDefaultsUpgradeSettingsToHclTerraform(struct!.upgradeSettings),
@@ -4401,7 +3032,7 @@ export class ContainerClusterClusterAutoscalingAutoProvisioningDefaultsOutputRef
   }
 
   // shielded_instance_config - computed: false, optional: true, required: false
-  private _shieldedInstanceConfig = new ContainerClusterClusterAutoscalingAutoProvisioningDefaultsShieldedInstanceConfigOutputReference(this, "shielded_instance_config");
+  private _shieldedInstanceConfig = new ContainerClusterNodeConfigShieldedInstanceConfigOutputReference(this, "shielded_instance_config");
   public get shieldedInstanceConfig() {
     return this._shieldedInstanceConfig;
   }
@@ -4412,7 +3043,7 @@ export class ContainerClusterClusterAutoscalingAutoProvisioningDefaultsOutputRef
     this._shieldedInstanceConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get shieldedInstanceConfigInput() {
+  public get shieldedInstanceConfigInput(): ContainerClusterClusterAutoscalingAutoProvisioningDefaultsShieldedInstanceConfig | undefined {
     return this._shieldedInstanceConfig.internalValue;
   }
 
@@ -5193,82 +3824,12 @@ export interface ContainerClusterControlPlaneEndpointsConfigIpEndpointsConfig {
   readonly enabled?: boolean | cdktn.IResolvable;
 }
 
-export function containerClusterControlPlaneEndpointsConfigIpEndpointsConfigToTerraform(struct?: ContainerClusterControlPlaneEndpointsConfigIpEndpointsConfigOutputReference | ContainerClusterControlPlaneEndpointsConfigIpEndpointsConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-  }
+export function containerClusterControlPlaneEndpointsConfigIpEndpointsConfigToTerraform(struct?: ContainerClusterIdentityServiceConfigOutputReference | ContainerClusterControlPlaneEndpointsConfigIpEndpointsConfig): any {
+  return containerClusterIdentityServiceConfigToTerraform(struct);
 }
 
-
-export function containerClusterControlPlaneEndpointsConfigIpEndpointsConfigToHclTerraform(struct?: ContainerClusterControlPlaneEndpointsConfigIpEndpointsConfigOutputReference | ContainerClusterControlPlaneEndpointsConfigIpEndpointsConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ContainerClusterControlPlaneEndpointsConfigIpEndpointsConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ContainerClusterControlPlaneEndpointsConfigIpEndpointsConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ContainerClusterControlPlaneEndpointsConfigIpEndpointsConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._enabled = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._enabled = value.enabled;
-    }
-  }
-
-  // enabled - computed: false, optional: true, required: false
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  public resetEnabled() {
-    this._enabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
+export function containerClusterControlPlaneEndpointsConfigIpEndpointsConfigToHclTerraform(struct?: ContainerClusterIdentityServiceConfigOutputReference | ContainerClusterControlPlaneEndpointsConfigIpEndpointsConfig): any {
+  return containerClusterIdentityServiceConfigToHclTerraform(struct);
 }
 export interface ContainerClusterControlPlaneEndpointsConfig {
   /**
@@ -5292,7 +3853,7 @@ export function containerClusterControlPlaneEndpointsConfigToTerraform(struct?: 
   }
   return {
     dns_endpoint_config: containerClusterControlPlaneEndpointsConfigDnsEndpointConfigToTerraform(struct!.dnsEndpointConfig),
-    ip_endpoints_config: containerClusterControlPlaneEndpointsConfigIpEndpointsConfigToTerraform(struct!.ipEndpointsConfig),
+    ip_endpoints_config: containerClusterIdentityServiceConfigToTerraform(struct!.ipEndpointsConfig),
   }
 }
 
@@ -5310,10 +3871,10 @@ export function containerClusterControlPlaneEndpointsConfigToHclTerraform(struct
       storageClassType: "ContainerClusterControlPlaneEndpointsConfigDnsEndpointConfigList",
     },
     ip_endpoints_config: {
-      value: containerClusterControlPlaneEndpointsConfigIpEndpointsConfigToHclTerraform(struct!.ipEndpointsConfig),
+      value: containerClusterIdentityServiceConfigToHclTerraform(struct!.ipEndpointsConfig),
       isBlock: true,
       type: "list",
-      storageClassType: "ContainerClusterControlPlaneEndpointsConfigIpEndpointsConfigList",
+      storageClassType: "ContainerClusterIdentityServiceConfigList",
     },
   };
 
@@ -5376,7 +3937,7 @@ export class ContainerClusterControlPlaneEndpointsConfigOutputReference extends 
   }
 
   // ip_endpoints_config - computed: false, optional: true, required: false
-  private _ipEndpointsConfig = new ContainerClusterControlPlaneEndpointsConfigIpEndpointsConfigOutputReference(this, "ip_endpoints_config");
+  private _ipEndpointsConfig = new ContainerClusterIdentityServiceConfigOutputReference(this, "ip_endpoints_config");
   public get ipEndpointsConfig() {
     return this._ipEndpointsConfig;
   }
@@ -5387,7 +3948,7 @@ export class ContainerClusterControlPlaneEndpointsConfigOutputReference extends 
     this._ipEndpointsConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get ipEndpointsConfigInput() {
+  public get ipEndpointsConfigInput(): ContainerClusterControlPlaneEndpointsConfigIpEndpointsConfig | undefined {
     return this._ipEndpointsConfig.internalValue;
   }
 }
@@ -5400,79 +3961,12 @@ export interface ContainerClusterCostManagementConfig {
   readonly enabled: boolean | cdktn.IResolvable;
 }
 
-export function containerClusterCostManagementConfigToTerraform(struct?: ContainerClusterCostManagementConfigOutputReference | ContainerClusterCostManagementConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-  }
+export function containerClusterCostManagementConfigToTerraform(struct?: ContainerClusterNodeConfigGvnicOutputReference | ContainerClusterCostManagementConfig): any {
+  return containerClusterNodeConfigGvnicToTerraform(struct);
 }
 
-
-export function containerClusterCostManagementConfigToHclTerraform(struct?: ContainerClusterCostManagementConfigOutputReference | ContainerClusterCostManagementConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ContainerClusterCostManagementConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ContainerClusterCostManagementConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ContainerClusterCostManagementConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._enabled = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._enabled = value.enabled;
-    }
-  }
-
-  // enabled - computed: false, optional: false, required: true
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
+export function containerClusterCostManagementConfigToHclTerraform(struct?: ContainerClusterNodeConfigGvnicOutputReference | ContainerClusterCostManagementConfig): any {
+  return containerClusterNodeConfigGvnicToHclTerraform(struct);
 }
 export interface ContainerClusterDatabaseEncryption {
   /**
@@ -6190,79 +4684,12 @@ export interface ContainerClusterGatewayApiConfig {
   readonly channel: string;
 }
 
-export function containerClusterGatewayApiConfigToTerraform(struct?: ContainerClusterGatewayApiConfigOutputReference | ContainerClusterGatewayApiConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    channel: cdktn.stringToTerraform(struct!.channel),
-  }
+export function containerClusterGatewayApiConfigToTerraform(struct?: ContainerClusterReleaseChannelOutputReference | ContainerClusterGatewayApiConfig): any {
+  return containerClusterReleaseChannelToTerraform(struct);
 }
 
-
-export function containerClusterGatewayApiConfigToHclTerraform(struct?: ContainerClusterGatewayApiConfigOutputReference | ContainerClusterGatewayApiConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    channel: {
-      value: cdktn.stringToHclTerraform(struct!.channel),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ContainerClusterGatewayApiConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ContainerClusterGatewayApiConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._channel !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.channel = this._channel;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ContainerClusterGatewayApiConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._channel = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._channel = value.channel;
-    }
-  }
-
-  // channel - computed: false, optional: false, required: true
-  private _channel?: string; 
-  public get channel() {
-    return this.getStringAttribute('channel');
-  }
-  public set channel(value: string) {
-    this._channel = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get channelInput() {
-    return this._channel;
-  }
+export function containerClusterGatewayApiConfigToHclTerraform(struct?: ContainerClusterReleaseChannelOutputReference | ContainerClusterGatewayApiConfig): any {
+  return containerClusterReleaseChannelToHclTerraform(struct);
 }
 export interface ContainerClusterGkeAutoUpgradeConfig {
   /**
@@ -6711,79 +5138,12 @@ export interface ContainerClusterIpAllocationPolicyAutoIpamConfig {
   readonly enabled: boolean | cdktn.IResolvable;
 }
 
-export function containerClusterIpAllocationPolicyAutoIpamConfigToTerraform(struct?: ContainerClusterIpAllocationPolicyAutoIpamConfigOutputReference | ContainerClusterIpAllocationPolicyAutoIpamConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-  }
+export function containerClusterIpAllocationPolicyAutoIpamConfigToTerraform(struct?: ContainerClusterNodeConfigGvnicOutputReference | ContainerClusterIpAllocationPolicyAutoIpamConfig): any {
+  return containerClusterNodeConfigGvnicToTerraform(struct);
 }
 
-
-export function containerClusterIpAllocationPolicyAutoIpamConfigToHclTerraform(struct?: ContainerClusterIpAllocationPolicyAutoIpamConfigOutputReference | ContainerClusterIpAllocationPolicyAutoIpamConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ContainerClusterIpAllocationPolicyAutoIpamConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ContainerClusterIpAllocationPolicyAutoIpamConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ContainerClusterIpAllocationPolicyAutoIpamConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._enabled = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._enabled = value.enabled;
-    }
-  }
-
-  // enabled - computed: false, optional: false, required: true
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
+export function containerClusterIpAllocationPolicyAutoIpamConfigToHclTerraform(struct?: ContainerClusterNodeConfigGvnicOutputReference | ContainerClusterIpAllocationPolicyAutoIpamConfig): any {
+  return containerClusterNodeConfigGvnicToHclTerraform(struct);
 }
 export interface ContainerClusterIpAllocationPolicyNetworkTierConfig {
   /**
@@ -6875,79 +5235,12 @@ export interface ContainerClusterIpAllocationPolicyPodCidrOverprovisionConfig {
   readonly disabled: boolean | cdktn.IResolvable;
 }
 
-export function containerClusterIpAllocationPolicyPodCidrOverprovisionConfigToTerraform(struct?: ContainerClusterIpAllocationPolicyPodCidrOverprovisionConfigOutputReference | ContainerClusterIpAllocationPolicyPodCidrOverprovisionConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    disabled: cdktn.booleanToTerraform(struct!.disabled),
-  }
+export function containerClusterIpAllocationPolicyPodCidrOverprovisionConfigToTerraform(struct?: ContainerClusterDefaultSnatStatusOutputReference | ContainerClusterIpAllocationPolicyPodCidrOverprovisionConfig): any {
+  return containerClusterDefaultSnatStatusToTerraform(struct);
 }
 
-
-export function containerClusterIpAllocationPolicyPodCidrOverprovisionConfigToHclTerraform(struct?: ContainerClusterIpAllocationPolicyPodCidrOverprovisionConfigOutputReference | ContainerClusterIpAllocationPolicyPodCidrOverprovisionConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    disabled: {
-      value: cdktn.booleanToHclTerraform(struct!.disabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ContainerClusterIpAllocationPolicyPodCidrOverprovisionConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ContainerClusterIpAllocationPolicyPodCidrOverprovisionConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._disabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.disabled = this._disabled;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ContainerClusterIpAllocationPolicyPodCidrOverprovisionConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._disabled = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._disabled = value.disabled;
-    }
-  }
-
-  // disabled - computed: false, optional: false, required: true
-  private _disabled?: boolean | cdktn.IResolvable; 
-  public get disabled() {
-    return this.getBooleanAttribute('disabled');
-  }
-  public set disabled(value: boolean | cdktn.IResolvable) {
-    this._disabled = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get disabledInput() {
-    return this._disabled;
-  }
+export function containerClusterIpAllocationPolicyPodCidrOverprovisionConfigToHclTerraform(struct?: ContainerClusterDefaultSnatStatusOutputReference | ContainerClusterIpAllocationPolicyPodCidrOverprovisionConfig): any {
+  return containerClusterDefaultSnatStatusToHclTerraform(struct);
 }
 export interface ContainerClusterIpAllocationPolicy {
   /**
@@ -7025,9 +5318,9 @@ export function containerClusterIpAllocationPolicyToTerraform(struct?: Container
     stack_type: cdktn.stringToTerraform(struct!.stackType),
     additional_ip_ranges_config: cdktn.listMapper(containerClusterIpAllocationPolicyAdditionalIpRangesConfigToTerraform, true)(struct!.additionalIpRangesConfig),
     additional_pod_ranges_config: containerClusterIpAllocationPolicyAdditionalPodRangesConfigToTerraform(struct!.additionalPodRangesConfig),
-    auto_ipam_config: containerClusterIpAllocationPolicyAutoIpamConfigToTerraform(struct!.autoIpamConfig),
+    auto_ipam_config: containerClusterNodeConfigGvnicToTerraform(struct!.autoIpamConfig),
     network_tier_config: containerClusterIpAllocationPolicyNetworkTierConfigToTerraform(struct!.networkTierConfig),
-    pod_cidr_overprovision_config: containerClusterIpAllocationPolicyPodCidrOverprovisionConfigToTerraform(struct!.podCidrOverprovisionConfig),
+    pod_cidr_overprovision_config: containerClusterDefaultSnatStatusToTerraform(struct!.podCidrOverprovisionConfig),
   }
 }
 
@@ -7081,10 +5374,10 @@ export function containerClusterIpAllocationPolicyToHclTerraform(struct?: Contai
       storageClassType: "ContainerClusterIpAllocationPolicyAdditionalPodRangesConfigList",
     },
     auto_ipam_config: {
-      value: containerClusterIpAllocationPolicyAutoIpamConfigToHclTerraform(struct!.autoIpamConfig),
+      value: containerClusterNodeConfigGvnicToHclTerraform(struct!.autoIpamConfig),
       isBlock: true,
       type: "list",
-      storageClassType: "ContainerClusterIpAllocationPolicyAutoIpamConfigList",
+      storageClassType: "ContainerClusterNodeConfigGvnicList",
     },
     network_tier_config: {
       value: containerClusterIpAllocationPolicyNetworkTierConfigToHclTerraform(struct!.networkTierConfig),
@@ -7093,10 +5386,10 @@ export function containerClusterIpAllocationPolicyToHclTerraform(struct?: Contai
       storageClassType: "ContainerClusterIpAllocationPolicyNetworkTierConfigList",
     },
     pod_cidr_overprovision_config: {
-      value: containerClusterIpAllocationPolicyPodCidrOverprovisionConfigToHclTerraform(struct!.podCidrOverprovisionConfig),
+      value: containerClusterDefaultSnatStatusToHclTerraform(struct!.podCidrOverprovisionConfig),
       isBlock: true,
       type: "list",
-      storageClassType: "ContainerClusterIpAllocationPolicyPodCidrOverprovisionConfigList",
+      storageClassType: "ContainerClusterDefaultSnatStatusList",
     },
   };
 
@@ -7303,7 +5596,7 @@ export class ContainerClusterIpAllocationPolicyOutputReference extends cdktn.Com
   }
 
   // auto_ipam_config - computed: false, optional: true, required: false
-  private _autoIpamConfig = new ContainerClusterIpAllocationPolicyAutoIpamConfigOutputReference(this, "auto_ipam_config");
+  private _autoIpamConfig = new ContainerClusterNodeConfigGvnicOutputReference(this, "auto_ipam_config");
   public get autoIpamConfig() {
     return this._autoIpamConfig;
   }
@@ -7314,7 +5607,7 @@ export class ContainerClusterIpAllocationPolicyOutputReference extends cdktn.Com
     this._autoIpamConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get autoIpamConfigInput() {
+  public get autoIpamConfigInput(): ContainerClusterIpAllocationPolicyAutoIpamConfig | undefined {
     return this._autoIpamConfig.internalValue;
   }
 
@@ -7335,7 +5628,7 @@ export class ContainerClusterIpAllocationPolicyOutputReference extends cdktn.Com
   }
 
   // pod_cidr_overprovision_config - computed: false, optional: true, required: false
-  private _podCidrOverprovisionConfig = new ContainerClusterIpAllocationPolicyPodCidrOverprovisionConfigOutputReference(this, "pod_cidr_overprovision_config");
+  private _podCidrOverprovisionConfig = new ContainerClusterDefaultSnatStatusOutputReference(this, "pod_cidr_overprovision_config");
   public get podCidrOverprovisionConfig() {
     return this._podCidrOverprovisionConfig;
   }
@@ -7346,7 +5639,7 @@ export class ContainerClusterIpAllocationPolicyOutputReference extends cdktn.Com
     this._podCidrOverprovisionConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get podCidrOverprovisionConfigInput() {
+  public get podCidrOverprovisionConfigInput(): ContainerClusterIpAllocationPolicyPodCidrOverprovisionConfig | undefined {
     return this._podCidrOverprovisionConfig.internalValue;
   }
 }
@@ -10575,108 +8868,12 @@ export interface ContainerClusterNodeConfigConfidentialNodes {
   readonly enabled: boolean | cdktn.IResolvable;
 }
 
-export function containerClusterNodeConfigConfidentialNodesToTerraform(struct?: ContainerClusterNodeConfigConfidentialNodesOutputReference | ContainerClusterNodeConfigConfidentialNodes): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    confidential_instance_type: cdktn.stringToTerraform(struct!.confidentialInstanceType),
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-  }
+export function containerClusterNodeConfigConfidentialNodesToTerraform(struct?: ContainerClusterConfidentialNodesOutputReference | ContainerClusterNodeConfigConfidentialNodes): any {
+  return containerClusterConfidentialNodesToTerraform(struct);
 }
 
-
-export function containerClusterNodeConfigConfidentialNodesToHclTerraform(struct?: ContainerClusterNodeConfigConfidentialNodesOutputReference | ContainerClusterNodeConfigConfidentialNodes): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    confidential_instance_type: {
-      value: cdktn.stringToHclTerraform(struct!.confidentialInstanceType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ContainerClusterNodeConfigConfidentialNodesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ContainerClusterNodeConfigConfidentialNodes | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._confidentialInstanceType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.confidentialInstanceType = this._confidentialInstanceType;
-    }
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ContainerClusterNodeConfigConfidentialNodes | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._confidentialInstanceType = undefined;
-      this._enabled = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._confidentialInstanceType = value.confidentialInstanceType;
-      this._enabled = value.enabled;
-    }
-  }
-
-  // confidential_instance_type - computed: false, optional: true, required: false
-  private _confidentialInstanceType?: string; 
-  public get confidentialInstanceType() {
-    return this.getStringAttribute('confidential_instance_type');
-  }
-  public set confidentialInstanceType(value: string) {
-    this._confidentialInstanceType = value;
-  }
-  public resetConfidentialInstanceType() {
-    this._confidentialInstanceType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get confidentialInstanceTypeInput() {
-    return this._confidentialInstanceType;
-  }
-
-  // enabled - computed: false, optional: false, required: true
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
+export function containerClusterNodeConfigConfidentialNodesToHclTerraform(struct?: ContainerClusterConfidentialNodesOutputReference | ContainerClusterNodeConfigConfidentialNodes): any {
+  return containerClusterConfidentialNodesToHclTerraform(struct);
 }
 export interface ContainerClusterNodeConfigContainerdConfigPrivateRegistryAccessConfigCertificateAuthorityDomainConfigGcpSecretManagerCertificateConfig {
   /**
@@ -11153,82 +9350,12 @@ export interface ContainerClusterNodeConfigContainerdConfigRegistryHostsHostsCli
   readonly gcpSecretManagerSecretUri?: string;
 }
 
-export function containerClusterNodeConfigContainerdConfigRegistryHostsHostsClientCertToTerraform(struct?: ContainerClusterNodeConfigContainerdConfigRegistryHostsHostsClientCertOutputReference | ContainerClusterNodeConfigContainerdConfigRegistryHostsHostsClientCert): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    gcp_secret_manager_secret_uri: cdktn.stringToTerraform(struct!.gcpSecretManagerSecretUri),
-  }
+export function containerClusterNodeConfigContainerdConfigRegistryHostsHostsClientCertToTerraform(struct?: ContainerClusterNodeConfigContainerdConfigRegistryHostsHostsClientKeyOutputReference | ContainerClusterNodeConfigContainerdConfigRegistryHostsHostsClientCert): any {
+  return containerClusterNodeConfigContainerdConfigRegistryHostsHostsClientKeyToTerraform(struct);
 }
 
-
-export function containerClusterNodeConfigContainerdConfigRegistryHostsHostsClientCertToHclTerraform(struct?: ContainerClusterNodeConfigContainerdConfigRegistryHostsHostsClientCertOutputReference | ContainerClusterNodeConfigContainerdConfigRegistryHostsHostsClientCert): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    gcp_secret_manager_secret_uri: {
-      value: cdktn.stringToHclTerraform(struct!.gcpSecretManagerSecretUri),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ContainerClusterNodeConfigContainerdConfigRegistryHostsHostsClientCertOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ContainerClusterNodeConfigContainerdConfigRegistryHostsHostsClientCert | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._gcpSecretManagerSecretUri !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.gcpSecretManagerSecretUri = this._gcpSecretManagerSecretUri;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ContainerClusterNodeConfigContainerdConfigRegistryHostsHostsClientCert | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._gcpSecretManagerSecretUri = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._gcpSecretManagerSecretUri = value.gcpSecretManagerSecretUri;
-    }
-  }
-
-  // gcp_secret_manager_secret_uri - computed: false, optional: true, required: false
-  private _gcpSecretManagerSecretUri?: string; 
-  public get gcpSecretManagerSecretUri() {
-    return this.getStringAttribute('gcp_secret_manager_secret_uri');
-  }
-  public set gcpSecretManagerSecretUri(value: string) {
-    this._gcpSecretManagerSecretUri = value;
-  }
-  public resetGcpSecretManagerSecretUri() {
-    this._gcpSecretManagerSecretUri = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get gcpSecretManagerSecretUriInput() {
-    return this._gcpSecretManagerSecretUri;
-  }
+export function containerClusterNodeConfigContainerdConfigRegistryHostsHostsClientCertToHclTerraform(struct?: ContainerClusterNodeConfigContainerdConfigRegistryHostsHostsClientKeyOutputReference | ContainerClusterNodeConfigContainerdConfigRegistryHostsHostsClientCert): any {
+  return containerClusterNodeConfigContainerdConfigRegistryHostsHostsClientKeyToHclTerraform(struct);
 }
 export interface ContainerClusterNodeConfigContainerdConfigRegistryHostsHostsClientKey {
   /**
@@ -11337,7 +9464,7 @@ export function containerClusterNodeConfigContainerdConfigRegistryHostsHostsClie
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    cert: containerClusterNodeConfigContainerdConfigRegistryHostsHostsClientCertToTerraform(struct!.cert),
+    cert: containerClusterNodeConfigContainerdConfigRegistryHostsHostsClientKeyToTerraform(struct!.cert),
     key: containerClusterNodeConfigContainerdConfigRegistryHostsHostsClientKeyToTerraform(struct!.key),
   }
 }
@@ -11350,10 +9477,10 @@ export function containerClusterNodeConfigContainerdConfigRegistryHostsHostsClie
   }
   const attrs = {
     cert: {
-      value: containerClusterNodeConfigContainerdConfigRegistryHostsHostsClientCertToHclTerraform(struct!.cert),
+      value: containerClusterNodeConfigContainerdConfigRegistryHostsHostsClientKeyToHclTerraform(struct!.cert),
       isBlock: true,
       type: "list",
-      storageClassType: "ContainerClusterNodeConfigContainerdConfigRegistryHostsHostsClientCertList",
+      storageClassType: "ContainerClusterNodeConfigContainerdConfigRegistryHostsHostsClientKeyList",
     },
     key: {
       value: containerClusterNodeConfigContainerdConfigRegistryHostsHostsClientKeyToHclTerraform(struct!.key),
@@ -11418,7 +9545,7 @@ export class ContainerClusterNodeConfigContainerdConfigRegistryHostsHostsClientO
   }
 
   // cert - computed: false, optional: false, required: true
-  private _cert = new ContainerClusterNodeConfigContainerdConfigRegistryHostsHostsClientCertOutputReference(this, "cert");
+  private _cert = new ContainerClusterNodeConfigContainerdConfigRegistryHostsHostsClientKeyOutputReference(this, "cert");
   public get cert() {
     return this._cert;
   }
@@ -11426,7 +9553,7 @@ export class ContainerClusterNodeConfigContainerdConfigRegistryHostsHostsClientO
     this._cert.internalValue = value;
   }
   // Temporarily expose input value. Use with caution.
-  public get certInput() {
+  public get certInput(): ContainerClusterNodeConfigContainerdConfigRegistryHostsHostsClientCert | undefined {
     return this._cert.internalValue;
   }
 
@@ -12097,79 +10224,12 @@ export interface ContainerClusterNodeConfigContainerdConfigWritableCgroups {
   readonly enabled: boolean | cdktn.IResolvable;
 }
 
-export function containerClusterNodeConfigContainerdConfigWritableCgroupsToTerraform(struct?: ContainerClusterNodeConfigContainerdConfigWritableCgroupsOutputReference | ContainerClusterNodeConfigContainerdConfigWritableCgroups): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-  }
+export function containerClusterNodeConfigContainerdConfigWritableCgroupsToTerraform(struct?: ContainerClusterNodeConfigGvnicOutputReference | ContainerClusterNodeConfigContainerdConfigWritableCgroups): any {
+  return containerClusterNodeConfigGvnicToTerraform(struct);
 }
 
-
-export function containerClusterNodeConfigContainerdConfigWritableCgroupsToHclTerraform(struct?: ContainerClusterNodeConfigContainerdConfigWritableCgroupsOutputReference | ContainerClusterNodeConfigContainerdConfigWritableCgroups): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ContainerClusterNodeConfigContainerdConfigWritableCgroupsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ContainerClusterNodeConfigContainerdConfigWritableCgroups | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ContainerClusterNodeConfigContainerdConfigWritableCgroups | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._enabled = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._enabled = value.enabled;
-    }
-  }
-
-  // enabled - computed: false, optional: false, required: true
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
+export function containerClusterNodeConfigContainerdConfigWritableCgroupsToHclTerraform(struct?: ContainerClusterNodeConfigGvnicOutputReference | ContainerClusterNodeConfigContainerdConfigWritableCgroups): any {
+  return containerClusterNodeConfigGvnicToHclTerraform(struct);
 }
 export interface ContainerClusterNodeConfigContainerdConfig {
   /**
@@ -12200,7 +10260,7 @@ export function containerClusterNodeConfigContainerdConfigToTerraform(struct?: C
   return {
     private_registry_access_config: containerClusterNodeConfigContainerdConfigPrivateRegistryAccessConfigToTerraform(struct!.privateRegistryAccessConfig),
     registry_hosts: cdktn.listMapper(containerClusterNodeConfigContainerdConfigRegistryHostsToTerraform, true)(struct!.registryHosts),
-    writable_cgroups: containerClusterNodeConfigContainerdConfigWritableCgroupsToTerraform(struct!.writableCgroups),
+    writable_cgroups: containerClusterNodeConfigGvnicToTerraform(struct!.writableCgroups),
   }
 }
 
@@ -12224,10 +10284,10 @@ export function containerClusterNodeConfigContainerdConfigToHclTerraform(struct?
       storageClassType: "ContainerClusterNodeConfigContainerdConfigRegistryHostsList",
     },
     writable_cgroups: {
-      value: containerClusterNodeConfigContainerdConfigWritableCgroupsToHclTerraform(struct!.writableCgroups),
+      value: containerClusterNodeConfigGvnicToHclTerraform(struct!.writableCgroups),
       isBlock: true,
       type: "list",
-      storageClassType: "ContainerClusterNodeConfigContainerdConfigWritableCgroupsList",
+      storageClassType: "ContainerClusterNodeConfigGvnicList",
     },
   };
 
@@ -12312,7 +10372,7 @@ export class ContainerClusterNodeConfigContainerdConfigOutputReference extends c
   }
 
   // writable_cgroups - computed: false, optional: true, required: false
-  private _writableCgroups = new ContainerClusterNodeConfigContainerdConfigWritableCgroupsOutputReference(this, "writable_cgroups");
+  private _writableCgroups = new ContainerClusterNodeConfigGvnicOutputReference(this, "writable_cgroups");
   public get writableCgroups() {
     return this._writableCgroups;
   }
@@ -12323,7 +10383,7 @@ export class ContainerClusterNodeConfigContainerdConfigOutputReference extends c
     this._writableCgroups.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get writableCgroupsInput() {
+  public get writableCgroupsInput(): ContainerClusterNodeConfigContainerdConfigWritableCgroups | undefined {
     return this._writableCgroups.internalValue;
   }
 }
@@ -12454,79 +10514,12 @@ export interface ContainerClusterNodeConfigFastSocket {
   readonly enabled: boolean | cdktn.IResolvable;
 }
 
-export function containerClusterNodeConfigFastSocketToTerraform(struct?: ContainerClusterNodeConfigFastSocketOutputReference | ContainerClusterNodeConfigFastSocket): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-  }
+export function containerClusterNodeConfigFastSocketToTerraform(struct?: ContainerClusterNodeConfigGvnicOutputReference | ContainerClusterNodeConfigFastSocket): any {
+  return containerClusterNodeConfigGvnicToTerraform(struct);
 }
 
-
-export function containerClusterNodeConfigFastSocketToHclTerraform(struct?: ContainerClusterNodeConfigFastSocketOutputReference | ContainerClusterNodeConfigFastSocket): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ContainerClusterNodeConfigFastSocketOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ContainerClusterNodeConfigFastSocket | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ContainerClusterNodeConfigFastSocket | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._enabled = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._enabled = value.enabled;
-    }
-  }
-
-  // enabled - computed: false, optional: false, required: true
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
+export function containerClusterNodeConfigFastSocketToHclTerraform(struct?: ContainerClusterNodeConfigGvnicOutputReference | ContainerClusterNodeConfigFastSocket): any {
+  return containerClusterNodeConfigGvnicToHclTerraform(struct);
 }
 export interface ContainerClusterNodeConfigGcfsConfig {
   /**
@@ -12537,79 +10530,12 @@ export interface ContainerClusterNodeConfigGcfsConfig {
   readonly enabled: boolean | cdktn.IResolvable;
 }
 
-export function containerClusterNodeConfigGcfsConfigToTerraform(struct?: ContainerClusterNodeConfigGcfsConfigOutputReference | ContainerClusterNodeConfigGcfsConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-  }
+export function containerClusterNodeConfigGcfsConfigToTerraform(struct?: ContainerClusterNodeConfigGvnicOutputReference | ContainerClusterNodeConfigGcfsConfig): any {
+  return containerClusterNodeConfigGvnicToTerraform(struct);
 }
 
-
-export function containerClusterNodeConfigGcfsConfigToHclTerraform(struct?: ContainerClusterNodeConfigGcfsConfigOutputReference | ContainerClusterNodeConfigGcfsConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ContainerClusterNodeConfigGcfsConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ContainerClusterNodeConfigGcfsConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ContainerClusterNodeConfigGcfsConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._enabled = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._enabled = value.enabled;
-    }
-  }
-
-  // enabled - computed: false, optional: false, required: true
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
+export function containerClusterNodeConfigGcfsConfigToHclTerraform(struct?: ContainerClusterNodeConfigGvnicOutputReference | ContainerClusterNodeConfigGcfsConfig): any {
+  return containerClusterNodeConfigGvnicToHclTerraform(struct);
 }
 export interface ContainerClusterNodeConfigGuestAcceleratorGpuDriverInstallationConfig {
   /**
@@ -13269,227 +11195,12 @@ export interface ContainerClusterNodeConfigKubeletConfigEvictionMinimumReclaim {
   readonly pidAvailable?: string;
 }
 
-export function containerClusterNodeConfigKubeletConfigEvictionMinimumReclaimToTerraform(struct?: ContainerClusterNodeConfigKubeletConfigEvictionMinimumReclaimOutputReference | ContainerClusterNodeConfigKubeletConfigEvictionMinimumReclaim): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    imagefs_available: cdktn.stringToTerraform(struct!.imagefsAvailable),
-    imagefs_inodes_free: cdktn.stringToTerraform(struct!.imagefsInodesFree),
-    memory_available: cdktn.stringToTerraform(struct!.memoryAvailable),
-    nodefs_available: cdktn.stringToTerraform(struct!.nodefsAvailable),
-    nodefs_inodes_free: cdktn.stringToTerraform(struct!.nodefsInodesFree),
-    pid_available: cdktn.stringToTerraform(struct!.pidAvailable),
-  }
+export function containerClusterNodeConfigKubeletConfigEvictionMinimumReclaimToTerraform(struct?: ContainerClusterNodeConfigKubeletConfigEvictionSoftOutputReference | ContainerClusterNodeConfigKubeletConfigEvictionMinimumReclaim): any {
+  return containerClusterNodeConfigKubeletConfigEvictionSoftToTerraform(struct);
 }
 
-
-export function containerClusterNodeConfigKubeletConfigEvictionMinimumReclaimToHclTerraform(struct?: ContainerClusterNodeConfigKubeletConfigEvictionMinimumReclaimOutputReference | ContainerClusterNodeConfigKubeletConfigEvictionMinimumReclaim): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    imagefs_available: {
-      value: cdktn.stringToHclTerraform(struct!.imagefsAvailable),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    imagefs_inodes_free: {
-      value: cdktn.stringToHclTerraform(struct!.imagefsInodesFree),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    memory_available: {
-      value: cdktn.stringToHclTerraform(struct!.memoryAvailable),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    nodefs_available: {
-      value: cdktn.stringToHclTerraform(struct!.nodefsAvailable),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    nodefs_inodes_free: {
-      value: cdktn.stringToHclTerraform(struct!.nodefsInodesFree),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    pid_available: {
-      value: cdktn.stringToHclTerraform(struct!.pidAvailable),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ContainerClusterNodeConfigKubeletConfigEvictionMinimumReclaimOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ContainerClusterNodeConfigKubeletConfigEvictionMinimumReclaim | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._imagefsAvailable !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.imagefsAvailable = this._imagefsAvailable;
-    }
-    if (this._imagefsInodesFree !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.imagefsInodesFree = this._imagefsInodesFree;
-    }
-    if (this._memoryAvailable !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.memoryAvailable = this._memoryAvailable;
-    }
-    if (this._nodefsAvailable !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.nodefsAvailable = this._nodefsAvailable;
-    }
-    if (this._nodefsInodesFree !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.nodefsInodesFree = this._nodefsInodesFree;
-    }
-    if (this._pidAvailable !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.pidAvailable = this._pidAvailable;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ContainerClusterNodeConfigKubeletConfigEvictionMinimumReclaim | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._imagefsAvailable = undefined;
-      this._imagefsInodesFree = undefined;
-      this._memoryAvailable = undefined;
-      this._nodefsAvailable = undefined;
-      this._nodefsInodesFree = undefined;
-      this._pidAvailable = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._imagefsAvailable = value.imagefsAvailable;
-      this._imagefsInodesFree = value.imagefsInodesFree;
-      this._memoryAvailable = value.memoryAvailable;
-      this._nodefsAvailable = value.nodefsAvailable;
-      this._nodefsInodesFree = value.nodefsInodesFree;
-      this._pidAvailable = value.pidAvailable;
-    }
-  }
-
-  // imagefs_available - computed: false, optional: true, required: false
-  private _imagefsAvailable?: string; 
-  public get imagefsAvailable() {
-    return this.getStringAttribute('imagefs_available');
-  }
-  public set imagefsAvailable(value: string) {
-    this._imagefsAvailable = value;
-  }
-  public resetImagefsAvailable() {
-    this._imagefsAvailable = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get imagefsAvailableInput() {
-    return this._imagefsAvailable;
-  }
-
-  // imagefs_inodes_free - computed: false, optional: true, required: false
-  private _imagefsInodesFree?: string; 
-  public get imagefsInodesFree() {
-    return this.getStringAttribute('imagefs_inodes_free');
-  }
-  public set imagefsInodesFree(value: string) {
-    this._imagefsInodesFree = value;
-  }
-  public resetImagefsInodesFree() {
-    this._imagefsInodesFree = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get imagefsInodesFreeInput() {
-    return this._imagefsInodesFree;
-  }
-
-  // memory_available - computed: false, optional: true, required: false
-  private _memoryAvailable?: string; 
-  public get memoryAvailable() {
-    return this.getStringAttribute('memory_available');
-  }
-  public set memoryAvailable(value: string) {
-    this._memoryAvailable = value;
-  }
-  public resetMemoryAvailable() {
-    this._memoryAvailable = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get memoryAvailableInput() {
-    return this._memoryAvailable;
-  }
-
-  // nodefs_available - computed: false, optional: true, required: false
-  private _nodefsAvailable?: string; 
-  public get nodefsAvailable() {
-    return this.getStringAttribute('nodefs_available');
-  }
-  public set nodefsAvailable(value: string) {
-    this._nodefsAvailable = value;
-  }
-  public resetNodefsAvailable() {
-    this._nodefsAvailable = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nodefsAvailableInput() {
-    return this._nodefsAvailable;
-  }
-
-  // nodefs_inodes_free - computed: false, optional: true, required: false
-  private _nodefsInodesFree?: string; 
-  public get nodefsInodesFree() {
-    return this.getStringAttribute('nodefs_inodes_free');
-  }
-  public set nodefsInodesFree(value: string) {
-    this._nodefsInodesFree = value;
-  }
-  public resetNodefsInodesFree() {
-    this._nodefsInodesFree = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nodefsInodesFreeInput() {
-    return this._nodefsInodesFree;
-  }
-
-  // pid_available - computed: false, optional: true, required: false
-  private _pidAvailable?: string; 
-  public get pidAvailable() {
-    return this.getStringAttribute('pid_available');
-  }
-  public set pidAvailable(value: string) {
-    this._pidAvailable = value;
-  }
-  public resetPidAvailable() {
-    this._pidAvailable = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get pidAvailableInput() {
-    return this._pidAvailable;
-  }
+export function containerClusterNodeConfigKubeletConfigEvictionMinimumReclaimToHclTerraform(struct?: ContainerClusterNodeConfigKubeletConfigEvictionSoftOutputReference | ContainerClusterNodeConfigKubeletConfigEvictionMinimumReclaim): any {
+  return containerClusterNodeConfigKubeletConfigEvictionSoftToHclTerraform(struct);
 }
 export interface ContainerClusterNodeConfigKubeletConfigEvictionSoft {
   /**
@@ -13791,227 +11502,12 @@ export interface ContainerClusterNodeConfigKubeletConfigEvictionSoftGracePeriod 
   readonly pidAvailable?: string;
 }
 
-export function containerClusterNodeConfigKubeletConfigEvictionSoftGracePeriodToTerraform(struct?: ContainerClusterNodeConfigKubeletConfigEvictionSoftGracePeriodOutputReference | ContainerClusterNodeConfigKubeletConfigEvictionSoftGracePeriod): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    imagefs_available: cdktn.stringToTerraform(struct!.imagefsAvailable),
-    imagefs_inodes_free: cdktn.stringToTerraform(struct!.imagefsInodesFree),
-    memory_available: cdktn.stringToTerraform(struct!.memoryAvailable),
-    nodefs_available: cdktn.stringToTerraform(struct!.nodefsAvailable),
-    nodefs_inodes_free: cdktn.stringToTerraform(struct!.nodefsInodesFree),
-    pid_available: cdktn.stringToTerraform(struct!.pidAvailable),
-  }
+export function containerClusterNodeConfigKubeletConfigEvictionSoftGracePeriodToTerraform(struct?: ContainerClusterNodeConfigKubeletConfigEvictionSoftOutputReference | ContainerClusterNodeConfigKubeletConfigEvictionSoftGracePeriod): any {
+  return containerClusterNodeConfigKubeletConfigEvictionSoftToTerraform(struct);
 }
 
-
-export function containerClusterNodeConfigKubeletConfigEvictionSoftGracePeriodToHclTerraform(struct?: ContainerClusterNodeConfigKubeletConfigEvictionSoftGracePeriodOutputReference | ContainerClusterNodeConfigKubeletConfigEvictionSoftGracePeriod): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    imagefs_available: {
-      value: cdktn.stringToHclTerraform(struct!.imagefsAvailable),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    imagefs_inodes_free: {
-      value: cdktn.stringToHclTerraform(struct!.imagefsInodesFree),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    memory_available: {
-      value: cdktn.stringToHclTerraform(struct!.memoryAvailable),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    nodefs_available: {
-      value: cdktn.stringToHclTerraform(struct!.nodefsAvailable),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    nodefs_inodes_free: {
-      value: cdktn.stringToHclTerraform(struct!.nodefsInodesFree),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    pid_available: {
-      value: cdktn.stringToHclTerraform(struct!.pidAvailable),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ContainerClusterNodeConfigKubeletConfigEvictionSoftGracePeriodOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ContainerClusterNodeConfigKubeletConfigEvictionSoftGracePeriod | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._imagefsAvailable !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.imagefsAvailable = this._imagefsAvailable;
-    }
-    if (this._imagefsInodesFree !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.imagefsInodesFree = this._imagefsInodesFree;
-    }
-    if (this._memoryAvailable !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.memoryAvailable = this._memoryAvailable;
-    }
-    if (this._nodefsAvailable !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.nodefsAvailable = this._nodefsAvailable;
-    }
-    if (this._nodefsInodesFree !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.nodefsInodesFree = this._nodefsInodesFree;
-    }
-    if (this._pidAvailable !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.pidAvailable = this._pidAvailable;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ContainerClusterNodeConfigKubeletConfigEvictionSoftGracePeriod | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._imagefsAvailable = undefined;
-      this._imagefsInodesFree = undefined;
-      this._memoryAvailable = undefined;
-      this._nodefsAvailable = undefined;
-      this._nodefsInodesFree = undefined;
-      this._pidAvailable = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._imagefsAvailable = value.imagefsAvailable;
-      this._imagefsInodesFree = value.imagefsInodesFree;
-      this._memoryAvailable = value.memoryAvailable;
-      this._nodefsAvailable = value.nodefsAvailable;
-      this._nodefsInodesFree = value.nodefsInodesFree;
-      this._pidAvailable = value.pidAvailable;
-    }
-  }
-
-  // imagefs_available - computed: false, optional: true, required: false
-  private _imagefsAvailable?: string; 
-  public get imagefsAvailable() {
-    return this.getStringAttribute('imagefs_available');
-  }
-  public set imagefsAvailable(value: string) {
-    this._imagefsAvailable = value;
-  }
-  public resetImagefsAvailable() {
-    this._imagefsAvailable = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get imagefsAvailableInput() {
-    return this._imagefsAvailable;
-  }
-
-  // imagefs_inodes_free - computed: false, optional: true, required: false
-  private _imagefsInodesFree?: string; 
-  public get imagefsInodesFree() {
-    return this.getStringAttribute('imagefs_inodes_free');
-  }
-  public set imagefsInodesFree(value: string) {
-    this._imagefsInodesFree = value;
-  }
-  public resetImagefsInodesFree() {
-    this._imagefsInodesFree = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get imagefsInodesFreeInput() {
-    return this._imagefsInodesFree;
-  }
-
-  // memory_available - computed: false, optional: true, required: false
-  private _memoryAvailable?: string; 
-  public get memoryAvailable() {
-    return this.getStringAttribute('memory_available');
-  }
-  public set memoryAvailable(value: string) {
-    this._memoryAvailable = value;
-  }
-  public resetMemoryAvailable() {
-    this._memoryAvailable = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get memoryAvailableInput() {
-    return this._memoryAvailable;
-  }
-
-  // nodefs_available - computed: false, optional: true, required: false
-  private _nodefsAvailable?: string; 
-  public get nodefsAvailable() {
-    return this.getStringAttribute('nodefs_available');
-  }
-  public set nodefsAvailable(value: string) {
-    this._nodefsAvailable = value;
-  }
-  public resetNodefsAvailable() {
-    this._nodefsAvailable = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nodefsAvailableInput() {
-    return this._nodefsAvailable;
-  }
-
-  // nodefs_inodes_free - computed: false, optional: true, required: false
-  private _nodefsInodesFree?: string; 
-  public get nodefsInodesFree() {
-    return this.getStringAttribute('nodefs_inodes_free');
-  }
-  public set nodefsInodesFree(value: string) {
-    this._nodefsInodesFree = value;
-  }
-  public resetNodefsInodesFree() {
-    this._nodefsInodesFree = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nodefsInodesFreeInput() {
-    return this._nodefsInodesFree;
-  }
-
-  // pid_available - computed: false, optional: true, required: false
-  private _pidAvailable?: string; 
-  public get pidAvailable() {
-    return this.getStringAttribute('pid_available');
-  }
-  public set pidAvailable(value: string) {
-    this._pidAvailable = value;
-  }
-  public resetPidAvailable() {
-    this._pidAvailable = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get pidAvailableInput() {
-    return this._pidAvailable;
-  }
+export function containerClusterNodeConfigKubeletConfigEvictionSoftGracePeriodToHclTerraform(struct?: ContainerClusterNodeConfigKubeletConfigEvictionSoftOutputReference | ContainerClusterNodeConfigKubeletConfigEvictionSoftGracePeriod): any {
+  return containerClusterNodeConfigKubeletConfigEvictionSoftToHclTerraform(struct);
 }
 export interface ContainerClusterNodeConfigKubeletConfigMemoryManager {
   /**
@@ -14385,9 +11881,9 @@ export function containerClusterNodeConfigKubeletConfigToTerraform(struct?: Cont
     shutdown_grace_period_seconds: cdktn.numberToTerraform(struct!.shutdownGracePeriodSeconds),
     single_process_oom_kill: cdktn.booleanToTerraform(struct!.singleProcessOomKill),
     crash_loop_back_off: containerClusterNodeConfigKubeletConfigCrashLoopBackOffToTerraform(struct!.crashLoopBackOff),
-    eviction_minimum_reclaim: containerClusterNodeConfigKubeletConfigEvictionMinimumReclaimToTerraform(struct!.evictionMinimumReclaim),
+    eviction_minimum_reclaim: containerClusterNodeConfigKubeletConfigEvictionSoftToTerraform(struct!.evictionMinimumReclaim),
     eviction_soft: containerClusterNodeConfigKubeletConfigEvictionSoftToTerraform(struct!.evictionSoft),
-    eviction_soft_grace_period: containerClusterNodeConfigKubeletConfigEvictionSoftGracePeriodToTerraform(struct!.evictionSoftGracePeriod),
+    eviction_soft_grace_period: containerClusterNodeConfigKubeletConfigEvictionSoftToTerraform(struct!.evictionSoftGracePeriod),
     memory_manager: containerClusterNodeConfigKubeletConfigMemoryManagerToTerraform(struct!.memoryManager),
     topology_manager: containerClusterNodeConfigKubeletConfigTopologyManagerToTerraform(struct!.topologyManager),
   }
@@ -14509,10 +12005,10 @@ export function containerClusterNodeConfigKubeletConfigToHclTerraform(struct?: C
       storageClassType: "ContainerClusterNodeConfigKubeletConfigCrashLoopBackOffList",
     },
     eviction_minimum_reclaim: {
-      value: containerClusterNodeConfigKubeletConfigEvictionMinimumReclaimToHclTerraform(struct!.evictionMinimumReclaim),
+      value: containerClusterNodeConfigKubeletConfigEvictionSoftToHclTerraform(struct!.evictionMinimumReclaim),
       isBlock: true,
       type: "list",
-      storageClassType: "ContainerClusterNodeConfigKubeletConfigEvictionMinimumReclaimList",
+      storageClassType: "ContainerClusterNodeConfigKubeletConfigEvictionSoftList",
     },
     eviction_soft: {
       value: containerClusterNodeConfigKubeletConfigEvictionSoftToHclTerraform(struct!.evictionSoft),
@@ -14521,10 +12017,10 @@ export function containerClusterNodeConfigKubeletConfigToHclTerraform(struct?: C
       storageClassType: "ContainerClusterNodeConfigKubeletConfigEvictionSoftList",
     },
     eviction_soft_grace_period: {
-      value: containerClusterNodeConfigKubeletConfigEvictionSoftGracePeriodToHclTerraform(struct!.evictionSoftGracePeriod),
+      value: containerClusterNodeConfigKubeletConfigEvictionSoftToHclTerraform(struct!.evictionSoftGracePeriod),
       isBlock: true,
       type: "list",
-      storageClassType: "ContainerClusterNodeConfigKubeletConfigEvictionSoftGracePeriodList",
+      storageClassType: "ContainerClusterNodeConfigKubeletConfigEvictionSoftList",
     },
     memory_manager: {
       value: containerClusterNodeConfigKubeletConfigMemoryManagerToHclTerraform(struct!.memoryManager),
@@ -14997,7 +12493,7 @@ export class ContainerClusterNodeConfigKubeletConfigOutputReference extends cdkt
   }
 
   // eviction_minimum_reclaim - computed: false, optional: true, required: false
-  private _evictionMinimumReclaim = new ContainerClusterNodeConfigKubeletConfigEvictionMinimumReclaimOutputReference(this, "eviction_minimum_reclaim");
+  private _evictionMinimumReclaim = new ContainerClusterNodeConfigKubeletConfigEvictionSoftOutputReference(this, "eviction_minimum_reclaim");
   public get evictionMinimumReclaim() {
     return this._evictionMinimumReclaim;
   }
@@ -15008,7 +12504,7 @@ export class ContainerClusterNodeConfigKubeletConfigOutputReference extends cdkt
     this._evictionMinimumReclaim.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get evictionMinimumReclaimInput() {
+  public get evictionMinimumReclaimInput(): ContainerClusterNodeConfigKubeletConfigEvictionMinimumReclaim | undefined {
     return this._evictionMinimumReclaim.internalValue;
   }
 
@@ -15029,7 +12525,7 @@ export class ContainerClusterNodeConfigKubeletConfigOutputReference extends cdkt
   }
 
   // eviction_soft_grace_period - computed: false, optional: true, required: false
-  private _evictionSoftGracePeriod = new ContainerClusterNodeConfigKubeletConfigEvictionSoftGracePeriodOutputReference(this, "eviction_soft_grace_period");
+  private _evictionSoftGracePeriod = new ContainerClusterNodeConfigKubeletConfigEvictionSoftOutputReference(this, "eviction_soft_grace_period");
   public get evictionSoftGracePeriod() {
     return this._evictionSoftGracePeriod;
   }
@@ -15040,7 +12536,7 @@ export class ContainerClusterNodeConfigKubeletConfigOutputReference extends cdkt
     this._evictionSoftGracePeriod.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get evictionSoftGracePeriodInput() {
+  public get evictionSoftGracePeriodInput(): ContainerClusterNodeConfigKubeletConfigEvictionSoftGracePeriod | undefined {
     return this._evictionSoftGracePeriod.internalValue;
   }
 
@@ -15919,111 +13415,12 @@ export interface ContainerClusterNodeConfigLinuxNodeConfigSwapConfigEphemeralLoc
   readonly swapSizePercent?: number;
 }
 
-export function containerClusterNodeConfigLinuxNodeConfigSwapConfigEphemeralLocalSsdProfileToTerraform(struct?: ContainerClusterNodeConfigLinuxNodeConfigSwapConfigEphemeralLocalSsdProfileOutputReference | ContainerClusterNodeConfigLinuxNodeConfigSwapConfigEphemeralLocalSsdProfile): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    swap_size_gib: cdktn.numberToTerraform(struct!.swapSizeGib),
-    swap_size_percent: cdktn.numberToTerraform(struct!.swapSizePercent),
-  }
+export function containerClusterNodeConfigLinuxNodeConfigSwapConfigEphemeralLocalSsdProfileToTerraform(struct?: ContainerClusterNodeConfigLinuxNodeConfigSwapConfigBootDiskProfileOutputReference | ContainerClusterNodeConfigLinuxNodeConfigSwapConfigEphemeralLocalSsdProfile): any {
+  return containerClusterNodeConfigLinuxNodeConfigSwapConfigBootDiskProfileToTerraform(struct);
 }
 
-
-export function containerClusterNodeConfigLinuxNodeConfigSwapConfigEphemeralLocalSsdProfileToHclTerraform(struct?: ContainerClusterNodeConfigLinuxNodeConfigSwapConfigEphemeralLocalSsdProfileOutputReference | ContainerClusterNodeConfigLinuxNodeConfigSwapConfigEphemeralLocalSsdProfile): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    swap_size_gib: {
-      value: cdktn.numberToHclTerraform(struct!.swapSizeGib),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    swap_size_percent: {
-      value: cdktn.numberToHclTerraform(struct!.swapSizePercent),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ContainerClusterNodeConfigLinuxNodeConfigSwapConfigEphemeralLocalSsdProfileOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ContainerClusterNodeConfigLinuxNodeConfigSwapConfigEphemeralLocalSsdProfile | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._swapSizeGib !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.swapSizeGib = this._swapSizeGib;
-    }
-    if (this._swapSizePercent !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.swapSizePercent = this._swapSizePercent;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ContainerClusterNodeConfigLinuxNodeConfigSwapConfigEphemeralLocalSsdProfile | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._swapSizeGib = undefined;
-      this._swapSizePercent = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._swapSizeGib = value.swapSizeGib;
-      this._swapSizePercent = value.swapSizePercent;
-    }
-  }
-
-  // swap_size_gib - computed: false, optional: true, required: false
-  private _swapSizeGib?: number; 
-  public get swapSizeGib() {
-    return this.getNumberAttribute('swap_size_gib');
-  }
-  public set swapSizeGib(value: number) {
-    this._swapSizeGib = value;
-  }
-  public resetSwapSizeGib() {
-    this._swapSizeGib = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get swapSizeGibInput() {
-    return this._swapSizeGib;
-  }
-
-  // swap_size_percent - computed: false, optional: true, required: false
-  private _swapSizePercent?: number; 
-  public get swapSizePercent() {
-    return this.getNumberAttribute('swap_size_percent');
-  }
-  public set swapSizePercent(value: number) {
-    this._swapSizePercent = value;
-  }
-  public resetSwapSizePercent() {
-    this._swapSizePercent = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get swapSizePercentInput() {
-    return this._swapSizePercent;
-  }
+export function containerClusterNodeConfigLinuxNodeConfigSwapConfigEphemeralLocalSsdProfileToHclTerraform(struct?: ContainerClusterNodeConfigLinuxNodeConfigSwapConfigBootDiskProfileOutputReference | ContainerClusterNodeConfigLinuxNodeConfigSwapConfigEphemeralLocalSsdProfile): any {
+  return containerClusterNodeConfigLinuxNodeConfigSwapConfigBootDiskProfileToHclTerraform(struct);
 }
 export interface ContainerClusterNodeConfigLinuxNodeConfigSwapConfig {
   /**
@@ -16068,7 +13465,7 @@ export function containerClusterNodeConfigLinuxNodeConfigSwapConfigToTerraform(s
     boot_disk_profile: containerClusterNodeConfigLinuxNodeConfigSwapConfigBootDiskProfileToTerraform(struct!.bootDiskProfile),
     dedicated_local_ssd_profile: containerClusterNodeConfigLinuxNodeConfigSwapConfigDedicatedLocalSsdProfileToTerraform(struct!.dedicatedLocalSsdProfile),
     encryption_config: containerClusterNodeConfigLinuxNodeConfigSwapConfigEncryptionConfigToTerraform(struct!.encryptionConfig),
-    ephemeral_local_ssd_profile: containerClusterNodeConfigLinuxNodeConfigSwapConfigEphemeralLocalSsdProfileToTerraform(struct!.ephemeralLocalSsdProfile),
+    ephemeral_local_ssd_profile: containerClusterNodeConfigLinuxNodeConfigSwapConfigBootDiskProfileToTerraform(struct!.ephemeralLocalSsdProfile),
   }
 }
 
@@ -16104,10 +13501,10 @@ export function containerClusterNodeConfigLinuxNodeConfigSwapConfigToHclTerrafor
       storageClassType: "ContainerClusterNodeConfigLinuxNodeConfigSwapConfigEncryptionConfigList",
     },
     ephemeral_local_ssd_profile: {
-      value: containerClusterNodeConfigLinuxNodeConfigSwapConfigEphemeralLocalSsdProfileToHclTerraform(struct!.ephemeralLocalSsdProfile),
+      value: containerClusterNodeConfigLinuxNodeConfigSwapConfigBootDiskProfileToHclTerraform(struct!.ephemeralLocalSsdProfile),
       isBlock: true,
       type: "list",
-      storageClassType: "ContainerClusterNodeConfigLinuxNodeConfigSwapConfigEphemeralLocalSsdProfileList",
+      storageClassType: "ContainerClusterNodeConfigLinuxNodeConfigSwapConfigBootDiskProfileList",
     },
   };
 
@@ -16236,7 +13633,7 @@ export class ContainerClusterNodeConfigLinuxNodeConfigSwapConfigOutputReference 
   }
 
   // ephemeral_local_ssd_profile - computed: false, optional: true, required: false
-  private _ephemeralLocalSsdProfile = new ContainerClusterNodeConfigLinuxNodeConfigSwapConfigEphemeralLocalSsdProfileOutputReference(this, "ephemeral_local_ssd_profile");
+  private _ephemeralLocalSsdProfile = new ContainerClusterNodeConfigLinuxNodeConfigSwapConfigBootDiskProfileOutputReference(this, "ephemeral_local_ssd_profile");
   public get ephemeralLocalSsdProfile() {
     return this._ephemeralLocalSsdProfile;
   }
@@ -16247,7 +13644,7 @@ export class ContainerClusterNodeConfigLinuxNodeConfigSwapConfigOutputReference 
     this._ephemeralLocalSsdProfile.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get ephemeralLocalSsdProfileInput() {
+  public get ephemeralLocalSsdProfileInput(): ContainerClusterNodeConfigLinuxNodeConfigSwapConfigEphemeralLocalSsdProfile | undefined {
     return this._ephemeralLocalSsdProfile.internalValue;
   }
 }
@@ -17655,5 +15052,2833 @@ export class ContainerClusterNodeConfigSoleTenantConfigOutputReference extends c
   // Temporarily expose input value. Use with caution.
   public get nodeAffinityInput() {
     return this._nodeAffinity.internalValue;
+  }
+}
+export interface ContainerClusterNodeConfigTaint {
+  /**
+  * Effect for taint.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/container_cluster#effect ContainerCluster#effect}
+  */
+  readonly effect: string;
+  /**
+  * Key for taint.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/container_cluster#key ContainerCluster#key}
+  */
+  readonly key: string;
+  /**
+  * Value for taint.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/container_cluster#value ContainerCluster#value}
+  */
+  readonly value: string;
+}
+
+export function containerClusterNodeConfigTaintToTerraform(struct?: ContainerClusterNodeConfigTaint | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+    effect: cdktn.stringToTerraform(struct!.effect),
+    key: cdktn.stringToTerraform(struct!.key),
+    value: cdktn.stringToTerraform(struct!.value),
+  }
+}
+
+
+export function containerClusterNodeConfigTaintToHclTerraform(struct?: ContainerClusterNodeConfigTaint | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+    effect: {
+      value: cdktn.stringToHclTerraform(struct!.effect),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    key: {
+      value: cdktn.stringToHclTerraform(struct!.key),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    value: {
+      value: cdktn.stringToHclTerraform(struct!.value),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+  };
+
+  // remove undefined attributes
+  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+}
+
+export class ContainerClusterNodeConfigTaintOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+  private resolvableValue?: cdktn.IResolvable;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param complexObjectIndex the index of this item in the list
+  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
+    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
+  }
+
+  public get internalValue(): ContainerClusterNodeConfigTaint | cdktn.IResolvable | undefined {
+    if (this.resolvableValue) {
+      return this.resolvableValue;
+    }
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    if (this._effect !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.effect = this._effect;
+    }
+    if (this._key !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.key = this._key;
+    }
+    if (this._value !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.value = this._value;
+    }
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: ContainerClusterNodeConfigTaint | cdktn.IResolvable | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this.resolvableValue = undefined;
+      this._effect = undefined;
+      this._key = undefined;
+      this._value = undefined;
+    }
+    else if (cdktn.Tokenization.isResolvable(value)) {
+      this.isEmptyObject = false;
+      this.resolvableValue = value;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this.resolvableValue = undefined;
+      this._effect = value.effect;
+      this._key = value.key;
+      this._value = value.value;
+    }
+  }
+
+  // effect - computed: false, optional: false, required: true
+  private _effect?: string; 
+  public get effect() {
+    return this.getStringAttribute('effect');
+  }
+  public set effect(value: string) {
+    this._effect = value;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get effectInput() {
+    return this._effect;
+  }
+
+  // key - computed: false, optional: false, required: true
+  private _key?: string; 
+  public get key() {
+    return this.getStringAttribute('key');
+  }
+  public set key(value: string) {
+    this._key = value;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get keyInput() {
+    return this._key;
+  }
+
+  // value - computed: false, optional: false, required: true
+  private _value?: string; 
+  public get value() {
+    return this.getStringAttribute('value');
+  }
+  public set value(value: string) {
+    this._value = value;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get valueInput() {
+    return this._value;
+  }
+}
+
+export class ContainerClusterNodeConfigTaintList extends cdktn.ComplexList {
+  public internalValue? : ContainerClusterNodeConfigTaint[] | cdktn.IResolvable
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
+  */
+  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
+    super(terraformResource, terraformAttribute, wrapsSet);
+  }
+
+  /**
+  * @param index the index of the item to return
+  */
+  public get(index: number): ContainerClusterNodeConfigTaintOutputReference {
+    return new ContainerClusterNodeConfigTaintOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
+  }
+}
+export interface ContainerClusterNodeConfigTaintConfig {
+  /**
+  * Architecture taint behavior. Controls, how we apply taints based on the node architecture.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/container_cluster#architecture_taint_behavior ContainerCluster#architecture_taint_behavior}
+  */
+  readonly architectureTaintBehavior: string;
+}
+
+export function containerClusterNodeConfigTaintConfigToTerraform(struct?: ContainerClusterNodeConfigTaintConfigOutputReference | ContainerClusterNodeConfigTaintConfig): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+    architecture_taint_behavior: cdktn.stringToTerraform(struct!.architectureTaintBehavior),
+  }
+}
+
+
+export function containerClusterNodeConfigTaintConfigToHclTerraform(struct?: ContainerClusterNodeConfigTaintConfigOutputReference | ContainerClusterNodeConfigTaintConfig): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+    architecture_taint_behavior: {
+      value: cdktn.stringToHclTerraform(struct!.architectureTaintBehavior),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+  };
+
+  // remove undefined attributes
+  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+}
+
+export class ContainerClusterNodeConfigTaintConfigOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
+    super(terraformResource, terraformAttribute, false, 0);
+  }
+
+  public get internalValue(): ContainerClusterNodeConfigTaintConfig | undefined {
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    if (this._architectureTaintBehavior !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.architectureTaintBehavior = this._architectureTaintBehavior;
+    }
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: ContainerClusterNodeConfigTaintConfig | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this._architectureTaintBehavior = undefined;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this._architectureTaintBehavior = value.architectureTaintBehavior;
+    }
+  }
+
+  // architecture_taint_behavior - computed: false, optional: false, required: true
+  private _architectureTaintBehavior?: string; 
+  public get architectureTaintBehavior() {
+    return this.getStringAttribute('architecture_taint_behavior');
+  }
+  public set architectureTaintBehavior(value: string) {
+    this._architectureTaintBehavior = value;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get architectureTaintBehaviorInput() {
+    return this._architectureTaintBehavior;
+  }
+}
+export interface ContainerClusterNodeConfigWindowsNodeConfig {
+  /**
+  * The OS Version of the windows nodepool.Values are OS_VERSION_UNSPECIFIED,OS_VERSION_LTSC2019 and OS_VERSION_LTSC2022
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/container_cluster#osversion ContainerCluster#osversion}
+  */
+  readonly osversion?: string;
+}
+
+export function containerClusterNodeConfigWindowsNodeConfigToTerraform(struct?: ContainerClusterNodeConfigWindowsNodeConfigOutputReference | ContainerClusterNodeConfigWindowsNodeConfig): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+    osversion: cdktn.stringToTerraform(struct!.osversion),
+  }
+}
+
+
+export function containerClusterNodeConfigWindowsNodeConfigToHclTerraform(struct?: ContainerClusterNodeConfigWindowsNodeConfigOutputReference | ContainerClusterNodeConfigWindowsNodeConfig): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+    osversion: {
+      value: cdktn.stringToHclTerraform(struct!.osversion),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+  };
+
+  // remove undefined attributes
+  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+}
+
+export class ContainerClusterNodeConfigWindowsNodeConfigOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
+    super(terraformResource, terraformAttribute, false, 0);
+  }
+
+  public get internalValue(): ContainerClusterNodeConfigWindowsNodeConfig | undefined {
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    if (this._osversion !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.osversion = this._osversion;
+    }
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: ContainerClusterNodeConfigWindowsNodeConfig | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this._osversion = undefined;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this._osversion = value.osversion;
+    }
+  }
+
+  // osversion - computed: false, optional: true, required: false
+  private _osversion?: string; 
+  public get osversion() {
+    return this.getStringAttribute('osversion');
+  }
+  public set osversion(value: string) {
+    this._osversion = value;
+  }
+  public resetOsversion() {
+    this._osversion = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get osversionInput() {
+    return this._osversion;
+  }
+}
+export interface ContainerClusterNodeConfigWorkloadMetadataConfig {
+  /**
+  * Mode is the configuration for how to expose metadata to workloads running on the node.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/container_cluster#mode ContainerCluster#mode}
+  */
+  readonly mode: string;
+}
+
+export function containerClusterNodeConfigWorkloadMetadataConfigToTerraform(struct?: ContainerClusterAnonymousAuthenticationConfigOutputReference | ContainerClusterNodeConfigWorkloadMetadataConfig): any {
+  return containerClusterAnonymousAuthenticationConfigToTerraform(struct);
+}
+
+export function containerClusterNodeConfigWorkloadMetadataConfigToHclTerraform(struct?: ContainerClusterAnonymousAuthenticationConfigOutputReference | ContainerClusterNodeConfigWorkloadMetadataConfig): any {
+  return containerClusterAnonymousAuthenticationConfigToHclTerraform(struct);
+}
+export interface ContainerClusterNodeConfig {
+  /**
+  * The Customer Managed Encryption Key used to encrypt the boot disk attached to each node in the node pool.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/container_cluster#boot_disk_kms_key ContainerCluster#boot_disk_kms_key}
+  */
+  readonly bootDiskKmsKey?: string;
+  /**
+  * Size of the disk attached to each node, specified in GB. The smallest allowed disk size is 10GB.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/container_cluster#disk_size_gb ContainerCluster#disk_size_gb}
+  */
+  readonly diskSizeGb?: number;
+  /**
+  * Type of the disk attached to each node. Such as pd-standard, pd-balanced or pd-ssd
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/container_cluster#disk_type ContainerCluster#disk_type}
+  */
+  readonly diskType?: string;
+  /**
+  * If enabled boot disks are configured with confidential mode.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/container_cluster#enable_confidential_storage ContainerCluster#enable_confidential_storage}
+  */
+  readonly enableConfidentialStorage?: boolean | cdktn.IResolvable;
+  /**
+  * Enables Flex Start provisioning model for the node pool
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/container_cluster#flex_start ContainerCluster#flex_start}
+  */
+  readonly flexStart?: boolean | cdktn.IResolvable;
+  /**
+  * The type of GPUDirect strategy to enable on the node.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/container_cluster#gpudirect_strategy ContainerCluster#gpudirect_strategy}
+  */
+  readonly gpudirectStrategy?: string;
+  /**
+  * The image type to use for this node. Note that for a given image type, the latest version of it will be used.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/container_cluster#image_type ContainerCluster#image_type}
+  */
+  readonly imageType?: string;
+  /**
+  * The map of Kubernetes labels (key/value pairs) to be applied to each node. These will added in addition to any default label(s) that Kubernetes may apply to the node.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/container_cluster#labels ContainerCluster#labels}
+  */
+  readonly labels?: { [key: string]: string };
+  /**
+  * The number of local SSD disks to be attached to the node.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/container_cluster#local_ssd_count ContainerCluster#local_ssd_count}
+  */
+  readonly localSsdCount?: number;
+  /**
+  * LocalSsdEncryptionMode specified the method used for encrypting the local SSDs attached to the node.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/container_cluster#local_ssd_encryption_mode ContainerCluster#local_ssd_encryption_mode}
+  */
+  readonly localSsdEncryptionMode?: string;
+  /**
+  * Type of logging agent that is used as the default value for node pools in the cluster. Valid values include DEFAULT and MAX_THROUGHPUT.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/container_cluster#logging_variant ContainerCluster#logging_variant}
+  */
+  readonly loggingVariant?: string;
+  /**
+  * The name of a Google Compute Engine machine type.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/container_cluster#machine_type ContainerCluster#machine_type}
+  */
+  readonly machineType?: string;
+  /**
+  * The runtime of each node in the node pool in seconds, terminated by 's'. Example: "3600s".
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/container_cluster#max_run_duration ContainerCluster#max_run_duration}
+  */
+  readonly maxRunDuration?: string;
+  /**
+  * The metadata key/value pairs assigned to instances in the cluster.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/container_cluster#metadata ContainerCluster#metadata}
+  */
+  readonly metadata?: { [key: string]: string };
+  /**
+  * Minimum CPU platform to be used by this instance. The instance may be scheduled on the specified or newer CPU platform.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/container_cluster#min_cpu_platform ContainerCluster#min_cpu_platform}
+  */
+  readonly minCpuPlatform?: string;
+  /**
+  * Setting this field will assign instances of this pool to run on the specified node group. This is useful for running workloads on sole tenant nodes.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/container_cluster#node_group ContainerCluster#node_group}
+  */
+  readonly nodeGroup?: string;
+  /**
+  * The set of Google API scopes to be made available on all of the node VMs.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/container_cluster#oauth_scopes ContainerCluster#oauth_scopes}
+  */
+  readonly oauthScopes?: string[];
+  /**
+  * Whether the nodes are created as preemptible VM instances.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/container_cluster#preemptible ContainerCluster#preemptible}
+  */
+  readonly preemptible?: boolean | cdktn.IResolvable;
+  /**
+  * The GCE resource labels (a map of key/value pairs) to be applied to the node pool.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/container_cluster#resource_labels ContainerCluster#resource_labels}
+  */
+  readonly resourceLabels?: { [key: string]: string };
+  /**
+  * A map of resource manager tags. Resource manager tag keys and values have the same definition as resource manager tags. Keys must be in the format tagKeys/{tag_key_id}, and values are in the format tagValues/456. The field is ignored (both PUT & PATCH) when empty.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/container_cluster#resource_manager_tags ContainerCluster#resource_manager_tags}
+  */
+  readonly resourceManagerTags?: { [key: string]: string };
+  /**
+  * The Google Cloud Platform Service Account to be used by the node VMs.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/container_cluster#service_account ContainerCluster#service_account}
+  */
+  readonly serviceAccount?: string;
+  /**
+  * Whether the nodes are created as spot VM instances.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/container_cluster#spot ContainerCluster#spot}
+  */
+  readonly spot?: boolean | cdktn.IResolvable;
+  /**
+  * The list of Storage Pools where boot disks are provisioned.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/container_cluster#storage_pools ContainerCluster#storage_pools}
+  */
+  readonly storagePools?: string[];
+  /**
+  * The list of instance tags applied to all nodes.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/container_cluster#tags ContainerCluster#tags}
+  */
+  readonly tags?: string[];
+  /**
+  * advanced_machine_features block
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/container_cluster#advanced_machine_features ContainerCluster#advanced_machine_features}
+  */
+  readonly advancedMachineFeatures?: ContainerClusterNodeConfigAdvancedMachineFeatures;
+  /**
+  * boot_disk block
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/container_cluster#boot_disk ContainerCluster#boot_disk}
+  */
+  readonly bootDisk?: ContainerClusterNodeConfigBootDisk;
+  /**
+  * confidential_nodes block
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/container_cluster#confidential_nodes ContainerCluster#confidential_nodes}
+  */
+  readonly confidentialNodes?: ContainerClusterNodeConfigConfidentialNodes;
+  /**
+  * containerd_config block
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/container_cluster#containerd_config ContainerCluster#containerd_config}
+  */
+  readonly containerdConfig?: ContainerClusterNodeConfigContainerdConfig;
+  /**
+  * ephemeral_storage_local_ssd_config block
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/container_cluster#ephemeral_storage_local_ssd_config ContainerCluster#ephemeral_storage_local_ssd_config}
+  */
+  readonly ephemeralStorageLocalSsdConfig?: ContainerClusterNodeConfigEphemeralStorageLocalSsdConfig;
+  /**
+  * fast_socket block
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/container_cluster#fast_socket ContainerCluster#fast_socket}
+  */
+  readonly fastSocket?: ContainerClusterNodeConfigFastSocket;
+  /**
+  * gcfs_config block
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/container_cluster#gcfs_config ContainerCluster#gcfs_config}
+  */
+  readonly gcfsConfig?: ContainerClusterNodeConfigGcfsConfig;
+  /**
+  * guest_accelerator block
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/container_cluster#guest_accelerator ContainerCluster#guest_accelerator}
+  */
+  readonly guestAccelerator?: ContainerClusterNodeConfigGuestAccelerator[] | cdktn.IResolvable;
+  /**
+  * gvnic block
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/container_cluster#gvnic ContainerCluster#gvnic}
+  */
+  readonly gvnic?: ContainerClusterNodeConfigGvnic;
+  /**
+  * kubelet_config block
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/container_cluster#kubelet_config ContainerCluster#kubelet_config}
+  */
+  readonly kubeletConfig?: ContainerClusterNodeConfigKubeletConfig;
+  /**
+  * linux_node_config block
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/container_cluster#linux_node_config ContainerCluster#linux_node_config}
+  */
+  readonly linuxNodeConfig?: ContainerClusterNodeConfigLinuxNodeConfig;
+  /**
+  * local_nvme_ssd_block_config block
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/container_cluster#local_nvme_ssd_block_config ContainerCluster#local_nvme_ssd_block_config}
+  */
+  readonly localNvmeSsdBlockConfig?: ContainerClusterNodeConfigLocalNvmeSsdBlockConfig;
+  /**
+  * node_image_config block
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/container_cluster#node_image_config ContainerCluster#node_image_config}
+  */
+  readonly nodeImageConfig?: ContainerClusterNodeConfigNodeImageConfig[] | cdktn.IResolvable;
+  /**
+  * reservation_affinity block
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/container_cluster#reservation_affinity ContainerCluster#reservation_affinity}
+  */
+  readonly reservationAffinity?: ContainerClusterNodeConfigReservationAffinity;
+  /**
+  * sandbox_config block
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/container_cluster#sandbox_config ContainerCluster#sandbox_config}
+  */
+  readonly sandboxConfig?: ContainerClusterNodeConfigSandboxConfig;
+  /**
+  * secondary_boot_disks block
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/container_cluster#secondary_boot_disks ContainerCluster#secondary_boot_disks}
+  */
+  readonly secondaryBootDisks?: ContainerClusterNodeConfigSecondaryBootDisks[] | cdktn.IResolvable;
+  /**
+  * shielded_instance_config block
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/container_cluster#shielded_instance_config ContainerCluster#shielded_instance_config}
+  */
+  readonly shieldedInstanceConfig?: ContainerClusterNodeConfigShieldedInstanceConfig;
+  /**
+  * sole_tenant_config block
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/container_cluster#sole_tenant_config ContainerCluster#sole_tenant_config}
+  */
+  readonly soleTenantConfig?: ContainerClusterNodeConfigSoleTenantConfig;
+  /**
+  * taint block
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/container_cluster#taint ContainerCluster#taint}
+  */
+  readonly taint?: ContainerClusterNodeConfigTaint[] | cdktn.IResolvable;
+  /**
+  * taint_config block
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/container_cluster#taint_config ContainerCluster#taint_config}
+  */
+  readonly taintConfig?: ContainerClusterNodeConfigTaintConfig;
+  /**
+  * windows_node_config block
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/container_cluster#windows_node_config ContainerCluster#windows_node_config}
+  */
+  readonly windowsNodeConfig?: ContainerClusterNodeConfigWindowsNodeConfig;
+  /**
+  * workload_metadata_config block
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/container_cluster#workload_metadata_config ContainerCluster#workload_metadata_config}
+  */
+  readonly workloadMetadataConfig?: ContainerClusterNodeConfigWorkloadMetadataConfig;
+}
+
+export function containerClusterNodeConfigToTerraform(struct?: ContainerClusterNodeConfigOutputReference | ContainerClusterNodeConfig): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+    boot_disk_kms_key: cdktn.stringToTerraform(struct!.bootDiskKmsKey),
+    disk_size_gb: cdktn.numberToTerraform(struct!.diskSizeGb),
+    disk_type: cdktn.stringToTerraform(struct!.diskType),
+    enable_confidential_storage: cdktn.booleanToTerraform(struct!.enableConfidentialStorage),
+    flex_start: cdktn.booleanToTerraform(struct!.flexStart),
+    gpudirect_strategy: cdktn.stringToTerraform(struct!.gpudirectStrategy),
+    image_type: cdktn.stringToTerraform(struct!.imageType),
+    labels: cdktn.hashMapper(cdktn.stringToTerraform)(struct!.labels),
+    local_ssd_count: cdktn.numberToTerraform(struct!.localSsdCount),
+    local_ssd_encryption_mode: cdktn.stringToTerraform(struct!.localSsdEncryptionMode),
+    logging_variant: cdktn.stringToTerraform(struct!.loggingVariant),
+    machine_type: cdktn.stringToTerraform(struct!.machineType),
+    max_run_duration: cdktn.stringToTerraform(struct!.maxRunDuration),
+    metadata: cdktn.hashMapper(cdktn.stringToTerraform)(struct!.metadata),
+    min_cpu_platform: cdktn.stringToTerraform(struct!.minCpuPlatform),
+    node_group: cdktn.stringToTerraform(struct!.nodeGroup),
+    oauth_scopes: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.oauthScopes),
+    preemptible: cdktn.booleanToTerraform(struct!.preemptible),
+    resource_labels: cdktn.hashMapper(cdktn.stringToTerraform)(struct!.resourceLabels),
+    resource_manager_tags: cdktn.hashMapper(cdktn.stringToTerraform)(struct!.resourceManagerTags),
+    service_account: cdktn.stringToTerraform(struct!.serviceAccount),
+    spot: cdktn.booleanToTerraform(struct!.spot),
+    storage_pools: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.storagePools),
+    tags: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.tags),
+    advanced_machine_features: containerClusterNodeConfigAdvancedMachineFeaturesToTerraform(struct!.advancedMachineFeatures),
+    boot_disk: containerClusterNodeConfigBootDiskToTerraform(struct!.bootDisk),
+    confidential_nodes: containerClusterConfidentialNodesToTerraform(struct!.confidentialNodes),
+    containerd_config: containerClusterNodeConfigContainerdConfigToTerraform(struct!.containerdConfig),
+    ephemeral_storage_local_ssd_config: containerClusterNodeConfigEphemeralStorageLocalSsdConfigToTerraform(struct!.ephemeralStorageLocalSsdConfig),
+    fast_socket: containerClusterNodeConfigGvnicToTerraform(struct!.fastSocket),
+    gcfs_config: containerClusterNodeConfigGvnicToTerraform(struct!.gcfsConfig),
+    guest_accelerator: cdktn.listMapper(containerClusterNodeConfigGuestAcceleratorToTerraform, true)(struct!.guestAccelerator),
+    gvnic: containerClusterNodeConfigGvnicToTerraform(struct!.gvnic),
+    kubelet_config: containerClusterNodeConfigKubeletConfigToTerraform(struct!.kubeletConfig),
+    linux_node_config: containerClusterNodeConfigLinuxNodeConfigToTerraform(struct!.linuxNodeConfig),
+    local_nvme_ssd_block_config: containerClusterNodeConfigLocalNvmeSsdBlockConfigToTerraform(struct!.localNvmeSsdBlockConfig),
+    node_image_config: cdktn.listMapper(containerClusterNodeConfigNodeImageConfigToTerraform, true)(struct!.nodeImageConfig),
+    reservation_affinity: containerClusterNodeConfigReservationAffinityToTerraform(struct!.reservationAffinity),
+    sandbox_config: containerClusterNodeConfigSandboxConfigToTerraform(struct!.sandboxConfig),
+    secondary_boot_disks: cdktn.listMapper(containerClusterNodeConfigSecondaryBootDisksToTerraform, true)(struct!.secondaryBootDisks),
+    shielded_instance_config: containerClusterNodeConfigShieldedInstanceConfigToTerraform(struct!.shieldedInstanceConfig),
+    sole_tenant_config: containerClusterNodeConfigSoleTenantConfigToTerraform(struct!.soleTenantConfig),
+    taint: cdktn.listMapper(containerClusterNodeConfigTaintToTerraform, true)(struct!.taint),
+    taint_config: containerClusterNodeConfigTaintConfigToTerraform(struct!.taintConfig),
+    windows_node_config: containerClusterNodeConfigWindowsNodeConfigToTerraform(struct!.windowsNodeConfig),
+    workload_metadata_config: containerClusterAnonymousAuthenticationConfigToTerraform(struct!.workloadMetadataConfig),
+  }
+}
+
+
+export function containerClusterNodeConfigToHclTerraform(struct?: ContainerClusterNodeConfigOutputReference | ContainerClusterNodeConfig): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+    boot_disk_kms_key: {
+      value: cdktn.stringToHclTerraform(struct!.bootDiskKmsKey),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    disk_size_gb: {
+      value: cdktn.numberToHclTerraform(struct!.diskSizeGb),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "number",
+    },
+    disk_type: {
+      value: cdktn.stringToHclTerraform(struct!.diskType),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    enable_confidential_storage: {
+      value: cdktn.booleanToHclTerraform(struct!.enableConfidentialStorage),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "boolean",
+    },
+    flex_start: {
+      value: cdktn.booleanToHclTerraform(struct!.flexStart),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "boolean",
+    },
+    gpudirect_strategy: {
+      value: cdktn.stringToHclTerraform(struct!.gpudirectStrategy),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    image_type: {
+      value: cdktn.stringToHclTerraform(struct!.imageType),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    labels: {
+      value: cdktn.hashMapperHcl(cdktn.stringToHclTerraform)(struct!.labels),
+      isBlock: false,
+      type: "map",
+      storageClassType: "stringMap",
+    },
+    local_ssd_count: {
+      value: cdktn.numberToHclTerraform(struct!.localSsdCount),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "number",
+    },
+    local_ssd_encryption_mode: {
+      value: cdktn.stringToHclTerraform(struct!.localSsdEncryptionMode),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    logging_variant: {
+      value: cdktn.stringToHclTerraform(struct!.loggingVariant),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    machine_type: {
+      value: cdktn.stringToHclTerraform(struct!.machineType),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    max_run_duration: {
+      value: cdktn.stringToHclTerraform(struct!.maxRunDuration),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    metadata: {
+      value: cdktn.hashMapperHcl(cdktn.stringToHclTerraform)(struct!.metadata),
+      isBlock: false,
+      type: "map",
+      storageClassType: "stringMap",
+    },
+    min_cpu_platform: {
+      value: cdktn.stringToHclTerraform(struct!.minCpuPlatform),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    node_group: {
+      value: cdktn.stringToHclTerraform(struct!.nodeGroup),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    oauth_scopes: {
+      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.oauthScopes),
+      isBlock: false,
+      type: "set",
+      storageClassType: "stringList",
+    },
+    preemptible: {
+      value: cdktn.booleanToHclTerraform(struct!.preemptible),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "boolean",
+    },
+    resource_labels: {
+      value: cdktn.hashMapperHcl(cdktn.stringToHclTerraform)(struct!.resourceLabels),
+      isBlock: false,
+      type: "map",
+      storageClassType: "stringMap",
+    },
+    resource_manager_tags: {
+      value: cdktn.hashMapperHcl(cdktn.stringToHclTerraform)(struct!.resourceManagerTags),
+      isBlock: false,
+      type: "map",
+      storageClassType: "stringMap",
+    },
+    service_account: {
+      value: cdktn.stringToHclTerraform(struct!.serviceAccount),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    spot: {
+      value: cdktn.booleanToHclTerraform(struct!.spot),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "boolean",
+    },
+    storage_pools: {
+      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.storagePools),
+      isBlock: false,
+      type: "list",
+      storageClassType: "stringList",
+    },
+    tags: {
+      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.tags),
+      isBlock: false,
+      type: "list",
+      storageClassType: "stringList",
+    },
+    advanced_machine_features: {
+      value: containerClusterNodeConfigAdvancedMachineFeaturesToHclTerraform(struct!.advancedMachineFeatures),
+      isBlock: true,
+      type: "list",
+      storageClassType: "ContainerClusterNodeConfigAdvancedMachineFeaturesList",
+    },
+    boot_disk: {
+      value: containerClusterNodeConfigBootDiskToHclTerraform(struct!.bootDisk),
+      isBlock: true,
+      type: "list",
+      storageClassType: "ContainerClusterNodeConfigBootDiskList",
+    },
+    confidential_nodes: {
+      value: containerClusterConfidentialNodesToHclTerraform(struct!.confidentialNodes),
+      isBlock: true,
+      type: "list",
+      storageClassType: "ContainerClusterConfidentialNodesList",
+    },
+    containerd_config: {
+      value: containerClusterNodeConfigContainerdConfigToHclTerraform(struct!.containerdConfig),
+      isBlock: true,
+      type: "list",
+      storageClassType: "ContainerClusterNodeConfigContainerdConfigList",
+    },
+    ephemeral_storage_local_ssd_config: {
+      value: containerClusterNodeConfigEphemeralStorageLocalSsdConfigToHclTerraform(struct!.ephemeralStorageLocalSsdConfig),
+      isBlock: true,
+      type: "list",
+      storageClassType: "ContainerClusterNodeConfigEphemeralStorageLocalSsdConfigList",
+    },
+    fast_socket: {
+      value: containerClusterNodeConfigGvnicToHclTerraform(struct!.fastSocket),
+      isBlock: true,
+      type: "list",
+      storageClassType: "ContainerClusterNodeConfigGvnicList",
+    },
+    gcfs_config: {
+      value: containerClusterNodeConfigGvnicToHclTerraform(struct!.gcfsConfig),
+      isBlock: true,
+      type: "list",
+      storageClassType: "ContainerClusterNodeConfigGvnicList",
+    },
+    guest_accelerator: {
+      value: cdktn.listMapperHcl(containerClusterNodeConfigGuestAcceleratorToHclTerraform, true)(struct!.guestAccelerator),
+      isBlock: true,
+      type: "list",
+      storageClassType: "ContainerClusterNodeConfigGuestAcceleratorList",
+    },
+    gvnic: {
+      value: containerClusterNodeConfigGvnicToHclTerraform(struct!.gvnic),
+      isBlock: true,
+      type: "list",
+      storageClassType: "ContainerClusterNodeConfigGvnicList",
+    },
+    kubelet_config: {
+      value: containerClusterNodeConfigKubeletConfigToHclTerraform(struct!.kubeletConfig),
+      isBlock: true,
+      type: "list",
+      storageClassType: "ContainerClusterNodeConfigKubeletConfigList",
+    },
+    linux_node_config: {
+      value: containerClusterNodeConfigLinuxNodeConfigToHclTerraform(struct!.linuxNodeConfig),
+      isBlock: true,
+      type: "list",
+      storageClassType: "ContainerClusterNodeConfigLinuxNodeConfigList",
+    },
+    local_nvme_ssd_block_config: {
+      value: containerClusterNodeConfigLocalNvmeSsdBlockConfigToHclTerraform(struct!.localNvmeSsdBlockConfig),
+      isBlock: true,
+      type: "list",
+      storageClassType: "ContainerClusterNodeConfigLocalNvmeSsdBlockConfigList",
+    },
+    node_image_config: {
+      value: cdktn.listMapperHcl(containerClusterNodeConfigNodeImageConfigToHclTerraform, true)(struct!.nodeImageConfig),
+      isBlock: true,
+      type: "list",
+      storageClassType: "ContainerClusterNodeConfigNodeImageConfigList",
+    },
+    reservation_affinity: {
+      value: containerClusterNodeConfigReservationAffinityToHclTerraform(struct!.reservationAffinity),
+      isBlock: true,
+      type: "list",
+      storageClassType: "ContainerClusterNodeConfigReservationAffinityList",
+    },
+    sandbox_config: {
+      value: containerClusterNodeConfigSandboxConfigToHclTerraform(struct!.sandboxConfig),
+      isBlock: true,
+      type: "list",
+      storageClassType: "ContainerClusterNodeConfigSandboxConfigList",
+    },
+    secondary_boot_disks: {
+      value: cdktn.listMapperHcl(containerClusterNodeConfigSecondaryBootDisksToHclTerraform, true)(struct!.secondaryBootDisks),
+      isBlock: true,
+      type: "list",
+      storageClassType: "ContainerClusterNodeConfigSecondaryBootDisksList",
+    },
+    shielded_instance_config: {
+      value: containerClusterNodeConfigShieldedInstanceConfigToHclTerraform(struct!.shieldedInstanceConfig),
+      isBlock: true,
+      type: "list",
+      storageClassType: "ContainerClusterNodeConfigShieldedInstanceConfigList",
+    },
+    sole_tenant_config: {
+      value: containerClusterNodeConfigSoleTenantConfigToHclTerraform(struct!.soleTenantConfig),
+      isBlock: true,
+      type: "list",
+      storageClassType: "ContainerClusterNodeConfigSoleTenantConfigList",
+    },
+    taint: {
+      value: cdktn.listMapperHcl(containerClusterNodeConfigTaintToHclTerraform, true)(struct!.taint),
+      isBlock: true,
+      type: "list",
+      storageClassType: "ContainerClusterNodeConfigTaintList",
+    },
+    taint_config: {
+      value: containerClusterNodeConfigTaintConfigToHclTerraform(struct!.taintConfig),
+      isBlock: true,
+      type: "list",
+      storageClassType: "ContainerClusterNodeConfigTaintConfigList",
+    },
+    windows_node_config: {
+      value: containerClusterNodeConfigWindowsNodeConfigToHclTerraform(struct!.windowsNodeConfig),
+      isBlock: true,
+      type: "list",
+      storageClassType: "ContainerClusterNodeConfigWindowsNodeConfigList",
+    },
+    workload_metadata_config: {
+      value: containerClusterAnonymousAuthenticationConfigToHclTerraform(struct!.workloadMetadataConfig),
+      isBlock: true,
+      type: "list",
+      storageClassType: "ContainerClusterAnonymousAuthenticationConfigList",
+    },
+  };
+
+  // remove undefined attributes
+  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+}
+
+export class ContainerClusterNodeConfigOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
+    super(terraformResource, terraformAttribute, false, 0);
+  }
+
+  public get internalValue(): ContainerClusterNodeConfig | undefined {
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    if (this._bootDiskKmsKey !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.bootDiskKmsKey = this._bootDiskKmsKey;
+    }
+    if (this._diskSizeGb !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.diskSizeGb = this._diskSizeGb;
+    }
+    if (this._diskType !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.diskType = this._diskType;
+    }
+    if (this._enableConfidentialStorage !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.enableConfidentialStorage = this._enableConfidentialStorage;
+    }
+    if (this._flexStart !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.flexStart = this._flexStart;
+    }
+    if (this._gpudirectStrategy !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.gpudirectStrategy = this._gpudirectStrategy;
+    }
+    if (this._imageType !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.imageType = this._imageType;
+    }
+    if (this._labels !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.labels = this._labels;
+    }
+    if (this._localSsdCount !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.localSsdCount = this._localSsdCount;
+    }
+    if (this._localSsdEncryptionMode !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.localSsdEncryptionMode = this._localSsdEncryptionMode;
+    }
+    if (this._loggingVariant !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.loggingVariant = this._loggingVariant;
+    }
+    if (this._machineType !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.machineType = this._machineType;
+    }
+    if (this._maxRunDuration !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.maxRunDuration = this._maxRunDuration;
+    }
+    if (this._metadata !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.metadata = this._metadata;
+    }
+    if (this._minCpuPlatform !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.minCpuPlatform = this._minCpuPlatform;
+    }
+    if (this._nodeGroup !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.nodeGroup = this._nodeGroup;
+    }
+    if (this._oauthScopes !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.oauthScopes = this._oauthScopes;
+    }
+    if (this._preemptible !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.preemptible = this._preemptible;
+    }
+    if (this._resourceLabels !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.resourceLabels = this._resourceLabels;
+    }
+    if (this._resourceManagerTags !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.resourceManagerTags = this._resourceManagerTags;
+    }
+    if (this._serviceAccount !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.serviceAccount = this._serviceAccount;
+    }
+    if (this._spot !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.spot = this._spot;
+    }
+    if (this._storagePools !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.storagePools = this._storagePools;
+    }
+    if (this._tags !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.tags = this._tags;
+    }
+    if (this._advancedMachineFeatures?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.advancedMachineFeatures = this._advancedMachineFeatures?.internalValue;
+    }
+    if (this._bootDisk?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.bootDisk = this._bootDisk?.internalValue;
+    }
+    if (this._confidentialNodes?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.confidentialNodes = this._confidentialNodes?.internalValue;
+    }
+    if (this._containerdConfig?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.containerdConfig = this._containerdConfig?.internalValue;
+    }
+    if (this._ephemeralStorageLocalSsdConfig?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.ephemeralStorageLocalSsdConfig = this._ephemeralStorageLocalSsdConfig?.internalValue;
+    }
+    if (this._fastSocket?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.fastSocket = this._fastSocket?.internalValue;
+    }
+    if (this._gcfsConfig?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.gcfsConfig = this._gcfsConfig?.internalValue;
+    }
+    if (this._guestAccelerator?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.guestAccelerator = this._guestAccelerator?.internalValue;
+    }
+    if (this._gvnic?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.gvnic = this._gvnic?.internalValue;
+    }
+    if (this._kubeletConfig?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.kubeletConfig = this._kubeletConfig?.internalValue;
+    }
+    if (this._linuxNodeConfig?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.linuxNodeConfig = this._linuxNodeConfig?.internalValue;
+    }
+    if (this._localNvmeSsdBlockConfig?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.localNvmeSsdBlockConfig = this._localNvmeSsdBlockConfig?.internalValue;
+    }
+    if (this._nodeImageConfig?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.nodeImageConfig = this._nodeImageConfig?.internalValue;
+    }
+    if (this._reservationAffinity?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.reservationAffinity = this._reservationAffinity?.internalValue;
+    }
+    if (this._sandboxConfig?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.sandboxConfig = this._sandboxConfig?.internalValue;
+    }
+    if (this._secondaryBootDisks?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.secondaryBootDisks = this._secondaryBootDisks?.internalValue;
+    }
+    if (this._shieldedInstanceConfig?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.shieldedInstanceConfig = this._shieldedInstanceConfig?.internalValue;
+    }
+    if (this._soleTenantConfig?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.soleTenantConfig = this._soleTenantConfig?.internalValue;
+    }
+    if (this._taint?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.taint = this._taint?.internalValue;
+    }
+    if (this._taintConfig?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.taintConfig = this._taintConfig?.internalValue;
+    }
+    if (this._windowsNodeConfig?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.windowsNodeConfig = this._windowsNodeConfig?.internalValue;
+    }
+    if (this._workloadMetadataConfig?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.workloadMetadataConfig = this._workloadMetadataConfig?.internalValue;
+    }
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: ContainerClusterNodeConfig | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this._bootDiskKmsKey = undefined;
+      this._diskSizeGb = undefined;
+      this._diskType = undefined;
+      this._enableConfidentialStorage = undefined;
+      this._flexStart = undefined;
+      this._gpudirectStrategy = undefined;
+      this._imageType = undefined;
+      this._labels = undefined;
+      this._localSsdCount = undefined;
+      this._localSsdEncryptionMode = undefined;
+      this._loggingVariant = undefined;
+      this._machineType = undefined;
+      this._maxRunDuration = undefined;
+      this._metadata = undefined;
+      this._minCpuPlatform = undefined;
+      this._nodeGroup = undefined;
+      this._oauthScopes = undefined;
+      this._preemptible = undefined;
+      this._resourceLabels = undefined;
+      this._resourceManagerTags = undefined;
+      this._serviceAccount = undefined;
+      this._spot = undefined;
+      this._storagePools = undefined;
+      this._tags = undefined;
+      this._advancedMachineFeatures.internalValue = undefined;
+      this._bootDisk.internalValue = undefined;
+      this._confidentialNodes.internalValue = undefined;
+      this._containerdConfig.internalValue = undefined;
+      this._ephemeralStorageLocalSsdConfig.internalValue = undefined;
+      this._fastSocket.internalValue = undefined;
+      this._gcfsConfig.internalValue = undefined;
+      this._guestAccelerator.internalValue = undefined;
+      this._gvnic.internalValue = undefined;
+      this._kubeletConfig.internalValue = undefined;
+      this._linuxNodeConfig.internalValue = undefined;
+      this._localNvmeSsdBlockConfig.internalValue = undefined;
+      this._nodeImageConfig.internalValue = undefined;
+      this._reservationAffinity.internalValue = undefined;
+      this._sandboxConfig.internalValue = undefined;
+      this._secondaryBootDisks.internalValue = undefined;
+      this._shieldedInstanceConfig.internalValue = undefined;
+      this._soleTenantConfig.internalValue = undefined;
+      this._taint.internalValue = undefined;
+      this._taintConfig.internalValue = undefined;
+      this._windowsNodeConfig.internalValue = undefined;
+      this._workloadMetadataConfig.internalValue = undefined;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this._bootDiskKmsKey = value.bootDiskKmsKey;
+      this._diskSizeGb = value.diskSizeGb;
+      this._diskType = value.diskType;
+      this._enableConfidentialStorage = value.enableConfidentialStorage;
+      this._flexStart = value.flexStart;
+      this._gpudirectStrategy = value.gpudirectStrategy;
+      this._imageType = value.imageType;
+      this._labels = value.labels;
+      this._localSsdCount = value.localSsdCount;
+      this._localSsdEncryptionMode = value.localSsdEncryptionMode;
+      this._loggingVariant = value.loggingVariant;
+      this._machineType = value.machineType;
+      this._maxRunDuration = value.maxRunDuration;
+      this._metadata = value.metadata;
+      this._minCpuPlatform = value.minCpuPlatform;
+      this._nodeGroup = value.nodeGroup;
+      this._oauthScopes = value.oauthScopes;
+      this._preemptible = value.preemptible;
+      this._resourceLabels = value.resourceLabels;
+      this._resourceManagerTags = value.resourceManagerTags;
+      this._serviceAccount = value.serviceAccount;
+      this._spot = value.spot;
+      this._storagePools = value.storagePools;
+      this._tags = value.tags;
+      this._advancedMachineFeatures.internalValue = value.advancedMachineFeatures;
+      this._bootDisk.internalValue = value.bootDisk;
+      this._confidentialNodes.internalValue = value.confidentialNodes;
+      this._containerdConfig.internalValue = value.containerdConfig;
+      this._ephemeralStorageLocalSsdConfig.internalValue = value.ephemeralStorageLocalSsdConfig;
+      this._fastSocket.internalValue = value.fastSocket;
+      this._gcfsConfig.internalValue = value.gcfsConfig;
+      this._guestAccelerator.internalValue = value.guestAccelerator;
+      this._gvnic.internalValue = value.gvnic;
+      this._kubeletConfig.internalValue = value.kubeletConfig;
+      this._linuxNodeConfig.internalValue = value.linuxNodeConfig;
+      this._localNvmeSsdBlockConfig.internalValue = value.localNvmeSsdBlockConfig;
+      this._nodeImageConfig.internalValue = value.nodeImageConfig;
+      this._reservationAffinity.internalValue = value.reservationAffinity;
+      this._sandboxConfig.internalValue = value.sandboxConfig;
+      this._secondaryBootDisks.internalValue = value.secondaryBootDisks;
+      this._shieldedInstanceConfig.internalValue = value.shieldedInstanceConfig;
+      this._soleTenantConfig.internalValue = value.soleTenantConfig;
+      this._taint.internalValue = value.taint;
+      this._taintConfig.internalValue = value.taintConfig;
+      this._windowsNodeConfig.internalValue = value.windowsNodeConfig;
+      this._workloadMetadataConfig.internalValue = value.workloadMetadataConfig;
+    }
+  }
+
+  // boot_disk_kms_key - computed: false, optional: true, required: false
+  private _bootDiskKmsKey?: string; 
+  public get bootDiskKmsKey() {
+    return this.getStringAttribute('boot_disk_kms_key');
+  }
+  public set bootDiskKmsKey(value: string) {
+    this._bootDiskKmsKey = value;
+  }
+  public resetBootDiskKmsKey() {
+    this._bootDiskKmsKey = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get bootDiskKmsKeyInput() {
+    return this._bootDiskKmsKey;
+  }
+
+  // disk_size_gb - computed: true, optional: true, required: false
+  private _diskSizeGb?: number; 
+  public get diskSizeGb() {
+    return this.getNumberAttribute('disk_size_gb');
+  }
+  public set diskSizeGb(value: number) {
+    this._diskSizeGb = value;
+  }
+  public resetDiskSizeGb() {
+    this._diskSizeGb = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get diskSizeGbInput() {
+    return this._diskSizeGb;
+  }
+
+  // disk_type - computed: true, optional: true, required: false
+  private _diskType?: string; 
+  public get diskType() {
+    return this.getStringAttribute('disk_type');
+  }
+  public set diskType(value: string) {
+    this._diskType = value;
+  }
+  public resetDiskType() {
+    this._diskType = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get diskTypeInput() {
+    return this._diskType;
+  }
+
+  // effective_taints - computed: true, optional: false, required: false
+  private _effectiveTaints = new ContainerClusterNodeConfigEffectiveTaintsList(this, "effective_taints", false);
+  public get effectiveTaints() {
+    return this._effectiveTaints;
+  }
+
+  // enable_confidential_storage - computed: false, optional: true, required: false
+  private _enableConfidentialStorage?: boolean | cdktn.IResolvable; 
+  public get enableConfidentialStorage() {
+    return this.getBooleanAttribute('enable_confidential_storage');
+  }
+  public set enableConfidentialStorage(value: boolean | cdktn.IResolvable) {
+    this._enableConfidentialStorage = value;
+  }
+  public resetEnableConfidentialStorage() {
+    this._enableConfidentialStorage = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get enableConfidentialStorageInput() {
+    return this._enableConfidentialStorage;
+  }
+
+  // flex_start - computed: false, optional: true, required: false
+  private _flexStart?: boolean | cdktn.IResolvable; 
+  public get flexStart() {
+    return this.getBooleanAttribute('flex_start');
+  }
+  public set flexStart(value: boolean | cdktn.IResolvable) {
+    this._flexStart = value;
+  }
+  public resetFlexStart() {
+    this._flexStart = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get flexStartInput() {
+    return this._flexStart;
+  }
+
+  // gpudirect_strategy - computed: true, optional: true, required: false
+  private _gpudirectStrategy?: string; 
+  public get gpudirectStrategy() {
+    return this.getStringAttribute('gpudirect_strategy');
+  }
+  public set gpudirectStrategy(value: string) {
+    this._gpudirectStrategy = value;
+  }
+  public resetGpudirectStrategy() {
+    this._gpudirectStrategy = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get gpudirectStrategyInput() {
+    return this._gpudirectStrategy;
+  }
+
+  // image_type - computed: true, optional: true, required: false
+  private _imageType?: string; 
+  public get imageType() {
+    return this.getStringAttribute('image_type');
+  }
+  public set imageType(value: string) {
+    this._imageType = value;
+  }
+  public resetImageType() {
+    this._imageType = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get imageTypeInput() {
+    return this._imageType;
+  }
+
+  // labels - computed: true, optional: true, required: false
+  private _labels?: { [key: string]: string }; 
+  public get labels() {
+    return this.getStringMapAttribute('labels');
+  }
+  public set labels(value: { [key: string]: string }) {
+    this._labels = value;
+  }
+  public resetLabels() {
+    this._labels = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get labelsInput() {
+    return this._labels;
+  }
+
+  // local_ssd_count - computed: true, optional: true, required: false
+  private _localSsdCount?: number; 
+  public get localSsdCount() {
+    return this.getNumberAttribute('local_ssd_count');
+  }
+  public set localSsdCount(value: number) {
+    this._localSsdCount = value;
+  }
+  public resetLocalSsdCount() {
+    this._localSsdCount = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get localSsdCountInput() {
+    return this._localSsdCount;
+  }
+
+  // local_ssd_encryption_mode - computed: false, optional: true, required: false
+  private _localSsdEncryptionMode?: string; 
+  public get localSsdEncryptionMode() {
+    return this.getStringAttribute('local_ssd_encryption_mode');
+  }
+  public set localSsdEncryptionMode(value: string) {
+    this._localSsdEncryptionMode = value;
+  }
+  public resetLocalSsdEncryptionMode() {
+    this._localSsdEncryptionMode = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get localSsdEncryptionModeInput() {
+    return this._localSsdEncryptionMode;
+  }
+
+  // logging_variant - computed: true, optional: true, required: false
+  private _loggingVariant?: string; 
+  public get loggingVariant() {
+    return this.getStringAttribute('logging_variant');
+  }
+  public set loggingVariant(value: string) {
+    this._loggingVariant = value;
+  }
+  public resetLoggingVariant() {
+    this._loggingVariant = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get loggingVariantInput() {
+    return this._loggingVariant;
+  }
+
+  // machine_type - computed: true, optional: true, required: false
+  private _machineType?: string; 
+  public get machineType() {
+    return this.getStringAttribute('machine_type');
+  }
+  public set machineType(value: string) {
+    this._machineType = value;
+  }
+  public resetMachineType() {
+    this._machineType = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get machineTypeInput() {
+    return this._machineType;
+  }
+
+  // max_run_duration - computed: false, optional: true, required: false
+  private _maxRunDuration?: string; 
+  public get maxRunDuration() {
+    return this.getStringAttribute('max_run_duration');
+  }
+  public set maxRunDuration(value: string) {
+    this._maxRunDuration = value;
+  }
+  public resetMaxRunDuration() {
+    this._maxRunDuration = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get maxRunDurationInput() {
+    return this._maxRunDuration;
+  }
+
+  // metadata - computed: true, optional: true, required: false
+  private _metadata?: { [key: string]: string }; 
+  public get metadata() {
+    return this.getStringMapAttribute('metadata');
+  }
+  public set metadata(value: { [key: string]: string }) {
+    this._metadata = value;
+  }
+  public resetMetadata() {
+    this._metadata = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get metadataInput() {
+    return this._metadata;
+  }
+
+  // min_cpu_platform - computed: true, optional: true, required: false
+  private _minCpuPlatform?: string; 
+  public get minCpuPlatform() {
+    return this.getStringAttribute('min_cpu_platform');
+  }
+  public set minCpuPlatform(value: string) {
+    this._minCpuPlatform = value;
+  }
+  public resetMinCpuPlatform() {
+    this._minCpuPlatform = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get minCpuPlatformInput() {
+    return this._minCpuPlatform;
+  }
+
+  // node_group - computed: false, optional: true, required: false
+  private _nodeGroup?: string; 
+  public get nodeGroup() {
+    return this.getStringAttribute('node_group');
+  }
+  public set nodeGroup(value: string) {
+    this._nodeGroup = value;
+  }
+  public resetNodeGroup() {
+    this._nodeGroup = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get nodeGroupInput() {
+    return this._nodeGroup;
+  }
+
+  // oauth_scopes - computed: true, optional: true, required: false
+  private _oauthScopes?: string[]; 
+  public get oauthScopes() {
+    return cdktn.Fn.tolist(this.getListAttribute('oauth_scopes'));
+  }
+  public set oauthScopes(value: string[]) {
+    this._oauthScopes = value;
+  }
+  public resetOauthScopes() {
+    this._oauthScopes = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get oauthScopesInput() {
+    return this._oauthScopes;
+  }
+
+  // preemptible - computed: false, optional: true, required: false
+  private _preemptible?: boolean | cdktn.IResolvable; 
+  public get preemptible() {
+    return this.getBooleanAttribute('preemptible');
+  }
+  public set preemptible(value: boolean | cdktn.IResolvable) {
+    this._preemptible = value;
+  }
+  public resetPreemptible() {
+    this._preemptible = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get preemptibleInput() {
+    return this._preemptible;
+  }
+
+  // resource_labels - computed: false, optional: true, required: false
+  private _resourceLabels?: { [key: string]: string }; 
+  public get resourceLabels() {
+    return this.getStringMapAttribute('resource_labels');
+  }
+  public set resourceLabels(value: { [key: string]: string }) {
+    this._resourceLabels = value;
+  }
+  public resetResourceLabels() {
+    this._resourceLabels = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get resourceLabelsInput() {
+    return this._resourceLabels;
+  }
+
+  // resource_manager_tags - computed: false, optional: true, required: false
+  private _resourceManagerTags?: { [key: string]: string }; 
+  public get resourceManagerTags() {
+    return this.getStringMapAttribute('resource_manager_tags');
+  }
+  public set resourceManagerTags(value: { [key: string]: string }) {
+    this._resourceManagerTags = value;
+  }
+  public resetResourceManagerTags() {
+    this._resourceManagerTags = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get resourceManagerTagsInput() {
+    return this._resourceManagerTags;
+  }
+
+  // service_account - computed: true, optional: true, required: false
+  private _serviceAccount?: string; 
+  public get serviceAccount() {
+    return this.getStringAttribute('service_account');
+  }
+  public set serviceAccount(value: string) {
+    this._serviceAccount = value;
+  }
+  public resetServiceAccount() {
+    this._serviceAccount = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get serviceAccountInput() {
+    return this._serviceAccount;
+  }
+
+  // spot - computed: false, optional: true, required: false
+  private _spot?: boolean | cdktn.IResolvable; 
+  public get spot() {
+    return this.getBooleanAttribute('spot');
+  }
+  public set spot(value: boolean | cdktn.IResolvable) {
+    this._spot = value;
+  }
+  public resetSpot() {
+    this._spot = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get spotInput() {
+    return this._spot;
+  }
+
+  // storage_pools - computed: false, optional: true, required: false
+  private _storagePools?: string[]; 
+  public get storagePools() {
+    return this.getListAttribute('storage_pools');
+  }
+  public set storagePools(value: string[]) {
+    this._storagePools = value;
+  }
+  public resetStoragePools() {
+    this._storagePools = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get storagePoolsInput() {
+    return this._storagePools;
+  }
+
+  // tags - computed: false, optional: true, required: false
+  private _tags?: string[]; 
+  public get tags() {
+    return this.getListAttribute('tags');
+  }
+  public set tags(value: string[]) {
+    this._tags = value;
+  }
+  public resetTags() {
+    this._tags = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get tagsInput() {
+    return this._tags;
+  }
+
+  // advanced_machine_features - computed: false, optional: true, required: false
+  private _advancedMachineFeatures = new ContainerClusterNodeConfigAdvancedMachineFeaturesOutputReference(this, "advanced_machine_features");
+  public get advancedMachineFeatures() {
+    return this._advancedMachineFeatures;
+  }
+  public putAdvancedMachineFeatures(value: ContainerClusterNodeConfigAdvancedMachineFeatures) {
+    this._advancedMachineFeatures.internalValue = value;
+  }
+  public resetAdvancedMachineFeatures() {
+    this._advancedMachineFeatures.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get advancedMachineFeaturesInput() {
+    return this._advancedMachineFeatures.internalValue;
+  }
+
+  // boot_disk - computed: false, optional: true, required: false
+  private _bootDisk = new ContainerClusterNodeConfigBootDiskOutputReference(this, "boot_disk");
+  public get bootDisk() {
+    return this._bootDisk;
+  }
+  public putBootDisk(value: ContainerClusterNodeConfigBootDisk) {
+    this._bootDisk.internalValue = value;
+  }
+  public resetBootDisk() {
+    this._bootDisk.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get bootDiskInput() {
+    return this._bootDisk.internalValue;
+  }
+
+  // confidential_nodes - computed: false, optional: true, required: false
+  private _confidentialNodes = new ContainerClusterConfidentialNodesOutputReference(this, "confidential_nodes");
+  public get confidentialNodes() {
+    return this._confidentialNodes;
+  }
+  public putConfidentialNodes(value: ContainerClusterNodeConfigConfidentialNodes) {
+    this._confidentialNodes.internalValue = value;
+  }
+  public resetConfidentialNodes() {
+    this._confidentialNodes.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get confidentialNodesInput(): ContainerClusterNodeConfigConfidentialNodes | undefined {
+    return this._confidentialNodes.internalValue;
+  }
+
+  // containerd_config - computed: false, optional: true, required: false
+  private _containerdConfig = new ContainerClusterNodeConfigContainerdConfigOutputReference(this, "containerd_config");
+  public get containerdConfig() {
+    return this._containerdConfig;
+  }
+  public putContainerdConfig(value: ContainerClusterNodeConfigContainerdConfig) {
+    this._containerdConfig.internalValue = value;
+  }
+  public resetContainerdConfig() {
+    this._containerdConfig.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get containerdConfigInput() {
+    return this._containerdConfig.internalValue;
+  }
+
+  // ephemeral_storage_local_ssd_config - computed: false, optional: true, required: false
+  private _ephemeralStorageLocalSsdConfig = new ContainerClusterNodeConfigEphemeralStorageLocalSsdConfigOutputReference(this, "ephemeral_storage_local_ssd_config");
+  public get ephemeralStorageLocalSsdConfig() {
+    return this._ephemeralStorageLocalSsdConfig;
+  }
+  public putEphemeralStorageLocalSsdConfig(value: ContainerClusterNodeConfigEphemeralStorageLocalSsdConfig) {
+    this._ephemeralStorageLocalSsdConfig.internalValue = value;
+  }
+  public resetEphemeralStorageLocalSsdConfig() {
+    this._ephemeralStorageLocalSsdConfig.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get ephemeralStorageLocalSsdConfigInput() {
+    return this._ephemeralStorageLocalSsdConfig.internalValue;
+  }
+
+  // fast_socket - computed: false, optional: true, required: false
+  private _fastSocket = new ContainerClusterNodeConfigGvnicOutputReference(this, "fast_socket");
+  public get fastSocket() {
+    return this._fastSocket;
+  }
+  public putFastSocket(value: ContainerClusterNodeConfigFastSocket) {
+    this._fastSocket.internalValue = value;
+  }
+  public resetFastSocket() {
+    this._fastSocket.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get fastSocketInput(): ContainerClusterNodeConfigFastSocket | undefined {
+    return this._fastSocket.internalValue;
+  }
+
+  // gcfs_config - computed: false, optional: true, required: false
+  private _gcfsConfig = new ContainerClusterNodeConfigGvnicOutputReference(this, "gcfs_config");
+  public get gcfsConfig() {
+    return this._gcfsConfig;
+  }
+  public putGcfsConfig(value: ContainerClusterNodeConfigGcfsConfig) {
+    this._gcfsConfig.internalValue = value;
+  }
+  public resetGcfsConfig() {
+    this._gcfsConfig.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get gcfsConfigInput(): ContainerClusterNodeConfigGcfsConfig | undefined {
+    return this._gcfsConfig.internalValue;
+  }
+
+  // guest_accelerator - computed: false, optional: true, required: false
+  private _guestAccelerator = new ContainerClusterNodeConfigGuestAcceleratorList(this, "guest_accelerator", false);
+  public get guestAccelerator() {
+    return this._guestAccelerator;
+  }
+  public putGuestAccelerator(value: ContainerClusterNodeConfigGuestAccelerator[] | cdktn.IResolvable) {
+    this._guestAccelerator.internalValue = value;
+  }
+  public resetGuestAccelerator() {
+    this._guestAccelerator.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get guestAcceleratorInput() {
+    return this._guestAccelerator.internalValue;
+  }
+
+  // gvnic - computed: false, optional: true, required: false
+  private _gvnic = new ContainerClusterNodeConfigGvnicOutputReference(this, "gvnic");
+  public get gvnic() {
+    return this._gvnic;
+  }
+  public putGvnic(value: ContainerClusterNodeConfigGvnic) {
+    this._gvnic.internalValue = value;
+  }
+  public resetGvnic() {
+    this._gvnic.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get gvnicInput() {
+    return this._gvnic.internalValue;
+  }
+
+  // kubelet_config - computed: false, optional: true, required: false
+  private _kubeletConfig = new ContainerClusterNodeConfigKubeletConfigOutputReference(this, "kubelet_config");
+  public get kubeletConfig() {
+    return this._kubeletConfig;
+  }
+  public putKubeletConfig(value: ContainerClusterNodeConfigKubeletConfig) {
+    this._kubeletConfig.internalValue = value;
+  }
+  public resetKubeletConfig() {
+    this._kubeletConfig.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get kubeletConfigInput() {
+    return this._kubeletConfig.internalValue;
+  }
+
+  // linux_node_config - computed: false, optional: true, required: false
+  private _linuxNodeConfig = new ContainerClusterNodeConfigLinuxNodeConfigOutputReference(this, "linux_node_config");
+  public get linuxNodeConfig() {
+    return this._linuxNodeConfig;
+  }
+  public putLinuxNodeConfig(value: ContainerClusterNodeConfigLinuxNodeConfig) {
+    this._linuxNodeConfig.internalValue = value;
+  }
+  public resetLinuxNodeConfig() {
+    this._linuxNodeConfig.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get linuxNodeConfigInput() {
+    return this._linuxNodeConfig.internalValue;
+  }
+
+  // local_nvme_ssd_block_config - computed: false, optional: true, required: false
+  private _localNvmeSsdBlockConfig = new ContainerClusterNodeConfigLocalNvmeSsdBlockConfigOutputReference(this, "local_nvme_ssd_block_config");
+  public get localNvmeSsdBlockConfig() {
+    return this._localNvmeSsdBlockConfig;
+  }
+  public putLocalNvmeSsdBlockConfig(value: ContainerClusterNodeConfigLocalNvmeSsdBlockConfig) {
+    this._localNvmeSsdBlockConfig.internalValue = value;
+  }
+  public resetLocalNvmeSsdBlockConfig() {
+    this._localNvmeSsdBlockConfig.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get localNvmeSsdBlockConfigInput() {
+    return this._localNvmeSsdBlockConfig.internalValue;
+  }
+
+  // node_image_config - computed: false, optional: true, required: false
+  private _nodeImageConfig = new ContainerClusterNodeConfigNodeImageConfigList(this, "node_image_config", false);
+  public get nodeImageConfig() {
+    return this._nodeImageConfig;
+  }
+  public putNodeImageConfig(value: ContainerClusterNodeConfigNodeImageConfig[] | cdktn.IResolvable) {
+    this._nodeImageConfig.internalValue = value;
+  }
+  public resetNodeImageConfig() {
+    this._nodeImageConfig.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get nodeImageConfigInput() {
+    return this._nodeImageConfig.internalValue;
+  }
+
+  // reservation_affinity - computed: false, optional: true, required: false
+  private _reservationAffinity = new ContainerClusterNodeConfigReservationAffinityOutputReference(this, "reservation_affinity");
+  public get reservationAffinity() {
+    return this._reservationAffinity;
+  }
+  public putReservationAffinity(value: ContainerClusterNodeConfigReservationAffinity) {
+    this._reservationAffinity.internalValue = value;
+  }
+  public resetReservationAffinity() {
+    this._reservationAffinity.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get reservationAffinityInput() {
+    return this._reservationAffinity.internalValue;
+  }
+
+  // sandbox_config - computed: false, optional: true, required: false
+  private _sandboxConfig = new ContainerClusterNodeConfigSandboxConfigOutputReference(this, "sandbox_config");
+  public get sandboxConfig() {
+    return this._sandboxConfig;
+  }
+  public putSandboxConfig(value: ContainerClusterNodeConfigSandboxConfig) {
+    this._sandboxConfig.internalValue = value;
+  }
+  public resetSandboxConfig() {
+    this._sandboxConfig.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get sandboxConfigInput() {
+    return this._sandboxConfig.internalValue;
+  }
+
+  // secondary_boot_disks - computed: false, optional: true, required: false
+  private _secondaryBootDisks = new ContainerClusterNodeConfigSecondaryBootDisksList(this, "secondary_boot_disks", false);
+  public get secondaryBootDisks() {
+    return this._secondaryBootDisks;
+  }
+  public putSecondaryBootDisks(value: ContainerClusterNodeConfigSecondaryBootDisks[] | cdktn.IResolvable) {
+    this._secondaryBootDisks.internalValue = value;
+  }
+  public resetSecondaryBootDisks() {
+    this._secondaryBootDisks.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get secondaryBootDisksInput() {
+    return this._secondaryBootDisks.internalValue;
+  }
+
+  // shielded_instance_config - computed: false, optional: true, required: false
+  private _shieldedInstanceConfig = new ContainerClusterNodeConfigShieldedInstanceConfigOutputReference(this, "shielded_instance_config");
+  public get shieldedInstanceConfig() {
+    return this._shieldedInstanceConfig;
+  }
+  public putShieldedInstanceConfig(value: ContainerClusterNodeConfigShieldedInstanceConfig) {
+    this._shieldedInstanceConfig.internalValue = value;
+  }
+  public resetShieldedInstanceConfig() {
+    this._shieldedInstanceConfig.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get shieldedInstanceConfigInput() {
+    return this._shieldedInstanceConfig.internalValue;
+  }
+
+  // sole_tenant_config - computed: false, optional: true, required: false
+  private _soleTenantConfig = new ContainerClusterNodeConfigSoleTenantConfigOutputReference(this, "sole_tenant_config");
+  public get soleTenantConfig() {
+    return this._soleTenantConfig;
+  }
+  public putSoleTenantConfig(value: ContainerClusterNodeConfigSoleTenantConfig) {
+    this._soleTenantConfig.internalValue = value;
+  }
+  public resetSoleTenantConfig() {
+    this._soleTenantConfig.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get soleTenantConfigInput() {
+    return this._soleTenantConfig.internalValue;
+  }
+
+  // taint - computed: false, optional: true, required: false
+  private _taint = new ContainerClusterNodeConfigTaintList(this, "taint", false);
+  public get taint() {
+    return this._taint;
+  }
+  public putTaint(value: ContainerClusterNodeConfigTaint[] | cdktn.IResolvable) {
+    this._taint.internalValue = value;
+  }
+  public resetTaint() {
+    this._taint.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get taintInput() {
+    return this._taint.internalValue;
+  }
+
+  // taint_config - computed: false, optional: true, required: false
+  private _taintConfig = new ContainerClusterNodeConfigTaintConfigOutputReference(this, "taint_config");
+  public get taintConfig() {
+    return this._taintConfig;
+  }
+  public putTaintConfig(value: ContainerClusterNodeConfigTaintConfig) {
+    this._taintConfig.internalValue = value;
+  }
+  public resetTaintConfig() {
+    this._taintConfig.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get taintConfigInput() {
+    return this._taintConfig.internalValue;
+  }
+
+  // windows_node_config - computed: false, optional: true, required: false
+  private _windowsNodeConfig = new ContainerClusterNodeConfigWindowsNodeConfigOutputReference(this, "windows_node_config");
+  public get windowsNodeConfig() {
+    return this._windowsNodeConfig;
+  }
+  public putWindowsNodeConfig(value: ContainerClusterNodeConfigWindowsNodeConfig) {
+    this._windowsNodeConfig.internalValue = value;
+  }
+  public resetWindowsNodeConfig() {
+    this._windowsNodeConfig.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get windowsNodeConfigInput() {
+    return this._windowsNodeConfig.internalValue;
+  }
+
+  // workload_metadata_config - computed: false, optional: true, required: false
+  private _workloadMetadataConfig = new ContainerClusterAnonymousAuthenticationConfigOutputReference(this, "workload_metadata_config");
+  public get workloadMetadataConfig() {
+    return this._workloadMetadataConfig;
+  }
+  public putWorkloadMetadataConfig(value: ContainerClusterNodeConfigWorkloadMetadataConfig) {
+    this._workloadMetadataConfig.internalValue = value;
+  }
+  public resetWorkloadMetadataConfig() {
+    this._workloadMetadataConfig.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get workloadMetadataConfigInput(): ContainerClusterNodeConfigWorkloadMetadataConfig | undefined {
+    return this._workloadMetadataConfig.internalValue;
+  }
+}
+export interface ContainerClusterNodeCreationConfig {
+  /**
+  * NodeCreationMode defines the settings of node creation mode.
+  *  Accepted values are:
+  * * VIA_KUBELET: Kubelet registers itself.
+  * * VIA_CONTROL_PLANE: gcp-controller-manager automatically creates the node object after CSR approval.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/container_cluster#node_creation_mode ContainerCluster#node_creation_mode}
+  */
+  readonly nodeCreationMode: string;
+}
+
+export function containerClusterNodeCreationConfigToTerraform(struct?: ContainerClusterNodeCreationConfigOutputReference | ContainerClusterNodeCreationConfig): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+    node_creation_mode: cdktn.stringToTerraform(struct!.nodeCreationMode),
+  }
+}
+
+
+export function containerClusterNodeCreationConfigToHclTerraform(struct?: ContainerClusterNodeCreationConfigOutputReference | ContainerClusterNodeCreationConfig): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+    node_creation_mode: {
+      value: cdktn.stringToHclTerraform(struct!.nodeCreationMode),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+  };
+
+  // remove undefined attributes
+  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+}
+
+export class ContainerClusterNodeCreationConfigOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
+    super(terraformResource, terraformAttribute, false, 0);
+  }
+
+  public get internalValue(): ContainerClusterNodeCreationConfig | undefined {
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    if (this._nodeCreationMode !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.nodeCreationMode = this._nodeCreationMode;
+    }
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: ContainerClusterNodeCreationConfig | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this._nodeCreationMode = undefined;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this._nodeCreationMode = value.nodeCreationMode;
+    }
+  }
+
+  // node_creation_mode - computed: false, optional: false, required: true
+  private _nodeCreationMode?: string; 
+  public get nodeCreationMode() {
+    return this.getStringAttribute('node_creation_mode');
+  }
+  public set nodeCreationMode(value: string) {
+    this._nodeCreationMode = value;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get nodeCreationModeInput() {
+    return this._nodeCreationMode;
+  }
+}
+export interface ContainerClusterNodePoolAutoscaling {
+  /**
+  * Location policy specifies the algorithm used when scaling-up the node pool. "BALANCED" - Is a best effort policy that aims to balance the sizes of available zones. "ANY" - Instructs the cluster autoscaler to prioritize utilization of unused reservations, and reduces preemption risk for Spot VMs.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/container_cluster#location_policy ContainerCluster#location_policy}
+  */
+  readonly locationPolicy?: string;
+  /**
+  * Maximum number of nodes per zone in the node pool. Must be >= min_node_count. Cannot be used with total limits.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/container_cluster#max_node_count ContainerCluster#max_node_count}
+  */
+  readonly maxNodeCount?: number;
+  /**
+  * Minimum number of nodes per zone in the node pool. Must be >=0 and <= max_node_count. Cannot be used with total limits.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/container_cluster#min_node_count ContainerCluster#min_node_count}
+  */
+  readonly minNodeCount?: number;
+  /**
+  * Maximum number of all nodes in the node pool. Must be >= total_min_node_count. Cannot be used with per zone limits.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/container_cluster#total_max_node_count ContainerCluster#total_max_node_count}
+  */
+  readonly totalMaxNodeCount?: number;
+  /**
+  * Minimum number of all nodes in the node pool. Must be >=0 and <= total_max_node_count. Cannot be used with per zone limits.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/container_cluster#total_min_node_count ContainerCluster#total_min_node_count}
+  */
+  readonly totalMinNodeCount?: number;
+}
+
+export function containerClusterNodePoolAutoscalingToTerraform(struct?: ContainerClusterNodePoolAutoscalingOutputReference | ContainerClusterNodePoolAutoscaling): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+    location_policy: cdktn.stringToTerraform(struct!.locationPolicy),
+    max_node_count: cdktn.numberToTerraform(struct!.maxNodeCount),
+    min_node_count: cdktn.numberToTerraform(struct!.minNodeCount),
+    total_max_node_count: cdktn.numberToTerraform(struct!.totalMaxNodeCount),
+    total_min_node_count: cdktn.numberToTerraform(struct!.totalMinNodeCount),
+  }
+}
+
+
+export function containerClusterNodePoolAutoscalingToHclTerraform(struct?: ContainerClusterNodePoolAutoscalingOutputReference | ContainerClusterNodePoolAutoscaling): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+    location_policy: {
+      value: cdktn.stringToHclTerraform(struct!.locationPolicy),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    max_node_count: {
+      value: cdktn.numberToHclTerraform(struct!.maxNodeCount),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "number",
+    },
+    min_node_count: {
+      value: cdktn.numberToHclTerraform(struct!.minNodeCount),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "number",
+    },
+    total_max_node_count: {
+      value: cdktn.numberToHclTerraform(struct!.totalMaxNodeCount),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "number",
+    },
+    total_min_node_count: {
+      value: cdktn.numberToHclTerraform(struct!.totalMinNodeCount),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "number",
+    },
+  };
+
+  // remove undefined attributes
+  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+}
+
+export class ContainerClusterNodePoolAutoscalingOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
+    super(terraformResource, terraformAttribute, false, 0);
+  }
+
+  public get internalValue(): ContainerClusterNodePoolAutoscaling | undefined {
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    if (this._locationPolicy !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.locationPolicy = this._locationPolicy;
+    }
+    if (this._maxNodeCount !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.maxNodeCount = this._maxNodeCount;
+    }
+    if (this._minNodeCount !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.minNodeCount = this._minNodeCount;
+    }
+    if (this._totalMaxNodeCount !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.totalMaxNodeCount = this._totalMaxNodeCount;
+    }
+    if (this._totalMinNodeCount !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.totalMinNodeCount = this._totalMinNodeCount;
+    }
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: ContainerClusterNodePoolAutoscaling | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this._locationPolicy = undefined;
+      this._maxNodeCount = undefined;
+      this._minNodeCount = undefined;
+      this._totalMaxNodeCount = undefined;
+      this._totalMinNodeCount = undefined;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this._locationPolicy = value.locationPolicy;
+      this._maxNodeCount = value.maxNodeCount;
+      this._minNodeCount = value.minNodeCount;
+      this._totalMaxNodeCount = value.totalMaxNodeCount;
+      this._totalMinNodeCount = value.totalMinNodeCount;
+    }
+  }
+
+  // location_policy - computed: true, optional: true, required: false
+  private _locationPolicy?: string; 
+  public get locationPolicy() {
+    return this.getStringAttribute('location_policy');
+  }
+  public set locationPolicy(value: string) {
+    this._locationPolicy = value;
+  }
+  public resetLocationPolicy() {
+    this._locationPolicy = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get locationPolicyInput() {
+    return this._locationPolicy;
+  }
+
+  // max_node_count - computed: false, optional: true, required: false
+  private _maxNodeCount?: number; 
+  public get maxNodeCount() {
+    return this.getNumberAttribute('max_node_count');
+  }
+  public set maxNodeCount(value: number) {
+    this._maxNodeCount = value;
+  }
+  public resetMaxNodeCount() {
+    this._maxNodeCount = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get maxNodeCountInput() {
+    return this._maxNodeCount;
+  }
+
+  // min_node_count - computed: false, optional: true, required: false
+  private _minNodeCount?: number; 
+  public get minNodeCount() {
+    return this.getNumberAttribute('min_node_count');
+  }
+  public set minNodeCount(value: number) {
+    this._minNodeCount = value;
+  }
+  public resetMinNodeCount() {
+    this._minNodeCount = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get minNodeCountInput() {
+    return this._minNodeCount;
+  }
+
+  // total_max_node_count - computed: false, optional: true, required: false
+  private _totalMaxNodeCount?: number; 
+  public get totalMaxNodeCount() {
+    return this.getNumberAttribute('total_max_node_count');
+  }
+  public set totalMaxNodeCount(value: number) {
+    this._totalMaxNodeCount = value;
+  }
+  public resetTotalMaxNodeCount() {
+    this._totalMaxNodeCount = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get totalMaxNodeCountInput() {
+    return this._totalMaxNodeCount;
+  }
+
+  // total_min_node_count - computed: false, optional: true, required: false
+  private _totalMinNodeCount?: number; 
+  public get totalMinNodeCount() {
+    return this.getNumberAttribute('total_min_node_count');
+  }
+  public set totalMinNodeCount(value: number) {
+    this._totalMinNodeCount = value;
+  }
+  public resetTotalMinNodeCount() {
+    this._totalMinNodeCount = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get totalMinNodeCountInput() {
+    return this._totalMinNodeCount;
+  }
+}
+export interface ContainerClusterNodePoolBestEffortProvisioning {
+  /**
+  * Whether node pool creation ignores non-fatal errors like stockout to provision as many nodes as possible, eventually bringing up the target number of nodes.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/container_cluster#enabled ContainerCluster#enabled}
+  */
+  readonly enabled: boolean | cdktn.IResolvable;
+  /**
+  * Minimum number of nodes that must be provisioned for the creation to be considered successful. Can only be set when enabled is true.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/container_cluster#min_provision_nodes ContainerCluster#min_provision_nodes}
+  */
+  readonly minProvisionNodes?: number;
+}
+
+export function containerClusterNodePoolBestEffortProvisioningToTerraform(struct?: ContainerClusterNodePoolBestEffortProvisioningOutputReference | ContainerClusterNodePoolBestEffortProvisioning): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+    enabled: cdktn.booleanToTerraform(struct!.enabled),
+    min_provision_nodes: cdktn.numberToTerraform(struct!.minProvisionNodes),
+  }
+}
+
+
+export function containerClusterNodePoolBestEffortProvisioningToHclTerraform(struct?: ContainerClusterNodePoolBestEffortProvisioningOutputReference | ContainerClusterNodePoolBestEffortProvisioning): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+    enabled: {
+      value: cdktn.booleanToHclTerraform(struct!.enabled),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "boolean",
+    },
+    min_provision_nodes: {
+      value: cdktn.numberToHclTerraform(struct!.minProvisionNodes),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "number",
+    },
+  };
+
+  // remove undefined attributes
+  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+}
+
+export class ContainerClusterNodePoolBestEffortProvisioningOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
+    super(terraformResource, terraformAttribute, false, 0);
+  }
+
+  public get internalValue(): ContainerClusterNodePoolBestEffortProvisioning | undefined {
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    if (this._enabled !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.enabled = this._enabled;
+    }
+    if (this._minProvisionNodes !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.minProvisionNodes = this._minProvisionNodes;
+    }
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: ContainerClusterNodePoolBestEffortProvisioning | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this._enabled = undefined;
+      this._minProvisionNodes = undefined;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this._enabled = value.enabled;
+      this._minProvisionNodes = value.minProvisionNodes;
+    }
+  }
+
+  // enabled - computed: false, optional: false, required: true
+  private _enabled?: boolean | cdktn.IResolvable; 
+  public get enabled() {
+    return this.getBooleanAttribute('enabled');
+  }
+  public set enabled(value: boolean | cdktn.IResolvable) {
+    this._enabled = value;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get enabledInput() {
+    return this._enabled;
+  }
+
+  // min_provision_nodes - computed: false, optional: true, required: false
+  private _minProvisionNodes?: number; 
+  public get minProvisionNodes() {
+    return this.getNumberAttribute('min_provision_nodes');
+  }
+  public set minProvisionNodes(value: number) {
+    this._minProvisionNodes = value;
+  }
+  public resetMinProvisionNodes() {
+    this._minProvisionNodes = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get minProvisionNodesInput() {
+    return this._minProvisionNodes;
+  }
+}
+export interface ContainerClusterNodePoolMaintenancePolicyExclusionUntilEndOfSupport {
+  /**
+  * Whether to enable the maintenance exclusion until the end of support for this NodePool.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/container_cluster#enabled ContainerCluster#enabled}
+  */
+  readonly enabled?: boolean | cdktn.IResolvable;
+}
+
+export function containerClusterNodePoolMaintenancePolicyExclusionUntilEndOfSupportToTerraform(struct?: ContainerClusterNodePoolMaintenancePolicyExclusionUntilEndOfSupport | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+    enabled: cdktn.booleanToTerraform(struct!.enabled),
+  }
+}
+
+
+export function containerClusterNodePoolMaintenancePolicyExclusionUntilEndOfSupportToHclTerraform(struct?: ContainerClusterNodePoolMaintenancePolicyExclusionUntilEndOfSupport | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+    enabled: {
+      value: cdktn.booleanToHclTerraform(struct!.enabled),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "boolean",
+    },
+  };
+
+  // remove undefined attributes
+  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+}
+
+export class ContainerClusterNodePoolMaintenancePolicyExclusionUntilEndOfSupportOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+  private resolvableValue?: cdktn.IResolvable;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param complexObjectIndex the index of this item in the list
+  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
+    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
+  }
+
+  public get internalValue(): ContainerClusterNodePoolMaintenancePolicyExclusionUntilEndOfSupport | cdktn.IResolvable | undefined {
+    if (this.resolvableValue) {
+      return this.resolvableValue;
+    }
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    if (this._enabled !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.enabled = this._enabled;
+    }
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: ContainerClusterNodePoolMaintenancePolicyExclusionUntilEndOfSupport | cdktn.IResolvable | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this.resolvableValue = undefined;
+      this._enabled = undefined;
+    }
+    else if (cdktn.Tokenization.isResolvable(value)) {
+      this.isEmptyObject = false;
+      this.resolvableValue = value;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this.resolvableValue = undefined;
+      this._enabled = value.enabled;
+    }
+  }
+
+  // enabled - computed: false, optional: true, required: false
+  private _enabled?: boolean | cdktn.IResolvable; 
+  public get enabled() {
+    return this.getBooleanAttribute('enabled');
+  }
+  public set enabled(value: boolean | cdktn.IResolvable) {
+    this._enabled = value;
+  }
+  public resetEnabled() {
+    this._enabled = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get enabledInput() {
+    return this._enabled;
+  }
+
+  // end_time - computed: true, optional: false, required: false
+  public get endTime() {
+    return this.getStringAttribute('end_time');
+  }
+
+  // start_time - computed: true, optional: false, required: false
+  public get startTime() {
+    return this.getStringAttribute('start_time');
+  }
+}
+
+export class ContainerClusterNodePoolMaintenancePolicyExclusionUntilEndOfSupportList extends cdktn.ComplexList {
+  public internalValue? : ContainerClusterNodePoolMaintenancePolicyExclusionUntilEndOfSupport[] | cdktn.IResolvable
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
+  */
+  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
+    super(terraformResource, terraformAttribute, wrapsSet);
+  }
+
+  /**
+  * @param index the index of the item to return
+  */
+  public get(index: number): ContainerClusterNodePoolMaintenancePolicyExclusionUntilEndOfSupportOutputReference {
+    return new ContainerClusterNodePoolMaintenancePolicyExclusionUntilEndOfSupportOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
+  }
+}
+export interface ContainerClusterNodePoolMaintenancePolicy {
+  /**
+  * exclusion_until_end_of_support block
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/container_cluster#exclusion_until_end_of_support ContainerCluster#exclusion_until_end_of_support}
+  */
+  readonly exclusionUntilEndOfSupport?: ContainerClusterNodePoolMaintenancePolicyExclusionUntilEndOfSupport[] | cdktn.IResolvable;
+}
+
+export function containerClusterNodePoolMaintenancePolicyToTerraform(struct?: ContainerClusterNodePoolMaintenancePolicy | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+    exclusion_until_end_of_support: cdktn.listMapper(containerClusterNodePoolMaintenancePolicyExclusionUntilEndOfSupportToTerraform, true)(struct!.exclusionUntilEndOfSupport),
+  }
+}
+
+
+export function containerClusterNodePoolMaintenancePolicyToHclTerraform(struct?: ContainerClusterNodePoolMaintenancePolicy | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+    exclusion_until_end_of_support: {
+      value: cdktn.listMapperHcl(containerClusterNodePoolMaintenancePolicyExclusionUntilEndOfSupportToHclTerraform, true)(struct!.exclusionUntilEndOfSupport),
+      isBlock: true,
+      type: "list",
+      storageClassType: "ContainerClusterNodePoolMaintenancePolicyExclusionUntilEndOfSupportList",
+    },
+  };
+
+  // remove undefined attributes
+  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+}
+
+export class ContainerClusterNodePoolMaintenancePolicyOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+  private resolvableValue?: cdktn.IResolvable;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param complexObjectIndex the index of this item in the list
+  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
+    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
+  }
+
+  public get internalValue(): ContainerClusterNodePoolMaintenancePolicy | cdktn.IResolvable | undefined {
+    if (this.resolvableValue) {
+      return this.resolvableValue;
+    }
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    if (this._exclusionUntilEndOfSupport?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.exclusionUntilEndOfSupport = this._exclusionUntilEndOfSupport?.internalValue;
+    }
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: ContainerClusterNodePoolMaintenancePolicy | cdktn.IResolvable | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this.resolvableValue = undefined;
+      this._exclusionUntilEndOfSupport.internalValue = undefined;
+    }
+    else if (cdktn.Tokenization.isResolvable(value)) {
+      this.isEmptyObject = false;
+      this.resolvableValue = value;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this.resolvableValue = undefined;
+      this._exclusionUntilEndOfSupport.internalValue = value.exclusionUntilEndOfSupport;
+    }
+  }
+
+  // exclusion_until_end_of_support - computed: false, optional: true, required: false
+  private _exclusionUntilEndOfSupport = new ContainerClusterNodePoolMaintenancePolicyExclusionUntilEndOfSupportList(this, "exclusion_until_end_of_support", false);
+  public get exclusionUntilEndOfSupport() {
+    return this._exclusionUntilEndOfSupport;
+  }
+  public putExclusionUntilEndOfSupport(value: ContainerClusterNodePoolMaintenancePolicyExclusionUntilEndOfSupport[] | cdktn.IResolvable) {
+    this._exclusionUntilEndOfSupport.internalValue = value;
+  }
+  public resetExclusionUntilEndOfSupport() {
+    this._exclusionUntilEndOfSupport.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get exclusionUntilEndOfSupportInput() {
+    return this._exclusionUntilEndOfSupport.internalValue;
+  }
+}
+
+export class ContainerClusterNodePoolMaintenancePolicyList extends cdktn.ComplexList {
+  public internalValue? : ContainerClusterNodePoolMaintenancePolicy[] | cdktn.IResolvable
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
+  */
+  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
+    super(terraformResource, terraformAttribute, wrapsSet);
+  }
+
+  /**
+  * @param index the index of the item to return
+  */
+  public get(index: number): ContainerClusterNodePoolMaintenancePolicyOutputReference {
+    return new ContainerClusterNodePoolMaintenancePolicyOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
+  }
+}
+export interface ContainerClusterNodePoolManagement {
+  /**
+  * Whether the nodes will be automatically repaired. Enabled by default.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/container_cluster#auto_repair ContainerCluster#auto_repair}
+  */
+  readonly autoRepair?: boolean | cdktn.IResolvable;
+  /**
+  * Whether the nodes will be automatically upgraded. Enabled by default.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/container_cluster#auto_upgrade ContainerCluster#auto_upgrade}
+  */
+  readonly autoUpgrade?: boolean | cdktn.IResolvable;
+}
+
+export function containerClusterNodePoolManagementToTerraform(struct?: ContainerClusterNodePoolManagementOutputReference | ContainerClusterNodePoolManagement): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+    auto_repair: cdktn.booleanToTerraform(struct!.autoRepair),
+    auto_upgrade: cdktn.booleanToTerraform(struct!.autoUpgrade),
+  }
+}
+
+
+export function containerClusterNodePoolManagementToHclTerraform(struct?: ContainerClusterNodePoolManagementOutputReference | ContainerClusterNodePoolManagement): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+    auto_repair: {
+      value: cdktn.booleanToHclTerraform(struct!.autoRepair),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "boolean",
+    },
+    auto_upgrade: {
+      value: cdktn.booleanToHclTerraform(struct!.autoUpgrade),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "boolean",
+    },
+  };
+
+  // remove undefined attributes
+  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+}
+
+export class ContainerClusterNodePoolManagementOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
+    super(terraformResource, terraformAttribute, false, 0);
+  }
+
+  public get internalValue(): ContainerClusterNodePoolManagement | undefined {
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    if (this._autoRepair !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.autoRepair = this._autoRepair;
+    }
+    if (this._autoUpgrade !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.autoUpgrade = this._autoUpgrade;
+    }
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: ContainerClusterNodePoolManagement | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this._autoRepair = undefined;
+      this._autoUpgrade = undefined;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this._autoRepair = value.autoRepair;
+      this._autoUpgrade = value.autoUpgrade;
+    }
+  }
+
+  // auto_repair - computed: false, optional: true, required: false
+  private _autoRepair?: boolean | cdktn.IResolvable; 
+  public get autoRepair() {
+    return this.getBooleanAttribute('auto_repair');
+  }
+  public set autoRepair(value: boolean | cdktn.IResolvable) {
+    this._autoRepair = value;
+  }
+  public resetAutoRepair() {
+    this._autoRepair = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get autoRepairInput() {
+    return this._autoRepair;
+  }
+
+  // auto_upgrade - computed: false, optional: true, required: false
+  private _autoUpgrade?: boolean | cdktn.IResolvable; 
+  public get autoUpgrade() {
+    return this.getBooleanAttribute('auto_upgrade');
+  }
+  public set autoUpgrade(value: boolean | cdktn.IResolvable) {
+    this._autoUpgrade = value;
+  }
+  public resetAutoUpgrade() {
+    this._autoUpgrade = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get autoUpgradeInput() {
+    return this._autoUpgrade;
   }
 }

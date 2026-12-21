@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.networkServicesGateway.NetworkServicesGateway.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkservicesgateway"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkservices/v23/networkservicesgateway"
 
 networkservicesgateway.NewNetworkServicesGateway(scope Construct, id *string, config NetworkServicesGatewayConfig) NetworkServicesGateway
 ```
@@ -595,7 +595,7 @@ func ResetTimeouts()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.networkServicesGateway.NetworkServicesGateway.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkservicesgateway"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkservices/v23/networkservicesgateway"
 
 networkservicesgateway.NetworkServicesGateway_IsConstruct(x interface{}) *bool
 ```
@@ -627,7 +627,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.networkServicesGateway.NetworkServicesGateway.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkservicesgateway"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkservices/v23/networkservicesgateway"
 
 networkservicesgateway.NetworkServicesGateway_IsTerraformElement(x interface{}) *bool
 ```
@@ -641,7 +641,7 @@ networkservicesgateway.NetworkServicesGateway_IsTerraformElement(x interface{}) 
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.networkServicesGateway.NetworkServicesGateway.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkservicesgateway"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkservices/v23/networkservicesgateway"
 
 networkservicesgateway.NetworkServicesGateway_IsTerraformResource(x interface{}) *bool
 ```
@@ -655,7 +655,7 @@ networkservicesgateway.NetworkServicesGateway_IsTerraformResource(x interface{})
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.networkServicesGateway.NetworkServicesGateway.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkservicesgateway"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkservices/v23/networkservicesgateway"
 
 networkservicesgateway.NetworkServicesGateway_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1445,7 +1445,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.networkServicesGateway.NetworkServicesGatewayConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkservicesgateway"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkservices/v23/networkservicesgateway"
 
 &networkservicesgateway.NetworkServicesGatewayConfig {
 	Connection: interface{},
@@ -1477,7 +1477,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkservicesg
 	Scope: *string,
 	ServerTlsPolicy: *string,
 	Subnetwork: *string,
-	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/google/v22.networkServicesGateway.NetworkServicesGatewayTimeouts,
+	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/networkservices/v23.networkServicesGateway.NetworkServicesGatewayTimeouts,
 }
 ```
 
@@ -1969,7 +1969,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.networkServicesGateway.NetworkServicesGatewayTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkservicesgateway"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkservices/v23/networkservicesgateway"
 
 &networkservicesgateway.NetworkServicesGatewayTimeouts {
 	Create: *string,
@@ -2031,7 +2031,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.networkServicesGateway.NetworkServicesGatewayTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkservicesgateway"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkservices/v23/networkservicesgateway"
 
 networkservicesgateway.NewNetworkServicesGatewayTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) NetworkServicesGatewayTimeoutsOutputReference
 ```

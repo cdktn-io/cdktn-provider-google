@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleBigqueryDatasetIamPolicy.DataGoogleBigqueryDatasetIamPolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglebigquerydatasetiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigquery/v23/datagooglebigquerydatasetiampolicy"
 
 datagooglebigquerydatasetiampolicy.NewDataGoogleBigqueryDatasetIamPolicy(scope Construct, id *string, config DataGoogleBigqueryDatasetIamPolicyConfig) DataGoogleBigqueryDatasetIamPolicy
 ```
@@ -347,7 +347,7 @@ func ResetProject()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.dataGoogleBigqueryDatasetIamPolicy.DataGoogleBigqueryDatasetIamPolicy.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglebigquerydatasetiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigquery/v23/datagooglebigquerydatasetiampolicy"
 
 datagooglebigquerydatasetiampolicy.DataGoogleBigqueryDatasetIamPolicy_IsConstruct(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.dataGoogleBigqueryDatasetIamPolicy.DataGoogleBigqueryDatasetIamPolicy.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglebigquerydatasetiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigquery/v23/datagooglebigquerydatasetiampolicy"
 
 datagooglebigquerydatasetiampolicy.DataGoogleBigqueryDatasetIamPolicy_IsTerraformElement(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ datagooglebigquerydatasetiampolicy.DataGoogleBigqueryDatasetIamPolicy_IsTerrafor
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-google.dataGoogleBigqueryDatasetIamPolicy.DataGoogleBigqueryDatasetIamPolicy.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglebigquerydatasetiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigquery/v23/datagooglebigquerydatasetiampolicy"
 
 datagooglebigquerydatasetiampolicy.DataGoogleBigqueryDatasetIamPolicy_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -407,7 +407,7 @@ datagooglebigquerydatasetiampolicy.DataGoogleBigqueryDatasetIamPolicy_IsTerrafor
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.dataGoogleBigqueryDatasetIamPolicy.DataGoogleBigqueryDatasetIamPolicy.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglebigquerydatasetiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigquery/v23/datagooglebigquerydatasetiampolicy"
 
 datagooglebigquerydatasetiampolicy.DataGoogleBigqueryDatasetIamPolicy_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -702,7 +702,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dataGoogleBigqueryDatasetIamPolicy.DataGoogleBigqueryDatasetIamPolicyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglebigquerydatasetiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigquery/v23/datagooglebigquerydatasetiampolicy"
 
 &datagooglebigquerydatasetiampolicy.DataGoogleBigqueryDatasetIamPolicyConfig {
 	Connection: interface{},

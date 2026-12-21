@@ -249,162 +249,21 @@ export interface MigrationCenterReportSummaryAllAssetsStatsMemoryBytesHistogramB
 }
 
 export function migrationCenterReportSummaryAllAssetsStatsMemoryBytesHistogramBucketsToTerraform(struct?: MigrationCenterReportSummaryAllAssetsStatsMemoryBytesHistogramBuckets): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return migrationCenterReportSummaryAllAssetsStatsCoreCountHistogramBucketsToTerraform(struct);
 }
-
 
 export function migrationCenterReportSummaryAllAssetsStatsMemoryBytesHistogramBucketsToHclTerraform(struct?: MigrationCenterReportSummaryAllAssetsStatsMemoryBytesHistogramBuckets): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class MigrationCenterReportSummaryAllAssetsStatsMemoryBytesHistogramBucketsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): MigrationCenterReportSummaryAllAssetsStatsMemoryBytesHistogramBuckets | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MigrationCenterReportSummaryAllAssetsStatsMemoryBytesHistogramBuckets | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // count - computed: true, optional: false, required: false
-  public get count() {
-    return this.getStringAttribute('count');
-  }
-
-  // lower_bound - computed: true, optional: false, required: false
-  public get lowerBound() {
-    return this.getStringAttribute('lower_bound');
-  }
-
-  // upper_bound - computed: true, optional: false, required: false
-  public get upperBound() {
-    return this.getStringAttribute('upper_bound');
-  }
-}
-
-export class MigrationCenterReportSummaryAllAssetsStatsMemoryBytesHistogramBucketsList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): MigrationCenterReportSummaryAllAssetsStatsMemoryBytesHistogramBucketsOutputReference {
-    return new MigrationCenterReportSummaryAllAssetsStatsMemoryBytesHistogramBucketsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return migrationCenterReportSummaryAllAssetsStatsCoreCountHistogramBucketsToHclTerraform(struct);
 }
 export interface MigrationCenterReportSummaryAllAssetsStatsMemoryBytesHistogram {
 }
 
 export function migrationCenterReportSummaryAllAssetsStatsMemoryBytesHistogramToTerraform(struct?: MigrationCenterReportSummaryAllAssetsStatsMemoryBytesHistogram): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return migrationCenterReportSummaryAllAssetsStatsCoreCountHistogramToTerraform(struct);
 }
-
 
 export function migrationCenterReportSummaryAllAssetsStatsMemoryBytesHistogramToHclTerraform(struct?: MigrationCenterReportSummaryAllAssetsStatsMemoryBytesHistogram): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class MigrationCenterReportSummaryAllAssetsStatsMemoryBytesHistogramOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): MigrationCenterReportSummaryAllAssetsStatsMemoryBytesHistogram | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MigrationCenterReportSummaryAllAssetsStatsMemoryBytesHistogram | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // buckets - computed: true, optional: false, required: false
-  private _buckets = new MigrationCenterReportSummaryAllAssetsStatsMemoryBytesHistogramBucketsList(this, "buckets", false);
-  public get buckets() {
-    return this._buckets;
-  }
-}
-
-export class MigrationCenterReportSummaryAllAssetsStatsMemoryBytesHistogramList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): MigrationCenterReportSummaryAllAssetsStatsMemoryBytesHistogramOutputReference {
-    return new MigrationCenterReportSummaryAllAssetsStatsMemoryBytesHistogramOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return migrationCenterReportSummaryAllAssetsStatsCoreCountHistogramToHclTerraform(struct);
 }
 export interface MigrationCenterReportSummaryAllAssetsStatsMemoryUtilizationChart {
 }
@@ -646,398 +505,51 @@ export interface MigrationCenterReportSummaryAllAssetsStatsSoftwareInstancesData
 }
 
 export function migrationCenterReportSummaryAllAssetsStatsSoftwareInstancesDataPointsToTerraform(struct?: MigrationCenterReportSummaryAllAssetsStatsSoftwareInstancesDataPoints): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return migrationCenterReportSummaryAllAssetsStatsOperatingSystemDataPointsToTerraform(struct);
 }
-
 
 export function migrationCenterReportSummaryAllAssetsStatsSoftwareInstancesDataPointsToHclTerraform(struct?: MigrationCenterReportSummaryAllAssetsStatsSoftwareInstancesDataPoints): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class MigrationCenterReportSummaryAllAssetsStatsSoftwareInstancesDataPointsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): MigrationCenterReportSummaryAllAssetsStatsSoftwareInstancesDataPoints | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MigrationCenterReportSummaryAllAssetsStatsSoftwareInstancesDataPoints | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // label - computed: true, optional: false, required: false
-  public get label() {
-    return this.getStringAttribute('label');
-  }
-
-  // value - computed: true, optional: false, required: false
-  public get value() {
-    return this.getNumberAttribute('value');
-  }
-}
-
-export class MigrationCenterReportSummaryAllAssetsStatsSoftwareInstancesDataPointsList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): MigrationCenterReportSummaryAllAssetsStatsSoftwareInstancesDataPointsOutputReference {
-    return new MigrationCenterReportSummaryAllAssetsStatsSoftwareInstancesDataPointsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return migrationCenterReportSummaryAllAssetsStatsOperatingSystemDataPointsToHclTerraform(struct);
 }
 export interface MigrationCenterReportSummaryAllAssetsStatsSoftwareInstances {
 }
 
 export function migrationCenterReportSummaryAllAssetsStatsSoftwareInstancesToTerraform(struct?: MigrationCenterReportSummaryAllAssetsStatsSoftwareInstances): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return migrationCenterReportSummaryAllAssetsStatsOperatingSystemToTerraform(struct);
 }
-
 
 export function migrationCenterReportSummaryAllAssetsStatsSoftwareInstancesToHclTerraform(struct?: MigrationCenterReportSummaryAllAssetsStatsSoftwareInstances): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class MigrationCenterReportSummaryAllAssetsStatsSoftwareInstancesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): MigrationCenterReportSummaryAllAssetsStatsSoftwareInstances | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MigrationCenterReportSummaryAllAssetsStatsSoftwareInstances | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // data_points - computed: true, optional: false, required: false
-  private _dataPoints = new MigrationCenterReportSummaryAllAssetsStatsSoftwareInstancesDataPointsList(this, "data_points", false);
-  public get dataPoints() {
-    return this._dataPoints;
-  }
-}
-
-export class MigrationCenterReportSummaryAllAssetsStatsSoftwareInstancesList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): MigrationCenterReportSummaryAllAssetsStatsSoftwareInstancesOutputReference {
-    return new MigrationCenterReportSummaryAllAssetsStatsSoftwareInstancesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return migrationCenterReportSummaryAllAssetsStatsOperatingSystemToHclTerraform(struct);
 }
 export interface MigrationCenterReportSummaryAllAssetsStatsStorageBytesHistogramBuckets {
 }
 
 export function migrationCenterReportSummaryAllAssetsStatsStorageBytesHistogramBucketsToTerraform(struct?: MigrationCenterReportSummaryAllAssetsStatsStorageBytesHistogramBuckets): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return migrationCenterReportSummaryAllAssetsStatsCoreCountHistogramBucketsToTerraform(struct);
 }
-
 
 export function migrationCenterReportSummaryAllAssetsStatsStorageBytesHistogramBucketsToHclTerraform(struct?: MigrationCenterReportSummaryAllAssetsStatsStorageBytesHistogramBuckets): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class MigrationCenterReportSummaryAllAssetsStatsStorageBytesHistogramBucketsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): MigrationCenterReportSummaryAllAssetsStatsStorageBytesHistogramBuckets | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MigrationCenterReportSummaryAllAssetsStatsStorageBytesHistogramBuckets | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // count - computed: true, optional: false, required: false
-  public get count() {
-    return this.getStringAttribute('count');
-  }
-
-  // lower_bound - computed: true, optional: false, required: false
-  public get lowerBound() {
-    return this.getStringAttribute('lower_bound');
-  }
-
-  // upper_bound - computed: true, optional: false, required: false
-  public get upperBound() {
-    return this.getStringAttribute('upper_bound');
-  }
-}
-
-export class MigrationCenterReportSummaryAllAssetsStatsStorageBytesHistogramBucketsList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): MigrationCenterReportSummaryAllAssetsStatsStorageBytesHistogramBucketsOutputReference {
-    return new MigrationCenterReportSummaryAllAssetsStatsStorageBytesHistogramBucketsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return migrationCenterReportSummaryAllAssetsStatsCoreCountHistogramBucketsToHclTerraform(struct);
 }
 export interface MigrationCenterReportSummaryAllAssetsStatsStorageBytesHistogram {
 }
 
 export function migrationCenterReportSummaryAllAssetsStatsStorageBytesHistogramToTerraform(struct?: MigrationCenterReportSummaryAllAssetsStatsStorageBytesHistogram): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return migrationCenterReportSummaryAllAssetsStatsCoreCountHistogramToTerraform(struct);
 }
-
 
 export function migrationCenterReportSummaryAllAssetsStatsStorageBytesHistogramToHclTerraform(struct?: MigrationCenterReportSummaryAllAssetsStatsStorageBytesHistogram): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class MigrationCenterReportSummaryAllAssetsStatsStorageBytesHistogramOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): MigrationCenterReportSummaryAllAssetsStatsStorageBytesHistogram | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MigrationCenterReportSummaryAllAssetsStatsStorageBytesHistogram | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // buckets - computed: true, optional: false, required: false
-  private _buckets = new MigrationCenterReportSummaryAllAssetsStatsStorageBytesHistogramBucketsList(this, "buckets", false);
-  public get buckets() {
-    return this._buckets;
-  }
-}
-
-export class MigrationCenterReportSummaryAllAssetsStatsStorageBytesHistogramList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): MigrationCenterReportSummaryAllAssetsStatsStorageBytesHistogramOutputReference {
-    return new MigrationCenterReportSummaryAllAssetsStatsStorageBytesHistogramOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return migrationCenterReportSummaryAllAssetsStatsCoreCountHistogramToHclTerraform(struct);
 }
 export interface MigrationCenterReportSummaryAllAssetsStatsStorageUtilizationChart {
 }
 
 export function migrationCenterReportSummaryAllAssetsStatsStorageUtilizationChartToTerraform(struct?: MigrationCenterReportSummaryAllAssetsStatsStorageUtilizationChart): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return migrationCenterReportSummaryAllAssetsStatsMemoryUtilizationChartToTerraform(struct);
 }
-
 
 export function migrationCenterReportSummaryAllAssetsStatsStorageUtilizationChartToHclTerraform(struct?: MigrationCenterReportSummaryAllAssetsStatsStorageUtilizationChart): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class MigrationCenterReportSummaryAllAssetsStatsStorageUtilizationChartOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): MigrationCenterReportSummaryAllAssetsStatsStorageUtilizationChart | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MigrationCenterReportSummaryAllAssetsStatsStorageUtilizationChart | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // free - computed: true, optional: false, required: false
-  public get free() {
-    return this.getStringAttribute('free');
-  }
-
-  // used - computed: true, optional: false, required: false
-  public get used() {
-    return this.getStringAttribute('used');
-  }
-}
-
-export class MigrationCenterReportSummaryAllAssetsStatsStorageUtilizationChartList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): MigrationCenterReportSummaryAllAssetsStatsStorageUtilizationChartOutputReference {
-    return new MigrationCenterReportSummaryAllAssetsStatsStorageUtilizationChartOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return migrationCenterReportSummaryAllAssetsStatsMemoryUtilizationChartToHclTerraform(struct);
 }
 export interface MigrationCenterReportSummaryAllAssetsStats {
 }
@@ -1097,7 +609,7 @@ export class MigrationCenterReportSummaryAllAssetsStatsOutputReference extends c
   }
 
   // memory_bytes_histogram - computed: true, optional: false, required: false
-  private _memoryBytesHistogram = new MigrationCenterReportSummaryAllAssetsStatsMemoryBytesHistogramList(this, "memory_bytes_histogram", false);
+  private _memoryBytesHistogram = new MigrationCenterReportSummaryAllAssetsStatsCoreCountHistogramList(this, "memory_bytes_histogram", false);
   public get memoryBytesHistogram() {
     return this._memoryBytesHistogram;
   }
@@ -1115,19 +627,19 @@ export class MigrationCenterReportSummaryAllAssetsStatsOutputReference extends c
   }
 
   // software_instances - computed: true, optional: false, required: false
-  private _softwareInstances = new MigrationCenterReportSummaryAllAssetsStatsSoftwareInstancesList(this, "software_instances", false);
+  private _softwareInstances = new MigrationCenterReportSummaryAllAssetsStatsOperatingSystemList(this, "software_instances", false);
   public get softwareInstances() {
     return this._softwareInstances;
   }
 
   // storage_bytes_histogram - computed: true, optional: false, required: false
-  private _storageBytesHistogram = new MigrationCenterReportSummaryAllAssetsStatsStorageBytesHistogramList(this, "storage_bytes_histogram", false);
+  private _storageBytesHistogram = new MigrationCenterReportSummaryAllAssetsStatsCoreCountHistogramList(this, "storage_bytes_histogram", false);
   public get storageBytesHistogram() {
     return this._storageBytesHistogram;
   }
 
   // storage_utilization_chart - computed: true, optional: false, required: false
-  private _storageUtilizationChart = new MigrationCenterReportSummaryAllAssetsStatsStorageUtilizationChartList(this, "storage_utilization_chart", false);
+  private _storageUtilizationChart = new MigrationCenterReportSummaryAllAssetsStatsMemoryUtilizationChartList(this, "storage_utilization_chart", false);
   public get storageUtilizationChart() {
     return this._storageUtilizationChart;
   }
@@ -1175,1163 +687,141 @@ export interface MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsCor
 }
 
 export function migrationCenterReportSummaryGroupFindingsAssetAggregateStatsCoreCountHistogramBucketsToTerraform(struct?: MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsCoreCountHistogramBuckets): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return migrationCenterReportSummaryAllAssetsStatsCoreCountHistogramBucketsToTerraform(struct);
 }
-
 
 export function migrationCenterReportSummaryGroupFindingsAssetAggregateStatsCoreCountHistogramBucketsToHclTerraform(struct?: MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsCoreCountHistogramBuckets): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsCoreCountHistogramBucketsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsCoreCountHistogramBuckets | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsCoreCountHistogramBuckets | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // count - computed: true, optional: false, required: false
-  public get count() {
-    return this.getStringAttribute('count');
-  }
-
-  // lower_bound - computed: true, optional: false, required: false
-  public get lowerBound() {
-    return this.getStringAttribute('lower_bound');
-  }
-
-  // upper_bound - computed: true, optional: false, required: false
-  public get upperBound() {
-    return this.getStringAttribute('upper_bound');
-  }
-}
-
-export class MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsCoreCountHistogramBucketsList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsCoreCountHistogramBucketsOutputReference {
-    return new MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsCoreCountHistogramBucketsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return migrationCenterReportSummaryAllAssetsStatsCoreCountHistogramBucketsToHclTerraform(struct);
 }
 export interface MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsCoreCountHistogram {
 }
 
 export function migrationCenterReportSummaryGroupFindingsAssetAggregateStatsCoreCountHistogramToTerraform(struct?: MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsCoreCountHistogram): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return migrationCenterReportSummaryAllAssetsStatsCoreCountHistogramToTerraform(struct);
 }
-
 
 export function migrationCenterReportSummaryGroupFindingsAssetAggregateStatsCoreCountHistogramToHclTerraform(struct?: MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsCoreCountHistogram): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsCoreCountHistogramOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsCoreCountHistogram | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsCoreCountHistogram | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // buckets - computed: true, optional: false, required: false
-  private _buckets = new MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsCoreCountHistogramBucketsList(this, "buckets", false);
-  public get buckets() {
-    return this._buckets;
-  }
-}
-
-export class MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsCoreCountHistogramList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsCoreCountHistogramOutputReference {
-    return new MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsCoreCountHistogramOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return migrationCenterReportSummaryAllAssetsStatsCoreCountHistogramToHclTerraform(struct);
 }
 export interface MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsMemoryBytesHistogramBuckets {
 }
 
 export function migrationCenterReportSummaryGroupFindingsAssetAggregateStatsMemoryBytesHistogramBucketsToTerraform(struct?: MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsMemoryBytesHistogramBuckets): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return migrationCenterReportSummaryAllAssetsStatsCoreCountHistogramBucketsToTerraform(struct);
 }
-
 
 export function migrationCenterReportSummaryGroupFindingsAssetAggregateStatsMemoryBytesHistogramBucketsToHclTerraform(struct?: MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsMemoryBytesHistogramBuckets): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsMemoryBytesHistogramBucketsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsMemoryBytesHistogramBuckets | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsMemoryBytesHistogramBuckets | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // count - computed: true, optional: false, required: false
-  public get count() {
-    return this.getStringAttribute('count');
-  }
-
-  // lower_bound - computed: true, optional: false, required: false
-  public get lowerBound() {
-    return this.getStringAttribute('lower_bound');
-  }
-
-  // upper_bound - computed: true, optional: false, required: false
-  public get upperBound() {
-    return this.getStringAttribute('upper_bound');
-  }
-}
-
-export class MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsMemoryBytesHistogramBucketsList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsMemoryBytesHistogramBucketsOutputReference {
-    return new MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsMemoryBytesHistogramBucketsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return migrationCenterReportSummaryAllAssetsStatsCoreCountHistogramBucketsToHclTerraform(struct);
 }
 export interface MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsMemoryBytesHistogram {
 }
 
 export function migrationCenterReportSummaryGroupFindingsAssetAggregateStatsMemoryBytesHistogramToTerraform(struct?: MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsMemoryBytesHistogram): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return migrationCenterReportSummaryAllAssetsStatsCoreCountHistogramToTerraform(struct);
 }
-
 
 export function migrationCenterReportSummaryGroupFindingsAssetAggregateStatsMemoryBytesHistogramToHclTerraform(struct?: MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsMemoryBytesHistogram): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsMemoryBytesHistogramOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsMemoryBytesHistogram | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsMemoryBytesHistogram | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // buckets - computed: true, optional: false, required: false
-  private _buckets = new MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsMemoryBytesHistogramBucketsList(this, "buckets", false);
-  public get buckets() {
-    return this._buckets;
-  }
-}
-
-export class MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsMemoryBytesHistogramList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsMemoryBytesHistogramOutputReference {
-    return new MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsMemoryBytesHistogramOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return migrationCenterReportSummaryAllAssetsStatsCoreCountHistogramToHclTerraform(struct);
 }
 export interface MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsMemoryUtilizationChart {
 }
 
 export function migrationCenterReportSummaryGroupFindingsAssetAggregateStatsMemoryUtilizationChartToTerraform(struct?: MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsMemoryUtilizationChart): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return migrationCenterReportSummaryAllAssetsStatsMemoryUtilizationChartToTerraform(struct);
 }
-
 
 export function migrationCenterReportSummaryGroupFindingsAssetAggregateStatsMemoryUtilizationChartToHclTerraform(struct?: MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsMemoryUtilizationChart): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsMemoryUtilizationChartOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsMemoryUtilizationChart | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsMemoryUtilizationChart | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // free - computed: true, optional: false, required: false
-  public get free() {
-    return this.getStringAttribute('free');
-  }
-
-  // used - computed: true, optional: false, required: false
-  public get used() {
-    return this.getStringAttribute('used');
-  }
-}
-
-export class MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsMemoryUtilizationChartList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsMemoryUtilizationChartOutputReference {
-    return new MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsMemoryUtilizationChartOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return migrationCenterReportSummaryAllAssetsStatsMemoryUtilizationChartToHclTerraform(struct);
 }
 export interface MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsOperatingSystemDataPoints {
 }
 
 export function migrationCenterReportSummaryGroupFindingsAssetAggregateStatsOperatingSystemDataPointsToTerraform(struct?: MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsOperatingSystemDataPoints): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return migrationCenterReportSummaryAllAssetsStatsOperatingSystemDataPointsToTerraform(struct);
 }
-
 
 export function migrationCenterReportSummaryGroupFindingsAssetAggregateStatsOperatingSystemDataPointsToHclTerraform(struct?: MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsOperatingSystemDataPoints): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsOperatingSystemDataPointsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsOperatingSystemDataPoints | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsOperatingSystemDataPoints | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // label - computed: true, optional: false, required: false
-  public get label() {
-    return this.getStringAttribute('label');
-  }
-
-  // value - computed: true, optional: false, required: false
-  public get value() {
-    return this.getNumberAttribute('value');
-  }
-}
-
-export class MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsOperatingSystemDataPointsList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsOperatingSystemDataPointsOutputReference {
-    return new MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsOperatingSystemDataPointsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return migrationCenterReportSummaryAllAssetsStatsOperatingSystemDataPointsToHclTerraform(struct);
 }
 export interface MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsOperatingSystem {
 }
 
 export function migrationCenterReportSummaryGroupFindingsAssetAggregateStatsOperatingSystemToTerraform(struct?: MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsOperatingSystem): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return migrationCenterReportSummaryAllAssetsStatsOperatingSystemToTerraform(struct);
 }
-
 
 export function migrationCenterReportSummaryGroupFindingsAssetAggregateStatsOperatingSystemToHclTerraform(struct?: MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsOperatingSystem): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsOperatingSystemOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsOperatingSystem | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsOperatingSystem | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // data_points - computed: true, optional: false, required: false
-  private _dataPoints = new MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsOperatingSystemDataPointsList(this, "data_points", false);
-  public get dataPoints() {
-    return this._dataPoints;
-  }
-}
-
-export class MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsOperatingSystemList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsOperatingSystemOutputReference {
-    return new MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsOperatingSystemOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return migrationCenterReportSummaryAllAssetsStatsOperatingSystemToHclTerraform(struct);
 }
 export interface MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsSoftwareInstancesDataPoints {
 }
 
 export function migrationCenterReportSummaryGroupFindingsAssetAggregateStatsSoftwareInstancesDataPointsToTerraform(struct?: MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsSoftwareInstancesDataPoints): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return migrationCenterReportSummaryAllAssetsStatsOperatingSystemDataPointsToTerraform(struct);
 }
-
 
 export function migrationCenterReportSummaryGroupFindingsAssetAggregateStatsSoftwareInstancesDataPointsToHclTerraform(struct?: MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsSoftwareInstancesDataPoints): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsSoftwareInstancesDataPointsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsSoftwareInstancesDataPoints | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsSoftwareInstancesDataPoints | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // label - computed: true, optional: false, required: false
-  public get label() {
-    return this.getStringAttribute('label');
-  }
-
-  // value - computed: true, optional: false, required: false
-  public get value() {
-    return this.getNumberAttribute('value');
-  }
-}
-
-export class MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsSoftwareInstancesDataPointsList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsSoftwareInstancesDataPointsOutputReference {
-    return new MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsSoftwareInstancesDataPointsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return migrationCenterReportSummaryAllAssetsStatsOperatingSystemDataPointsToHclTerraform(struct);
 }
 export interface MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsSoftwareInstances {
 }
 
 export function migrationCenterReportSummaryGroupFindingsAssetAggregateStatsSoftwareInstancesToTerraform(struct?: MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsSoftwareInstances): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return migrationCenterReportSummaryAllAssetsStatsOperatingSystemToTerraform(struct);
 }
-
 
 export function migrationCenterReportSummaryGroupFindingsAssetAggregateStatsSoftwareInstancesToHclTerraform(struct?: MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsSoftwareInstances): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsSoftwareInstancesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsSoftwareInstances | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsSoftwareInstances | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // data_points - computed: true, optional: false, required: false
-  private _dataPoints = new MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsSoftwareInstancesDataPointsList(this, "data_points", false);
-  public get dataPoints() {
-    return this._dataPoints;
-  }
-}
-
-export class MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsSoftwareInstancesList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsSoftwareInstancesOutputReference {
-    return new MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsSoftwareInstancesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return migrationCenterReportSummaryAllAssetsStatsOperatingSystemToHclTerraform(struct);
 }
 export interface MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsStorageBytesHistogramBuckets {
 }
 
 export function migrationCenterReportSummaryGroupFindingsAssetAggregateStatsStorageBytesHistogramBucketsToTerraform(struct?: MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsStorageBytesHistogramBuckets): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return migrationCenterReportSummaryAllAssetsStatsCoreCountHistogramBucketsToTerraform(struct);
 }
-
 
 export function migrationCenterReportSummaryGroupFindingsAssetAggregateStatsStorageBytesHistogramBucketsToHclTerraform(struct?: MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsStorageBytesHistogramBuckets): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsStorageBytesHistogramBucketsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsStorageBytesHistogramBuckets | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsStorageBytesHistogramBuckets | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // count - computed: true, optional: false, required: false
-  public get count() {
-    return this.getStringAttribute('count');
-  }
-
-  // lower_bound - computed: true, optional: false, required: false
-  public get lowerBound() {
-    return this.getStringAttribute('lower_bound');
-  }
-
-  // upper_bound - computed: true, optional: false, required: false
-  public get upperBound() {
-    return this.getStringAttribute('upper_bound');
-  }
-}
-
-export class MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsStorageBytesHistogramBucketsList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsStorageBytesHistogramBucketsOutputReference {
-    return new MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsStorageBytesHistogramBucketsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return migrationCenterReportSummaryAllAssetsStatsCoreCountHistogramBucketsToHclTerraform(struct);
 }
 export interface MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsStorageBytesHistogram {
 }
 
 export function migrationCenterReportSummaryGroupFindingsAssetAggregateStatsStorageBytesHistogramToTerraform(struct?: MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsStorageBytesHistogram): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return migrationCenterReportSummaryAllAssetsStatsCoreCountHistogramToTerraform(struct);
 }
-
 
 export function migrationCenterReportSummaryGroupFindingsAssetAggregateStatsStorageBytesHistogramToHclTerraform(struct?: MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsStorageBytesHistogram): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsStorageBytesHistogramOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsStorageBytesHistogram | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsStorageBytesHistogram | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // buckets - computed: true, optional: false, required: false
-  private _buckets = new MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsStorageBytesHistogramBucketsList(this, "buckets", false);
-  public get buckets() {
-    return this._buckets;
-  }
-}
-
-export class MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsStorageBytesHistogramList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsStorageBytesHistogramOutputReference {
-    return new MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsStorageBytesHistogramOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return migrationCenterReportSummaryAllAssetsStatsCoreCountHistogramToHclTerraform(struct);
 }
 export interface MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsStorageUtilizationChart {
 }
 
 export function migrationCenterReportSummaryGroupFindingsAssetAggregateStatsStorageUtilizationChartToTerraform(struct?: MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsStorageUtilizationChart): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return migrationCenterReportSummaryAllAssetsStatsMemoryUtilizationChartToTerraform(struct);
 }
-
 
 export function migrationCenterReportSummaryGroupFindingsAssetAggregateStatsStorageUtilizationChartToHclTerraform(struct?: MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsStorageUtilizationChart): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsStorageUtilizationChartOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsStorageUtilizationChart | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsStorageUtilizationChart | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // free - computed: true, optional: false, required: false
-  public get free() {
-    return this.getStringAttribute('free');
-  }
-
-  // used - computed: true, optional: false, required: false
-  public get used() {
-    return this.getStringAttribute('used');
-  }
-}
-
-export class MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsStorageUtilizationChartList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsStorageUtilizationChartOutputReference {
-    return new MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsStorageUtilizationChartOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return migrationCenterReportSummaryAllAssetsStatsMemoryUtilizationChartToHclTerraform(struct);
 }
 export interface MigrationCenterReportSummaryGroupFindingsAssetAggregateStats {
 }
 
 export function migrationCenterReportSummaryGroupFindingsAssetAggregateStatsToTerraform(struct?: MigrationCenterReportSummaryGroupFindingsAssetAggregateStats): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return migrationCenterReportSummaryAllAssetsStatsToTerraform(struct);
 }
-
 
 export function migrationCenterReportSummaryGroupFindingsAssetAggregateStatsToHclTerraform(struct?: MigrationCenterReportSummaryGroupFindingsAssetAggregateStats): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): MigrationCenterReportSummaryGroupFindingsAssetAggregateStats | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MigrationCenterReportSummaryGroupFindingsAssetAggregateStats | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // core_count_histogram - computed: true, optional: false, required: false
-  private _coreCountHistogram = new MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsCoreCountHistogramList(this, "core_count_histogram", false);
-  public get coreCountHistogram() {
-    return this._coreCountHistogram;
-  }
-
-  // memory_bytes_histogram - computed: true, optional: false, required: false
-  private _memoryBytesHistogram = new MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsMemoryBytesHistogramList(this, "memory_bytes_histogram", false);
-  public get memoryBytesHistogram() {
-    return this._memoryBytesHistogram;
-  }
-
-  // memory_utilization_chart - computed: true, optional: false, required: false
-  private _memoryUtilizationChart = new MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsMemoryUtilizationChartList(this, "memory_utilization_chart", false);
-  public get memoryUtilizationChart() {
-    return this._memoryUtilizationChart;
-  }
-
-  // operating_system - computed: true, optional: false, required: false
-  private _operatingSystem = new MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsOperatingSystemList(this, "operating_system", false);
-  public get operatingSystem() {
-    return this._operatingSystem;
-  }
-
-  // software_instances - computed: true, optional: false, required: false
-  private _softwareInstances = new MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsSoftwareInstancesList(this, "software_instances", false);
-  public get softwareInstances() {
-    return this._softwareInstances;
-  }
-
-  // storage_bytes_histogram - computed: true, optional: false, required: false
-  private _storageBytesHistogram = new MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsStorageBytesHistogramList(this, "storage_bytes_histogram", false);
-  public get storageBytesHistogram() {
-    return this._storageBytesHistogram;
-  }
-
-  // storage_utilization_chart - computed: true, optional: false, required: false
-  private _storageUtilizationChart = new MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsStorageUtilizationChartList(this, "storage_utilization_chart", false);
-  public get storageUtilizationChart() {
-    return this._storageUtilizationChart;
-  }
-
-  // total_assets - computed: true, optional: false, required: false
-  public get totalAssets() {
-    return this.getStringAttribute('total_assets');
-  }
-
-  // total_cores - computed: true, optional: false, required: false
-  public get totalCores() {
-    return this.getStringAttribute('total_cores');
-  }
-
-  // total_memory_bytes - computed: true, optional: false, required: false
-  public get totalMemoryBytes() {
-    return this.getStringAttribute('total_memory_bytes');
-  }
-
-  // total_storage_bytes - computed: true, optional: false, required: false
-  public get totalStorageBytes() {
-    return this.getStringAttribute('total_storage_bytes');
-  }
-}
-
-export class MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsOutputReference {
-    return new MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return migrationCenterReportSummaryAllAssetsStatsToHclTerraform(struct);
 }
 export interface MigrationCenterReportSummaryGroupFindingsPreferenceSetFindingsComputeEngineFindingMachineSeriesAllocationsMachineSeries {
 }
 
 export function migrationCenterReportSummaryGroupFindingsPreferenceSetFindingsComputeEngineFindingMachineSeriesAllocationsMachineSeriesToTerraform(struct?: MigrationCenterReportSummaryGroupFindingsPreferenceSetFindingsComputeEngineFindingMachineSeriesAllocationsMachineSeries): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return migrationCenterReportSummaryGroupFindingsPreferenceSetFindingsVmwareEngineFindingNodeAllocationsVmwareNodeToTerraform(struct);
 }
-
 
 export function migrationCenterReportSummaryGroupFindingsPreferenceSetFindingsComputeEngineFindingMachineSeriesAllocationsMachineSeriesToHclTerraform(struct?: MigrationCenterReportSummaryGroupFindingsPreferenceSetFindingsComputeEngineFindingMachineSeriesAllocationsMachineSeries): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class MigrationCenterReportSummaryGroupFindingsPreferenceSetFindingsComputeEngineFindingMachineSeriesAllocationsMachineSeriesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): MigrationCenterReportSummaryGroupFindingsPreferenceSetFindingsComputeEngineFindingMachineSeriesAllocationsMachineSeries | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MigrationCenterReportSummaryGroupFindingsPreferenceSetFindingsComputeEngineFindingMachineSeriesAllocationsMachineSeries | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // code - computed: true, optional: false, required: false
-  public get code() {
-    return this.getStringAttribute('code');
-  }
-}
-
-export class MigrationCenterReportSummaryGroupFindingsPreferenceSetFindingsComputeEngineFindingMachineSeriesAllocationsMachineSeriesList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): MigrationCenterReportSummaryGroupFindingsPreferenceSetFindingsComputeEngineFindingMachineSeriesAllocationsMachineSeriesOutputReference {
-    return new MigrationCenterReportSummaryGroupFindingsPreferenceSetFindingsComputeEngineFindingMachineSeriesAllocationsMachineSeriesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return migrationCenterReportSummaryGroupFindingsPreferenceSetFindingsVmwareEngineFindingNodeAllocationsVmwareNodeToHclTerraform(struct);
 }
 export interface MigrationCenterReportSummaryGroupFindingsPreferenceSetFindingsComputeEngineFindingMachineSeriesAllocations {
 }
@@ -2390,7 +880,7 @@ export class MigrationCenterReportSummaryGroupFindingsPreferenceSetFindingsCompu
   }
 
   // machine_series - computed: true, optional: false, required: false
-  private _machineSeries = new MigrationCenterReportSummaryGroupFindingsPreferenceSetFindingsComputeEngineFindingMachineSeriesAllocationsMachineSeriesList(this, "machine_series", false);
+  private _machineSeries = new MigrationCenterReportSummaryGroupFindingsPreferenceSetFindingsVmwareEngineFindingNodeAllocationsVmwareNodeList(this, "machine_series", false);
   public get machineSeries() {
     return this._machineSeries;
   }
@@ -2509,76 +999,11 @@ export interface MigrationCenterReportSummaryGroupFindingsPreferenceSetFindingsM
 }
 
 export function migrationCenterReportSummaryGroupFindingsPreferenceSetFindingsMachinePreferencesComputeEnginePreferencesMachinePreferencesAllowedMachineSeriesToTerraform(struct?: MigrationCenterReportSummaryGroupFindingsPreferenceSetFindingsMachinePreferencesComputeEnginePreferencesMachinePreferencesAllowedMachineSeries): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return migrationCenterReportSummaryGroupFindingsPreferenceSetFindingsVmwareEngineFindingNodeAllocationsVmwareNodeToTerraform(struct);
 }
-
 
 export function migrationCenterReportSummaryGroupFindingsPreferenceSetFindingsMachinePreferencesComputeEnginePreferencesMachinePreferencesAllowedMachineSeriesToHclTerraform(struct?: MigrationCenterReportSummaryGroupFindingsPreferenceSetFindingsMachinePreferencesComputeEnginePreferencesMachinePreferencesAllowedMachineSeries): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class MigrationCenterReportSummaryGroupFindingsPreferenceSetFindingsMachinePreferencesComputeEnginePreferencesMachinePreferencesAllowedMachineSeriesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): MigrationCenterReportSummaryGroupFindingsPreferenceSetFindingsMachinePreferencesComputeEnginePreferencesMachinePreferencesAllowedMachineSeries | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MigrationCenterReportSummaryGroupFindingsPreferenceSetFindingsMachinePreferencesComputeEnginePreferencesMachinePreferencesAllowedMachineSeries | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // code - computed: true, optional: false, required: false
-  public get code() {
-    return this.getStringAttribute('code');
-  }
-}
-
-export class MigrationCenterReportSummaryGroupFindingsPreferenceSetFindingsMachinePreferencesComputeEnginePreferencesMachinePreferencesAllowedMachineSeriesList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): MigrationCenterReportSummaryGroupFindingsPreferenceSetFindingsMachinePreferencesComputeEnginePreferencesMachinePreferencesAllowedMachineSeriesOutputReference {
-    return new MigrationCenterReportSummaryGroupFindingsPreferenceSetFindingsMachinePreferencesComputeEnginePreferencesMachinePreferencesAllowedMachineSeriesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return migrationCenterReportSummaryGroupFindingsPreferenceSetFindingsVmwareEngineFindingNodeAllocationsVmwareNodeToHclTerraform(struct);
 }
 export interface MigrationCenterReportSummaryGroupFindingsPreferenceSetFindingsMachinePreferencesComputeEnginePreferencesMachinePreferences {
 }
@@ -2632,7 +1057,7 @@ export class MigrationCenterReportSummaryGroupFindingsPreferenceSetFindingsMachi
   }
 
   // allowed_machine_series - computed: true, optional: false, required: false
-  private _allowedMachineSeries = new MigrationCenterReportSummaryGroupFindingsPreferenceSetFindingsMachinePreferencesComputeEnginePreferencesMachinePreferencesAllowedMachineSeriesList(this, "allowed_machine_series", false);
+  private _allowedMachineSeries = new MigrationCenterReportSummaryGroupFindingsPreferenceSetFindingsVmwareEngineFindingNodeAllocationsVmwareNodeList(this, "allowed_machine_series", false);
   public get allowedMachineSeries() {
     return this._allowedMachineSeries;
   }
@@ -2821,76 +1246,11 @@ export interface MigrationCenterReportSummaryGroupFindingsPreferenceSetFindingsM
 }
 
 export function migrationCenterReportSummaryGroupFindingsPreferenceSetFindingsMachinePreferencesSoleTenancyPreferencesNodeTypesToTerraform(struct?: MigrationCenterReportSummaryGroupFindingsPreferenceSetFindingsMachinePreferencesSoleTenancyPreferencesNodeTypes): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return migrationCenterReportSummaryGroupFindingsPreferenceSetFindingsSoleTenantFindingNodeAllocationsNodeToTerraform(struct);
 }
-
 
 export function migrationCenterReportSummaryGroupFindingsPreferenceSetFindingsMachinePreferencesSoleTenancyPreferencesNodeTypesToHclTerraform(struct?: MigrationCenterReportSummaryGroupFindingsPreferenceSetFindingsMachinePreferencesSoleTenancyPreferencesNodeTypes): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class MigrationCenterReportSummaryGroupFindingsPreferenceSetFindingsMachinePreferencesSoleTenancyPreferencesNodeTypesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): MigrationCenterReportSummaryGroupFindingsPreferenceSetFindingsMachinePreferencesSoleTenancyPreferencesNodeTypes | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MigrationCenterReportSummaryGroupFindingsPreferenceSetFindingsMachinePreferencesSoleTenancyPreferencesNodeTypes | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // node_name - computed: true, optional: false, required: false
-  public get nodeName() {
-    return this.getStringAttribute('node_name');
-  }
-}
-
-export class MigrationCenterReportSummaryGroupFindingsPreferenceSetFindingsMachinePreferencesSoleTenancyPreferencesNodeTypesList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): MigrationCenterReportSummaryGroupFindingsPreferenceSetFindingsMachinePreferencesSoleTenancyPreferencesNodeTypesOutputReference {
-    return new MigrationCenterReportSummaryGroupFindingsPreferenceSetFindingsMachinePreferencesSoleTenancyPreferencesNodeTypesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return migrationCenterReportSummaryGroupFindingsPreferenceSetFindingsSoleTenantFindingNodeAllocationsNodeToHclTerraform(struct);
 }
 export interface MigrationCenterReportSummaryGroupFindingsPreferenceSetFindingsMachinePreferencesSoleTenancyPreferences {
 }
@@ -2959,7 +1319,7 @@ export class MigrationCenterReportSummaryGroupFindingsPreferenceSetFindingsMachi
   }
 
   // node_types - computed: true, optional: false, required: false
-  private _nodeTypes = new MigrationCenterReportSummaryGroupFindingsPreferenceSetFindingsMachinePreferencesSoleTenancyPreferencesNodeTypesList(this, "node_types", false);
+  private _nodeTypes = new MigrationCenterReportSummaryGroupFindingsPreferenceSetFindingsSoleTenantFindingNodeAllocationsNodeList(this, "node_types", false);
   public get nodeTypes() {
     return this._nodeTypes;
   }
@@ -3186,256 +1546,31 @@ export interface MigrationCenterReportSummaryGroupFindingsPreferenceSetFindingsM
 }
 
 export function migrationCenterReportSummaryGroupFindingsPreferenceSetFindingsMonthlyCostComputeToTerraform(struct?: MigrationCenterReportSummaryGroupFindingsPreferenceSetFindingsMonthlyCostCompute): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return migrationCenterReportSummaryGroupFindingsPreferenceSetFindingsMonthlyCostOtherToTerraform(struct);
 }
-
 
 export function migrationCenterReportSummaryGroupFindingsPreferenceSetFindingsMonthlyCostComputeToHclTerraform(struct?: MigrationCenterReportSummaryGroupFindingsPreferenceSetFindingsMonthlyCostCompute): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class MigrationCenterReportSummaryGroupFindingsPreferenceSetFindingsMonthlyCostComputeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): MigrationCenterReportSummaryGroupFindingsPreferenceSetFindingsMonthlyCostCompute | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MigrationCenterReportSummaryGroupFindingsPreferenceSetFindingsMonthlyCostCompute | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // currency_code - computed: true, optional: false, required: false
-  public get currencyCode() {
-    return this.getStringAttribute('currency_code');
-  }
-
-  // nanos - computed: true, optional: false, required: false
-  public get nanos() {
-    return this.getNumberAttribute('nanos');
-  }
-
-  // units - computed: true, optional: false, required: false
-  public get units() {
-    return this.getStringAttribute('units');
-  }
-}
-
-export class MigrationCenterReportSummaryGroupFindingsPreferenceSetFindingsMonthlyCostComputeList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): MigrationCenterReportSummaryGroupFindingsPreferenceSetFindingsMonthlyCostComputeOutputReference {
-    return new MigrationCenterReportSummaryGroupFindingsPreferenceSetFindingsMonthlyCostComputeOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return migrationCenterReportSummaryGroupFindingsPreferenceSetFindingsMonthlyCostOtherToHclTerraform(struct);
 }
 export interface MigrationCenterReportSummaryGroupFindingsPreferenceSetFindingsMonthlyCostNetworkEgress {
 }
 
 export function migrationCenterReportSummaryGroupFindingsPreferenceSetFindingsMonthlyCostNetworkEgressToTerraform(struct?: MigrationCenterReportSummaryGroupFindingsPreferenceSetFindingsMonthlyCostNetworkEgress): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return migrationCenterReportSummaryGroupFindingsPreferenceSetFindingsMonthlyCostOtherToTerraform(struct);
 }
-
 
 export function migrationCenterReportSummaryGroupFindingsPreferenceSetFindingsMonthlyCostNetworkEgressToHclTerraform(struct?: MigrationCenterReportSummaryGroupFindingsPreferenceSetFindingsMonthlyCostNetworkEgress): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class MigrationCenterReportSummaryGroupFindingsPreferenceSetFindingsMonthlyCostNetworkEgressOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): MigrationCenterReportSummaryGroupFindingsPreferenceSetFindingsMonthlyCostNetworkEgress | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MigrationCenterReportSummaryGroupFindingsPreferenceSetFindingsMonthlyCostNetworkEgress | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // currency_code - computed: true, optional: false, required: false
-  public get currencyCode() {
-    return this.getStringAttribute('currency_code');
-  }
-
-  // nanos - computed: true, optional: false, required: false
-  public get nanos() {
-    return this.getNumberAttribute('nanos');
-  }
-
-  // units - computed: true, optional: false, required: false
-  public get units() {
-    return this.getStringAttribute('units');
-  }
-}
-
-export class MigrationCenterReportSummaryGroupFindingsPreferenceSetFindingsMonthlyCostNetworkEgressList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): MigrationCenterReportSummaryGroupFindingsPreferenceSetFindingsMonthlyCostNetworkEgressOutputReference {
-    return new MigrationCenterReportSummaryGroupFindingsPreferenceSetFindingsMonthlyCostNetworkEgressOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return migrationCenterReportSummaryGroupFindingsPreferenceSetFindingsMonthlyCostOtherToHclTerraform(struct);
 }
 export interface MigrationCenterReportSummaryGroupFindingsPreferenceSetFindingsMonthlyCostOsLicense {
 }
 
 export function migrationCenterReportSummaryGroupFindingsPreferenceSetFindingsMonthlyCostOsLicenseToTerraform(struct?: MigrationCenterReportSummaryGroupFindingsPreferenceSetFindingsMonthlyCostOsLicense): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return migrationCenterReportSummaryGroupFindingsPreferenceSetFindingsMonthlyCostOtherToTerraform(struct);
 }
-
 
 export function migrationCenterReportSummaryGroupFindingsPreferenceSetFindingsMonthlyCostOsLicenseToHclTerraform(struct?: MigrationCenterReportSummaryGroupFindingsPreferenceSetFindingsMonthlyCostOsLicense): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class MigrationCenterReportSummaryGroupFindingsPreferenceSetFindingsMonthlyCostOsLicenseOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): MigrationCenterReportSummaryGroupFindingsPreferenceSetFindingsMonthlyCostOsLicense | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MigrationCenterReportSummaryGroupFindingsPreferenceSetFindingsMonthlyCostOsLicense | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // currency_code - computed: true, optional: false, required: false
-  public get currencyCode() {
-    return this.getStringAttribute('currency_code');
-  }
-
-  // nanos - computed: true, optional: false, required: false
-  public get nanos() {
-    return this.getNumberAttribute('nanos');
-  }
-
-  // units - computed: true, optional: false, required: false
-  public get units() {
-    return this.getStringAttribute('units');
-  }
-}
-
-export class MigrationCenterReportSummaryGroupFindingsPreferenceSetFindingsMonthlyCostOsLicenseList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): MigrationCenterReportSummaryGroupFindingsPreferenceSetFindingsMonthlyCostOsLicenseOutputReference {
-    return new MigrationCenterReportSummaryGroupFindingsPreferenceSetFindingsMonthlyCostOsLicenseOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return migrationCenterReportSummaryGroupFindingsPreferenceSetFindingsMonthlyCostOtherToHclTerraform(struct);
 }
 export interface MigrationCenterReportSummaryGroupFindingsPreferenceSetFindingsMonthlyCostOther {
 }
@@ -3526,171 +1661,21 @@ export interface MigrationCenterReportSummaryGroupFindingsPreferenceSetFindingsM
 }
 
 export function migrationCenterReportSummaryGroupFindingsPreferenceSetFindingsMonthlyCostStorageToTerraform(struct?: MigrationCenterReportSummaryGroupFindingsPreferenceSetFindingsMonthlyCostStorage): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return migrationCenterReportSummaryGroupFindingsPreferenceSetFindingsMonthlyCostOtherToTerraform(struct);
 }
-
 
 export function migrationCenterReportSummaryGroupFindingsPreferenceSetFindingsMonthlyCostStorageToHclTerraform(struct?: MigrationCenterReportSummaryGroupFindingsPreferenceSetFindingsMonthlyCostStorage): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class MigrationCenterReportSummaryGroupFindingsPreferenceSetFindingsMonthlyCostStorageOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): MigrationCenterReportSummaryGroupFindingsPreferenceSetFindingsMonthlyCostStorage | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MigrationCenterReportSummaryGroupFindingsPreferenceSetFindingsMonthlyCostStorage | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // currency_code - computed: true, optional: false, required: false
-  public get currencyCode() {
-    return this.getStringAttribute('currency_code');
-  }
-
-  // nanos - computed: true, optional: false, required: false
-  public get nanos() {
-    return this.getNumberAttribute('nanos');
-  }
-
-  // units - computed: true, optional: false, required: false
-  public get units() {
-    return this.getStringAttribute('units');
-  }
-}
-
-export class MigrationCenterReportSummaryGroupFindingsPreferenceSetFindingsMonthlyCostStorageList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): MigrationCenterReportSummaryGroupFindingsPreferenceSetFindingsMonthlyCostStorageOutputReference {
-    return new MigrationCenterReportSummaryGroupFindingsPreferenceSetFindingsMonthlyCostStorageOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return migrationCenterReportSummaryGroupFindingsPreferenceSetFindingsMonthlyCostOtherToHclTerraform(struct);
 }
 export interface MigrationCenterReportSummaryGroupFindingsPreferenceSetFindingsMonthlyCostTotal {
 }
 
 export function migrationCenterReportSummaryGroupFindingsPreferenceSetFindingsMonthlyCostTotalToTerraform(struct?: MigrationCenterReportSummaryGroupFindingsPreferenceSetFindingsMonthlyCostTotal): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return migrationCenterReportSummaryGroupFindingsPreferenceSetFindingsMonthlyCostOtherToTerraform(struct);
 }
-
 
 export function migrationCenterReportSummaryGroupFindingsPreferenceSetFindingsMonthlyCostTotalToHclTerraform(struct?: MigrationCenterReportSummaryGroupFindingsPreferenceSetFindingsMonthlyCostTotal): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class MigrationCenterReportSummaryGroupFindingsPreferenceSetFindingsMonthlyCostTotalOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): MigrationCenterReportSummaryGroupFindingsPreferenceSetFindingsMonthlyCostTotal | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MigrationCenterReportSummaryGroupFindingsPreferenceSetFindingsMonthlyCostTotal | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // currency_code - computed: true, optional: false, required: false
-  public get currencyCode() {
-    return this.getStringAttribute('currency_code');
-  }
-
-  // nanos - computed: true, optional: false, required: false
-  public get nanos() {
-    return this.getNumberAttribute('nanos');
-  }
-
-  // units - computed: true, optional: false, required: false
-  public get units() {
-    return this.getStringAttribute('units');
-  }
-}
-
-export class MigrationCenterReportSummaryGroupFindingsPreferenceSetFindingsMonthlyCostTotalList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): MigrationCenterReportSummaryGroupFindingsPreferenceSetFindingsMonthlyCostTotalOutputReference {
-    return new MigrationCenterReportSummaryGroupFindingsPreferenceSetFindingsMonthlyCostTotalOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return migrationCenterReportSummaryGroupFindingsPreferenceSetFindingsMonthlyCostOtherToHclTerraform(struct);
 }
 export interface MigrationCenterReportSummaryGroupFindingsPreferenceSetFindingsSoleTenantFindingNodeAllocationsNode {
 }
@@ -4260,19 +2245,19 @@ export class MigrationCenterReportSummaryGroupFindingsPreferenceSetFindingsOutpu
   }
 
   // monthly_cost_compute - computed: true, optional: false, required: false
-  private _monthlyCostCompute = new MigrationCenterReportSummaryGroupFindingsPreferenceSetFindingsMonthlyCostComputeList(this, "monthly_cost_compute", false);
+  private _monthlyCostCompute = new MigrationCenterReportSummaryGroupFindingsPreferenceSetFindingsMonthlyCostOtherList(this, "monthly_cost_compute", false);
   public get monthlyCostCompute() {
     return this._monthlyCostCompute;
   }
 
   // monthly_cost_network_egress - computed: true, optional: false, required: false
-  private _monthlyCostNetworkEgress = new MigrationCenterReportSummaryGroupFindingsPreferenceSetFindingsMonthlyCostNetworkEgressList(this, "monthly_cost_network_egress", false);
+  private _monthlyCostNetworkEgress = new MigrationCenterReportSummaryGroupFindingsPreferenceSetFindingsMonthlyCostOtherList(this, "monthly_cost_network_egress", false);
   public get monthlyCostNetworkEgress() {
     return this._monthlyCostNetworkEgress;
   }
 
   // monthly_cost_os_license - computed: true, optional: false, required: false
-  private _monthlyCostOsLicense = new MigrationCenterReportSummaryGroupFindingsPreferenceSetFindingsMonthlyCostOsLicenseList(this, "monthly_cost_os_license", false);
+  private _monthlyCostOsLicense = new MigrationCenterReportSummaryGroupFindingsPreferenceSetFindingsMonthlyCostOtherList(this, "monthly_cost_os_license", false);
   public get monthlyCostOsLicense() {
     return this._monthlyCostOsLicense;
   }
@@ -4284,13 +2269,13 @@ export class MigrationCenterReportSummaryGroupFindingsPreferenceSetFindingsOutpu
   }
 
   // monthly_cost_storage - computed: true, optional: false, required: false
-  private _monthlyCostStorage = new MigrationCenterReportSummaryGroupFindingsPreferenceSetFindingsMonthlyCostStorageList(this, "monthly_cost_storage", false);
+  private _monthlyCostStorage = new MigrationCenterReportSummaryGroupFindingsPreferenceSetFindingsMonthlyCostOtherList(this, "monthly_cost_storage", false);
   public get monthlyCostStorage() {
     return this._monthlyCostStorage;
   }
 
   // monthly_cost_total - computed: true, optional: false, required: false
-  private _monthlyCostTotal = new MigrationCenterReportSummaryGroupFindingsPreferenceSetFindingsMonthlyCostTotalList(this, "monthly_cost_total", false);
+  private _monthlyCostTotal = new MigrationCenterReportSummaryGroupFindingsPreferenceSetFindingsMonthlyCostOtherList(this, "monthly_cost_total", false);
   public get monthlyCostTotal() {
     return this._monthlyCostTotal;
   }
@@ -4378,7 +2363,7 @@ export class MigrationCenterReportSummaryGroupFindingsOutputReference extends cd
   }
 
   // asset_aggregate_stats - computed: true, optional: false, required: false
-  private _assetAggregateStats = new MigrationCenterReportSummaryGroupFindingsAssetAggregateStatsList(this, "asset_aggregate_stats", false);
+  private _assetAggregateStats = new MigrationCenterReportSummaryAllAssetsStatsList(this, "asset_aggregate_stats", false);
   public get assetAggregateStats() {
     return this._assetAggregateStats;
   }

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataformRepository.DataformRepository.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataformrepository"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataform/v23/dataformrepository"
 
 dataformrepository.NewDataformRepository(scope Construct, id *string, config DataformRepositoryConfig) DataformRepository
 ```
@@ -558,7 +558,7 @@ func ResetWorkspaceCompilationOverrides()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.dataformRepository.DataformRepository.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataformrepository"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataform/v23/dataformrepository"
 
 dataformrepository.DataformRepository_IsConstruct(x interface{}) *bool
 ```
@@ -590,7 +590,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.dataformRepository.DataformRepository.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataformrepository"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataform/v23/dataformrepository"
 
 dataformrepository.DataformRepository_IsTerraformElement(x interface{}) *bool
 ```
@@ -604,7 +604,7 @@ dataformrepository.DataformRepository_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.dataformRepository.DataformRepository.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataformrepository"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataform/v23/dataformrepository"
 
 dataformrepository.DataformRepository_IsTerraformResource(x interface{}) *bool
 ```
@@ -618,7 +618,7 @@ dataformrepository.DataformRepository_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.dataformRepository.DataformRepository.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataformrepository"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataform/v23/dataformrepository"
 
 dataformrepository.DataformRepository_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1155,7 +1155,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dataformRepository.DataformRepositoryConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataformrepository"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataform/v23/dataformrepository"
 
 &dataformrepository.DataformRepositoryConfig {
 	Connection: interface{},
@@ -1168,7 +1168,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataformreposito
 	Name: *string,
 	DeletionPolicy: *string,
 	DisplayName: *string,
-	GitRemoteSettings: github.com/cdktn-io/cdktn-provider-google-go/google/v22.dataformRepository.DataformRepositoryGitRemoteSettings,
+	GitRemoteSettings: github.com/cdktn-io/cdktn-provider-google-go/dataform/v23.dataformRepository.DataformRepositoryGitRemoteSettings,
 	Id: *string,
 	KmsKeyName: *string,
 	Labels: *map[string]*string,
@@ -1176,8 +1176,8 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataformreposito
 	Project: *string,
 	Region: *string,
 	ServiceAccount: *string,
-	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/google/v22.dataformRepository.DataformRepositoryTimeouts,
-	WorkspaceCompilationOverrides: github.com/cdktn-io/cdktn-provider-google-go/google/v22.dataformRepository.DataformRepositoryWorkspaceCompilationOverrides,
+	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/dataform/v23.dataformRepository.DataformRepositoryTimeouts,
+	WorkspaceCompilationOverrides: github.com/cdktn-io/cdktn-provider-google-go/dataform/v23.dataformRepository.DataformRepositoryWorkspaceCompilationOverrides,
 }
 ```
 
@@ -1477,14 +1477,14 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dataformRepository.DataformRepositoryGitRemoteSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataformrepository"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataform/v23/dataformrepository"
 
 &dataformrepository.DataformRepositoryGitRemoteSettings {
 	DefaultBranch: *string,
 	Url: *string,
 	AuthenticationTokenSecretVersion: *string,
 	GitRepositoryLink: *string,
-	SshAuthenticationConfig: github.com/cdktn-io/cdktn-provider-google-go/google/v22.dataformRepository.DataformRepositoryGitRemoteSettingsSshAuthenticationConfig,
+	SshAuthenticationConfig: github.com/cdktn-io/cdktn-provider-google-go/dataform/v23.dataformRepository.DataformRepositoryGitRemoteSettingsSshAuthenticationConfig,
 }
 ```
 
@@ -1583,7 +1583,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dataformRepository.DataformRepositoryGitRemoteSettingsSshAuthenticationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataformrepository"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataform/v23/dataformrepository"
 
 &dataformrepository.DataformRepositoryGitRemoteSettingsSshAuthenticationConfig {
 	HostPublicKey: *string,
@@ -1637,7 +1637,7 @@ Note: The above comment contained a comment block ending sequence (* followed by
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dataformRepository.DataformRepositoryTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataformrepository"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataform/v23/dataformrepository"
 
 &dataformrepository.DataformRepositoryTimeouts {
 	Create: *string,
@@ -1697,7 +1697,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dataformRepository.DataformRepositoryWorkspaceCompilationOverrides.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataformrepository"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataform/v23/dataformrepository"
 
 &dataformrepository.DataformRepositoryWorkspaceCompilationOverrides {
 	DefaultDatabase: *string,
@@ -1765,7 +1765,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataformRepository.DataformRepositoryGitRemoteSettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataformrepository"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataform/v23/dataformrepository"
 
 dataformrepository.NewDataformRepositoryGitRemoteSettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataformRepositoryGitRemoteSettingsOutputReference
 ```
@@ -2169,7 +2169,7 @@ func InternalValue() DataformRepositoryGitRemoteSettings
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataformRepository.DataformRepositoryGitRemoteSettingsSshAuthenticationConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataformrepository"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataform/v23/dataformrepository"
 
 dataformrepository.NewDataformRepositoryGitRemoteSettingsSshAuthenticationConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataformRepositoryGitRemoteSettingsSshAuthenticationConfigOutputReference
 ```
@@ -2462,7 +2462,7 @@ func InternalValue() DataformRepositoryGitRemoteSettingsSshAuthenticationConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataformRepository.DataformRepositoryTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataformrepository"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataform/v23/dataformrepository"
 
 dataformrepository.NewDataformRepositoryTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataformRepositoryTimeoutsOutputReference
 ```
@@ -2798,7 +2798,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataformRepository.DataformRepositoryWorkspaceCompilationOverridesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataformrepository"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataform/v23/dataformrepository"
 
 dataformrepository.NewDataformRepositoryWorkspaceCompilationOverridesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataformRepositoryWorkspaceCompilationOverridesOutputReference
 ```

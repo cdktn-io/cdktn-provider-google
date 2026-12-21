@@ -1522,86 +1522,11 @@ export interface DataGoogleCloudRunV2JobTemplateTemplateSandboxesTemplatesVolume
 }
 
 export function dataGoogleCloudRunV2JobTemplateTemplateSandboxesTemplatesVolumeMountsToTerraform(struct?: DataGoogleCloudRunV2JobTemplateTemplateSandboxesTemplatesVolumeMounts): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataGoogleCloudRunV2JobTemplateTemplateContainersVolumeMountsToTerraform(struct);
 }
-
 
 export function dataGoogleCloudRunV2JobTemplateTemplateSandboxesTemplatesVolumeMountsToHclTerraform(struct?: DataGoogleCloudRunV2JobTemplateTemplateSandboxesTemplatesVolumeMounts): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataGoogleCloudRunV2JobTemplateTemplateSandboxesTemplatesVolumeMountsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataGoogleCloudRunV2JobTemplateTemplateSandboxesTemplatesVolumeMounts | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataGoogleCloudRunV2JobTemplateTemplateSandboxesTemplatesVolumeMounts | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // mount_path - computed: true, optional: false, required: false
-  public get mountPath() {
-    return this.getStringAttribute('mount_path');
-  }
-
-  // name - computed: true, optional: false, required: false
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-
-  // sub_path - computed: true, optional: false, required: false
-  public get subPath() {
-    return this.getStringAttribute('sub_path');
-  }
-}
-
-export class DataGoogleCloudRunV2JobTemplateTemplateSandboxesTemplatesVolumeMountsList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataGoogleCloudRunV2JobTemplateTemplateSandboxesTemplatesVolumeMountsOutputReference {
-    return new DataGoogleCloudRunV2JobTemplateTemplateSandboxesTemplatesVolumeMountsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataGoogleCloudRunV2JobTemplateTemplateContainersVolumeMountsToHclTerraform(struct);
 }
 export interface DataGoogleCloudRunV2JobTemplateTemplateSandboxesTemplates {
 }
@@ -1681,7 +1606,7 @@ export class DataGoogleCloudRunV2JobTemplateTemplateSandboxesTemplatesOutputRefe
   }
 
   // volume_mounts - computed: true, optional: false, required: false
-  private _volumeMounts = new DataGoogleCloudRunV2JobTemplateTemplateSandboxesTemplatesVolumeMountsList(this, "volume_mounts", false);
+  private _volumeMounts = new DataGoogleCloudRunV2JobTemplateTemplateContainersVolumeMountsList(this, "volume_mounts", false);
   public get volumeMounts() {
     return this._volumeMounts;
   }
@@ -2795,111 +2720,11 @@ export interface DataGoogleCloudRunV2JobTerminalCondition {
 }
 
 export function dataGoogleCloudRunV2JobTerminalConditionToTerraform(struct?: DataGoogleCloudRunV2JobTerminalCondition): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataGoogleCloudRunV2JobConditionsToTerraform(struct);
 }
-
 
 export function dataGoogleCloudRunV2JobTerminalConditionToHclTerraform(struct?: DataGoogleCloudRunV2JobTerminalCondition): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataGoogleCloudRunV2JobTerminalConditionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataGoogleCloudRunV2JobTerminalCondition | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataGoogleCloudRunV2JobTerminalCondition | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // execution_reason - computed: true, optional: false, required: false
-  public get executionReason() {
-    return this.getStringAttribute('execution_reason');
-  }
-
-  // last_transition_time - computed: true, optional: false, required: false
-  public get lastTransitionTime() {
-    return this.getStringAttribute('last_transition_time');
-  }
-
-  // message - computed: true, optional: false, required: false
-  public get message() {
-    return this.getStringAttribute('message');
-  }
-
-  // reason - computed: true, optional: false, required: false
-  public get reason() {
-    return this.getStringAttribute('reason');
-  }
-
-  // revision_reason - computed: true, optional: false, required: false
-  public get revisionReason() {
-    return this.getStringAttribute('revision_reason');
-  }
-
-  // severity - computed: true, optional: false, required: false
-  public get severity() {
-    return this.getStringAttribute('severity');
-  }
-
-  // state - computed: true, optional: false, required: false
-  public get state() {
-    return this.getStringAttribute('state');
-  }
-
-  // type - computed: true, optional: false, required: false
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-}
-
-export class DataGoogleCloudRunV2JobTerminalConditionList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataGoogleCloudRunV2JobTerminalConditionOutputReference {
-    return new DataGoogleCloudRunV2JobTerminalConditionOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataGoogleCloudRunV2JobConditionsToHclTerraform(struct);
 }
 
 /**
@@ -3164,7 +2989,7 @@ export class DataGoogleCloudRunV2Job extends cdktn.TerraformDataSource {
   }
 
   // terminal_condition - computed: true, optional: false, required: false
-  private _terminalCondition = new DataGoogleCloudRunV2JobTerminalConditionList(this, "terminal_condition", false);
+  private _terminalCondition = new DataGoogleCloudRunV2JobConditionsList(this, "terminal_condition", false);
   public get terminalCondition() {
     return this._terminalCondition;
   }

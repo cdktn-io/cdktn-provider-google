@@ -381,86 +381,11 @@ export interface DataGoogleLustreInstanceMaintenancePolicyMaintenanceExclusionWi
 }
 
 export function dataGoogleLustreInstanceMaintenancePolicyMaintenanceExclusionWindowStartDateToTerraform(struct?: DataGoogleLustreInstanceMaintenancePolicyMaintenanceExclusionWindowStartDate): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataGoogleLustreInstanceMaintenancePolicyMaintenanceExclusionWindowEndDateToTerraform(struct);
 }
-
 
 export function dataGoogleLustreInstanceMaintenancePolicyMaintenanceExclusionWindowStartDateToHclTerraform(struct?: DataGoogleLustreInstanceMaintenancePolicyMaintenanceExclusionWindowStartDate): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataGoogleLustreInstanceMaintenancePolicyMaintenanceExclusionWindowStartDateOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataGoogleLustreInstanceMaintenancePolicyMaintenanceExclusionWindowStartDate | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataGoogleLustreInstanceMaintenancePolicyMaintenanceExclusionWindowStartDate | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // day - computed: true, optional: false, required: false
-  public get day() {
-    return this.getNumberAttribute('day');
-  }
-
-  // month - computed: true, optional: false, required: false
-  public get month() {
-    return this.getNumberAttribute('month');
-  }
-
-  // year - computed: true, optional: false, required: false
-  public get year() {
-    return this.getNumberAttribute('year');
-  }
-}
-
-export class DataGoogleLustreInstanceMaintenancePolicyMaintenanceExclusionWindowStartDateList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataGoogleLustreInstanceMaintenancePolicyMaintenanceExclusionWindowStartDateOutputReference {
-    return new DataGoogleLustreInstanceMaintenancePolicyMaintenanceExclusionWindowStartDateOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataGoogleLustreInstanceMaintenancePolicyMaintenanceExclusionWindowEndDateToHclTerraform(struct);
 }
 export interface DataGoogleLustreInstanceMaintenancePolicyMaintenanceExclusionWindowTime {
 }
@@ -610,7 +535,7 @@ export class DataGoogleLustreInstanceMaintenancePolicyMaintenanceExclusionWindow
   }
 
   // start_date - computed: true, optional: false, required: false
-  private _startDate = new DataGoogleLustreInstanceMaintenancePolicyMaintenanceExclusionWindowStartDateList(this, "start_date", false);
+  private _startDate = new DataGoogleLustreInstanceMaintenancePolicyMaintenanceExclusionWindowEndDateList(this, "start_date", false);
   public get startDate() {
     return this._startDate;
   }
@@ -644,91 +569,11 @@ export interface DataGoogleLustreInstanceMaintenancePolicyWeeklyMaintenanceWindo
 }
 
 export function dataGoogleLustreInstanceMaintenancePolicyWeeklyMaintenanceWindowsStartTimeToTerraform(struct?: DataGoogleLustreInstanceMaintenancePolicyWeeklyMaintenanceWindowsStartTime): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataGoogleLustreInstanceMaintenancePolicyMaintenanceExclusionWindowTimeToTerraform(struct);
 }
-
 
 export function dataGoogleLustreInstanceMaintenancePolicyWeeklyMaintenanceWindowsStartTimeToHclTerraform(struct?: DataGoogleLustreInstanceMaintenancePolicyWeeklyMaintenanceWindowsStartTime): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataGoogleLustreInstanceMaintenancePolicyWeeklyMaintenanceWindowsStartTimeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataGoogleLustreInstanceMaintenancePolicyWeeklyMaintenanceWindowsStartTime | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataGoogleLustreInstanceMaintenancePolicyWeeklyMaintenanceWindowsStartTime | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // hours - computed: true, optional: false, required: false
-  public get hours() {
-    return this.getNumberAttribute('hours');
-  }
-
-  // minutes - computed: true, optional: false, required: false
-  public get minutes() {
-    return this.getNumberAttribute('minutes');
-  }
-
-  // nanos - computed: true, optional: false, required: false
-  public get nanos() {
-    return this.getNumberAttribute('nanos');
-  }
-
-  // seconds - computed: true, optional: false, required: false
-  public get seconds() {
-    return this.getNumberAttribute('seconds');
-  }
-}
-
-export class DataGoogleLustreInstanceMaintenancePolicyWeeklyMaintenanceWindowsStartTimeList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataGoogleLustreInstanceMaintenancePolicyWeeklyMaintenanceWindowsStartTimeOutputReference {
-    return new DataGoogleLustreInstanceMaintenancePolicyWeeklyMaintenanceWindowsStartTimeOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataGoogleLustreInstanceMaintenancePolicyMaintenanceExclusionWindowTimeToHclTerraform(struct);
 }
 export interface DataGoogleLustreInstanceMaintenancePolicyWeeklyMaintenanceWindows {
 }
@@ -787,7 +632,7 @@ export class DataGoogleLustreInstanceMaintenancePolicyWeeklyMaintenanceWindowsOu
   }
 
   // start_time - computed: true, optional: false, required: false
-  private _startTime = new DataGoogleLustreInstanceMaintenancePolicyWeeklyMaintenanceWindowsStartTimeList(this, "start_time", false);
+  private _startTime = new DataGoogleLustreInstanceMaintenancePolicyMaintenanceExclusionWindowTimeList(this, "start_time", false);
   public get startTime() {
     return this._startTime;
   }

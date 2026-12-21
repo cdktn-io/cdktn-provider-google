@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.firebaseDataConnectService.FirebaseDataConnectService.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/firebasedataconnectservice"
+import "github.com/cdktn-io/cdktn-provider-google-go/firebasedataconnect/v23/firebasedataconnectservice"
 
 firebasedataconnectservice.NewFirebaseDataConnectService(scope Construct, id *string, config FirebaseDataConnectServiceConfig) FirebaseDataConnectService
 ```
@@ -497,7 +497,7 @@ func ResetTimeouts()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.firebaseDataConnectService.FirebaseDataConnectService.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/firebasedataconnectservice"
+import "github.com/cdktn-io/cdktn-provider-google-go/firebasedataconnect/v23/firebasedataconnectservice"
 
 firebasedataconnectservice.FirebaseDataConnectService_IsConstruct(x interface{}) *bool
 ```
@@ -529,7 +529,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.firebaseDataConnectService.FirebaseDataConnectService.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/firebasedataconnectservice"
+import "github.com/cdktn-io/cdktn-provider-google-go/firebasedataconnect/v23/firebasedataconnectservice"
 
 firebasedataconnectservice.FirebaseDataConnectService_IsTerraformElement(x interface{}) *bool
 ```
@@ -543,7 +543,7 @@ firebasedataconnectservice.FirebaseDataConnectService_IsTerraformElement(x inter
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.firebaseDataConnectService.FirebaseDataConnectService.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/firebasedataconnectservice"
+import "github.com/cdktn-io/cdktn-provider-google-go/firebasedataconnect/v23/firebasedataconnectservice"
 
 firebasedataconnectservice.FirebaseDataConnectService_IsTerraformResource(x interface{}) *bool
 ```
@@ -557,7 +557,7 @@ firebasedataconnectservice.FirebaseDataConnectService_IsTerraformResource(x inte
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.firebaseDataConnectService.FirebaseDataConnectService.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/firebasedataconnectservice"
+import "github.com/cdktn-io/cdktn-provider-google-go/firebasedataconnect/v23/firebasedataconnectservice"
 
 firebasedataconnectservice.FirebaseDataConnectService_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1083,7 +1083,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.firebaseDataConnectService.FirebaseDataConnectServiceConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/firebasedataconnectservice"
+import "github.com/cdktn-io/cdktn-provider-google-go/firebasedataconnect/v23/firebasedataconnectservice"
 
 &firebasedataconnectservice.FirebaseDataConnectServiceConfig {
 	Connection: interface{},
@@ -1101,7 +1101,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/firebasedataconn
 	Id: *string,
 	Labels: *map[string]*string,
 	Project: *string,
-	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/google/v22.firebaseDataConnectService.FirebaseDataConnectServiceTimeouts,
+	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/firebasedataconnect/v23.firebaseDataConnectService.FirebaseDataConnectServiceTimeouts,
 }
 ```
 
@@ -1334,7 +1334,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.firebaseDataConnectService.FirebaseDataConnectServiceTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/firebasedataconnectservice"
+import "github.com/cdktn-io/cdktn-provider-google-go/firebasedataconnect/v23/firebasedataconnectservice"
 
 &firebasedataconnectservice.FirebaseDataConnectServiceTimeouts {
 	Create: *string,
@@ -1396,7 +1396,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.firebaseDataConnectService.FirebaseDataConnectServiceTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/firebasedataconnectservice"
+import "github.com/cdktn-io/cdktn-provider-google-go/firebasedataconnect/v23/firebasedataconnectservice"
 
 firebasedataconnectservice.NewFirebaseDataConnectServiceTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) FirebaseDataConnectServiceTimeoutsOutputReference
 ```

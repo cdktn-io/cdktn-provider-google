@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.storageDefaultObjectAcl.StorageDefaultObjectAcl.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/storagedefaultobjectacl"
+import "github.com/cdktn-io/cdktn-provider-google-go/storage/v23/storagedefaultobjectacl"
 
 storagedefaultobjectacl.NewStorageDefaultObjectAcl(scope Construct, id *string, config StorageDefaultObjectAclConfig) StorageDefaultObjectAcl
 ```
@@ -456,7 +456,7 @@ func ResetRoleEntity()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.storageDefaultObjectAcl.StorageDefaultObjectAcl.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/storagedefaultobjectacl"
+import "github.com/cdktn-io/cdktn-provider-google-go/storage/v23/storagedefaultobjectacl"
 
 storagedefaultobjectacl.StorageDefaultObjectAcl_IsConstruct(x interface{}) *bool
 ```
@@ -488,7 +488,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.storageDefaultObjectAcl.StorageDefaultObjectAcl.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/storagedefaultobjectacl"
+import "github.com/cdktn-io/cdktn-provider-google-go/storage/v23/storagedefaultobjectacl"
 
 storagedefaultobjectacl.StorageDefaultObjectAcl_IsTerraformElement(x interface{}) *bool
 ```
@@ -502,7 +502,7 @@ storagedefaultobjectacl.StorageDefaultObjectAcl_IsTerraformElement(x interface{}
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.storageDefaultObjectAcl.StorageDefaultObjectAcl.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/storagedefaultobjectacl"
+import "github.com/cdktn-io/cdktn-provider-google-go/storage/v23/storagedefaultobjectacl"
 
 storagedefaultobjectacl.StorageDefaultObjectAcl_IsTerraformResource(x interface{}) *bool
 ```
@@ -516,7 +516,7 @@ storagedefaultobjectacl.StorageDefaultObjectAcl_IsTerraformResource(x interface{
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.storageDefaultObjectAcl.StorageDefaultObjectAcl.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/storagedefaultobjectacl"
+import "github.com/cdktn-io/cdktn-provider-google-go/storage/v23/storagedefaultobjectacl"
 
 storagedefaultobjectacl.StorageDefaultObjectAcl_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -833,7 +833,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.storageDefaultObjectAcl.StorageDefaultObjectAclConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/storagedefaultobjectacl"
+import "github.com/cdktn-io/cdktn-provider-google-go/storage/v23/storagedefaultobjectacl"
 
 &storagedefaultobjectacl.StorageDefaultObjectAclConfig {
 	Connection: interface{},

@@ -591,146 +591,21 @@ export interface DataGoogleDataplexDataQualityRulesRulesTableConditionExpectatio
 }
 
 export function dataGoogleDataplexDataQualityRulesRulesTableConditionExpectationToTerraform(struct?: DataGoogleDataplexDataQualityRulesRulesTableConditionExpectation): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataGoogleDataplexDataQualityRulesRulesRowConditionExpectationToTerraform(struct);
 }
-
 
 export function dataGoogleDataplexDataQualityRulesRulesTableConditionExpectationToHclTerraform(struct?: DataGoogleDataplexDataQualityRulesRulesTableConditionExpectation): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataGoogleDataplexDataQualityRulesRulesTableConditionExpectationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataGoogleDataplexDataQualityRulesRulesTableConditionExpectation | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataGoogleDataplexDataQualityRulesRulesTableConditionExpectation | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // sql_expression - computed: true, optional: false, required: false
-  public get sqlExpression() {
-    return this.getStringAttribute('sql_expression');
-  }
-}
-
-export class DataGoogleDataplexDataQualityRulesRulesTableConditionExpectationList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataGoogleDataplexDataQualityRulesRulesTableConditionExpectationOutputReference {
-    return new DataGoogleDataplexDataQualityRulesRulesTableConditionExpectationOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataGoogleDataplexDataQualityRulesRulesRowConditionExpectationToHclTerraform(struct);
 }
 export interface DataGoogleDataplexDataQualityRulesRulesUniquenessExpectation {
 }
 
 export function dataGoogleDataplexDataQualityRulesRulesUniquenessExpectationToTerraform(struct?: DataGoogleDataplexDataQualityRulesRulesUniquenessExpectation): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataGoogleDataplexDataQualityRulesRulesNonNullExpectationToTerraform(struct);
 }
-
 
 export function dataGoogleDataplexDataQualityRulesRulesUniquenessExpectationToHclTerraform(struct?: DataGoogleDataplexDataQualityRulesRulesUniquenessExpectation): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataGoogleDataplexDataQualityRulesRulesUniquenessExpectationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataGoogleDataplexDataQualityRulesRulesUniquenessExpectation | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataGoogleDataplexDataQualityRulesRulesUniquenessExpectation | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-}
-
-export class DataGoogleDataplexDataQualityRulesRulesUniquenessExpectationList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataGoogleDataplexDataQualityRulesRulesUniquenessExpectationOutputReference {
-    return new DataGoogleDataplexDataQualityRulesRulesUniquenessExpectationOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataGoogleDataplexDataQualityRulesRulesNonNullExpectationToHclTerraform(struct);
 }
 export interface DataGoogleDataplexDataQualityRulesRules {
 }
@@ -856,7 +731,7 @@ export class DataGoogleDataplexDataQualityRulesRulesOutputReference extends cdkt
   }
 
   // table_condition_expectation - computed: true, optional: false, required: false
-  private _tableConditionExpectation = new DataGoogleDataplexDataQualityRulesRulesTableConditionExpectationList(this, "table_condition_expectation", false);
+  private _tableConditionExpectation = new DataGoogleDataplexDataQualityRulesRulesRowConditionExpectationList(this, "table_condition_expectation", false);
   public get tableConditionExpectation() {
     return this._tableConditionExpectation;
   }
@@ -867,7 +742,7 @@ export class DataGoogleDataplexDataQualityRulesRulesOutputReference extends cdkt
   }
 
   // uniqueness_expectation - computed: true, optional: false, required: false
-  private _uniquenessExpectation = new DataGoogleDataplexDataQualityRulesRulesUniquenessExpectationList(this, "uniqueness_expectation", false);
+  private _uniquenessExpectation = new DataGoogleDataplexDataQualityRulesRulesNonNullExpectationList(this, "uniqueness_expectation", false);
   public get uniquenessExpectation() {
     return this._uniquenessExpectation;
   }

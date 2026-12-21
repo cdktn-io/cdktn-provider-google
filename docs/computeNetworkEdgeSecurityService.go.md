@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.computeNetworkEdgeSecurityService.ComputeNetworkEdgeSecurityService.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computenetworkedgesecurityservice"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computenetworkedgesecurityservice"
 
 computenetworkedgesecurityservice.NewComputeNetworkEdgeSecurityService(scope Construct, id *string, config ComputeNetworkEdgeSecurityServiceConfig) ComputeNetworkEdgeSecurityService
 ```
@@ -517,7 +517,7 @@ func ResetTimeouts()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.computeNetworkEdgeSecurityService.ComputeNetworkEdgeSecurityService.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computenetworkedgesecurityservice"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computenetworkedgesecurityservice"
 
 computenetworkedgesecurityservice.ComputeNetworkEdgeSecurityService_IsConstruct(x interface{}) *bool
 ```
@@ -549,7 +549,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.computeNetworkEdgeSecurityService.ComputeNetworkEdgeSecurityService.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computenetworkedgesecurityservice"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computenetworkedgesecurityservice"
 
 computenetworkedgesecurityservice.ComputeNetworkEdgeSecurityService_IsTerraformElement(x interface{}) *bool
 ```
@@ -563,7 +563,7 @@ computenetworkedgesecurityservice.ComputeNetworkEdgeSecurityService_IsTerraformE
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.computeNetworkEdgeSecurityService.ComputeNetworkEdgeSecurityService.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computenetworkedgesecurityservice"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computenetworkedgesecurityservice"
 
 computenetworkedgesecurityservice.ComputeNetworkEdgeSecurityService_IsTerraformResource(x interface{}) *bool
 ```
@@ -577,7 +577,7 @@ computenetworkedgesecurityservice.ComputeNetworkEdgeSecurityService_IsTerraformR
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.computeNetworkEdgeSecurityService.ComputeNetworkEdgeSecurityService.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computenetworkedgesecurityservice"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computenetworkedgesecurityservice"
 
 computenetworkedgesecurityservice.ComputeNetworkEdgeSecurityService_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1059,7 +1059,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.computeNetworkEdgeSecurityService.ComputeNetworkEdgeSecurityServiceConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computenetworkedgesecurityservice"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computenetworkedgesecurityservice"
 
 &computenetworkedgesecurityservice.ComputeNetworkEdgeSecurityServiceConfig {
 	Connection: interface{},
@@ -1073,11 +1073,11 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computenetworked
 	DeletionPolicy: *string,
 	Description: *string,
 	Id: *string,
-	Params: github.com/cdktn-io/cdktn-provider-google-go/google/v22.computeNetworkEdgeSecurityService.ComputeNetworkEdgeSecurityServiceParams,
+	Params: github.com/cdktn-io/cdktn-provider-google-go/compute/v23.computeNetworkEdgeSecurityService.ComputeNetworkEdgeSecurityServiceParams,
 	Project: *string,
 	Region: *string,
 	SecurityPolicy: *string,
-	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/google/v22.computeNetworkEdgeSecurityService.ComputeNetworkEdgeSecurityServiceTimeouts,
+	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/compute/v23.computeNetworkEdgeSecurityService.ComputeNetworkEdgeSecurityServiceTimeouts,
 }
 ```
 
@@ -1311,7 +1311,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.computeNetworkEdgeSecurityService.ComputeNetworkEdgeSecurityServiceParams.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computenetworkedgesecurityservice"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computenetworkedgesecurityservice"
 
 &computenetworkedgesecurityservice.ComputeNetworkEdgeSecurityServiceParams {
 	ResourceManagerTags: *map[string]*string,
@@ -1349,7 +1349,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.computeNetworkEdgeSecurityService.ComputeNetworkEdgeSecurityServiceTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computenetworkedgesecurityservice"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computenetworkedgesecurityservice"
 
 &computenetworkedgesecurityservice.ComputeNetworkEdgeSecurityServiceTimeouts {
 	Create: *string,
@@ -1411,7 +1411,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.computeNetworkEdgeSecurityService.ComputeNetworkEdgeSecurityServiceParamsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computenetworkedgesecurityservice"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computenetworkedgesecurityservice"
 
 computenetworkedgesecurityservice.NewComputeNetworkEdgeSecurityServiceParamsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ComputeNetworkEdgeSecurityServiceParamsOutputReference
 ```
@@ -1689,7 +1689,7 @@ func InternalValue() ComputeNetworkEdgeSecurityServiceParams
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.computeNetworkEdgeSecurityService.ComputeNetworkEdgeSecurityServiceTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computenetworkedgesecurityservice"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computenetworkedgesecurityservice"
 
 computenetworkedgesecurityservice.NewComputeNetworkEdgeSecurityServiceTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ComputeNetworkEdgeSecurityServiceTimeoutsOutputReference
 ```

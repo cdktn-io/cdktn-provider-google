@@ -196,82 +196,12 @@ export interface DataprocWorkflowTemplateJobsHadoopJobLoggingConfig {
   readonly driverLogLevels?: { [key: string]: string };
 }
 
-export function dataprocWorkflowTemplateJobsHadoopJobLoggingConfigToTerraform(struct?: DataprocWorkflowTemplateJobsHadoopJobLoggingConfigOutputReference | DataprocWorkflowTemplateJobsHadoopJobLoggingConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    driver_log_levels: cdktn.hashMapper(cdktn.stringToTerraform)(struct!.driverLogLevels),
-  }
+export function dataprocWorkflowTemplateJobsHadoopJobLoggingConfigToTerraform(struct?: DataprocWorkflowTemplateJobsPigJobLoggingConfigOutputReference | DataprocWorkflowTemplateJobsHadoopJobLoggingConfig): any {
+  return dataprocWorkflowTemplateJobsPigJobLoggingConfigToTerraform(struct);
 }
 
-
-export function dataprocWorkflowTemplateJobsHadoopJobLoggingConfigToHclTerraform(struct?: DataprocWorkflowTemplateJobsHadoopJobLoggingConfigOutputReference | DataprocWorkflowTemplateJobsHadoopJobLoggingConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    driver_log_levels: {
-      value: cdktn.hashMapperHcl(cdktn.stringToHclTerraform)(struct!.driverLogLevels),
-      isBlock: false,
-      type: "map",
-      storageClassType: "stringMap",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DataprocWorkflowTemplateJobsHadoopJobLoggingConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DataprocWorkflowTemplateJobsHadoopJobLoggingConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._driverLogLevels !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.driverLogLevels = this._driverLogLevels;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataprocWorkflowTemplateJobsHadoopJobLoggingConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._driverLogLevels = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._driverLogLevels = value.driverLogLevels;
-    }
-  }
-
-  // driver_log_levels - computed: false, optional: true, required: false
-  private _driverLogLevels?: { [key: string]: string }; 
-  public get driverLogLevels() {
-    return this.getStringMapAttribute('driver_log_levels');
-  }
-  public set driverLogLevels(value: { [key: string]: string }) {
-    this._driverLogLevels = value;
-  }
-  public resetDriverLogLevels() {
-    this._driverLogLevels = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get driverLogLevelsInput() {
-    return this._driverLogLevels;
-  }
+export function dataprocWorkflowTemplateJobsHadoopJobLoggingConfigToHclTerraform(struct?: DataprocWorkflowTemplateJobsPigJobLoggingConfigOutputReference | DataprocWorkflowTemplateJobsHadoopJobLoggingConfig): any {
+  return dataprocWorkflowTemplateJobsPigJobLoggingConfigToHclTerraform(struct);
 }
 export interface DataprocWorkflowTemplateJobsHadoopJob {
   /**
@@ -324,285 +254,12 @@ export interface DataprocWorkflowTemplateJobsHadoopJob {
   readonly loggingConfig?: DataprocWorkflowTemplateJobsHadoopJobLoggingConfig;
 }
 
-export function dataprocWorkflowTemplateJobsHadoopJobToTerraform(struct?: DataprocWorkflowTemplateJobsHadoopJobOutputReference | DataprocWorkflowTemplateJobsHadoopJob): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    archive_uris: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.archiveUris),
-    args: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.args),
-    file_uris: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.fileUris),
-    jar_file_uris: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.jarFileUris),
-    main_class: cdktn.stringToTerraform(struct!.mainClass),
-    main_jar_file_uri: cdktn.stringToTerraform(struct!.mainJarFileUri),
-    properties: cdktn.hashMapper(cdktn.stringToTerraform)(struct!.properties),
-    logging_config: dataprocWorkflowTemplateJobsHadoopJobLoggingConfigToTerraform(struct!.loggingConfig),
-  }
+export function dataprocWorkflowTemplateJobsHadoopJobToTerraform(struct?: DataprocWorkflowTemplateJobsSparkJobOutputReference | DataprocWorkflowTemplateJobsHadoopJob): any {
+  return dataprocWorkflowTemplateJobsSparkJobToTerraform(struct);
 }
 
-
-export function dataprocWorkflowTemplateJobsHadoopJobToHclTerraform(struct?: DataprocWorkflowTemplateJobsHadoopJobOutputReference | DataprocWorkflowTemplateJobsHadoopJob): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    archive_uris: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.archiveUris),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    args: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.args),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    file_uris: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.fileUris),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    jar_file_uris: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.jarFileUris),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    main_class: {
-      value: cdktn.stringToHclTerraform(struct!.mainClass),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    main_jar_file_uri: {
-      value: cdktn.stringToHclTerraform(struct!.mainJarFileUri),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    properties: {
-      value: cdktn.hashMapperHcl(cdktn.stringToHclTerraform)(struct!.properties),
-      isBlock: false,
-      type: "map",
-      storageClassType: "stringMap",
-    },
-    logging_config: {
-      value: dataprocWorkflowTemplateJobsHadoopJobLoggingConfigToHclTerraform(struct!.loggingConfig),
-      isBlock: true,
-      type: "list",
-      storageClassType: "DataprocWorkflowTemplateJobsHadoopJobLoggingConfigList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DataprocWorkflowTemplateJobsHadoopJobOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DataprocWorkflowTemplateJobsHadoopJob | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._archiveUris !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.archiveUris = this._archiveUris;
-    }
-    if (this._args !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.args = this._args;
-    }
-    if (this._fileUris !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.fileUris = this._fileUris;
-    }
-    if (this._jarFileUris !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.jarFileUris = this._jarFileUris;
-    }
-    if (this._mainClass !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.mainClass = this._mainClass;
-    }
-    if (this._mainJarFileUri !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.mainJarFileUri = this._mainJarFileUri;
-    }
-    if (this._properties !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.properties = this._properties;
-    }
-    if (this._loggingConfig?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.loggingConfig = this._loggingConfig?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataprocWorkflowTemplateJobsHadoopJob | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._archiveUris = undefined;
-      this._args = undefined;
-      this._fileUris = undefined;
-      this._jarFileUris = undefined;
-      this._mainClass = undefined;
-      this._mainJarFileUri = undefined;
-      this._properties = undefined;
-      this._loggingConfig.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._archiveUris = value.archiveUris;
-      this._args = value.args;
-      this._fileUris = value.fileUris;
-      this._jarFileUris = value.jarFileUris;
-      this._mainClass = value.mainClass;
-      this._mainJarFileUri = value.mainJarFileUri;
-      this._properties = value.properties;
-      this._loggingConfig.internalValue = value.loggingConfig;
-    }
-  }
-
-  // archive_uris - computed: false, optional: true, required: false
-  private _archiveUris?: string[]; 
-  public get archiveUris() {
-    return this.getListAttribute('archive_uris');
-  }
-  public set archiveUris(value: string[]) {
-    this._archiveUris = value;
-  }
-  public resetArchiveUris() {
-    this._archiveUris = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get archiveUrisInput() {
-    return this._archiveUris;
-  }
-
-  // args - computed: false, optional: true, required: false
-  private _args?: string[]; 
-  public get args() {
-    return this.getListAttribute('args');
-  }
-  public set args(value: string[]) {
-    this._args = value;
-  }
-  public resetArgs() {
-    this._args = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get argsInput() {
-    return this._args;
-  }
-
-  // file_uris - computed: false, optional: true, required: false
-  private _fileUris?: string[]; 
-  public get fileUris() {
-    return this.getListAttribute('file_uris');
-  }
-  public set fileUris(value: string[]) {
-    this._fileUris = value;
-  }
-  public resetFileUris() {
-    this._fileUris = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get fileUrisInput() {
-    return this._fileUris;
-  }
-
-  // jar_file_uris - computed: false, optional: true, required: false
-  private _jarFileUris?: string[]; 
-  public get jarFileUris() {
-    return this.getListAttribute('jar_file_uris');
-  }
-  public set jarFileUris(value: string[]) {
-    this._jarFileUris = value;
-  }
-  public resetJarFileUris() {
-    this._jarFileUris = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get jarFileUrisInput() {
-    return this._jarFileUris;
-  }
-
-  // main_class - computed: false, optional: true, required: false
-  private _mainClass?: string; 
-  public get mainClass() {
-    return this.getStringAttribute('main_class');
-  }
-  public set mainClass(value: string) {
-    this._mainClass = value;
-  }
-  public resetMainClass() {
-    this._mainClass = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get mainClassInput() {
-    return this._mainClass;
-  }
-
-  // main_jar_file_uri - computed: false, optional: true, required: false
-  private _mainJarFileUri?: string; 
-  public get mainJarFileUri() {
-    return this.getStringAttribute('main_jar_file_uri');
-  }
-  public set mainJarFileUri(value: string) {
-    this._mainJarFileUri = value;
-  }
-  public resetMainJarFileUri() {
-    this._mainJarFileUri = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get mainJarFileUriInput() {
-    return this._mainJarFileUri;
-  }
-
-  // properties - computed: false, optional: true, required: false
-  private _properties?: { [key: string]: string }; 
-  public get properties() {
-    return this.getStringMapAttribute('properties');
-  }
-  public set properties(value: { [key: string]: string }) {
-    this._properties = value;
-  }
-  public resetProperties() {
-    this._properties = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get propertiesInput() {
-    return this._properties;
-  }
-
-  // logging_config - computed: false, optional: true, required: false
-  private _loggingConfig = new DataprocWorkflowTemplateJobsHadoopJobLoggingConfigOutputReference(this, "logging_config");
-  public get loggingConfig() {
-    return this._loggingConfig;
-  }
-  public putLoggingConfig(value: DataprocWorkflowTemplateJobsHadoopJobLoggingConfig) {
-    this._loggingConfig.internalValue = value;
-  }
-  public resetLoggingConfig() {
-    this._loggingConfig.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get loggingConfigInput() {
-    return this._loggingConfig.internalValue;
-  }
+export function dataprocWorkflowTemplateJobsHadoopJobToHclTerraform(struct?: DataprocWorkflowTemplateJobsSparkJobOutputReference | DataprocWorkflowTemplateJobsHadoopJob): any {
+  return dataprocWorkflowTemplateJobsSparkJobToHclTerraform(struct);
 }
 export interface DataprocWorkflowTemplateJobsHiveJobQueryListStruct {
   /**
@@ -613,79 +270,12 @@ export interface DataprocWorkflowTemplateJobsHiveJobQueryListStruct {
   readonly queries: string[];
 }
 
-export function dataprocWorkflowTemplateJobsHiveJobQueryListStructToTerraform(struct?: DataprocWorkflowTemplateJobsHiveJobQueryListStructOutputReference | DataprocWorkflowTemplateJobsHiveJobQueryListStruct): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    queries: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.queries),
-  }
+export function dataprocWorkflowTemplateJobsHiveJobQueryListStructToTerraform(struct?: DataprocWorkflowTemplateJobsPigJobQueryListStructOutputReference | DataprocWorkflowTemplateJobsHiveJobQueryListStruct): any {
+  return dataprocWorkflowTemplateJobsPigJobQueryListStructToTerraform(struct);
 }
 
-
-export function dataprocWorkflowTemplateJobsHiveJobQueryListStructToHclTerraform(struct?: DataprocWorkflowTemplateJobsHiveJobQueryListStructOutputReference | DataprocWorkflowTemplateJobsHiveJobQueryListStruct): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    queries: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.queries),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DataprocWorkflowTemplateJobsHiveJobQueryListStructOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DataprocWorkflowTemplateJobsHiveJobQueryListStruct | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._queries !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.queries = this._queries;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataprocWorkflowTemplateJobsHiveJobQueryListStruct | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._queries = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._queries = value.queries;
-    }
-  }
-
-  // queries - computed: false, optional: false, required: true
-  private _queries?: string[]; 
-  public get queries() {
-    return this.getListAttribute('queries');
-  }
-  public set queries(value: string[]) {
-    this._queries = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get queriesInput() {
-    return this._queries;
-  }
+export function dataprocWorkflowTemplateJobsHiveJobQueryListStructToHclTerraform(struct?: DataprocWorkflowTemplateJobsPigJobQueryListStructOutputReference | DataprocWorkflowTemplateJobsHiveJobQueryListStruct): any {
+  return dataprocWorkflowTemplateJobsPigJobQueryListStructToHclTerraform(struct);
 }
 export interface DataprocWorkflowTemplateJobsHiveJob {
   /**
@@ -737,7 +327,7 @@ export function dataprocWorkflowTemplateJobsHiveJobToTerraform(struct?: Dataproc
     properties: cdktn.hashMapper(cdktn.stringToTerraform)(struct!.properties),
     query_file_uri: cdktn.stringToTerraform(struct!.queryFileUri),
     script_variables: cdktn.hashMapper(cdktn.stringToTerraform)(struct!.scriptVariables),
-    query_list: dataprocWorkflowTemplateJobsHiveJobQueryListStructToTerraform(struct!.queryList),
+    query_list: dataprocWorkflowTemplateJobsPigJobQueryListStructToTerraform(struct!.queryList),
   }
 }
 
@@ -779,10 +369,10 @@ export function dataprocWorkflowTemplateJobsHiveJobToHclTerraform(struct?: Datap
       storageClassType: "stringMap",
     },
     query_list: {
-      value: dataprocWorkflowTemplateJobsHiveJobQueryListStructToHclTerraform(struct!.queryList),
+      value: dataprocWorkflowTemplateJobsPigJobQueryListStructToHclTerraform(struct!.queryList),
       isBlock: true,
       type: "list",
-      storageClassType: "DataprocWorkflowTemplateJobsHiveJobQueryListStructList",
+      storageClassType: "DataprocWorkflowTemplateJobsPigJobQueryListStructList",
     },
   };
 
@@ -933,7 +523,7 @@ export class DataprocWorkflowTemplateJobsHiveJobOutputReference extends cdktn.Co
   }
 
   // query_list - computed: false, optional: true, required: false
-  private _queryList = new DataprocWorkflowTemplateJobsHiveJobQueryListStructOutputReference(this, "query_list");
+  private _queryList = new DataprocWorkflowTemplateJobsPigJobQueryListStructOutputReference(this, "query_list");
   public get queryList() {
     return this._queryList;
   }
@@ -944,7 +534,7 @@ export class DataprocWorkflowTemplateJobsHiveJobOutputReference extends cdktn.Co
     this._queryList.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get queryListInput() {
+  public get queryListInput(): DataprocWorkflowTemplateJobsHiveJobQueryListStruct | undefined {
     return this._queryList.internalValue;
   }
 }
@@ -1422,82 +1012,12 @@ export interface DataprocWorkflowTemplateJobsPrestoJobLoggingConfig {
   readonly driverLogLevels?: { [key: string]: string };
 }
 
-export function dataprocWorkflowTemplateJobsPrestoJobLoggingConfigToTerraform(struct?: DataprocWorkflowTemplateJobsPrestoJobLoggingConfigOutputReference | DataprocWorkflowTemplateJobsPrestoJobLoggingConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    driver_log_levels: cdktn.hashMapper(cdktn.stringToTerraform)(struct!.driverLogLevels),
-  }
+export function dataprocWorkflowTemplateJobsPrestoJobLoggingConfigToTerraform(struct?: DataprocWorkflowTemplateJobsPigJobLoggingConfigOutputReference | DataprocWorkflowTemplateJobsPrestoJobLoggingConfig): any {
+  return dataprocWorkflowTemplateJobsPigJobLoggingConfigToTerraform(struct);
 }
 
-
-export function dataprocWorkflowTemplateJobsPrestoJobLoggingConfigToHclTerraform(struct?: DataprocWorkflowTemplateJobsPrestoJobLoggingConfigOutputReference | DataprocWorkflowTemplateJobsPrestoJobLoggingConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    driver_log_levels: {
-      value: cdktn.hashMapperHcl(cdktn.stringToHclTerraform)(struct!.driverLogLevels),
-      isBlock: false,
-      type: "map",
-      storageClassType: "stringMap",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DataprocWorkflowTemplateJobsPrestoJobLoggingConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DataprocWorkflowTemplateJobsPrestoJobLoggingConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._driverLogLevels !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.driverLogLevels = this._driverLogLevels;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataprocWorkflowTemplateJobsPrestoJobLoggingConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._driverLogLevels = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._driverLogLevels = value.driverLogLevels;
-    }
-  }
-
-  // driver_log_levels - computed: false, optional: true, required: false
-  private _driverLogLevels?: { [key: string]: string }; 
-  public get driverLogLevels() {
-    return this.getStringMapAttribute('driver_log_levels');
-  }
-  public set driverLogLevels(value: { [key: string]: string }) {
-    this._driverLogLevels = value;
-  }
-  public resetDriverLogLevels() {
-    this._driverLogLevels = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get driverLogLevelsInput() {
-    return this._driverLogLevels;
-  }
+export function dataprocWorkflowTemplateJobsPrestoJobLoggingConfigToHclTerraform(struct?: DataprocWorkflowTemplateJobsPigJobLoggingConfigOutputReference | DataprocWorkflowTemplateJobsPrestoJobLoggingConfig): any {
+  return dataprocWorkflowTemplateJobsPigJobLoggingConfigToHclTerraform(struct);
 }
 export interface DataprocWorkflowTemplateJobsPrestoJobQueryListStruct {
   /**
@@ -1508,79 +1028,12 @@ export interface DataprocWorkflowTemplateJobsPrestoJobQueryListStruct {
   readonly queries: string[];
 }
 
-export function dataprocWorkflowTemplateJobsPrestoJobQueryListStructToTerraform(struct?: DataprocWorkflowTemplateJobsPrestoJobQueryListStructOutputReference | DataprocWorkflowTemplateJobsPrestoJobQueryListStruct): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    queries: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.queries),
-  }
+export function dataprocWorkflowTemplateJobsPrestoJobQueryListStructToTerraform(struct?: DataprocWorkflowTemplateJobsPigJobQueryListStructOutputReference | DataprocWorkflowTemplateJobsPrestoJobQueryListStruct): any {
+  return dataprocWorkflowTemplateJobsPigJobQueryListStructToTerraform(struct);
 }
 
-
-export function dataprocWorkflowTemplateJobsPrestoJobQueryListStructToHclTerraform(struct?: DataprocWorkflowTemplateJobsPrestoJobQueryListStructOutputReference | DataprocWorkflowTemplateJobsPrestoJobQueryListStruct): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    queries: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.queries),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DataprocWorkflowTemplateJobsPrestoJobQueryListStructOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DataprocWorkflowTemplateJobsPrestoJobQueryListStruct | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._queries !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.queries = this._queries;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataprocWorkflowTemplateJobsPrestoJobQueryListStruct | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._queries = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._queries = value.queries;
-    }
-  }
-
-  // queries - computed: false, optional: false, required: true
-  private _queries?: string[]; 
-  public get queries() {
-    return this.getListAttribute('queries');
-  }
-  public set queries(value: string[]) {
-    this._queries = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get queriesInput() {
-    return this._queries;
-  }
+export function dataprocWorkflowTemplateJobsPrestoJobQueryListStructToHclTerraform(struct?: DataprocWorkflowTemplateJobsPigJobQueryListStructOutputReference | DataprocWorkflowTemplateJobsPrestoJobQueryListStruct): any {
+  return dataprocWorkflowTemplateJobsPigJobQueryListStructToHclTerraform(struct);
 }
 export interface DataprocWorkflowTemplateJobsPrestoJob {
   /**
@@ -1638,8 +1091,8 @@ export function dataprocWorkflowTemplateJobsPrestoJobToTerraform(struct?: Datapr
     output_format: cdktn.stringToTerraform(struct!.outputFormat),
     properties: cdktn.hashMapper(cdktn.stringToTerraform)(struct!.properties),
     query_file_uri: cdktn.stringToTerraform(struct!.queryFileUri),
-    logging_config: dataprocWorkflowTemplateJobsPrestoJobLoggingConfigToTerraform(struct!.loggingConfig),
-    query_list: dataprocWorkflowTemplateJobsPrestoJobQueryListStructToTerraform(struct!.queryList),
+    logging_config: dataprocWorkflowTemplateJobsPigJobLoggingConfigToTerraform(struct!.loggingConfig),
+    query_list: dataprocWorkflowTemplateJobsPigJobQueryListStructToTerraform(struct!.queryList),
   }
 }
 
@@ -1681,16 +1134,16 @@ export function dataprocWorkflowTemplateJobsPrestoJobToHclTerraform(struct?: Dat
       storageClassType: "string",
     },
     logging_config: {
-      value: dataprocWorkflowTemplateJobsPrestoJobLoggingConfigToHclTerraform(struct!.loggingConfig),
+      value: dataprocWorkflowTemplateJobsPigJobLoggingConfigToHclTerraform(struct!.loggingConfig),
       isBlock: true,
       type: "list",
-      storageClassType: "DataprocWorkflowTemplateJobsPrestoJobLoggingConfigList",
+      storageClassType: "DataprocWorkflowTemplateJobsPigJobLoggingConfigList",
     },
     query_list: {
-      value: dataprocWorkflowTemplateJobsPrestoJobQueryListStructToHclTerraform(struct!.queryList),
+      value: dataprocWorkflowTemplateJobsPigJobQueryListStructToHclTerraform(struct!.queryList),
       isBlock: true,
       type: "list",
-      storageClassType: "DataprocWorkflowTemplateJobsPrestoJobQueryListStructList",
+      storageClassType: "DataprocWorkflowTemplateJobsPigJobQueryListStructList",
     },
   };
 
@@ -1847,7 +1300,7 @@ export class DataprocWorkflowTemplateJobsPrestoJobOutputReference extends cdktn.
   }
 
   // logging_config - computed: false, optional: true, required: false
-  private _loggingConfig = new DataprocWorkflowTemplateJobsPrestoJobLoggingConfigOutputReference(this, "logging_config");
+  private _loggingConfig = new DataprocWorkflowTemplateJobsPigJobLoggingConfigOutputReference(this, "logging_config");
   public get loggingConfig() {
     return this._loggingConfig;
   }
@@ -1858,12 +1311,12 @@ export class DataprocWorkflowTemplateJobsPrestoJobOutputReference extends cdktn.
     this._loggingConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get loggingConfigInput() {
+  public get loggingConfigInput(): DataprocWorkflowTemplateJobsPrestoJobLoggingConfig | undefined {
     return this._loggingConfig.internalValue;
   }
 
   // query_list - computed: false, optional: true, required: false
-  private _queryList = new DataprocWorkflowTemplateJobsPrestoJobQueryListStructOutputReference(this, "query_list");
+  private _queryList = new DataprocWorkflowTemplateJobsPigJobQueryListStructOutputReference(this, "query_list");
   public get queryList() {
     return this._queryList;
   }
@@ -1874,7 +1327,7 @@ export class DataprocWorkflowTemplateJobsPrestoJobOutputReference extends cdktn.
     this._queryList.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get queryListInput() {
+  public get queryListInput(): DataprocWorkflowTemplateJobsPrestoJobQueryListStruct | undefined {
     return this._queryList.internalValue;
   }
 }
@@ -1887,82 +1340,12 @@ export interface DataprocWorkflowTemplateJobsPysparkJobLoggingConfig {
   readonly driverLogLevels?: { [key: string]: string };
 }
 
-export function dataprocWorkflowTemplateJobsPysparkJobLoggingConfigToTerraform(struct?: DataprocWorkflowTemplateJobsPysparkJobLoggingConfigOutputReference | DataprocWorkflowTemplateJobsPysparkJobLoggingConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    driver_log_levels: cdktn.hashMapper(cdktn.stringToTerraform)(struct!.driverLogLevels),
-  }
+export function dataprocWorkflowTemplateJobsPysparkJobLoggingConfigToTerraform(struct?: DataprocWorkflowTemplateJobsPigJobLoggingConfigOutputReference | DataprocWorkflowTemplateJobsPysparkJobLoggingConfig): any {
+  return dataprocWorkflowTemplateJobsPigJobLoggingConfigToTerraform(struct);
 }
 
-
-export function dataprocWorkflowTemplateJobsPysparkJobLoggingConfigToHclTerraform(struct?: DataprocWorkflowTemplateJobsPysparkJobLoggingConfigOutputReference | DataprocWorkflowTemplateJobsPysparkJobLoggingConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    driver_log_levels: {
-      value: cdktn.hashMapperHcl(cdktn.stringToHclTerraform)(struct!.driverLogLevels),
-      isBlock: false,
-      type: "map",
-      storageClassType: "stringMap",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DataprocWorkflowTemplateJobsPysparkJobLoggingConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DataprocWorkflowTemplateJobsPysparkJobLoggingConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._driverLogLevels !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.driverLogLevels = this._driverLogLevels;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataprocWorkflowTemplateJobsPysparkJobLoggingConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._driverLogLevels = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._driverLogLevels = value.driverLogLevels;
-    }
-  }
-
-  // driver_log_levels - computed: false, optional: true, required: false
-  private _driverLogLevels?: { [key: string]: string }; 
-  public get driverLogLevels() {
-    return this.getStringMapAttribute('driver_log_levels');
-  }
-  public set driverLogLevels(value: { [key: string]: string }) {
-    this._driverLogLevels = value;
-  }
-  public resetDriverLogLevels() {
-    this._driverLogLevels = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get driverLogLevelsInput() {
-    return this._driverLogLevels;
-  }
+export function dataprocWorkflowTemplateJobsPysparkJobLoggingConfigToHclTerraform(struct?: DataprocWorkflowTemplateJobsPigJobLoggingConfigOutputReference | DataprocWorkflowTemplateJobsPysparkJobLoggingConfig): any {
+  return dataprocWorkflowTemplateJobsPigJobLoggingConfigToHclTerraform(struct);
 }
 export interface DataprocWorkflowTemplateJobsPysparkJob {
   /**
@@ -2028,7 +1411,7 @@ export function dataprocWorkflowTemplateJobsPysparkJobToTerraform(struct?: Datap
     main_python_file_uri: cdktn.stringToTerraform(struct!.mainPythonFileUri),
     properties: cdktn.hashMapper(cdktn.stringToTerraform)(struct!.properties),
     python_file_uris: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.pythonFileUris),
-    logging_config: dataprocWorkflowTemplateJobsPysparkJobLoggingConfigToTerraform(struct!.loggingConfig),
+    logging_config: dataprocWorkflowTemplateJobsPigJobLoggingConfigToTerraform(struct!.loggingConfig),
   }
 }
 
@@ -2082,10 +1465,10 @@ export function dataprocWorkflowTemplateJobsPysparkJobToHclTerraform(struct?: Da
       storageClassType: "stringList",
     },
     logging_config: {
-      value: dataprocWorkflowTemplateJobsPysparkJobLoggingConfigToHclTerraform(struct!.loggingConfig),
+      value: dataprocWorkflowTemplateJobsPigJobLoggingConfigToHclTerraform(struct!.loggingConfig),
       isBlock: true,
       type: "list",
-      storageClassType: "DataprocWorkflowTemplateJobsPysparkJobLoggingConfigList",
+      storageClassType: "DataprocWorkflowTemplateJobsPigJobLoggingConfigList",
     },
   };
 
@@ -2277,7 +1660,7 @@ export class DataprocWorkflowTemplateJobsPysparkJobOutputReference extends cdktn
   }
 
   // logging_config - computed: false, optional: true, required: false
-  private _loggingConfig = new DataprocWorkflowTemplateJobsPysparkJobLoggingConfigOutputReference(this, "logging_config");
+  private _loggingConfig = new DataprocWorkflowTemplateJobsPigJobLoggingConfigOutputReference(this, "logging_config");
   public get loggingConfig() {
     return this._loggingConfig;
   }
@@ -2288,7 +1671,7 @@ export class DataprocWorkflowTemplateJobsPysparkJobOutputReference extends cdktn
     this._loggingConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get loggingConfigInput() {
+  public get loggingConfigInput(): DataprocWorkflowTemplateJobsPysparkJobLoggingConfig | undefined {
     return this._loggingConfig.internalValue;
   }
 }
@@ -2422,82 +1805,12 @@ export interface DataprocWorkflowTemplateJobsSparkJobLoggingConfig {
   readonly driverLogLevels?: { [key: string]: string };
 }
 
-export function dataprocWorkflowTemplateJobsSparkJobLoggingConfigToTerraform(struct?: DataprocWorkflowTemplateJobsSparkJobLoggingConfigOutputReference | DataprocWorkflowTemplateJobsSparkJobLoggingConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    driver_log_levels: cdktn.hashMapper(cdktn.stringToTerraform)(struct!.driverLogLevels),
-  }
+export function dataprocWorkflowTemplateJobsSparkJobLoggingConfigToTerraform(struct?: DataprocWorkflowTemplateJobsPigJobLoggingConfigOutputReference | DataprocWorkflowTemplateJobsSparkJobLoggingConfig): any {
+  return dataprocWorkflowTemplateJobsPigJobLoggingConfigToTerraform(struct);
 }
 
-
-export function dataprocWorkflowTemplateJobsSparkJobLoggingConfigToHclTerraform(struct?: DataprocWorkflowTemplateJobsSparkJobLoggingConfigOutputReference | DataprocWorkflowTemplateJobsSparkJobLoggingConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    driver_log_levels: {
-      value: cdktn.hashMapperHcl(cdktn.stringToHclTerraform)(struct!.driverLogLevels),
-      isBlock: false,
-      type: "map",
-      storageClassType: "stringMap",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DataprocWorkflowTemplateJobsSparkJobLoggingConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DataprocWorkflowTemplateJobsSparkJobLoggingConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._driverLogLevels !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.driverLogLevels = this._driverLogLevels;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataprocWorkflowTemplateJobsSparkJobLoggingConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._driverLogLevels = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._driverLogLevels = value.driverLogLevels;
-    }
-  }
-
-  // driver_log_levels - computed: false, optional: true, required: false
-  private _driverLogLevels?: { [key: string]: string }; 
-  public get driverLogLevels() {
-    return this.getStringMapAttribute('driver_log_levels');
-  }
-  public set driverLogLevels(value: { [key: string]: string }) {
-    this._driverLogLevels = value;
-  }
-  public resetDriverLogLevels() {
-    this._driverLogLevels = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get driverLogLevelsInput() {
-    return this._driverLogLevels;
-  }
+export function dataprocWorkflowTemplateJobsSparkJobLoggingConfigToHclTerraform(struct?: DataprocWorkflowTemplateJobsPigJobLoggingConfigOutputReference | DataprocWorkflowTemplateJobsSparkJobLoggingConfig): any {
+  return dataprocWorkflowTemplateJobsPigJobLoggingConfigToHclTerraform(struct);
 }
 export interface DataprocWorkflowTemplateJobsSparkJob {
   /**
@@ -2563,7 +1876,7 @@ export function dataprocWorkflowTemplateJobsSparkJobToTerraform(struct?: Datapro
     main_class: cdktn.stringToTerraform(struct!.mainClass),
     main_jar_file_uri: cdktn.stringToTerraform(struct!.mainJarFileUri),
     properties: cdktn.hashMapper(cdktn.stringToTerraform)(struct!.properties),
-    logging_config: dataprocWorkflowTemplateJobsSparkJobLoggingConfigToTerraform(struct!.loggingConfig),
+    logging_config: dataprocWorkflowTemplateJobsPigJobLoggingConfigToTerraform(struct!.loggingConfig),
   }
 }
 
@@ -2617,10 +1930,10 @@ export function dataprocWorkflowTemplateJobsSparkJobToHclTerraform(struct?: Data
       storageClassType: "stringMap",
     },
     logging_config: {
-      value: dataprocWorkflowTemplateJobsSparkJobLoggingConfigToHclTerraform(struct!.loggingConfig),
+      value: dataprocWorkflowTemplateJobsPigJobLoggingConfigToHclTerraform(struct!.loggingConfig),
       isBlock: true,
       type: "list",
-      storageClassType: "DataprocWorkflowTemplateJobsSparkJobLoggingConfigList",
+      storageClassType: "DataprocWorkflowTemplateJobsPigJobLoggingConfigList",
     },
   };
 
@@ -2815,7 +2128,7 @@ export class DataprocWorkflowTemplateJobsSparkJobOutputReference extends cdktn.C
   }
 
   // logging_config - computed: false, optional: true, required: false
-  private _loggingConfig = new DataprocWorkflowTemplateJobsSparkJobLoggingConfigOutputReference(this, "logging_config");
+  private _loggingConfig = new DataprocWorkflowTemplateJobsPigJobLoggingConfigOutputReference(this, "logging_config");
   public get loggingConfig() {
     return this._loggingConfig;
   }
@@ -2826,7 +2139,7 @@ export class DataprocWorkflowTemplateJobsSparkJobOutputReference extends cdktn.C
     this._loggingConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get loggingConfigInput() {
+  public get loggingConfigInput(): DataprocWorkflowTemplateJobsSparkJobLoggingConfig | undefined {
     return this._loggingConfig.internalValue;
   }
 }
@@ -2839,82 +2152,12 @@ export interface DataprocWorkflowTemplateJobsSparkRJobLoggingConfig {
   readonly driverLogLevels?: { [key: string]: string };
 }
 
-export function dataprocWorkflowTemplateJobsSparkRJobLoggingConfigToTerraform(struct?: DataprocWorkflowTemplateJobsSparkRJobLoggingConfigOutputReference | DataprocWorkflowTemplateJobsSparkRJobLoggingConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    driver_log_levels: cdktn.hashMapper(cdktn.stringToTerraform)(struct!.driverLogLevels),
-  }
+export function dataprocWorkflowTemplateJobsSparkRJobLoggingConfigToTerraform(struct?: DataprocWorkflowTemplateJobsPigJobLoggingConfigOutputReference | DataprocWorkflowTemplateJobsSparkRJobLoggingConfig): any {
+  return dataprocWorkflowTemplateJobsPigJobLoggingConfigToTerraform(struct);
 }
 
-
-export function dataprocWorkflowTemplateJobsSparkRJobLoggingConfigToHclTerraform(struct?: DataprocWorkflowTemplateJobsSparkRJobLoggingConfigOutputReference | DataprocWorkflowTemplateJobsSparkRJobLoggingConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    driver_log_levels: {
-      value: cdktn.hashMapperHcl(cdktn.stringToHclTerraform)(struct!.driverLogLevels),
-      isBlock: false,
-      type: "map",
-      storageClassType: "stringMap",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DataprocWorkflowTemplateJobsSparkRJobLoggingConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DataprocWorkflowTemplateJobsSparkRJobLoggingConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._driverLogLevels !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.driverLogLevels = this._driverLogLevels;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataprocWorkflowTemplateJobsSparkRJobLoggingConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._driverLogLevels = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._driverLogLevels = value.driverLogLevels;
-    }
-  }
-
-  // driver_log_levels - computed: false, optional: true, required: false
-  private _driverLogLevels?: { [key: string]: string }; 
-  public get driverLogLevels() {
-    return this.getStringMapAttribute('driver_log_levels');
-  }
-  public set driverLogLevels(value: { [key: string]: string }) {
-    this._driverLogLevels = value;
-  }
-  public resetDriverLogLevels() {
-    this._driverLogLevels = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get driverLogLevelsInput() {
-    return this._driverLogLevels;
-  }
+export function dataprocWorkflowTemplateJobsSparkRJobLoggingConfigToHclTerraform(struct?: DataprocWorkflowTemplateJobsPigJobLoggingConfigOutputReference | DataprocWorkflowTemplateJobsSparkRJobLoggingConfig): any {
+  return dataprocWorkflowTemplateJobsPigJobLoggingConfigToHclTerraform(struct);
 }
 export interface DataprocWorkflowTemplateJobsSparkRJob {
   /**
@@ -2966,7 +2209,7 @@ export function dataprocWorkflowTemplateJobsSparkRJobToTerraform(struct?: Datapr
     file_uris: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.fileUris),
     main_r_file_uri: cdktn.stringToTerraform(struct!.mainRFileUri),
     properties: cdktn.hashMapper(cdktn.stringToTerraform)(struct!.properties),
-    logging_config: dataprocWorkflowTemplateJobsSparkRJobLoggingConfigToTerraform(struct!.loggingConfig),
+    logging_config: dataprocWorkflowTemplateJobsPigJobLoggingConfigToTerraform(struct!.loggingConfig),
   }
 }
 
@@ -3008,10 +2251,10 @@ export function dataprocWorkflowTemplateJobsSparkRJobToHclTerraform(struct?: Dat
       storageClassType: "stringMap",
     },
     logging_config: {
-      value: dataprocWorkflowTemplateJobsSparkRJobLoggingConfigToHclTerraform(struct!.loggingConfig),
+      value: dataprocWorkflowTemplateJobsPigJobLoggingConfigToHclTerraform(struct!.loggingConfig),
       isBlock: true,
       type: "list",
-      storageClassType: "DataprocWorkflowTemplateJobsSparkRJobLoggingConfigList",
+      storageClassType: "DataprocWorkflowTemplateJobsPigJobLoggingConfigList",
     },
   };
 
@@ -3159,7 +2402,7 @@ export class DataprocWorkflowTemplateJobsSparkRJobOutputReference extends cdktn.
   }
 
   // logging_config - computed: false, optional: true, required: false
-  private _loggingConfig = new DataprocWorkflowTemplateJobsSparkRJobLoggingConfigOutputReference(this, "logging_config");
+  private _loggingConfig = new DataprocWorkflowTemplateJobsPigJobLoggingConfigOutputReference(this, "logging_config");
   public get loggingConfig() {
     return this._loggingConfig;
   }
@@ -3170,7 +2413,7 @@ export class DataprocWorkflowTemplateJobsSparkRJobOutputReference extends cdktn.
     this._loggingConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get loggingConfigInput() {
+  public get loggingConfigInput(): DataprocWorkflowTemplateJobsSparkRJobLoggingConfig | undefined {
     return this._loggingConfig.internalValue;
   }
 }
@@ -3183,82 +2426,12 @@ export interface DataprocWorkflowTemplateJobsSparkSqlJobLoggingConfig {
   readonly driverLogLevels?: { [key: string]: string };
 }
 
-export function dataprocWorkflowTemplateJobsSparkSqlJobLoggingConfigToTerraform(struct?: DataprocWorkflowTemplateJobsSparkSqlJobLoggingConfigOutputReference | DataprocWorkflowTemplateJobsSparkSqlJobLoggingConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    driver_log_levels: cdktn.hashMapper(cdktn.stringToTerraform)(struct!.driverLogLevels),
-  }
+export function dataprocWorkflowTemplateJobsSparkSqlJobLoggingConfigToTerraform(struct?: DataprocWorkflowTemplateJobsPigJobLoggingConfigOutputReference | DataprocWorkflowTemplateJobsSparkSqlJobLoggingConfig): any {
+  return dataprocWorkflowTemplateJobsPigJobLoggingConfigToTerraform(struct);
 }
 
-
-export function dataprocWorkflowTemplateJobsSparkSqlJobLoggingConfigToHclTerraform(struct?: DataprocWorkflowTemplateJobsSparkSqlJobLoggingConfigOutputReference | DataprocWorkflowTemplateJobsSparkSqlJobLoggingConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    driver_log_levels: {
-      value: cdktn.hashMapperHcl(cdktn.stringToHclTerraform)(struct!.driverLogLevels),
-      isBlock: false,
-      type: "map",
-      storageClassType: "stringMap",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DataprocWorkflowTemplateJobsSparkSqlJobLoggingConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DataprocWorkflowTemplateJobsSparkSqlJobLoggingConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._driverLogLevels !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.driverLogLevels = this._driverLogLevels;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataprocWorkflowTemplateJobsSparkSqlJobLoggingConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._driverLogLevels = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._driverLogLevels = value.driverLogLevels;
-    }
-  }
-
-  // driver_log_levels - computed: false, optional: true, required: false
-  private _driverLogLevels?: { [key: string]: string }; 
-  public get driverLogLevels() {
-    return this.getStringMapAttribute('driver_log_levels');
-  }
-  public set driverLogLevels(value: { [key: string]: string }) {
-    this._driverLogLevels = value;
-  }
-  public resetDriverLogLevels() {
-    this._driverLogLevels = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get driverLogLevelsInput() {
-    return this._driverLogLevels;
-  }
+export function dataprocWorkflowTemplateJobsSparkSqlJobLoggingConfigToHclTerraform(struct?: DataprocWorkflowTemplateJobsPigJobLoggingConfigOutputReference | DataprocWorkflowTemplateJobsSparkSqlJobLoggingConfig): any {
+  return dataprocWorkflowTemplateJobsPigJobLoggingConfigToHclTerraform(struct);
 }
 export interface DataprocWorkflowTemplateJobsSparkSqlJobQueryListStruct {
   /**
@@ -3269,79 +2442,12 @@ export interface DataprocWorkflowTemplateJobsSparkSqlJobQueryListStruct {
   readonly queries: string[];
 }
 
-export function dataprocWorkflowTemplateJobsSparkSqlJobQueryListStructToTerraform(struct?: DataprocWorkflowTemplateJobsSparkSqlJobQueryListStructOutputReference | DataprocWorkflowTemplateJobsSparkSqlJobQueryListStruct): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    queries: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.queries),
-  }
+export function dataprocWorkflowTemplateJobsSparkSqlJobQueryListStructToTerraform(struct?: DataprocWorkflowTemplateJobsPigJobQueryListStructOutputReference | DataprocWorkflowTemplateJobsSparkSqlJobQueryListStruct): any {
+  return dataprocWorkflowTemplateJobsPigJobQueryListStructToTerraform(struct);
 }
 
-
-export function dataprocWorkflowTemplateJobsSparkSqlJobQueryListStructToHclTerraform(struct?: DataprocWorkflowTemplateJobsSparkSqlJobQueryListStructOutputReference | DataprocWorkflowTemplateJobsSparkSqlJobQueryListStruct): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    queries: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.queries),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DataprocWorkflowTemplateJobsSparkSqlJobQueryListStructOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DataprocWorkflowTemplateJobsSparkSqlJobQueryListStruct | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._queries !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.queries = this._queries;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataprocWorkflowTemplateJobsSparkSqlJobQueryListStruct | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._queries = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._queries = value.queries;
-    }
-  }
-
-  // queries - computed: false, optional: false, required: true
-  private _queries?: string[]; 
-  public get queries() {
-    return this.getListAttribute('queries');
-  }
-  public set queries(value: string[]) {
-    this._queries = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get queriesInput() {
-    return this._queries;
-  }
+export function dataprocWorkflowTemplateJobsSparkSqlJobQueryListStructToHclTerraform(struct?: DataprocWorkflowTemplateJobsPigJobQueryListStructOutputReference | DataprocWorkflowTemplateJobsSparkSqlJobQueryListStruct): any {
+  return dataprocWorkflowTemplateJobsPigJobQueryListStructToHclTerraform(struct);
 }
 export interface DataprocWorkflowTemplateJobsSparkSqlJob {
   /**
@@ -3392,8 +2498,8 @@ export function dataprocWorkflowTemplateJobsSparkSqlJobToTerraform(struct?: Data
     properties: cdktn.hashMapper(cdktn.stringToTerraform)(struct!.properties),
     query_file_uri: cdktn.stringToTerraform(struct!.queryFileUri),
     script_variables: cdktn.hashMapper(cdktn.stringToTerraform)(struct!.scriptVariables),
-    logging_config: dataprocWorkflowTemplateJobsSparkSqlJobLoggingConfigToTerraform(struct!.loggingConfig),
-    query_list: dataprocWorkflowTemplateJobsSparkSqlJobQueryListStructToTerraform(struct!.queryList),
+    logging_config: dataprocWorkflowTemplateJobsPigJobLoggingConfigToTerraform(struct!.loggingConfig),
+    query_list: dataprocWorkflowTemplateJobsPigJobQueryListStructToTerraform(struct!.queryList),
   }
 }
 
@@ -3429,16 +2535,16 @@ export function dataprocWorkflowTemplateJobsSparkSqlJobToHclTerraform(struct?: D
       storageClassType: "stringMap",
     },
     logging_config: {
-      value: dataprocWorkflowTemplateJobsSparkSqlJobLoggingConfigToHclTerraform(struct!.loggingConfig),
+      value: dataprocWorkflowTemplateJobsPigJobLoggingConfigToHclTerraform(struct!.loggingConfig),
       isBlock: true,
       type: "list",
-      storageClassType: "DataprocWorkflowTemplateJobsSparkSqlJobLoggingConfigList",
+      storageClassType: "DataprocWorkflowTemplateJobsPigJobLoggingConfigList",
     },
     query_list: {
-      value: dataprocWorkflowTemplateJobsSparkSqlJobQueryListStructToHclTerraform(struct!.queryList),
+      value: dataprocWorkflowTemplateJobsPigJobQueryListStructToHclTerraform(struct!.queryList),
       isBlock: true,
       type: "list",
-      storageClassType: "DataprocWorkflowTemplateJobsSparkSqlJobQueryListStructList",
+      storageClassType: "DataprocWorkflowTemplateJobsPigJobQueryListStructList",
     },
   };
 
@@ -3573,7 +2679,7 @@ export class DataprocWorkflowTemplateJobsSparkSqlJobOutputReference extends cdkt
   }
 
   // logging_config - computed: false, optional: true, required: false
-  private _loggingConfig = new DataprocWorkflowTemplateJobsSparkSqlJobLoggingConfigOutputReference(this, "logging_config");
+  private _loggingConfig = new DataprocWorkflowTemplateJobsPigJobLoggingConfigOutputReference(this, "logging_config");
   public get loggingConfig() {
     return this._loggingConfig;
   }
@@ -3584,12 +2690,12 @@ export class DataprocWorkflowTemplateJobsSparkSqlJobOutputReference extends cdkt
     this._loggingConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get loggingConfigInput() {
+  public get loggingConfigInput(): DataprocWorkflowTemplateJobsSparkSqlJobLoggingConfig | undefined {
     return this._loggingConfig.internalValue;
   }
 
   // query_list - computed: false, optional: true, required: false
-  private _queryList = new DataprocWorkflowTemplateJobsSparkSqlJobQueryListStructOutputReference(this, "query_list");
+  private _queryList = new DataprocWorkflowTemplateJobsPigJobQueryListStructOutputReference(this, "query_list");
   public get queryList() {
     return this._queryList;
   }
@@ -3600,7 +2706,7 @@ export class DataprocWorkflowTemplateJobsSparkSqlJobOutputReference extends cdkt
     this._queryList.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get queryListInput() {
+  public get queryListInput(): DataprocWorkflowTemplateJobsSparkSqlJobQueryListStruct | undefined {
     return this._queryList.internalValue;
   }
 }
@@ -3688,7 +2794,7 @@ export function dataprocWorkflowTemplateJobsToTerraform(struct?: DataprocWorkflo
     labels: cdktn.hashMapper(cdktn.stringToTerraform)(struct!.labels),
     prerequisite_step_ids: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.prerequisiteStepIds),
     step_id: cdktn.stringToTerraform(struct!.stepId),
-    hadoop_job: dataprocWorkflowTemplateJobsHadoopJobToTerraform(struct!.hadoopJob),
+    hadoop_job: dataprocWorkflowTemplateJobsSparkJobToTerraform(struct!.hadoopJob),
     hive_job: dataprocWorkflowTemplateJobsHiveJobToTerraform(struct!.hiveJob),
     pig_job: dataprocWorkflowTemplateJobsPigJobToTerraform(struct!.pigJob),
     presto_job: dataprocWorkflowTemplateJobsPrestoJobToTerraform(struct!.prestoJob),
@@ -3726,10 +2832,10 @@ export function dataprocWorkflowTemplateJobsToHclTerraform(struct?: DataprocWork
       storageClassType: "string",
     },
     hadoop_job: {
-      value: dataprocWorkflowTemplateJobsHadoopJobToHclTerraform(struct!.hadoopJob),
+      value: dataprocWorkflowTemplateJobsSparkJobToHclTerraform(struct!.hadoopJob),
       isBlock: true,
       type: "list",
-      storageClassType: "DataprocWorkflowTemplateJobsHadoopJobList",
+      storageClassType: "DataprocWorkflowTemplateJobsSparkJobList",
     },
     hive_job: {
       value: dataprocWorkflowTemplateJobsHiveJobToHclTerraform(struct!.hiveJob),
@@ -3941,7 +3047,7 @@ export class DataprocWorkflowTemplateJobsOutputReference extends cdktn.ComplexOb
   }
 
   // hadoop_job - computed: false, optional: true, required: false
-  private _hadoopJob = new DataprocWorkflowTemplateJobsHadoopJobOutputReference(this, "hadoop_job");
+  private _hadoopJob = new DataprocWorkflowTemplateJobsSparkJobOutputReference(this, "hadoop_job");
   public get hadoopJob() {
     return this._hadoopJob;
   }
@@ -3952,7 +3058,7 @@ export class DataprocWorkflowTemplateJobsOutputReference extends cdktn.ComplexOb
     this._hadoopJob.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get hadoopJobInput() {
+  public get hadoopJobInput(): DataprocWorkflowTemplateJobsHadoopJob | undefined {
     return this._hadoopJob.internalValue;
   }
 
@@ -7192,229 +6298,11 @@ export interface DataprocWorkflowTemplatePlacementManagedClusterConfigMasterConf
 }
 
 export function dataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigAttachedDiskConfigToTerraform(struct?: DataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigAttachedDiskConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    disk_size_gb: cdktn.numberToTerraform(struct!.diskSizeGb),
-    disk_type: cdktn.stringToTerraform(struct!.diskType),
-    provisioned_iops: cdktn.numberToTerraform(struct!.provisionedIops),
-    provisioned_throughput: cdktn.numberToTerraform(struct!.provisionedThroughput),
-    type: cdktn.stringToTerraform(struct!.type),
-  }
+  return dataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigDiskConfigAttachedDiskConfigToTerraform(struct);
 }
-
 
 export function dataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigAttachedDiskConfigToHclTerraform(struct?: DataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigAttachedDiskConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    disk_size_gb: {
-      value: cdktn.numberToHclTerraform(struct!.diskSizeGb),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    disk_type: {
-      value: cdktn.stringToHclTerraform(struct!.diskType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    provisioned_iops: {
-      value: cdktn.numberToHclTerraform(struct!.provisionedIops),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    provisioned_throughput: {
-      value: cdktn.numberToHclTerraform(struct!.provisionedThroughput),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    type: {
-      value: cdktn.stringToHclTerraform(struct!.type),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigAttachedDiskConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigAttachedDiskConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._diskSizeGb !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.diskSizeGb = this._diskSizeGb;
-    }
-    if (this._diskType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.diskType = this._diskType;
-    }
-    if (this._provisionedIops !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.provisionedIops = this._provisionedIops;
-    }
-    if (this._provisionedThroughput !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.provisionedThroughput = this._provisionedThroughput;
-    }
-    if (this._type !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.type = this._type;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigAttachedDiskConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._diskSizeGb = undefined;
-      this._diskType = undefined;
-      this._provisionedIops = undefined;
-      this._provisionedThroughput = undefined;
-      this._type = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._diskSizeGb = value.diskSizeGb;
-      this._diskType = value.diskType;
-      this._provisionedIops = value.provisionedIops;
-      this._provisionedThroughput = value.provisionedThroughput;
-      this._type = value.type;
-    }
-  }
-
-  // disk_size_gb - computed: true, optional: true, required: false
-  private _diskSizeGb?: number; 
-  public get diskSizeGb() {
-    return this.getNumberAttribute('disk_size_gb');
-  }
-  public set diskSizeGb(value: number) {
-    this._diskSizeGb = value;
-  }
-  public resetDiskSizeGb() {
-    this._diskSizeGb = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get diskSizeGbInput() {
-    return this._diskSizeGb;
-  }
-
-  // disk_type - computed: true, optional: true, required: false
-  private _diskType?: string; 
-  public get diskType() {
-    return this.getStringAttribute('disk_type');
-  }
-  public set diskType(value: string) {
-    this._diskType = value;
-  }
-  public resetDiskType() {
-    this._diskType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get diskTypeInput() {
-    return this._diskType;
-  }
-
-  // provisioned_iops - computed: true, optional: true, required: false
-  private _provisionedIops?: number; 
-  public get provisionedIops() {
-    return this.getNumberAttribute('provisioned_iops');
-  }
-  public set provisionedIops(value: number) {
-    this._provisionedIops = value;
-  }
-  public resetProvisionedIops() {
-    this._provisionedIops = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get provisionedIopsInput() {
-    return this._provisionedIops;
-  }
-
-  // provisioned_throughput - computed: true, optional: true, required: false
-  private _provisionedThroughput?: number; 
-  public get provisionedThroughput() {
-    return this.getNumberAttribute('provisioned_throughput');
-  }
-  public set provisionedThroughput(value: number) {
-    this._provisionedThroughput = value;
-  }
-  public resetProvisionedThroughput() {
-    this._provisionedThroughput = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get provisionedThroughputInput() {
-    return this._provisionedThroughput;
-  }
-
-  // type - computed: true, optional: true, required: false
-  private _type?: string; 
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-  public set type(value: string) {
-    this._type = value;
-  }
-  public resetType() {
-    this._type = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typeInput() {
-    return this._type;
-  }
-}
-
-export class DataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigAttachedDiskConfigList extends cdktn.ComplexList {
-  public internalValue? : DataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigAttachedDiskConfig[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigAttachedDiskConfigOutputReference {
-    return new DataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigAttachedDiskConfigOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigDiskConfigAttachedDiskConfigToHclTerraform(struct);
 }
 export interface DataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfig {
   /**
@@ -7461,256 +6349,12 @@ export interface DataprocWorkflowTemplatePlacementManagedClusterConfigMasterConf
   readonly attachedDiskConfig?: DataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigAttachedDiskConfig[] | cdktn.IResolvable;
 }
 
-export function dataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigToTerraform(struct?: DataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigOutputReference | DataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    boot_disk_provisioned_iops: cdktn.numberToTerraform(struct!.bootDiskProvisionedIops),
-    boot_disk_provisioned_throughput: cdktn.numberToTerraform(struct!.bootDiskProvisionedThroughput),
-    boot_disk_size_gb: cdktn.numberToTerraform(struct!.bootDiskSizeGb),
-    boot_disk_type: cdktn.stringToTerraform(struct!.bootDiskType),
-    local_ssd_interface: cdktn.stringToTerraform(struct!.localSsdInterface),
-    num_local_ssds: cdktn.numberToTerraform(struct!.numLocalSsds),
-    attached_disk_config: cdktn.listMapper(dataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigAttachedDiskConfigToTerraform, true)(struct!.attachedDiskConfig),
-  }
+export function dataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigToTerraform(struct?: DataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigDiskConfigOutputReference | DataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfig): any {
+  return dataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigDiskConfigToTerraform(struct);
 }
 
-
-export function dataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigToHclTerraform(struct?: DataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigOutputReference | DataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    boot_disk_provisioned_iops: {
-      value: cdktn.numberToHclTerraform(struct!.bootDiskProvisionedIops),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    boot_disk_provisioned_throughput: {
-      value: cdktn.numberToHclTerraform(struct!.bootDiskProvisionedThroughput),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    boot_disk_size_gb: {
-      value: cdktn.numberToHclTerraform(struct!.bootDiskSizeGb),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    boot_disk_type: {
-      value: cdktn.stringToHclTerraform(struct!.bootDiskType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    local_ssd_interface: {
-      value: cdktn.stringToHclTerraform(struct!.localSsdInterface),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    num_local_ssds: {
-      value: cdktn.numberToHclTerraform(struct!.numLocalSsds),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    attached_disk_config: {
-      value: cdktn.listMapperHcl(dataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigAttachedDiskConfigToHclTerraform, true)(struct!.attachedDiskConfig),
-      isBlock: true,
-      type: "list",
-      storageClassType: "DataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigAttachedDiskConfigList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._bootDiskProvisionedIops !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bootDiskProvisionedIops = this._bootDiskProvisionedIops;
-    }
-    if (this._bootDiskProvisionedThroughput !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bootDiskProvisionedThroughput = this._bootDiskProvisionedThroughput;
-    }
-    if (this._bootDiskSizeGb !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bootDiskSizeGb = this._bootDiskSizeGb;
-    }
-    if (this._bootDiskType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bootDiskType = this._bootDiskType;
-    }
-    if (this._localSsdInterface !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.localSsdInterface = this._localSsdInterface;
-    }
-    if (this._numLocalSsds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.numLocalSsds = this._numLocalSsds;
-    }
-    if (this._attachedDiskConfig?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.attachedDiskConfig = this._attachedDiskConfig?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._bootDiskProvisionedIops = undefined;
-      this._bootDiskProvisionedThroughput = undefined;
-      this._bootDiskSizeGb = undefined;
-      this._bootDiskType = undefined;
-      this._localSsdInterface = undefined;
-      this._numLocalSsds = undefined;
-      this._attachedDiskConfig.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._bootDiskProvisionedIops = value.bootDiskProvisionedIops;
-      this._bootDiskProvisionedThroughput = value.bootDiskProvisionedThroughput;
-      this._bootDiskSizeGb = value.bootDiskSizeGb;
-      this._bootDiskType = value.bootDiskType;
-      this._localSsdInterface = value.localSsdInterface;
-      this._numLocalSsds = value.numLocalSsds;
-      this._attachedDiskConfig.internalValue = value.attachedDiskConfig;
-    }
-  }
-
-  // boot_disk_provisioned_iops - computed: true, optional: true, required: false
-  private _bootDiskProvisionedIops?: number; 
-  public get bootDiskProvisionedIops() {
-    return this.getNumberAttribute('boot_disk_provisioned_iops');
-  }
-  public set bootDiskProvisionedIops(value: number) {
-    this._bootDiskProvisionedIops = value;
-  }
-  public resetBootDiskProvisionedIops() {
-    this._bootDiskProvisionedIops = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bootDiskProvisionedIopsInput() {
-    return this._bootDiskProvisionedIops;
-  }
-
-  // boot_disk_provisioned_throughput - computed: true, optional: true, required: false
-  private _bootDiskProvisionedThroughput?: number; 
-  public get bootDiskProvisionedThroughput() {
-    return this.getNumberAttribute('boot_disk_provisioned_throughput');
-  }
-  public set bootDiskProvisionedThroughput(value: number) {
-    this._bootDiskProvisionedThroughput = value;
-  }
-  public resetBootDiskProvisionedThroughput() {
-    this._bootDiskProvisionedThroughput = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bootDiskProvisionedThroughputInput() {
-    return this._bootDiskProvisionedThroughput;
-  }
-
-  // boot_disk_size_gb - computed: true, optional: true, required: false
-  private _bootDiskSizeGb?: number; 
-  public get bootDiskSizeGb() {
-    return this.getNumberAttribute('boot_disk_size_gb');
-  }
-  public set bootDiskSizeGb(value: number) {
-    this._bootDiskSizeGb = value;
-  }
-  public resetBootDiskSizeGb() {
-    this._bootDiskSizeGb = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bootDiskSizeGbInput() {
-    return this._bootDiskSizeGb;
-  }
-
-  // boot_disk_type - computed: true, optional: true, required: false
-  private _bootDiskType?: string; 
-  public get bootDiskType() {
-    return this.getStringAttribute('boot_disk_type');
-  }
-  public set bootDiskType(value: string) {
-    this._bootDiskType = value;
-  }
-  public resetBootDiskType() {
-    this._bootDiskType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bootDiskTypeInput() {
-    return this._bootDiskType;
-  }
-
-  // local_ssd_interface - computed: true, optional: true, required: false
-  private _localSsdInterface?: string; 
-  public get localSsdInterface() {
-    return this.getStringAttribute('local_ssd_interface');
-  }
-  public set localSsdInterface(value: string) {
-    this._localSsdInterface = value;
-  }
-  public resetLocalSsdInterface() {
-    this._localSsdInterface = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get localSsdInterfaceInput() {
-    return this._localSsdInterface;
-  }
-
-  // num_local_ssds - computed: true, optional: true, required: false
-  private _numLocalSsds?: number; 
-  public get numLocalSsds() {
-    return this.getNumberAttribute('num_local_ssds');
-  }
-  public set numLocalSsds(value: number) {
-    this._numLocalSsds = value;
-  }
-  public resetNumLocalSsds() {
-    this._numLocalSsds = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get numLocalSsdsInput() {
-    return this._numLocalSsds;
-  }
-
-  // attached_disk_config - computed: false, optional: true, required: false
-  private _attachedDiskConfig = new DataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigAttachedDiskConfigList(this, "attached_disk_config", false);
-  public get attachedDiskConfig() {
-    return this._attachedDiskConfig;
-  }
-  public putAttachedDiskConfig(value: DataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigAttachedDiskConfig[] | cdktn.IResolvable) {
-    this._attachedDiskConfig.internalValue = value;
-  }
-  public resetAttachedDiskConfig() {
-    this._attachedDiskConfig.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get attachedDiskConfigInput() {
-    return this._attachedDiskConfig.internalValue;
-  }
+export function dataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigToHclTerraform(struct?: DataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigDiskConfigOutputReference | DataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfig): any {
+  return dataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigDiskConfigToHclTerraform(struct);
 }
 export interface DataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigInstanceFlexibilityPolicyInstanceSelectionListStruct {
   /**
@@ -7741,7 +6385,7 @@ export function dataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfi
   return {
     machine_types: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.machineTypes),
     rank: cdktn.numberToTerraform(struct!.rank),
-    disk_config: dataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigToTerraform(struct!.diskConfig),
+    disk_config: dataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigDiskConfigToTerraform(struct!.diskConfig),
   }
 }
 
@@ -7765,10 +6409,10 @@ export function dataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfi
       storageClassType: "number",
     },
     disk_config: {
-      value: dataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigToHclTerraform(struct!.diskConfig),
+      value: dataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigDiskConfigToHclTerraform(struct!.diskConfig),
       isBlock: true,
       type: "list",
-      storageClassType: "DataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigList",
+      storageClassType: "DataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigDiskConfigList",
     },
   };
 
@@ -7865,7 +6509,7 @@ export class DataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigIn
   }
 
   // disk_config - computed: false, optional: true, required: false
-  private _diskConfig = new DataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigOutputReference(this, "disk_config");
+  private _diskConfig = new DataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigDiskConfigOutputReference(this, "disk_config");
   public get diskConfig() {
     return this._diskConfig;
   }
@@ -7876,7 +6520,7 @@ export class DataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigIn
     this._diskConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get diskConfigInput() {
+  public get diskConfigInput(): DataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfig | undefined {
     return this._diskConfig.internalValue;
   }
 }
@@ -8540,81 +7184,11 @@ export interface DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryW
 }
 
 export function dataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigManagedGroupConfigToTerraform(struct?: DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigManagedGroupConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigManagedGroupConfigToTerraform(struct);
 }
-
 
 export function dataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigManagedGroupConfigToHclTerraform(struct?: DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigManagedGroupConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigManagedGroupConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigManagedGroupConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigManagedGroupConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // instance_group_manager_name - computed: true, optional: false, required: false
-  public get instanceGroupManagerName() {
-    return this.getStringAttribute('instance_group_manager_name');
-  }
-
-  // instance_template_name - computed: true, optional: false, required: false
-  public get instanceTemplateName() {
-    return this.getStringAttribute('instance_template_name');
-  }
-}
-
-export class DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigManagedGroupConfigList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigManagedGroupConfigOutputReference {
-    return new DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigManagedGroupConfigOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigManagedGroupConfigToHclTerraform(struct);
 }
 export interface DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigAccelerators {
   /**
@@ -8632,142 +7206,11 @@ export interface DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryW
 }
 
 export function dataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigAcceleratorsToTerraform(struct?: DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigAccelerators | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    accelerator_count: cdktn.numberToTerraform(struct!.acceleratorCount),
-    accelerator_type: cdktn.stringToTerraform(struct!.acceleratorType),
-  }
+  return dataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigAcceleratorsToTerraform(struct);
 }
-
 
 export function dataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigAcceleratorsToHclTerraform(struct?: DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigAccelerators | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    accelerator_count: {
-      value: cdktn.numberToHclTerraform(struct!.acceleratorCount),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    accelerator_type: {
-      value: cdktn.stringToHclTerraform(struct!.acceleratorType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigAcceleratorsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigAccelerators | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._acceleratorCount !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.acceleratorCount = this._acceleratorCount;
-    }
-    if (this._acceleratorType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.acceleratorType = this._acceleratorType;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigAccelerators | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._acceleratorCount = undefined;
-      this._acceleratorType = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._acceleratorCount = value.acceleratorCount;
-      this._acceleratorType = value.acceleratorType;
-    }
-  }
-
-  // accelerator_count - computed: false, optional: true, required: false
-  private _acceleratorCount?: number; 
-  public get acceleratorCount() {
-    return this.getNumberAttribute('accelerator_count');
-  }
-  public set acceleratorCount(value: number) {
-    this._acceleratorCount = value;
-  }
-  public resetAcceleratorCount() {
-    this._acceleratorCount = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get acceleratorCountInput() {
-    return this._acceleratorCount;
-  }
-
-  // accelerator_type - computed: false, optional: true, required: false
-  private _acceleratorType?: string; 
-  public get acceleratorType() {
-    return this.getStringAttribute('accelerator_type');
-  }
-  public set acceleratorType(value: string) {
-    this._acceleratorType = value;
-  }
-  public resetAcceleratorType() {
-    this._acceleratorType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get acceleratorTypeInput() {
-    return this._acceleratorType;
-  }
-}
-
-export class DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigAcceleratorsList extends cdktn.ComplexList {
-  public internalValue? : DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigAccelerators[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigAcceleratorsOutputReference {
-    return new DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigAcceleratorsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigAcceleratorsToHclTerraform(struct);
 }
 export interface DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigDiskConfigAttachedDiskConfig {
   /**
@@ -8803,229 +7246,11 @@ export interface DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryW
 }
 
 export function dataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigDiskConfigAttachedDiskConfigToTerraform(struct?: DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigDiskConfigAttachedDiskConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    disk_size_gb: cdktn.numberToTerraform(struct!.diskSizeGb),
-    disk_type: cdktn.stringToTerraform(struct!.diskType),
-    provisioned_iops: cdktn.numberToTerraform(struct!.provisionedIops),
-    provisioned_throughput: cdktn.numberToTerraform(struct!.provisionedThroughput),
-    type: cdktn.stringToTerraform(struct!.type),
-  }
+  return dataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigDiskConfigAttachedDiskConfigToTerraform(struct);
 }
-
 
 export function dataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigDiskConfigAttachedDiskConfigToHclTerraform(struct?: DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigDiskConfigAttachedDiskConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    disk_size_gb: {
-      value: cdktn.numberToHclTerraform(struct!.diskSizeGb),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    disk_type: {
-      value: cdktn.stringToHclTerraform(struct!.diskType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    provisioned_iops: {
-      value: cdktn.numberToHclTerraform(struct!.provisionedIops),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    provisioned_throughput: {
-      value: cdktn.numberToHclTerraform(struct!.provisionedThroughput),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    type: {
-      value: cdktn.stringToHclTerraform(struct!.type),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigDiskConfigAttachedDiskConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigDiskConfigAttachedDiskConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._diskSizeGb !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.diskSizeGb = this._diskSizeGb;
-    }
-    if (this._diskType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.diskType = this._diskType;
-    }
-    if (this._provisionedIops !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.provisionedIops = this._provisionedIops;
-    }
-    if (this._provisionedThroughput !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.provisionedThroughput = this._provisionedThroughput;
-    }
-    if (this._type !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.type = this._type;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigDiskConfigAttachedDiskConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._diskSizeGb = undefined;
-      this._diskType = undefined;
-      this._provisionedIops = undefined;
-      this._provisionedThroughput = undefined;
-      this._type = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._diskSizeGb = value.diskSizeGb;
-      this._diskType = value.diskType;
-      this._provisionedIops = value.provisionedIops;
-      this._provisionedThroughput = value.provisionedThroughput;
-      this._type = value.type;
-    }
-  }
-
-  // disk_size_gb - computed: true, optional: true, required: false
-  private _diskSizeGb?: number; 
-  public get diskSizeGb() {
-    return this.getNumberAttribute('disk_size_gb');
-  }
-  public set diskSizeGb(value: number) {
-    this._diskSizeGb = value;
-  }
-  public resetDiskSizeGb() {
-    this._diskSizeGb = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get diskSizeGbInput() {
-    return this._diskSizeGb;
-  }
-
-  // disk_type - computed: true, optional: true, required: false
-  private _diskType?: string; 
-  public get diskType() {
-    return this.getStringAttribute('disk_type');
-  }
-  public set diskType(value: string) {
-    this._diskType = value;
-  }
-  public resetDiskType() {
-    this._diskType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get diskTypeInput() {
-    return this._diskType;
-  }
-
-  // provisioned_iops - computed: true, optional: true, required: false
-  private _provisionedIops?: number; 
-  public get provisionedIops() {
-    return this.getNumberAttribute('provisioned_iops');
-  }
-  public set provisionedIops(value: number) {
-    this._provisionedIops = value;
-  }
-  public resetProvisionedIops() {
-    this._provisionedIops = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get provisionedIopsInput() {
-    return this._provisionedIops;
-  }
-
-  // provisioned_throughput - computed: true, optional: true, required: false
-  private _provisionedThroughput?: number; 
-  public get provisionedThroughput() {
-    return this.getNumberAttribute('provisioned_throughput');
-  }
-  public set provisionedThroughput(value: number) {
-    this._provisionedThroughput = value;
-  }
-  public resetProvisionedThroughput() {
-    this._provisionedThroughput = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get provisionedThroughputInput() {
-    return this._provisionedThroughput;
-  }
-
-  // type - computed: true, optional: true, required: false
-  private _type?: string; 
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-  public set type(value: string) {
-    this._type = value;
-  }
-  public resetType() {
-    this._type = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typeInput() {
-    return this._type;
-  }
-}
-
-export class DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigDiskConfigAttachedDiskConfigList extends cdktn.ComplexList {
-  public internalValue? : DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigDiskConfigAttachedDiskConfig[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigDiskConfigAttachedDiskConfigOutputReference {
-    return new DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigDiskConfigAttachedDiskConfigOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigDiskConfigAttachedDiskConfigToHclTerraform(struct);
 }
 export interface DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigDiskConfig {
   /**
@@ -9072,336 +7297,22 @@ export interface DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryW
   readonly attachedDiskConfig?: DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigDiskConfigAttachedDiskConfig[] | cdktn.IResolvable;
 }
 
-export function dataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigDiskConfigToTerraform(struct?: DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigDiskConfigOutputReference | DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigDiskConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    boot_disk_provisioned_iops: cdktn.numberToTerraform(struct!.bootDiskProvisionedIops),
-    boot_disk_provisioned_throughput: cdktn.numberToTerraform(struct!.bootDiskProvisionedThroughput),
-    boot_disk_size_gb: cdktn.numberToTerraform(struct!.bootDiskSizeGb),
-    boot_disk_type: cdktn.stringToTerraform(struct!.bootDiskType),
-    local_ssd_interface: cdktn.stringToTerraform(struct!.localSsdInterface),
-    num_local_ssds: cdktn.numberToTerraform(struct!.numLocalSsds),
-    attached_disk_config: cdktn.listMapper(dataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigDiskConfigAttachedDiskConfigToTerraform, true)(struct!.attachedDiskConfig),
-  }
+export function dataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigDiskConfigToTerraform(struct?: DataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigDiskConfigOutputReference | DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigDiskConfig): any {
+  return dataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigDiskConfigToTerraform(struct);
 }
 
-
-export function dataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigDiskConfigToHclTerraform(struct?: DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigDiskConfigOutputReference | DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigDiskConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    boot_disk_provisioned_iops: {
-      value: cdktn.numberToHclTerraform(struct!.bootDiskProvisionedIops),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    boot_disk_provisioned_throughput: {
-      value: cdktn.numberToHclTerraform(struct!.bootDiskProvisionedThroughput),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    boot_disk_size_gb: {
-      value: cdktn.numberToHclTerraform(struct!.bootDiskSizeGb),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    boot_disk_type: {
-      value: cdktn.stringToHclTerraform(struct!.bootDiskType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    local_ssd_interface: {
-      value: cdktn.stringToHclTerraform(struct!.localSsdInterface),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    num_local_ssds: {
-      value: cdktn.numberToHclTerraform(struct!.numLocalSsds),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    attached_disk_config: {
-      value: cdktn.listMapperHcl(dataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigDiskConfigAttachedDiskConfigToHclTerraform, true)(struct!.attachedDiskConfig),
-      isBlock: true,
-      type: "list",
-      storageClassType: "DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigDiskConfigAttachedDiskConfigList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigDiskConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigDiskConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._bootDiskProvisionedIops !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bootDiskProvisionedIops = this._bootDiskProvisionedIops;
-    }
-    if (this._bootDiskProvisionedThroughput !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bootDiskProvisionedThroughput = this._bootDiskProvisionedThroughput;
-    }
-    if (this._bootDiskSizeGb !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bootDiskSizeGb = this._bootDiskSizeGb;
-    }
-    if (this._bootDiskType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bootDiskType = this._bootDiskType;
-    }
-    if (this._localSsdInterface !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.localSsdInterface = this._localSsdInterface;
-    }
-    if (this._numLocalSsds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.numLocalSsds = this._numLocalSsds;
-    }
-    if (this._attachedDiskConfig?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.attachedDiskConfig = this._attachedDiskConfig?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigDiskConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._bootDiskProvisionedIops = undefined;
-      this._bootDiskProvisionedThroughput = undefined;
-      this._bootDiskSizeGb = undefined;
-      this._bootDiskType = undefined;
-      this._localSsdInterface = undefined;
-      this._numLocalSsds = undefined;
-      this._attachedDiskConfig.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._bootDiskProvisionedIops = value.bootDiskProvisionedIops;
-      this._bootDiskProvisionedThroughput = value.bootDiskProvisionedThroughput;
-      this._bootDiskSizeGb = value.bootDiskSizeGb;
-      this._bootDiskType = value.bootDiskType;
-      this._localSsdInterface = value.localSsdInterface;
-      this._numLocalSsds = value.numLocalSsds;
-      this._attachedDiskConfig.internalValue = value.attachedDiskConfig;
-    }
-  }
-
-  // boot_disk_provisioned_iops - computed: true, optional: true, required: false
-  private _bootDiskProvisionedIops?: number; 
-  public get bootDiskProvisionedIops() {
-    return this.getNumberAttribute('boot_disk_provisioned_iops');
-  }
-  public set bootDiskProvisionedIops(value: number) {
-    this._bootDiskProvisionedIops = value;
-  }
-  public resetBootDiskProvisionedIops() {
-    this._bootDiskProvisionedIops = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bootDiskProvisionedIopsInput() {
-    return this._bootDiskProvisionedIops;
-  }
-
-  // boot_disk_provisioned_throughput - computed: true, optional: true, required: false
-  private _bootDiskProvisionedThroughput?: number; 
-  public get bootDiskProvisionedThroughput() {
-    return this.getNumberAttribute('boot_disk_provisioned_throughput');
-  }
-  public set bootDiskProvisionedThroughput(value: number) {
-    this._bootDiskProvisionedThroughput = value;
-  }
-  public resetBootDiskProvisionedThroughput() {
-    this._bootDiskProvisionedThroughput = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bootDiskProvisionedThroughputInput() {
-    return this._bootDiskProvisionedThroughput;
-  }
-
-  // boot_disk_size_gb - computed: true, optional: true, required: false
-  private _bootDiskSizeGb?: number; 
-  public get bootDiskSizeGb() {
-    return this.getNumberAttribute('boot_disk_size_gb');
-  }
-  public set bootDiskSizeGb(value: number) {
-    this._bootDiskSizeGb = value;
-  }
-  public resetBootDiskSizeGb() {
-    this._bootDiskSizeGb = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bootDiskSizeGbInput() {
-    return this._bootDiskSizeGb;
-  }
-
-  // boot_disk_type - computed: true, optional: true, required: false
-  private _bootDiskType?: string; 
-  public get bootDiskType() {
-    return this.getStringAttribute('boot_disk_type');
-  }
-  public set bootDiskType(value: string) {
-    this._bootDiskType = value;
-  }
-  public resetBootDiskType() {
-    this._bootDiskType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bootDiskTypeInput() {
-    return this._bootDiskType;
-  }
-
-  // local_ssd_interface - computed: true, optional: true, required: false
-  private _localSsdInterface?: string; 
-  public get localSsdInterface() {
-    return this.getStringAttribute('local_ssd_interface');
-  }
-  public set localSsdInterface(value: string) {
-    this._localSsdInterface = value;
-  }
-  public resetLocalSsdInterface() {
-    this._localSsdInterface = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get localSsdInterfaceInput() {
-    return this._localSsdInterface;
-  }
-
-  // num_local_ssds - computed: true, optional: true, required: false
-  private _numLocalSsds?: number; 
-  public get numLocalSsds() {
-    return this.getNumberAttribute('num_local_ssds');
-  }
-  public set numLocalSsds(value: number) {
-    this._numLocalSsds = value;
-  }
-  public resetNumLocalSsds() {
-    this._numLocalSsds = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get numLocalSsdsInput() {
-    return this._numLocalSsds;
-  }
-
-  // attached_disk_config - computed: false, optional: true, required: false
-  private _attachedDiskConfig = new DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigDiskConfigAttachedDiskConfigList(this, "attached_disk_config", false);
-  public get attachedDiskConfig() {
-    return this._attachedDiskConfig;
-  }
-  public putAttachedDiskConfig(value: DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigDiskConfigAttachedDiskConfig[] | cdktn.IResolvable) {
-    this._attachedDiskConfig.internalValue = value;
-  }
-  public resetAttachedDiskConfig() {
-    this._attachedDiskConfig.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get attachedDiskConfigInput() {
-    return this._attachedDiskConfig.internalValue;
-  }
+export function dataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigDiskConfigToHclTerraform(struct?: DataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigDiskConfigOutputReference | DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigDiskConfig): any {
+  return dataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigDiskConfigToHclTerraform(struct);
 }
 export interface DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigInstanceFlexibilityPolicyInstanceSelectionResults {
 }
 
 export function dataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigInstanceFlexibilityPolicyInstanceSelectionResultsToTerraform(struct?: DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigInstanceFlexibilityPolicyInstanceSelectionResults): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigInstanceFlexibilityPolicyInstanceSelectionResultsToTerraform(struct);
 }
-
 
 export function dataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigInstanceFlexibilityPolicyInstanceSelectionResultsToHclTerraform(struct?: DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigInstanceFlexibilityPolicyInstanceSelectionResults): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigInstanceFlexibilityPolicyInstanceSelectionResultsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigInstanceFlexibilityPolicyInstanceSelectionResults | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigInstanceFlexibilityPolicyInstanceSelectionResults | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // machine_type - computed: true, optional: false, required: false
-  public get machineType() {
-    return this.getStringAttribute('machine_type');
-  }
-
-  // vm_count - computed: true, optional: false, required: false
-  public get vmCount() {
-    return this.getNumberAttribute('vm_count');
-  }
-}
-
-export class DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigInstanceFlexibilityPolicyInstanceSelectionResultsList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigInstanceFlexibilityPolicyInstanceSelectionResultsOutputReference {
-    return new DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigInstanceFlexibilityPolicyInstanceSelectionResultsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigInstanceFlexibilityPolicyInstanceSelectionResultsToHclTerraform(struct);
 }
 export interface DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigAttachedDiskConfig {
   /**
@@ -9437,229 +7348,11 @@ export interface DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryW
 }
 
 export function dataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigAttachedDiskConfigToTerraform(struct?: DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigAttachedDiskConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    disk_size_gb: cdktn.numberToTerraform(struct!.diskSizeGb),
-    disk_type: cdktn.stringToTerraform(struct!.diskType),
-    provisioned_iops: cdktn.numberToTerraform(struct!.provisionedIops),
-    provisioned_throughput: cdktn.numberToTerraform(struct!.provisionedThroughput),
-    type: cdktn.stringToTerraform(struct!.type),
-  }
+  return dataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigDiskConfigAttachedDiskConfigToTerraform(struct);
 }
-
 
 export function dataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigAttachedDiskConfigToHclTerraform(struct?: DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigAttachedDiskConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    disk_size_gb: {
-      value: cdktn.numberToHclTerraform(struct!.diskSizeGb),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    disk_type: {
-      value: cdktn.stringToHclTerraform(struct!.diskType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    provisioned_iops: {
-      value: cdktn.numberToHclTerraform(struct!.provisionedIops),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    provisioned_throughput: {
-      value: cdktn.numberToHclTerraform(struct!.provisionedThroughput),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    type: {
-      value: cdktn.stringToHclTerraform(struct!.type),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigAttachedDiskConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigAttachedDiskConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._diskSizeGb !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.diskSizeGb = this._diskSizeGb;
-    }
-    if (this._diskType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.diskType = this._diskType;
-    }
-    if (this._provisionedIops !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.provisionedIops = this._provisionedIops;
-    }
-    if (this._provisionedThroughput !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.provisionedThroughput = this._provisionedThroughput;
-    }
-    if (this._type !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.type = this._type;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigAttachedDiskConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._diskSizeGb = undefined;
-      this._diskType = undefined;
-      this._provisionedIops = undefined;
-      this._provisionedThroughput = undefined;
-      this._type = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._diskSizeGb = value.diskSizeGb;
-      this._diskType = value.diskType;
-      this._provisionedIops = value.provisionedIops;
-      this._provisionedThroughput = value.provisionedThroughput;
-      this._type = value.type;
-    }
-  }
-
-  // disk_size_gb - computed: true, optional: true, required: false
-  private _diskSizeGb?: number; 
-  public get diskSizeGb() {
-    return this.getNumberAttribute('disk_size_gb');
-  }
-  public set diskSizeGb(value: number) {
-    this._diskSizeGb = value;
-  }
-  public resetDiskSizeGb() {
-    this._diskSizeGb = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get diskSizeGbInput() {
-    return this._diskSizeGb;
-  }
-
-  // disk_type - computed: true, optional: true, required: false
-  private _diskType?: string; 
-  public get diskType() {
-    return this.getStringAttribute('disk_type');
-  }
-  public set diskType(value: string) {
-    this._diskType = value;
-  }
-  public resetDiskType() {
-    this._diskType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get diskTypeInput() {
-    return this._diskType;
-  }
-
-  // provisioned_iops - computed: true, optional: true, required: false
-  private _provisionedIops?: number; 
-  public get provisionedIops() {
-    return this.getNumberAttribute('provisioned_iops');
-  }
-  public set provisionedIops(value: number) {
-    this._provisionedIops = value;
-  }
-  public resetProvisionedIops() {
-    this._provisionedIops = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get provisionedIopsInput() {
-    return this._provisionedIops;
-  }
-
-  // provisioned_throughput - computed: true, optional: true, required: false
-  private _provisionedThroughput?: number; 
-  public get provisionedThroughput() {
-    return this.getNumberAttribute('provisioned_throughput');
-  }
-  public set provisionedThroughput(value: number) {
-    this._provisionedThroughput = value;
-  }
-  public resetProvisionedThroughput() {
-    this._provisionedThroughput = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get provisionedThroughputInput() {
-    return this._provisionedThroughput;
-  }
-
-  // type - computed: true, optional: true, required: false
-  private _type?: string; 
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-  public set type(value: string) {
-    this._type = value;
-  }
-  public resetType() {
-    this._type = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typeInput() {
-    return this._type;
-  }
-}
-
-export class DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigAttachedDiskConfigList extends cdktn.ComplexList {
-  public internalValue? : DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigAttachedDiskConfig[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigAttachedDiskConfigOutputReference {
-    return new DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigAttachedDiskConfigOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigDiskConfigAttachedDiskConfigToHclTerraform(struct);
 }
 export interface DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfig {
   /**
@@ -9706,256 +7399,12 @@ export interface DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryW
   readonly attachedDiskConfig?: DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigAttachedDiskConfig[] | cdktn.IResolvable;
 }
 
-export function dataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigToTerraform(struct?: DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigOutputReference | DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    boot_disk_provisioned_iops: cdktn.numberToTerraform(struct!.bootDiskProvisionedIops),
-    boot_disk_provisioned_throughput: cdktn.numberToTerraform(struct!.bootDiskProvisionedThroughput),
-    boot_disk_size_gb: cdktn.numberToTerraform(struct!.bootDiskSizeGb),
-    boot_disk_type: cdktn.stringToTerraform(struct!.bootDiskType),
-    local_ssd_interface: cdktn.stringToTerraform(struct!.localSsdInterface),
-    num_local_ssds: cdktn.numberToTerraform(struct!.numLocalSsds),
-    attached_disk_config: cdktn.listMapper(dataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigAttachedDiskConfigToTerraform, true)(struct!.attachedDiskConfig),
-  }
+export function dataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigToTerraform(struct?: DataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigDiskConfigOutputReference | DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfig): any {
+  return dataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigDiskConfigToTerraform(struct);
 }
 
-
-export function dataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigToHclTerraform(struct?: DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigOutputReference | DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    boot_disk_provisioned_iops: {
-      value: cdktn.numberToHclTerraform(struct!.bootDiskProvisionedIops),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    boot_disk_provisioned_throughput: {
-      value: cdktn.numberToHclTerraform(struct!.bootDiskProvisionedThroughput),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    boot_disk_size_gb: {
-      value: cdktn.numberToHclTerraform(struct!.bootDiskSizeGb),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    boot_disk_type: {
-      value: cdktn.stringToHclTerraform(struct!.bootDiskType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    local_ssd_interface: {
-      value: cdktn.stringToHclTerraform(struct!.localSsdInterface),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    num_local_ssds: {
-      value: cdktn.numberToHclTerraform(struct!.numLocalSsds),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    attached_disk_config: {
-      value: cdktn.listMapperHcl(dataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigAttachedDiskConfigToHclTerraform, true)(struct!.attachedDiskConfig),
-      isBlock: true,
-      type: "list",
-      storageClassType: "DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigAttachedDiskConfigList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._bootDiskProvisionedIops !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bootDiskProvisionedIops = this._bootDiskProvisionedIops;
-    }
-    if (this._bootDiskProvisionedThroughput !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bootDiskProvisionedThroughput = this._bootDiskProvisionedThroughput;
-    }
-    if (this._bootDiskSizeGb !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bootDiskSizeGb = this._bootDiskSizeGb;
-    }
-    if (this._bootDiskType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bootDiskType = this._bootDiskType;
-    }
-    if (this._localSsdInterface !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.localSsdInterface = this._localSsdInterface;
-    }
-    if (this._numLocalSsds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.numLocalSsds = this._numLocalSsds;
-    }
-    if (this._attachedDiskConfig?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.attachedDiskConfig = this._attachedDiskConfig?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._bootDiskProvisionedIops = undefined;
-      this._bootDiskProvisionedThroughput = undefined;
-      this._bootDiskSizeGb = undefined;
-      this._bootDiskType = undefined;
-      this._localSsdInterface = undefined;
-      this._numLocalSsds = undefined;
-      this._attachedDiskConfig.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._bootDiskProvisionedIops = value.bootDiskProvisionedIops;
-      this._bootDiskProvisionedThroughput = value.bootDiskProvisionedThroughput;
-      this._bootDiskSizeGb = value.bootDiskSizeGb;
-      this._bootDiskType = value.bootDiskType;
-      this._localSsdInterface = value.localSsdInterface;
-      this._numLocalSsds = value.numLocalSsds;
-      this._attachedDiskConfig.internalValue = value.attachedDiskConfig;
-    }
-  }
-
-  // boot_disk_provisioned_iops - computed: true, optional: true, required: false
-  private _bootDiskProvisionedIops?: number; 
-  public get bootDiskProvisionedIops() {
-    return this.getNumberAttribute('boot_disk_provisioned_iops');
-  }
-  public set bootDiskProvisionedIops(value: number) {
-    this._bootDiskProvisionedIops = value;
-  }
-  public resetBootDiskProvisionedIops() {
-    this._bootDiskProvisionedIops = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bootDiskProvisionedIopsInput() {
-    return this._bootDiskProvisionedIops;
-  }
-
-  // boot_disk_provisioned_throughput - computed: true, optional: true, required: false
-  private _bootDiskProvisionedThroughput?: number; 
-  public get bootDiskProvisionedThroughput() {
-    return this.getNumberAttribute('boot_disk_provisioned_throughput');
-  }
-  public set bootDiskProvisionedThroughput(value: number) {
-    this._bootDiskProvisionedThroughput = value;
-  }
-  public resetBootDiskProvisionedThroughput() {
-    this._bootDiskProvisionedThroughput = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bootDiskProvisionedThroughputInput() {
-    return this._bootDiskProvisionedThroughput;
-  }
-
-  // boot_disk_size_gb - computed: true, optional: true, required: false
-  private _bootDiskSizeGb?: number; 
-  public get bootDiskSizeGb() {
-    return this.getNumberAttribute('boot_disk_size_gb');
-  }
-  public set bootDiskSizeGb(value: number) {
-    this._bootDiskSizeGb = value;
-  }
-  public resetBootDiskSizeGb() {
-    this._bootDiskSizeGb = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bootDiskSizeGbInput() {
-    return this._bootDiskSizeGb;
-  }
-
-  // boot_disk_type - computed: true, optional: true, required: false
-  private _bootDiskType?: string; 
-  public get bootDiskType() {
-    return this.getStringAttribute('boot_disk_type');
-  }
-  public set bootDiskType(value: string) {
-    this._bootDiskType = value;
-  }
-  public resetBootDiskType() {
-    this._bootDiskType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bootDiskTypeInput() {
-    return this._bootDiskType;
-  }
-
-  // local_ssd_interface - computed: true, optional: true, required: false
-  private _localSsdInterface?: string; 
-  public get localSsdInterface() {
-    return this.getStringAttribute('local_ssd_interface');
-  }
-  public set localSsdInterface(value: string) {
-    this._localSsdInterface = value;
-  }
-  public resetLocalSsdInterface() {
-    this._localSsdInterface = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get localSsdInterfaceInput() {
-    return this._localSsdInterface;
-  }
-
-  // num_local_ssds - computed: true, optional: true, required: false
-  private _numLocalSsds?: number; 
-  public get numLocalSsds() {
-    return this.getNumberAttribute('num_local_ssds');
-  }
-  public set numLocalSsds(value: number) {
-    this._numLocalSsds = value;
-  }
-  public resetNumLocalSsds() {
-    this._numLocalSsds = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get numLocalSsdsInput() {
-    return this._numLocalSsds;
-  }
-
-  // attached_disk_config - computed: false, optional: true, required: false
-  private _attachedDiskConfig = new DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigAttachedDiskConfigList(this, "attached_disk_config", false);
-  public get attachedDiskConfig() {
-    return this._attachedDiskConfig;
-  }
-  public putAttachedDiskConfig(value: DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigAttachedDiskConfig[] | cdktn.IResolvable) {
-    this._attachedDiskConfig.internalValue = value;
-  }
-  public resetAttachedDiskConfig() {
-    this._attachedDiskConfig.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get attachedDiskConfigInput() {
-    return this._attachedDiskConfig.internalValue;
-  }
+export function dataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigToHclTerraform(struct?: DataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigDiskConfigOutputReference | DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfig): any {
+  return dataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigDiskConfigToHclTerraform(struct);
 }
 export interface DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListStruct {
   /**
@@ -9979,171 +7428,11 @@ export interface DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryW
 }
 
 export function dataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListStructToTerraform(struct?: DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListStruct | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    machine_types: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.machineTypes),
-    rank: cdktn.numberToTerraform(struct!.rank),
-    disk_config: dataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigToTerraform(struct!.diskConfig),
-  }
+  return dataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigInstanceFlexibilityPolicyInstanceSelectionListStructToTerraform(struct);
 }
-
 
 export function dataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListStructToHclTerraform(struct?: DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListStruct | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    machine_types: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.machineTypes),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    rank: {
-      value: cdktn.numberToHclTerraform(struct!.rank),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    disk_config: {
-      value: dataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigToHclTerraform(struct!.diskConfig),
-      isBlock: true,
-      type: "list",
-      storageClassType: "DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListStructOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListStruct | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._machineTypes !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.machineTypes = this._machineTypes;
-    }
-    if (this._rank !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.rank = this._rank;
-    }
-    if (this._diskConfig?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.diskConfig = this._diskConfig?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListStruct | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._machineTypes = undefined;
-      this._rank = undefined;
-      this._diskConfig.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._machineTypes = value.machineTypes;
-      this._rank = value.rank;
-      this._diskConfig.internalValue = value.diskConfig;
-    }
-  }
-
-  // machine_types - computed: true, optional: true, required: false
-  private _machineTypes?: string[]; 
-  public get machineTypes() {
-    return this.getListAttribute('machine_types');
-  }
-  public set machineTypes(value: string[]) {
-    this._machineTypes = value;
-  }
-  public resetMachineTypes() {
-    this._machineTypes = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get machineTypesInput() {
-    return this._machineTypes;
-  }
-
-  // rank - computed: true, optional: true, required: false
-  private _rank?: number; 
-  public get rank() {
-    return this.getNumberAttribute('rank');
-  }
-  public set rank(value: number) {
-    this._rank = value;
-  }
-  public resetRank() {
-    this._rank = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get rankInput() {
-    return this._rank;
-  }
-
-  // disk_config - computed: false, optional: true, required: false
-  private _diskConfig = new DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigOutputReference(this, "disk_config");
-  public get diskConfig() {
-    return this._diskConfig;
-  }
-  public putDiskConfig(value: DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfig) {
-    this._diskConfig.internalValue = value;
-  }
-  public resetDiskConfig() {
-    this._diskConfig.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get diskConfigInput() {
-    return this._diskConfig.internalValue;
-  }
-}
-
-export class DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListStructList extends cdktn.ComplexList {
-  public internalValue? : DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListStruct[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListStructOutputReference {
-    return new DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListStructOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigInstanceFlexibilityPolicyInstanceSelectionListStructToHclTerraform(struct);
 }
 export interface DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigInstanceFlexibilityPolicyProvisioningModelMix {
   /**
@@ -10287,7 +7576,7 @@ export function dataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWo
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    instance_selection_list: cdktn.listMapper(dataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListStructToTerraform, true)(struct!.instanceSelectionList),
+    instance_selection_list: cdktn.listMapper(dataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigInstanceFlexibilityPolicyInstanceSelectionListStructToTerraform, true)(struct!.instanceSelectionList),
     provisioning_model_mix: dataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigInstanceFlexibilityPolicyProvisioningModelMixToTerraform(struct!.provisioningModelMix),
   }
 }
@@ -10300,10 +7589,10 @@ export function dataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWo
   }
   const attrs = {
     instance_selection_list: {
-      value: cdktn.listMapperHcl(dataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListStructToHclTerraform, true)(struct!.instanceSelectionList),
+      value: cdktn.listMapperHcl(dataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigInstanceFlexibilityPolicyInstanceSelectionListStructToHclTerraform, true)(struct!.instanceSelectionList),
       isBlock: true,
       type: "list",
-      storageClassType: "DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListStructList",
+      storageClassType: "DataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigInstanceFlexibilityPolicyInstanceSelectionListStructList",
     },
     provisioning_model_mix: {
       value: dataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigInstanceFlexibilityPolicyProvisioningModelMixToHclTerraform(struct!.provisioningModelMix),
@@ -10362,13 +7651,13 @@ export class DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorke
   }
 
   // instance_selection_results - computed: true, optional: false, required: false
-  private _instanceSelectionResults = new DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigInstanceFlexibilityPolicyInstanceSelectionResultsList(this, "instance_selection_results", false);
+  private _instanceSelectionResults = new DataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigInstanceFlexibilityPolicyInstanceSelectionResultsList(this, "instance_selection_results", false);
   public get instanceSelectionResults() {
     return this._instanceSelectionResults;
   }
 
   // instance_selection_list - computed: false, optional: true, required: false
-  private _instanceSelectionList = new DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListStructList(this, "instance_selection_list", false);
+  private _instanceSelectionList = new DataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigInstanceFlexibilityPolicyInstanceSelectionListStructList(this, "instance_selection_list", false);
   public get instanceSelectionList() {
     return this._instanceSelectionList;
   }
@@ -10379,7 +7668,7 @@ export class DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorke
     this._instanceSelectionList.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get instanceSelectionListInput() {
+  public get instanceSelectionListInput(): DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListStruct[] | cdktn.IResolvable | undefined {
     return this._instanceSelectionList.internalValue;
   }
 
@@ -10461,8 +7750,8 @@ export function dataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWo
     min_cpu_platform: cdktn.stringToTerraform(struct!.minCpuPlatform),
     num_instances: cdktn.numberToTerraform(struct!.numInstances),
     preemptibility: cdktn.stringToTerraform(struct!.preemptibility),
-    accelerators: cdktn.listMapper(dataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigAcceleratorsToTerraform, true)(struct!.accelerators),
-    disk_config: dataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigDiskConfigToTerraform(struct!.diskConfig),
+    accelerators: cdktn.listMapper(dataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigAcceleratorsToTerraform, true)(struct!.accelerators),
+    disk_config: dataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigDiskConfigToTerraform(struct!.diskConfig),
     instance_flexibility_policy: dataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigInstanceFlexibilityPolicyToTerraform(struct!.instanceFlexibilityPolicy),
   }
 }
@@ -10505,16 +7794,16 @@ export function dataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWo
       storageClassType: "string",
     },
     accelerators: {
-      value: cdktn.listMapperHcl(dataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigAcceleratorsToHclTerraform, true)(struct!.accelerators),
+      value: cdktn.listMapperHcl(dataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigAcceleratorsToHclTerraform, true)(struct!.accelerators),
       isBlock: true,
       type: "list",
-      storageClassType: "DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigAcceleratorsList",
+      storageClassType: "DataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigAcceleratorsList",
     },
     disk_config: {
-      value: dataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigDiskConfigToHclTerraform(struct!.diskConfig),
+      value: dataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigDiskConfigToHclTerraform(struct!.diskConfig),
       isBlock: true,
       type: "list",
-      storageClassType: "DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigDiskConfigList",
+      storageClassType: "DataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigDiskConfigList",
     },
     instance_flexibility_policy: {
       value: dataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigInstanceFlexibilityPolicyToHclTerraform(struct!.instanceFlexibilityPolicy),
@@ -10645,7 +7934,7 @@ export class DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorke
   }
 
   // managed_group_config - computed: true, optional: false, required: false
-  private _managedGroupConfig = new DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigManagedGroupConfigList(this, "managed_group_config", false);
+  private _managedGroupConfig = new DataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigManagedGroupConfigList(this, "managed_group_config", false);
   public get managedGroupConfig() {
     return this._managedGroupConfig;
   }
@@ -10699,7 +7988,7 @@ export class DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorke
   }
 
   // accelerators - computed: false, optional: true, required: false
-  private _accelerators = new DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigAcceleratorsList(this, "accelerators", false);
+  private _accelerators = new DataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigAcceleratorsList(this, "accelerators", false);
   public get accelerators() {
     return this._accelerators;
   }
@@ -10710,12 +7999,12 @@ export class DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorke
     this._accelerators.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get acceleratorsInput() {
+  public get acceleratorsInput(): DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigAccelerators[] | cdktn.IResolvable | undefined {
     return this._accelerators.internalValue;
   }
 
   // disk_config - computed: false, optional: true, required: false
-  private _diskConfig = new DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigDiskConfigOutputReference(this, "disk_config");
+  private _diskConfig = new DataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigDiskConfigOutputReference(this, "disk_config");
   public get diskConfig() {
     return this._diskConfig;
   }
@@ -10726,7 +8015,7 @@ export class DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorke
     this._diskConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get diskConfigInput() {
+  public get diskConfigInput(): DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigDiskConfig | undefined {
     return this._diskConfig.internalValue;
   }
 
@@ -10773,169 +8062,12 @@ export interface DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryW
   readonly numInstances?: number;
 }
 
-export function dataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerFlexibleConfigToTerraform(struct?: DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerFlexibleConfigOutputReference | DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerFlexibleConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    boot_disk_size_gb: cdktn.numberToTerraform(struct!.bootDiskSizeGb),
-    core_count: cdktn.numberToTerraform(struct!.coreCount),
-    hardware_class: cdktn.stringToTerraform(struct!.hardwareClass),
-    num_instances: cdktn.numberToTerraform(struct!.numInstances),
-  }
+export function dataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerFlexibleConfigToTerraform(struct?: DataprocWorkflowTemplatePlacementManagedClusterConfigMasterFlexibleConfigOutputReference | DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerFlexibleConfig): any {
+  return dataprocWorkflowTemplatePlacementManagedClusterConfigMasterFlexibleConfigToTerraform(struct);
 }
 
-
-export function dataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerFlexibleConfigToHclTerraform(struct?: DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerFlexibleConfigOutputReference | DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerFlexibleConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    boot_disk_size_gb: {
-      value: cdktn.numberToHclTerraform(struct!.bootDiskSizeGb),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    core_count: {
-      value: cdktn.numberToHclTerraform(struct!.coreCount),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    hardware_class: {
-      value: cdktn.stringToHclTerraform(struct!.hardwareClass),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    num_instances: {
-      value: cdktn.numberToHclTerraform(struct!.numInstances),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerFlexibleConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerFlexibleConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._bootDiskSizeGb !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bootDiskSizeGb = this._bootDiskSizeGb;
-    }
-    if (this._coreCount !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.coreCount = this._coreCount;
-    }
-    if (this._hardwareClass !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.hardwareClass = this._hardwareClass;
-    }
-    if (this._numInstances !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.numInstances = this._numInstances;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerFlexibleConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._bootDiskSizeGb = undefined;
-      this._coreCount = undefined;
-      this._hardwareClass = undefined;
-      this._numInstances = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._bootDiskSizeGb = value.bootDiskSizeGb;
-      this._coreCount = value.coreCount;
-      this._hardwareClass = value.hardwareClass;
-      this._numInstances = value.numInstances;
-    }
-  }
-
-  // boot_disk_size_gb - computed: false, optional: true, required: false
-  private _bootDiskSizeGb?: number; 
-  public get bootDiskSizeGb() {
-    return this.getNumberAttribute('boot_disk_size_gb');
-  }
-  public set bootDiskSizeGb(value: number) {
-    this._bootDiskSizeGb = value;
-  }
-  public resetBootDiskSizeGb() {
-    this._bootDiskSizeGb = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bootDiskSizeGbInput() {
-    return this._bootDiskSizeGb;
-  }
-
-  // core_count - computed: false, optional: true, required: false
-  private _coreCount?: number; 
-  public get coreCount() {
-    return this.getNumberAttribute('core_count');
-  }
-  public set coreCount(value: number) {
-    this._coreCount = value;
-  }
-  public resetCoreCount() {
-    this._coreCount = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get coreCountInput() {
-    return this._coreCount;
-  }
-
-  // hardware_class - computed: false, optional: true, required: false
-  private _hardwareClass?: string; 
-  public get hardwareClass() {
-    return this.getStringAttribute('hardware_class');
-  }
-  public set hardwareClass(value: string) {
-    this._hardwareClass = value;
-  }
-  public resetHardwareClass() {
-    this._hardwareClass = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get hardwareClassInput() {
-    return this._hardwareClass;
-  }
-
-  // num_instances - computed: false, optional: true, required: false
-  private _numInstances?: number; 
-  public get numInstances() {
-    return this.getNumberAttribute('num_instances');
-  }
-  public set numInstances(value: number) {
-    this._numInstances = value;
-  }
-  public resetNumInstances() {
-    this._numInstances = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get numInstancesInput() {
-    return this._numInstances;
-  }
+export function dataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerFlexibleConfigToHclTerraform(struct?: DataprocWorkflowTemplatePlacementManagedClusterConfigMasterFlexibleConfigOutputReference | DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerFlexibleConfig): any {
+  return dataprocWorkflowTemplatePlacementManagedClusterConfigMasterFlexibleConfigToHclTerraform(struct);
 }
 export interface DataprocWorkflowTemplatePlacementManagedClusterConfigSecurityConfigKerberosConfig {
   /**
@@ -11759,81 +8891,11 @@ export interface DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConf
 }
 
 export function dataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigManagedGroupConfigToTerraform(struct?: DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigManagedGroupConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigManagedGroupConfigToTerraform(struct);
 }
-
 
 export function dataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigManagedGroupConfigToHclTerraform(struct?: DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigManagedGroupConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigManagedGroupConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigManagedGroupConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigManagedGroupConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // instance_group_manager_name - computed: true, optional: false, required: false
-  public get instanceGroupManagerName() {
-    return this.getStringAttribute('instance_group_manager_name');
-  }
-
-  // instance_template_name - computed: true, optional: false, required: false
-  public get instanceTemplateName() {
-    return this.getStringAttribute('instance_template_name');
-  }
-}
-
-export class DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigManagedGroupConfigList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigManagedGroupConfigOutputReference {
-    return new DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigManagedGroupConfigOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigManagedGroupConfigToHclTerraform(struct);
 }
 export interface DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigAccelerators {
   /**
@@ -11851,142 +8913,11 @@ export interface DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConf
 }
 
 export function dataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigAcceleratorsToTerraform(struct?: DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigAccelerators | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    accelerator_count: cdktn.numberToTerraform(struct!.acceleratorCount),
-    accelerator_type: cdktn.stringToTerraform(struct!.acceleratorType),
-  }
+  return dataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigAcceleratorsToTerraform(struct);
 }
-
 
 export function dataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigAcceleratorsToHclTerraform(struct?: DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigAccelerators | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    accelerator_count: {
-      value: cdktn.numberToHclTerraform(struct!.acceleratorCount),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    accelerator_type: {
-      value: cdktn.stringToHclTerraform(struct!.acceleratorType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigAcceleratorsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigAccelerators | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._acceleratorCount !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.acceleratorCount = this._acceleratorCount;
-    }
-    if (this._acceleratorType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.acceleratorType = this._acceleratorType;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigAccelerators | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._acceleratorCount = undefined;
-      this._acceleratorType = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._acceleratorCount = value.acceleratorCount;
-      this._acceleratorType = value.acceleratorType;
-    }
-  }
-
-  // accelerator_count - computed: false, optional: true, required: false
-  private _acceleratorCount?: number; 
-  public get acceleratorCount() {
-    return this.getNumberAttribute('accelerator_count');
-  }
-  public set acceleratorCount(value: number) {
-    this._acceleratorCount = value;
-  }
-  public resetAcceleratorCount() {
-    this._acceleratorCount = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get acceleratorCountInput() {
-    return this._acceleratorCount;
-  }
-
-  // accelerator_type - computed: false, optional: true, required: false
-  private _acceleratorType?: string; 
-  public get acceleratorType() {
-    return this.getStringAttribute('accelerator_type');
-  }
-  public set acceleratorType(value: string) {
-    this._acceleratorType = value;
-  }
-  public resetAcceleratorType() {
-    this._acceleratorType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get acceleratorTypeInput() {
-    return this._acceleratorType;
-  }
-}
-
-export class DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigAcceleratorsList extends cdktn.ComplexList {
-  public internalValue? : DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigAccelerators[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigAcceleratorsOutputReference {
-    return new DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigAcceleratorsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigAcceleratorsToHclTerraform(struct);
 }
 export interface DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigDiskConfigAttachedDiskConfig {
   /**
@@ -12022,229 +8953,11 @@ export interface DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConf
 }
 
 export function dataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigDiskConfigAttachedDiskConfigToTerraform(struct?: DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigDiskConfigAttachedDiskConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    disk_size_gb: cdktn.numberToTerraform(struct!.diskSizeGb),
-    disk_type: cdktn.stringToTerraform(struct!.diskType),
-    provisioned_iops: cdktn.numberToTerraform(struct!.provisionedIops),
-    provisioned_throughput: cdktn.numberToTerraform(struct!.provisionedThroughput),
-    type: cdktn.stringToTerraform(struct!.type),
-  }
+  return dataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigDiskConfigAttachedDiskConfigToTerraform(struct);
 }
-
 
 export function dataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigDiskConfigAttachedDiskConfigToHclTerraform(struct?: DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigDiskConfigAttachedDiskConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    disk_size_gb: {
-      value: cdktn.numberToHclTerraform(struct!.diskSizeGb),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    disk_type: {
-      value: cdktn.stringToHclTerraform(struct!.diskType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    provisioned_iops: {
-      value: cdktn.numberToHclTerraform(struct!.provisionedIops),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    provisioned_throughput: {
-      value: cdktn.numberToHclTerraform(struct!.provisionedThroughput),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    type: {
-      value: cdktn.stringToHclTerraform(struct!.type),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigDiskConfigAttachedDiskConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigDiskConfigAttachedDiskConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._diskSizeGb !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.diskSizeGb = this._diskSizeGb;
-    }
-    if (this._diskType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.diskType = this._diskType;
-    }
-    if (this._provisionedIops !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.provisionedIops = this._provisionedIops;
-    }
-    if (this._provisionedThroughput !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.provisionedThroughput = this._provisionedThroughput;
-    }
-    if (this._type !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.type = this._type;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigDiskConfigAttachedDiskConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._diskSizeGb = undefined;
-      this._diskType = undefined;
-      this._provisionedIops = undefined;
-      this._provisionedThroughput = undefined;
-      this._type = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._diskSizeGb = value.diskSizeGb;
-      this._diskType = value.diskType;
-      this._provisionedIops = value.provisionedIops;
-      this._provisionedThroughput = value.provisionedThroughput;
-      this._type = value.type;
-    }
-  }
-
-  // disk_size_gb - computed: true, optional: true, required: false
-  private _diskSizeGb?: number; 
-  public get diskSizeGb() {
-    return this.getNumberAttribute('disk_size_gb');
-  }
-  public set diskSizeGb(value: number) {
-    this._diskSizeGb = value;
-  }
-  public resetDiskSizeGb() {
-    this._diskSizeGb = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get diskSizeGbInput() {
-    return this._diskSizeGb;
-  }
-
-  // disk_type - computed: true, optional: true, required: false
-  private _diskType?: string; 
-  public get diskType() {
-    return this.getStringAttribute('disk_type');
-  }
-  public set diskType(value: string) {
-    this._diskType = value;
-  }
-  public resetDiskType() {
-    this._diskType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get diskTypeInput() {
-    return this._diskType;
-  }
-
-  // provisioned_iops - computed: true, optional: true, required: false
-  private _provisionedIops?: number; 
-  public get provisionedIops() {
-    return this.getNumberAttribute('provisioned_iops');
-  }
-  public set provisionedIops(value: number) {
-    this._provisionedIops = value;
-  }
-  public resetProvisionedIops() {
-    this._provisionedIops = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get provisionedIopsInput() {
-    return this._provisionedIops;
-  }
-
-  // provisioned_throughput - computed: true, optional: true, required: false
-  private _provisionedThroughput?: number; 
-  public get provisionedThroughput() {
-    return this.getNumberAttribute('provisioned_throughput');
-  }
-  public set provisionedThroughput(value: number) {
-    this._provisionedThroughput = value;
-  }
-  public resetProvisionedThroughput() {
-    this._provisionedThroughput = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get provisionedThroughputInput() {
-    return this._provisionedThroughput;
-  }
-
-  // type - computed: true, optional: true, required: false
-  private _type?: string; 
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-  public set type(value: string) {
-    this._type = value;
-  }
-  public resetType() {
-    this._type = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typeInput() {
-    return this._type;
-  }
-}
-
-export class DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigDiskConfigAttachedDiskConfigList extends cdktn.ComplexList {
-  public internalValue? : DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigDiskConfigAttachedDiskConfig[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigDiskConfigAttachedDiskConfigOutputReference {
-    return new DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigDiskConfigAttachedDiskConfigOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigDiskConfigAttachedDiskConfigToHclTerraform(struct);
 }
 export interface DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigDiskConfig {
   /**
@@ -12291,336 +9004,22 @@ export interface DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConf
   readonly attachedDiskConfig?: DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigDiskConfigAttachedDiskConfig[] | cdktn.IResolvable;
 }
 
-export function dataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigDiskConfigToTerraform(struct?: DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigDiskConfigOutputReference | DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigDiskConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    boot_disk_provisioned_iops: cdktn.numberToTerraform(struct!.bootDiskProvisionedIops),
-    boot_disk_provisioned_throughput: cdktn.numberToTerraform(struct!.bootDiskProvisionedThroughput),
-    boot_disk_size_gb: cdktn.numberToTerraform(struct!.bootDiskSizeGb),
-    boot_disk_type: cdktn.stringToTerraform(struct!.bootDiskType),
-    local_ssd_interface: cdktn.stringToTerraform(struct!.localSsdInterface),
-    num_local_ssds: cdktn.numberToTerraform(struct!.numLocalSsds),
-    attached_disk_config: cdktn.listMapper(dataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigDiskConfigAttachedDiskConfigToTerraform, true)(struct!.attachedDiskConfig),
-  }
+export function dataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigDiskConfigToTerraform(struct?: DataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigDiskConfigOutputReference | DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigDiskConfig): any {
+  return dataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigDiskConfigToTerraform(struct);
 }
 
-
-export function dataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigDiskConfigToHclTerraform(struct?: DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigDiskConfigOutputReference | DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigDiskConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    boot_disk_provisioned_iops: {
-      value: cdktn.numberToHclTerraform(struct!.bootDiskProvisionedIops),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    boot_disk_provisioned_throughput: {
-      value: cdktn.numberToHclTerraform(struct!.bootDiskProvisionedThroughput),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    boot_disk_size_gb: {
-      value: cdktn.numberToHclTerraform(struct!.bootDiskSizeGb),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    boot_disk_type: {
-      value: cdktn.stringToHclTerraform(struct!.bootDiskType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    local_ssd_interface: {
-      value: cdktn.stringToHclTerraform(struct!.localSsdInterface),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    num_local_ssds: {
-      value: cdktn.numberToHclTerraform(struct!.numLocalSsds),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    attached_disk_config: {
-      value: cdktn.listMapperHcl(dataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigDiskConfigAttachedDiskConfigToHclTerraform, true)(struct!.attachedDiskConfig),
-      isBlock: true,
-      type: "list",
-      storageClassType: "DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigDiskConfigAttachedDiskConfigList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigDiskConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigDiskConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._bootDiskProvisionedIops !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bootDiskProvisionedIops = this._bootDiskProvisionedIops;
-    }
-    if (this._bootDiskProvisionedThroughput !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bootDiskProvisionedThroughput = this._bootDiskProvisionedThroughput;
-    }
-    if (this._bootDiskSizeGb !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bootDiskSizeGb = this._bootDiskSizeGb;
-    }
-    if (this._bootDiskType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bootDiskType = this._bootDiskType;
-    }
-    if (this._localSsdInterface !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.localSsdInterface = this._localSsdInterface;
-    }
-    if (this._numLocalSsds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.numLocalSsds = this._numLocalSsds;
-    }
-    if (this._attachedDiskConfig?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.attachedDiskConfig = this._attachedDiskConfig?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigDiskConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._bootDiskProvisionedIops = undefined;
-      this._bootDiskProvisionedThroughput = undefined;
-      this._bootDiskSizeGb = undefined;
-      this._bootDiskType = undefined;
-      this._localSsdInterface = undefined;
-      this._numLocalSsds = undefined;
-      this._attachedDiskConfig.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._bootDiskProvisionedIops = value.bootDiskProvisionedIops;
-      this._bootDiskProvisionedThroughput = value.bootDiskProvisionedThroughput;
-      this._bootDiskSizeGb = value.bootDiskSizeGb;
-      this._bootDiskType = value.bootDiskType;
-      this._localSsdInterface = value.localSsdInterface;
-      this._numLocalSsds = value.numLocalSsds;
-      this._attachedDiskConfig.internalValue = value.attachedDiskConfig;
-    }
-  }
-
-  // boot_disk_provisioned_iops - computed: true, optional: true, required: false
-  private _bootDiskProvisionedIops?: number; 
-  public get bootDiskProvisionedIops() {
-    return this.getNumberAttribute('boot_disk_provisioned_iops');
-  }
-  public set bootDiskProvisionedIops(value: number) {
-    this._bootDiskProvisionedIops = value;
-  }
-  public resetBootDiskProvisionedIops() {
-    this._bootDiskProvisionedIops = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bootDiskProvisionedIopsInput() {
-    return this._bootDiskProvisionedIops;
-  }
-
-  // boot_disk_provisioned_throughput - computed: true, optional: true, required: false
-  private _bootDiskProvisionedThroughput?: number; 
-  public get bootDiskProvisionedThroughput() {
-    return this.getNumberAttribute('boot_disk_provisioned_throughput');
-  }
-  public set bootDiskProvisionedThroughput(value: number) {
-    this._bootDiskProvisionedThroughput = value;
-  }
-  public resetBootDiskProvisionedThroughput() {
-    this._bootDiskProvisionedThroughput = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bootDiskProvisionedThroughputInput() {
-    return this._bootDiskProvisionedThroughput;
-  }
-
-  // boot_disk_size_gb - computed: true, optional: true, required: false
-  private _bootDiskSizeGb?: number; 
-  public get bootDiskSizeGb() {
-    return this.getNumberAttribute('boot_disk_size_gb');
-  }
-  public set bootDiskSizeGb(value: number) {
-    this._bootDiskSizeGb = value;
-  }
-  public resetBootDiskSizeGb() {
-    this._bootDiskSizeGb = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bootDiskSizeGbInput() {
-    return this._bootDiskSizeGb;
-  }
-
-  // boot_disk_type - computed: true, optional: true, required: false
-  private _bootDiskType?: string; 
-  public get bootDiskType() {
-    return this.getStringAttribute('boot_disk_type');
-  }
-  public set bootDiskType(value: string) {
-    this._bootDiskType = value;
-  }
-  public resetBootDiskType() {
-    this._bootDiskType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bootDiskTypeInput() {
-    return this._bootDiskType;
-  }
-
-  // local_ssd_interface - computed: true, optional: true, required: false
-  private _localSsdInterface?: string; 
-  public get localSsdInterface() {
-    return this.getStringAttribute('local_ssd_interface');
-  }
-  public set localSsdInterface(value: string) {
-    this._localSsdInterface = value;
-  }
-  public resetLocalSsdInterface() {
-    this._localSsdInterface = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get localSsdInterfaceInput() {
-    return this._localSsdInterface;
-  }
-
-  // num_local_ssds - computed: true, optional: true, required: false
-  private _numLocalSsds?: number; 
-  public get numLocalSsds() {
-    return this.getNumberAttribute('num_local_ssds');
-  }
-  public set numLocalSsds(value: number) {
-    this._numLocalSsds = value;
-  }
-  public resetNumLocalSsds() {
-    this._numLocalSsds = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get numLocalSsdsInput() {
-    return this._numLocalSsds;
-  }
-
-  // attached_disk_config - computed: false, optional: true, required: false
-  private _attachedDiskConfig = new DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigDiskConfigAttachedDiskConfigList(this, "attached_disk_config", false);
-  public get attachedDiskConfig() {
-    return this._attachedDiskConfig;
-  }
-  public putAttachedDiskConfig(value: DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigDiskConfigAttachedDiskConfig[] | cdktn.IResolvable) {
-    this._attachedDiskConfig.internalValue = value;
-  }
-  public resetAttachedDiskConfig() {
-    this._attachedDiskConfig.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get attachedDiskConfigInput() {
-    return this._attachedDiskConfig.internalValue;
-  }
+export function dataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigDiskConfigToHclTerraform(struct?: DataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigDiskConfigOutputReference | DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigDiskConfig): any {
+  return dataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigDiskConfigToHclTerraform(struct);
 }
 export interface DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionResults {
 }
 
 export function dataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionResultsToTerraform(struct?: DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionResults): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigInstanceFlexibilityPolicyInstanceSelectionResultsToTerraform(struct);
 }
-
 
 export function dataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionResultsToHclTerraform(struct?: DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionResults): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionResultsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionResults | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionResults | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // machine_type - computed: true, optional: false, required: false
-  public get machineType() {
-    return this.getStringAttribute('machine_type');
-  }
-
-  // vm_count - computed: true, optional: false, required: false
-  public get vmCount() {
-    return this.getNumberAttribute('vm_count');
-  }
-}
-
-export class DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionResultsList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionResultsOutputReference {
-    return new DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionResultsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigInstanceFlexibilityPolicyInstanceSelectionResultsToHclTerraform(struct);
 }
 export interface DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigAttachedDiskConfig {
   /**
@@ -12656,229 +9055,11 @@ export interface DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConf
 }
 
 export function dataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigAttachedDiskConfigToTerraform(struct?: DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigAttachedDiskConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    disk_size_gb: cdktn.numberToTerraform(struct!.diskSizeGb),
-    disk_type: cdktn.stringToTerraform(struct!.diskType),
-    provisioned_iops: cdktn.numberToTerraform(struct!.provisionedIops),
-    provisioned_throughput: cdktn.numberToTerraform(struct!.provisionedThroughput),
-    type: cdktn.stringToTerraform(struct!.type),
-  }
+  return dataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigDiskConfigAttachedDiskConfigToTerraform(struct);
 }
-
 
 export function dataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigAttachedDiskConfigToHclTerraform(struct?: DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigAttachedDiskConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    disk_size_gb: {
-      value: cdktn.numberToHclTerraform(struct!.diskSizeGb),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    disk_type: {
-      value: cdktn.stringToHclTerraform(struct!.diskType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    provisioned_iops: {
-      value: cdktn.numberToHclTerraform(struct!.provisionedIops),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    provisioned_throughput: {
-      value: cdktn.numberToHclTerraform(struct!.provisionedThroughput),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    type: {
-      value: cdktn.stringToHclTerraform(struct!.type),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigAttachedDiskConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigAttachedDiskConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._diskSizeGb !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.diskSizeGb = this._diskSizeGb;
-    }
-    if (this._diskType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.diskType = this._diskType;
-    }
-    if (this._provisionedIops !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.provisionedIops = this._provisionedIops;
-    }
-    if (this._provisionedThroughput !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.provisionedThroughput = this._provisionedThroughput;
-    }
-    if (this._type !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.type = this._type;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigAttachedDiskConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._diskSizeGb = undefined;
-      this._diskType = undefined;
-      this._provisionedIops = undefined;
-      this._provisionedThroughput = undefined;
-      this._type = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._diskSizeGb = value.diskSizeGb;
-      this._diskType = value.diskType;
-      this._provisionedIops = value.provisionedIops;
-      this._provisionedThroughput = value.provisionedThroughput;
-      this._type = value.type;
-    }
-  }
-
-  // disk_size_gb - computed: true, optional: true, required: false
-  private _diskSizeGb?: number; 
-  public get diskSizeGb() {
-    return this.getNumberAttribute('disk_size_gb');
-  }
-  public set diskSizeGb(value: number) {
-    this._diskSizeGb = value;
-  }
-  public resetDiskSizeGb() {
-    this._diskSizeGb = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get diskSizeGbInput() {
-    return this._diskSizeGb;
-  }
-
-  // disk_type - computed: true, optional: true, required: false
-  private _diskType?: string; 
-  public get diskType() {
-    return this.getStringAttribute('disk_type');
-  }
-  public set diskType(value: string) {
-    this._diskType = value;
-  }
-  public resetDiskType() {
-    this._diskType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get diskTypeInput() {
-    return this._diskType;
-  }
-
-  // provisioned_iops - computed: true, optional: true, required: false
-  private _provisionedIops?: number; 
-  public get provisionedIops() {
-    return this.getNumberAttribute('provisioned_iops');
-  }
-  public set provisionedIops(value: number) {
-    this._provisionedIops = value;
-  }
-  public resetProvisionedIops() {
-    this._provisionedIops = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get provisionedIopsInput() {
-    return this._provisionedIops;
-  }
-
-  // provisioned_throughput - computed: true, optional: true, required: false
-  private _provisionedThroughput?: number; 
-  public get provisionedThroughput() {
-    return this.getNumberAttribute('provisioned_throughput');
-  }
-  public set provisionedThroughput(value: number) {
-    this._provisionedThroughput = value;
-  }
-  public resetProvisionedThroughput() {
-    this._provisionedThroughput = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get provisionedThroughputInput() {
-    return this._provisionedThroughput;
-  }
-
-  // type - computed: true, optional: true, required: false
-  private _type?: string; 
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-  public set type(value: string) {
-    this._type = value;
-  }
-  public resetType() {
-    this._type = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typeInput() {
-    return this._type;
-  }
-}
-
-export class DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigAttachedDiskConfigList extends cdktn.ComplexList {
-  public internalValue? : DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigAttachedDiskConfig[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigAttachedDiskConfigOutputReference {
-    return new DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigAttachedDiskConfigOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigDiskConfigAttachedDiskConfigToHclTerraform(struct);
 }
 export interface DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfig {
   /**
@@ -12925,256 +9106,12 @@ export interface DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConf
   readonly attachedDiskConfig?: DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigAttachedDiskConfig[] | cdktn.IResolvable;
 }
 
-export function dataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigToTerraform(struct?: DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigOutputReference | DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    boot_disk_provisioned_iops: cdktn.numberToTerraform(struct!.bootDiskProvisionedIops),
-    boot_disk_provisioned_throughput: cdktn.numberToTerraform(struct!.bootDiskProvisionedThroughput),
-    boot_disk_size_gb: cdktn.numberToTerraform(struct!.bootDiskSizeGb),
-    boot_disk_type: cdktn.stringToTerraform(struct!.bootDiskType),
-    local_ssd_interface: cdktn.stringToTerraform(struct!.localSsdInterface),
-    num_local_ssds: cdktn.numberToTerraform(struct!.numLocalSsds),
-    attached_disk_config: cdktn.listMapper(dataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigAttachedDiskConfigToTerraform, true)(struct!.attachedDiskConfig),
-  }
+export function dataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigToTerraform(struct?: DataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigDiskConfigOutputReference | DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfig): any {
+  return dataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigDiskConfigToTerraform(struct);
 }
 
-
-export function dataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigToHclTerraform(struct?: DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigOutputReference | DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    boot_disk_provisioned_iops: {
-      value: cdktn.numberToHclTerraform(struct!.bootDiskProvisionedIops),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    boot_disk_provisioned_throughput: {
-      value: cdktn.numberToHclTerraform(struct!.bootDiskProvisionedThroughput),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    boot_disk_size_gb: {
-      value: cdktn.numberToHclTerraform(struct!.bootDiskSizeGb),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    boot_disk_type: {
-      value: cdktn.stringToHclTerraform(struct!.bootDiskType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    local_ssd_interface: {
-      value: cdktn.stringToHclTerraform(struct!.localSsdInterface),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    num_local_ssds: {
-      value: cdktn.numberToHclTerraform(struct!.numLocalSsds),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    attached_disk_config: {
-      value: cdktn.listMapperHcl(dataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigAttachedDiskConfigToHclTerraform, true)(struct!.attachedDiskConfig),
-      isBlock: true,
-      type: "list",
-      storageClassType: "DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigAttachedDiskConfigList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._bootDiskProvisionedIops !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bootDiskProvisionedIops = this._bootDiskProvisionedIops;
-    }
-    if (this._bootDiskProvisionedThroughput !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bootDiskProvisionedThroughput = this._bootDiskProvisionedThroughput;
-    }
-    if (this._bootDiskSizeGb !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bootDiskSizeGb = this._bootDiskSizeGb;
-    }
-    if (this._bootDiskType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bootDiskType = this._bootDiskType;
-    }
-    if (this._localSsdInterface !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.localSsdInterface = this._localSsdInterface;
-    }
-    if (this._numLocalSsds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.numLocalSsds = this._numLocalSsds;
-    }
-    if (this._attachedDiskConfig?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.attachedDiskConfig = this._attachedDiskConfig?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._bootDiskProvisionedIops = undefined;
-      this._bootDiskProvisionedThroughput = undefined;
-      this._bootDiskSizeGb = undefined;
-      this._bootDiskType = undefined;
-      this._localSsdInterface = undefined;
-      this._numLocalSsds = undefined;
-      this._attachedDiskConfig.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._bootDiskProvisionedIops = value.bootDiskProvisionedIops;
-      this._bootDiskProvisionedThroughput = value.bootDiskProvisionedThroughput;
-      this._bootDiskSizeGb = value.bootDiskSizeGb;
-      this._bootDiskType = value.bootDiskType;
-      this._localSsdInterface = value.localSsdInterface;
-      this._numLocalSsds = value.numLocalSsds;
-      this._attachedDiskConfig.internalValue = value.attachedDiskConfig;
-    }
-  }
-
-  // boot_disk_provisioned_iops - computed: true, optional: true, required: false
-  private _bootDiskProvisionedIops?: number; 
-  public get bootDiskProvisionedIops() {
-    return this.getNumberAttribute('boot_disk_provisioned_iops');
-  }
-  public set bootDiskProvisionedIops(value: number) {
-    this._bootDiskProvisionedIops = value;
-  }
-  public resetBootDiskProvisionedIops() {
-    this._bootDiskProvisionedIops = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bootDiskProvisionedIopsInput() {
-    return this._bootDiskProvisionedIops;
-  }
-
-  // boot_disk_provisioned_throughput - computed: true, optional: true, required: false
-  private _bootDiskProvisionedThroughput?: number; 
-  public get bootDiskProvisionedThroughput() {
-    return this.getNumberAttribute('boot_disk_provisioned_throughput');
-  }
-  public set bootDiskProvisionedThroughput(value: number) {
-    this._bootDiskProvisionedThroughput = value;
-  }
-  public resetBootDiskProvisionedThroughput() {
-    this._bootDiskProvisionedThroughput = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bootDiskProvisionedThroughputInput() {
-    return this._bootDiskProvisionedThroughput;
-  }
-
-  // boot_disk_size_gb - computed: true, optional: true, required: false
-  private _bootDiskSizeGb?: number; 
-  public get bootDiskSizeGb() {
-    return this.getNumberAttribute('boot_disk_size_gb');
-  }
-  public set bootDiskSizeGb(value: number) {
-    this._bootDiskSizeGb = value;
-  }
-  public resetBootDiskSizeGb() {
-    this._bootDiskSizeGb = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bootDiskSizeGbInput() {
-    return this._bootDiskSizeGb;
-  }
-
-  // boot_disk_type - computed: true, optional: true, required: false
-  private _bootDiskType?: string; 
-  public get bootDiskType() {
-    return this.getStringAttribute('boot_disk_type');
-  }
-  public set bootDiskType(value: string) {
-    this._bootDiskType = value;
-  }
-  public resetBootDiskType() {
-    this._bootDiskType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bootDiskTypeInput() {
-    return this._bootDiskType;
-  }
-
-  // local_ssd_interface - computed: true, optional: true, required: false
-  private _localSsdInterface?: string; 
-  public get localSsdInterface() {
-    return this.getStringAttribute('local_ssd_interface');
-  }
-  public set localSsdInterface(value: string) {
-    this._localSsdInterface = value;
-  }
-  public resetLocalSsdInterface() {
-    this._localSsdInterface = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get localSsdInterfaceInput() {
-    return this._localSsdInterface;
-  }
-
-  // num_local_ssds - computed: true, optional: true, required: false
-  private _numLocalSsds?: number; 
-  public get numLocalSsds() {
-    return this.getNumberAttribute('num_local_ssds');
-  }
-  public set numLocalSsds(value: number) {
-    this._numLocalSsds = value;
-  }
-  public resetNumLocalSsds() {
-    this._numLocalSsds = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get numLocalSsdsInput() {
-    return this._numLocalSsds;
-  }
-
-  // attached_disk_config - computed: false, optional: true, required: false
-  private _attachedDiskConfig = new DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigAttachedDiskConfigList(this, "attached_disk_config", false);
-  public get attachedDiskConfig() {
-    return this._attachedDiskConfig;
-  }
-  public putAttachedDiskConfig(value: DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigAttachedDiskConfig[] | cdktn.IResolvable) {
-    this._attachedDiskConfig.internalValue = value;
-  }
-  public resetAttachedDiskConfig() {
-    this._attachedDiskConfig.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get attachedDiskConfigInput() {
-    return this._attachedDiskConfig.internalValue;
-  }
+export function dataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigToHclTerraform(struct?: DataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigDiskConfigOutputReference | DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfig): any {
+  return dataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigDiskConfigToHclTerraform(struct);
 }
 export interface DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListStruct {
   /**
@@ -13198,171 +9135,11 @@ export interface DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConf
 }
 
 export function dataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListStructToTerraform(struct?: DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListStruct | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    machine_types: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.machineTypes),
-    rank: cdktn.numberToTerraform(struct!.rank),
-    disk_config: dataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigToTerraform(struct!.diskConfig),
-  }
+  return dataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigInstanceFlexibilityPolicyInstanceSelectionListStructToTerraform(struct);
 }
-
 
 export function dataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListStructToHclTerraform(struct?: DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListStruct | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    machine_types: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.machineTypes),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    rank: {
-      value: cdktn.numberToHclTerraform(struct!.rank),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    disk_config: {
-      value: dataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigToHclTerraform(struct!.diskConfig),
-      isBlock: true,
-      type: "list",
-      storageClassType: "DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListStructOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListStruct | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._machineTypes !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.machineTypes = this._machineTypes;
-    }
-    if (this._rank !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.rank = this._rank;
-    }
-    if (this._diskConfig?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.diskConfig = this._diskConfig?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListStruct | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._machineTypes = undefined;
-      this._rank = undefined;
-      this._diskConfig.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._machineTypes = value.machineTypes;
-      this._rank = value.rank;
-      this._diskConfig.internalValue = value.diskConfig;
-    }
-  }
-
-  // machine_types - computed: true, optional: true, required: false
-  private _machineTypes?: string[]; 
-  public get machineTypes() {
-    return this.getListAttribute('machine_types');
-  }
-  public set machineTypes(value: string[]) {
-    this._machineTypes = value;
-  }
-  public resetMachineTypes() {
-    this._machineTypes = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get machineTypesInput() {
-    return this._machineTypes;
-  }
-
-  // rank - computed: true, optional: true, required: false
-  private _rank?: number; 
-  public get rank() {
-    return this.getNumberAttribute('rank');
-  }
-  public set rank(value: number) {
-    this._rank = value;
-  }
-  public resetRank() {
-    this._rank = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get rankInput() {
-    return this._rank;
-  }
-
-  // disk_config - computed: false, optional: true, required: false
-  private _diskConfig = new DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigOutputReference(this, "disk_config");
-  public get diskConfig() {
-    return this._diskConfig;
-  }
-  public putDiskConfig(value: DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfig) {
-    this._diskConfig.internalValue = value;
-  }
-  public resetDiskConfig() {
-    this._diskConfig.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get diskConfigInput() {
-    return this._diskConfig.internalValue;
-  }
-}
-
-export class DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListStructList extends cdktn.ComplexList {
-  public internalValue? : DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListStruct[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListStructOutputReference {
-    return new DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListStructOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigInstanceFlexibilityPolicyInstanceSelectionListStructToHclTerraform(struct);
 }
 export interface DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigInstanceFlexibilityPolicy {
   /**
@@ -13373,94 +9150,12 @@ export interface DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConf
   readonly instanceSelectionList?: DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListStruct[] | cdktn.IResolvable;
 }
 
-export function dataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigInstanceFlexibilityPolicyToTerraform(struct?: DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigInstanceFlexibilityPolicyOutputReference | DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigInstanceFlexibilityPolicy): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    instance_selection_list: cdktn.listMapper(dataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListStructToTerraform, true)(struct!.instanceSelectionList),
-  }
+export function dataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigInstanceFlexibilityPolicyToTerraform(struct?: DataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigInstanceFlexibilityPolicyOutputReference | DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigInstanceFlexibilityPolicy): any {
+  return dataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigInstanceFlexibilityPolicyToTerraform(struct);
 }
 
-
-export function dataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigInstanceFlexibilityPolicyToHclTerraform(struct?: DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigInstanceFlexibilityPolicyOutputReference | DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigInstanceFlexibilityPolicy): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    instance_selection_list: {
-      value: cdktn.listMapperHcl(dataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListStructToHclTerraform, true)(struct!.instanceSelectionList),
-      isBlock: true,
-      type: "list",
-      storageClassType: "DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListStructList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigInstanceFlexibilityPolicyOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigInstanceFlexibilityPolicy | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._instanceSelectionList?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.instanceSelectionList = this._instanceSelectionList?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigInstanceFlexibilityPolicy | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._instanceSelectionList.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._instanceSelectionList.internalValue = value.instanceSelectionList;
-    }
-  }
-
-  // instance_machine_types - computed: true, optional: false, required: false
-  private _instanceMachineTypes = new cdktn.StringMap(this, "instance_machine_types");
-  public get instanceMachineTypes() {
-    return this._instanceMachineTypes;
-  }
-
-  // instance_selection_results - computed: true, optional: false, required: false
-  private _instanceSelectionResults = new DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionResultsList(this, "instance_selection_results", false);
-  public get instanceSelectionResults() {
-    return this._instanceSelectionResults;
-  }
-
-  // instance_selection_list - computed: false, optional: true, required: false
-  private _instanceSelectionList = new DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListStructList(this, "instance_selection_list", false);
-  public get instanceSelectionList() {
-    return this._instanceSelectionList;
-  }
-  public putInstanceSelectionList(value: DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListStruct[] | cdktn.IResolvable) {
-    this._instanceSelectionList.internalValue = value;
-  }
-  public resetInstanceSelectionList() {
-    this._instanceSelectionList.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get instanceSelectionListInput() {
-    return this._instanceSelectionList.internalValue;
-  }
+export function dataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigInstanceFlexibilityPolicyToHclTerraform(struct?: DataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigInstanceFlexibilityPolicyOutputReference | DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigInstanceFlexibilityPolicy): any {
+  return dataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigInstanceFlexibilityPolicyToHclTerraform(struct);
 }
 export interface DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfig {
   /**
@@ -13513,301 +9208,12 @@ export interface DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConf
   readonly instanceFlexibilityPolicy?: DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigInstanceFlexibilityPolicy;
 }
 
-export function dataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigToTerraform(struct?: DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigOutputReference | DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    image: cdktn.stringToTerraform(struct!.image),
-    machine_type: cdktn.stringToTerraform(struct!.machineType),
-    min_cpu_platform: cdktn.stringToTerraform(struct!.minCpuPlatform),
-    num_instances: cdktn.numberToTerraform(struct!.numInstances),
-    preemptibility: cdktn.stringToTerraform(struct!.preemptibility),
-    accelerators: cdktn.listMapper(dataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigAcceleratorsToTerraform, true)(struct!.accelerators),
-    disk_config: dataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigDiskConfigToTerraform(struct!.diskConfig),
-    instance_flexibility_policy: dataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigInstanceFlexibilityPolicyToTerraform(struct!.instanceFlexibilityPolicy),
-  }
+export function dataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigToTerraform(struct?: DataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigOutputReference | DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfig): any {
+  return dataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigToTerraform(struct);
 }
 
-
-export function dataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigToHclTerraform(struct?: DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigOutputReference | DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    image: {
-      value: cdktn.stringToHclTerraform(struct!.image),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    machine_type: {
-      value: cdktn.stringToHclTerraform(struct!.machineType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    min_cpu_platform: {
-      value: cdktn.stringToHclTerraform(struct!.minCpuPlatform),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    num_instances: {
-      value: cdktn.numberToHclTerraform(struct!.numInstances),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    preemptibility: {
-      value: cdktn.stringToHclTerraform(struct!.preemptibility),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    accelerators: {
-      value: cdktn.listMapperHcl(dataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigAcceleratorsToHclTerraform, true)(struct!.accelerators),
-      isBlock: true,
-      type: "list",
-      storageClassType: "DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigAcceleratorsList",
-    },
-    disk_config: {
-      value: dataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigDiskConfigToHclTerraform(struct!.diskConfig),
-      isBlock: true,
-      type: "list",
-      storageClassType: "DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigDiskConfigList",
-    },
-    instance_flexibility_policy: {
-      value: dataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigInstanceFlexibilityPolicyToHclTerraform(struct!.instanceFlexibilityPolicy),
-      isBlock: true,
-      type: "list",
-      storageClassType: "DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigInstanceFlexibilityPolicyList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._image !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.image = this._image;
-    }
-    if (this._machineType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.machineType = this._machineType;
-    }
-    if (this._minCpuPlatform !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.minCpuPlatform = this._minCpuPlatform;
-    }
-    if (this._numInstances !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.numInstances = this._numInstances;
-    }
-    if (this._preemptibility !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.preemptibility = this._preemptibility;
-    }
-    if (this._accelerators?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.accelerators = this._accelerators?.internalValue;
-    }
-    if (this._diskConfig?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.diskConfig = this._diskConfig?.internalValue;
-    }
-    if (this._instanceFlexibilityPolicy?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.instanceFlexibilityPolicy = this._instanceFlexibilityPolicy?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._image = undefined;
-      this._machineType = undefined;
-      this._minCpuPlatform = undefined;
-      this._numInstances = undefined;
-      this._preemptibility = undefined;
-      this._accelerators.internalValue = undefined;
-      this._diskConfig.internalValue = undefined;
-      this._instanceFlexibilityPolicy.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._image = value.image;
-      this._machineType = value.machineType;
-      this._minCpuPlatform = value.minCpuPlatform;
-      this._numInstances = value.numInstances;
-      this._preemptibility = value.preemptibility;
-      this._accelerators.internalValue = value.accelerators;
-      this._diskConfig.internalValue = value.diskConfig;
-      this._instanceFlexibilityPolicy.internalValue = value.instanceFlexibilityPolicy;
-    }
-  }
-
-  // image - computed: false, optional: true, required: false
-  private _image?: string; 
-  public get image() {
-    return this.getStringAttribute('image');
-  }
-  public set image(value: string) {
-    this._image = value;
-  }
-  public resetImage() {
-    this._image = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get imageInput() {
-    return this._image;
-  }
-
-  // instance_names - computed: true, optional: false, required: false
-  public get instanceNames() {
-    return this.getListAttribute('instance_names');
-  }
-
-  // is_preemptible - computed: true, optional: false, required: false
-  public get isPreemptible() {
-    return this.getBooleanAttribute('is_preemptible');
-  }
-
-  // machine_type - computed: false, optional: true, required: false
-  private _machineType?: string; 
-  public get machineType() {
-    return this.getStringAttribute('machine_type');
-  }
-  public set machineType(value: string) {
-    this._machineType = value;
-  }
-  public resetMachineType() {
-    this._machineType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get machineTypeInput() {
-    return this._machineType;
-  }
-
-  // managed_group_config - computed: true, optional: false, required: false
-  private _managedGroupConfig = new DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigManagedGroupConfigList(this, "managed_group_config", false);
-  public get managedGroupConfig() {
-    return this._managedGroupConfig;
-  }
-
-  // min_cpu_platform - computed: true, optional: true, required: false
-  private _minCpuPlatform?: string; 
-  public get minCpuPlatform() {
-    return this.getStringAttribute('min_cpu_platform');
-  }
-  public set minCpuPlatform(value: string) {
-    this._minCpuPlatform = value;
-  }
-  public resetMinCpuPlatform() {
-    this._minCpuPlatform = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get minCpuPlatformInput() {
-    return this._minCpuPlatform;
-  }
-
-  // num_instances - computed: false, optional: true, required: false
-  private _numInstances?: number; 
-  public get numInstances() {
-    return this.getNumberAttribute('num_instances');
-  }
-  public set numInstances(value: number) {
-    this._numInstances = value;
-  }
-  public resetNumInstances() {
-    this._numInstances = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get numInstancesInput() {
-    return this._numInstances;
-  }
-
-  // preemptibility - computed: false, optional: true, required: false
-  private _preemptibility?: string; 
-  public get preemptibility() {
-    return this.getStringAttribute('preemptibility');
-  }
-  public set preemptibility(value: string) {
-    this._preemptibility = value;
-  }
-  public resetPreemptibility() {
-    this._preemptibility = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get preemptibilityInput() {
-    return this._preemptibility;
-  }
-
-  // accelerators - computed: false, optional: true, required: false
-  private _accelerators = new DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigAcceleratorsList(this, "accelerators", false);
-  public get accelerators() {
-    return this._accelerators;
-  }
-  public putAccelerators(value: DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigAccelerators[] | cdktn.IResolvable) {
-    this._accelerators.internalValue = value;
-  }
-  public resetAccelerators() {
-    this._accelerators.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get acceleratorsInput() {
-    return this._accelerators.internalValue;
-  }
-
-  // disk_config - computed: false, optional: true, required: false
-  private _diskConfig = new DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigDiskConfigOutputReference(this, "disk_config");
-  public get diskConfig() {
-    return this._diskConfig;
-  }
-  public putDiskConfig(value: DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigDiskConfig) {
-    this._diskConfig.internalValue = value;
-  }
-  public resetDiskConfig() {
-    this._diskConfig.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get diskConfigInput() {
-    return this._diskConfig.internalValue;
-  }
-
-  // instance_flexibility_policy - computed: false, optional: true, required: false
-  private _instanceFlexibilityPolicy = new DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigInstanceFlexibilityPolicyOutputReference(this, "instance_flexibility_policy");
-  public get instanceFlexibilityPolicy() {
-    return this._instanceFlexibilityPolicy;
-  }
-  public putInstanceFlexibilityPolicy(value: DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigInstanceFlexibilityPolicy) {
-    this._instanceFlexibilityPolicy.internalValue = value;
-  }
-  public resetInstanceFlexibilityPolicy() {
-    this._instanceFlexibilityPolicy.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get instanceFlexibilityPolicyInput() {
-    return this._instanceFlexibilityPolicy.internalValue;
-  }
+export function dataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigToHclTerraform(struct?: DataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigOutputReference | DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfig): any {
+  return dataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigToHclTerraform(struct);
 }
 export interface DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerFlexibleConfig {
   /**
@@ -13836,169 +9242,12 @@ export interface DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerFlex
   readonly numInstances?: number;
 }
 
-export function dataprocWorkflowTemplatePlacementManagedClusterConfigWorkerFlexibleConfigToTerraform(struct?: DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerFlexibleConfigOutputReference | DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerFlexibleConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    boot_disk_size_gb: cdktn.numberToTerraform(struct!.bootDiskSizeGb),
-    core_count: cdktn.numberToTerraform(struct!.coreCount),
-    hardware_class: cdktn.stringToTerraform(struct!.hardwareClass),
-    num_instances: cdktn.numberToTerraform(struct!.numInstances),
-  }
+export function dataprocWorkflowTemplatePlacementManagedClusterConfigWorkerFlexibleConfigToTerraform(struct?: DataprocWorkflowTemplatePlacementManagedClusterConfigMasterFlexibleConfigOutputReference | DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerFlexibleConfig): any {
+  return dataprocWorkflowTemplatePlacementManagedClusterConfigMasterFlexibleConfigToTerraform(struct);
 }
 
-
-export function dataprocWorkflowTemplatePlacementManagedClusterConfigWorkerFlexibleConfigToHclTerraform(struct?: DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerFlexibleConfigOutputReference | DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerFlexibleConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    boot_disk_size_gb: {
-      value: cdktn.numberToHclTerraform(struct!.bootDiskSizeGb),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    core_count: {
-      value: cdktn.numberToHclTerraform(struct!.coreCount),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    hardware_class: {
-      value: cdktn.stringToHclTerraform(struct!.hardwareClass),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    num_instances: {
-      value: cdktn.numberToHclTerraform(struct!.numInstances),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerFlexibleConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerFlexibleConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._bootDiskSizeGb !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bootDiskSizeGb = this._bootDiskSizeGb;
-    }
-    if (this._coreCount !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.coreCount = this._coreCount;
-    }
-    if (this._hardwareClass !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.hardwareClass = this._hardwareClass;
-    }
-    if (this._numInstances !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.numInstances = this._numInstances;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerFlexibleConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._bootDiskSizeGb = undefined;
-      this._coreCount = undefined;
-      this._hardwareClass = undefined;
-      this._numInstances = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._bootDiskSizeGb = value.bootDiskSizeGb;
-      this._coreCount = value.coreCount;
-      this._hardwareClass = value.hardwareClass;
-      this._numInstances = value.numInstances;
-    }
-  }
-
-  // boot_disk_size_gb - computed: false, optional: true, required: false
-  private _bootDiskSizeGb?: number; 
-  public get bootDiskSizeGb() {
-    return this.getNumberAttribute('boot_disk_size_gb');
-  }
-  public set bootDiskSizeGb(value: number) {
-    this._bootDiskSizeGb = value;
-  }
-  public resetBootDiskSizeGb() {
-    this._bootDiskSizeGb = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bootDiskSizeGbInput() {
-    return this._bootDiskSizeGb;
-  }
-
-  // core_count - computed: false, optional: true, required: false
-  private _coreCount?: number; 
-  public get coreCount() {
-    return this.getNumberAttribute('core_count');
-  }
-  public set coreCount(value: number) {
-    this._coreCount = value;
-  }
-  public resetCoreCount() {
-    this._coreCount = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get coreCountInput() {
-    return this._coreCount;
-  }
-
-  // hardware_class - computed: false, optional: true, required: false
-  private _hardwareClass?: string; 
-  public get hardwareClass() {
-    return this.getStringAttribute('hardware_class');
-  }
-  public set hardwareClass(value: string) {
-    this._hardwareClass = value;
-  }
-  public resetHardwareClass() {
-    this._hardwareClass = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get hardwareClassInput() {
-    return this._hardwareClass;
-  }
-
-  // num_instances - computed: false, optional: true, required: false
-  private _numInstances?: number; 
-  public get numInstances() {
-    return this.getNumberAttribute('num_instances');
-  }
-  public set numInstances(value: number) {
-    this._numInstances = value;
-  }
-  public resetNumInstances() {
-    this._numInstances = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get numInstancesInput() {
-    return this._numInstances;
-  }
+export function dataprocWorkflowTemplatePlacementManagedClusterConfigWorkerFlexibleConfigToHclTerraform(struct?: DataprocWorkflowTemplatePlacementManagedClusterConfigMasterFlexibleConfigOutputReference | DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerFlexibleConfig): any {
+  return dataprocWorkflowTemplatePlacementManagedClusterConfigMasterFlexibleConfigToHclTerraform(struct);
 }
 export interface DataprocWorkflowTemplatePlacementManagedClusterConfig {
   /**
@@ -14116,11 +9365,11 @@ export function dataprocWorkflowTemplatePlacementManagedClusterConfigToTerraform
     master_config: dataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigToTerraform(struct!.masterConfig),
     master_flexible_config: dataprocWorkflowTemplatePlacementManagedClusterConfigMasterFlexibleConfigToTerraform(struct!.masterFlexibleConfig),
     secondary_worker_config: dataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigToTerraform(struct!.secondaryWorkerConfig),
-    secondary_worker_flexible_config: dataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerFlexibleConfigToTerraform(struct!.secondaryWorkerFlexibleConfig),
+    secondary_worker_flexible_config: dataprocWorkflowTemplatePlacementManagedClusterConfigMasterFlexibleConfigToTerraform(struct!.secondaryWorkerFlexibleConfig),
     security_config: dataprocWorkflowTemplatePlacementManagedClusterConfigSecurityConfigToTerraform(struct!.securityConfig),
     software_config: dataprocWorkflowTemplatePlacementManagedClusterConfigSoftwareConfigToTerraform(struct!.softwareConfig),
-    worker_config: dataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigToTerraform(struct!.workerConfig),
-    worker_flexible_config: dataprocWorkflowTemplatePlacementManagedClusterConfigWorkerFlexibleConfigToTerraform(struct!.workerFlexibleConfig),
+    worker_config: dataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigToTerraform(struct!.workerConfig),
+    worker_flexible_config: dataprocWorkflowTemplatePlacementManagedClusterConfigMasterFlexibleConfigToTerraform(struct!.workerFlexibleConfig),
   }
 }
 
@@ -14198,10 +9447,10 @@ export function dataprocWorkflowTemplatePlacementManagedClusterConfigToHclTerraf
       storageClassType: "DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerConfigList",
     },
     secondary_worker_flexible_config: {
-      value: dataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerFlexibleConfigToHclTerraform(struct!.secondaryWorkerFlexibleConfig),
+      value: dataprocWorkflowTemplatePlacementManagedClusterConfigMasterFlexibleConfigToHclTerraform(struct!.secondaryWorkerFlexibleConfig),
       isBlock: true,
       type: "list",
-      storageClassType: "DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerFlexibleConfigList",
+      storageClassType: "DataprocWorkflowTemplatePlacementManagedClusterConfigMasterFlexibleConfigList",
     },
     security_config: {
       value: dataprocWorkflowTemplatePlacementManagedClusterConfigSecurityConfigToHclTerraform(struct!.securityConfig),
@@ -14216,16 +9465,16 @@ export function dataprocWorkflowTemplatePlacementManagedClusterConfigToHclTerraf
       storageClassType: "DataprocWorkflowTemplatePlacementManagedClusterConfigSoftwareConfigList",
     },
     worker_config: {
-      value: dataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigToHclTerraform(struct!.workerConfig),
+      value: dataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigToHclTerraform(struct!.workerConfig),
       isBlock: true,
       type: "list",
-      storageClassType: "DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigList",
+      storageClassType: "DataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigList",
     },
     worker_flexible_config: {
-      value: dataprocWorkflowTemplatePlacementManagedClusterConfigWorkerFlexibleConfigToHclTerraform(struct!.workerFlexibleConfig),
+      value: dataprocWorkflowTemplatePlacementManagedClusterConfigMasterFlexibleConfigToHclTerraform(struct!.workerFlexibleConfig),
       isBlock: true,
       type: "list",
-      storageClassType: "DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerFlexibleConfigList",
+      storageClassType: "DataprocWorkflowTemplatePlacementManagedClusterConfigMasterFlexibleConfigList",
     },
   };
 
@@ -14532,7 +9781,7 @@ export class DataprocWorkflowTemplatePlacementManagedClusterConfigOutputReferenc
   }
 
   // secondary_worker_flexible_config - computed: false, optional: true, required: false
-  private _secondaryWorkerFlexibleConfig = new DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerFlexibleConfigOutputReference(this, "secondary_worker_flexible_config");
+  private _secondaryWorkerFlexibleConfig = new DataprocWorkflowTemplatePlacementManagedClusterConfigMasterFlexibleConfigOutputReference(this, "secondary_worker_flexible_config");
   public get secondaryWorkerFlexibleConfig() {
     return this._secondaryWorkerFlexibleConfig;
   }
@@ -14543,7 +9792,7 @@ export class DataprocWorkflowTemplatePlacementManagedClusterConfigOutputReferenc
     this._secondaryWorkerFlexibleConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get secondaryWorkerFlexibleConfigInput() {
+  public get secondaryWorkerFlexibleConfigInput(): DataprocWorkflowTemplatePlacementManagedClusterConfigSecondaryWorkerFlexibleConfig | undefined {
     return this._secondaryWorkerFlexibleConfig.internalValue;
   }
 
@@ -14580,7 +9829,7 @@ export class DataprocWorkflowTemplatePlacementManagedClusterConfigOutputReferenc
   }
 
   // worker_config - computed: false, optional: true, required: false
-  private _workerConfig = new DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfigOutputReference(this, "worker_config");
+  private _workerConfig = new DataprocWorkflowTemplatePlacementManagedClusterConfigMasterConfigOutputReference(this, "worker_config");
   public get workerConfig() {
     return this._workerConfig;
   }
@@ -14591,12 +9840,12 @@ export class DataprocWorkflowTemplatePlacementManagedClusterConfigOutputReferenc
     this._workerConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get workerConfigInput() {
+  public get workerConfigInput(): DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerConfig | undefined {
     return this._workerConfig.internalValue;
   }
 
   // worker_flexible_config - computed: false, optional: true, required: false
-  private _workerFlexibleConfig = new DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerFlexibleConfigOutputReference(this, "worker_flexible_config");
+  private _workerFlexibleConfig = new DataprocWorkflowTemplatePlacementManagedClusterConfigMasterFlexibleConfigOutputReference(this, "worker_flexible_config");
   public get workerFlexibleConfig() {
     return this._workerFlexibleConfig;
   }
@@ -14607,7 +9856,7 @@ export class DataprocWorkflowTemplatePlacementManagedClusterConfigOutputReferenc
     this._workerFlexibleConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get workerFlexibleConfigInput() {
+  public get workerFlexibleConfigInput(): DataprocWorkflowTemplatePlacementManagedClusterConfigWorkerFlexibleConfig | undefined {
     return this._workerFlexibleConfig.internalValue;
   }
 }

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleBackupDrManagementServer.DataGoogleBackupDrManagementServer.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglebackupdrmanagementserver"
+import "github.com/cdktn-io/cdktn-provider-google-go/backupdr/v23/datagooglebackupdrmanagementserver"
 
 datagooglebackupdrmanagementserver.NewDataGoogleBackupDrManagementServer(scope Construct, id *string, config DataGoogleBackupDrManagementServerConfig) DataGoogleBackupDrManagementServer
 ```
@@ -340,7 +340,7 @@ func ResetId()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.dataGoogleBackupDrManagementServer.DataGoogleBackupDrManagementServer.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglebackupdrmanagementserver"
+import "github.com/cdktn-io/cdktn-provider-google-go/backupdr/v23/datagooglebackupdrmanagementserver"
 
 datagooglebackupdrmanagementserver.DataGoogleBackupDrManagementServer_IsConstruct(x interface{}) *bool
 ```
@@ -372,7 +372,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.dataGoogleBackupDrManagementServer.DataGoogleBackupDrManagementServer.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglebackupdrmanagementserver"
+import "github.com/cdktn-io/cdktn-provider-google-go/backupdr/v23/datagooglebackupdrmanagementserver"
 
 datagooglebackupdrmanagementserver.DataGoogleBackupDrManagementServer_IsTerraformElement(x interface{}) *bool
 ```
@@ -386,7 +386,7 @@ datagooglebackupdrmanagementserver.DataGoogleBackupDrManagementServer_IsTerrafor
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-google.dataGoogleBackupDrManagementServer.DataGoogleBackupDrManagementServer.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglebackupdrmanagementserver"
+import "github.com/cdktn-io/cdktn-provider-google-go/backupdr/v23/datagooglebackupdrmanagementserver"
 
 datagooglebackupdrmanagementserver.DataGoogleBackupDrManagementServer_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -400,7 +400,7 @@ datagooglebackupdrmanagementserver.DataGoogleBackupDrManagementServer_IsTerrafor
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.dataGoogleBackupDrManagementServer.DataGoogleBackupDrManagementServer.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglebackupdrmanagementserver"
+import "github.com/cdktn-io/cdktn-provider-google-go/backupdr/v23/datagooglebackupdrmanagementserver"
 
 datagooglebackupdrmanagementserver.DataGoogleBackupDrManagementServer_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -728,7 +728,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dataGoogleBackupDrManagementServer.DataGoogleBackupDrManagementServerConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglebackupdrmanagementserver"
+import "github.com/cdktn-io/cdktn-provider-google-go/backupdr/v23/datagooglebackupdrmanagementserver"
 
 &datagooglebackupdrmanagementserver.DataGoogleBackupDrManagementServerConfig {
 	Connection: interface{},
@@ -863,7 +863,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dataGoogleBackupDrManagementServer.DataGoogleBackupDrManagementServerManagementUri.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglebackupdrmanagementserver"
+import "github.com/cdktn-io/cdktn-provider-google-go/backupdr/v23/datagooglebackupdrmanagementserver"
 
 &datagooglebackupdrmanagementserver.DataGoogleBackupDrManagementServerManagementUri {
 
@@ -876,7 +876,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglebackup
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dataGoogleBackupDrManagementServer.DataGoogleBackupDrManagementServerNetworks.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglebackupdrmanagementserver"
+import "github.com/cdktn-io/cdktn-provider-google-go/backupdr/v23/datagooglebackupdrmanagementserver"
 
 &datagooglebackupdrmanagementserver.DataGoogleBackupDrManagementServerNetworks {
 
@@ -891,7 +891,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglebackup
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleBackupDrManagementServer.DataGoogleBackupDrManagementServerManagementUriList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglebackupdrmanagementserver"
+import "github.com/cdktn-io/cdktn-provider-google-go/backupdr/v23/datagooglebackupdrmanagementserver"
 
 datagooglebackupdrmanagementserver.NewDataGoogleBackupDrManagementServerManagementUriList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataGoogleBackupDrManagementServerManagementUriList
 ```
@@ -1040,7 +1040,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleBackupDrManagementServer.DataGoogleBackupDrManagementServerManagementUriOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglebackupdrmanagementserver"
+import "github.com/cdktn-io/cdktn-provider-google-go/backupdr/v23/datagooglebackupdrmanagementserver"
 
 datagooglebackupdrmanagementserver.NewDataGoogleBackupDrManagementServerManagementUriOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataGoogleBackupDrManagementServerManagementUriOutputReference
 ```
@@ -1329,7 +1329,7 @@ func InternalValue() DataGoogleBackupDrManagementServerManagementUri
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleBackupDrManagementServer.DataGoogleBackupDrManagementServerNetworksList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglebackupdrmanagementserver"
+import "github.com/cdktn-io/cdktn-provider-google-go/backupdr/v23/datagooglebackupdrmanagementserver"
 
 datagooglebackupdrmanagementserver.NewDataGoogleBackupDrManagementServerNetworksList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataGoogleBackupDrManagementServerNetworksList
 ```
@@ -1478,7 +1478,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleBackupDrManagementServer.DataGoogleBackupDrManagementServerNetworksOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglebackupdrmanagementserver"
+import "github.com/cdktn-io/cdktn-provider-google-go/backupdr/v23/datagooglebackupdrmanagementserver"
 
 datagooglebackupdrmanagementserver.NewDataGoogleBackupDrManagementServerNetworksOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataGoogleBackupDrManagementServerNetworksOutputReference
 ```

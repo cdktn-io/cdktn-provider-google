@@ -385,79 +385,12 @@ export interface ComputeResourcePolicyInstanceSchedulePolicyVmStartSchedule {
   readonly schedule: string;
 }
 
-export function computeResourcePolicyInstanceSchedulePolicyVmStartScheduleToTerraform(struct?: ComputeResourcePolicyInstanceSchedulePolicyVmStartScheduleOutputReference | ComputeResourcePolicyInstanceSchedulePolicyVmStartSchedule): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    schedule: cdktn.stringToTerraform(struct!.schedule),
-  }
+export function computeResourcePolicyInstanceSchedulePolicyVmStartScheduleToTerraform(struct?: ComputeResourcePolicyInstanceSchedulePolicyVmStopScheduleOutputReference | ComputeResourcePolicyInstanceSchedulePolicyVmStartSchedule): any {
+  return computeResourcePolicyInstanceSchedulePolicyVmStopScheduleToTerraform(struct);
 }
 
-
-export function computeResourcePolicyInstanceSchedulePolicyVmStartScheduleToHclTerraform(struct?: ComputeResourcePolicyInstanceSchedulePolicyVmStartScheduleOutputReference | ComputeResourcePolicyInstanceSchedulePolicyVmStartSchedule): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    schedule: {
-      value: cdktn.stringToHclTerraform(struct!.schedule),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ComputeResourcePolicyInstanceSchedulePolicyVmStartScheduleOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ComputeResourcePolicyInstanceSchedulePolicyVmStartSchedule | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._schedule !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.schedule = this._schedule;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ComputeResourcePolicyInstanceSchedulePolicyVmStartSchedule | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._schedule = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._schedule = value.schedule;
-    }
-  }
-
-  // schedule - computed: false, optional: false, required: true
-  private _schedule?: string; 
-  public get schedule() {
-    return this.getStringAttribute('schedule');
-  }
-  public set schedule(value: string) {
-    this._schedule = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get scheduleInput() {
-    return this._schedule;
-  }
+export function computeResourcePolicyInstanceSchedulePolicyVmStartScheduleToHclTerraform(struct?: ComputeResourcePolicyInstanceSchedulePolicyVmStopScheduleOutputReference | ComputeResourcePolicyInstanceSchedulePolicyVmStartSchedule): any {
+  return computeResourcePolicyInstanceSchedulePolicyVmStopScheduleToHclTerraform(struct);
 }
 export interface ComputeResourcePolicyInstanceSchedulePolicyVmStopSchedule {
   /**
@@ -585,7 +518,7 @@ export function computeResourcePolicyInstanceSchedulePolicyToTerraform(struct?: 
     expiration_time: cdktn.stringToTerraform(struct!.expirationTime),
     start_time: cdktn.stringToTerraform(struct!.startTime),
     time_zone: cdktn.stringToTerraform(struct!.timeZone),
-    vm_start_schedule: computeResourcePolicyInstanceSchedulePolicyVmStartScheduleToTerraform(struct!.vmStartSchedule),
+    vm_start_schedule: computeResourcePolicyInstanceSchedulePolicyVmStopScheduleToTerraform(struct!.vmStartSchedule),
     vm_stop_schedule: computeResourcePolicyInstanceSchedulePolicyVmStopScheduleToTerraform(struct!.vmStopSchedule),
   }
 }
@@ -616,10 +549,10 @@ export function computeResourcePolicyInstanceSchedulePolicyToHclTerraform(struct
       storageClassType: "string",
     },
     vm_start_schedule: {
-      value: computeResourcePolicyInstanceSchedulePolicyVmStartScheduleToHclTerraform(struct!.vmStartSchedule),
+      value: computeResourcePolicyInstanceSchedulePolicyVmStopScheduleToHclTerraform(struct!.vmStartSchedule),
       isBlock: true,
       type: "list",
-      storageClassType: "ComputeResourcePolicyInstanceSchedulePolicyVmStartScheduleList",
+      storageClassType: "ComputeResourcePolicyInstanceSchedulePolicyVmStopScheduleList",
     },
     vm_stop_schedule: {
       value: computeResourcePolicyInstanceSchedulePolicyVmStopScheduleToHclTerraform(struct!.vmStopSchedule),
@@ -735,7 +668,7 @@ export class ComputeResourcePolicyInstanceSchedulePolicyOutputReference extends 
   }
 
   // vm_start_schedule - computed: false, optional: true, required: false
-  private _vmStartSchedule = new ComputeResourcePolicyInstanceSchedulePolicyVmStartScheduleOutputReference(this, "vm_start_schedule");
+  private _vmStartSchedule = new ComputeResourcePolicyInstanceSchedulePolicyVmStopScheduleOutputReference(this, "vm_start_schedule");
   public get vmStartSchedule() {
     return this._vmStartSchedule;
   }
@@ -746,7 +679,7 @@ export class ComputeResourcePolicyInstanceSchedulePolicyOutputReference extends 
     this._vmStartSchedule.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get vmStartScheduleInput() {
+  public get vmStartScheduleInput(): ComputeResourcePolicyInstanceSchedulePolicyVmStartSchedule | undefined {
     return this._vmStartSchedule.internalValue;
   }
 

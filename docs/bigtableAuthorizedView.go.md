@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.bigtableAuthorizedView.BigtableAuthorizedView.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigtableauthorizedview"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigtable/v23/bigtableauthorizedview"
 
 bigtableauthorizedview.NewBigtableAuthorizedView(scope Construct, id *string, config BigtableAuthorizedViewConfig) BigtableAuthorizedView
 ```
@@ -503,7 +503,7 @@ func ResetTimeouts()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.bigtableAuthorizedView.BigtableAuthorizedView.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigtableauthorizedview"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigtable/v23/bigtableauthorizedview"
 
 bigtableauthorizedview.BigtableAuthorizedView_IsConstruct(x interface{}) *bool
 ```
@@ -535,7 +535,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.bigtableAuthorizedView.BigtableAuthorizedView.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigtableauthorizedview"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigtable/v23/bigtableauthorizedview"
 
 bigtableauthorizedview.BigtableAuthorizedView_IsTerraformElement(x interface{}) *bool
 ```
@@ -549,7 +549,7 @@ bigtableauthorizedview.BigtableAuthorizedView_IsTerraformElement(x interface{}) 
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.bigtableAuthorizedView.BigtableAuthorizedView.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigtableauthorizedview"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigtable/v23/bigtableauthorizedview"
 
 bigtableauthorizedview.BigtableAuthorizedView_IsTerraformResource(x interface{}) *bool
 ```
@@ -563,7 +563,7 @@ bigtableauthorizedview.BigtableAuthorizedView_IsTerraformResource(x interface{})
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.bigtableAuthorizedView.BigtableAuthorizedView.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigtableauthorizedview"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigtable/v23/bigtableauthorizedview"
 
 bigtableauthorizedview.BigtableAuthorizedView_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -990,7 +990,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.bigtableAuthorizedView.BigtableAuthorizedViewConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigtableauthorizedview"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigtable/v23/bigtableauthorizedview"
 
 &bigtableauthorizedview.BigtableAuthorizedViewConfig {
 	Connection: interface{},
@@ -1007,8 +1007,8 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigtableauthoriz
 	DeletionProtection: *string,
 	Id: *string,
 	Project: *string,
-	SubsetView: github.com/cdktn-io/cdktn-provider-google-go/google/v22.bigtableAuthorizedView.BigtableAuthorizedViewSubsetView,
-	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/google/v22.bigtableAuthorizedView.BigtableAuthorizedViewTimeouts,
+	SubsetView: github.com/cdktn-io/cdktn-provider-google-go/bigtable/v23.bigtableAuthorizedView.BigtableAuthorizedViewSubsetView,
+	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/bigtable/v23.bigtableAuthorizedView.BigtableAuthorizedViewTimeouts,
 }
 ```
 
@@ -1248,7 +1248,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.bigtableAuthorizedView.BigtableAuthorizedViewSubsetView.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigtableauthorizedview"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigtable/v23/bigtableauthorizedview"
 
 &bigtableauthorizedview.BigtableAuthorizedViewSubsetView {
 	FamilySubsets: interface{},
@@ -1300,7 +1300,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.bigtableAuthorizedView.BigtableAuthorizedViewSubsetViewFamilySubsets.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigtableauthorizedview"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigtable/v23/bigtableauthorizedview"
 
 &bigtableauthorizedview.BigtableAuthorizedViewSubsetViewFamilySubsets {
 	FamilyName: *string,
@@ -1368,7 +1368,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.bigtableAuthorizedView.BigtableAuthorizedViewTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigtableauthorizedview"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigtable/v23/bigtableauthorizedview"
 
 &bigtableauthorizedview.BigtableAuthorizedViewTimeouts {
 	Create: *string,
@@ -1416,7 +1416,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.bigtableAuthorizedView.BigtableAuthorizedViewSubsetViewFamilySubsetsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigtableauthorizedview"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigtable/v23/bigtableauthorizedview"
 
 bigtableauthorizedview.NewBigtableAuthorizedViewSubsetViewFamilySubsetsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) BigtableAuthorizedViewSubsetViewFamilySubsetsList
 ```
@@ -1576,7 +1576,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.bigtableAuthorizedView.BigtableAuthorizedViewSubsetViewFamilySubsetsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigtableauthorizedview"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigtable/v23/bigtableauthorizedview"
 
 bigtableauthorizedview.NewBigtableAuthorizedViewSubsetViewFamilySubsetsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) BigtableAuthorizedViewSubsetViewFamilySubsetsOutputReference
 ```
@@ -1923,7 +1923,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.bigtableAuthorizedView.BigtableAuthorizedViewSubsetViewOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigtableauthorizedview"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigtable/v23/bigtableauthorizedview"
 
 bigtableauthorizedview.NewBigtableAuthorizedViewSubsetViewOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) BigtableAuthorizedViewSubsetViewOutputReference
 ```
@@ -2243,7 +2243,7 @@ func InternalValue() BigtableAuthorizedViewSubsetView
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.bigtableAuthorizedView.BigtableAuthorizedViewTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigtableauthorizedview"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigtable/v23/bigtableauthorizedview"
 
 bigtableauthorizedview.NewBigtableAuthorizedViewTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) BigtableAuthorizedViewTimeoutsOutputReference
 ```

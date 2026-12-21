@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleComputeReservationBlock.DataGoogleComputeReservationBlock.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglecomputereservationblock"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/datagooglecomputereservationblock"
 
 datagooglecomputereservationblock.NewDataGoogleComputeReservationBlock(scope Construct, id *string, config DataGoogleComputeReservationBlockConfig) DataGoogleComputeReservationBlock
 ```
@@ -354,7 +354,7 @@ func ResetZone()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.dataGoogleComputeReservationBlock.DataGoogleComputeReservationBlock.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglecomputereservationblock"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/datagooglecomputereservationblock"
 
 datagooglecomputereservationblock.DataGoogleComputeReservationBlock_IsConstruct(x interface{}) *bool
 ```
@@ -386,7 +386,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.dataGoogleComputeReservationBlock.DataGoogleComputeReservationBlock.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglecomputereservationblock"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/datagooglecomputereservationblock"
 
 datagooglecomputereservationblock.DataGoogleComputeReservationBlock_IsTerraformElement(x interface{}) *bool
 ```
@@ -400,7 +400,7 @@ datagooglecomputereservationblock.DataGoogleComputeReservationBlock_IsTerraformE
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-google.dataGoogleComputeReservationBlock.DataGoogleComputeReservationBlock.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglecomputereservationblock"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/datagooglecomputereservationblock"
 
 datagooglecomputereservationblock.DataGoogleComputeReservationBlock_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -414,7 +414,7 @@ datagooglecomputereservationblock.DataGoogleComputeReservationBlock_IsTerraformD
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.dataGoogleComputeReservationBlock.DataGoogleComputeReservationBlock.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglecomputereservationblock"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/datagooglecomputereservationblock"
 
 datagooglecomputereservationblock.DataGoogleComputeReservationBlock_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -885,7 +885,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dataGoogleComputeReservationBlock.DataGoogleComputeReservationBlockConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglecomputereservationblock"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/datagooglecomputereservationblock"
 
 &datagooglecomputereservationblock.DataGoogleComputeReservationBlockConfig {
 	Connection: interface{},
@@ -1068,7 +1068,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dataGoogleComputeReservationBlock.DataGoogleComputeReservationBlockHealthInfo.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglecomputereservationblock"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/datagooglecomputereservationblock"
 
 &datagooglecomputereservationblock.DataGoogleComputeReservationBlockHealthInfo {
 
@@ -1081,7 +1081,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglecomput
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dataGoogleComputeReservationBlock.DataGoogleComputeReservationBlockPhysicalTopology.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglecomputereservationblock"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/datagooglecomputereservationblock"
 
 &datagooglecomputereservationblock.DataGoogleComputeReservationBlockPhysicalTopology {
 
@@ -1094,7 +1094,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglecomput
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dataGoogleComputeReservationBlock.DataGoogleComputeReservationBlockReservationMaintenance.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglecomputereservationblock"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/datagooglecomputereservationblock"
 
 &datagooglecomputereservationblock.DataGoogleComputeReservationBlockReservationMaintenance {
 
@@ -1109,7 +1109,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglecomput
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleComputeReservationBlock.DataGoogleComputeReservationBlockHealthInfoList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglecomputereservationblock"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/datagooglecomputereservationblock"
 
 datagooglecomputereservationblock.NewDataGoogleComputeReservationBlockHealthInfoList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataGoogleComputeReservationBlockHealthInfoList
 ```
@@ -1258,7 +1258,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleComputeReservationBlock.DataGoogleComputeReservationBlockHealthInfoOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglecomputereservationblock"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/datagooglecomputereservationblock"
 
 datagooglecomputereservationblock.NewDataGoogleComputeReservationBlockHealthInfoOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataGoogleComputeReservationBlockHealthInfoOutputReference
 ```
@@ -1558,7 +1558,7 @@ func InternalValue() DataGoogleComputeReservationBlockHealthInfo
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleComputeReservationBlock.DataGoogleComputeReservationBlockPhysicalTopologyList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglecomputereservationblock"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/datagooglecomputereservationblock"
 
 datagooglecomputereservationblock.NewDataGoogleComputeReservationBlockPhysicalTopologyList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataGoogleComputeReservationBlockPhysicalTopologyList
 ```
@@ -1707,7 +1707,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleComputeReservationBlock.DataGoogleComputeReservationBlockPhysicalTopologyOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglecomputereservationblock"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/datagooglecomputereservationblock"
 
 datagooglecomputereservationblock.NewDataGoogleComputeReservationBlockPhysicalTopologyOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataGoogleComputeReservationBlockPhysicalTopologyOutputReference
 ```
@@ -1996,7 +1996,7 @@ func InternalValue() DataGoogleComputeReservationBlockPhysicalTopology
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleComputeReservationBlock.DataGoogleComputeReservationBlockReservationMaintenanceList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglecomputereservationblock"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/datagooglecomputereservationblock"
 
 datagooglecomputereservationblock.NewDataGoogleComputeReservationBlockReservationMaintenanceList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataGoogleComputeReservationBlockReservationMaintenanceList
 ```
@@ -2145,7 +2145,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleComputeReservationBlock.DataGoogleComputeReservationBlockReservationMaintenanceOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglecomputereservationblock"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/datagooglecomputereservationblock"
 
 datagooglecomputereservationblock.NewDataGoogleComputeReservationBlockReservationMaintenanceOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataGoogleComputeReservationBlockReservationMaintenanceOutputReference
 ```

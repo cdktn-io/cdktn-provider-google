@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.ephemeralGoogleServiceAccountKey.EphemeralGoogleServiceAccountKey.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/ephemeralgoogleserviceaccountkey"
+import "github.com/cdktn-io/cdktn-provider-google-go/resourcemanager/v23/ephemeralgoogleserviceaccountkey"
 
 ephemeralgoogleserviceaccountkey.NewEphemeralGoogleServiceAccountKey(scope Construct, id *string, config EphemeralGoogleServiceAccountKeyConfig) EphemeralGoogleServiceAccountKey
 ```
@@ -366,7 +366,7 @@ func ResetServiceAccountId()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.ephemeralGoogleServiceAccountKey.EphemeralGoogleServiceAccountKey.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/ephemeralgoogleserviceaccountkey"
+import "github.com/cdktn-io/cdktn-provider-google-go/resourcemanager/v23/ephemeralgoogleserviceaccountkey"
 
 ephemeralgoogleserviceaccountkey.EphemeralGoogleServiceAccountKey_IsConstruct(x interface{}) *bool
 ```
@@ -398,7 +398,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.ephemeralGoogleServiceAccountKey.EphemeralGoogleServiceAccountKey.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/ephemeralgoogleserviceaccountkey"
+import "github.com/cdktn-io/cdktn-provider-google-go/resourcemanager/v23/ephemeralgoogleserviceaccountkey"
 
 ephemeralgoogleserviceaccountkey.EphemeralGoogleServiceAccountKey_IsTerraformElement(x interface{}) *bool
 ```
@@ -412,7 +412,7 @@ ephemeralgoogleserviceaccountkey.EphemeralGoogleServiceAccountKey_IsTerraformEle
 ##### `IsTerraformEphemeralResource` <a name="IsTerraformEphemeralResource" id="@cdktn/provider-google.ephemeralGoogleServiceAccountKey.EphemeralGoogleServiceAccountKey.isTerraformEphemeralResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/ephemeralgoogleserviceaccountkey"
+import "github.com/cdktn-io/cdktn-provider-google-go/resourcemanager/v23/ephemeralgoogleserviceaccountkey"
 
 ephemeralgoogleserviceaccountkey.EphemeralGoogleServiceAccountKey_IsTerraformEphemeralResource(x interface{}) *bool
 ```
@@ -765,7 +765,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.ephemeralGoogleServiceAccountKey.EphemeralGoogleServiceAccountKeyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/ephemeralgoogleserviceaccountkey"
+import "github.com/cdktn-io/cdktn-provider-google-go/resourcemanager/v23/ephemeralgoogleserviceaccountkey"
 
 &ephemeralgoogleserviceaccountkey.EphemeralGoogleServiceAccountKeyConfig {
 	Count: interface{},

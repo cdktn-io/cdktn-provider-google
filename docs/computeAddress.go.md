@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.computeAddress.ComputeAddress.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computeaddress"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computeaddress"
 
 computeaddress.NewComputeAddress(scope Construct, id *string, config ComputeAddressConfig) ComputeAddress
 ```
@@ -567,7 +567,7 @@ func ResetTimeouts()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.computeAddress.ComputeAddress.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computeaddress"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computeaddress"
 
 computeaddress.ComputeAddress_IsConstruct(x interface{}) *bool
 ```
@@ -599,7 +599,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.computeAddress.ComputeAddress.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computeaddress"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computeaddress"
 
 computeaddress.ComputeAddress_IsTerraformElement(x interface{}) *bool
 ```
@@ -613,7 +613,7 @@ computeaddress.ComputeAddress_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.computeAddress.ComputeAddress.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computeaddress"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computeaddress"
 
 computeaddress.ComputeAddress_IsTerraformResource(x interface{}) *bool
 ```
@@ -627,7 +627,7 @@ computeaddress.ComputeAddress_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.computeAddress.ComputeAddress.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computeaddress"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computeaddress"
 
 computeaddress.ComputeAddress_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1329,7 +1329,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.computeAddress.ComputeAddressConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computeaddress"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computeaddress"
 
 &computeaddress.ComputeAddressConfig {
 	Connection: interface{},
@@ -1356,7 +1356,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computeaddress"
 	Purpose: *string,
 	Region: *string,
 	Subnetwork: *string,
-	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/google/v22.computeAddress.ComputeAddressTimeouts,
+	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/compute/v23.computeAddress.ComputeAddressTimeouts,
 }
 ```
 
@@ -1785,7 +1785,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.computeAddress.ComputeAddressTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computeaddress"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computeaddress"
 
 &computeaddress.ComputeAddressTimeouts {
 	Create: *string,
@@ -1847,7 +1847,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.computeAddress.ComputeAddressTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computeaddress"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computeaddress"
 
 computeaddress.NewComputeAddressTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ComputeAddressTimeoutsOutputReference
 ```

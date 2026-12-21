@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.geminiDataAnalyticsDataAgentIamPolicy.GeminiDataAnalyticsDataAgentIamPolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/geminidataanalyticsdataagentiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/geminidataanalytics/v23/geminidataanalyticsdataagentiampolicy"
 
 geminidataanalyticsdataagentiampolicy.NewGeminiDataAnalyticsDataAgentIamPolicy(scope Construct, id *string, config GeminiDataAnalyticsDataAgentIamPolicyConfig) GeminiDataAnalyticsDataAgentIamPolicy
 ```
@@ -456,7 +456,7 @@ func ResetProject()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.geminiDataAnalyticsDataAgentIamPolicy.GeminiDataAnalyticsDataAgentIamPolicy.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/geminidataanalyticsdataagentiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/geminidataanalytics/v23/geminidataanalyticsdataagentiampolicy"
 
 geminidataanalyticsdataagentiampolicy.GeminiDataAnalyticsDataAgentIamPolicy_IsConstruct(x interface{}) *bool
 ```
@@ -488,7 +488,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.geminiDataAnalyticsDataAgentIamPolicy.GeminiDataAnalyticsDataAgentIamPolicy.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/geminidataanalyticsdataagentiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/geminidataanalytics/v23/geminidataanalyticsdataagentiampolicy"
 
 geminidataanalyticsdataagentiampolicy.GeminiDataAnalyticsDataAgentIamPolicy_IsTerraformElement(x interface{}) *bool
 ```
@@ -502,7 +502,7 @@ geminidataanalyticsdataagentiampolicy.GeminiDataAnalyticsDataAgentIamPolicy_IsTe
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.geminiDataAnalyticsDataAgentIamPolicy.GeminiDataAnalyticsDataAgentIamPolicy.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/geminidataanalyticsdataagentiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/geminidataanalytics/v23/geminidataanalyticsdataagentiampolicy"
 
 geminidataanalyticsdataagentiampolicy.GeminiDataAnalyticsDataAgentIamPolicy_IsTerraformResource(x interface{}) *bool
 ```
@@ -516,7 +516,7 @@ geminidataanalyticsdataagentiampolicy.GeminiDataAnalyticsDataAgentIamPolicy_IsTe
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.geminiDataAnalyticsDataAgentIamPolicy.GeminiDataAnalyticsDataAgentIamPolicy.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/geminidataanalyticsdataagentiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/geminidataanalytics/v23/geminidataanalyticsdataagentiampolicy"
 
 geminidataanalyticsdataagentiampolicy.GeminiDataAnalyticsDataAgentIamPolicy_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -866,7 +866,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.geminiDataAnalyticsDataAgentIamPolicy.GeminiDataAnalyticsDataAgentIamPolicyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/geminidataanalyticsdataagentiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/geminidataanalytics/v23/geminidataanalyticsdataagentiampolicy"
 
 &geminidataanalyticsdataagentiampolicy.GeminiDataAnalyticsDataAgentIamPolicyConfig {
 	Connection: interface{},

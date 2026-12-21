@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.computeInstanceIamBinding.ComputeInstanceIamBinding.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computeinstanceiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computeinstanceiambinding"
 
 computeinstanceiambinding.NewComputeInstanceIamBinding(scope Construct, id *string, config ComputeInstanceIamBindingConfig) ComputeInstanceIamBinding
 ```
@@ -476,7 +476,7 @@ func ResetZone()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.computeInstanceIamBinding.ComputeInstanceIamBinding.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computeinstanceiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computeinstanceiambinding"
 
 computeinstanceiambinding.ComputeInstanceIamBinding_IsConstruct(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.computeInstanceIamBinding.ComputeInstanceIamBinding.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computeinstanceiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computeinstanceiambinding"
 
 computeinstanceiambinding.ComputeInstanceIamBinding_IsTerraformElement(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ computeinstanceiambinding.ComputeInstanceIamBinding_IsTerraformElement(x interfa
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.computeInstanceIamBinding.ComputeInstanceIamBinding.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computeinstanceiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computeinstanceiambinding"
 
 computeinstanceiambinding.ComputeInstanceIamBinding_IsTerraformResource(x interface{}) *bool
 ```
@@ -536,7 +536,7 @@ computeinstanceiambinding.ComputeInstanceIamBinding_IsTerraformResource(x interf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.computeInstanceIamBinding.ComputeInstanceIamBinding.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computeinstanceiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computeinstanceiambinding"
 
 computeinstanceiambinding.ComputeInstanceIamBinding_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -930,7 +930,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.computeInstanceIamBinding.ComputeInstanceIamBindingCondition.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computeinstanceiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computeinstanceiambinding"
 
 &computeinstanceiambinding.ComputeInstanceIamBindingCondition {
 	Expression: *string,
@@ -990,7 +990,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.computeInstanceIamBinding.ComputeInstanceIamBindingConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computeinstanceiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computeinstanceiambinding"
 
 &computeinstanceiambinding.ComputeInstanceIamBindingConfig {
 	Connection: interface{},
@@ -1003,7 +1003,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computeinstancei
 	InstanceName: *string,
 	Members: *[]*string,
 	Role: *string,
-	Condition: github.com/cdktn-io/cdktn-provider-google-go/google/v22.computeInstanceIamBinding.ComputeInstanceIamBindingCondition,
+	Condition: github.com/cdktn-io/cdktn-provider-google-go/compute/v23.computeInstanceIamBinding.ComputeInstanceIamBindingCondition,
 	Id: *string,
 	Project: *string,
 	Zone: *string,
@@ -1197,7 +1197,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.computeInstanceIamBinding.ComputeInstanceIamBindingConditionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computeinstanceiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computeinstanceiambinding"
 
 computeinstanceiambinding.NewComputeInstanceIamBindingConditionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ComputeInstanceIamBindingConditionOutputReference
 ```

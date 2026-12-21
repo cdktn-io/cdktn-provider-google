@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.computeRegionDiskIamBinding.ComputeRegionDiskIamBinding.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computeregiondiskiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computeregiondiskiambinding"
 
 computeregiondiskiambinding.NewComputeRegionDiskIamBinding(scope Construct, id *string, config ComputeRegionDiskIamBindingConfig) ComputeRegionDiskIamBinding
 ```
@@ -476,7 +476,7 @@ func ResetRegion()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.computeRegionDiskIamBinding.ComputeRegionDiskIamBinding.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computeregiondiskiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computeregiondiskiambinding"
 
 computeregiondiskiambinding.ComputeRegionDiskIamBinding_IsConstruct(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.computeRegionDiskIamBinding.ComputeRegionDiskIamBinding.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computeregiondiskiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computeregiondiskiambinding"
 
 computeregiondiskiambinding.ComputeRegionDiskIamBinding_IsTerraformElement(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ computeregiondiskiambinding.ComputeRegionDiskIamBinding_IsTerraformElement(x int
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.computeRegionDiskIamBinding.ComputeRegionDiskIamBinding.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computeregiondiskiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computeregiondiskiambinding"
 
 computeregiondiskiambinding.ComputeRegionDiskIamBinding_IsTerraformResource(x interface{}) *bool
 ```
@@ -536,7 +536,7 @@ computeregiondiskiambinding.ComputeRegionDiskIamBinding_IsTerraformResource(x in
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.computeRegionDiskIamBinding.ComputeRegionDiskIamBinding.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computeregiondiskiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computeregiondiskiambinding"
 
 computeregiondiskiambinding.ComputeRegionDiskIamBinding_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -930,7 +930,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.computeRegionDiskIamBinding.ComputeRegionDiskIamBindingCondition.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computeregiondiskiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computeregiondiskiambinding"
 
 &computeregiondiskiambinding.ComputeRegionDiskIamBindingCondition {
 	Expression: *string,
@@ -990,7 +990,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.computeRegionDiskIamBinding.ComputeRegionDiskIamBindingConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computeregiondiskiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computeregiondiskiambinding"
 
 &computeregiondiskiambinding.ComputeRegionDiskIamBindingConfig {
 	Connection: interface{},
@@ -1003,7 +1003,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computeregiondis
 	Members: *[]*string,
 	Name: *string,
 	Role: *string,
-	Condition: github.com/cdktn-io/cdktn-provider-google-go/google/v22.computeRegionDiskIamBinding.ComputeRegionDiskIamBindingCondition,
+	Condition: github.com/cdktn-io/cdktn-provider-google-go/compute/v23.computeRegionDiskIamBinding.ComputeRegionDiskIamBindingCondition,
 	Id: *string,
 	Project: *string,
 	Region: *string,
@@ -1197,7 +1197,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.computeRegionDiskIamBinding.ComputeRegionDiskIamBindingConditionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computeregiondiskiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computeregiondiskiambinding"
 
 computeregiondiskiambinding.NewComputeRegionDiskIamBindingConditionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ComputeRegionDiskIamBindingConditionOutputReference
 ```

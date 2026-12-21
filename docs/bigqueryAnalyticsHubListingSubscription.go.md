@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.bigqueryAnalyticsHubListingSubscription.BigqueryAnalyticsHubListingSubscription.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigqueryanalyticshublistingsubscription"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigqueryanalyticshub/v23/bigqueryanalyticshublistingsubscription"
 
 bigqueryanalyticshublistingsubscription.NewBigqueryAnalyticsHubListingSubscription(scope Construct, id *string, config BigqueryAnalyticsHubListingSubscriptionConfig) BigqueryAnalyticsHubListingSubscription
 ```
@@ -516,7 +516,7 @@ func ResetTimeouts()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.bigqueryAnalyticsHubListingSubscription.BigqueryAnalyticsHubListingSubscription.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigqueryanalyticshublistingsubscription"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigqueryanalyticshub/v23/bigqueryanalyticshublistingsubscription"
 
 bigqueryanalyticshublistingsubscription.BigqueryAnalyticsHubListingSubscription_IsConstruct(x interface{}) *bool
 ```
@@ -548,7 +548,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.bigqueryAnalyticsHubListingSubscription.BigqueryAnalyticsHubListingSubscription.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigqueryanalyticshublistingsubscription"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigqueryanalyticshub/v23/bigqueryanalyticshublistingsubscription"
 
 bigqueryanalyticshublistingsubscription.BigqueryAnalyticsHubListingSubscription_IsTerraformElement(x interface{}) *bool
 ```
@@ -562,7 +562,7 @@ bigqueryanalyticshublistingsubscription.BigqueryAnalyticsHubListingSubscription_
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.bigqueryAnalyticsHubListingSubscription.BigqueryAnalyticsHubListingSubscription.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigqueryanalyticshublistingsubscription"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigqueryanalyticshub/v23/bigqueryanalyticshublistingsubscription"
 
 bigqueryanalyticshublistingsubscription.BigqueryAnalyticsHubListingSubscription_IsTerraformResource(x interface{}) *bool
 ```
@@ -576,7 +576,7 @@ bigqueryanalyticshublistingsubscription.BigqueryAnalyticsHubListingSubscription_
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.bigqueryAnalyticsHubListingSubscription.BigqueryAnalyticsHubListingSubscription.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigqueryanalyticshublistingsubscription"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigqueryanalyticshub/v23/bigqueryanalyticshublistingsubscription"
 
 bigqueryanalyticshublistingsubscription.BigqueryAnalyticsHubListingSubscription_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1146,7 +1146,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.bigqueryAnalyticsHubListingSubscription.BigqueryAnalyticsHubListingSubscriptionCommercialInfo.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigqueryanalyticshublistingsubscription"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigqueryanalyticshub/v23/bigqueryanalyticshublistingsubscription"
 
 &bigqueryanalyticshublistingsubscription.BigqueryAnalyticsHubListingSubscriptionCommercialInfo {
 
@@ -1159,7 +1159,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigqueryanalytic
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.bigqueryAnalyticsHubListingSubscription.BigqueryAnalyticsHubListingSubscriptionCommercialInfoCloudMarketplace.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigqueryanalyticshublistingsubscription"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigqueryanalyticshub/v23/bigqueryanalyticshublistingsubscription"
 
 &bigqueryanalyticshublistingsubscription.BigqueryAnalyticsHubListingSubscriptionCommercialInfoCloudMarketplace {
 
@@ -1172,7 +1172,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigqueryanalytic
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.bigqueryAnalyticsHubListingSubscription.BigqueryAnalyticsHubListingSubscriptionConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigqueryanalyticshublistingsubscription"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigqueryanalyticshub/v23/bigqueryanalyticshublistingsubscription"
 
 &bigqueryanalyticshublistingsubscription.BigqueryAnalyticsHubListingSubscriptionConfig {
 	Connection: interface{},
@@ -1186,11 +1186,11 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigqueryanalytic
 	ListingId: *string,
 	Location: *string,
 	DeletionPolicy: *string,
-	DestinationDataset: github.com/cdktn-io/cdktn-provider-google-go/google/v22.bigqueryAnalyticsHubListingSubscription.BigqueryAnalyticsHubListingSubscriptionDestinationDataset,
-	DestinationPubsubSubscription: github.com/cdktn-io/cdktn-provider-google-go/google/v22.bigqueryAnalyticsHubListingSubscription.BigqueryAnalyticsHubListingSubscriptionDestinationPubsubSubscription,
+	DestinationDataset: github.com/cdktn-io/cdktn-provider-google-go/bigqueryanalyticshub/v23.bigqueryAnalyticsHubListingSubscription.BigqueryAnalyticsHubListingSubscriptionDestinationDataset,
+	DestinationPubsubSubscription: github.com/cdktn-io/cdktn-provider-google-go/bigqueryanalyticshub/v23.bigqueryAnalyticsHubListingSubscription.BigqueryAnalyticsHubListingSubscriptionDestinationPubsubSubscription,
 	Id: *string,
 	Project: *string,
-	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/google/v22.bigqueryAnalyticsHubListingSubscription.BigqueryAnalyticsHubListingSubscriptionTimeouts,
+	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/bigqueryanalyticshub/v23.bigqueryAnalyticsHubListingSubscription.BigqueryAnalyticsHubListingSubscriptionTimeouts,
 }
 ```
 
@@ -1428,10 +1428,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.bigqueryAnalyticsHubListingSubscription.BigqueryAnalyticsHubListingSubscriptionDestinationDataset.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigqueryanalyticshublistingsubscription"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigqueryanalyticshub/v23/bigqueryanalyticshublistingsubscription"
 
 &bigqueryanalyticshublistingsubscription.BigqueryAnalyticsHubListingSubscriptionDestinationDataset {
-	DatasetReference: github.com/cdktn-io/cdktn-provider-google-go/google/v22.bigqueryAnalyticsHubListingSubscription.BigqueryAnalyticsHubListingSubscriptionDestinationDatasetDatasetReference,
+	DatasetReference: github.com/cdktn-io/cdktn-provider-google-go/bigqueryanalyticshub/v23.bigqueryAnalyticsHubListingSubscription.BigqueryAnalyticsHubListingSubscriptionDestinationDatasetDatasetReference,
 	Location: *string,
 	Description: *string,
 	FriendlyName: *string,
@@ -1542,7 +1542,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.bigqueryAnalyticsHubListingSubscription.BigqueryAnalyticsHubListingSubscriptionDestinationDatasetDatasetReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigqueryanalyticshublistingsubscription"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigqueryanalyticshub/v23/bigqueryanalyticshublistingsubscription"
 
 &bigqueryanalyticshublistingsubscription.BigqueryAnalyticsHubListingSubscriptionDestinationDatasetDatasetReference {
 	DatasetId: *string,
@@ -1594,10 +1594,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.bigqueryAnalyticsHubListingSubscription.BigqueryAnalyticsHubListingSubscriptionDestinationPubsubSubscription.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigqueryanalyticshublistingsubscription"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigqueryanalyticshub/v23/bigqueryanalyticshublistingsubscription"
 
 &bigqueryanalyticshublistingsubscription.BigqueryAnalyticsHubListingSubscriptionDestinationPubsubSubscription {
-	PubsubSubscription: github.com/cdktn-io/cdktn-provider-google-go/google/v22.bigqueryAnalyticsHubListingSubscription.BigqueryAnalyticsHubListingSubscriptionDestinationPubsubSubscriptionPubsubSubscription,
+	PubsubSubscription: github.com/cdktn-io/cdktn-provider-google-go/bigqueryanalyticshub/v23.bigqueryAnalyticsHubListingSubscription.BigqueryAnalyticsHubListingSubscriptionDestinationPubsubSubscriptionPubsubSubscription,
 }
 ```
 
@@ -1628,24 +1628,24 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.bigqueryAnalyticsHubListingSubscription.BigqueryAnalyticsHubListingSubscriptionDestinationPubsubSubscriptionPubsubSubscription.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigqueryanalyticshublistingsubscription"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigqueryanalyticshub/v23/bigqueryanalyticshublistingsubscription"
 
 &bigqueryanalyticshublistingsubscription.BigqueryAnalyticsHubListingSubscriptionDestinationPubsubSubscriptionPubsubSubscription {
 	Name: *string,
 	AckDeadlineSeconds: *f64,
-	BigqueryConfig: github.com/cdktn-io/cdktn-provider-google-go/google/v22.bigqueryAnalyticsHubListingSubscription.BigqueryAnalyticsHubListingSubscriptionDestinationPubsubSubscriptionPubsubSubscriptionBigqueryConfig,
-	CloudStorageConfig: github.com/cdktn-io/cdktn-provider-google-go/google/v22.bigqueryAnalyticsHubListingSubscription.BigqueryAnalyticsHubListingSubscriptionDestinationPubsubSubscriptionPubsubSubscriptionCloudStorageConfig,
-	DeadLetterPolicy: github.com/cdktn-io/cdktn-provider-google-go/google/v22.bigqueryAnalyticsHubListingSubscription.BigqueryAnalyticsHubListingSubscriptionDestinationPubsubSubscriptionPubsubSubscriptionDeadLetterPolicy,
+	BigqueryConfig: github.com/cdktn-io/cdktn-provider-google-go/bigqueryanalyticshub/v23.bigqueryAnalyticsHubListingSubscription.BigqueryAnalyticsHubListingSubscriptionDestinationPubsubSubscriptionPubsubSubscriptionBigqueryConfig,
+	CloudStorageConfig: github.com/cdktn-io/cdktn-provider-google-go/bigqueryanalyticshub/v23.bigqueryAnalyticsHubListingSubscription.BigqueryAnalyticsHubListingSubscriptionDestinationPubsubSubscriptionPubsubSubscriptionCloudStorageConfig,
+	DeadLetterPolicy: github.com/cdktn-io/cdktn-provider-google-go/bigqueryanalyticshub/v23.bigqueryAnalyticsHubListingSubscription.BigqueryAnalyticsHubListingSubscriptionDestinationPubsubSubscriptionPubsubSubscriptionDeadLetterPolicy,
 	Detached: interface{},
 	EnableExactlyOnceDelivery: interface{},
 	EnableMessageOrdering: interface{},
-	ExpirationPolicy: github.com/cdktn-io/cdktn-provider-google-go/google/v22.bigqueryAnalyticsHubListingSubscription.BigqueryAnalyticsHubListingSubscriptionDestinationPubsubSubscriptionPubsubSubscriptionExpirationPolicy,
+	ExpirationPolicy: github.com/cdktn-io/cdktn-provider-google-go/bigqueryanalyticshub/v23.bigqueryAnalyticsHubListingSubscription.BigqueryAnalyticsHubListingSubscriptionDestinationPubsubSubscriptionPubsubSubscriptionExpirationPolicy,
 	Filter: *string,
 	Labels: *map[string]*string,
 	MessageRetentionDuration: *string,
-	PushConfig: github.com/cdktn-io/cdktn-provider-google-go/google/v22.bigqueryAnalyticsHubListingSubscription.BigqueryAnalyticsHubListingSubscriptionDestinationPubsubSubscriptionPubsubSubscriptionPushConfig,
+	PushConfig: github.com/cdktn-io/cdktn-provider-google-go/bigqueryanalyticshub/v23.bigqueryAnalyticsHubListingSubscription.BigqueryAnalyticsHubListingSubscriptionDestinationPubsubSubscriptionPubsubSubscriptionPushConfig,
 	RetainAckedMessages: interface{},
-	RetryPolicy: github.com/cdktn-io/cdktn-provider-google-go/google/v22.bigqueryAnalyticsHubListingSubscription.BigqueryAnalyticsHubListingSubscriptionDestinationPubsubSubscriptionPubsubSubscriptionRetryPolicy,
+	RetryPolicy: github.com/cdktn-io/cdktn-provider-google-go/bigqueryanalyticshub/v23.bigqueryAnalyticsHubListingSubscription.BigqueryAnalyticsHubListingSubscriptionDestinationPubsubSubscriptionPubsubSubscriptionRetryPolicy,
 }
 ```
 
@@ -1924,7 +1924,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.bigqueryAnalyticsHubListingSubscription.BigqueryAnalyticsHubListingSubscriptionDestinationPubsubSubscriptionPubsubSubscriptionBigqueryConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigqueryanalyticshublistingsubscription"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigqueryanalyticshub/v23/bigqueryanalyticshublistingsubscription"
 
 &bigqueryanalyticshublistingsubscription.BigqueryAnalyticsHubListingSubscriptionDestinationPubsubSubscriptionPubsubSubscriptionBigqueryConfig {
 	DropUnknownFields: interface{},
@@ -2055,10 +2055,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.bigqueryAnalyticsHubListingSubscription.BigqueryAnalyticsHubListingSubscriptionDestinationPubsubSubscriptionPubsubSubscriptionCloudStorageConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigqueryanalyticshublistingsubscription"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigqueryanalyticshub/v23/bigqueryanalyticshublistingsubscription"
 
 &bigqueryanalyticshublistingsubscription.BigqueryAnalyticsHubListingSubscriptionDestinationPubsubSubscriptionPubsubSubscriptionCloudStorageConfig {
-	AvroConfig: github.com/cdktn-io/cdktn-provider-google-go/google/v22.bigqueryAnalyticsHubListingSubscription.BigqueryAnalyticsHubListingSubscriptionDestinationPubsubSubscriptionPubsubSubscriptionCloudStorageConfigAvroConfig,
+	AvroConfig: github.com/cdktn-io/cdktn-provider-google-go/bigqueryanalyticshub/v23.bigqueryAnalyticsHubListingSubscription.BigqueryAnalyticsHubListingSubscriptionDestinationPubsubSubscriptionPubsubSubscriptionCloudStorageConfigAvroConfig,
 	Bucket: *string,
 	FilenameDatetimeFormat: *string,
 	FilenamePrefix: *string,
@@ -2234,7 +2234,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.bigqueryAnalyticsHubListingSubscription.BigqueryAnalyticsHubListingSubscriptionDestinationPubsubSubscriptionPubsubSubscriptionCloudStorageConfigAvroConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigqueryanalyticshublistingsubscription"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigqueryanalyticshub/v23/bigqueryanalyticshublistingsubscription"
 
 &bigqueryanalyticshublistingsubscription.BigqueryAnalyticsHubListingSubscriptionDestinationPubsubSubscriptionPubsubSubscriptionCloudStorageConfigAvroConfig {
 	UseTopicSchema: interface{},
@@ -2288,7 +2288,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.bigqueryAnalyticsHubListingSubscription.BigqueryAnalyticsHubListingSubscriptionDestinationPubsubSubscriptionPubsubSubscriptionDeadLetterPolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigqueryanalyticshublistingsubscription"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigqueryanalyticshub/v23/bigqueryanalyticshublistingsubscription"
 
 &bigqueryanalyticshublistingsubscription.BigqueryAnalyticsHubListingSubscriptionDestinationPubsubSubscriptionPubsubSubscriptionDeadLetterPolicy {
 	DeadLetterTopic: *string,
@@ -2352,7 +2352,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.bigqueryAnalyticsHubListingSubscription.BigqueryAnalyticsHubListingSubscriptionDestinationPubsubSubscriptionPubsubSubscriptionExpirationPolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigqueryanalyticshublistingsubscription"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigqueryanalyticshub/v23/bigqueryanalyticshublistingsubscription"
 
 &bigqueryanalyticshublistingsubscription.BigqueryAnalyticsHubListingSubscriptionDestinationPubsubSubscriptionPubsubSubscriptionExpirationPolicy {
 	Ttl: *string,
@@ -2391,12 +2391,12 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.bigqueryAnalyticsHubListingSubscription.BigqueryAnalyticsHubListingSubscriptionDestinationPubsubSubscriptionPubsubSubscriptionPushConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigqueryanalyticshublistingsubscription"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigqueryanalyticshub/v23/bigqueryanalyticshublistingsubscription"
 
 &bigqueryanalyticshublistingsubscription.BigqueryAnalyticsHubListingSubscriptionDestinationPubsubSubscriptionPubsubSubscriptionPushConfig {
 	Attributes: *map[string]*string,
-	NoWrapper: github.com/cdktn-io/cdktn-provider-google-go/google/v22.bigqueryAnalyticsHubListingSubscription.BigqueryAnalyticsHubListingSubscriptionDestinationPubsubSubscriptionPubsubSubscriptionPushConfigNoWrapper,
-	OidcToken: github.com/cdktn-io/cdktn-provider-google-go/google/v22.bigqueryAnalyticsHubListingSubscription.BigqueryAnalyticsHubListingSubscriptionDestinationPubsubSubscriptionPubsubSubscriptionPushConfigOidcToken,
+	NoWrapper: github.com/cdktn-io/cdktn-provider-google-go/bigqueryanalyticshub/v23.bigqueryAnalyticsHubListingSubscription.BigqueryAnalyticsHubListingSubscriptionDestinationPubsubSubscriptionPubsubSubscriptionPushConfigNoWrapper,
+	OidcToken: github.com/cdktn-io/cdktn-provider-google-go/bigqueryanalyticshub/v23.bigqueryAnalyticsHubListingSubscription.BigqueryAnalyticsHubListingSubscriptionDestinationPubsubSubscriptionPubsubSubscriptionPushConfigOidcToken,
 	PushEndpoint: *string,
 }
 ```
@@ -2482,7 +2482,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.bigqueryAnalyticsHubListingSubscription.BigqueryAnalyticsHubListingSubscriptionDestinationPubsubSubscriptionPubsubSubscriptionPushConfigNoWrapper.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigqueryanalyticshublistingsubscription"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigqueryanalyticshub/v23/bigqueryanalyticshublistingsubscription"
 
 &bigqueryanalyticshublistingsubscription.BigqueryAnalyticsHubListingSubscriptionDestinationPubsubSubscriptionPubsubSubscriptionPushConfigNoWrapper {
 	WriteMetadata: interface{},
@@ -2518,7 +2518,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.bigqueryAnalyticsHubListingSubscription.BigqueryAnalyticsHubListingSubscriptionDestinationPubsubSubscriptionPubsubSubscriptionPushConfigOidcToken.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigqueryanalyticshublistingsubscription"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigqueryanalyticshub/v23/bigqueryanalyticshublistingsubscription"
 
 &bigqueryanalyticshublistingsubscription.BigqueryAnalyticsHubListingSubscriptionDestinationPubsubSubscriptionPubsubSubscriptionPushConfigOidcToken {
 	Audience: *string,
@@ -2574,7 +2574,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.bigqueryAnalyticsHubListingSubscription.BigqueryAnalyticsHubListingSubscriptionDestinationPubsubSubscriptionPubsubSubscriptionRetryPolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigqueryanalyticshublistingsubscription"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigqueryanalyticshub/v23/bigqueryanalyticshublistingsubscription"
 
 &bigqueryanalyticshublistingsubscription.BigqueryAnalyticsHubListingSubscriptionDestinationPubsubSubscriptionPubsubSubscriptionRetryPolicy {
 	MaximumBackoff: *string,
@@ -2628,7 +2628,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.bigqueryAnalyticsHubListingSubscription.BigqueryAnalyticsHubListingSubscriptionLinkedDatasetMap.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigqueryanalyticshublistingsubscription"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigqueryanalyticshub/v23/bigqueryanalyticshublistingsubscription"
 
 &bigqueryanalyticshublistingsubscription.BigqueryAnalyticsHubListingSubscriptionLinkedDatasetMap {
 
@@ -2641,7 +2641,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigqueryanalytic
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.bigqueryAnalyticsHubListingSubscription.BigqueryAnalyticsHubListingSubscriptionLinkedResources.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigqueryanalyticshublistingsubscription"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigqueryanalyticshub/v23/bigqueryanalyticshublistingsubscription"
 
 &bigqueryanalyticshublistingsubscription.BigqueryAnalyticsHubListingSubscriptionLinkedResources {
 
@@ -2654,7 +2654,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigqueryanalytic
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.bigqueryAnalyticsHubListingSubscription.BigqueryAnalyticsHubListingSubscriptionTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigqueryanalyticshublistingsubscription"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigqueryanalyticshub/v23/bigqueryanalyticshublistingsubscription"
 
 &bigqueryanalyticshublistingsubscription.BigqueryAnalyticsHubListingSubscriptionTimeouts {
 	Create: *string,
@@ -2702,7 +2702,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.bigqueryAnalyticsHubListingSubscription.BigqueryAnalyticsHubListingSubscriptionCommercialInfoCloudMarketplaceList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigqueryanalyticshublistingsubscription"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigqueryanalyticshub/v23/bigqueryanalyticshublistingsubscription"
 
 bigqueryanalyticshublistingsubscription.NewBigqueryAnalyticsHubListingSubscriptionCommercialInfoCloudMarketplaceList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) BigqueryAnalyticsHubListingSubscriptionCommercialInfoCloudMarketplaceList
 ```
@@ -2851,7 +2851,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.bigqueryAnalyticsHubListingSubscription.BigqueryAnalyticsHubListingSubscriptionCommercialInfoCloudMarketplaceOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigqueryanalyticshublistingsubscription"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigqueryanalyticshub/v23/bigqueryanalyticshublistingsubscription"
 
 bigqueryanalyticshublistingsubscription.NewBigqueryAnalyticsHubListingSubscriptionCommercialInfoCloudMarketplaceOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) BigqueryAnalyticsHubListingSubscriptionCommercialInfoCloudMarketplaceOutputReference
 ```
@@ -3129,7 +3129,7 @@ func InternalValue() BigqueryAnalyticsHubListingSubscriptionCommercialInfoCloudM
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.bigqueryAnalyticsHubListingSubscription.BigqueryAnalyticsHubListingSubscriptionCommercialInfoList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigqueryanalyticshublistingsubscription"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigqueryanalyticshub/v23/bigqueryanalyticshublistingsubscription"
 
 bigqueryanalyticshublistingsubscription.NewBigqueryAnalyticsHubListingSubscriptionCommercialInfoList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) BigqueryAnalyticsHubListingSubscriptionCommercialInfoList
 ```
@@ -3278,7 +3278,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.bigqueryAnalyticsHubListingSubscription.BigqueryAnalyticsHubListingSubscriptionCommercialInfoOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigqueryanalyticshublistingsubscription"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigqueryanalyticshub/v23/bigqueryanalyticshublistingsubscription"
 
 bigqueryanalyticshublistingsubscription.NewBigqueryAnalyticsHubListingSubscriptionCommercialInfoOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) BigqueryAnalyticsHubListingSubscriptionCommercialInfoOutputReference
 ```
@@ -3556,7 +3556,7 @@ func InternalValue() BigqueryAnalyticsHubListingSubscriptionCommercialInfo
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.bigqueryAnalyticsHubListingSubscription.BigqueryAnalyticsHubListingSubscriptionDestinationDatasetDatasetReferenceOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigqueryanalyticshublistingsubscription"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigqueryanalyticshub/v23/bigqueryanalyticshublistingsubscription"
 
 bigqueryanalyticshublistingsubscription.NewBigqueryAnalyticsHubListingSubscriptionDestinationDatasetDatasetReferenceOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) BigqueryAnalyticsHubListingSubscriptionDestinationDatasetDatasetReferenceOutputReference
 ```
@@ -3849,7 +3849,7 @@ func InternalValue() BigqueryAnalyticsHubListingSubscriptionDestinationDatasetDa
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.bigqueryAnalyticsHubListingSubscription.BigqueryAnalyticsHubListingSubscriptionDestinationDatasetOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigqueryanalyticshublistingsubscription"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigqueryanalyticshub/v23/bigqueryanalyticshublistingsubscription"
 
 bigqueryanalyticshublistingsubscription.NewBigqueryAnalyticsHubListingSubscriptionDestinationDatasetOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) BigqueryAnalyticsHubListingSubscriptionDestinationDatasetOutputReference
 ```
@@ -4271,7 +4271,7 @@ func InternalValue() BigqueryAnalyticsHubListingSubscriptionDestinationDataset
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.bigqueryAnalyticsHubListingSubscription.BigqueryAnalyticsHubListingSubscriptionDestinationPubsubSubscriptionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigqueryanalyticshublistingsubscription"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigqueryanalyticshub/v23/bigqueryanalyticshublistingsubscription"
 
 bigqueryanalyticshublistingsubscription.NewBigqueryAnalyticsHubListingSubscriptionDestinationPubsubSubscriptionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) BigqueryAnalyticsHubListingSubscriptionDestinationPubsubSubscriptionOutputReference
 ```
@@ -4555,7 +4555,7 @@ func InternalValue() BigqueryAnalyticsHubListingSubscriptionDestinationPubsubSub
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.bigqueryAnalyticsHubListingSubscription.BigqueryAnalyticsHubListingSubscriptionDestinationPubsubSubscriptionPubsubSubscriptionBigqueryConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigqueryanalyticshublistingsubscription"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigqueryanalyticshub/v23/bigqueryanalyticshublistingsubscription"
 
 bigqueryanalyticshublistingsubscription.NewBigqueryAnalyticsHubListingSubscriptionDestinationPubsubSubscriptionPubsubSubscriptionBigqueryConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) BigqueryAnalyticsHubListingSubscriptionDestinationPubsubSubscriptionPubsubSubscriptionBigqueryConfigOutputReference
 ```
@@ -4978,7 +4978,7 @@ func InternalValue() BigqueryAnalyticsHubListingSubscriptionDestinationPubsubSub
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.bigqueryAnalyticsHubListingSubscription.BigqueryAnalyticsHubListingSubscriptionDestinationPubsubSubscriptionPubsubSubscriptionCloudStorageConfigAvroConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigqueryanalyticshublistingsubscription"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigqueryanalyticshub/v23/bigqueryanalyticshublistingsubscription"
 
 bigqueryanalyticshublistingsubscription.NewBigqueryAnalyticsHubListingSubscriptionDestinationPubsubSubscriptionPubsubSubscriptionCloudStorageConfigAvroConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) BigqueryAnalyticsHubListingSubscriptionDestinationPubsubSubscriptionPubsubSubscriptionCloudStorageConfigAvroConfigOutputReference
 ```
@@ -5285,7 +5285,7 @@ func InternalValue() BigqueryAnalyticsHubListingSubscriptionDestinationPubsubSub
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.bigqueryAnalyticsHubListingSubscription.BigqueryAnalyticsHubListingSubscriptionDestinationPubsubSubscriptionPubsubSubscriptionCloudStorageConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigqueryanalyticshublistingsubscription"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigqueryanalyticshub/v23/bigqueryanalyticshublistingsubscription"
 
 bigqueryanalyticshublistingsubscription.NewBigqueryAnalyticsHubListingSubscriptionDestinationPubsubSubscriptionPubsubSubscriptionCloudStorageConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) BigqueryAnalyticsHubListingSubscriptionDestinationPubsubSubscriptionPubsubSubscriptionCloudStorageConfigOutputReference
 ```
@@ -5808,7 +5808,7 @@ func InternalValue() BigqueryAnalyticsHubListingSubscriptionDestinationPubsubSub
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.bigqueryAnalyticsHubListingSubscription.BigqueryAnalyticsHubListingSubscriptionDestinationPubsubSubscriptionPubsubSubscriptionDeadLetterPolicyOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigqueryanalyticshublistingsubscription"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigqueryanalyticshub/v23/bigqueryanalyticshublistingsubscription"
 
 bigqueryanalyticshublistingsubscription.NewBigqueryAnalyticsHubListingSubscriptionDestinationPubsubSubscriptionPubsubSubscriptionDeadLetterPolicyOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) BigqueryAnalyticsHubListingSubscriptionDestinationPubsubSubscriptionPubsubSubscriptionDeadLetterPolicyOutputReference
 ```
@@ -6115,7 +6115,7 @@ func InternalValue() BigqueryAnalyticsHubListingSubscriptionDestinationPubsubSub
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.bigqueryAnalyticsHubListingSubscription.BigqueryAnalyticsHubListingSubscriptionDestinationPubsubSubscriptionPubsubSubscriptionExpirationPolicyOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigqueryanalyticshublistingsubscription"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigqueryanalyticshub/v23/bigqueryanalyticshublistingsubscription"
 
 bigqueryanalyticshublistingsubscription.NewBigqueryAnalyticsHubListingSubscriptionDestinationPubsubSubscriptionPubsubSubscriptionExpirationPolicyOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) BigqueryAnalyticsHubListingSubscriptionDestinationPubsubSubscriptionPubsubSubscriptionExpirationPolicyOutputReference
 ```
@@ -6393,7 +6393,7 @@ func InternalValue() BigqueryAnalyticsHubListingSubscriptionDestinationPubsubSub
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.bigqueryAnalyticsHubListingSubscription.BigqueryAnalyticsHubListingSubscriptionDestinationPubsubSubscriptionPubsubSubscriptionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigqueryanalyticshublistingsubscription"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigqueryanalyticshub/v23/bigqueryanalyticshublistingsubscription"
 
 bigqueryanalyticshublistingsubscription.NewBigqueryAnalyticsHubListingSubscriptionDestinationPubsubSubscriptionPubsubSubscriptionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) BigqueryAnalyticsHubListingSubscriptionDestinationPubsubSubscriptionPubsubSubscriptionOutputReference
 ```
@@ -7148,7 +7148,7 @@ func InternalValue() BigqueryAnalyticsHubListingSubscriptionDestinationPubsubSub
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.bigqueryAnalyticsHubListingSubscription.BigqueryAnalyticsHubListingSubscriptionDestinationPubsubSubscriptionPubsubSubscriptionPushConfigNoWrapperOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigqueryanalyticshublistingsubscription"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigqueryanalyticshub/v23/bigqueryanalyticshublistingsubscription"
 
 bigqueryanalyticshublistingsubscription.NewBigqueryAnalyticsHubListingSubscriptionDestinationPubsubSubscriptionPubsubSubscriptionPushConfigNoWrapperOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) BigqueryAnalyticsHubListingSubscriptionDestinationPubsubSubscriptionPubsubSubscriptionPushConfigNoWrapperOutputReference
 ```
@@ -7426,7 +7426,7 @@ func InternalValue() BigqueryAnalyticsHubListingSubscriptionDestinationPubsubSub
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.bigqueryAnalyticsHubListingSubscription.BigqueryAnalyticsHubListingSubscriptionDestinationPubsubSubscriptionPubsubSubscriptionPushConfigOidcTokenOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigqueryanalyticshublistingsubscription"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigqueryanalyticshub/v23/bigqueryanalyticshublistingsubscription"
 
 bigqueryanalyticshublistingsubscription.NewBigqueryAnalyticsHubListingSubscriptionDestinationPubsubSubscriptionPubsubSubscriptionPushConfigOidcTokenOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) BigqueryAnalyticsHubListingSubscriptionDestinationPubsubSubscriptionPubsubSubscriptionPushConfigOidcTokenOutputReference
 ```
@@ -7733,7 +7733,7 @@ func InternalValue() BigqueryAnalyticsHubListingSubscriptionDestinationPubsubSub
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.bigqueryAnalyticsHubListingSubscription.BigqueryAnalyticsHubListingSubscriptionDestinationPubsubSubscriptionPubsubSubscriptionPushConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigqueryanalyticshublistingsubscription"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigqueryanalyticshub/v23/bigqueryanalyticshublistingsubscription"
 
 bigqueryanalyticshublistingsubscription.NewBigqueryAnalyticsHubListingSubscriptionDestinationPubsubSubscriptionPubsubSubscriptionPushConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) BigqueryAnalyticsHubListingSubscriptionDestinationPubsubSubscriptionPubsubSubscriptionPushConfigOutputReference
 ```
@@ -8124,7 +8124,7 @@ func InternalValue() BigqueryAnalyticsHubListingSubscriptionDestinationPubsubSub
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.bigqueryAnalyticsHubListingSubscription.BigqueryAnalyticsHubListingSubscriptionDestinationPubsubSubscriptionPubsubSubscriptionRetryPolicyOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigqueryanalyticshublistingsubscription"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigqueryanalyticshub/v23/bigqueryanalyticshublistingsubscription"
 
 bigqueryanalyticshublistingsubscription.NewBigqueryAnalyticsHubListingSubscriptionDestinationPubsubSubscriptionPubsubSubscriptionRetryPolicyOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) BigqueryAnalyticsHubListingSubscriptionDestinationPubsubSubscriptionPubsubSubscriptionRetryPolicyOutputReference
 ```
@@ -8431,7 +8431,7 @@ func InternalValue() BigqueryAnalyticsHubListingSubscriptionDestinationPubsubSub
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.bigqueryAnalyticsHubListingSubscription.BigqueryAnalyticsHubListingSubscriptionLinkedDatasetMapList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigqueryanalyticshublistingsubscription"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigqueryanalyticshub/v23/bigqueryanalyticshublistingsubscription"
 
 bigqueryanalyticshublistingsubscription.NewBigqueryAnalyticsHubListingSubscriptionLinkedDatasetMapList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) BigqueryAnalyticsHubListingSubscriptionLinkedDatasetMapList
 ```
@@ -8580,7 +8580,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.bigqueryAnalyticsHubListingSubscription.BigqueryAnalyticsHubListingSubscriptionLinkedDatasetMapOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigqueryanalyticshublistingsubscription"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigqueryanalyticshub/v23/bigqueryanalyticshublistingsubscription"
 
 bigqueryanalyticshublistingsubscription.NewBigqueryAnalyticsHubListingSubscriptionLinkedDatasetMapOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) BigqueryAnalyticsHubListingSubscriptionLinkedDatasetMapOutputReference
 ```
@@ -8891,7 +8891,7 @@ func InternalValue() BigqueryAnalyticsHubListingSubscriptionLinkedDatasetMap
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.bigqueryAnalyticsHubListingSubscription.BigqueryAnalyticsHubListingSubscriptionLinkedResourcesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigqueryanalyticshublistingsubscription"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigqueryanalyticshub/v23/bigqueryanalyticshublistingsubscription"
 
 bigqueryanalyticshublistingsubscription.NewBigqueryAnalyticsHubListingSubscriptionLinkedResourcesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) BigqueryAnalyticsHubListingSubscriptionLinkedResourcesList
 ```
@@ -9040,7 +9040,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.bigqueryAnalyticsHubListingSubscription.BigqueryAnalyticsHubListingSubscriptionLinkedResourcesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigqueryanalyticshublistingsubscription"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigqueryanalyticshub/v23/bigqueryanalyticshublistingsubscription"
 
 bigqueryanalyticshublistingsubscription.NewBigqueryAnalyticsHubListingSubscriptionLinkedResourcesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) BigqueryAnalyticsHubListingSubscriptionLinkedResourcesOutputReference
 ```
@@ -9340,7 +9340,7 @@ func InternalValue() BigqueryAnalyticsHubListingSubscriptionLinkedResources
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.bigqueryAnalyticsHubListingSubscription.BigqueryAnalyticsHubListingSubscriptionTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigqueryanalyticshublistingsubscription"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigqueryanalyticshub/v23/bigqueryanalyticshublistingsubscription"
 
 bigqueryanalyticshublistingsubscription.NewBigqueryAnalyticsHubListingSubscriptionTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) BigqueryAnalyticsHubListingSubscriptionTimeoutsOutputReference
 ```

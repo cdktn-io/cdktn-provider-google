@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.beyondcorpSecurityGatewayIamBinding.BeyondcorpSecurityGatewayIamBinding.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/beyondcorpsecuritygatewayiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/beyondcorp/v23/beyondcorpsecuritygatewayiambinding"
 
 beyondcorpsecuritygatewayiambinding.NewBeyondcorpSecurityGatewayIamBinding(scope Construct, id *string, config BeyondcorpSecurityGatewayIamBindingConfig) BeyondcorpSecurityGatewayIamBinding
 ```
@@ -476,7 +476,7 @@ func ResetProject()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.beyondcorpSecurityGatewayIamBinding.BeyondcorpSecurityGatewayIamBinding.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/beyondcorpsecuritygatewayiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/beyondcorp/v23/beyondcorpsecuritygatewayiambinding"
 
 beyondcorpsecuritygatewayiambinding.BeyondcorpSecurityGatewayIamBinding_IsConstruct(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.beyondcorpSecurityGatewayIamBinding.BeyondcorpSecurityGatewayIamBinding.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/beyondcorpsecuritygatewayiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/beyondcorp/v23/beyondcorpsecuritygatewayiambinding"
 
 beyondcorpsecuritygatewayiambinding.BeyondcorpSecurityGatewayIamBinding_IsTerraformElement(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ beyondcorpsecuritygatewayiambinding.BeyondcorpSecurityGatewayIamBinding_IsTerraf
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.beyondcorpSecurityGatewayIamBinding.BeyondcorpSecurityGatewayIamBinding.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/beyondcorpsecuritygatewayiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/beyondcorp/v23/beyondcorpsecuritygatewayiambinding"
 
 beyondcorpsecuritygatewayiambinding.BeyondcorpSecurityGatewayIamBinding_IsTerraformResource(x interface{}) *bool
 ```
@@ -536,7 +536,7 @@ beyondcorpsecuritygatewayiambinding.BeyondcorpSecurityGatewayIamBinding_IsTerraf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.beyondcorpSecurityGatewayIamBinding.BeyondcorpSecurityGatewayIamBinding.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/beyondcorpsecuritygatewayiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/beyondcorp/v23/beyondcorpsecuritygatewayiambinding"
 
 beyondcorpsecuritygatewayiambinding.BeyondcorpSecurityGatewayIamBinding_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -930,7 +930,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.beyondcorpSecurityGatewayIamBinding.BeyondcorpSecurityGatewayIamBindingCondition.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/beyondcorpsecuritygatewayiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/beyondcorp/v23/beyondcorpsecuritygatewayiambinding"
 
 &beyondcorpsecuritygatewayiambinding.BeyondcorpSecurityGatewayIamBindingCondition {
 	Expression: *string,
@@ -990,7 +990,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.beyondcorpSecurityGatewayIamBinding.BeyondcorpSecurityGatewayIamBindingConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/beyondcorpsecuritygatewayiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/beyondcorp/v23/beyondcorpsecuritygatewayiambinding"
 
 &beyondcorpsecuritygatewayiambinding.BeyondcorpSecurityGatewayIamBindingConfig {
 	Connection: interface{},
@@ -1003,7 +1003,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/beyondcorpsecuri
 	Members: *[]*string,
 	Role: *string,
 	SecurityGatewayId: *string,
-	Condition: github.com/cdktn-io/cdktn-provider-google-go/google/v22.beyondcorpSecurityGatewayIamBinding.BeyondcorpSecurityGatewayIamBindingCondition,
+	Condition: github.com/cdktn-io/cdktn-provider-google-go/beyondcorp/v23.beyondcorpSecurityGatewayIamBinding.BeyondcorpSecurityGatewayIamBindingCondition,
 	Id: *string,
 	Location: *string,
 	Project: *string,
@@ -1197,7 +1197,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.beyondcorpSecurityGatewayIamBinding.BeyondcorpSecurityGatewayIamBindingConditionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/beyondcorpsecuritygatewayiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/beyondcorp/v23/beyondcorpsecuritygatewayiambinding"
 
 beyondcorpsecuritygatewayiambinding.NewBeyondcorpSecurityGatewayIamBindingConditionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) BeyondcorpSecurityGatewayIamBindingConditionOutputReference
 ```

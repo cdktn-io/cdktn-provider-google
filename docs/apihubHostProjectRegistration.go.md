@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.apihubHostProjectRegistration.ApihubHostProjectRegistration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/apihubhostprojectregistration"
+import "github.com/cdktn-io/cdktn-provider-google-go/apihub/v23/apihubhostprojectregistration"
 
 apihubhostprojectregistration.NewApihubHostProjectRegistration(scope Construct, id *string, config ApihubHostProjectRegistrationConfig) ApihubHostProjectRegistration
 ```
@@ -469,7 +469,7 @@ func ResetTimeouts()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.apihubHostProjectRegistration.ApihubHostProjectRegistration.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/apihubhostprojectregistration"
+import "github.com/cdktn-io/cdktn-provider-google-go/apihub/v23/apihubhostprojectregistration"
 
 apihubhostprojectregistration.ApihubHostProjectRegistration_IsConstruct(x interface{}) *bool
 ```
@@ -501,7 +501,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.apihubHostProjectRegistration.ApihubHostProjectRegistration.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/apihubhostprojectregistration"
+import "github.com/cdktn-io/cdktn-provider-google-go/apihub/v23/apihubhostprojectregistration"
 
 apihubhostprojectregistration.ApihubHostProjectRegistration_IsTerraformElement(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ apihubhostprojectregistration.ApihubHostProjectRegistration_IsTerraformElement(x
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.apihubHostProjectRegistration.ApihubHostProjectRegistration.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/apihubhostprojectregistration"
+import "github.com/cdktn-io/cdktn-provider-google-go/apihub/v23/apihubhostprojectregistration"
 
 apihubhostprojectregistration.ApihubHostProjectRegistration_IsTerraformResource(x interface{}) *bool
 ```
@@ -529,7 +529,7 @@ apihubhostprojectregistration.ApihubHostProjectRegistration_IsTerraformResource(
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.apihubHostProjectRegistration.ApihubHostProjectRegistration.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/apihubhostprojectregistration"
+import "github.com/cdktn-io/cdktn-provider-google-go/apihub/v23/apihubhostprojectregistration"
 
 apihubhostprojectregistration.ApihubHostProjectRegistration_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -912,7 +912,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.apihubHostProjectRegistration.ApihubHostProjectRegistrationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/apihubhostprojectregistration"
+import "github.com/cdktn-io/cdktn-provider-google-go/apihub/v23/apihubhostprojectregistration"
 
 &apihubhostprojectregistration.ApihubHostProjectRegistrationConfig {
 	Connection: interface{},
@@ -927,7 +927,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/apihubhostprojec
 	Location: *string,
 	Id: *string,
 	Project: *string,
-	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/google/v22.apihubHostProjectRegistration.ApihubHostProjectRegistrationTimeouts,
+	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/apihub/v23.apihubHostProjectRegistration.ApihubHostProjectRegistrationTimeouts,
 }
 ```
 
@@ -1118,7 +1118,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.apihubHostProjectRegistration.ApihubHostProjectRegistrationTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/apihubhostprojectregistration"
+import "github.com/cdktn-io/cdktn-provider-google-go/apihub/v23/apihubhostprojectregistration"
 
 &apihubhostprojectregistration.ApihubHostProjectRegistrationTimeouts {
 	Create: *string,
@@ -1166,7 +1166,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.apihubHostProjectRegistration.ApihubHostProjectRegistrationTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/apihubhostprojectregistration"
+import "github.com/cdktn-io/cdktn-provider-google-go/apihub/v23/apihubhostprojectregistration"
 
 apihubhostprojectregistration.NewApihubHostProjectRegistrationTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ApihubHostProjectRegistrationTimeoutsOutputReference
 ```

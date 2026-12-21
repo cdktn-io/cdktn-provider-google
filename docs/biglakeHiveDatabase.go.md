@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.biglakeHiveDatabase.BiglakeHiveDatabase.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/biglakehivedatabase"
+import "github.com/cdktn-io/cdktn-provider-google-go/biglakehive/v23/biglakehivedatabase"
 
 biglakehivedatabase.NewBiglakeHiveDatabase(scope Construct, id *string, config BiglakeHiveDatabaseConfig) BiglakeHiveDatabase
 ```
@@ -497,7 +497,7 @@ func ResetTimeouts()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.biglakeHiveDatabase.BiglakeHiveDatabase.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/biglakehivedatabase"
+import "github.com/cdktn-io/cdktn-provider-google-go/biglakehive/v23/biglakehivedatabase"
 
 biglakehivedatabase.BiglakeHiveDatabase_IsConstruct(x interface{}) *bool
 ```
@@ -529,7 +529,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.biglakeHiveDatabase.BiglakeHiveDatabase.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/biglakehivedatabase"
+import "github.com/cdktn-io/cdktn-provider-google-go/biglakehive/v23/biglakehivedatabase"
 
 biglakehivedatabase.BiglakeHiveDatabase_IsTerraformElement(x interface{}) *bool
 ```
@@ -543,7 +543,7 @@ biglakehivedatabase.BiglakeHiveDatabase_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.biglakeHiveDatabase.BiglakeHiveDatabase.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/biglakehivedatabase"
+import "github.com/cdktn-io/cdktn-provider-google-go/biglakehive/v23/biglakehivedatabase"
 
 biglakehivedatabase.BiglakeHiveDatabase_IsTerraformResource(x interface{}) *bool
 ```
@@ -557,7 +557,7 @@ biglakehivedatabase.BiglakeHiveDatabase_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.biglakeHiveDatabase.BiglakeHiveDatabase.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/biglakehivedatabase"
+import "github.com/cdktn-io/cdktn-provider-google-go/biglakehive/v23/biglakehivedatabase"
 
 biglakehivedatabase.BiglakeHiveDatabase_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1006,7 +1006,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.biglakeHiveDatabase.BiglakeHiveDatabaseConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/biglakehivedatabase"
+import "github.com/cdktn-io/cdktn-provider-google-go/biglakehive/v23/biglakehivedatabase"
 
 &biglakehivedatabase.BiglakeHiveDatabaseConfig {
 	Connection: interface{},
@@ -1024,7 +1024,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/biglakehivedatab
 	LocationUri: *string,
 	Parameters: *map[string]*string,
 	Project: *string,
-	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/google/v22.biglakeHiveDatabase.BiglakeHiveDatabaseTimeouts,
+	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/biglakehive/v23.biglakeHiveDatabase.BiglakeHiveDatabaseTimeouts,
 }
 ```
 
@@ -1261,7 +1261,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.biglakeHiveDatabase.BiglakeHiveDatabaseTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/biglakehivedatabase"
+import "github.com/cdktn-io/cdktn-provider-google-go/biglakehive/v23/biglakehivedatabase"
 
 &biglakehivedatabase.BiglakeHiveDatabaseTimeouts {
 	Create: *string,
@@ -1323,7 +1323,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.biglakeHiveDatabase.BiglakeHiveDatabaseTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/biglakehivedatabase"
+import "github.com/cdktn-io/cdktn-provider-google-go/biglakehive/v23/biglakehivedatabase"
 
 biglakehivedatabase.NewBiglakeHiveDatabaseTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) BiglakeHiveDatabaseTimeoutsOutputReference
 ```

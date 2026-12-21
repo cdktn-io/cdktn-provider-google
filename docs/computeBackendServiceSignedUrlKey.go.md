@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.computeBackendServiceSignedUrlKey.ComputeBackendServiceSignedUrlKey.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computebackendservicesignedurlkey"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computebackendservicesignedurlkey"
 
 computebackendservicesignedurlkey.NewComputeBackendServiceSignedUrlKey(scope Construct, id *string, config ComputeBackendServiceSignedUrlKeyConfig) ComputeBackendServiceSignedUrlKey
 ```
@@ -476,7 +476,7 @@ func ResetTimeouts()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.computeBackendServiceSignedUrlKey.ComputeBackendServiceSignedUrlKey.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computebackendservicesignedurlkey"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computebackendservicesignedurlkey"
 
 computebackendservicesignedurlkey.ComputeBackendServiceSignedUrlKey_IsConstruct(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.computeBackendServiceSignedUrlKey.ComputeBackendServiceSignedUrlKey.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computebackendservicesignedurlkey"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computebackendservicesignedurlkey"
 
 computebackendservicesignedurlkey.ComputeBackendServiceSignedUrlKey_IsTerraformElement(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ computebackendservicesignedurlkey.ComputeBackendServiceSignedUrlKey_IsTerraformE
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.computeBackendServiceSignedUrlKey.ComputeBackendServiceSignedUrlKey.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computebackendservicesignedurlkey"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computebackendservicesignedurlkey"
 
 computebackendservicesignedurlkey.ComputeBackendServiceSignedUrlKey_IsTerraformResource(x interface{}) *bool
 ```
@@ -536,7 +536,7 @@ computebackendservicesignedurlkey.ComputeBackendServiceSignedUrlKey_IsTerraformR
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.computeBackendServiceSignedUrlKey.ComputeBackendServiceSignedUrlKey.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computebackendservicesignedurlkey"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computebackendservicesignedurlkey"
 
 computebackendservicesignedurlkey.ComputeBackendServiceSignedUrlKey_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -919,7 +919,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.computeBackendServiceSignedUrlKey.ComputeBackendServiceSignedUrlKeyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computebackendservicesignedurlkey"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computebackendservicesignedurlkey"
 
 &computebackendservicesignedurlkey.ComputeBackendServiceSignedUrlKeyConfig {
 	Connection: interface{},
@@ -935,7 +935,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computebackendse
 	DeletionPolicy: *string,
 	Id: *string,
 	Project: *string,
-	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/google/v22.computeBackendServiceSignedUrlKey.ComputeBackendServiceSignedUrlKeyTimeouts,
+	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/compute/v23.computeBackendServiceSignedUrlKey.ComputeBackendServiceSignedUrlKeyTimeouts,
 }
 ```
 
@@ -1142,7 +1142,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.computeBackendServiceSignedUrlKey.ComputeBackendServiceSignedUrlKeyTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computebackendservicesignedurlkey"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computebackendservicesignedurlkey"
 
 &computebackendservicesignedurlkey.ComputeBackendServiceSignedUrlKeyTimeouts {
 	Create: *string,
@@ -1190,7 +1190,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.computeBackendServiceSignedUrlKey.ComputeBackendServiceSignedUrlKeyTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computebackendservicesignedurlkey"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computebackendservicesignedurlkey"
 
 computebackendservicesignedurlkey.NewComputeBackendServiceSignedUrlKeyTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ComputeBackendServiceSignedUrlKeyTimeoutsOutputReference
 ```

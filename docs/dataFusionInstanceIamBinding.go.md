@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataFusionInstanceIamBinding.DataFusionInstanceIamBinding.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datafusioninstanceiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/datafusion/v23/datafusioninstanceiambinding"
 
 datafusioninstanceiambinding.NewDataFusionInstanceIamBinding(scope Construct, id *string, config DataFusionInstanceIamBindingConfig) DataFusionInstanceIamBinding
 ```
@@ -476,7 +476,7 @@ func ResetRegion()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.dataFusionInstanceIamBinding.DataFusionInstanceIamBinding.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datafusioninstanceiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/datafusion/v23/datafusioninstanceiambinding"
 
 datafusioninstanceiambinding.DataFusionInstanceIamBinding_IsConstruct(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.dataFusionInstanceIamBinding.DataFusionInstanceIamBinding.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datafusioninstanceiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/datafusion/v23/datafusioninstanceiambinding"
 
 datafusioninstanceiambinding.DataFusionInstanceIamBinding_IsTerraformElement(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ datafusioninstanceiambinding.DataFusionInstanceIamBinding_IsTerraformElement(x i
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.dataFusionInstanceIamBinding.DataFusionInstanceIamBinding.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datafusioninstanceiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/datafusion/v23/datafusioninstanceiambinding"
 
 datafusioninstanceiambinding.DataFusionInstanceIamBinding_IsTerraformResource(x interface{}) *bool
 ```
@@ -536,7 +536,7 @@ datafusioninstanceiambinding.DataFusionInstanceIamBinding_IsTerraformResource(x 
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.dataFusionInstanceIamBinding.DataFusionInstanceIamBinding.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datafusioninstanceiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/datafusion/v23/datafusioninstanceiambinding"
 
 datafusioninstanceiambinding.DataFusionInstanceIamBinding_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -930,7 +930,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dataFusionInstanceIamBinding.DataFusionInstanceIamBindingCondition.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datafusioninstanceiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/datafusion/v23/datafusioninstanceiambinding"
 
 &datafusioninstanceiambinding.DataFusionInstanceIamBindingCondition {
 	Expression: *string,
@@ -990,7 +990,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dataFusionInstanceIamBinding.DataFusionInstanceIamBindingConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datafusioninstanceiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/datafusion/v23/datafusioninstanceiambinding"
 
 &datafusioninstanceiambinding.DataFusionInstanceIamBindingConfig {
 	Connection: interface{},
@@ -1003,7 +1003,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datafusioninstan
 	Members: *[]*string,
 	Name: *string,
 	Role: *string,
-	Condition: github.com/cdktn-io/cdktn-provider-google-go/google/v22.dataFusionInstanceIamBinding.DataFusionInstanceIamBindingCondition,
+	Condition: github.com/cdktn-io/cdktn-provider-google-go/datafusion/v23.dataFusionInstanceIamBinding.DataFusionInstanceIamBindingCondition,
 	Id: *string,
 	Project: *string,
 	Region: *string,
@@ -1197,7 +1197,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataFusionInstanceIamBinding.DataFusionInstanceIamBindingConditionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datafusioninstanceiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/datafusion/v23/datafusioninstanceiambinding"
 
 datafusioninstanceiambinding.NewDataFusionInstanceIamBindingConditionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataFusionInstanceIamBindingConditionOutputReference
 ```

@@ -170,111 +170,12 @@ export interface OrganizationPolicyListPolicyAllow {
   readonly values?: string[];
 }
 
-export function organizationPolicyListPolicyAllowToTerraform(struct?: OrganizationPolicyListPolicyAllowOutputReference | OrganizationPolicyListPolicyAllow): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    all: cdktn.booleanToTerraform(struct!.all),
-    values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.values),
-  }
+export function organizationPolicyListPolicyAllowToTerraform(struct?: OrganizationPolicyListPolicyDenyOutputReference | OrganizationPolicyListPolicyAllow): any {
+  return organizationPolicyListPolicyDenyToTerraform(struct);
 }
 
-
-export function organizationPolicyListPolicyAllowToHclTerraform(struct?: OrganizationPolicyListPolicyAllowOutputReference | OrganizationPolicyListPolicyAllow): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    all: {
-      value: cdktn.booleanToHclTerraform(struct!.all),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.values),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class OrganizationPolicyListPolicyAllowOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): OrganizationPolicyListPolicyAllow | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._all !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.all = this._all;
-    }
-    if (this._values !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.values = this._values;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: OrganizationPolicyListPolicyAllow | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._all = undefined;
-      this._values = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._all = value.all;
-      this._values = value.values;
-    }
-  }
-
-  // all - computed: false, optional: true, required: false
-  private _all?: boolean | cdktn.IResolvable; 
-  public get all() {
-    return this.getBooleanAttribute('all');
-  }
-  public set all(value: boolean | cdktn.IResolvable) {
-    this._all = value;
-  }
-  public resetAll() {
-    this._all = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get allInput() {
-    return this._all;
-  }
-
-  // values - computed: false, optional: true, required: false
-  private _values?: string[]; 
-  public get values() {
-    return cdktn.Fn.tolist(this.getListAttribute('values'));
-  }
-  public set values(value: string[]) {
-    this._values = value;
-  }
-  public resetValues() {
-    this._values = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valuesInput() {
-    return this._values;
-  }
+export function organizationPolicyListPolicyAllowToHclTerraform(struct?: OrganizationPolicyListPolicyDenyOutputReference | OrganizationPolicyListPolicyAllow): any {
+  return organizationPolicyListPolicyDenyToHclTerraform(struct);
 }
 export interface OrganizationPolicyListPolicyDeny {
   /**
@@ -432,7 +333,7 @@ export function organizationPolicyListPolicyToTerraform(struct?: OrganizationPol
   return {
     inherit_from_parent: cdktn.booleanToTerraform(struct!.inheritFromParent),
     suggested_value: cdktn.stringToTerraform(struct!.suggestedValue),
-    allow: organizationPolicyListPolicyAllowToTerraform(struct!.allow),
+    allow: organizationPolicyListPolicyDenyToTerraform(struct!.allow),
     deny: organizationPolicyListPolicyDenyToTerraform(struct!.deny),
   }
 }
@@ -457,10 +358,10 @@ export function organizationPolicyListPolicyToHclTerraform(struct?: Organization
       storageClassType: "string",
     },
     allow: {
-      value: organizationPolicyListPolicyAllowToHclTerraform(struct!.allow),
+      value: organizationPolicyListPolicyDenyToHclTerraform(struct!.allow),
       isBlock: true,
       type: "list",
-      storageClassType: "OrganizationPolicyListPolicyAllowList",
+      storageClassType: "OrganizationPolicyListPolicyDenyList",
     },
     deny: {
       value: organizationPolicyListPolicyDenyToHclTerraform(struct!.deny),
@@ -557,7 +458,7 @@ export class OrganizationPolicyListPolicyOutputReference extends cdktn.ComplexOb
   }
 
   // allow - computed: false, optional: true, required: false
-  private _allow = new OrganizationPolicyListPolicyAllowOutputReference(this, "allow");
+  private _allow = new OrganizationPolicyListPolicyDenyOutputReference(this, "allow");
   public get allow() {
     return this._allow;
   }
@@ -568,7 +469,7 @@ export class OrganizationPolicyListPolicyOutputReference extends cdktn.ComplexOb
     this._allow.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get allowInput() {
+  public get allowInput(): OrganizationPolicyListPolicyAllow | undefined {
     return this._allow.internalValue;
   }
 

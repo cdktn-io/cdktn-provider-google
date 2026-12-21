@@ -2215,111 +2215,12 @@ export interface DialogflowConversationProfileHumanAgentAssistantConfigHumanAgen
   readonly model?: string;
 }
 
-export function dialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsConversationModelConfigToTerraform(struct?: DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsConversationModelConfigOutputReference | DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsConversationModelConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    baseline_model_version: cdktn.stringToTerraform(struct!.baselineModelVersion),
-    model: cdktn.stringToTerraform(struct!.model),
-  }
+export function dialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsConversationModelConfigToTerraform(struct?: DialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsConversationModelConfigOutputReference | DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsConversationModelConfig): any {
+  return dialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsConversationModelConfigToTerraform(struct);
 }
 
-
-export function dialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsConversationModelConfigToHclTerraform(struct?: DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsConversationModelConfigOutputReference | DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsConversationModelConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    baseline_model_version: {
-      value: cdktn.stringToHclTerraform(struct!.baselineModelVersion),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    model: {
-      value: cdktn.stringToHclTerraform(struct!.model),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsConversationModelConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsConversationModelConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._baselineModelVersion !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.baselineModelVersion = this._baselineModelVersion;
-    }
-    if (this._model !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.model = this._model;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsConversationModelConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._baselineModelVersion = undefined;
-      this._model = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._baselineModelVersion = value.baselineModelVersion;
-      this._model = value.model;
-    }
-  }
-
-  // baseline_model_version - computed: false, optional: true, required: false
-  private _baselineModelVersion?: string; 
-  public get baselineModelVersion() {
-    return this.getStringAttribute('baseline_model_version');
-  }
-  public set baselineModelVersion(value: string) {
-    this._baselineModelVersion = value;
-  }
-  public resetBaselineModelVersion() {
-    this._baselineModelVersion = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get baselineModelVersionInput() {
-    return this._baselineModelVersion;
-  }
-
-  // model - computed: false, optional: true, required: false
-  private _model?: string; 
-  public get model() {
-    return this.getStringAttribute('model');
-  }
-  public set model(value: string) {
-    this._model = value;
-  }
-  public resetModel() {
-    this._model = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get modelInput() {
-    return this._model;
-  }
+export function dialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsConversationModelConfigToHclTerraform(struct?: DialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsConversationModelConfigOutputReference | DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsConversationModelConfig): any {
+  return dialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsConversationModelConfigToHclTerraform(struct);
 }
 export interface DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsConversationProcessConfig {
   /**
@@ -2330,82 +2231,12 @@ export interface DialogflowConversationProfileHumanAgentAssistantConfigHumanAgen
   readonly recentSentencesCount?: number;
 }
 
-export function dialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsConversationProcessConfigToTerraform(struct?: DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsConversationProcessConfigOutputReference | DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsConversationProcessConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    recent_sentences_count: cdktn.numberToTerraform(struct!.recentSentencesCount),
-  }
+export function dialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsConversationProcessConfigToTerraform(struct?: DialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsConversationProcessConfigOutputReference | DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsConversationProcessConfig): any {
+  return dialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsConversationProcessConfigToTerraform(struct);
 }
 
-
-export function dialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsConversationProcessConfigToHclTerraform(struct?: DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsConversationProcessConfigOutputReference | DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsConversationProcessConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    recent_sentences_count: {
-      value: cdktn.numberToHclTerraform(struct!.recentSentencesCount),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsConversationProcessConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsConversationProcessConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._recentSentencesCount !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.recentSentencesCount = this._recentSentencesCount;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsConversationProcessConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._recentSentencesCount = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._recentSentencesCount = value.recentSentencesCount;
-    }
-  }
-
-  // recent_sentences_count - computed: false, optional: true, required: false
-  private _recentSentencesCount?: number; 
-  public get recentSentencesCount() {
-    return this.getNumberAttribute('recent_sentences_count');
-  }
-  public set recentSentencesCount(value: number) {
-    this._recentSentencesCount = value;
-  }
-  public resetRecentSentencesCount() {
-    this._recentSentencesCount = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get recentSentencesCountInput() {
-    return this._recentSentencesCount;
-  }
+export function dialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsConversationProcessConfigToHclTerraform(struct?: DialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsConversationProcessConfigOutputReference | DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsConversationProcessConfig): any {
+  return dialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsConversationProcessConfigToHclTerraform(struct);
 }
 export interface DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigContextFilterSettings {
   /**
@@ -2428,140 +2259,12 @@ export interface DialogflowConversationProfileHumanAgentAssistantConfigHumanAgen
   readonly dropVirtualAgentMessages?: boolean | cdktn.IResolvable;
 }
 
-export function dialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigContextFilterSettingsToTerraform(struct?: DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigContextFilterSettingsOutputReference | DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigContextFilterSettings): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    drop_handoff_messages: cdktn.booleanToTerraform(struct!.dropHandoffMessages),
-    drop_ivr_messages: cdktn.booleanToTerraform(struct!.dropIvrMessages),
-    drop_virtual_agent_messages: cdktn.booleanToTerraform(struct!.dropVirtualAgentMessages),
-  }
+export function dialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigContextFilterSettingsToTerraform(struct?: DialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsQueryConfigContextFilterSettingsOutputReference | DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigContextFilterSettings): any {
+  return dialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsQueryConfigContextFilterSettingsToTerraform(struct);
 }
 
-
-export function dialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigContextFilterSettingsToHclTerraform(struct?: DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigContextFilterSettingsOutputReference | DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigContextFilterSettings): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    drop_handoff_messages: {
-      value: cdktn.booleanToHclTerraform(struct!.dropHandoffMessages),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    drop_ivr_messages: {
-      value: cdktn.booleanToHclTerraform(struct!.dropIvrMessages),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    drop_virtual_agent_messages: {
-      value: cdktn.booleanToHclTerraform(struct!.dropVirtualAgentMessages),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigContextFilterSettingsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigContextFilterSettings | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._dropHandoffMessages !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.dropHandoffMessages = this._dropHandoffMessages;
-    }
-    if (this._dropIvrMessages !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.dropIvrMessages = this._dropIvrMessages;
-    }
-    if (this._dropVirtualAgentMessages !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.dropVirtualAgentMessages = this._dropVirtualAgentMessages;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigContextFilterSettings | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._dropHandoffMessages = undefined;
-      this._dropIvrMessages = undefined;
-      this._dropVirtualAgentMessages = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._dropHandoffMessages = value.dropHandoffMessages;
-      this._dropIvrMessages = value.dropIvrMessages;
-      this._dropVirtualAgentMessages = value.dropVirtualAgentMessages;
-    }
-  }
-
-  // drop_handoff_messages - computed: false, optional: true, required: false
-  private _dropHandoffMessages?: boolean | cdktn.IResolvable; 
-  public get dropHandoffMessages() {
-    return this.getBooleanAttribute('drop_handoff_messages');
-  }
-  public set dropHandoffMessages(value: boolean | cdktn.IResolvable) {
-    this._dropHandoffMessages = value;
-  }
-  public resetDropHandoffMessages() {
-    this._dropHandoffMessages = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get dropHandoffMessagesInput() {
-    return this._dropHandoffMessages;
-  }
-
-  // drop_ivr_messages - computed: false, optional: true, required: false
-  private _dropIvrMessages?: boolean | cdktn.IResolvable; 
-  public get dropIvrMessages() {
-    return this.getBooleanAttribute('drop_ivr_messages');
-  }
-  public set dropIvrMessages(value: boolean | cdktn.IResolvable) {
-    this._dropIvrMessages = value;
-  }
-  public resetDropIvrMessages() {
-    this._dropIvrMessages = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get dropIvrMessagesInput() {
-    return this._dropIvrMessages;
-  }
-
-  // drop_virtual_agent_messages - computed: false, optional: true, required: false
-  private _dropVirtualAgentMessages?: boolean | cdktn.IResolvable; 
-  public get dropVirtualAgentMessages() {
-    return this.getBooleanAttribute('drop_virtual_agent_messages');
-  }
-  public set dropVirtualAgentMessages(value: boolean | cdktn.IResolvable) {
-    this._dropVirtualAgentMessages = value;
-  }
-  public resetDropVirtualAgentMessages() {
-    this._dropVirtualAgentMessages = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get dropVirtualAgentMessagesInput() {
-    return this._dropVirtualAgentMessages;
-  }
+export function dialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigContextFilterSettingsToHclTerraform(struct?: DialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsQueryConfigContextFilterSettingsOutputReference | DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigContextFilterSettings): any {
+  return dialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsQueryConfigContextFilterSettingsToHclTerraform(struct);
 }
 export interface DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigDialogflowQuerySourceHumanAgentSideConfig {
   /**
@@ -2572,82 +2275,12 @@ export interface DialogflowConversationProfileHumanAgentAssistantConfigHumanAgen
   readonly agent?: string;
 }
 
-export function dialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigDialogflowQuerySourceHumanAgentSideConfigToTerraform(struct?: DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigDialogflowQuerySourceHumanAgentSideConfigOutputReference | DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigDialogflowQuerySourceHumanAgentSideConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    agent: cdktn.stringToTerraform(struct!.agent),
-  }
+export function dialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigDialogflowQuerySourceHumanAgentSideConfigToTerraform(struct?: DialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsQueryConfigDialogflowQuerySourceHumanAgentSideConfigOutputReference | DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigDialogflowQuerySourceHumanAgentSideConfig): any {
+  return dialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsQueryConfigDialogflowQuerySourceHumanAgentSideConfigToTerraform(struct);
 }
 
-
-export function dialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigDialogflowQuerySourceHumanAgentSideConfigToHclTerraform(struct?: DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigDialogflowQuerySourceHumanAgentSideConfigOutputReference | DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigDialogflowQuerySourceHumanAgentSideConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    agent: {
-      value: cdktn.stringToHclTerraform(struct!.agent),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigDialogflowQuerySourceHumanAgentSideConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigDialogflowQuerySourceHumanAgentSideConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._agent !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.agent = this._agent;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigDialogflowQuerySourceHumanAgentSideConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._agent = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._agent = value.agent;
-    }
-  }
-
-  // agent - computed: false, optional: true, required: false
-  private _agent?: string; 
-  public get agent() {
-    return this.getStringAttribute('agent');
-  }
-  public set agent(value: string) {
-    this._agent = value;
-  }
-  public resetAgent() {
-    this._agent = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get agentInput() {
-    return this._agent;
-  }
+export function dialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigDialogflowQuerySourceHumanAgentSideConfigToHclTerraform(struct?: DialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsQueryConfigDialogflowQuerySourceHumanAgentSideConfigOutputReference | DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigDialogflowQuerySourceHumanAgentSideConfig): any {
+  return dialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsQueryConfigDialogflowQuerySourceHumanAgentSideConfigToHclTerraform(struct);
 }
 export interface DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigDialogflowQuerySource {
   /**
@@ -2664,108 +2297,12 @@ export interface DialogflowConversationProfileHumanAgentAssistantConfigHumanAgen
   readonly humanAgentSideConfig?: DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigDialogflowQuerySourceHumanAgentSideConfig;
 }
 
-export function dialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigDialogflowQuerySourceToTerraform(struct?: DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigDialogflowQuerySourceOutputReference | DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigDialogflowQuerySource): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    agent: cdktn.stringToTerraform(struct!.agent),
-    human_agent_side_config: dialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigDialogflowQuerySourceHumanAgentSideConfigToTerraform(struct!.humanAgentSideConfig),
-  }
+export function dialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigDialogflowQuerySourceToTerraform(struct?: DialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsQueryConfigDialogflowQuerySourceOutputReference | DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigDialogflowQuerySource): any {
+  return dialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsQueryConfigDialogflowQuerySourceToTerraform(struct);
 }
 
-
-export function dialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigDialogflowQuerySourceToHclTerraform(struct?: DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigDialogflowQuerySourceOutputReference | DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigDialogflowQuerySource): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    agent: {
-      value: cdktn.stringToHclTerraform(struct!.agent),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    human_agent_side_config: {
-      value: dialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigDialogflowQuerySourceHumanAgentSideConfigToHclTerraform(struct!.humanAgentSideConfig),
-      isBlock: true,
-      type: "list",
-      storageClassType: "DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigDialogflowQuerySourceHumanAgentSideConfigList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigDialogflowQuerySourceOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigDialogflowQuerySource | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._agent !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.agent = this._agent;
-    }
-    if (this._humanAgentSideConfig?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.humanAgentSideConfig = this._humanAgentSideConfig?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigDialogflowQuerySource | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._agent = undefined;
-      this._humanAgentSideConfig.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._agent = value.agent;
-      this._humanAgentSideConfig.internalValue = value.humanAgentSideConfig;
-    }
-  }
-
-  // agent - computed: false, optional: false, required: true
-  private _agent?: string; 
-  public get agent() {
-    return this.getStringAttribute('agent');
-  }
-  public set agent(value: string) {
-    this._agent = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get agentInput() {
-    return this._agent;
-  }
-
-  // human_agent_side_config - computed: false, optional: true, required: false
-  private _humanAgentSideConfig = new DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigDialogflowQuerySourceHumanAgentSideConfigOutputReference(this, "human_agent_side_config");
-  public get humanAgentSideConfig() {
-    return this._humanAgentSideConfig;
-  }
-  public putHumanAgentSideConfig(value: DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigDialogflowQuerySourceHumanAgentSideConfig) {
-    this._humanAgentSideConfig.internalValue = value;
-  }
-  public resetHumanAgentSideConfig() {
-    this._humanAgentSideConfig.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get humanAgentSideConfigInput() {
-    return this._humanAgentSideConfig.internalValue;
-  }
+export function dialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigDialogflowQuerySourceToHclTerraform(struct?: DialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsQueryConfigDialogflowQuerySourceOutputReference | DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigDialogflowQuerySource): any {
+  return dialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsQueryConfigDialogflowQuerySourceToHclTerraform(struct);
 }
 export interface DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigSections {
   /**
@@ -2777,82 +2314,12 @@ export interface DialogflowConversationProfileHumanAgentAssistantConfigHumanAgen
   readonly sectionTypes?: string[];
 }
 
-export function dialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigSectionsToTerraform(struct?: DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigSectionsOutputReference | DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigSections): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    section_types: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.sectionTypes),
-  }
+export function dialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigSectionsToTerraform(struct?: DialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsQueryConfigSectionsOutputReference | DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigSections): any {
+  return dialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsQueryConfigSectionsToTerraform(struct);
 }
 
-
-export function dialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigSectionsToHclTerraform(struct?: DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigSectionsOutputReference | DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigSections): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    section_types: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.sectionTypes),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigSectionsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigSections | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._sectionTypes !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sectionTypes = this._sectionTypes;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigSections | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._sectionTypes = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._sectionTypes = value.sectionTypes;
-    }
-  }
-
-  // section_types - computed: false, optional: true, required: false
-  private _sectionTypes?: string[]; 
-  public get sectionTypes() {
-    return this.getListAttribute('section_types');
-  }
-  public set sectionTypes(value: string[]) {
-    this._sectionTypes = value;
-  }
-  public resetSectionTypes() {
-    this._sectionTypes = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sectionTypesInput() {
-    return this._sectionTypes;
-  }
+export function dialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigSectionsToHclTerraform(struct?: DialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsQueryConfigSectionsOutputReference | DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigSections): any {
+  return dialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsQueryConfigSectionsToHclTerraform(struct);
 }
 export interface DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfig {
   /**
@@ -2896,9 +2363,9 @@ export function dialogflowConversationProfileHumanAgentAssistantConfigHumanAgent
   return {
     confidence_threshold: cdktn.numberToTerraform(struct!.confidenceThreshold),
     max_results: cdktn.numberToTerraform(struct!.maxResults),
-    context_filter_settings: dialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigContextFilterSettingsToTerraform(struct!.contextFilterSettings),
-    dialogflow_query_source: dialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigDialogflowQuerySourceToTerraform(struct!.dialogflowQuerySource),
-    sections: dialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigSectionsToTerraform(struct!.sections),
+    context_filter_settings: dialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsQueryConfigContextFilterSettingsToTerraform(struct!.contextFilterSettings),
+    dialogflow_query_source: dialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsQueryConfigDialogflowQuerySourceToTerraform(struct!.dialogflowQuerySource),
+    sections: dialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsQueryConfigSectionsToTerraform(struct!.sections),
   }
 }
 
@@ -2922,22 +2389,22 @@ export function dialogflowConversationProfileHumanAgentAssistantConfigHumanAgent
       storageClassType: "number",
     },
     context_filter_settings: {
-      value: dialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigContextFilterSettingsToHclTerraform(struct!.contextFilterSettings),
+      value: dialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsQueryConfigContextFilterSettingsToHclTerraform(struct!.contextFilterSettings),
       isBlock: true,
       type: "list",
-      storageClassType: "DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigContextFilterSettingsList",
+      storageClassType: "DialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsQueryConfigContextFilterSettingsList",
     },
     dialogflow_query_source: {
-      value: dialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigDialogflowQuerySourceToHclTerraform(struct!.dialogflowQuerySource),
+      value: dialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsQueryConfigDialogflowQuerySourceToHclTerraform(struct!.dialogflowQuerySource),
       isBlock: true,
       type: "list",
-      storageClassType: "DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigDialogflowQuerySourceList",
+      storageClassType: "DialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsQueryConfigDialogflowQuerySourceList",
     },
     sections: {
-      value: dialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigSectionsToHclTerraform(struct!.sections),
+      value: dialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsQueryConfigSectionsToHclTerraform(struct!.sections),
       isBlock: true,
       type: "list",
-      storageClassType: "DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigSectionsList",
+      storageClassType: "DialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsQueryConfigSectionsList",
     },
   };
 
@@ -3034,7 +2501,7 @@ export class DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSug
   }
 
   // context_filter_settings - computed: false, optional: true, required: false
-  private _contextFilterSettings = new DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigContextFilterSettingsOutputReference(this, "context_filter_settings");
+  private _contextFilterSettings = new DialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsQueryConfigContextFilterSettingsOutputReference(this, "context_filter_settings");
   public get contextFilterSettings() {
     return this._contextFilterSettings;
   }
@@ -3045,12 +2512,12 @@ export class DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSug
     this._contextFilterSettings.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get contextFilterSettingsInput() {
+  public get contextFilterSettingsInput(): DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigContextFilterSettings | undefined {
     return this._contextFilterSettings.internalValue;
   }
 
   // dialogflow_query_source - computed: false, optional: true, required: false
-  private _dialogflowQuerySource = new DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigDialogflowQuerySourceOutputReference(this, "dialogflow_query_source");
+  private _dialogflowQuerySource = new DialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsQueryConfigDialogflowQuerySourceOutputReference(this, "dialogflow_query_source");
   public get dialogflowQuerySource() {
     return this._dialogflowQuerySource;
   }
@@ -3061,12 +2528,12 @@ export class DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSug
     this._dialogflowQuerySource.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get dialogflowQuerySourceInput() {
+  public get dialogflowQuerySourceInput(): DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigDialogflowQuerySource | undefined {
     return this._dialogflowQuerySource.internalValue;
   }
 
   // sections - computed: false, optional: true, required: false
-  private _sections = new DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigSectionsOutputReference(this, "sections");
+  private _sections = new DialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsQueryConfigSectionsOutputReference(this, "sections");
   public get sections() {
     return this._sections;
   }
@@ -3077,7 +2544,7 @@ export class DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSug
     this._sections.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get sectionsInput() {
+  public get sectionsInput(): DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigSections | undefined {
     return this._sections.internalValue;
   }
 }
@@ -3090,82 +2557,12 @@ export interface DialogflowConversationProfileHumanAgentAssistantConfigHumanAgen
   readonly type?: string;
 }
 
-export function dialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsSuggestionFeatureToTerraform(struct?: DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsSuggestionFeatureOutputReference | DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsSuggestionFeature): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    type: cdktn.stringToTerraform(struct!.type),
-  }
+export function dialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsSuggestionFeatureToTerraform(struct?: DialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsSuggestionFeatureOutputReference | DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsSuggestionFeature): any {
+  return dialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsSuggestionFeatureToTerraform(struct);
 }
 
-
-export function dialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsSuggestionFeatureToHclTerraform(struct?: DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsSuggestionFeatureOutputReference | DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsSuggestionFeature): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    type: {
-      value: cdktn.stringToHclTerraform(struct!.type),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsSuggestionFeatureOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsSuggestionFeature | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._type !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.type = this._type;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsSuggestionFeature | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._type = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._type = value.type;
-    }
-  }
-
-  // type - computed: false, optional: true, required: false
-  private _type?: string; 
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-  public set type(value: string) {
-    this._type = value;
-  }
-  public resetType() {
-    this._type = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typeInput() {
-    return this._type;
-  }
+export function dialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsSuggestionFeatureToHclTerraform(struct?: DialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsSuggestionFeatureOutputReference | DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsSuggestionFeature): any {
+  return dialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsSuggestionFeatureToHclTerraform(struct);
 }
 export interface DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsSuggestionTriggerSettings {
   /**
@@ -3182,111 +2579,12 @@ export interface DialogflowConversationProfileHumanAgentAssistantConfigHumanAgen
   readonly onlyEndUser?: boolean | cdktn.IResolvable;
 }
 
-export function dialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsSuggestionTriggerSettingsToTerraform(struct?: DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsSuggestionTriggerSettingsOutputReference | DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsSuggestionTriggerSettings): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    no_small_talk: cdktn.booleanToTerraform(struct!.noSmallTalk),
-    only_end_user: cdktn.booleanToTerraform(struct!.onlyEndUser),
-  }
+export function dialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsSuggestionTriggerSettingsToTerraform(struct?: DialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsSuggestionTriggerSettingsOutputReference | DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsSuggestionTriggerSettings): any {
+  return dialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsSuggestionTriggerSettingsToTerraform(struct);
 }
 
-
-export function dialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsSuggestionTriggerSettingsToHclTerraform(struct?: DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsSuggestionTriggerSettingsOutputReference | DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsSuggestionTriggerSettings): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    no_small_talk: {
-      value: cdktn.booleanToHclTerraform(struct!.noSmallTalk),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    only_end_user: {
-      value: cdktn.booleanToHclTerraform(struct!.onlyEndUser),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsSuggestionTriggerSettingsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsSuggestionTriggerSettings | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._noSmallTalk !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.noSmallTalk = this._noSmallTalk;
-    }
-    if (this._onlyEndUser !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.onlyEndUser = this._onlyEndUser;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsSuggestionTriggerSettings | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._noSmallTalk = undefined;
-      this._onlyEndUser = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._noSmallTalk = value.noSmallTalk;
-      this._onlyEndUser = value.onlyEndUser;
-    }
-  }
-
-  // no_small_talk - computed: false, optional: true, required: false
-  private _noSmallTalk?: boolean | cdktn.IResolvable; 
-  public get noSmallTalk() {
-    return this.getBooleanAttribute('no_small_talk');
-  }
-  public set noSmallTalk(value: boolean | cdktn.IResolvable) {
-    this._noSmallTalk = value;
-  }
-  public resetNoSmallTalk() {
-    this._noSmallTalk = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get noSmallTalkInput() {
-    return this._noSmallTalk;
-  }
-
-  // only_end_user - computed: false, optional: true, required: false
-  private _onlyEndUser?: boolean | cdktn.IResolvable; 
-  public get onlyEndUser() {
-    return this.getBooleanAttribute('only_end_user');
-  }
-  public set onlyEndUser(value: boolean | cdktn.IResolvable) {
-    this._onlyEndUser = value;
-  }
-  public resetOnlyEndUser() {
-    this._onlyEndUser = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get onlyEndUserInput() {
-    return this._onlyEndUser;
-  }
+export function dialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsSuggestionTriggerSettingsToHclTerraform(struct?: DialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsSuggestionTriggerSettingsOutputReference | DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsSuggestionTriggerSettings): any {
+  return dialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsSuggestionTriggerSettingsToHclTerraform(struct);
 }
 export interface DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigs {
   /**
@@ -3367,11 +2665,11 @@ export function dialogflowConversationProfileHumanAgentAssistantConfigHumanAgent
     enable_event_based_suggestion: cdktn.booleanToTerraform(struct!.enableEventBasedSuggestion),
     enable_query_suggestion_only: cdktn.booleanToTerraform(struct!.enableQuerySuggestionOnly),
     enable_query_suggestion_when_no_answer: cdktn.booleanToTerraform(struct!.enableQuerySuggestionWhenNoAnswer),
-    conversation_model_config: dialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsConversationModelConfigToTerraform(struct!.conversationModelConfig),
-    conversation_process_config: dialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsConversationProcessConfigToTerraform(struct!.conversationProcessConfig),
+    conversation_model_config: dialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsConversationModelConfigToTerraform(struct!.conversationModelConfig),
+    conversation_process_config: dialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsConversationProcessConfigToTerraform(struct!.conversationProcessConfig),
     query_config: dialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigToTerraform(struct!.queryConfig),
-    suggestion_feature: dialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsSuggestionFeatureToTerraform(struct!.suggestionFeature),
-    suggestion_trigger_settings: dialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsSuggestionTriggerSettingsToTerraform(struct!.suggestionTriggerSettings),
+    suggestion_feature: dialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsSuggestionFeatureToTerraform(struct!.suggestionFeature),
+    suggestion_trigger_settings: dialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsSuggestionTriggerSettingsToTerraform(struct!.suggestionTriggerSettings),
   }
 }
 
@@ -3413,16 +2711,16 @@ export function dialogflowConversationProfileHumanAgentAssistantConfigHumanAgent
       storageClassType: "boolean",
     },
     conversation_model_config: {
-      value: dialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsConversationModelConfigToHclTerraform(struct!.conversationModelConfig),
+      value: dialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsConversationModelConfigToHclTerraform(struct!.conversationModelConfig),
       isBlock: true,
       type: "list",
-      storageClassType: "DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsConversationModelConfigList",
+      storageClassType: "DialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsConversationModelConfigList",
     },
     conversation_process_config: {
-      value: dialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsConversationProcessConfigToHclTerraform(struct!.conversationProcessConfig),
+      value: dialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsConversationProcessConfigToHclTerraform(struct!.conversationProcessConfig),
       isBlock: true,
       type: "list",
-      storageClassType: "DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsConversationProcessConfigList",
+      storageClassType: "DialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsConversationProcessConfigList",
     },
     query_config: {
       value: dialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigToHclTerraform(struct!.queryConfig),
@@ -3431,16 +2729,16 @@ export function dialogflowConversationProfileHumanAgentAssistantConfigHumanAgent
       storageClassType: "DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigList",
     },
     suggestion_feature: {
-      value: dialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsSuggestionFeatureToHclTerraform(struct!.suggestionFeature),
+      value: dialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsSuggestionFeatureToHclTerraform(struct!.suggestionFeature),
       isBlock: true,
       type: "list",
-      storageClassType: "DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsSuggestionFeatureList",
+      storageClassType: "DialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsSuggestionFeatureList",
     },
     suggestion_trigger_settings: {
-      value: dialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsSuggestionTriggerSettingsToHclTerraform(struct!.suggestionTriggerSettings),
+      value: dialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsSuggestionTriggerSettingsToHclTerraform(struct!.suggestionTriggerSettings),
       isBlock: true,
       type: "list",
-      storageClassType: "DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsSuggestionTriggerSettingsList",
+      storageClassType: "DialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsSuggestionTriggerSettingsList",
     },
   };
 
@@ -3627,7 +2925,7 @@ export class DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSug
   }
 
   // conversation_model_config - computed: false, optional: true, required: false
-  private _conversationModelConfig = new DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsConversationModelConfigOutputReference(this, "conversation_model_config");
+  private _conversationModelConfig = new DialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsConversationModelConfigOutputReference(this, "conversation_model_config");
   public get conversationModelConfig() {
     return this._conversationModelConfig;
   }
@@ -3638,12 +2936,12 @@ export class DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSug
     this._conversationModelConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get conversationModelConfigInput() {
+  public get conversationModelConfigInput(): DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsConversationModelConfig | undefined {
     return this._conversationModelConfig.internalValue;
   }
 
   // conversation_process_config - computed: false, optional: true, required: false
-  private _conversationProcessConfig = new DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsConversationProcessConfigOutputReference(this, "conversation_process_config");
+  private _conversationProcessConfig = new DialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsConversationProcessConfigOutputReference(this, "conversation_process_config");
   public get conversationProcessConfig() {
     return this._conversationProcessConfig;
   }
@@ -3654,7 +2952,7 @@ export class DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSug
     this._conversationProcessConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get conversationProcessConfigInput() {
+  public get conversationProcessConfigInput(): DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsConversationProcessConfig | undefined {
     return this._conversationProcessConfig.internalValue;
   }
 
@@ -3675,7 +2973,7 @@ export class DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSug
   }
 
   // suggestion_feature - computed: false, optional: true, required: false
-  private _suggestionFeature = new DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsSuggestionFeatureOutputReference(this, "suggestion_feature");
+  private _suggestionFeature = new DialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsSuggestionFeatureOutputReference(this, "suggestion_feature");
   public get suggestionFeature() {
     return this._suggestionFeature;
   }
@@ -3686,12 +2984,12 @@ export class DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSug
     this._suggestionFeature.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get suggestionFeatureInput() {
+  public get suggestionFeatureInput(): DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsSuggestionFeature | undefined {
     return this._suggestionFeature.internalValue;
   }
 
   // suggestion_trigger_settings - computed: false, optional: true, required: false
-  private _suggestionTriggerSettings = new DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsSuggestionTriggerSettingsOutputReference(this, "suggestion_trigger_settings");
+  private _suggestionTriggerSettings = new DialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsSuggestionTriggerSettingsOutputReference(this, "suggestion_trigger_settings");
   public get suggestionTriggerSettings() {
     return this._suggestionTriggerSettings;
   }
@@ -3702,7 +3000,7 @@ export class DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSug
     this._suggestionTriggerSettings.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get suggestionTriggerSettingsInput() {
+  public get suggestionTriggerSettingsInput(): DialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsSuggestionTriggerSettings | undefined {
     return this._suggestionTriggerSettings.internalValue;
   }
 }
@@ -4055,111 +3353,12 @@ export interface DialogflowConversationProfileHumanAgentAssistantConfigNotificat
   readonly topic?: string;
 }
 
-export function dialogflowConversationProfileHumanAgentAssistantConfigNotificationConfigToTerraform(struct?: DialogflowConversationProfileHumanAgentAssistantConfigNotificationConfigOutputReference | DialogflowConversationProfileHumanAgentAssistantConfigNotificationConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    message_format: cdktn.stringToTerraform(struct!.messageFormat),
-    topic: cdktn.stringToTerraform(struct!.topic),
-  }
+export function dialogflowConversationProfileHumanAgentAssistantConfigNotificationConfigToTerraform(struct?: DialogflowConversationProfileNotificationConfigOutputReference | DialogflowConversationProfileHumanAgentAssistantConfigNotificationConfig): any {
+  return dialogflowConversationProfileNotificationConfigToTerraform(struct);
 }
 
-
-export function dialogflowConversationProfileHumanAgentAssistantConfigNotificationConfigToHclTerraform(struct?: DialogflowConversationProfileHumanAgentAssistantConfigNotificationConfigOutputReference | DialogflowConversationProfileHumanAgentAssistantConfigNotificationConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    message_format: {
-      value: cdktn.stringToHclTerraform(struct!.messageFormat),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    topic: {
-      value: cdktn.stringToHclTerraform(struct!.topic),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DialogflowConversationProfileHumanAgentAssistantConfigNotificationConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DialogflowConversationProfileHumanAgentAssistantConfigNotificationConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._messageFormat !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.messageFormat = this._messageFormat;
-    }
-    if (this._topic !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.topic = this._topic;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DialogflowConversationProfileHumanAgentAssistantConfigNotificationConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._messageFormat = undefined;
-      this._topic = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._messageFormat = value.messageFormat;
-      this._topic = value.topic;
-    }
-  }
-
-  // message_format - computed: false, optional: true, required: false
-  private _messageFormat?: string; 
-  public get messageFormat() {
-    return this.getStringAttribute('message_format');
-  }
-  public set messageFormat(value: string) {
-    this._messageFormat = value;
-  }
-  public resetMessageFormat() {
-    this._messageFormat = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get messageFormatInput() {
-    return this._messageFormat;
-  }
-
-  // topic - computed: false, optional: true, required: false
-  private _topic?: string; 
-  public get topic() {
-    return this.getStringAttribute('topic');
-  }
-  public set topic(value: string) {
-    this._topic = value;
-  }
-  public resetTopic() {
-    this._topic = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get topicInput() {
-    return this._topic;
-  }
+export function dialogflowConversationProfileHumanAgentAssistantConfigNotificationConfigToHclTerraform(struct?: DialogflowConversationProfileNotificationConfigOutputReference | DialogflowConversationProfileHumanAgentAssistantConfigNotificationConfig): any {
+  return dialogflowConversationProfileNotificationConfigToHclTerraform(struct);
 }
 export interface DialogflowConversationProfileHumanAgentAssistantConfig {
   /**
@@ -4197,7 +3396,7 @@ export function dialogflowConversationProfileHumanAgentAssistantConfigToTerrafor
     end_user_suggestion_config: dialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigToTerraform(struct!.endUserSuggestionConfig),
     human_agent_suggestion_config: dialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigToTerraform(struct!.humanAgentSuggestionConfig),
     message_analysis_config: dialogflowConversationProfileHumanAgentAssistantConfigMessageAnalysisConfigToTerraform(struct!.messageAnalysisConfig),
-    notification_config: dialogflowConversationProfileHumanAgentAssistantConfigNotificationConfigToTerraform(struct!.notificationConfig),
+    notification_config: dialogflowConversationProfileNotificationConfigToTerraform(struct!.notificationConfig),
   }
 }
 
@@ -4227,10 +3426,10 @@ export function dialogflowConversationProfileHumanAgentAssistantConfigToHclTerra
       storageClassType: "DialogflowConversationProfileHumanAgentAssistantConfigMessageAnalysisConfigList",
     },
     notification_config: {
-      value: dialogflowConversationProfileHumanAgentAssistantConfigNotificationConfigToHclTerraform(struct!.notificationConfig),
+      value: dialogflowConversationProfileNotificationConfigToHclTerraform(struct!.notificationConfig),
       isBlock: true,
       type: "list",
-      storageClassType: "DialogflowConversationProfileHumanAgentAssistantConfigNotificationConfigList",
+      storageClassType: "DialogflowConversationProfileNotificationConfigList",
     },
   };
 
@@ -4337,7 +3536,7 @@ export class DialogflowConversationProfileHumanAgentAssistantConfigOutputReferen
   }
 
   // notification_config - computed: false, optional: true, required: false
-  private _notificationConfig = new DialogflowConversationProfileHumanAgentAssistantConfigNotificationConfigOutputReference(this, "notification_config");
+  private _notificationConfig = new DialogflowConversationProfileNotificationConfigOutputReference(this, "notification_config");
   public get notificationConfig() {
     return this._notificationConfig;
   }
@@ -4348,7 +3547,7 @@ export class DialogflowConversationProfileHumanAgentAssistantConfigOutputReferen
     this._notificationConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get notificationConfigInput() {
+  public get notificationConfigInput(): DialogflowConversationProfileHumanAgentAssistantConfigNotificationConfig | undefined {
     return this._notificationConfig.internalValue;
   }
 }
@@ -4622,111 +3821,12 @@ export interface DialogflowConversationProfileNewMessageEventNotificationConfig 
   readonly topic?: string;
 }
 
-export function dialogflowConversationProfileNewMessageEventNotificationConfigToTerraform(struct?: DialogflowConversationProfileNewMessageEventNotificationConfigOutputReference | DialogflowConversationProfileNewMessageEventNotificationConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    message_format: cdktn.stringToTerraform(struct!.messageFormat),
-    topic: cdktn.stringToTerraform(struct!.topic),
-  }
+export function dialogflowConversationProfileNewMessageEventNotificationConfigToTerraform(struct?: DialogflowConversationProfileNotificationConfigOutputReference | DialogflowConversationProfileNewMessageEventNotificationConfig): any {
+  return dialogflowConversationProfileNotificationConfigToTerraform(struct);
 }
 
-
-export function dialogflowConversationProfileNewMessageEventNotificationConfigToHclTerraform(struct?: DialogflowConversationProfileNewMessageEventNotificationConfigOutputReference | DialogflowConversationProfileNewMessageEventNotificationConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    message_format: {
-      value: cdktn.stringToHclTerraform(struct!.messageFormat),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    topic: {
-      value: cdktn.stringToHclTerraform(struct!.topic),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DialogflowConversationProfileNewMessageEventNotificationConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DialogflowConversationProfileNewMessageEventNotificationConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._messageFormat !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.messageFormat = this._messageFormat;
-    }
-    if (this._topic !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.topic = this._topic;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DialogflowConversationProfileNewMessageEventNotificationConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._messageFormat = undefined;
-      this._topic = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._messageFormat = value.messageFormat;
-      this._topic = value.topic;
-    }
-  }
-
-  // message_format - computed: false, optional: true, required: false
-  private _messageFormat?: string; 
-  public get messageFormat() {
-    return this.getStringAttribute('message_format');
-  }
-  public set messageFormat(value: string) {
-    this._messageFormat = value;
-  }
-  public resetMessageFormat() {
-    this._messageFormat = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get messageFormatInput() {
-    return this._messageFormat;
-  }
-
-  // topic - computed: false, optional: true, required: false
-  private _topic?: string; 
-  public get topic() {
-    return this.getStringAttribute('topic');
-  }
-  public set topic(value: string) {
-    this._topic = value;
-  }
-  public resetTopic() {
-    this._topic = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get topicInput() {
-    return this._topic;
-  }
+export function dialogflowConversationProfileNewMessageEventNotificationConfigToHclTerraform(struct?: DialogflowConversationProfileNotificationConfigOutputReference | DialogflowConversationProfileNewMessageEventNotificationConfig): any {
+  return dialogflowConversationProfileNotificationConfigToHclTerraform(struct);
 }
 export interface DialogflowConversationProfileNewRecognitionResultNotificationConfig {
   /**
@@ -4746,111 +3846,12 @@ export interface DialogflowConversationProfileNewRecognitionResultNotificationCo
   readonly topic?: string;
 }
 
-export function dialogflowConversationProfileNewRecognitionResultNotificationConfigToTerraform(struct?: DialogflowConversationProfileNewRecognitionResultNotificationConfigOutputReference | DialogflowConversationProfileNewRecognitionResultNotificationConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    message_format: cdktn.stringToTerraform(struct!.messageFormat),
-    topic: cdktn.stringToTerraform(struct!.topic),
-  }
+export function dialogflowConversationProfileNewRecognitionResultNotificationConfigToTerraform(struct?: DialogflowConversationProfileNotificationConfigOutputReference | DialogflowConversationProfileNewRecognitionResultNotificationConfig): any {
+  return dialogflowConversationProfileNotificationConfigToTerraform(struct);
 }
 
-
-export function dialogflowConversationProfileNewRecognitionResultNotificationConfigToHclTerraform(struct?: DialogflowConversationProfileNewRecognitionResultNotificationConfigOutputReference | DialogflowConversationProfileNewRecognitionResultNotificationConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    message_format: {
-      value: cdktn.stringToHclTerraform(struct!.messageFormat),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    topic: {
-      value: cdktn.stringToHclTerraform(struct!.topic),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DialogflowConversationProfileNewRecognitionResultNotificationConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DialogflowConversationProfileNewRecognitionResultNotificationConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._messageFormat !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.messageFormat = this._messageFormat;
-    }
-    if (this._topic !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.topic = this._topic;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DialogflowConversationProfileNewRecognitionResultNotificationConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._messageFormat = undefined;
-      this._topic = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._messageFormat = value.messageFormat;
-      this._topic = value.topic;
-    }
-  }
-
-  // message_format - computed: false, optional: true, required: false
-  private _messageFormat?: string; 
-  public get messageFormat() {
-    return this.getStringAttribute('message_format');
-  }
-  public set messageFormat(value: string) {
-    this._messageFormat = value;
-  }
-  public resetMessageFormat() {
-    this._messageFormat = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get messageFormatInput() {
-    return this._messageFormat;
-  }
-
-  // topic - computed: false, optional: true, required: false
-  private _topic?: string; 
-  public get topic() {
-    return this.getStringAttribute('topic');
-  }
-  public set topic(value: string) {
-    this._topic = value;
-  }
-  public resetTopic() {
-    this._topic = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get topicInput() {
-    return this._topic;
-  }
+export function dialogflowConversationProfileNewRecognitionResultNotificationConfigToHclTerraform(struct?: DialogflowConversationProfileNotificationConfigOutputReference | DialogflowConversationProfileNewRecognitionResultNotificationConfig): any {
+  return dialogflowConversationProfileNotificationConfigToHclTerraform(struct);
 }
 export interface DialogflowConversationProfileNotificationConfig {
   /**
@@ -6341,7 +5342,7 @@ export class DialogflowConversationProfile extends cdktn.TerraformResource {
   }
 
   // new_message_event_notification_config - computed: false, optional: true, required: false
-  private _newMessageEventNotificationConfig = new DialogflowConversationProfileNewMessageEventNotificationConfigOutputReference(this, "new_message_event_notification_config");
+  private _newMessageEventNotificationConfig = new DialogflowConversationProfileNotificationConfigOutputReference(this, "new_message_event_notification_config");
   public get newMessageEventNotificationConfig() {
     return this._newMessageEventNotificationConfig;
   }
@@ -6352,12 +5353,12 @@ export class DialogflowConversationProfile extends cdktn.TerraformResource {
     this._newMessageEventNotificationConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get newMessageEventNotificationConfigInput() {
+  public get newMessageEventNotificationConfigInput(): DialogflowConversationProfileNewMessageEventNotificationConfig | undefined {
     return this._newMessageEventNotificationConfig.internalValue;
   }
 
   // new_recognition_result_notification_config - computed: false, optional: true, required: false
-  private _newRecognitionResultNotificationConfig = new DialogflowConversationProfileNewRecognitionResultNotificationConfigOutputReference(this, "new_recognition_result_notification_config");
+  private _newRecognitionResultNotificationConfig = new DialogflowConversationProfileNotificationConfigOutputReference(this, "new_recognition_result_notification_config");
   public get newRecognitionResultNotificationConfig() {
     return this._newRecognitionResultNotificationConfig;
   }
@@ -6368,7 +5369,7 @@ export class DialogflowConversationProfile extends cdktn.TerraformResource {
     this._newRecognitionResultNotificationConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get newRecognitionResultNotificationConfigInput() {
+  public get newRecognitionResultNotificationConfigInput(): DialogflowConversationProfileNewRecognitionResultNotificationConfig | undefined {
     return this._newRecognitionResultNotificationConfig.internalValue;
   }
 
@@ -6454,8 +5455,8 @@ export class DialogflowConversationProfile extends cdktn.TerraformResource {
       human_agent_assistant_config: dialogflowConversationProfileHumanAgentAssistantConfigToTerraform(this._humanAgentAssistantConfig.internalValue),
       human_agent_handoff_config: dialogflowConversationProfileHumanAgentHandoffConfigToTerraform(this._humanAgentHandoffConfig.internalValue),
       logging_config: dialogflowConversationProfileLoggingConfigToTerraform(this._loggingConfig.internalValue),
-      new_message_event_notification_config: dialogflowConversationProfileNewMessageEventNotificationConfigToTerraform(this._newMessageEventNotificationConfig.internalValue),
-      new_recognition_result_notification_config: dialogflowConversationProfileNewRecognitionResultNotificationConfigToTerraform(this._newRecognitionResultNotificationConfig.internalValue),
+      new_message_event_notification_config: dialogflowConversationProfileNotificationConfigToTerraform(this._newMessageEventNotificationConfig.internalValue),
+      new_recognition_result_notification_config: dialogflowConversationProfileNotificationConfigToTerraform(this._newRecognitionResultNotificationConfig.internalValue),
       notification_config: dialogflowConversationProfileNotificationConfigToTerraform(this._notificationConfig.internalValue),
       stt_config: dialogflowConversationProfileSttConfigToTerraform(this._sttConfig.internalValue),
       timeouts: dialogflowConversationProfileTimeoutsToTerraform(this._timeouts.internalValue),
@@ -6538,16 +5539,16 @@ export class DialogflowConversationProfile extends cdktn.TerraformResource {
         storageClassType: "DialogflowConversationProfileLoggingConfigList",
       },
       new_message_event_notification_config: {
-        value: dialogflowConversationProfileNewMessageEventNotificationConfigToHclTerraform(this._newMessageEventNotificationConfig.internalValue),
+        value: dialogflowConversationProfileNotificationConfigToHclTerraform(this._newMessageEventNotificationConfig.internalValue),
         isBlock: true,
         type: "list",
-        storageClassType: "DialogflowConversationProfileNewMessageEventNotificationConfigList",
+        storageClassType: "DialogflowConversationProfileNotificationConfigList",
       },
       new_recognition_result_notification_config: {
-        value: dialogflowConversationProfileNewRecognitionResultNotificationConfigToHclTerraform(this._newRecognitionResultNotificationConfig.internalValue),
+        value: dialogflowConversationProfileNotificationConfigToHclTerraform(this._newRecognitionResultNotificationConfig.internalValue),
         isBlock: true,
         type: "list",
-        storageClassType: "DialogflowConversationProfileNewRecognitionResultNotificationConfigList",
+        storageClassType: "DialogflowConversationProfileNotificationConfigList",
       },
       notification_config: {
         value: dialogflowConversationProfileNotificationConfigToHclTerraform(this._notificationConfig.internalValue),

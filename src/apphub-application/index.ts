@@ -237,79 +237,12 @@ export interface ApphubApplicationAttributesCriticality {
   readonly type: string;
 }
 
-export function apphubApplicationAttributesCriticalityToTerraform(struct?: ApphubApplicationAttributesCriticalityOutputReference | ApphubApplicationAttributesCriticality): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    type: cdktn.stringToTerraform(struct!.type),
-  }
+export function apphubApplicationAttributesCriticalityToTerraform(struct?: ApphubApplicationScopeOutputReference | ApphubApplicationAttributesCriticality): any {
+  return apphubApplicationScopeToTerraform(struct);
 }
 
-
-export function apphubApplicationAttributesCriticalityToHclTerraform(struct?: ApphubApplicationAttributesCriticalityOutputReference | ApphubApplicationAttributesCriticality): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    type: {
-      value: cdktn.stringToHclTerraform(struct!.type),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ApphubApplicationAttributesCriticalityOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ApphubApplicationAttributesCriticality | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._type !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.type = this._type;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ApphubApplicationAttributesCriticality | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._type = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._type = value.type;
-    }
-  }
-
-  // type - computed: false, optional: false, required: true
-  private _type?: string; 
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-  public set type(value: string) {
-    this._type = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typeInput() {
-    return this._type;
-  }
+export function apphubApplicationAttributesCriticalityToHclTerraform(struct?: ApphubApplicationScopeOutputReference | ApphubApplicationAttributesCriticality): any {
+  return apphubApplicationScopeToHclTerraform(struct);
 }
 export interface ApphubApplicationAttributesDeveloperOwners {
   /**
@@ -327,139 +260,11 @@ export interface ApphubApplicationAttributesDeveloperOwners {
 }
 
 export function apphubApplicationAttributesDeveloperOwnersToTerraform(struct?: ApphubApplicationAttributesDeveloperOwners | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    display_name: cdktn.stringToTerraform(struct!.displayName),
-    email: cdktn.stringToTerraform(struct!.email),
-  }
+  return apphubApplicationAttributesBusinessOwnersToTerraform(struct);
 }
-
 
 export function apphubApplicationAttributesDeveloperOwnersToHclTerraform(struct?: ApphubApplicationAttributesDeveloperOwners | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    display_name: {
-      value: cdktn.stringToHclTerraform(struct!.displayName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    email: {
-      value: cdktn.stringToHclTerraform(struct!.email),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ApphubApplicationAttributesDeveloperOwnersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): ApphubApplicationAttributesDeveloperOwners | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._displayName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.displayName = this._displayName;
-    }
-    if (this._email !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.email = this._email;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ApphubApplicationAttributesDeveloperOwners | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._displayName = undefined;
-      this._email = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._displayName = value.displayName;
-      this._email = value.email;
-    }
-  }
-
-  // display_name - computed: false, optional: true, required: false
-  private _displayName?: string; 
-  public get displayName() {
-    return this.getStringAttribute('display_name');
-  }
-  public set displayName(value: string) {
-    this._displayName = value;
-  }
-  public resetDisplayName() {
-    this._displayName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get displayNameInput() {
-    return this._displayName;
-  }
-
-  // email - computed: false, optional: false, required: true
-  private _email?: string; 
-  public get email() {
-    return this.getStringAttribute('email');
-  }
-  public set email(value: string) {
-    this._email = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get emailInput() {
-    return this._email;
-  }
-}
-
-export class ApphubApplicationAttributesDeveloperOwnersList extends cdktn.ComplexList {
-  public internalValue? : ApphubApplicationAttributesDeveloperOwners[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): ApphubApplicationAttributesDeveloperOwnersOutputReference {
-    return new ApphubApplicationAttributesDeveloperOwnersOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return apphubApplicationAttributesBusinessOwnersToHclTerraform(struct);
 }
 export interface ApphubApplicationAttributesEnvironment {
   /**
@@ -470,79 +275,12 @@ export interface ApphubApplicationAttributesEnvironment {
   readonly type: string;
 }
 
-export function apphubApplicationAttributesEnvironmentToTerraform(struct?: ApphubApplicationAttributesEnvironmentOutputReference | ApphubApplicationAttributesEnvironment): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    type: cdktn.stringToTerraform(struct!.type),
-  }
+export function apphubApplicationAttributesEnvironmentToTerraform(struct?: ApphubApplicationScopeOutputReference | ApphubApplicationAttributesEnvironment): any {
+  return apphubApplicationScopeToTerraform(struct);
 }
 
-
-export function apphubApplicationAttributesEnvironmentToHclTerraform(struct?: ApphubApplicationAttributesEnvironmentOutputReference | ApphubApplicationAttributesEnvironment): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    type: {
-      value: cdktn.stringToHclTerraform(struct!.type),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ApphubApplicationAttributesEnvironmentOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ApphubApplicationAttributesEnvironment | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._type !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.type = this._type;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ApphubApplicationAttributesEnvironment | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._type = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._type = value.type;
-    }
-  }
-
-  // type - computed: false, optional: false, required: true
-  private _type?: string; 
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-  public set type(value: string) {
-    this._type = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typeInput() {
-    return this._type;
-  }
+export function apphubApplicationAttributesEnvironmentToHclTerraform(struct?: ApphubApplicationScopeOutputReference | ApphubApplicationAttributesEnvironment): any {
+  return apphubApplicationScopeToHclTerraform(struct);
 }
 export interface ApphubApplicationAttributesOperatorOwners {
   /**
@@ -560,139 +298,11 @@ export interface ApphubApplicationAttributesOperatorOwners {
 }
 
 export function apphubApplicationAttributesOperatorOwnersToTerraform(struct?: ApphubApplicationAttributesOperatorOwners | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    display_name: cdktn.stringToTerraform(struct!.displayName),
-    email: cdktn.stringToTerraform(struct!.email),
-  }
+  return apphubApplicationAttributesBusinessOwnersToTerraform(struct);
 }
-
 
 export function apphubApplicationAttributesOperatorOwnersToHclTerraform(struct?: ApphubApplicationAttributesOperatorOwners | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    display_name: {
-      value: cdktn.stringToHclTerraform(struct!.displayName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    email: {
-      value: cdktn.stringToHclTerraform(struct!.email),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ApphubApplicationAttributesOperatorOwnersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): ApphubApplicationAttributesOperatorOwners | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._displayName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.displayName = this._displayName;
-    }
-    if (this._email !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.email = this._email;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ApphubApplicationAttributesOperatorOwners | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._displayName = undefined;
-      this._email = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._displayName = value.displayName;
-      this._email = value.email;
-    }
-  }
-
-  // display_name - computed: false, optional: true, required: false
-  private _displayName?: string; 
-  public get displayName() {
-    return this.getStringAttribute('display_name');
-  }
-  public set displayName(value: string) {
-    this._displayName = value;
-  }
-  public resetDisplayName() {
-    this._displayName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get displayNameInput() {
-    return this._displayName;
-  }
-
-  // email - computed: false, optional: false, required: true
-  private _email?: string; 
-  public get email() {
-    return this.getStringAttribute('email');
-  }
-  public set email(value: string) {
-    this._email = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get emailInput() {
-    return this._email;
-  }
-}
-
-export class ApphubApplicationAttributesOperatorOwnersList extends cdktn.ComplexList {
-  public internalValue? : ApphubApplicationAttributesOperatorOwners[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): ApphubApplicationAttributesOperatorOwnersOutputReference {
-    return new ApphubApplicationAttributesOperatorOwnersOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return apphubApplicationAttributesBusinessOwnersToHclTerraform(struct);
 }
 export interface ApphubApplicationAttributes {
   /**
@@ -734,10 +344,10 @@ export function apphubApplicationAttributesToTerraform(struct?: ApphubApplicatio
   }
   return {
     business_owners: cdktn.listMapper(apphubApplicationAttributesBusinessOwnersToTerraform, true)(struct!.businessOwners),
-    criticality: apphubApplicationAttributesCriticalityToTerraform(struct!.criticality),
-    developer_owners: cdktn.listMapper(apphubApplicationAttributesDeveloperOwnersToTerraform, true)(struct!.developerOwners),
-    environment: apphubApplicationAttributesEnvironmentToTerraform(struct!.environment),
-    operator_owners: cdktn.listMapper(apphubApplicationAttributesOperatorOwnersToTerraform, true)(struct!.operatorOwners),
+    criticality: apphubApplicationScopeToTerraform(struct!.criticality),
+    developer_owners: cdktn.listMapper(apphubApplicationAttributesBusinessOwnersToTerraform, true)(struct!.developerOwners),
+    environment: apphubApplicationScopeToTerraform(struct!.environment),
+    operator_owners: cdktn.listMapper(apphubApplicationAttributesBusinessOwnersToTerraform, true)(struct!.operatorOwners),
   }
 }
 
@@ -755,28 +365,28 @@ export function apphubApplicationAttributesToHclTerraform(struct?: ApphubApplica
       storageClassType: "ApphubApplicationAttributesBusinessOwnersList",
     },
     criticality: {
-      value: apphubApplicationAttributesCriticalityToHclTerraform(struct!.criticality),
+      value: apphubApplicationScopeToHclTerraform(struct!.criticality),
       isBlock: true,
       type: "list",
-      storageClassType: "ApphubApplicationAttributesCriticalityList",
+      storageClassType: "ApphubApplicationScopeList",
     },
     developer_owners: {
-      value: cdktn.listMapperHcl(apphubApplicationAttributesDeveloperOwnersToHclTerraform, true)(struct!.developerOwners),
+      value: cdktn.listMapperHcl(apphubApplicationAttributesBusinessOwnersToHclTerraform, true)(struct!.developerOwners),
       isBlock: true,
       type: "list",
-      storageClassType: "ApphubApplicationAttributesDeveloperOwnersList",
+      storageClassType: "ApphubApplicationAttributesBusinessOwnersList",
     },
     environment: {
-      value: apphubApplicationAttributesEnvironmentToHclTerraform(struct!.environment),
+      value: apphubApplicationScopeToHclTerraform(struct!.environment),
       isBlock: true,
       type: "list",
-      storageClassType: "ApphubApplicationAttributesEnvironmentList",
+      storageClassType: "ApphubApplicationScopeList",
     },
     operator_owners: {
-      value: cdktn.listMapperHcl(apphubApplicationAttributesOperatorOwnersToHclTerraform, true)(struct!.operatorOwners),
+      value: cdktn.listMapperHcl(apphubApplicationAttributesBusinessOwnersToHclTerraform, true)(struct!.operatorOwners),
       isBlock: true,
       type: "list",
-      storageClassType: "ApphubApplicationAttributesOperatorOwnersList",
+      storageClassType: "ApphubApplicationAttributesBusinessOwnersList",
     },
   };
 
@@ -857,7 +467,7 @@ export class ApphubApplicationAttributesOutputReference extends cdktn.ComplexObj
   }
 
   // criticality - computed: false, optional: true, required: false
-  private _criticality = new ApphubApplicationAttributesCriticalityOutputReference(this, "criticality");
+  private _criticality = new ApphubApplicationScopeOutputReference(this, "criticality");
   public get criticality() {
     return this._criticality;
   }
@@ -868,12 +478,12 @@ export class ApphubApplicationAttributesOutputReference extends cdktn.ComplexObj
     this._criticality.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get criticalityInput() {
+  public get criticalityInput(): ApphubApplicationAttributesCriticality | undefined {
     return this._criticality.internalValue;
   }
 
   // developer_owners - computed: false, optional: true, required: false
-  private _developerOwners = new ApphubApplicationAttributesDeveloperOwnersList(this, "developer_owners", false);
+  private _developerOwners = new ApphubApplicationAttributesBusinessOwnersList(this, "developer_owners", false);
   public get developerOwners() {
     return this._developerOwners;
   }
@@ -884,12 +494,12 @@ export class ApphubApplicationAttributesOutputReference extends cdktn.ComplexObj
     this._developerOwners.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get developerOwnersInput() {
+  public get developerOwnersInput(): ApphubApplicationAttributesDeveloperOwners[] | cdktn.IResolvable | undefined {
     return this._developerOwners.internalValue;
   }
 
   // environment - computed: false, optional: true, required: false
-  private _environment = new ApphubApplicationAttributesEnvironmentOutputReference(this, "environment");
+  private _environment = new ApphubApplicationScopeOutputReference(this, "environment");
   public get environment() {
     return this._environment;
   }
@@ -900,12 +510,12 @@ export class ApphubApplicationAttributesOutputReference extends cdktn.ComplexObj
     this._environment.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get environmentInput() {
+  public get environmentInput(): ApphubApplicationAttributesEnvironment | undefined {
     return this._environment.internalValue;
   }
 
   // operator_owners - computed: false, optional: true, required: false
-  private _operatorOwners = new ApphubApplicationAttributesOperatorOwnersList(this, "operator_owners", false);
+  private _operatorOwners = new ApphubApplicationAttributesBusinessOwnersList(this, "operator_owners", false);
   public get operatorOwners() {
     return this._operatorOwners;
   }
@@ -916,7 +526,7 @@ export class ApphubApplicationAttributesOutputReference extends cdktn.ComplexObj
     this._operatorOwners.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get operatorOwnersInput() {
+  public get operatorOwnersInput(): ApphubApplicationAttributesOperatorOwners[] | cdktn.IResolvable | undefined {
     return this._operatorOwners.internalValue;
   }
 }

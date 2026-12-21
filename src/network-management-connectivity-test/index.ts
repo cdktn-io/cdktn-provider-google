@@ -631,82 +631,12 @@ export interface NetworkManagementConnectivityTestSourceAppEngineVersion {
   readonly uri?: string;
 }
 
-export function networkManagementConnectivityTestSourceAppEngineVersionToTerraform(struct?: NetworkManagementConnectivityTestSourceAppEngineVersionOutputReference | NetworkManagementConnectivityTestSourceAppEngineVersion): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    uri: cdktn.stringToTerraform(struct!.uri),
-  }
+export function networkManagementConnectivityTestSourceAppEngineVersionToTerraform(struct?: NetworkManagementConnectivityTestSourceCloudFunctionOutputReference | NetworkManagementConnectivityTestSourceAppEngineVersion): any {
+  return networkManagementConnectivityTestSourceCloudFunctionToTerraform(struct);
 }
 
-
-export function networkManagementConnectivityTestSourceAppEngineVersionToHclTerraform(struct?: NetworkManagementConnectivityTestSourceAppEngineVersionOutputReference | NetworkManagementConnectivityTestSourceAppEngineVersion): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    uri: {
-      value: cdktn.stringToHclTerraform(struct!.uri),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class NetworkManagementConnectivityTestSourceAppEngineVersionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): NetworkManagementConnectivityTestSourceAppEngineVersion | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._uri !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.uri = this._uri;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: NetworkManagementConnectivityTestSourceAppEngineVersion | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._uri = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._uri = value.uri;
-    }
-  }
-
-  // uri - computed: false, optional: true, required: false
-  private _uri?: string; 
-  public get uri() {
-    return this.getStringAttribute('uri');
-  }
-  public set uri(value: string) {
-    this._uri = value;
-  }
-  public resetUri() {
-    this._uri = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get uriInput() {
-    return this._uri;
-  }
+export function networkManagementConnectivityTestSourceAppEngineVersionToHclTerraform(struct?: NetworkManagementConnectivityTestSourceCloudFunctionOutputReference | NetworkManagementConnectivityTestSourceAppEngineVersion): any {
+  return networkManagementConnectivityTestSourceCloudFunctionToHclTerraform(struct);
 }
 export interface NetworkManagementConnectivityTestSourceCloudFunction {
   /**
@@ -803,82 +733,12 @@ export interface NetworkManagementConnectivityTestSourceCloudRunRevision {
   readonly uri?: string;
 }
 
-export function networkManagementConnectivityTestSourceCloudRunRevisionToTerraform(struct?: NetworkManagementConnectivityTestSourceCloudRunRevisionOutputReference | NetworkManagementConnectivityTestSourceCloudRunRevision): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    uri: cdktn.stringToTerraform(struct!.uri),
-  }
+export function networkManagementConnectivityTestSourceCloudRunRevisionToTerraform(struct?: NetworkManagementConnectivityTestSourceCloudFunctionOutputReference | NetworkManagementConnectivityTestSourceCloudRunRevision): any {
+  return networkManagementConnectivityTestSourceCloudFunctionToTerraform(struct);
 }
 
-
-export function networkManagementConnectivityTestSourceCloudRunRevisionToHclTerraform(struct?: NetworkManagementConnectivityTestSourceCloudRunRevisionOutputReference | NetworkManagementConnectivityTestSourceCloudRunRevision): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    uri: {
-      value: cdktn.stringToHclTerraform(struct!.uri),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class NetworkManagementConnectivityTestSourceCloudRunRevisionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): NetworkManagementConnectivityTestSourceCloudRunRevision | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._uri !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.uri = this._uri;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: NetworkManagementConnectivityTestSourceCloudRunRevision | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._uri = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._uri = value.uri;
-    }
-  }
-
-  // uri - computed: false, optional: true, required: false
-  private _uri?: string; 
-  public get uri() {
-    return this.getStringAttribute('uri');
-  }
-  public set uri(value: string) {
-    this._uri = value;
-  }
-  public resetUri() {
-    this._uri = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get uriInput() {
-    return this._uri;
-  }
+export function networkManagementConnectivityTestSourceCloudRunRevisionToHclTerraform(struct?: NetworkManagementConnectivityTestSourceCloudFunctionOutputReference | NetworkManagementConnectivityTestSourceCloudRunRevision): any {
+  return networkManagementConnectivityTestSourceCloudFunctionToHclTerraform(struct);
 }
 export interface NetworkManagementConnectivityTestSource {
   /**
@@ -972,9 +832,9 @@ export function networkManagementConnectivityTestSourceToTerraform(struct?: Netw
     network_type: cdktn.stringToTerraform(struct!.networkType),
     port: cdktn.numberToTerraform(struct!.port),
     project_id: cdktn.stringToTerraform(struct!.projectId),
-    app_engine_version: networkManagementConnectivityTestSourceAppEngineVersionToTerraform(struct!.appEngineVersion),
+    app_engine_version: networkManagementConnectivityTestSourceCloudFunctionToTerraform(struct!.appEngineVersion),
     cloud_function: networkManagementConnectivityTestSourceCloudFunctionToTerraform(struct!.cloudFunction),
-    cloud_run_revision: networkManagementConnectivityTestSourceCloudRunRevisionToTerraform(struct!.cloudRunRevision),
+    cloud_run_revision: networkManagementConnectivityTestSourceCloudFunctionToTerraform(struct!.cloudRunRevision),
   }
 }
 
@@ -1034,10 +894,10 @@ export function networkManagementConnectivityTestSourceToHclTerraform(struct?: N
       storageClassType: "string",
     },
     app_engine_version: {
-      value: networkManagementConnectivityTestSourceAppEngineVersionToHclTerraform(struct!.appEngineVersion),
+      value: networkManagementConnectivityTestSourceCloudFunctionToHclTerraform(struct!.appEngineVersion),
       isBlock: true,
       type: "list",
-      storageClassType: "NetworkManagementConnectivityTestSourceAppEngineVersionList",
+      storageClassType: "NetworkManagementConnectivityTestSourceCloudFunctionList",
     },
     cloud_function: {
       value: networkManagementConnectivityTestSourceCloudFunctionToHclTerraform(struct!.cloudFunction),
@@ -1046,10 +906,10 @@ export function networkManagementConnectivityTestSourceToHclTerraform(struct?: N
       storageClassType: "NetworkManagementConnectivityTestSourceCloudFunctionList",
     },
     cloud_run_revision: {
-      value: networkManagementConnectivityTestSourceCloudRunRevisionToHclTerraform(struct!.cloudRunRevision),
+      value: networkManagementConnectivityTestSourceCloudFunctionToHclTerraform(struct!.cloudRunRevision),
       isBlock: true,
       type: "list",
-      storageClassType: "NetworkManagementConnectivityTestSourceCloudRunRevisionList",
+      storageClassType: "NetworkManagementConnectivityTestSourceCloudFunctionList",
     },
   };
 
@@ -1278,7 +1138,7 @@ export class NetworkManagementConnectivityTestSourceOutputReference extends cdkt
   }
 
   // app_engine_version - computed: false, optional: true, required: false
-  private _appEngineVersion = new NetworkManagementConnectivityTestSourceAppEngineVersionOutputReference(this, "app_engine_version");
+  private _appEngineVersion = new NetworkManagementConnectivityTestSourceCloudFunctionOutputReference(this, "app_engine_version");
   public get appEngineVersion() {
     return this._appEngineVersion;
   }
@@ -1289,7 +1149,7 @@ export class NetworkManagementConnectivityTestSourceOutputReference extends cdkt
     this._appEngineVersion.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get appEngineVersionInput() {
+  public get appEngineVersionInput(): NetworkManagementConnectivityTestSourceAppEngineVersion | undefined {
     return this._appEngineVersion.internalValue;
   }
 
@@ -1310,7 +1170,7 @@ export class NetworkManagementConnectivityTestSourceOutputReference extends cdkt
   }
 
   // cloud_run_revision - computed: false, optional: true, required: false
-  private _cloudRunRevision = new NetworkManagementConnectivityTestSourceCloudRunRevisionOutputReference(this, "cloud_run_revision");
+  private _cloudRunRevision = new NetworkManagementConnectivityTestSourceCloudFunctionOutputReference(this, "cloud_run_revision");
   public get cloudRunRevision() {
     return this._cloudRunRevision;
   }
@@ -1321,7 +1181,7 @@ export class NetworkManagementConnectivityTestSourceOutputReference extends cdkt
     this._cloudRunRevision.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get cloudRunRevisionInput() {
+  public get cloudRunRevisionInput(): NetworkManagementConnectivityTestSourceCloudRunRevision | undefined {
     return this._cloudRunRevision.internalValue;
   }
 }

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.organizationIamBinding.OrganizationIamBinding.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/organizationiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/resourcemanager/v23/organizationiambinding"
 
 organizationiambinding.NewOrganizationIamBinding(scope Construct, id *string, config OrganizationIamBindingConfig) OrganizationIamBinding
 ```
@@ -462,7 +462,7 @@ func ResetId()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.organizationIamBinding.OrganizationIamBinding.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/organizationiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/resourcemanager/v23/organizationiambinding"
 
 organizationiambinding.OrganizationIamBinding_IsConstruct(x interface{}) *bool
 ```
@@ -494,7 +494,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.organizationIamBinding.OrganizationIamBinding.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/organizationiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/resourcemanager/v23/organizationiambinding"
 
 organizationiambinding.OrganizationIamBinding_IsTerraformElement(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ organizationiambinding.OrganizationIamBinding_IsTerraformElement(x interface{}) 
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.organizationIamBinding.OrganizationIamBinding.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/organizationiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/resourcemanager/v23/organizationiambinding"
 
 organizationiambinding.OrganizationIamBinding_IsTerraformResource(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ organizationiambinding.OrganizationIamBinding_IsTerraformResource(x interface{})
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.organizationIamBinding.OrganizationIamBinding.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/organizationiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/resourcemanager/v23/organizationiambinding"
 
 organizationiambinding.OrganizationIamBinding_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -872,7 +872,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.organizationIamBinding.OrganizationIamBindingCondition.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/organizationiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/resourcemanager/v23/organizationiambinding"
 
 &organizationiambinding.OrganizationIamBindingCondition {
 	Expression: *string,
@@ -932,7 +932,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.organizationIamBinding.OrganizationIamBindingConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/organizationiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/resourcemanager/v23/organizationiambinding"
 
 &organizationiambinding.OrganizationIamBindingConfig {
 	Connection: interface{},
@@ -945,7 +945,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/organizationiamb
 	Members: *[]*string,
 	OrgId: *string,
 	Role: *string,
-	Condition: github.com/cdktn-io/cdktn-provider-google-go/google/v22.organizationIamBinding.OrganizationIamBindingCondition,
+	Condition: github.com/cdktn-io/cdktn-provider-google-go/resourcemanager/v23.organizationIamBinding.OrganizationIamBindingCondition,
 	Id: *string,
 }
 ```
@@ -1113,7 +1113,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.organizationIamBinding.OrganizationIamBindingConditionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/organizationiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/resourcemanager/v23/organizationiambinding"
 
 organizationiambinding.NewOrganizationIamBindingConditionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) OrganizationIamBindingConditionOutputReference
 ```

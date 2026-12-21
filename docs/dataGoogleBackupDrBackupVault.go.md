@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleBackupDrBackupVault.DataGoogleBackupDrBackupVault.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglebackupdrbackupvault"
+import "github.com/cdktn-io/cdktn-provider-google-go/backupdr/v23/datagooglebackupdrbackupvault"
 
 datagooglebackupdrbackupvault.NewDataGoogleBackupDrBackupVault(scope Construct, id *string, config DataGoogleBackupDrBackupVaultConfig) DataGoogleBackupDrBackupVault
 ```
@@ -347,7 +347,7 @@ func ResetProject()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.dataGoogleBackupDrBackupVault.DataGoogleBackupDrBackupVault.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglebackupdrbackupvault"
+import "github.com/cdktn-io/cdktn-provider-google-go/backupdr/v23/datagooglebackupdrbackupvault"
 
 datagooglebackupdrbackupvault.DataGoogleBackupDrBackupVault_IsConstruct(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.dataGoogleBackupDrBackupVault.DataGoogleBackupDrBackupVault.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglebackupdrbackupvault"
+import "github.com/cdktn-io/cdktn-provider-google-go/backupdr/v23/datagooglebackupdrbackupvault"
 
 datagooglebackupdrbackupvault.DataGoogleBackupDrBackupVault_IsTerraformElement(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ datagooglebackupdrbackupvault.DataGoogleBackupDrBackupVault_IsTerraformElement(x
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-google.dataGoogleBackupDrBackupVault.DataGoogleBackupDrBackupVault.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglebackupdrbackupvault"
+import "github.com/cdktn-io/cdktn-provider-google-go/backupdr/v23/datagooglebackupdrbackupvault"
 
 datagooglebackupdrbackupvault.DataGoogleBackupDrBackupVault_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -407,7 +407,7 @@ datagooglebackupdrbackupvault.DataGoogleBackupDrBackupVault_IsTerraformDataSourc
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.dataGoogleBackupDrBackupVault.DataGoogleBackupDrBackupVault.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglebackupdrbackupvault"
+import "github.com/cdktn-io/cdktn-provider-google-go/backupdr/v23/datagooglebackupdrbackupvault"
 
 datagooglebackupdrbackupvault.DataGoogleBackupDrBackupVault_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1010,7 +1010,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dataGoogleBackupDrBackupVault.DataGoogleBackupDrBackupVaultConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglebackupdrbackupvault"
+import "github.com/cdktn-io/cdktn-provider-google-go/backupdr/v23/datagooglebackupdrbackupvault"
 
 &datagooglebackupdrbackupvault.DataGoogleBackupDrBackupVaultConfig {
 	Connection: interface{},
@@ -1175,7 +1175,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dataGoogleBackupDrBackupVault.DataGoogleBackupDrBackupVaultEncryptionConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglebackupdrbackupvault"
+import "github.com/cdktn-io/cdktn-provider-google-go/backupdr/v23/datagooglebackupdrbackupvault"
 
 &datagooglebackupdrbackupvault.DataGoogleBackupDrBackupVaultEncryptionConfig {
 
@@ -1190,7 +1190,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglebackup
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleBackupDrBackupVault.DataGoogleBackupDrBackupVaultEncryptionConfigList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglebackupdrbackupvault"
+import "github.com/cdktn-io/cdktn-provider-google-go/backupdr/v23/datagooglebackupdrbackupvault"
 
 datagooglebackupdrbackupvault.NewDataGoogleBackupDrBackupVaultEncryptionConfigList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataGoogleBackupDrBackupVaultEncryptionConfigList
 ```
@@ -1339,7 +1339,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleBackupDrBackupVault.DataGoogleBackupDrBackupVaultEncryptionConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglebackupdrbackupvault"
+import "github.com/cdktn-io/cdktn-provider-google-go/backupdr/v23/datagooglebackupdrbackupvault"
 
 datagooglebackupdrbackupvault.NewDataGoogleBackupDrBackupVaultEncryptionConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataGoogleBackupDrBackupVaultEncryptionConfigOutputReference
 ```

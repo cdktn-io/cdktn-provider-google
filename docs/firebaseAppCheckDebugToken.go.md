@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.firebaseAppCheckDebugToken.FirebaseAppCheckDebugToken.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/firebaseappcheckdebugtoken"
+import "github.com/cdktn-io/cdktn-provider-google-go/firebaseappcheck/v23/firebaseappcheckdebugtoken"
 
 firebaseappcheckdebugtoken.NewFirebaseAppCheckDebugToken(scope Construct, id *string, config FirebaseAppCheckDebugTokenConfig) FirebaseAppCheckDebugToken
 ```
@@ -476,7 +476,7 @@ func ResetTimeouts()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.firebaseAppCheckDebugToken.FirebaseAppCheckDebugToken.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/firebaseappcheckdebugtoken"
+import "github.com/cdktn-io/cdktn-provider-google-go/firebaseappcheck/v23/firebaseappcheckdebugtoken"
 
 firebaseappcheckdebugtoken.FirebaseAppCheckDebugToken_IsConstruct(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.firebaseAppCheckDebugToken.FirebaseAppCheckDebugToken.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/firebaseappcheckdebugtoken"
+import "github.com/cdktn-io/cdktn-provider-google-go/firebaseappcheck/v23/firebaseappcheckdebugtoken"
 
 firebaseappcheckdebugtoken.FirebaseAppCheckDebugToken_IsTerraformElement(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ firebaseappcheckdebugtoken.FirebaseAppCheckDebugToken_IsTerraformElement(x inter
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.firebaseAppCheckDebugToken.FirebaseAppCheckDebugToken.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/firebaseappcheckdebugtoken"
+import "github.com/cdktn-io/cdktn-provider-google-go/firebaseappcheck/v23/firebaseappcheckdebugtoken"
 
 firebaseappcheckdebugtoken.FirebaseAppCheckDebugToken_IsTerraformResource(x interface{}) *bool
 ```
@@ -536,7 +536,7 @@ firebaseappcheckdebugtoken.FirebaseAppCheckDebugToken_IsTerraformResource(x inte
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.firebaseAppCheckDebugToken.FirebaseAppCheckDebugToken.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/firebaseappcheckdebugtoken"
+import "github.com/cdktn-io/cdktn-provider-google-go/firebaseappcheck/v23/firebaseappcheckdebugtoken"
 
 firebaseappcheckdebugtoken.FirebaseAppCheckDebugToken_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -930,7 +930,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.firebaseAppCheckDebugToken.FirebaseAppCheckDebugTokenConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/firebaseappcheckdebugtoken"
+import "github.com/cdktn-io/cdktn-provider-google-go/firebaseappcheck/v23/firebaseappcheckdebugtoken"
 
 &firebaseappcheckdebugtoken.FirebaseAppCheckDebugTokenConfig {
 	Connection: interface{},
@@ -946,7 +946,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/firebaseappcheck
 	DeletionPolicy: *string,
 	Id: *string,
 	Project: *string,
-	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/google/v22.firebaseAppCheckDebugToken.FirebaseAppCheckDebugTokenTimeouts,
+	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/firebaseappcheck/v23.firebaseAppCheckDebugToken.FirebaseAppCheckDebugTokenTimeouts,
 }
 ```
 
@@ -1159,7 +1159,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.firebaseAppCheckDebugToken.FirebaseAppCheckDebugTokenTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/firebaseappcheckdebugtoken"
+import "github.com/cdktn-io/cdktn-provider-google-go/firebaseappcheck/v23/firebaseappcheckdebugtoken"
 
 &firebaseappcheckdebugtoken.FirebaseAppCheckDebugTokenTimeouts {
 	Create: *string,
@@ -1221,7 +1221,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.firebaseAppCheckDebugToken.FirebaseAppCheckDebugTokenTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/firebaseappcheckdebugtoken"
+import "github.com/cdktn-io/cdktn-provider-google-go/firebaseappcheck/v23/firebaseappcheckdebugtoken"
 
 firebaseappcheckdebugtoken.NewFirebaseAppCheckDebugTokenTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) FirebaseAppCheckDebugTokenTimeoutsOutputReference
 ```

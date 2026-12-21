@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.sccSourceIamMember.SccSourceIamMember.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/sccsourceiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/securitycenter/v23/sccsourceiammember"
 
 sccsourceiammember.NewSccSourceIamMember(scope Construct, id *string, config SccSourceIamMemberConfig) SccSourceIamMember
 ```
@@ -462,7 +462,7 @@ func ResetId()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.sccSourceIamMember.SccSourceIamMember.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/sccsourceiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/securitycenter/v23/sccsourceiammember"
 
 sccsourceiammember.SccSourceIamMember_IsConstruct(x interface{}) *bool
 ```
@@ -494,7 +494,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.sccSourceIamMember.SccSourceIamMember.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/sccsourceiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/securitycenter/v23/sccsourceiammember"
 
 sccsourceiammember.SccSourceIamMember_IsTerraformElement(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ sccsourceiammember.SccSourceIamMember_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.sccSourceIamMember.SccSourceIamMember.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/sccsourceiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/securitycenter/v23/sccsourceiammember"
 
 sccsourceiammember.SccSourceIamMember_IsTerraformResource(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ sccsourceiammember.SccSourceIamMember_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.sccSourceIamMember.SccSourceIamMember.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/sccsourceiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/securitycenter/v23/sccsourceiammember"
 
 sccsourceiammember.SccSourceIamMember_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -894,7 +894,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.sccSourceIamMember.SccSourceIamMemberCondition.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/sccsourceiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/securitycenter/v23/sccsourceiammember"
 
 &sccsourceiammember.SccSourceIamMemberCondition {
 	Expression: *string,
@@ -954,7 +954,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.sccSourceIamMember.SccSourceIamMemberConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/sccsourceiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/securitycenter/v23/sccsourceiammember"
 
 &sccsourceiammember.SccSourceIamMemberConfig {
 	Connection: interface{},
@@ -968,7 +968,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/sccsourceiammemb
 	Organization: *string,
 	Role: *string,
 	Source: *string,
-	Condition: github.com/cdktn-io/cdktn-provider-google-go/google/v22.sccSourceIamMember.SccSourceIamMemberCondition,
+	Condition: github.com/cdktn-io/cdktn-provider-google-go/securitycenter/v23.sccSourceIamMember.SccSourceIamMemberCondition,
 	Id: *string,
 }
 ```
@@ -1147,7 +1147,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.sccSourceIamMember.SccSourceIamMemberConditionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/sccsourceiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/securitycenter/v23/sccsourceiammember"
 
 sccsourceiammember.NewSccSourceIamMemberConditionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SccSourceIamMemberConditionOutputReference
 ```

@@ -387,142 +387,11 @@ export interface ComputeInterconnectApplicationAwareInterconnectBandwidthPercent
 }
 
 export function computeInterconnectApplicationAwareInterconnectBandwidthPercentagePolicyBandwidthPercentageToTerraform(struct?: ComputeInterconnectApplicationAwareInterconnectBandwidthPercentagePolicyBandwidthPercentage | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    percentage: cdktn.numberToTerraform(struct!.percentage),
-    traffic_class: cdktn.stringToTerraform(struct!.trafficClass),
-  }
+  return computeInterconnectApplicationAwareInterconnectShapeAveragePercentageToTerraform(struct);
 }
-
 
 export function computeInterconnectApplicationAwareInterconnectBandwidthPercentagePolicyBandwidthPercentageToHclTerraform(struct?: ComputeInterconnectApplicationAwareInterconnectBandwidthPercentagePolicyBandwidthPercentage | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    percentage: {
-      value: cdktn.numberToHclTerraform(struct!.percentage),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    traffic_class: {
-      value: cdktn.stringToHclTerraform(struct!.trafficClass),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ComputeInterconnectApplicationAwareInterconnectBandwidthPercentagePolicyBandwidthPercentageOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): ComputeInterconnectApplicationAwareInterconnectBandwidthPercentagePolicyBandwidthPercentage | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._percentage !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.percentage = this._percentage;
-    }
-    if (this._trafficClass !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.trafficClass = this._trafficClass;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ComputeInterconnectApplicationAwareInterconnectBandwidthPercentagePolicyBandwidthPercentage | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._percentage = undefined;
-      this._trafficClass = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._percentage = value.percentage;
-      this._trafficClass = value.trafficClass;
-    }
-  }
-
-  // percentage - computed: false, optional: true, required: false
-  private _percentage?: number; 
-  public get percentage() {
-    return this.getNumberAttribute('percentage');
-  }
-  public set percentage(value: number) {
-    this._percentage = value;
-  }
-  public resetPercentage() {
-    this._percentage = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get percentageInput() {
-    return this._percentage;
-  }
-
-  // traffic_class - computed: false, optional: true, required: false
-  private _trafficClass?: string; 
-  public get trafficClass() {
-    return this.getStringAttribute('traffic_class');
-  }
-  public set trafficClass(value: string) {
-    this._trafficClass = value;
-  }
-  public resetTrafficClass() {
-    this._trafficClass = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get trafficClassInput() {
-    return this._trafficClass;
-  }
-}
-
-export class ComputeInterconnectApplicationAwareInterconnectBandwidthPercentagePolicyBandwidthPercentageList extends cdktn.ComplexList {
-  public internalValue? : ComputeInterconnectApplicationAwareInterconnectBandwidthPercentagePolicyBandwidthPercentage[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): ComputeInterconnectApplicationAwareInterconnectBandwidthPercentagePolicyBandwidthPercentageOutputReference {
-    return new ComputeInterconnectApplicationAwareInterconnectBandwidthPercentagePolicyBandwidthPercentageOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return computeInterconnectApplicationAwareInterconnectShapeAveragePercentageToHclTerraform(struct);
 }
 export interface ComputeInterconnectApplicationAwareInterconnectBandwidthPercentagePolicy {
   /**
@@ -539,7 +408,7 @@ export function computeInterconnectApplicationAwareInterconnectBandwidthPercenta
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    bandwidth_percentage: cdktn.listMapper(computeInterconnectApplicationAwareInterconnectBandwidthPercentagePolicyBandwidthPercentageToTerraform, true)(struct!.bandwidthPercentage),
+    bandwidth_percentage: cdktn.listMapper(computeInterconnectApplicationAwareInterconnectShapeAveragePercentageToTerraform, true)(struct!.bandwidthPercentage),
   }
 }
 
@@ -551,10 +420,10 @@ export function computeInterconnectApplicationAwareInterconnectBandwidthPercenta
   }
   const attrs = {
     bandwidth_percentage: {
-      value: cdktn.listMapperHcl(computeInterconnectApplicationAwareInterconnectBandwidthPercentagePolicyBandwidthPercentageToHclTerraform, true)(struct!.bandwidthPercentage),
+      value: cdktn.listMapperHcl(computeInterconnectApplicationAwareInterconnectShapeAveragePercentageToHclTerraform, true)(struct!.bandwidthPercentage),
       isBlock: true,
       type: "list",
-      storageClassType: "ComputeInterconnectApplicationAwareInterconnectBandwidthPercentagePolicyBandwidthPercentageList",
+      storageClassType: "ComputeInterconnectApplicationAwareInterconnectShapeAveragePercentageList",
     },
   };
 
@@ -595,7 +464,7 @@ export class ComputeInterconnectApplicationAwareInterconnectBandwidthPercentageP
   }
 
   // bandwidth_percentage - computed: false, optional: true, required: false
-  private _bandwidthPercentage = new ComputeInterconnectApplicationAwareInterconnectBandwidthPercentagePolicyBandwidthPercentageList(this, "bandwidth_percentage", false);
+  private _bandwidthPercentage = new ComputeInterconnectApplicationAwareInterconnectShapeAveragePercentageList(this, "bandwidth_percentage", false);
   public get bandwidthPercentage() {
     return this._bandwidthPercentage;
   }
@@ -606,7 +475,7 @@ export class ComputeInterconnectApplicationAwareInterconnectBandwidthPercentageP
     this._bandwidthPercentage.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get bandwidthPercentageInput() {
+  public get bandwidthPercentageInput(): ComputeInterconnectApplicationAwareInterconnectBandwidthPercentagePolicyBandwidthPercentage[] | cdktn.IResolvable | undefined {
     return this._bandwidthPercentage.internalValue;
   }
 }

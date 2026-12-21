@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.contactCenterInsightsEncryptionSpec.ContactCenterInsightsEncryptionSpec.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/contactcenterinsightsencryptionspec"
+import "github.com/cdktn-io/cdktn-provider-google-go/contactcenterinsights/v23/contactcenterinsightsencryptionspec"
 
 contactcenterinsightsencryptionspec.NewContactCenterInsightsEncryptionSpec(scope Construct, id *string, config ContactCenterInsightsEncryptionSpecConfig) ContactCenterInsightsEncryptionSpec
 ```
@@ -469,7 +469,7 @@ func ResetTimeouts()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.contactCenterInsightsEncryptionSpec.ContactCenterInsightsEncryptionSpec.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/contactcenterinsightsencryptionspec"
+import "github.com/cdktn-io/cdktn-provider-google-go/contactcenterinsights/v23/contactcenterinsightsencryptionspec"
 
 contactcenterinsightsencryptionspec.ContactCenterInsightsEncryptionSpec_IsConstruct(x interface{}) *bool
 ```
@@ -501,7 +501,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.contactCenterInsightsEncryptionSpec.ContactCenterInsightsEncryptionSpec.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/contactcenterinsightsencryptionspec"
+import "github.com/cdktn-io/cdktn-provider-google-go/contactcenterinsights/v23/contactcenterinsightsencryptionspec"
 
 contactcenterinsightsencryptionspec.ContactCenterInsightsEncryptionSpec_IsTerraformElement(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ contactcenterinsightsencryptionspec.ContactCenterInsightsEncryptionSpec_IsTerraf
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.contactCenterInsightsEncryptionSpec.ContactCenterInsightsEncryptionSpec.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/contactcenterinsightsencryptionspec"
+import "github.com/cdktn-io/cdktn-provider-google-go/contactcenterinsights/v23/contactcenterinsightsencryptionspec"
 
 contactcenterinsightsencryptionspec.ContactCenterInsightsEncryptionSpec_IsTerraformResource(x interface{}) *bool
 ```
@@ -529,7 +529,7 @@ contactcenterinsightsencryptionspec.ContactCenterInsightsEncryptionSpec_IsTerraf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.contactCenterInsightsEncryptionSpec.ContactCenterInsightsEncryptionSpec.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/contactcenterinsightsencryptionspec"
+import "github.com/cdktn-io/cdktn-provider-google-go/contactcenterinsights/v23/contactcenterinsightsencryptionspec"
 
 contactcenterinsightsencryptionspec.ContactCenterInsightsEncryptionSpec_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -868,7 +868,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.contactCenterInsightsEncryptionSpec.ContactCenterInsightsEncryptionSpecConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/contactcenterinsightsencryptionspec"
+import "github.com/cdktn-io/cdktn-provider-google-go/contactcenterinsights/v23/contactcenterinsightsencryptionspec"
 
 &contactcenterinsightsencryptionspec.ContactCenterInsightsEncryptionSpecConfig {
 	Connection: interface{},
@@ -882,7 +882,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/contactcenterins
 	Location: *string,
 	Id: *string,
 	Project: *string,
-	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/google/v22.contactCenterInsightsEncryptionSpec.ContactCenterInsightsEncryptionSpecTimeouts,
+	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/contactcenterinsights/v23.contactCenterInsightsEncryptionSpec.ContactCenterInsightsEncryptionSpecTimeouts,
 }
 ```
 
@@ -1053,7 +1053,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.contactCenterInsightsEncryptionSpec.ContactCenterInsightsEncryptionSpecTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/contactcenterinsightsencryptionspec"
+import "github.com/cdktn-io/cdktn-provider-google-go/contactcenterinsights/v23/contactcenterinsightsencryptionspec"
 
 &contactcenterinsightsencryptionspec.ContactCenterInsightsEncryptionSpecTimeouts {
 	Create: *string,
@@ -1101,7 +1101,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.contactCenterInsightsEncryptionSpec.ContactCenterInsightsEncryptionSpecTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/contactcenterinsightsencryptionspec"
+import "github.com/cdktn-io/cdktn-provider-google-go/contactcenterinsights/v23/contactcenterinsightsencryptionspec"
 
 contactcenterinsightsencryptionspec.NewContactCenterInsightsEncryptionSpecTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ContactCenterInsightsEncryptionSpecTimeoutsOutputReference
 ```

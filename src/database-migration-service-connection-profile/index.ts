@@ -3361,79 +3361,12 @@ export interface DatabaseMigrationServiceConnectionProfilePostgresqlPrivateConne
   readonly privateConnection: string;
 }
 
-export function databaseMigrationServiceConnectionProfilePostgresqlPrivateConnectivityToTerraform(struct?: DatabaseMigrationServiceConnectionProfilePostgresqlPrivateConnectivityOutputReference | DatabaseMigrationServiceConnectionProfilePostgresqlPrivateConnectivity): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    private_connection: cdktn.stringToTerraform(struct!.privateConnection),
-  }
+export function databaseMigrationServiceConnectionProfilePostgresqlPrivateConnectivityToTerraform(struct?: DatabaseMigrationServiceConnectionProfileOraclePrivateConnectivityOutputReference | DatabaseMigrationServiceConnectionProfilePostgresqlPrivateConnectivity): any {
+  return databaseMigrationServiceConnectionProfileOraclePrivateConnectivityToTerraform(struct);
 }
 
-
-export function databaseMigrationServiceConnectionProfilePostgresqlPrivateConnectivityToHclTerraform(struct?: DatabaseMigrationServiceConnectionProfilePostgresqlPrivateConnectivityOutputReference | DatabaseMigrationServiceConnectionProfilePostgresqlPrivateConnectivity): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    private_connection: {
-      value: cdktn.stringToHclTerraform(struct!.privateConnection),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DatabaseMigrationServiceConnectionProfilePostgresqlPrivateConnectivityOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DatabaseMigrationServiceConnectionProfilePostgresqlPrivateConnectivity | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._privateConnection !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.privateConnection = this._privateConnection;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DatabaseMigrationServiceConnectionProfilePostgresqlPrivateConnectivity | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._privateConnection = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._privateConnection = value.privateConnection;
-    }
-  }
-
-  // private_connection - computed: false, optional: false, required: true
-  private _privateConnection?: string; 
-  public get privateConnection() {
-    return this.getStringAttribute('private_connection');
-  }
-  public set privateConnection(value: string) {
-    this._privateConnection = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get privateConnectionInput() {
-    return this._privateConnection;
-  }
+export function databaseMigrationServiceConnectionProfilePostgresqlPrivateConnectivityToHclTerraform(struct?: DatabaseMigrationServiceConnectionProfileOraclePrivateConnectivityOutputReference | DatabaseMigrationServiceConnectionProfilePostgresqlPrivateConnectivity): any {
+  return databaseMigrationServiceConnectionProfileOraclePrivateConnectivityToHclTerraform(struct);
 }
 export interface DatabaseMigrationServiceConnectionProfilePostgresqlSsl {
   /**
@@ -3465,169 +3398,12 @@ export interface DatabaseMigrationServiceConnectionProfilePostgresqlSsl {
   readonly type?: string;
 }
 
-export function databaseMigrationServiceConnectionProfilePostgresqlSslToTerraform(struct?: DatabaseMigrationServiceConnectionProfilePostgresqlSslOutputReference | DatabaseMigrationServiceConnectionProfilePostgresqlSsl): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    ca_certificate: cdktn.stringToTerraform(struct!.caCertificate),
-    client_certificate: cdktn.stringToTerraform(struct!.clientCertificate),
-    client_key: cdktn.stringToTerraform(struct!.clientKey),
-    type: cdktn.stringToTerraform(struct!.type),
-  }
+export function databaseMigrationServiceConnectionProfilePostgresqlSslToTerraform(struct?: DatabaseMigrationServiceConnectionProfileMysqlSslOutputReference | DatabaseMigrationServiceConnectionProfilePostgresqlSsl): any {
+  return databaseMigrationServiceConnectionProfileMysqlSslToTerraform(struct);
 }
 
-
-export function databaseMigrationServiceConnectionProfilePostgresqlSslToHclTerraform(struct?: DatabaseMigrationServiceConnectionProfilePostgresqlSslOutputReference | DatabaseMigrationServiceConnectionProfilePostgresqlSsl): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    ca_certificate: {
-      value: cdktn.stringToHclTerraform(struct!.caCertificate),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    client_certificate: {
-      value: cdktn.stringToHclTerraform(struct!.clientCertificate),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    client_key: {
-      value: cdktn.stringToHclTerraform(struct!.clientKey),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    type: {
-      value: cdktn.stringToHclTerraform(struct!.type),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DatabaseMigrationServiceConnectionProfilePostgresqlSslOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DatabaseMigrationServiceConnectionProfilePostgresqlSsl | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._caCertificate !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.caCertificate = this._caCertificate;
-    }
-    if (this._clientCertificate !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.clientCertificate = this._clientCertificate;
-    }
-    if (this._clientKey !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.clientKey = this._clientKey;
-    }
-    if (this._type !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.type = this._type;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DatabaseMigrationServiceConnectionProfilePostgresqlSsl | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._caCertificate = undefined;
-      this._clientCertificate = undefined;
-      this._clientKey = undefined;
-      this._type = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._caCertificate = value.caCertificate;
-      this._clientCertificate = value.clientCertificate;
-      this._clientKey = value.clientKey;
-      this._type = value.type;
-    }
-  }
-
-  // ca_certificate - computed: false, optional: true, required: false
-  private _caCertificate?: string; 
-  public get caCertificate() {
-    return this.getStringAttribute('ca_certificate');
-  }
-  public set caCertificate(value: string) {
-    this._caCertificate = value;
-  }
-  public resetCaCertificate() {
-    this._caCertificate = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get caCertificateInput() {
-    return this._caCertificate;
-  }
-
-  // client_certificate - computed: false, optional: true, required: false
-  private _clientCertificate?: string; 
-  public get clientCertificate() {
-    return this.getStringAttribute('client_certificate');
-  }
-  public set clientCertificate(value: string) {
-    this._clientCertificate = value;
-  }
-  public resetClientCertificate() {
-    this._clientCertificate = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get clientCertificateInput() {
-    return this._clientCertificate;
-  }
-
-  // client_key - computed: false, optional: true, required: false
-  private _clientKey?: string; 
-  public get clientKey() {
-    return this.getStringAttribute('client_key');
-  }
-  public set clientKey(value: string) {
-    this._clientKey = value;
-  }
-  public resetClientKey() {
-    this._clientKey = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get clientKeyInput() {
-    return this._clientKey;
-  }
-
-  // type - computed: false, optional: true, required: false
-  private _type?: string; 
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-  public set type(value: string) {
-    this._type = value;
-  }
-  public resetType() {
-    this._type = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typeInput() {
-    return this._type;
-  }
+export function databaseMigrationServiceConnectionProfilePostgresqlSslToHclTerraform(struct?: DatabaseMigrationServiceConnectionProfileMysqlSslOutputReference | DatabaseMigrationServiceConnectionProfilePostgresqlSsl): any {
+  return databaseMigrationServiceConnectionProfileMysqlSslToHclTerraform(struct);
 }
 export interface DatabaseMigrationServiceConnectionProfilePostgresql {
   /**
@@ -3700,8 +3476,8 @@ export function databaseMigrationServiceConnectionProfilePostgresqlToTerraform(s
     password: cdktn.stringToTerraform(struct!.password),
     port: cdktn.numberToTerraform(struct!.port),
     username: cdktn.stringToTerraform(struct!.username),
-    private_connectivity: databaseMigrationServiceConnectionProfilePostgresqlPrivateConnectivityToTerraform(struct!.privateConnectivity),
-    ssl: databaseMigrationServiceConnectionProfilePostgresqlSslToTerraform(struct!.ssl),
+    private_connectivity: databaseMigrationServiceConnectionProfileOraclePrivateConnectivityToTerraform(struct!.privateConnectivity),
+    ssl: databaseMigrationServiceConnectionProfileMysqlSslToTerraform(struct!.ssl),
   }
 }
 
@@ -3755,16 +3531,16 @@ export function databaseMigrationServiceConnectionProfilePostgresqlToHclTerrafor
       storageClassType: "string",
     },
     private_connectivity: {
-      value: databaseMigrationServiceConnectionProfilePostgresqlPrivateConnectivityToHclTerraform(struct!.privateConnectivity),
+      value: databaseMigrationServiceConnectionProfileOraclePrivateConnectivityToHclTerraform(struct!.privateConnectivity),
       isBlock: true,
       type: "list",
-      storageClassType: "DatabaseMigrationServiceConnectionProfilePostgresqlPrivateConnectivityList",
+      storageClassType: "DatabaseMigrationServiceConnectionProfileOraclePrivateConnectivityList",
     },
     ssl: {
-      value: databaseMigrationServiceConnectionProfilePostgresqlSslToHclTerraform(struct!.ssl),
+      value: databaseMigrationServiceConnectionProfileMysqlSslToHclTerraform(struct!.ssl),
       isBlock: true,
       type: "list",
-      storageClassType: "DatabaseMigrationServiceConnectionProfilePostgresqlSslList",
+      storageClassType: "DatabaseMigrationServiceConnectionProfileMysqlSslList",
     },
   };
 
@@ -3975,7 +3751,7 @@ export class DatabaseMigrationServiceConnectionProfilePostgresqlOutputReference 
   }
 
   // private_connectivity - computed: false, optional: true, required: false
-  private _privateConnectivity = new DatabaseMigrationServiceConnectionProfilePostgresqlPrivateConnectivityOutputReference(this, "private_connectivity");
+  private _privateConnectivity = new DatabaseMigrationServiceConnectionProfileOraclePrivateConnectivityOutputReference(this, "private_connectivity");
   public get privateConnectivity() {
     return this._privateConnectivity;
   }
@@ -3986,12 +3762,12 @@ export class DatabaseMigrationServiceConnectionProfilePostgresqlOutputReference 
     this._privateConnectivity.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get privateConnectivityInput() {
+  public get privateConnectivityInput(): DatabaseMigrationServiceConnectionProfilePostgresqlPrivateConnectivity | undefined {
     return this._privateConnectivity.internalValue;
   }
 
   // ssl - computed: false, optional: true, required: false
-  private _ssl = new DatabaseMigrationServiceConnectionProfilePostgresqlSslOutputReference(this, "ssl");
+  private _ssl = new DatabaseMigrationServiceConnectionProfileMysqlSslOutputReference(this, "ssl");
   public get ssl() {
     return this._ssl;
   }
@@ -4002,7 +3778,7 @@ export class DatabaseMigrationServiceConnectionProfilePostgresqlOutputReference 
     this._ssl.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get sslInput() {
+  public get sslInput(): DatabaseMigrationServiceConnectionProfilePostgresqlSsl | undefined {
     return this._ssl.internalValue;
   }
 }

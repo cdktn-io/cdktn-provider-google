@@ -1622,81 +1622,11 @@ export interface MemorystoreInstanceCrossInstanceReplicationConfigMembershipSeco
 }
 
 export function memorystoreInstanceCrossInstanceReplicationConfigMembershipSecondaryInstanceToTerraform(struct?: MemorystoreInstanceCrossInstanceReplicationConfigMembershipSecondaryInstance): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return memorystoreInstanceCrossInstanceReplicationConfigMembershipPrimaryInstanceToTerraform(struct);
 }
-
 
 export function memorystoreInstanceCrossInstanceReplicationConfigMembershipSecondaryInstanceToHclTerraform(struct?: MemorystoreInstanceCrossInstanceReplicationConfigMembershipSecondaryInstance): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class MemorystoreInstanceCrossInstanceReplicationConfigMembershipSecondaryInstanceOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): MemorystoreInstanceCrossInstanceReplicationConfigMembershipSecondaryInstance | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MemorystoreInstanceCrossInstanceReplicationConfigMembershipSecondaryInstance | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // instance - computed: true, optional: false, required: false
-  public get instance() {
-    return this.getStringAttribute('instance');
-  }
-
-  // uid - computed: true, optional: false, required: false
-  public get uid() {
-    return this.getStringAttribute('uid');
-  }
-}
-
-export class MemorystoreInstanceCrossInstanceReplicationConfigMembershipSecondaryInstanceList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): MemorystoreInstanceCrossInstanceReplicationConfigMembershipSecondaryInstanceOutputReference {
-    return new MemorystoreInstanceCrossInstanceReplicationConfigMembershipSecondaryInstanceOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return memorystoreInstanceCrossInstanceReplicationConfigMembershipPrimaryInstanceToHclTerraform(struct);
 }
 export interface MemorystoreInstanceCrossInstanceReplicationConfigMembership {
 }
@@ -1756,7 +1686,7 @@ export class MemorystoreInstanceCrossInstanceReplicationConfigMembershipOutputRe
   }
 
   // secondary_instance - computed: true, optional: false, required: false
-  private _secondaryInstance = new MemorystoreInstanceCrossInstanceReplicationConfigMembershipSecondaryInstanceList(this, "secondary_instance", false);
+  private _secondaryInstance = new MemorystoreInstanceCrossInstanceReplicationConfigMembershipPrimaryInstanceList(this, "secondary_instance", false);
   public get secondaryInstance() {
     return this._secondaryInstance;
   }
@@ -2182,136 +2112,11 @@ export interface MemorystoreInstanceDesiredAutoCreatedEndpoints {
 }
 
 export function memorystoreInstanceDesiredAutoCreatedEndpointsToTerraform(struct?: MemorystoreInstanceDesiredAutoCreatedEndpoints | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    network: cdktn.stringToTerraform(struct!.network),
-    project_id: cdktn.stringToTerraform(struct!.projectId),
-  }
+  return memorystoreInstanceDesiredPscAutoConnectionsToTerraform(struct);
 }
-
 
 export function memorystoreInstanceDesiredAutoCreatedEndpointsToHclTerraform(struct?: MemorystoreInstanceDesiredAutoCreatedEndpoints | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    network: {
-      value: cdktn.stringToHclTerraform(struct!.network),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    project_id: {
-      value: cdktn.stringToHclTerraform(struct!.projectId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class MemorystoreInstanceDesiredAutoCreatedEndpointsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): MemorystoreInstanceDesiredAutoCreatedEndpoints | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._network !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.network = this._network;
-    }
-    if (this._projectId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.projectId = this._projectId;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MemorystoreInstanceDesiredAutoCreatedEndpoints | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._network = undefined;
-      this._projectId = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._network = value.network;
-      this._projectId = value.projectId;
-    }
-  }
-
-  // network - computed: false, optional: false, required: true
-  private _network?: string; 
-  public get network() {
-    return this.getStringAttribute('network');
-  }
-  public set network(value: string) {
-    this._network = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get networkInput() {
-    return this._network;
-  }
-
-  // project_id - computed: false, optional: false, required: true
-  private _projectId?: string; 
-  public get projectId() {
-    return this.getStringAttribute('project_id');
-  }
-  public set projectId(value: string) {
-    this._projectId = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get projectIdInput() {
-    return this._projectId;
-  }
-}
-
-export class MemorystoreInstanceDesiredAutoCreatedEndpointsList extends cdktn.ComplexList {
-  public internalValue? : MemorystoreInstanceDesiredAutoCreatedEndpoints[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): MemorystoreInstanceDesiredAutoCreatedEndpointsOutputReference {
-    return new MemorystoreInstanceDesiredAutoCreatedEndpointsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return memorystoreInstanceDesiredPscAutoConnectionsToHclTerraform(struct);
 }
 export interface MemorystoreInstanceDesiredPscAutoConnections {
   /**
@@ -4320,7 +4125,7 @@ export class MemorystoreInstance extends cdktn.TerraformResource {
   }
 
   // desired_auto_created_endpoints - computed: false, optional: true, required: false
-  private _desiredAutoCreatedEndpoints = new MemorystoreInstanceDesiredAutoCreatedEndpointsList(this, "desired_auto_created_endpoints", false);
+  private _desiredAutoCreatedEndpoints = new MemorystoreInstanceDesiredPscAutoConnectionsList(this, "desired_auto_created_endpoints", false);
   public get desiredAutoCreatedEndpoints() {
     return this._desiredAutoCreatedEndpoints;
   }
@@ -4331,7 +4136,7 @@ export class MemorystoreInstance extends cdktn.TerraformResource {
     this._desiredAutoCreatedEndpoints.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get desiredAutoCreatedEndpointsInput() {
+  public get desiredAutoCreatedEndpointsInput(): MemorystoreInstanceDesiredAutoCreatedEndpoints[] | cdktn.IResolvable | undefined {
     return this._desiredAutoCreatedEndpoints.internalValue;
   }
 
@@ -4475,7 +4280,7 @@ export class MemorystoreInstance extends cdktn.TerraformResource {
       transit_encryption_mode: cdktn.stringToTerraform(this._transitEncryptionMode),
       automated_backup_config: memorystoreInstanceAutomatedBackupConfigToTerraform(this._automatedBackupConfig.internalValue),
       cross_instance_replication_config: memorystoreInstanceCrossInstanceReplicationConfigToTerraform(this._crossInstanceReplicationConfig.internalValue),
-      desired_auto_created_endpoints: cdktn.listMapper(memorystoreInstanceDesiredAutoCreatedEndpointsToTerraform, true)(this._desiredAutoCreatedEndpoints.internalValue),
+      desired_auto_created_endpoints: cdktn.listMapper(memorystoreInstanceDesiredPscAutoConnectionsToTerraform, true)(this._desiredAutoCreatedEndpoints.internalValue),
       desired_psc_auto_connections: cdktn.listMapper(memorystoreInstanceDesiredPscAutoConnectionsToTerraform, true)(this._desiredPscAutoConnections.internalValue),
       gcs_source: memorystoreInstanceGcsSourceToTerraform(this._gcsSource.internalValue),
       maintenance_policy: memorystoreInstanceMaintenancePolicyToTerraform(this._maintenancePolicy.internalValue),
@@ -4621,10 +4426,10 @@ export class MemorystoreInstance extends cdktn.TerraformResource {
         storageClassType: "MemorystoreInstanceCrossInstanceReplicationConfigList",
       },
       desired_auto_created_endpoints: {
-        value: cdktn.listMapperHcl(memorystoreInstanceDesiredAutoCreatedEndpointsToHclTerraform, true)(this._desiredAutoCreatedEndpoints.internalValue),
+        value: cdktn.listMapperHcl(memorystoreInstanceDesiredPscAutoConnectionsToHclTerraform, true)(this._desiredAutoCreatedEndpoints.internalValue),
         isBlock: true,
         type: "list",
-        storageClassType: "MemorystoreInstanceDesiredAutoCreatedEndpointsList",
+        storageClassType: "MemorystoreInstanceDesiredPscAutoConnectionsList",
       },
       desired_psc_auto_connections: {
         value: cdktn.listMapperHcl(memorystoreInstanceDesiredPscAutoConnectionsToHclTerraform, true)(this._desiredPscAutoConnections.internalValue),

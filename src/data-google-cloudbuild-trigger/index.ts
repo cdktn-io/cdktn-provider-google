@@ -116,171 +116,21 @@ export interface DataGoogleCloudbuildTriggerBitbucketServerTriggerConfigPullRequ
 }
 
 export function dataGoogleCloudbuildTriggerBitbucketServerTriggerConfigPullRequestToTerraform(struct?: DataGoogleCloudbuildTriggerBitbucketServerTriggerConfigPullRequest): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataGoogleCloudbuildTriggerGithubPullRequestToTerraform(struct);
 }
-
 
 export function dataGoogleCloudbuildTriggerBitbucketServerTriggerConfigPullRequestToHclTerraform(struct?: DataGoogleCloudbuildTriggerBitbucketServerTriggerConfigPullRequest): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataGoogleCloudbuildTriggerBitbucketServerTriggerConfigPullRequestOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataGoogleCloudbuildTriggerBitbucketServerTriggerConfigPullRequest | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataGoogleCloudbuildTriggerBitbucketServerTriggerConfigPullRequest | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // branch - computed: true, optional: false, required: false
-  public get branch() {
-    return this.getStringAttribute('branch');
-  }
-
-  // comment_control - computed: true, optional: false, required: false
-  public get commentControl() {
-    return this.getStringAttribute('comment_control');
-  }
-
-  // invert_regex - computed: true, optional: false, required: false
-  public get invertRegex() {
-    return this.getBooleanAttribute('invert_regex');
-  }
-}
-
-export class DataGoogleCloudbuildTriggerBitbucketServerTriggerConfigPullRequestList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataGoogleCloudbuildTriggerBitbucketServerTriggerConfigPullRequestOutputReference {
-    return new DataGoogleCloudbuildTriggerBitbucketServerTriggerConfigPullRequestOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataGoogleCloudbuildTriggerGithubPullRequestToHclTerraform(struct);
 }
 export interface DataGoogleCloudbuildTriggerBitbucketServerTriggerConfigPush {
 }
 
 export function dataGoogleCloudbuildTriggerBitbucketServerTriggerConfigPushToTerraform(struct?: DataGoogleCloudbuildTriggerBitbucketServerTriggerConfigPush): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataGoogleCloudbuildTriggerGithubPushToTerraform(struct);
 }
-
 
 export function dataGoogleCloudbuildTriggerBitbucketServerTriggerConfigPushToHclTerraform(struct?: DataGoogleCloudbuildTriggerBitbucketServerTriggerConfigPush): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataGoogleCloudbuildTriggerBitbucketServerTriggerConfigPushOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataGoogleCloudbuildTriggerBitbucketServerTriggerConfigPush | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataGoogleCloudbuildTriggerBitbucketServerTriggerConfigPush | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // branch - computed: true, optional: false, required: false
-  public get branch() {
-    return this.getStringAttribute('branch');
-  }
-
-  // invert_regex - computed: true, optional: false, required: false
-  public get invertRegex() {
-    return this.getBooleanAttribute('invert_regex');
-  }
-
-  // tag - computed: true, optional: false, required: false
-  public get tag() {
-    return this.getStringAttribute('tag');
-  }
-}
-
-export class DataGoogleCloudbuildTriggerBitbucketServerTriggerConfigPushList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataGoogleCloudbuildTriggerBitbucketServerTriggerConfigPushOutputReference {
-    return new DataGoogleCloudbuildTriggerBitbucketServerTriggerConfigPushOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataGoogleCloudbuildTriggerGithubPushToHclTerraform(struct);
 }
 export interface DataGoogleCloudbuildTriggerBitbucketServerTriggerConfig {
 }
@@ -344,13 +194,13 @@ export class DataGoogleCloudbuildTriggerBitbucketServerTriggerConfigOutputRefere
   }
 
   // pull_request - computed: true, optional: false, required: false
-  private _pullRequest = new DataGoogleCloudbuildTriggerBitbucketServerTriggerConfigPullRequestList(this, "pull_request", false);
+  private _pullRequest = new DataGoogleCloudbuildTriggerGithubPullRequestList(this, "pull_request", false);
   public get pullRequest() {
     return this._pullRequest;
   }
 
   // push - computed: true, optional: false, required: false
-  private _push = new DataGoogleCloudbuildTriggerBitbucketServerTriggerConfigPushList(this, "push", false);
+  private _push = new DataGoogleCloudbuildTriggerGithubPushList(this, "push", false);
   public get push() {
     return this._push;
   }
@@ -1059,81 +909,11 @@ export interface DataGoogleCloudbuildTriggerBuildOptionsVolumes {
 }
 
 export function dataGoogleCloudbuildTriggerBuildOptionsVolumesToTerraform(struct?: DataGoogleCloudbuildTriggerBuildOptionsVolumes): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataGoogleCloudbuildTriggerBuildStepVolumesToTerraform(struct);
 }
-
 
 export function dataGoogleCloudbuildTriggerBuildOptionsVolumesToHclTerraform(struct?: DataGoogleCloudbuildTriggerBuildOptionsVolumes): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataGoogleCloudbuildTriggerBuildOptionsVolumesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataGoogleCloudbuildTriggerBuildOptionsVolumes | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataGoogleCloudbuildTriggerBuildOptionsVolumes | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // name - computed: true, optional: false, required: false
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-
-  // path - computed: true, optional: false, required: false
-  public get path() {
-    return this.getStringAttribute('path');
-  }
-}
-
-export class DataGoogleCloudbuildTriggerBuildOptionsVolumesList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataGoogleCloudbuildTriggerBuildOptionsVolumesOutputReference {
-    return new DataGoogleCloudbuildTriggerBuildOptionsVolumesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataGoogleCloudbuildTriggerBuildStepVolumesToHclTerraform(struct);
 }
 export interface DataGoogleCloudbuildTriggerBuildOptions {
 }
@@ -1237,7 +1017,7 @@ export class DataGoogleCloudbuildTriggerBuildOptionsOutputReference extends cdkt
   }
 
   // volumes - computed: true, optional: false, required: false
-  private _volumes = new DataGoogleCloudbuildTriggerBuildOptionsVolumesList(this, "volumes", false);
+  private _volumes = new DataGoogleCloudbuildTriggerBuildStepVolumesList(this, "volumes", false);
   public get volumes() {
     return this._volumes;
   }
@@ -1992,171 +1772,21 @@ export interface DataGoogleCloudbuildTriggerDeveloperConnectEventConfigPullReque
 }
 
 export function dataGoogleCloudbuildTriggerDeveloperConnectEventConfigPullRequestToTerraform(struct?: DataGoogleCloudbuildTriggerDeveloperConnectEventConfigPullRequest): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataGoogleCloudbuildTriggerGithubPullRequestToTerraform(struct);
 }
-
 
 export function dataGoogleCloudbuildTriggerDeveloperConnectEventConfigPullRequestToHclTerraform(struct?: DataGoogleCloudbuildTriggerDeveloperConnectEventConfigPullRequest): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataGoogleCloudbuildTriggerDeveloperConnectEventConfigPullRequestOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataGoogleCloudbuildTriggerDeveloperConnectEventConfigPullRequest | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataGoogleCloudbuildTriggerDeveloperConnectEventConfigPullRequest | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // branch - computed: true, optional: false, required: false
-  public get branch() {
-    return this.getStringAttribute('branch');
-  }
-
-  // comment_control - computed: true, optional: false, required: false
-  public get commentControl() {
-    return this.getStringAttribute('comment_control');
-  }
-
-  // invert_regex - computed: true, optional: false, required: false
-  public get invertRegex() {
-    return this.getBooleanAttribute('invert_regex');
-  }
-}
-
-export class DataGoogleCloudbuildTriggerDeveloperConnectEventConfigPullRequestList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataGoogleCloudbuildTriggerDeveloperConnectEventConfigPullRequestOutputReference {
-    return new DataGoogleCloudbuildTriggerDeveloperConnectEventConfigPullRequestOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataGoogleCloudbuildTriggerGithubPullRequestToHclTerraform(struct);
 }
 export interface DataGoogleCloudbuildTriggerDeveloperConnectEventConfigPush {
 }
 
 export function dataGoogleCloudbuildTriggerDeveloperConnectEventConfigPushToTerraform(struct?: DataGoogleCloudbuildTriggerDeveloperConnectEventConfigPush): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataGoogleCloudbuildTriggerGithubPushToTerraform(struct);
 }
-
 
 export function dataGoogleCloudbuildTriggerDeveloperConnectEventConfigPushToHclTerraform(struct?: DataGoogleCloudbuildTriggerDeveloperConnectEventConfigPush): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataGoogleCloudbuildTriggerDeveloperConnectEventConfigPushOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataGoogleCloudbuildTriggerDeveloperConnectEventConfigPush | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataGoogleCloudbuildTriggerDeveloperConnectEventConfigPush | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // branch - computed: true, optional: false, required: false
-  public get branch() {
-    return this.getStringAttribute('branch');
-  }
-
-  // invert_regex - computed: true, optional: false, required: false
-  public get invertRegex() {
-    return this.getBooleanAttribute('invert_regex');
-  }
-
-  // tag - computed: true, optional: false, required: false
-  public get tag() {
-    return this.getStringAttribute('tag');
-  }
-}
-
-export class DataGoogleCloudbuildTriggerDeveloperConnectEventConfigPushList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataGoogleCloudbuildTriggerDeveloperConnectEventConfigPushOutputReference {
-    return new DataGoogleCloudbuildTriggerDeveloperConnectEventConfigPushOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataGoogleCloudbuildTriggerGithubPushToHclTerraform(struct);
 }
 export interface DataGoogleCloudbuildTriggerDeveloperConnectEventConfig {
 }
@@ -2220,13 +1850,13 @@ export class DataGoogleCloudbuildTriggerDeveloperConnectEventConfigOutputReferen
   }
 
   // pull_request - computed: true, optional: false, required: false
-  private _pullRequest = new DataGoogleCloudbuildTriggerDeveloperConnectEventConfigPullRequestList(this, "pull_request", false);
+  private _pullRequest = new DataGoogleCloudbuildTriggerGithubPullRequestList(this, "pull_request", false);
   public get pullRequest() {
     return this._pullRequest;
   }
 
   // push - computed: true, optional: false, required: false
-  private _push = new DataGoogleCloudbuildTriggerDeveloperConnectEventConfigPushList(this, "push", false);
+  private _push = new DataGoogleCloudbuildTriggerGithubPushList(this, "push", false);
   public get push() {
     return this._push;
   }
@@ -2716,171 +2346,21 @@ export interface DataGoogleCloudbuildTriggerRepositoryEventConfigPullRequest {
 }
 
 export function dataGoogleCloudbuildTriggerRepositoryEventConfigPullRequestToTerraform(struct?: DataGoogleCloudbuildTriggerRepositoryEventConfigPullRequest): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataGoogleCloudbuildTriggerGithubPullRequestToTerraform(struct);
 }
-
 
 export function dataGoogleCloudbuildTriggerRepositoryEventConfigPullRequestToHclTerraform(struct?: DataGoogleCloudbuildTriggerRepositoryEventConfigPullRequest): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataGoogleCloudbuildTriggerRepositoryEventConfigPullRequestOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataGoogleCloudbuildTriggerRepositoryEventConfigPullRequest | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataGoogleCloudbuildTriggerRepositoryEventConfigPullRequest | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // branch - computed: true, optional: false, required: false
-  public get branch() {
-    return this.getStringAttribute('branch');
-  }
-
-  // comment_control - computed: true, optional: false, required: false
-  public get commentControl() {
-    return this.getStringAttribute('comment_control');
-  }
-
-  // invert_regex - computed: true, optional: false, required: false
-  public get invertRegex() {
-    return this.getBooleanAttribute('invert_regex');
-  }
-}
-
-export class DataGoogleCloudbuildTriggerRepositoryEventConfigPullRequestList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataGoogleCloudbuildTriggerRepositoryEventConfigPullRequestOutputReference {
-    return new DataGoogleCloudbuildTriggerRepositoryEventConfigPullRequestOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataGoogleCloudbuildTriggerGithubPullRequestToHclTerraform(struct);
 }
 export interface DataGoogleCloudbuildTriggerRepositoryEventConfigPush {
 }
 
 export function dataGoogleCloudbuildTriggerRepositoryEventConfigPushToTerraform(struct?: DataGoogleCloudbuildTriggerRepositoryEventConfigPush): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataGoogleCloudbuildTriggerGithubPushToTerraform(struct);
 }
-
 
 export function dataGoogleCloudbuildTriggerRepositoryEventConfigPushToHclTerraform(struct?: DataGoogleCloudbuildTriggerRepositoryEventConfigPush): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataGoogleCloudbuildTriggerRepositoryEventConfigPushOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataGoogleCloudbuildTriggerRepositoryEventConfigPush | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataGoogleCloudbuildTriggerRepositoryEventConfigPush | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // branch - computed: true, optional: false, required: false
-  public get branch() {
-    return this.getStringAttribute('branch');
-  }
-
-  // invert_regex - computed: true, optional: false, required: false
-  public get invertRegex() {
-    return this.getBooleanAttribute('invert_regex');
-  }
-
-  // tag - computed: true, optional: false, required: false
-  public get tag() {
-    return this.getStringAttribute('tag');
-  }
-}
-
-export class DataGoogleCloudbuildTriggerRepositoryEventConfigPushList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataGoogleCloudbuildTriggerRepositoryEventConfigPushOutputReference {
-    return new DataGoogleCloudbuildTriggerRepositoryEventConfigPushOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataGoogleCloudbuildTriggerGithubPushToHclTerraform(struct);
 }
 export interface DataGoogleCloudbuildTriggerRepositoryEventConfig {
 }
@@ -2934,13 +2414,13 @@ export class DataGoogleCloudbuildTriggerRepositoryEventConfigOutputReference ext
   }
 
   // pull_request - computed: true, optional: false, required: false
-  private _pullRequest = new DataGoogleCloudbuildTriggerRepositoryEventConfigPullRequestList(this, "pull_request", false);
+  private _pullRequest = new DataGoogleCloudbuildTriggerGithubPullRequestList(this, "pull_request", false);
   public get pullRequest() {
     return this._pullRequest;
   }
 
   // push - computed: true, optional: false, required: false
-  private _push = new DataGoogleCloudbuildTriggerRepositoryEventConfigPushList(this, "push", false);
+  private _push = new DataGoogleCloudbuildTriggerGithubPushList(this, "push", false);
   public get push() {
     return this._push;
   }

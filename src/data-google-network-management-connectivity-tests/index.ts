@@ -169,76 +169,11 @@ export interface DataGoogleNetworkManagementConnectivityTestsConnectivityTestsSo
 }
 
 export function dataGoogleNetworkManagementConnectivityTestsConnectivityTestsSourceAppEngineVersionToTerraform(struct?: DataGoogleNetworkManagementConnectivityTestsConnectivityTestsSourceAppEngineVersion): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataGoogleNetworkManagementConnectivityTestsConnectivityTestsSourceCloudFunctionToTerraform(struct);
 }
-
 
 export function dataGoogleNetworkManagementConnectivityTestsConnectivityTestsSourceAppEngineVersionToHclTerraform(struct?: DataGoogleNetworkManagementConnectivityTestsConnectivityTestsSourceAppEngineVersion): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataGoogleNetworkManagementConnectivityTestsConnectivityTestsSourceAppEngineVersionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataGoogleNetworkManagementConnectivityTestsConnectivityTestsSourceAppEngineVersion | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataGoogleNetworkManagementConnectivityTestsConnectivityTestsSourceAppEngineVersion | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // uri - computed: true, optional: false, required: false
-  public get uri() {
-    return this.getStringAttribute('uri');
-  }
-}
-
-export class DataGoogleNetworkManagementConnectivityTestsConnectivityTestsSourceAppEngineVersionList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataGoogleNetworkManagementConnectivityTestsConnectivityTestsSourceAppEngineVersionOutputReference {
-    return new DataGoogleNetworkManagementConnectivityTestsConnectivityTestsSourceAppEngineVersionOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataGoogleNetworkManagementConnectivityTestsConnectivityTestsSourceCloudFunctionToHclTerraform(struct);
 }
 export interface DataGoogleNetworkManagementConnectivityTestsConnectivityTestsSourceCloudFunction {
 }
@@ -319,76 +254,11 @@ export interface DataGoogleNetworkManagementConnectivityTestsConnectivityTestsSo
 }
 
 export function dataGoogleNetworkManagementConnectivityTestsConnectivityTestsSourceCloudRunRevisionToTerraform(struct?: DataGoogleNetworkManagementConnectivityTestsConnectivityTestsSourceCloudRunRevision): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataGoogleNetworkManagementConnectivityTestsConnectivityTestsSourceCloudFunctionToTerraform(struct);
 }
-
 
 export function dataGoogleNetworkManagementConnectivityTestsConnectivityTestsSourceCloudRunRevisionToHclTerraform(struct?: DataGoogleNetworkManagementConnectivityTestsConnectivityTestsSourceCloudRunRevision): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataGoogleNetworkManagementConnectivityTestsConnectivityTestsSourceCloudRunRevisionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataGoogleNetworkManagementConnectivityTestsConnectivityTestsSourceCloudRunRevision | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataGoogleNetworkManagementConnectivityTestsConnectivityTestsSourceCloudRunRevision | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // uri - computed: true, optional: false, required: false
-  public get uri() {
-    return this.getStringAttribute('uri');
-  }
-}
-
-export class DataGoogleNetworkManagementConnectivityTestsConnectivityTestsSourceCloudRunRevisionList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataGoogleNetworkManagementConnectivityTestsConnectivityTestsSourceCloudRunRevisionOutputReference {
-    return new DataGoogleNetworkManagementConnectivityTestsConnectivityTestsSourceCloudRunRevisionOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataGoogleNetworkManagementConnectivityTestsConnectivityTestsSourceCloudFunctionToHclTerraform(struct);
 }
 export interface DataGoogleNetworkManagementConnectivityTestsConnectivityTestsSource {
 }
@@ -442,7 +312,7 @@ export class DataGoogleNetworkManagementConnectivityTestsConnectivityTestsSource
   }
 
   // app_engine_version - computed: true, optional: false, required: false
-  private _appEngineVersion = new DataGoogleNetworkManagementConnectivityTestsConnectivityTestsSourceAppEngineVersionList(this, "app_engine_version", false);
+  private _appEngineVersion = new DataGoogleNetworkManagementConnectivityTestsConnectivityTestsSourceCloudFunctionList(this, "app_engine_version", false);
   public get appEngineVersion() {
     return this._appEngineVersion;
   }
@@ -454,7 +324,7 @@ export class DataGoogleNetworkManagementConnectivityTestsConnectivityTestsSource
   }
 
   // cloud_run_revision - computed: true, optional: false, required: false
-  private _cloudRunRevision = new DataGoogleNetworkManagementConnectivityTestsConnectivityTestsSourceCloudRunRevisionList(this, "cloud_run_revision", false);
+  private _cloudRunRevision = new DataGoogleNetworkManagementConnectivityTestsConnectivityTestsSourceCloudFunctionList(this, "cloud_run_revision", false);
   public get cloudRunRevision() {
     return this._cloudRunRevision;
   }

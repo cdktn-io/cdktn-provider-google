@@ -592,111 +592,12 @@ export interface ComputeRegionUrlMapDefaultRouteActionFaultInjectionPolicyDelayF
   readonly seconds?: string;
 }
 
-export function computeRegionUrlMapDefaultRouteActionFaultInjectionPolicyDelayFixedDelayToTerraform(struct?: ComputeRegionUrlMapDefaultRouteActionFaultInjectionPolicyDelayFixedDelayOutputReference | ComputeRegionUrlMapDefaultRouteActionFaultInjectionPolicyDelayFixedDelay): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    nanos: cdktn.numberToTerraform(struct!.nanos),
-    seconds: cdktn.stringToTerraform(struct!.seconds),
-  }
+export function computeRegionUrlMapDefaultRouteActionFaultInjectionPolicyDelayFixedDelayToTerraform(struct?: ComputeRegionUrlMapDefaultRouteActionTimeoutOutputReference | ComputeRegionUrlMapDefaultRouteActionFaultInjectionPolicyDelayFixedDelay): any {
+  return computeRegionUrlMapDefaultRouteActionTimeoutToTerraform(struct);
 }
 
-
-export function computeRegionUrlMapDefaultRouteActionFaultInjectionPolicyDelayFixedDelayToHclTerraform(struct?: ComputeRegionUrlMapDefaultRouteActionFaultInjectionPolicyDelayFixedDelayOutputReference | ComputeRegionUrlMapDefaultRouteActionFaultInjectionPolicyDelayFixedDelay): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    nanos: {
-      value: cdktn.numberToHclTerraform(struct!.nanos),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    seconds: {
-      value: cdktn.stringToHclTerraform(struct!.seconds),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ComputeRegionUrlMapDefaultRouteActionFaultInjectionPolicyDelayFixedDelayOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ComputeRegionUrlMapDefaultRouteActionFaultInjectionPolicyDelayFixedDelay | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._nanos !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.nanos = this._nanos;
-    }
-    if (this._seconds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.seconds = this._seconds;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ComputeRegionUrlMapDefaultRouteActionFaultInjectionPolicyDelayFixedDelay | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._nanos = undefined;
-      this._seconds = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._nanos = value.nanos;
-      this._seconds = value.seconds;
-    }
-  }
-
-  // nanos - computed: false, optional: true, required: false
-  private _nanos?: number; 
-  public get nanos() {
-    return this.getNumberAttribute('nanos');
-  }
-  public set nanos(value: number) {
-    this._nanos = value;
-  }
-  public resetNanos() {
-    this._nanos = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nanosInput() {
-    return this._nanos;
-  }
-
-  // seconds - computed: false, optional: true, required: false
-  private _seconds?: string; 
-  public get seconds() {
-    return this.getStringAttribute('seconds');
-  }
-  public set seconds(value: string) {
-    this._seconds = value;
-  }
-  public resetSeconds() {
-    this._seconds = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get secondsInput() {
-    return this._seconds;
-  }
+export function computeRegionUrlMapDefaultRouteActionFaultInjectionPolicyDelayFixedDelayToHclTerraform(struct?: ComputeRegionUrlMapDefaultRouteActionTimeoutOutputReference | ComputeRegionUrlMapDefaultRouteActionFaultInjectionPolicyDelayFixedDelay): any {
+  return computeRegionUrlMapDefaultRouteActionTimeoutToHclTerraform(struct);
 }
 export interface ComputeRegionUrlMapDefaultRouteActionFaultInjectionPolicyDelay {
   /**
@@ -721,7 +622,7 @@ export function computeRegionUrlMapDefaultRouteActionFaultInjectionPolicyDelayTo
   }
   return {
     percentage: cdktn.numberToTerraform(struct!.percentage),
-    fixed_delay: computeRegionUrlMapDefaultRouteActionFaultInjectionPolicyDelayFixedDelayToTerraform(struct!.fixedDelay),
+    fixed_delay: computeRegionUrlMapDefaultRouteActionTimeoutToTerraform(struct!.fixedDelay),
   }
 }
 
@@ -739,10 +640,10 @@ export function computeRegionUrlMapDefaultRouteActionFaultInjectionPolicyDelayTo
       storageClassType: "number",
     },
     fixed_delay: {
-      value: computeRegionUrlMapDefaultRouteActionFaultInjectionPolicyDelayFixedDelayToHclTerraform(struct!.fixedDelay),
+      value: computeRegionUrlMapDefaultRouteActionTimeoutToHclTerraform(struct!.fixedDelay),
       isBlock: true,
       type: "list",
-      storageClassType: "ComputeRegionUrlMapDefaultRouteActionFaultInjectionPolicyDelayFixedDelayList",
+      storageClassType: "ComputeRegionUrlMapDefaultRouteActionTimeoutList",
     },
   };
 
@@ -805,7 +706,7 @@ export class ComputeRegionUrlMapDefaultRouteActionFaultInjectionPolicyDelayOutpu
   }
 
   // fixed_delay - computed: false, optional: true, required: false
-  private _fixedDelay = new ComputeRegionUrlMapDefaultRouteActionFaultInjectionPolicyDelayFixedDelayOutputReference(this, "fixed_delay");
+  private _fixedDelay = new ComputeRegionUrlMapDefaultRouteActionTimeoutOutputReference(this, "fixed_delay");
   public get fixedDelay() {
     return this._fixedDelay;
   }
@@ -816,7 +717,7 @@ export class ComputeRegionUrlMapDefaultRouteActionFaultInjectionPolicyDelayOutpu
     this._fixedDelay.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get fixedDelayInput() {
+  public get fixedDelayInput(): ComputeRegionUrlMapDefaultRouteActionFaultInjectionPolicyDelayFixedDelay | undefined {
     return this._fixedDelay.internalValue;
   }
 }
@@ -1082,111 +983,12 @@ export interface ComputeRegionUrlMapDefaultRouteActionRetryPolicyPerTryTimeout {
   readonly seconds?: string;
 }
 
-export function computeRegionUrlMapDefaultRouteActionRetryPolicyPerTryTimeoutToTerraform(struct?: ComputeRegionUrlMapDefaultRouteActionRetryPolicyPerTryTimeoutOutputReference | ComputeRegionUrlMapDefaultRouteActionRetryPolicyPerTryTimeout): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    nanos: cdktn.numberToTerraform(struct!.nanos),
-    seconds: cdktn.stringToTerraform(struct!.seconds),
-  }
+export function computeRegionUrlMapDefaultRouteActionRetryPolicyPerTryTimeoutToTerraform(struct?: ComputeRegionUrlMapDefaultRouteActionTimeoutOutputReference | ComputeRegionUrlMapDefaultRouteActionRetryPolicyPerTryTimeout): any {
+  return computeRegionUrlMapDefaultRouteActionTimeoutToTerraform(struct);
 }
 
-
-export function computeRegionUrlMapDefaultRouteActionRetryPolicyPerTryTimeoutToHclTerraform(struct?: ComputeRegionUrlMapDefaultRouteActionRetryPolicyPerTryTimeoutOutputReference | ComputeRegionUrlMapDefaultRouteActionRetryPolicyPerTryTimeout): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    nanos: {
-      value: cdktn.numberToHclTerraform(struct!.nanos),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    seconds: {
-      value: cdktn.stringToHclTerraform(struct!.seconds),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ComputeRegionUrlMapDefaultRouteActionRetryPolicyPerTryTimeoutOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ComputeRegionUrlMapDefaultRouteActionRetryPolicyPerTryTimeout | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._nanos !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.nanos = this._nanos;
-    }
-    if (this._seconds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.seconds = this._seconds;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ComputeRegionUrlMapDefaultRouteActionRetryPolicyPerTryTimeout | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._nanos = undefined;
-      this._seconds = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._nanos = value.nanos;
-      this._seconds = value.seconds;
-    }
-  }
-
-  // nanos - computed: false, optional: true, required: false
-  private _nanos?: number; 
-  public get nanos() {
-    return this.getNumberAttribute('nanos');
-  }
-  public set nanos(value: number) {
-    this._nanos = value;
-  }
-  public resetNanos() {
-    this._nanos = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nanosInput() {
-    return this._nanos;
-  }
-
-  // seconds - computed: false, optional: true, required: false
-  private _seconds?: string; 
-  public get seconds() {
-    return this.getStringAttribute('seconds');
-  }
-  public set seconds(value: string) {
-    this._seconds = value;
-  }
-  public resetSeconds() {
-    this._seconds = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get secondsInput() {
-    return this._seconds;
-  }
+export function computeRegionUrlMapDefaultRouteActionRetryPolicyPerTryTimeoutToHclTerraform(struct?: ComputeRegionUrlMapDefaultRouteActionTimeoutOutputReference | ComputeRegionUrlMapDefaultRouteActionRetryPolicyPerTryTimeout): any {
+  return computeRegionUrlMapDefaultRouteActionTimeoutToHclTerraform(struct);
 }
 export interface ComputeRegionUrlMapDefaultRouteActionRetryPolicy {
   /**
@@ -1228,7 +1030,7 @@ export function computeRegionUrlMapDefaultRouteActionRetryPolicyToTerraform(stru
   return {
     num_retries: cdktn.numberToTerraform(struct!.numRetries),
     retry_conditions: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.retryConditions),
-    per_try_timeout: computeRegionUrlMapDefaultRouteActionRetryPolicyPerTryTimeoutToTerraform(struct!.perTryTimeout),
+    per_try_timeout: computeRegionUrlMapDefaultRouteActionTimeoutToTerraform(struct!.perTryTimeout),
   }
 }
 
@@ -1252,10 +1054,10 @@ export function computeRegionUrlMapDefaultRouteActionRetryPolicyToHclTerraform(s
       storageClassType: "stringList",
     },
     per_try_timeout: {
-      value: computeRegionUrlMapDefaultRouteActionRetryPolicyPerTryTimeoutToHclTerraform(struct!.perTryTimeout),
+      value: computeRegionUrlMapDefaultRouteActionTimeoutToHclTerraform(struct!.perTryTimeout),
       isBlock: true,
       type: "list",
-      storageClassType: "ComputeRegionUrlMapDefaultRouteActionRetryPolicyPerTryTimeoutList",
+      storageClassType: "ComputeRegionUrlMapDefaultRouteActionTimeoutList",
     },
   };
 
@@ -1340,7 +1142,7 @@ export class ComputeRegionUrlMapDefaultRouteActionRetryPolicyOutputReference ext
   }
 
   // per_try_timeout - computed: false, optional: true, required: false
-  private _perTryTimeout = new ComputeRegionUrlMapDefaultRouteActionRetryPolicyPerTryTimeoutOutputReference(this, "per_try_timeout");
+  private _perTryTimeout = new ComputeRegionUrlMapDefaultRouteActionTimeoutOutputReference(this, "per_try_timeout");
   public get perTryTimeout() {
     return this._perTryTimeout;
   }
@@ -1351,7 +1153,7 @@ export class ComputeRegionUrlMapDefaultRouteActionRetryPolicyOutputReference ext
     this._perTryTimeout.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get perTryTimeoutInput() {
+  public get perTryTimeoutInput(): ComputeRegionUrlMapDefaultRouteActionRetryPolicyPerTryTimeout | undefined {
     return this._perTryTimeout.internalValue;
   }
 }
@@ -1622,171 +1424,11 @@ export interface ComputeRegionUrlMapDefaultRouteActionWeightedBackendServicesHea
 }
 
 export function computeRegionUrlMapDefaultRouteActionWeightedBackendServicesHeaderActionRequestHeadersToAddToTerraform(struct?: ComputeRegionUrlMapDefaultRouteActionWeightedBackendServicesHeaderActionRequestHeadersToAdd | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    header_name: cdktn.stringToTerraform(struct!.headerName),
-    header_value: cdktn.stringToTerraform(struct!.headerValue),
-    replace: cdktn.booleanToTerraform(struct!.replace),
-  }
+  return computeRegionUrlMapHeaderActionRequestHeadersToAddToTerraform(struct);
 }
-
 
 export function computeRegionUrlMapDefaultRouteActionWeightedBackendServicesHeaderActionRequestHeadersToAddToHclTerraform(struct?: ComputeRegionUrlMapDefaultRouteActionWeightedBackendServicesHeaderActionRequestHeadersToAdd | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    header_name: {
-      value: cdktn.stringToHclTerraform(struct!.headerName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    header_value: {
-      value: cdktn.stringToHclTerraform(struct!.headerValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    replace: {
-      value: cdktn.booleanToHclTerraform(struct!.replace),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ComputeRegionUrlMapDefaultRouteActionWeightedBackendServicesHeaderActionRequestHeadersToAddOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): ComputeRegionUrlMapDefaultRouteActionWeightedBackendServicesHeaderActionRequestHeadersToAdd | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._headerName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.headerName = this._headerName;
-    }
-    if (this._headerValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.headerValue = this._headerValue;
-    }
-    if (this._replace !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.replace = this._replace;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ComputeRegionUrlMapDefaultRouteActionWeightedBackendServicesHeaderActionRequestHeadersToAdd | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._headerName = undefined;
-      this._headerValue = undefined;
-      this._replace = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._headerName = value.headerName;
-      this._headerValue = value.headerValue;
-      this._replace = value.replace;
-    }
-  }
-
-  // header_name - computed: false, optional: true, required: false
-  private _headerName?: string; 
-  public get headerName() {
-    return this.getStringAttribute('header_name');
-  }
-  public set headerName(value: string) {
-    this._headerName = value;
-  }
-  public resetHeaderName() {
-    this._headerName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get headerNameInput() {
-    return this._headerName;
-  }
-
-  // header_value - computed: false, optional: true, required: false
-  private _headerValue?: string; 
-  public get headerValue() {
-    return this.getStringAttribute('header_value');
-  }
-  public set headerValue(value: string) {
-    this._headerValue = value;
-  }
-  public resetHeaderValue() {
-    this._headerValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get headerValueInput() {
-    return this._headerValue;
-  }
-
-  // replace - computed: false, optional: true, required: false
-  private _replace?: boolean | cdktn.IResolvable; 
-  public get replace() {
-    return this.getBooleanAttribute('replace');
-  }
-  public set replace(value: boolean | cdktn.IResolvable) {
-    this._replace = value;
-  }
-  public resetReplace() {
-    this._replace = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get replaceInput() {
-    return this._replace;
-  }
-}
-
-export class ComputeRegionUrlMapDefaultRouteActionWeightedBackendServicesHeaderActionRequestHeadersToAddList extends cdktn.ComplexList {
-  public internalValue? : ComputeRegionUrlMapDefaultRouteActionWeightedBackendServicesHeaderActionRequestHeadersToAdd[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): ComputeRegionUrlMapDefaultRouteActionWeightedBackendServicesHeaderActionRequestHeadersToAddOutputReference {
-    return new ComputeRegionUrlMapDefaultRouteActionWeightedBackendServicesHeaderActionRequestHeadersToAddOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return computeRegionUrlMapHeaderActionRequestHeadersToAddToHclTerraform(struct);
 }
 export interface ComputeRegionUrlMapDefaultRouteActionWeightedBackendServicesHeaderActionResponseHeadersToAdd {
   /**
@@ -1811,171 +1453,11 @@ export interface ComputeRegionUrlMapDefaultRouteActionWeightedBackendServicesHea
 }
 
 export function computeRegionUrlMapDefaultRouteActionWeightedBackendServicesHeaderActionResponseHeadersToAddToTerraform(struct?: ComputeRegionUrlMapDefaultRouteActionWeightedBackendServicesHeaderActionResponseHeadersToAdd | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    header_name: cdktn.stringToTerraform(struct!.headerName),
-    header_value: cdktn.stringToTerraform(struct!.headerValue),
-    replace: cdktn.booleanToTerraform(struct!.replace),
-  }
+  return computeRegionUrlMapHeaderActionRequestHeadersToAddToTerraform(struct);
 }
-
 
 export function computeRegionUrlMapDefaultRouteActionWeightedBackendServicesHeaderActionResponseHeadersToAddToHclTerraform(struct?: ComputeRegionUrlMapDefaultRouteActionWeightedBackendServicesHeaderActionResponseHeadersToAdd | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    header_name: {
-      value: cdktn.stringToHclTerraform(struct!.headerName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    header_value: {
-      value: cdktn.stringToHclTerraform(struct!.headerValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    replace: {
-      value: cdktn.booleanToHclTerraform(struct!.replace),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ComputeRegionUrlMapDefaultRouteActionWeightedBackendServicesHeaderActionResponseHeadersToAddOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): ComputeRegionUrlMapDefaultRouteActionWeightedBackendServicesHeaderActionResponseHeadersToAdd | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._headerName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.headerName = this._headerName;
-    }
-    if (this._headerValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.headerValue = this._headerValue;
-    }
-    if (this._replace !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.replace = this._replace;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ComputeRegionUrlMapDefaultRouteActionWeightedBackendServicesHeaderActionResponseHeadersToAdd | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._headerName = undefined;
-      this._headerValue = undefined;
-      this._replace = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._headerName = value.headerName;
-      this._headerValue = value.headerValue;
-      this._replace = value.replace;
-    }
-  }
-
-  // header_name - computed: false, optional: true, required: false
-  private _headerName?: string; 
-  public get headerName() {
-    return this.getStringAttribute('header_name');
-  }
-  public set headerName(value: string) {
-    this._headerName = value;
-  }
-  public resetHeaderName() {
-    this._headerName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get headerNameInput() {
-    return this._headerName;
-  }
-
-  // header_value - computed: false, optional: true, required: false
-  private _headerValue?: string; 
-  public get headerValue() {
-    return this.getStringAttribute('header_value');
-  }
-  public set headerValue(value: string) {
-    this._headerValue = value;
-  }
-  public resetHeaderValue() {
-    this._headerValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get headerValueInput() {
-    return this._headerValue;
-  }
-
-  // replace - computed: false, optional: true, required: false
-  private _replace?: boolean | cdktn.IResolvable; 
-  public get replace() {
-    return this.getBooleanAttribute('replace');
-  }
-  public set replace(value: boolean | cdktn.IResolvable) {
-    this._replace = value;
-  }
-  public resetReplace() {
-    this._replace = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get replaceInput() {
-    return this._replace;
-  }
-}
-
-export class ComputeRegionUrlMapDefaultRouteActionWeightedBackendServicesHeaderActionResponseHeadersToAddList extends cdktn.ComplexList {
-  public internalValue? : ComputeRegionUrlMapDefaultRouteActionWeightedBackendServicesHeaderActionResponseHeadersToAdd[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): ComputeRegionUrlMapDefaultRouteActionWeightedBackendServicesHeaderActionResponseHeadersToAddOutputReference {
-    return new ComputeRegionUrlMapDefaultRouteActionWeightedBackendServicesHeaderActionResponseHeadersToAddOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return computeRegionUrlMapHeaderActionRequestHeadersToAddToHclTerraform(struct);
 }
 export interface ComputeRegionUrlMapDefaultRouteActionWeightedBackendServicesHeaderAction {
   /**
@@ -2004,169 +1486,12 @@ export interface ComputeRegionUrlMapDefaultRouteActionWeightedBackendServicesHea
   readonly responseHeadersToAdd?: ComputeRegionUrlMapDefaultRouteActionWeightedBackendServicesHeaderActionResponseHeadersToAdd[] | cdktn.IResolvable;
 }
 
-export function computeRegionUrlMapDefaultRouteActionWeightedBackendServicesHeaderActionToTerraform(struct?: ComputeRegionUrlMapDefaultRouteActionWeightedBackendServicesHeaderActionOutputReference | ComputeRegionUrlMapDefaultRouteActionWeightedBackendServicesHeaderAction): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    request_headers_to_remove: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.requestHeadersToRemove),
-    response_headers_to_remove: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.responseHeadersToRemove),
-    request_headers_to_add: cdktn.listMapper(computeRegionUrlMapDefaultRouteActionWeightedBackendServicesHeaderActionRequestHeadersToAddToTerraform, true)(struct!.requestHeadersToAdd),
-    response_headers_to_add: cdktn.listMapper(computeRegionUrlMapDefaultRouteActionWeightedBackendServicesHeaderActionResponseHeadersToAddToTerraform, true)(struct!.responseHeadersToAdd),
-  }
+export function computeRegionUrlMapDefaultRouteActionWeightedBackendServicesHeaderActionToTerraform(struct?: ComputeRegionUrlMapHeaderActionOutputReference | ComputeRegionUrlMapDefaultRouteActionWeightedBackendServicesHeaderAction): any {
+  return computeRegionUrlMapHeaderActionToTerraform(struct);
 }
 
-
-export function computeRegionUrlMapDefaultRouteActionWeightedBackendServicesHeaderActionToHclTerraform(struct?: ComputeRegionUrlMapDefaultRouteActionWeightedBackendServicesHeaderActionOutputReference | ComputeRegionUrlMapDefaultRouteActionWeightedBackendServicesHeaderAction): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    request_headers_to_remove: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.requestHeadersToRemove),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    response_headers_to_remove: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.responseHeadersToRemove),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    request_headers_to_add: {
-      value: cdktn.listMapperHcl(computeRegionUrlMapDefaultRouteActionWeightedBackendServicesHeaderActionRequestHeadersToAddToHclTerraform, true)(struct!.requestHeadersToAdd),
-      isBlock: true,
-      type: "list",
-      storageClassType: "ComputeRegionUrlMapDefaultRouteActionWeightedBackendServicesHeaderActionRequestHeadersToAddList",
-    },
-    response_headers_to_add: {
-      value: cdktn.listMapperHcl(computeRegionUrlMapDefaultRouteActionWeightedBackendServicesHeaderActionResponseHeadersToAddToHclTerraform, true)(struct!.responseHeadersToAdd),
-      isBlock: true,
-      type: "list",
-      storageClassType: "ComputeRegionUrlMapDefaultRouteActionWeightedBackendServicesHeaderActionResponseHeadersToAddList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ComputeRegionUrlMapDefaultRouteActionWeightedBackendServicesHeaderActionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ComputeRegionUrlMapDefaultRouteActionWeightedBackendServicesHeaderAction | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._requestHeadersToRemove !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.requestHeadersToRemove = this._requestHeadersToRemove;
-    }
-    if (this._responseHeadersToRemove !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.responseHeadersToRemove = this._responseHeadersToRemove;
-    }
-    if (this._requestHeadersToAdd?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.requestHeadersToAdd = this._requestHeadersToAdd?.internalValue;
-    }
-    if (this._responseHeadersToAdd?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.responseHeadersToAdd = this._responseHeadersToAdd?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ComputeRegionUrlMapDefaultRouteActionWeightedBackendServicesHeaderAction | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._requestHeadersToRemove = undefined;
-      this._responseHeadersToRemove = undefined;
-      this._requestHeadersToAdd.internalValue = undefined;
-      this._responseHeadersToAdd.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._requestHeadersToRemove = value.requestHeadersToRemove;
-      this._responseHeadersToRemove = value.responseHeadersToRemove;
-      this._requestHeadersToAdd.internalValue = value.requestHeadersToAdd;
-      this._responseHeadersToAdd.internalValue = value.responseHeadersToAdd;
-    }
-  }
-
-  // request_headers_to_remove - computed: false, optional: true, required: false
-  private _requestHeadersToRemove?: string[]; 
-  public get requestHeadersToRemove() {
-    return this.getListAttribute('request_headers_to_remove');
-  }
-  public set requestHeadersToRemove(value: string[]) {
-    this._requestHeadersToRemove = value;
-  }
-  public resetRequestHeadersToRemove() {
-    this._requestHeadersToRemove = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get requestHeadersToRemoveInput() {
-    return this._requestHeadersToRemove;
-  }
-
-  // response_headers_to_remove - computed: false, optional: true, required: false
-  private _responseHeadersToRemove?: string[]; 
-  public get responseHeadersToRemove() {
-    return this.getListAttribute('response_headers_to_remove');
-  }
-  public set responseHeadersToRemove(value: string[]) {
-    this._responseHeadersToRemove = value;
-  }
-  public resetResponseHeadersToRemove() {
-    this._responseHeadersToRemove = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get responseHeadersToRemoveInput() {
-    return this._responseHeadersToRemove;
-  }
-
-  // request_headers_to_add - computed: false, optional: true, required: false
-  private _requestHeadersToAdd = new ComputeRegionUrlMapDefaultRouteActionWeightedBackendServicesHeaderActionRequestHeadersToAddList(this, "request_headers_to_add", false);
-  public get requestHeadersToAdd() {
-    return this._requestHeadersToAdd;
-  }
-  public putRequestHeadersToAdd(value: ComputeRegionUrlMapDefaultRouteActionWeightedBackendServicesHeaderActionRequestHeadersToAdd[] | cdktn.IResolvable) {
-    this._requestHeadersToAdd.internalValue = value;
-  }
-  public resetRequestHeadersToAdd() {
-    this._requestHeadersToAdd.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get requestHeadersToAddInput() {
-    return this._requestHeadersToAdd.internalValue;
-  }
-
-  // response_headers_to_add - computed: false, optional: true, required: false
-  private _responseHeadersToAdd = new ComputeRegionUrlMapDefaultRouteActionWeightedBackendServicesHeaderActionResponseHeadersToAddList(this, "response_headers_to_add", false);
-  public get responseHeadersToAdd() {
-    return this._responseHeadersToAdd;
-  }
-  public putResponseHeadersToAdd(value: ComputeRegionUrlMapDefaultRouteActionWeightedBackendServicesHeaderActionResponseHeadersToAdd[] | cdktn.IResolvable) {
-    this._responseHeadersToAdd.internalValue = value;
-  }
-  public resetResponseHeadersToAdd() {
-    this._responseHeadersToAdd.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get responseHeadersToAddInput() {
-    return this._responseHeadersToAdd.internalValue;
-  }
+export function computeRegionUrlMapDefaultRouteActionWeightedBackendServicesHeaderActionToHclTerraform(struct?: ComputeRegionUrlMapHeaderActionOutputReference | ComputeRegionUrlMapDefaultRouteActionWeightedBackendServicesHeaderAction): any {
+  return computeRegionUrlMapHeaderActionToHclTerraform(struct);
 }
 export interface ComputeRegionUrlMapDefaultRouteActionWeightedBackendServices {
   /**
@@ -2199,7 +1524,7 @@ export function computeRegionUrlMapDefaultRouteActionWeightedBackendServicesToTe
   return {
     backend_service: cdktn.stringToTerraform(struct!.backendService),
     weight: cdktn.numberToTerraform(struct!.weight),
-    header_action: computeRegionUrlMapDefaultRouteActionWeightedBackendServicesHeaderActionToTerraform(struct!.headerAction),
+    header_action: computeRegionUrlMapHeaderActionToTerraform(struct!.headerAction),
   }
 }
 
@@ -2223,10 +1548,10 @@ export function computeRegionUrlMapDefaultRouteActionWeightedBackendServicesToHc
       storageClassType: "number",
     },
     header_action: {
-      value: computeRegionUrlMapDefaultRouteActionWeightedBackendServicesHeaderActionToHclTerraform(struct!.headerAction),
+      value: computeRegionUrlMapHeaderActionToHclTerraform(struct!.headerAction),
       isBlock: true,
       type: "list",
-      storageClassType: "ComputeRegionUrlMapDefaultRouteActionWeightedBackendServicesHeaderActionList",
+      storageClassType: "ComputeRegionUrlMapHeaderActionList",
     },
   };
 
@@ -2323,7 +1648,7 @@ export class ComputeRegionUrlMapDefaultRouteActionWeightedBackendServicesOutputR
   }
 
   // header_action - computed: false, optional: true, required: false
-  private _headerAction = new ComputeRegionUrlMapDefaultRouteActionWeightedBackendServicesHeaderActionOutputReference(this, "header_action");
+  private _headerAction = new ComputeRegionUrlMapHeaderActionOutputReference(this, "header_action");
   public get headerAction() {
     return this._headerAction;
   }
@@ -2334,7 +1659,7 @@ export class ComputeRegionUrlMapDefaultRouteActionWeightedBackendServicesOutputR
     this._headerAction.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get headerActionInput() {
+  public get headerActionInput(): ComputeRegionUrlMapDefaultRouteActionWeightedBackendServicesHeaderAction | undefined {
     return this._headerAction.internalValue;
   }
 }
@@ -3151,171 +2476,11 @@ export interface ComputeRegionUrlMapHeaderActionResponseHeadersToAdd {
 }
 
 export function computeRegionUrlMapHeaderActionResponseHeadersToAddToTerraform(struct?: ComputeRegionUrlMapHeaderActionResponseHeadersToAdd | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    header_name: cdktn.stringToTerraform(struct!.headerName),
-    header_value: cdktn.stringToTerraform(struct!.headerValue),
-    replace: cdktn.booleanToTerraform(struct!.replace),
-  }
+  return computeRegionUrlMapHeaderActionRequestHeadersToAddToTerraform(struct);
 }
-
 
 export function computeRegionUrlMapHeaderActionResponseHeadersToAddToHclTerraform(struct?: ComputeRegionUrlMapHeaderActionResponseHeadersToAdd | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    header_name: {
-      value: cdktn.stringToHclTerraform(struct!.headerName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    header_value: {
-      value: cdktn.stringToHclTerraform(struct!.headerValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    replace: {
-      value: cdktn.booleanToHclTerraform(struct!.replace),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ComputeRegionUrlMapHeaderActionResponseHeadersToAddOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): ComputeRegionUrlMapHeaderActionResponseHeadersToAdd | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._headerName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.headerName = this._headerName;
-    }
-    if (this._headerValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.headerValue = this._headerValue;
-    }
-    if (this._replace !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.replace = this._replace;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ComputeRegionUrlMapHeaderActionResponseHeadersToAdd | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._headerName = undefined;
-      this._headerValue = undefined;
-      this._replace = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._headerName = value.headerName;
-      this._headerValue = value.headerValue;
-      this._replace = value.replace;
-    }
-  }
-
-  // header_name - computed: false, optional: true, required: false
-  private _headerName?: string; 
-  public get headerName() {
-    return this.getStringAttribute('header_name');
-  }
-  public set headerName(value: string) {
-    this._headerName = value;
-  }
-  public resetHeaderName() {
-    this._headerName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get headerNameInput() {
-    return this._headerName;
-  }
-
-  // header_value - computed: false, optional: true, required: false
-  private _headerValue?: string; 
-  public get headerValue() {
-    return this.getStringAttribute('header_value');
-  }
-  public set headerValue(value: string) {
-    this._headerValue = value;
-  }
-  public resetHeaderValue() {
-    this._headerValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get headerValueInput() {
-    return this._headerValue;
-  }
-
-  // replace - computed: false, optional: true, required: false
-  private _replace?: boolean | cdktn.IResolvable; 
-  public get replace() {
-    return this.getBooleanAttribute('replace');
-  }
-  public set replace(value: boolean | cdktn.IResolvable) {
-    this._replace = value;
-  }
-  public resetReplace() {
-    this._replace = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get replaceInput() {
-    return this._replace;
-  }
-}
-
-export class ComputeRegionUrlMapHeaderActionResponseHeadersToAddList extends cdktn.ComplexList {
-  public internalValue? : ComputeRegionUrlMapHeaderActionResponseHeadersToAdd[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): ComputeRegionUrlMapHeaderActionResponseHeadersToAddOutputReference {
-    return new ComputeRegionUrlMapHeaderActionResponseHeadersToAddOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return computeRegionUrlMapHeaderActionRequestHeadersToAddToHclTerraform(struct);
 }
 export interface ComputeRegionUrlMapHeaderAction {
   /**
@@ -3353,7 +2518,7 @@ export function computeRegionUrlMapHeaderActionToTerraform(struct?: ComputeRegio
     request_headers_to_remove: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.requestHeadersToRemove),
     response_headers_to_remove: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.responseHeadersToRemove),
     request_headers_to_add: cdktn.listMapper(computeRegionUrlMapHeaderActionRequestHeadersToAddToTerraform, true)(struct!.requestHeadersToAdd),
-    response_headers_to_add: cdktn.listMapper(computeRegionUrlMapHeaderActionResponseHeadersToAddToTerraform, true)(struct!.responseHeadersToAdd),
+    response_headers_to_add: cdktn.listMapper(computeRegionUrlMapHeaderActionRequestHeadersToAddToTerraform, true)(struct!.responseHeadersToAdd),
   }
 }
 
@@ -3383,10 +2548,10 @@ export function computeRegionUrlMapHeaderActionToHclTerraform(struct?: ComputeRe
       storageClassType: "ComputeRegionUrlMapHeaderActionRequestHeadersToAddList",
     },
     response_headers_to_add: {
-      value: cdktn.listMapperHcl(computeRegionUrlMapHeaderActionResponseHeadersToAddToHclTerraform, true)(struct!.responseHeadersToAdd),
+      value: cdktn.listMapperHcl(computeRegionUrlMapHeaderActionRequestHeadersToAddToHclTerraform, true)(struct!.responseHeadersToAdd),
       isBlock: true,
       type: "list",
-      storageClassType: "ComputeRegionUrlMapHeaderActionResponseHeadersToAddList",
+      storageClassType: "ComputeRegionUrlMapHeaderActionRequestHeadersToAddList",
     },
   };
 
@@ -3493,7 +2658,7 @@ export class ComputeRegionUrlMapHeaderActionOutputReference extends cdktn.Comple
   }
 
   // response_headers_to_add - computed: false, optional: true, required: false
-  private _responseHeadersToAdd = new ComputeRegionUrlMapHeaderActionResponseHeadersToAddList(this, "response_headers_to_add", false);
+  private _responseHeadersToAdd = new ComputeRegionUrlMapHeaderActionRequestHeadersToAddList(this, "response_headers_to_add", false);
   public get responseHeadersToAdd() {
     return this._responseHeadersToAdd;
   }
@@ -3504,7 +2669,7 @@ export class ComputeRegionUrlMapHeaderActionOutputReference extends cdktn.Comple
     this._responseHeadersToAdd.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get responseHeadersToAddInput() {
+  public get responseHeadersToAddInput(): ComputeRegionUrlMapHeaderActionResponseHeadersToAdd[] | cdktn.IResolvable | undefined {
     return this._responseHeadersToAdd.internalValue;
   }
 }
@@ -3751,285 +2916,12 @@ export interface ComputeRegionUrlMapPathMatcherDefaultRouteActionCorsPolicy {
   readonly maxAge?: number;
 }
 
-export function computeRegionUrlMapPathMatcherDefaultRouteActionCorsPolicyToTerraform(struct?: ComputeRegionUrlMapPathMatcherDefaultRouteActionCorsPolicyOutputReference | ComputeRegionUrlMapPathMatcherDefaultRouteActionCorsPolicy): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    allow_credentials: cdktn.booleanToTerraform(struct!.allowCredentials),
-    allow_headers: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.allowHeaders),
-    allow_methods: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.allowMethods),
-    allow_origin_regexes: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.allowOriginRegexes),
-    allow_origins: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.allowOrigins),
-    disabled: cdktn.booleanToTerraform(struct!.disabled),
-    expose_headers: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.exposeHeaders),
-    max_age: cdktn.numberToTerraform(struct!.maxAge),
-  }
+export function computeRegionUrlMapPathMatcherDefaultRouteActionCorsPolicyToTerraform(struct?: ComputeRegionUrlMapDefaultRouteActionCorsPolicyOutputReference | ComputeRegionUrlMapPathMatcherDefaultRouteActionCorsPolicy): any {
+  return computeRegionUrlMapDefaultRouteActionCorsPolicyToTerraform(struct);
 }
 
-
-export function computeRegionUrlMapPathMatcherDefaultRouteActionCorsPolicyToHclTerraform(struct?: ComputeRegionUrlMapPathMatcherDefaultRouteActionCorsPolicyOutputReference | ComputeRegionUrlMapPathMatcherDefaultRouteActionCorsPolicy): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    allow_credentials: {
-      value: cdktn.booleanToHclTerraform(struct!.allowCredentials),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    allow_headers: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.allowHeaders),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    allow_methods: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.allowMethods),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    allow_origin_regexes: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.allowOriginRegexes),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    allow_origins: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.allowOrigins),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    disabled: {
-      value: cdktn.booleanToHclTerraform(struct!.disabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    expose_headers: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.exposeHeaders),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    max_age: {
-      value: cdktn.numberToHclTerraform(struct!.maxAge),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ComputeRegionUrlMapPathMatcherDefaultRouteActionCorsPolicyOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ComputeRegionUrlMapPathMatcherDefaultRouteActionCorsPolicy | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._allowCredentials !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.allowCredentials = this._allowCredentials;
-    }
-    if (this._allowHeaders !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.allowHeaders = this._allowHeaders;
-    }
-    if (this._allowMethods !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.allowMethods = this._allowMethods;
-    }
-    if (this._allowOriginRegexes !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.allowOriginRegexes = this._allowOriginRegexes;
-    }
-    if (this._allowOrigins !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.allowOrigins = this._allowOrigins;
-    }
-    if (this._disabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.disabled = this._disabled;
-    }
-    if (this._exposeHeaders !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.exposeHeaders = this._exposeHeaders;
-    }
-    if (this._maxAge !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.maxAge = this._maxAge;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ComputeRegionUrlMapPathMatcherDefaultRouteActionCorsPolicy | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._allowCredentials = undefined;
-      this._allowHeaders = undefined;
-      this._allowMethods = undefined;
-      this._allowOriginRegexes = undefined;
-      this._allowOrigins = undefined;
-      this._disabled = undefined;
-      this._exposeHeaders = undefined;
-      this._maxAge = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._allowCredentials = value.allowCredentials;
-      this._allowHeaders = value.allowHeaders;
-      this._allowMethods = value.allowMethods;
-      this._allowOriginRegexes = value.allowOriginRegexes;
-      this._allowOrigins = value.allowOrigins;
-      this._disabled = value.disabled;
-      this._exposeHeaders = value.exposeHeaders;
-      this._maxAge = value.maxAge;
-    }
-  }
-
-  // allow_credentials - computed: false, optional: true, required: false
-  private _allowCredentials?: boolean | cdktn.IResolvable; 
-  public get allowCredentials() {
-    return this.getBooleanAttribute('allow_credentials');
-  }
-  public set allowCredentials(value: boolean | cdktn.IResolvable) {
-    this._allowCredentials = value;
-  }
-  public resetAllowCredentials() {
-    this._allowCredentials = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get allowCredentialsInput() {
-    return this._allowCredentials;
-  }
-
-  // allow_headers - computed: false, optional: true, required: false
-  private _allowHeaders?: string[]; 
-  public get allowHeaders() {
-    return this.getListAttribute('allow_headers');
-  }
-  public set allowHeaders(value: string[]) {
-    this._allowHeaders = value;
-  }
-  public resetAllowHeaders() {
-    this._allowHeaders = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get allowHeadersInput() {
-    return this._allowHeaders;
-  }
-
-  // allow_methods - computed: false, optional: true, required: false
-  private _allowMethods?: string[]; 
-  public get allowMethods() {
-    return this.getListAttribute('allow_methods');
-  }
-  public set allowMethods(value: string[]) {
-    this._allowMethods = value;
-  }
-  public resetAllowMethods() {
-    this._allowMethods = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get allowMethodsInput() {
-    return this._allowMethods;
-  }
-
-  // allow_origin_regexes - computed: false, optional: true, required: false
-  private _allowOriginRegexes?: string[]; 
-  public get allowOriginRegexes() {
-    return this.getListAttribute('allow_origin_regexes');
-  }
-  public set allowOriginRegexes(value: string[]) {
-    this._allowOriginRegexes = value;
-  }
-  public resetAllowOriginRegexes() {
-    this._allowOriginRegexes = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get allowOriginRegexesInput() {
-    return this._allowOriginRegexes;
-  }
-
-  // allow_origins - computed: false, optional: true, required: false
-  private _allowOrigins?: string[]; 
-  public get allowOrigins() {
-    return this.getListAttribute('allow_origins');
-  }
-  public set allowOrigins(value: string[]) {
-    this._allowOrigins = value;
-  }
-  public resetAllowOrigins() {
-    this._allowOrigins = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get allowOriginsInput() {
-    return this._allowOrigins;
-  }
-
-  // disabled - computed: false, optional: true, required: false
-  private _disabled?: boolean | cdktn.IResolvable; 
-  public get disabled() {
-    return this.getBooleanAttribute('disabled');
-  }
-  public set disabled(value: boolean | cdktn.IResolvable) {
-    this._disabled = value;
-  }
-  public resetDisabled() {
-    this._disabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get disabledInput() {
-    return this._disabled;
-  }
-
-  // expose_headers - computed: false, optional: true, required: false
-  private _exposeHeaders?: string[]; 
-  public get exposeHeaders() {
-    return this.getListAttribute('expose_headers');
-  }
-  public set exposeHeaders(value: string[]) {
-    this._exposeHeaders = value;
-  }
-  public resetExposeHeaders() {
-    this._exposeHeaders = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get exposeHeadersInput() {
-    return this._exposeHeaders;
-  }
-
-  // max_age - computed: false, optional: true, required: false
-  private _maxAge?: number; 
-  public get maxAge() {
-    return this.getNumberAttribute('max_age');
-  }
-  public set maxAge(value: number) {
-    this._maxAge = value;
-  }
-  public resetMaxAge() {
-    this._maxAge = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get maxAgeInput() {
-    return this._maxAge;
-  }
+export function computeRegionUrlMapPathMatcherDefaultRouteActionCorsPolicyToHclTerraform(struct?: ComputeRegionUrlMapDefaultRouteActionCorsPolicyOutputReference | ComputeRegionUrlMapPathMatcherDefaultRouteActionCorsPolicy): any {
+  return computeRegionUrlMapDefaultRouteActionCorsPolicyToHclTerraform(struct);
 }
 export interface ComputeRegionUrlMapPathMatcherDefaultRouteActionFaultInjectionPolicyAbort {
   /**
@@ -4048,111 +2940,12 @@ export interface ComputeRegionUrlMapPathMatcherDefaultRouteActionFaultInjectionP
   readonly percentage?: number;
 }
 
-export function computeRegionUrlMapPathMatcherDefaultRouteActionFaultInjectionPolicyAbortToTerraform(struct?: ComputeRegionUrlMapPathMatcherDefaultRouteActionFaultInjectionPolicyAbortOutputReference | ComputeRegionUrlMapPathMatcherDefaultRouteActionFaultInjectionPolicyAbort): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    http_status: cdktn.numberToTerraform(struct!.httpStatus),
-    percentage: cdktn.numberToTerraform(struct!.percentage),
-  }
+export function computeRegionUrlMapPathMatcherDefaultRouteActionFaultInjectionPolicyAbortToTerraform(struct?: ComputeRegionUrlMapDefaultRouteActionFaultInjectionPolicyAbortOutputReference | ComputeRegionUrlMapPathMatcherDefaultRouteActionFaultInjectionPolicyAbort): any {
+  return computeRegionUrlMapDefaultRouteActionFaultInjectionPolicyAbortToTerraform(struct);
 }
 
-
-export function computeRegionUrlMapPathMatcherDefaultRouteActionFaultInjectionPolicyAbortToHclTerraform(struct?: ComputeRegionUrlMapPathMatcherDefaultRouteActionFaultInjectionPolicyAbortOutputReference | ComputeRegionUrlMapPathMatcherDefaultRouteActionFaultInjectionPolicyAbort): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    http_status: {
-      value: cdktn.numberToHclTerraform(struct!.httpStatus),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    percentage: {
-      value: cdktn.numberToHclTerraform(struct!.percentage),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ComputeRegionUrlMapPathMatcherDefaultRouteActionFaultInjectionPolicyAbortOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ComputeRegionUrlMapPathMatcherDefaultRouteActionFaultInjectionPolicyAbort | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._httpStatus !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.httpStatus = this._httpStatus;
-    }
-    if (this._percentage !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.percentage = this._percentage;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ComputeRegionUrlMapPathMatcherDefaultRouteActionFaultInjectionPolicyAbort | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._httpStatus = undefined;
-      this._percentage = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._httpStatus = value.httpStatus;
-      this._percentage = value.percentage;
-    }
-  }
-
-  // http_status - computed: false, optional: true, required: false
-  private _httpStatus?: number; 
-  public get httpStatus() {
-    return this.getNumberAttribute('http_status');
-  }
-  public set httpStatus(value: number) {
-    this._httpStatus = value;
-  }
-  public resetHttpStatus() {
-    this._httpStatus = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get httpStatusInput() {
-    return this._httpStatus;
-  }
-
-  // percentage - computed: false, optional: true, required: false
-  private _percentage?: number; 
-  public get percentage() {
-    return this.getNumberAttribute('percentage');
-  }
-  public set percentage(value: number) {
-    this._percentage = value;
-  }
-  public resetPercentage() {
-    this._percentage = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get percentageInput() {
-    return this._percentage;
-  }
+export function computeRegionUrlMapPathMatcherDefaultRouteActionFaultInjectionPolicyAbortToHclTerraform(struct?: ComputeRegionUrlMapDefaultRouteActionFaultInjectionPolicyAbortOutputReference | ComputeRegionUrlMapPathMatcherDefaultRouteActionFaultInjectionPolicyAbort): any {
+  return computeRegionUrlMapDefaultRouteActionFaultInjectionPolicyAbortToHclTerraform(struct);
 }
 export interface ComputeRegionUrlMapPathMatcherDefaultRouteActionFaultInjectionPolicyDelayFixedDelay {
   /**
@@ -4171,111 +2964,12 @@ export interface ComputeRegionUrlMapPathMatcherDefaultRouteActionFaultInjectionP
   readonly seconds?: string;
 }
 
-export function computeRegionUrlMapPathMatcherDefaultRouteActionFaultInjectionPolicyDelayFixedDelayToTerraform(struct?: ComputeRegionUrlMapPathMatcherDefaultRouteActionFaultInjectionPolicyDelayFixedDelayOutputReference | ComputeRegionUrlMapPathMatcherDefaultRouteActionFaultInjectionPolicyDelayFixedDelay): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    nanos: cdktn.numberToTerraform(struct!.nanos),
-    seconds: cdktn.stringToTerraform(struct!.seconds),
-  }
+export function computeRegionUrlMapPathMatcherDefaultRouteActionFaultInjectionPolicyDelayFixedDelayToTerraform(struct?: ComputeRegionUrlMapDefaultRouteActionTimeoutOutputReference | ComputeRegionUrlMapPathMatcherDefaultRouteActionFaultInjectionPolicyDelayFixedDelay): any {
+  return computeRegionUrlMapDefaultRouteActionTimeoutToTerraform(struct);
 }
 
-
-export function computeRegionUrlMapPathMatcherDefaultRouteActionFaultInjectionPolicyDelayFixedDelayToHclTerraform(struct?: ComputeRegionUrlMapPathMatcherDefaultRouteActionFaultInjectionPolicyDelayFixedDelayOutputReference | ComputeRegionUrlMapPathMatcherDefaultRouteActionFaultInjectionPolicyDelayFixedDelay): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    nanos: {
-      value: cdktn.numberToHclTerraform(struct!.nanos),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    seconds: {
-      value: cdktn.stringToHclTerraform(struct!.seconds),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ComputeRegionUrlMapPathMatcherDefaultRouteActionFaultInjectionPolicyDelayFixedDelayOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ComputeRegionUrlMapPathMatcherDefaultRouteActionFaultInjectionPolicyDelayFixedDelay | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._nanos !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.nanos = this._nanos;
-    }
-    if (this._seconds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.seconds = this._seconds;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ComputeRegionUrlMapPathMatcherDefaultRouteActionFaultInjectionPolicyDelayFixedDelay | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._nanos = undefined;
-      this._seconds = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._nanos = value.nanos;
-      this._seconds = value.seconds;
-    }
-  }
-
-  // nanos - computed: false, optional: true, required: false
-  private _nanos?: number; 
-  public get nanos() {
-    return this.getNumberAttribute('nanos');
-  }
-  public set nanos(value: number) {
-    this._nanos = value;
-  }
-  public resetNanos() {
-    this._nanos = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nanosInput() {
-    return this._nanos;
-  }
-
-  // seconds - computed: false, optional: true, required: false
-  private _seconds?: string; 
-  public get seconds() {
-    return this.getStringAttribute('seconds');
-  }
-  public set seconds(value: string) {
-    this._seconds = value;
-  }
-  public resetSeconds() {
-    this._seconds = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get secondsInput() {
-    return this._seconds;
-  }
+export function computeRegionUrlMapPathMatcherDefaultRouteActionFaultInjectionPolicyDelayFixedDelayToHclTerraform(struct?: ComputeRegionUrlMapDefaultRouteActionTimeoutOutputReference | ComputeRegionUrlMapPathMatcherDefaultRouteActionFaultInjectionPolicyDelayFixedDelay): any {
+  return computeRegionUrlMapDefaultRouteActionTimeoutToHclTerraform(struct);
 }
 export interface ComputeRegionUrlMapPathMatcherDefaultRouteActionFaultInjectionPolicyDelay {
   /**
@@ -4293,111 +2987,12 @@ export interface ComputeRegionUrlMapPathMatcherDefaultRouteActionFaultInjectionP
   readonly fixedDelay?: ComputeRegionUrlMapPathMatcherDefaultRouteActionFaultInjectionPolicyDelayFixedDelay;
 }
 
-export function computeRegionUrlMapPathMatcherDefaultRouteActionFaultInjectionPolicyDelayToTerraform(struct?: ComputeRegionUrlMapPathMatcherDefaultRouteActionFaultInjectionPolicyDelayOutputReference | ComputeRegionUrlMapPathMatcherDefaultRouteActionFaultInjectionPolicyDelay): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    percentage: cdktn.numberToTerraform(struct!.percentage),
-    fixed_delay: computeRegionUrlMapPathMatcherDefaultRouteActionFaultInjectionPolicyDelayFixedDelayToTerraform(struct!.fixedDelay),
-  }
+export function computeRegionUrlMapPathMatcherDefaultRouteActionFaultInjectionPolicyDelayToTerraform(struct?: ComputeRegionUrlMapDefaultRouteActionFaultInjectionPolicyDelayOutputReference | ComputeRegionUrlMapPathMatcherDefaultRouteActionFaultInjectionPolicyDelay): any {
+  return computeRegionUrlMapDefaultRouteActionFaultInjectionPolicyDelayToTerraform(struct);
 }
 
-
-export function computeRegionUrlMapPathMatcherDefaultRouteActionFaultInjectionPolicyDelayToHclTerraform(struct?: ComputeRegionUrlMapPathMatcherDefaultRouteActionFaultInjectionPolicyDelayOutputReference | ComputeRegionUrlMapPathMatcherDefaultRouteActionFaultInjectionPolicyDelay): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    percentage: {
-      value: cdktn.numberToHclTerraform(struct!.percentage),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    fixed_delay: {
-      value: computeRegionUrlMapPathMatcherDefaultRouteActionFaultInjectionPolicyDelayFixedDelayToHclTerraform(struct!.fixedDelay),
-      isBlock: true,
-      type: "list",
-      storageClassType: "ComputeRegionUrlMapPathMatcherDefaultRouteActionFaultInjectionPolicyDelayFixedDelayList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ComputeRegionUrlMapPathMatcherDefaultRouteActionFaultInjectionPolicyDelayOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ComputeRegionUrlMapPathMatcherDefaultRouteActionFaultInjectionPolicyDelay | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._percentage !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.percentage = this._percentage;
-    }
-    if (this._fixedDelay?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.fixedDelay = this._fixedDelay?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ComputeRegionUrlMapPathMatcherDefaultRouteActionFaultInjectionPolicyDelay | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._percentage = undefined;
-      this._fixedDelay.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._percentage = value.percentage;
-      this._fixedDelay.internalValue = value.fixedDelay;
-    }
-  }
-
-  // percentage - computed: false, optional: true, required: false
-  private _percentage?: number; 
-  public get percentage() {
-    return this.getNumberAttribute('percentage');
-  }
-  public set percentage(value: number) {
-    this._percentage = value;
-  }
-  public resetPercentage() {
-    this._percentage = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get percentageInput() {
-    return this._percentage;
-  }
-
-  // fixed_delay - computed: false, optional: true, required: false
-  private _fixedDelay = new ComputeRegionUrlMapPathMatcherDefaultRouteActionFaultInjectionPolicyDelayFixedDelayOutputReference(this, "fixed_delay");
-  public get fixedDelay() {
-    return this._fixedDelay;
-  }
-  public putFixedDelay(value: ComputeRegionUrlMapPathMatcherDefaultRouteActionFaultInjectionPolicyDelayFixedDelay) {
-    this._fixedDelay.internalValue = value;
-  }
-  public resetFixedDelay() {
-    this._fixedDelay.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get fixedDelayInput() {
-    return this._fixedDelay.internalValue;
-  }
+export function computeRegionUrlMapPathMatcherDefaultRouteActionFaultInjectionPolicyDelayToHclTerraform(struct?: ComputeRegionUrlMapDefaultRouteActionFaultInjectionPolicyDelayOutputReference | ComputeRegionUrlMapPathMatcherDefaultRouteActionFaultInjectionPolicyDelay): any {
+  return computeRegionUrlMapDefaultRouteActionFaultInjectionPolicyDelayToHclTerraform(struct);
 }
 export interface ComputeRegionUrlMapPathMatcherDefaultRouteActionFaultInjectionPolicy {
   /**
@@ -4414,111 +3009,12 @@ export interface ComputeRegionUrlMapPathMatcherDefaultRouteActionFaultInjectionP
   readonly delay?: ComputeRegionUrlMapPathMatcherDefaultRouteActionFaultInjectionPolicyDelay;
 }
 
-export function computeRegionUrlMapPathMatcherDefaultRouteActionFaultInjectionPolicyToTerraform(struct?: ComputeRegionUrlMapPathMatcherDefaultRouteActionFaultInjectionPolicyOutputReference | ComputeRegionUrlMapPathMatcherDefaultRouteActionFaultInjectionPolicy): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    abort: computeRegionUrlMapPathMatcherDefaultRouteActionFaultInjectionPolicyAbortToTerraform(struct!.abort),
-    delay: computeRegionUrlMapPathMatcherDefaultRouteActionFaultInjectionPolicyDelayToTerraform(struct!.delay),
-  }
+export function computeRegionUrlMapPathMatcherDefaultRouteActionFaultInjectionPolicyToTerraform(struct?: ComputeRegionUrlMapDefaultRouteActionFaultInjectionPolicyOutputReference | ComputeRegionUrlMapPathMatcherDefaultRouteActionFaultInjectionPolicy): any {
+  return computeRegionUrlMapDefaultRouteActionFaultInjectionPolicyToTerraform(struct);
 }
 
-
-export function computeRegionUrlMapPathMatcherDefaultRouteActionFaultInjectionPolicyToHclTerraform(struct?: ComputeRegionUrlMapPathMatcherDefaultRouteActionFaultInjectionPolicyOutputReference | ComputeRegionUrlMapPathMatcherDefaultRouteActionFaultInjectionPolicy): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    abort: {
-      value: computeRegionUrlMapPathMatcherDefaultRouteActionFaultInjectionPolicyAbortToHclTerraform(struct!.abort),
-      isBlock: true,
-      type: "list",
-      storageClassType: "ComputeRegionUrlMapPathMatcherDefaultRouteActionFaultInjectionPolicyAbortList",
-    },
-    delay: {
-      value: computeRegionUrlMapPathMatcherDefaultRouteActionFaultInjectionPolicyDelayToHclTerraform(struct!.delay),
-      isBlock: true,
-      type: "list",
-      storageClassType: "ComputeRegionUrlMapPathMatcherDefaultRouteActionFaultInjectionPolicyDelayList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ComputeRegionUrlMapPathMatcherDefaultRouteActionFaultInjectionPolicyOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ComputeRegionUrlMapPathMatcherDefaultRouteActionFaultInjectionPolicy | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._abort?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.abort = this._abort?.internalValue;
-    }
-    if (this._delay?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.delay = this._delay?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ComputeRegionUrlMapPathMatcherDefaultRouteActionFaultInjectionPolicy | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._abort.internalValue = undefined;
-      this._delay.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._abort.internalValue = value.abort;
-      this._delay.internalValue = value.delay;
-    }
-  }
-
-  // abort - computed: false, optional: true, required: false
-  private _abort = new ComputeRegionUrlMapPathMatcherDefaultRouteActionFaultInjectionPolicyAbortOutputReference(this, "abort");
-  public get abort() {
-    return this._abort;
-  }
-  public putAbort(value: ComputeRegionUrlMapPathMatcherDefaultRouteActionFaultInjectionPolicyAbort) {
-    this._abort.internalValue = value;
-  }
-  public resetAbort() {
-    this._abort.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get abortInput() {
-    return this._abort.internalValue;
-  }
-
-  // delay - computed: false, optional: true, required: false
-  private _delay = new ComputeRegionUrlMapPathMatcherDefaultRouteActionFaultInjectionPolicyDelayOutputReference(this, "delay");
-  public get delay() {
-    return this._delay;
-  }
-  public putDelay(value: ComputeRegionUrlMapPathMatcherDefaultRouteActionFaultInjectionPolicyDelay) {
-    this._delay.internalValue = value;
-  }
-  public resetDelay() {
-    this._delay.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get delayInput() {
-    return this._delay.internalValue;
-  }
+export function computeRegionUrlMapPathMatcherDefaultRouteActionFaultInjectionPolicyToHclTerraform(struct?: ComputeRegionUrlMapDefaultRouteActionFaultInjectionPolicyOutputReference | ComputeRegionUrlMapPathMatcherDefaultRouteActionFaultInjectionPolicy): any {
+  return computeRegionUrlMapDefaultRouteActionFaultInjectionPolicyToHclTerraform(struct);
 }
 export interface ComputeRegionUrlMapPathMatcherDefaultRouteActionMaxStreamDuration {
   /**
@@ -4537,108 +3033,12 @@ export interface ComputeRegionUrlMapPathMatcherDefaultRouteActionMaxStreamDurati
   readonly seconds: string;
 }
 
-export function computeRegionUrlMapPathMatcherDefaultRouteActionMaxStreamDurationToTerraform(struct?: ComputeRegionUrlMapPathMatcherDefaultRouteActionMaxStreamDurationOutputReference | ComputeRegionUrlMapPathMatcherDefaultRouteActionMaxStreamDuration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    nanos: cdktn.numberToTerraform(struct!.nanos),
-    seconds: cdktn.stringToTerraform(struct!.seconds),
-  }
+export function computeRegionUrlMapPathMatcherDefaultRouteActionMaxStreamDurationToTerraform(struct?: ComputeRegionUrlMapPathMatcherPathRuleRouteActionTimeoutOutputReference | ComputeRegionUrlMapPathMatcherDefaultRouteActionMaxStreamDuration): any {
+  return computeRegionUrlMapPathMatcherPathRuleRouteActionTimeoutToTerraform(struct);
 }
 
-
-export function computeRegionUrlMapPathMatcherDefaultRouteActionMaxStreamDurationToHclTerraform(struct?: ComputeRegionUrlMapPathMatcherDefaultRouteActionMaxStreamDurationOutputReference | ComputeRegionUrlMapPathMatcherDefaultRouteActionMaxStreamDuration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    nanos: {
-      value: cdktn.numberToHclTerraform(struct!.nanos),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    seconds: {
-      value: cdktn.stringToHclTerraform(struct!.seconds),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ComputeRegionUrlMapPathMatcherDefaultRouteActionMaxStreamDurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ComputeRegionUrlMapPathMatcherDefaultRouteActionMaxStreamDuration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._nanos !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.nanos = this._nanos;
-    }
-    if (this._seconds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.seconds = this._seconds;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ComputeRegionUrlMapPathMatcherDefaultRouteActionMaxStreamDuration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._nanos = undefined;
-      this._seconds = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._nanos = value.nanos;
-      this._seconds = value.seconds;
-    }
-  }
-
-  // nanos - computed: false, optional: true, required: false
-  private _nanos?: number; 
-  public get nanos() {
-    return this.getNumberAttribute('nanos');
-  }
-  public set nanos(value: number) {
-    this._nanos = value;
-  }
-  public resetNanos() {
-    this._nanos = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nanosInput() {
-    return this._nanos;
-  }
-
-  // seconds - computed: false, optional: false, required: true
-  private _seconds?: string; 
-  public get seconds() {
-    return this.getStringAttribute('seconds');
-  }
-  public set seconds(value: string) {
-    this._seconds = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get secondsInput() {
-    return this._seconds;
-  }
+export function computeRegionUrlMapPathMatcherDefaultRouteActionMaxStreamDurationToHclTerraform(struct?: ComputeRegionUrlMapPathMatcherPathRuleRouteActionTimeoutOutputReference | ComputeRegionUrlMapPathMatcherDefaultRouteActionMaxStreamDuration): any {
+  return computeRegionUrlMapPathMatcherPathRuleRouteActionTimeoutToHclTerraform(struct);
 }
 export interface ComputeRegionUrlMapPathMatcherDefaultRouteActionRequestMirrorPolicy {
   /**
@@ -4776,111 +3176,12 @@ export interface ComputeRegionUrlMapPathMatcherDefaultRouteActionRetryPolicyPerT
   readonly seconds?: string;
 }
 
-export function computeRegionUrlMapPathMatcherDefaultRouteActionRetryPolicyPerTryTimeoutToTerraform(struct?: ComputeRegionUrlMapPathMatcherDefaultRouteActionRetryPolicyPerTryTimeoutOutputReference | ComputeRegionUrlMapPathMatcherDefaultRouteActionRetryPolicyPerTryTimeout): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    nanos: cdktn.numberToTerraform(struct!.nanos),
-    seconds: cdktn.stringToTerraform(struct!.seconds),
-  }
+export function computeRegionUrlMapPathMatcherDefaultRouteActionRetryPolicyPerTryTimeoutToTerraform(struct?: ComputeRegionUrlMapDefaultRouteActionTimeoutOutputReference | ComputeRegionUrlMapPathMatcherDefaultRouteActionRetryPolicyPerTryTimeout): any {
+  return computeRegionUrlMapDefaultRouteActionTimeoutToTerraform(struct);
 }
 
-
-export function computeRegionUrlMapPathMatcherDefaultRouteActionRetryPolicyPerTryTimeoutToHclTerraform(struct?: ComputeRegionUrlMapPathMatcherDefaultRouteActionRetryPolicyPerTryTimeoutOutputReference | ComputeRegionUrlMapPathMatcherDefaultRouteActionRetryPolicyPerTryTimeout): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    nanos: {
-      value: cdktn.numberToHclTerraform(struct!.nanos),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    seconds: {
-      value: cdktn.stringToHclTerraform(struct!.seconds),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ComputeRegionUrlMapPathMatcherDefaultRouteActionRetryPolicyPerTryTimeoutOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ComputeRegionUrlMapPathMatcherDefaultRouteActionRetryPolicyPerTryTimeout | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._nanos !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.nanos = this._nanos;
-    }
-    if (this._seconds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.seconds = this._seconds;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ComputeRegionUrlMapPathMatcherDefaultRouteActionRetryPolicyPerTryTimeout | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._nanos = undefined;
-      this._seconds = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._nanos = value.nanos;
-      this._seconds = value.seconds;
-    }
-  }
-
-  // nanos - computed: false, optional: true, required: false
-  private _nanos?: number; 
-  public get nanos() {
-    return this.getNumberAttribute('nanos');
-  }
-  public set nanos(value: number) {
-    this._nanos = value;
-  }
-  public resetNanos() {
-    this._nanos = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nanosInput() {
-    return this._nanos;
-  }
-
-  // seconds - computed: false, optional: true, required: false
-  private _seconds?: string; 
-  public get seconds() {
-    return this.getStringAttribute('seconds');
-  }
-  public set seconds(value: string) {
-    this._seconds = value;
-  }
-  public resetSeconds() {
-    this._seconds = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get secondsInput() {
-    return this._seconds;
-  }
+export function computeRegionUrlMapPathMatcherDefaultRouteActionRetryPolicyPerTryTimeoutToHclTerraform(struct?: ComputeRegionUrlMapDefaultRouteActionTimeoutOutputReference | ComputeRegionUrlMapPathMatcherDefaultRouteActionRetryPolicyPerTryTimeout): any {
+  return computeRegionUrlMapDefaultRouteActionTimeoutToHclTerraform(struct);
 }
 export interface ComputeRegionUrlMapPathMatcherDefaultRouteActionRetryPolicy {
   /**
@@ -4918,140 +3219,12 @@ export interface ComputeRegionUrlMapPathMatcherDefaultRouteActionRetryPolicy {
   readonly perTryTimeout?: ComputeRegionUrlMapPathMatcherDefaultRouteActionRetryPolicyPerTryTimeout;
 }
 
-export function computeRegionUrlMapPathMatcherDefaultRouteActionRetryPolicyToTerraform(struct?: ComputeRegionUrlMapPathMatcherDefaultRouteActionRetryPolicyOutputReference | ComputeRegionUrlMapPathMatcherDefaultRouteActionRetryPolicy): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    num_retries: cdktn.numberToTerraform(struct!.numRetries),
-    retry_conditions: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.retryConditions),
-    per_try_timeout: computeRegionUrlMapPathMatcherDefaultRouteActionRetryPolicyPerTryTimeoutToTerraform(struct!.perTryTimeout),
-  }
+export function computeRegionUrlMapPathMatcherDefaultRouteActionRetryPolicyToTerraform(struct?: ComputeRegionUrlMapDefaultRouteActionRetryPolicyOutputReference | ComputeRegionUrlMapPathMatcherDefaultRouteActionRetryPolicy): any {
+  return computeRegionUrlMapDefaultRouteActionRetryPolicyToTerraform(struct);
 }
 
-
-export function computeRegionUrlMapPathMatcherDefaultRouteActionRetryPolicyToHclTerraform(struct?: ComputeRegionUrlMapPathMatcherDefaultRouteActionRetryPolicyOutputReference | ComputeRegionUrlMapPathMatcherDefaultRouteActionRetryPolicy): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    num_retries: {
-      value: cdktn.numberToHclTerraform(struct!.numRetries),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    retry_conditions: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.retryConditions),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    per_try_timeout: {
-      value: computeRegionUrlMapPathMatcherDefaultRouteActionRetryPolicyPerTryTimeoutToHclTerraform(struct!.perTryTimeout),
-      isBlock: true,
-      type: "list",
-      storageClassType: "ComputeRegionUrlMapPathMatcherDefaultRouteActionRetryPolicyPerTryTimeoutList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ComputeRegionUrlMapPathMatcherDefaultRouteActionRetryPolicyOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ComputeRegionUrlMapPathMatcherDefaultRouteActionRetryPolicy | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._numRetries !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.numRetries = this._numRetries;
-    }
-    if (this._retryConditions !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.retryConditions = this._retryConditions;
-    }
-    if (this._perTryTimeout?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.perTryTimeout = this._perTryTimeout?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ComputeRegionUrlMapPathMatcherDefaultRouteActionRetryPolicy | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._numRetries = undefined;
-      this._retryConditions = undefined;
-      this._perTryTimeout.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._numRetries = value.numRetries;
-      this._retryConditions = value.retryConditions;
-      this._perTryTimeout.internalValue = value.perTryTimeout;
-    }
-  }
-
-  // num_retries - computed: false, optional: true, required: false
-  private _numRetries?: number; 
-  public get numRetries() {
-    return this.getNumberAttribute('num_retries');
-  }
-  public set numRetries(value: number) {
-    this._numRetries = value;
-  }
-  public resetNumRetries() {
-    this._numRetries = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get numRetriesInput() {
-    return this._numRetries;
-  }
-
-  // retry_conditions - computed: false, optional: true, required: false
-  private _retryConditions?: string[]; 
-  public get retryConditions() {
-    return this.getListAttribute('retry_conditions');
-  }
-  public set retryConditions(value: string[]) {
-    this._retryConditions = value;
-  }
-  public resetRetryConditions() {
-    this._retryConditions = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get retryConditionsInput() {
-    return this._retryConditions;
-  }
-
-  // per_try_timeout - computed: false, optional: true, required: false
-  private _perTryTimeout = new ComputeRegionUrlMapPathMatcherDefaultRouteActionRetryPolicyPerTryTimeoutOutputReference(this, "per_try_timeout");
-  public get perTryTimeout() {
-    return this._perTryTimeout;
-  }
-  public putPerTryTimeout(value: ComputeRegionUrlMapPathMatcherDefaultRouteActionRetryPolicyPerTryTimeout) {
-    this._perTryTimeout.internalValue = value;
-  }
-  public resetPerTryTimeout() {
-    this._perTryTimeout.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get perTryTimeoutInput() {
-    return this._perTryTimeout.internalValue;
-  }
+export function computeRegionUrlMapPathMatcherDefaultRouteActionRetryPolicyToHclTerraform(struct?: ComputeRegionUrlMapDefaultRouteActionRetryPolicyOutputReference | ComputeRegionUrlMapPathMatcherDefaultRouteActionRetryPolicy): any {
+  return computeRegionUrlMapDefaultRouteActionRetryPolicyToHclTerraform(struct);
 }
 export interface ComputeRegionUrlMapPathMatcherDefaultRouteActionTimeout {
   /**
@@ -5070,111 +3243,12 @@ export interface ComputeRegionUrlMapPathMatcherDefaultRouteActionTimeout {
   readonly seconds?: string;
 }
 
-export function computeRegionUrlMapPathMatcherDefaultRouteActionTimeoutToTerraform(struct?: ComputeRegionUrlMapPathMatcherDefaultRouteActionTimeoutOutputReference | ComputeRegionUrlMapPathMatcherDefaultRouteActionTimeout): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    nanos: cdktn.numberToTerraform(struct!.nanos),
-    seconds: cdktn.stringToTerraform(struct!.seconds),
-  }
+export function computeRegionUrlMapPathMatcherDefaultRouteActionTimeoutToTerraform(struct?: ComputeRegionUrlMapDefaultRouteActionTimeoutOutputReference | ComputeRegionUrlMapPathMatcherDefaultRouteActionTimeout): any {
+  return computeRegionUrlMapDefaultRouteActionTimeoutToTerraform(struct);
 }
 
-
-export function computeRegionUrlMapPathMatcherDefaultRouteActionTimeoutToHclTerraform(struct?: ComputeRegionUrlMapPathMatcherDefaultRouteActionTimeoutOutputReference | ComputeRegionUrlMapPathMatcherDefaultRouteActionTimeout): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    nanos: {
-      value: cdktn.numberToHclTerraform(struct!.nanos),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    seconds: {
-      value: cdktn.stringToHclTerraform(struct!.seconds),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ComputeRegionUrlMapPathMatcherDefaultRouteActionTimeoutOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ComputeRegionUrlMapPathMatcherDefaultRouteActionTimeout | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._nanos !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.nanos = this._nanos;
-    }
-    if (this._seconds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.seconds = this._seconds;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ComputeRegionUrlMapPathMatcherDefaultRouteActionTimeout | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._nanos = undefined;
-      this._seconds = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._nanos = value.nanos;
-      this._seconds = value.seconds;
-    }
-  }
-
-  // nanos - computed: false, optional: true, required: false
-  private _nanos?: number; 
-  public get nanos() {
-    return this.getNumberAttribute('nanos');
-  }
-  public set nanos(value: number) {
-    this._nanos = value;
-  }
-  public resetNanos() {
-    this._nanos = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nanosInput() {
-    return this._nanos;
-  }
-
-  // seconds - computed: false, optional: true, required: false
-  private _seconds?: string; 
-  public get seconds() {
-    return this.getStringAttribute('seconds');
-  }
-  public set seconds(value: string) {
-    this._seconds = value;
-  }
-  public resetSeconds() {
-    this._seconds = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get secondsInput() {
-    return this._seconds;
-  }
+export function computeRegionUrlMapPathMatcherDefaultRouteActionTimeoutToHclTerraform(struct?: ComputeRegionUrlMapDefaultRouteActionTimeoutOutputReference | ComputeRegionUrlMapPathMatcherDefaultRouteActionTimeout): any {
+  return computeRegionUrlMapDefaultRouteActionTimeoutToHclTerraform(struct);
 }
 export interface ComputeRegionUrlMapPathMatcherDefaultRouteActionUrlRewrite {
   /**
@@ -5375,171 +3449,11 @@ export interface ComputeRegionUrlMapPathMatcherDefaultRouteActionWeightedBackend
 }
 
 export function computeRegionUrlMapPathMatcherDefaultRouteActionWeightedBackendServicesHeaderActionRequestHeadersToAddToTerraform(struct?: ComputeRegionUrlMapPathMatcherDefaultRouteActionWeightedBackendServicesHeaderActionRequestHeadersToAdd | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    header_name: cdktn.stringToTerraform(struct!.headerName),
-    header_value: cdktn.stringToTerraform(struct!.headerValue),
-    replace: cdktn.booleanToTerraform(struct!.replace),
-  }
+  return computeRegionUrlMapHeaderActionRequestHeadersToAddToTerraform(struct);
 }
-
 
 export function computeRegionUrlMapPathMatcherDefaultRouteActionWeightedBackendServicesHeaderActionRequestHeadersToAddToHclTerraform(struct?: ComputeRegionUrlMapPathMatcherDefaultRouteActionWeightedBackendServicesHeaderActionRequestHeadersToAdd | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    header_name: {
-      value: cdktn.stringToHclTerraform(struct!.headerName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    header_value: {
-      value: cdktn.stringToHclTerraform(struct!.headerValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    replace: {
-      value: cdktn.booleanToHclTerraform(struct!.replace),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ComputeRegionUrlMapPathMatcherDefaultRouteActionWeightedBackendServicesHeaderActionRequestHeadersToAddOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): ComputeRegionUrlMapPathMatcherDefaultRouteActionWeightedBackendServicesHeaderActionRequestHeadersToAdd | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._headerName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.headerName = this._headerName;
-    }
-    if (this._headerValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.headerValue = this._headerValue;
-    }
-    if (this._replace !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.replace = this._replace;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ComputeRegionUrlMapPathMatcherDefaultRouteActionWeightedBackendServicesHeaderActionRequestHeadersToAdd | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._headerName = undefined;
-      this._headerValue = undefined;
-      this._replace = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._headerName = value.headerName;
-      this._headerValue = value.headerValue;
-      this._replace = value.replace;
-    }
-  }
-
-  // header_name - computed: false, optional: true, required: false
-  private _headerName?: string; 
-  public get headerName() {
-    return this.getStringAttribute('header_name');
-  }
-  public set headerName(value: string) {
-    this._headerName = value;
-  }
-  public resetHeaderName() {
-    this._headerName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get headerNameInput() {
-    return this._headerName;
-  }
-
-  // header_value - computed: false, optional: true, required: false
-  private _headerValue?: string; 
-  public get headerValue() {
-    return this.getStringAttribute('header_value');
-  }
-  public set headerValue(value: string) {
-    this._headerValue = value;
-  }
-  public resetHeaderValue() {
-    this._headerValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get headerValueInput() {
-    return this._headerValue;
-  }
-
-  // replace - computed: false, optional: true, required: false
-  private _replace?: boolean | cdktn.IResolvable; 
-  public get replace() {
-    return this.getBooleanAttribute('replace');
-  }
-  public set replace(value: boolean | cdktn.IResolvable) {
-    this._replace = value;
-  }
-  public resetReplace() {
-    this._replace = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get replaceInput() {
-    return this._replace;
-  }
-}
-
-export class ComputeRegionUrlMapPathMatcherDefaultRouteActionWeightedBackendServicesHeaderActionRequestHeadersToAddList extends cdktn.ComplexList {
-  public internalValue? : ComputeRegionUrlMapPathMatcherDefaultRouteActionWeightedBackendServicesHeaderActionRequestHeadersToAdd[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): ComputeRegionUrlMapPathMatcherDefaultRouteActionWeightedBackendServicesHeaderActionRequestHeadersToAddOutputReference {
-    return new ComputeRegionUrlMapPathMatcherDefaultRouteActionWeightedBackendServicesHeaderActionRequestHeadersToAddOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return computeRegionUrlMapHeaderActionRequestHeadersToAddToHclTerraform(struct);
 }
 export interface ComputeRegionUrlMapPathMatcherDefaultRouteActionWeightedBackendServicesHeaderActionResponseHeadersToAdd {
   /**
@@ -5564,171 +3478,11 @@ export interface ComputeRegionUrlMapPathMatcherDefaultRouteActionWeightedBackend
 }
 
 export function computeRegionUrlMapPathMatcherDefaultRouteActionWeightedBackendServicesHeaderActionResponseHeadersToAddToTerraform(struct?: ComputeRegionUrlMapPathMatcherDefaultRouteActionWeightedBackendServicesHeaderActionResponseHeadersToAdd | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    header_name: cdktn.stringToTerraform(struct!.headerName),
-    header_value: cdktn.stringToTerraform(struct!.headerValue),
-    replace: cdktn.booleanToTerraform(struct!.replace),
-  }
+  return computeRegionUrlMapHeaderActionRequestHeadersToAddToTerraform(struct);
 }
-
 
 export function computeRegionUrlMapPathMatcherDefaultRouteActionWeightedBackendServicesHeaderActionResponseHeadersToAddToHclTerraform(struct?: ComputeRegionUrlMapPathMatcherDefaultRouteActionWeightedBackendServicesHeaderActionResponseHeadersToAdd | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    header_name: {
-      value: cdktn.stringToHclTerraform(struct!.headerName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    header_value: {
-      value: cdktn.stringToHclTerraform(struct!.headerValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    replace: {
-      value: cdktn.booleanToHclTerraform(struct!.replace),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ComputeRegionUrlMapPathMatcherDefaultRouteActionWeightedBackendServicesHeaderActionResponseHeadersToAddOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): ComputeRegionUrlMapPathMatcherDefaultRouteActionWeightedBackendServicesHeaderActionResponseHeadersToAdd | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._headerName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.headerName = this._headerName;
-    }
-    if (this._headerValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.headerValue = this._headerValue;
-    }
-    if (this._replace !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.replace = this._replace;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ComputeRegionUrlMapPathMatcherDefaultRouteActionWeightedBackendServicesHeaderActionResponseHeadersToAdd | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._headerName = undefined;
-      this._headerValue = undefined;
-      this._replace = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._headerName = value.headerName;
-      this._headerValue = value.headerValue;
-      this._replace = value.replace;
-    }
-  }
-
-  // header_name - computed: false, optional: true, required: false
-  private _headerName?: string; 
-  public get headerName() {
-    return this.getStringAttribute('header_name');
-  }
-  public set headerName(value: string) {
-    this._headerName = value;
-  }
-  public resetHeaderName() {
-    this._headerName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get headerNameInput() {
-    return this._headerName;
-  }
-
-  // header_value - computed: false, optional: true, required: false
-  private _headerValue?: string; 
-  public get headerValue() {
-    return this.getStringAttribute('header_value');
-  }
-  public set headerValue(value: string) {
-    this._headerValue = value;
-  }
-  public resetHeaderValue() {
-    this._headerValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get headerValueInput() {
-    return this._headerValue;
-  }
-
-  // replace - computed: false, optional: true, required: false
-  private _replace?: boolean | cdktn.IResolvable; 
-  public get replace() {
-    return this.getBooleanAttribute('replace');
-  }
-  public set replace(value: boolean | cdktn.IResolvable) {
-    this._replace = value;
-  }
-  public resetReplace() {
-    this._replace = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get replaceInput() {
-    return this._replace;
-  }
-}
-
-export class ComputeRegionUrlMapPathMatcherDefaultRouteActionWeightedBackendServicesHeaderActionResponseHeadersToAddList extends cdktn.ComplexList {
-  public internalValue? : ComputeRegionUrlMapPathMatcherDefaultRouteActionWeightedBackendServicesHeaderActionResponseHeadersToAdd[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): ComputeRegionUrlMapPathMatcherDefaultRouteActionWeightedBackendServicesHeaderActionResponseHeadersToAddOutputReference {
-    return new ComputeRegionUrlMapPathMatcherDefaultRouteActionWeightedBackendServicesHeaderActionResponseHeadersToAddOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return computeRegionUrlMapHeaderActionRequestHeadersToAddToHclTerraform(struct);
 }
 export interface ComputeRegionUrlMapPathMatcherDefaultRouteActionWeightedBackendServicesHeaderAction {
   /**
@@ -5759,169 +3513,12 @@ export interface ComputeRegionUrlMapPathMatcherDefaultRouteActionWeightedBackend
   readonly responseHeadersToAdd?: ComputeRegionUrlMapPathMatcherDefaultRouteActionWeightedBackendServicesHeaderActionResponseHeadersToAdd[] | cdktn.IResolvable;
 }
 
-export function computeRegionUrlMapPathMatcherDefaultRouteActionWeightedBackendServicesHeaderActionToTerraform(struct?: ComputeRegionUrlMapPathMatcherDefaultRouteActionWeightedBackendServicesHeaderActionOutputReference | ComputeRegionUrlMapPathMatcherDefaultRouteActionWeightedBackendServicesHeaderAction): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    request_headers_to_remove: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.requestHeadersToRemove),
-    response_headers_to_remove: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.responseHeadersToRemove),
-    request_headers_to_add: cdktn.listMapper(computeRegionUrlMapPathMatcherDefaultRouteActionWeightedBackendServicesHeaderActionRequestHeadersToAddToTerraform, true)(struct!.requestHeadersToAdd),
-    response_headers_to_add: cdktn.listMapper(computeRegionUrlMapPathMatcherDefaultRouteActionWeightedBackendServicesHeaderActionResponseHeadersToAddToTerraform, true)(struct!.responseHeadersToAdd),
-  }
+export function computeRegionUrlMapPathMatcherDefaultRouteActionWeightedBackendServicesHeaderActionToTerraform(struct?: ComputeRegionUrlMapHeaderActionOutputReference | ComputeRegionUrlMapPathMatcherDefaultRouteActionWeightedBackendServicesHeaderAction): any {
+  return computeRegionUrlMapHeaderActionToTerraform(struct);
 }
 
-
-export function computeRegionUrlMapPathMatcherDefaultRouteActionWeightedBackendServicesHeaderActionToHclTerraform(struct?: ComputeRegionUrlMapPathMatcherDefaultRouteActionWeightedBackendServicesHeaderActionOutputReference | ComputeRegionUrlMapPathMatcherDefaultRouteActionWeightedBackendServicesHeaderAction): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    request_headers_to_remove: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.requestHeadersToRemove),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    response_headers_to_remove: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.responseHeadersToRemove),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    request_headers_to_add: {
-      value: cdktn.listMapperHcl(computeRegionUrlMapPathMatcherDefaultRouteActionWeightedBackendServicesHeaderActionRequestHeadersToAddToHclTerraform, true)(struct!.requestHeadersToAdd),
-      isBlock: true,
-      type: "list",
-      storageClassType: "ComputeRegionUrlMapPathMatcherDefaultRouteActionWeightedBackendServicesHeaderActionRequestHeadersToAddList",
-    },
-    response_headers_to_add: {
-      value: cdktn.listMapperHcl(computeRegionUrlMapPathMatcherDefaultRouteActionWeightedBackendServicesHeaderActionResponseHeadersToAddToHclTerraform, true)(struct!.responseHeadersToAdd),
-      isBlock: true,
-      type: "list",
-      storageClassType: "ComputeRegionUrlMapPathMatcherDefaultRouteActionWeightedBackendServicesHeaderActionResponseHeadersToAddList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ComputeRegionUrlMapPathMatcherDefaultRouteActionWeightedBackendServicesHeaderActionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ComputeRegionUrlMapPathMatcherDefaultRouteActionWeightedBackendServicesHeaderAction | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._requestHeadersToRemove !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.requestHeadersToRemove = this._requestHeadersToRemove;
-    }
-    if (this._responseHeadersToRemove !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.responseHeadersToRemove = this._responseHeadersToRemove;
-    }
-    if (this._requestHeadersToAdd?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.requestHeadersToAdd = this._requestHeadersToAdd?.internalValue;
-    }
-    if (this._responseHeadersToAdd?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.responseHeadersToAdd = this._responseHeadersToAdd?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ComputeRegionUrlMapPathMatcherDefaultRouteActionWeightedBackendServicesHeaderAction | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._requestHeadersToRemove = undefined;
-      this._responseHeadersToRemove = undefined;
-      this._requestHeadersToAdd.internalValue = undefined;
-      this._responseHeadersToAdd.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._requestHeadersToRemove = value.requestHeadersToRemove;
-      this._responseHeadersToRemove = value.responseHeadersToRemove;
-      this._requestHeadersToAdd.internalValue = value.requestHeadersToAdd;
-      this._responseHeadersToAdd.internalValue = value.responseHeadersToAdd;
-    }
-  }
-
-  // request_headers_to_remove - computed: false, optional: true, required: false
-  private _requestHeadersToRemove?: string[]; 
-  public get requestHeadersToRemove() {
-    return this.getListAttribute('request_headers_to_remove');
-  }
-  public set requestHeadersToRemove(value: string[]) {
-    this._requestHeadersToRemove = value;
-  }
-  public resetRequestHeadersToRemove() {
-    this._requestHeadersToRemove = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get requestHeadersToRemoveInput() {
-    return this._requestHeadersToRemove;
-  }
-
-  // response_headers_to_remove - computed: false, optional: true, required: false
-  private _responseHeadersToRemove?: string[]; 
-  public get responseHeadersToRemove() {
-    return this.getListAttribute('response_headers_to_remove');
-  }
-  public set responseHeadersToRemove(value: string[]) {
-    this._responseHeadersToRemove = value;
-  }
-  public resetResponseHeadersToRemove() {
-    this._responseHeadersToRemove = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get responseHeadersToRemoveInput() {
-    return this._responseHeadersToRemove;
-  }
-
-  // request_headers_to_add - computed: false, optional: true, required: false
-  private _requestHeadersToAdd = new ComputeRegionUrlMapPathMatcherDefaultRouteActionWeightedBackendServicesHeaderActionRequestHeadersToAddList(this, "request_headers_to_add", false);
-  public get requestHeadersToAdd() {
-    return this._requestHeadersToAdd;
-  }
-  public putRequestHeadersToAdd(value: ComputeRegionUrlMapPathMatcherDefaultRouteActionWeightedBackendServicesHeaderActionRequestHeadersToAdd[] | cdktn.IResolvable) {
-    this._requestHeadersToAdd.internalValue = value;
-  }
-  public resetRequestHeadersToAdd() {
-    this._requestHeadersToAdd.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get requestHeadersToAddInput() {
-    return this._requestHeadersToAdd.internalValue;
-  }
-
-  // response_headers_to_add - computed: false, optional: true, required: false
-  private _responseHeadersToAdd = new ComputeRegionUrlMapPathMatcherDefaultRouteActionWeightedBackendServicesHeaderActionResponseHeadersToAddList(this, "response_headers_to_add", false);
-  public get responseHeadersToAdd() {
-    return this._responseHeadersToAdd;
-  }
-  public putResponseHeadersToAdd(value: ComputeRegionUrlMapPathMatcherDefaultRouteActionWeightedBackendServicesHeaderActionResponseHeadersToAdd[] | cdktn.IResolvable) {
-    this._responseHeadersToAdd.internalValue = value;
-  }
-  public resetResponseHeadersToAdd() {
-    this._responseHeadersToAdd.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get responseHeadersToAddInput() {
-    return this._responseHeadersToAdd.internalValue;
-  }
+export function computeRegionUrlMapPathMatcherDefaultRouteActionWeightedBackendServicesHeaderActionToHclTerraform(struct?: ComputeRegionUrlMapHeaderActionOutputReference | ComputeRegionUrlMapPathMatcherDefaultRouteActionWeightedBackendServicesHeaderAction): any {
+  return computeRegionUrlMapHeaderActionToHclTerraform(struct);
 }
 export interface ComputeRegionUrlMapPathMatcherDefaultRouteActionWeightedBackendServices {
   /**
@@ -5954,171 +3551,11 @@ export interface ComputeRegionUrlMapPathMatcherDefaultRouteActionWeightedBackend
 }
 
 export function computeRegionUrlMapPathMatcherDefaultRouteActionWeightedBackendServicesToTerraform(struct?: ComputeRegionUrlMapPathMatcherDefaultRouteActionWeightedBackendServices | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    backend_service: cdktn.stringToTerraform(struct!.backendService),
-    weight: cdktn.numberToTerraform(struct!.weight),
-    header_action: computeRegionUrlMapPathMatcherDefaultRouteActionWeightedBackendServicesHeaderActionToTerraform(struct!.headerAction),
-  }
+  return computeRegionUrlMapDefaultRouteActionWeightedBackendServicesToTerraform(struct);
 }
-
 
 export function computeRegionUrlMapPathMatcherDefaultRouteActionWeightedBackendServicesToHclTerraform(struct?: ComputeRegionUrlMapPathMatcherDefaultRouteActionWeightedBackendServices | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    backend_service: {
-      value: cdktn.stringToHclTerraform(struct!.backendService),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    weight: {
-      value: cdktn.numberToHclTerraform(struct!.weight),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    header_action: {
-      value: computeRegionUrlMapPathMatcherDefaultRouteActionWeightedBackendServicesHeaderActionToHclTerraform(struct!.headerAction),
-      isBlock: true,
-      type: "list",
-      storageClassType: "ComputeRegionUrlMapPathMatcherDefaultRouteActionWeightedBackendServicesHeaderActionList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ComputeRegionUrlMapPathMatcherDefaultRouteActionWeightedBackendServicesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): ComputeRegionUrlMapPathMatcherDefaultRouteActionWeightedBackendServices | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._backendService !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.backendService = this._backendService;
-    }
-    if (this._weight !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.weight = this._weight;
-    }
-    if (this._headerAction?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.headerAction = this._headerAction?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ComputeRegionUrlMapPathMatcherDefaultRouteActionWeightedBackendServices | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._backendService = undefined;
-      this._weight = undefined;
-      this._headerAction.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._backendService = value.backendService;
-      this._weight = value.weight;
-      this._headerAction.internalValue = value.headerAction;
-    }
-  }
-
-  // backend_service - computed: false, optional: true, required: false
-  private _backendService?: string; 
-  public get backendService() {
-    return this.getStringAttribute('backend_service');
-  }
-  public set backendService(value: string) {
-    this._backendService = value;
-  }
-  public resetBackendService() {
-    this._backendService = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get backendServiceInput() {
-    return this._backendService;
-  }
-
-  // weight - computed: false, optional: true, required: false
-  private _weight?: number; 
-  public get weight() {
-    return this.getNumberAttribute('weight');
-  }
-  public set weight(value: number) {
-    this._weight = value;
-  }
-  public resetWeight() {
-    this._weight = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get weightInput() {
-    return this._weight;
-  }
-
-  // header_action - computed: false, optional: true, required: false
-  private _headerAction = new ComputeRegionUrlMapPathMatcherDefaultRouteActionWeightedBackendServicesHeaderActionOutputReference(this, "header_action");
-  public get headerAction() {
-    return this._headerAction;
-  }
-  public putHeaderAction(value: ComputeRegionUrlMapPathMatcherDefaultRouteActionWeightedBackendServicesHeaderAction) {
-    this._headerAction.internalValue = value;
-  }
-  public resetHeaderAction() {
-    this._headerAction.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get headerActionInput() {
-    return this._headerAction.internalValue;
-  }
-}
-
-export class ComputeRegionUrlMapPathMatcherDefaultRouteActionWeightedBackendServicesList extends cdktn.ComplexList {
-  public internalValue? : ComputeRegionUrlMapPathMatcherDefaultRouteActionWeightedBackendServices[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): ComputeRegionUrlMapPathMatcherDefaultRouteActionWeightedBackendServicesOutputReference {
-    return new ComputeRegionUrlMapPathMatcherDefaultRouteActionWeightedBackendServicesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return computeRegionUrlMapDefaultRouteActionWeightedBackendServicesToHclTerraform(struct);
 }
 export interface ComputeRegionUrlMapPathMatcherDefaultRouteAction {
   /**
@@ -6177,14 +3614,14 @@ export function computeRegionUrlMapPathMatcherDefaultRouteActionToTerraform(stru
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    cors_policy: computeRegionUrlMapPathMatcherDefaultRouteActionCorsPolicyToTerraform(struct!.corsPolicy),
-    fault_injection_policy: computeRegionUrlMapPathMatcherDefaultRouteActionFaultInjectionPolicyToTerraform(struct!.faultInjectionPolicy),
-    max_stream_duration: computeRegionUrlMapPathMatcherDefaultRouteActionMaxStreamDurationToTerraform(struct!.maxStreamDuration),
+    cors_policy: computeRegionUrlMapDefaultRouteActionCorsPolicyToTerraform(struct!.corsPolicy),
+    fault_injection_policy: computeRegionUrlMapDefaultRouteActionFaultInjectionPolicyToTerraform(struct!.faultInjectionPolicy),
+    max_stream_duration: computeRegionUrlMapPathMatcherPathRuleRouteActionTimeoutToTerraform(struct!.maxStreamDuration),
     request_mirror_policy: computeRegionUrlMapPathMatcherDefaultRouteActionRequestMirrorPolicyToTerraform(struct!.requestMirrorPolicy),
-    retry_policy: computeRegionUrlMapPathMatcherDefaultRouteActionRetryPolicyToTerraform(struct!.retryPolicy),
-    timeout: computeRegionUrlMapPathMatcherDefaultRouteActionTimeoutToTerraform(struct!.timeout),
+    retry_policy: computeRegionUrlMapDefaultRouteActionRetryPolicyToTerraform(struct!.retryPolicy),
+    timeout: computeRegionUrlMapDefaultRouteActionTimeoutToTerraform(struct!.timeout),
     url_rewrite: computeRegionUrlMapPathMatcherDefaultRouteActionUrlRewriteToTerraform(struct!.urlRewrite),
-    weighted_backend_services: cdktn.listMapper(computeRegionUrlMapPathMatcherDefaultRouteActionWeightedBackendServicesToTerraform, true)(struct!.weightedBackendServices),
+    weighted_backend_services: cdktn.listMapper(computeRegionUrlMapDefaultRouteActionWeightedBackendServicesToTerraform, true)(struct!.weightedBackendServices),
   }
 }
 
@@ -6196,22 +3633,22 @@ export function computeRegionUrlMapPathMatcherDefaultRouteActionToHclTerraform(s
   }
   const attrs = {
     cors_policy: {
-      value: computeRegionUrlMapPathMatcherDefaultRouteActionCorsPolicyToHclTerraform(struct!.corsPolicy),
+      value: computeRegionUrlMapDefaultRouteActionCorsPolicyToHclTerraform(struct!.corsPolicy),
       isBlock: true,
       type: "list",
-      storageClassType: "ComputeRegionUrlMapPathMatcherDefaultRouteActionCorsPolicyList",
+      storageClassType: "ComputeRegionUrlMapDefaultRouteActionCorsPolicyList",
     },
     fault_injection_policy: {
-      value: computeRegionUrlMapPathMatcherDefaultRouteActionFaultInjectionPolicyToHclTerraform(struct!.faultInjectionPolicy),
+      value: computeRegionUrlMapDefaultRouteActionFaultInjectionPolicyToHclTerraform(struct!.faultInjectionPolicy),
       isBlock: true,
       type: "list",
-      storageClassType: "ComputeRegionUrlMapPathMatcherDefaultRouteActionFaultInjectionPolicyList",
+      storageClassType: "ComputeRegionUrlMapDefaultRouteActionFaultInjectionPolicyList",
     },
     max_stream_duration: {
-      value: computeRegionUrlMapPathMatcherDefaultRouteActionMaxStreamDurationToHclTerraform(struct!.maxStreamDuration),
+      value: computeRegionUrlMapPathMatcherPathRuleRouteActionTimeoutToHclTerraform(struct!.maxStreamDuration),
       isBlock: true,
       type: "list",
-      storageClassType: "ComputeRegionUrlMapPathMatcherDefaultRouteActionMaxStreamDurationList",
+      storageClassType: "ComputeRegionUrlMapPathMatcherPathRuleRouteActionTimeoutList",
     },
     request_mirror_policy: {
       value: computeRegionUrlMapPathMatcherDefaultRouteActionRequestMirrorPolicyToHclTerraform(struct!.requestMirrorPolicy),
@@ -6220,16 +3657,16 @@ export function computeRegionUrlMapPathMatcherDefaultRouteActionToHclTerraform(s
       storageClassType: "ComputeRegionUrlMapPathMatcherDefaultRouteActionRequestMirrorPolicyList",
     },
     retry_policy: {
-      value: computeRegionUrlMapPathMatcherDefaultRouteActionRetryPolicyToHclTerraform(struct!.retryPolicy),
+      value: computeRegionUrlMapDefaultRouteActionRetryPolicyToHclTerraform(struct!.retryPolicy),
       isBlock: true,
       type: "list",
-      storageClassType: "ComputeRegionUrlMapPathMatcherDefaultRouteActionRetryPolicyList",
+      storageClassType: "ComputeRegionUrlMapDefaultRouteActionRetryPolicyList",
     },
     timeout: {
-      value: computeRegionUrlMapPathMatcherDefaultRouteActionTimeoutToHclTerraform(struct!.timeout),
+      value: computeRegionUrlMapDefaultRouteActionTimeoutToHclTerraform(struct!.timeout),
       isBlock: true,
       type: "list",
-      storageClassType: "ComputeRegionUrlMapPathMatcherDefaultRouteActionTimeoutList",
+      storageClassType: "ComputeRegionUrlMapDefaultRouteActionTimeoutList",
     },
     url_rewrite: {
       value: computeRegionUrlMapPathMatcherDefaultRouteActionUrlRewriteToHclTerraform(struct!.urlRewrite),
@@ -6238,10 +3675,10 @@ export function computeRegionUrlMapPathMatcherDefaultRouteActionToHclTerraform(s
       storageClassType: "ComputeRegionUrlMapPathMatcherDefaultRouteActionUrlRewriteList",
     },
     weighted_backend_services: {
-      value: cdktn.listMapperHcl(computeRegionUrlMapPathMatcherDefaultRouteActionWeightedBackendServicesToHclTerraform, true)(struct!.weightedBackendServices),
+      value: cdktn.listMapperHcl(computeRegionUrlMapDefaultRouteActionWeightedBackendServicesToHclTerraform, true)(struct!.weightedBackendServices),
       isBlock: true,
       type: "list",
-      storageClassType: "ComputeRegionUrlMapPathMatcherDefaultRouteActionWeightedBackendServicesList",
+      storageClassType: "ComputeRegionUrlMapDefaultRouteActionWeightedBackendServicesList",
     },
   };
 
@@ -6324,7 +3761,7 @@ export class ComputeRegionUrlMapPathMatcherDefaultRouteActionOutputReference ext
   }
 
   // cors_policy - computed: false, optional: true, required: false
-  private _corsPolicy = new ComputeRegionUrlMapPathMatcherDefaultRouteActionCorsPolicyOutputReference(this, "cors_policy");
+  private _corsPolicy = new ComputeRegionUrlMapDefaultRouteActionCorsPolicyOutputReference(this, "cors_policy");
   public get corsPolicy() {
     return this._corsPolicy;
   }
@@ -6335,12 +3772,12 @@ export class ComputeRegionUrlMapPathMatcherDefaultRouteActionOutputReference ext
     this._corsPolicy.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get corsPolicyInput() {
+  public get corsPolicyInput(): ComputeRegionUrlMapPathMatcherDefaultRouteActionCorsPolicy | undefined {
     return this._corsPolicy.internalValue;
   }
 
   // fault_injection_policy - computed: false, optional: true, required: false
-  private _faultInjectionPolicy = new ComputeRegionUrlMapPathMatcherDefaultRouteActionFaultInjectionPolicyOutputReference(this, "fault_injection_policy");
+  private _faultInjectionPolicy = new ComputeRegionUrlMapDefaultRouteActionFaultInjectionPolicyOutputReference(this, "fault_injection_policy");
   public get faultInjectionPolicy() {
     return this._faultInjectionPolicy;
   }
@@ -6351,12 +3788,12 @@ export class ComputeRegionUrlMapPathMatcherDefaultRouteActionOutputReference ext
     this._faultInjectionPolicy.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get faultInjectionPolicyInput() {
+  public get faultInjectionPolicyInput(): ComputeRegionUrlMapPathMatcherDefaultRouteActionFaultInjectionPolicy | undefined {
     return this._faultInjectionPolicy.internalValue;
   }
 
   // max_stream_duration - computed: false, optional: true, required: false
-  private _maxStreamDuration = new ComputeRegionUrlMapPathMatcherDefaultRouteActionMaxStreamDurationOutputReference(this, "max_stream_duration");
+  private _maxStreamDuration = new ComputeRegionUrlMapPathMatcherPathRuleRouteActionTimeoutOutputReference(this, "max_stream_duration");
   public get maxStreamDuration() {
     return this._maxStreamDuration;
   }
@@ -6367,7 +3804,7 @@ export class ComputeRegionUrlMapPathMatcherDefaultRouteActionOutputReference ext
     this._maxStreamDuration.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get maxStreamDurationInput() {
+  public get maxStreamDurationInput(): ComputeRegionUrlMapPathMatcherDefaultRouteActionMaxStreamDuration | undefined {
     return this._maxStreamDuration.internalValue;
   }
 
@@ -6388,7 +3825,7 @@ export class ComputeRegionUrlMapPathMatcherDefaultRouteActionOutputReference ext
   }
 
   // retry_policy - computed: false, optional: true, required: false
-  private _retryPolicy = new ComputeRegionUrlMapPathMatcherDefaultRouteActionRetryPolicyOutputReference(this, "retry_policy");
+  private _retryPolicy = new ComputeRegionUrlMapDefaultRouteActionRetryPolicyOutputReference(this, "retry_policy");
   public get retryPolicy() {
     return this._retryPolicy;
   }
@@ -6399,12 +3836,12 @@ export class ComputeRegionUrlMapPathMatcherDefaultRouteActionOutputReference ext
     this._retryPolicy.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get retryPolicyInput() {
+  public get retryPolicyInput(): ComputeRegionUrlMapPathMatcherDefaultRouteActionRetryPolicy | undefined {
     return this._retryPolicy.internalValue;
   }
 
   // timeout - computed: false, optional: true, required: false
-  private _timeout = new ComputeRegionUrlMapPathMatcherDefaultRouteActionTimeoutOutputReference(this, "timeout");
+  private _timeout = new ComputeRegionUrlMapDefaultRouteActionTimeoutOutputReference(this, "timeout");
   public get timeout() {
     return this._timeout;
   }
@@ -6415,7 +3852,7 @@ export class ComputeRegionUrlMapPathMatcherDefaultRouteActionOutputReference ext
     this._timeout.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get timeoutInput() {
+  public get timeoutInput(): ComputeRegionUrlMapPathMatcherDefaultRouteActionTimeout | undefined {
     return this._timeout.internalValue;
   }
 
@@ -6436,7 +3873,7 @@ export class ComputeRegionUrlMapPathMatcherDefaultRouteActionOutputReference ext
   }
 
   // weighted_backend_services - computed: false, optional: true, required: false
-  private _weightedBackendServices = new ComputeRegionUrlMapPathMatcherDefaultRouteActionWeightedBackendServicesList(this, "weighted_backend_services", false);
+  private _weightedBackendServices = new ComputeRegionUrlMapDefaultRouteActionWeightedBackendServicesList(this, "weighted_backend_services", false);
   public get weightedBackendServices() {
     return this._weightedBackendServices;
   }
@@ -6447,7 +3884,7 @@ export class ComputeRegionUrlMapPathMatcherDefaultRouteActionOutputReference ext
     this._weightedBackendServices.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get weightedBackendServicesInput() {
+  public get weightedBackendServicesInput(): ComputeRegionUrlMapPathMatcherDefaultRouteActionWeightedBackendServices[] | cdktn.IResolvable | undefined {
     return this._weightedBackendServices.internalValue;
   }
 }
@@ -6517,224 +3954,12 @@ export interface ComputeRegionUrlMapPathMatcherDefaultUrlRedirect {
   readonly stripQuery: boolean | cdktn.IResolvable;
 }
 
-export function computeRegionUrlMapPathMatcherDefaultUrlRedirectToTerraform(struct?: ComputeRegionUrlMapPathMatcherDefaultUrlRedirectOutputReference | ComputeRegionUrlMapPathMatcherDefaultUrlRedirect): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    host_redirect: cdktn.stringToTerraform(struct!.hostRedirect),
-    https_redirect: cdktn.booleanToTerraform(struct!.httpsRedirect),
-    path_redirect: cdktn.stringToTerraform(struct!.pathRedirect),
-    prefix_redirect: cdktn.stringToTerraform(struct!.prefixRedirect),
-    redirect_response_code: cdktn.stringToTerraform(struct!.redirectResponseCode),
-    strip_query: cdktn.booleanToTerraform(struct!.stripQuery),
-  }
+export function computeRegionUrlMapPathMatcherDefaultUrlRedirectToTerraform(struct?: ComputeRegionUrlMapDefaultUrlRedirectOutputReference | ComputeRegionUrlMapPathMatcherDefaultUrlRedirect): any {
+  return computeRegionUrlMapDefaultUrlRedirectToTerraform(struct);
 }
 
-
-export function computeRegionUrlMapPathMatcherDefaultUrlRedirectToHclTerraform(struct?: ComputeRegionUrlMapPathMatcherDefaultUrlRedirectOutputReference | ComputeRegionUrlMapPathMatcherDefaultUrlRedirect): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    host_redirect: {
-      value: cdktn.stringToHclTerraform(struct!.hostRedirect),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    https_redirect: {
-      value: cdktn.booleanToHclTerraform(struct!.httpsRedirect),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    path_redirect: {
-      value: cdktn.stringToHclTerraform(struct!.pathRedirect),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    prefix_redirect: {
-      value: cdktn.stringToHclTerraform(struct!.prefixRedirect),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    redirect_response_code: {
-      value: cdktn.stringToHclTerraform(struct!.redirectResponseCode),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    strip_query: {
-      value: cdktn.booleanToHclTerraform(struct!.stripQuery),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ComputeRegionUrlMapPathMatcherDefaultUrlRedirectOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ComputeRegionUrlMapPathMatcherDefaultUrlRedirect | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._hostRedirect !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.hostRedirect = this._hostRedirect;
-    }
-    if (this._httpsRedirect !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.httpsRedirect = this._httpsRedirect;
-    }
-    if (this._pathRedirect !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.pathRedirect = this._pathRedirect;
-    }
-    if (this._prefixRedirect !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.prefixRedirect = this._prefixRedirect;
-    }
-    if (this._redirectResponseCode !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.redirectResponseCode = this._redirectResponseCode;
-    }
-    if (this._stripQuery !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.stripQuery = this._stripQuery;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ComputeRegionUrlMapPathMatcherDefaultUrlRedirect | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._hostRedirect = undefined;
-      this._httpsRedirect = undefined;
-      this._pathRedirect = undefined;
-      this._prefixRedirect = undefined;
-      this._redirectResponseCode = undefined;
-      this._stripQuery = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._hostRedirect = value.hostRedirect;
-      this._httpsRedirect = value.httpsRedirect;
-      this._pathRedirect = value.pathRedirect;
-      this._prefixRedirect = value.prefixRedirect;
-      this._redirectResponseCode = value.redirectResponseCode;
-      this._stripQuery = value.stripQuery;
-    }
-  }
-
-  // host_redirect - computed: false, optional: true, required: false
-  private _hostRedirect?: string; 
-  public get hostRedirect() {
-    return this.getStringAttribute('host_redirect');
-  }
-  public set hostRedirect(value: string) {
-    this._hostRedirect = value;
-  }
-  public resetHostRedirect() {
-    this._hostRedirect = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get hostRedirectInput() {
-    return this._hostRedirect;
-  }
-
-  // https_redirect - computed: false, optional: true, required: false
-  private _httpsRedirect?: boolean | cdktn.IResolvable; 
-  public get httpsRedirect() {
-    return this.getBooleanAttribute('https_redirect');
-  }
-  public set httpsRedirect(value: boolean | cdktn.IResolvable) {
-    this._httpsRedirect = value;
-  }
-  public resetHttpsRedirect() {
-    this._httpsRedirect = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get httpsRedirectInput() {
-    return this._httpsRedirect;
-  }
-
-  // path_redirect - computed: false, optional: true, required: false
-  private _pathRedirect?: string; 
-  public get pathRedirect() {
-    return this.getStringAttribute('path_redirect');
-  }
-  public set pathRedirect(value: string) {
-    this._pathRedirect = value;
-  }
-  public resetPathRedirect() {
-    this._pathRedirect = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get pathRedirectInput() {
-    return this._pathRedirect;
-  }
-
-  // prefix_redirect - computed: false, optional: true, required: false
-  private _prefixRedirect?: string; 
-  public get prefixRedirect() {
-    return this.getStringAttribute('prefix_redirect');
-  }
-  public set prefixRedirect(value: string) {
-    this._prefixRedirect = value;
-  }
-  public resetPrefixRedirect() {
-    this._prefixRedirect = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get prefixRedirectInput() {
-    return this._prefixRedirect;
-  }
-
-  // redirect_response_code - computed: false, optional: true, required: false
-  private _redirectResponseCode?: string; 
-  public get redirectResponseCode() {
-    return this.getStringAttribute('redirect_response_code');
-  }
-  public set redirectResponseCode(value: string) {
-    this._redirectResponseCode = value;
-  }
-  public resetRedirectResponseCode() {
-    this._redirectResponseCode = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get redirectResponseCodeInput() {
-    return this._redirectResponseCode;
-  }
-
-  // strip_query - computed: false, optional: false, required: true
-  private _stripQuery?: boolean | cdktn.IResolvable; 
-  public get stripQuery() {
-    return this.getBooleanAttribute('strip_query');
-  }
-  public set stripQuery(value: boolean | cdktn.IResolvable) {
-    this._stripQuery = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get stripQueryInput() {
-    return this._stripQuery;
-  }
+export function computeRegionUrlMapPathMatcherDefaultUrlRedirectToHclTerraform(struct?: ComputeRegionUrlMapDefaultUrlRedirectOutputReference | ComputeRegionUrlMapPathMatcherDefaultUrlRedirect): any {
+  return computeRegionUrlMapDefaultUrlRedirectToHclTerraform(struct);
 }
 export interface ComputeRegionUrlMapPathMatcherHeaderActionRequestHeadersToAdd {
   /**
@@ -6759,171 +3984,11 @@ export interface ComputeRegionUrlMapPathMatcherHeaderActionRequestHeadersToAdd {
 }
 
 export function computeRegionUrlMapPathMatcherHeaderActionRequestHeadersToAddToTerraform(struct?: ComputeRegionUrlMapPathMatcherHeaderActionRequestHeadersToAdd | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    header_name: cdktn.stringToTerraform(struct!.headerName),
-    header_value: cdktn.stringToTerraform(struct!.headerValue),
-    replace: cdktn.booleanToTerraform(struct!.replace),
-  }
+  return computeRegionUrlMapHeaderActionRequestHeadersToAddToTerraform(struct);
 }
-
 
 export function computeRegionUrlMapPathMatcherHeaderActionRequestHeadersToAddToHclTerraform(struct?: ComputeRegionUrlMapPathMatcherHeaderActionRequestHeadersToAdd | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    header_name: {
-      value: cdktn.stringToHclTerraform(struct!.headerName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    header_value: {
-      value: cdktn.stringToHclTerraform(struct!.headerValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    replace: {
-      value: cdktn.booleanToHclTerraform(struct!.replace),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ComputeRegionUrlMapPathMatcherHeaderActionRequestHeadersToAddOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): ComputeRegionUrlMapPathMatcherHeaderActionRequestHeadersToAdd | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._headerName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.headerName = this._headerName;
-    }
-    if (this._headerValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.headerValue = this._headerValue;
-    }
-    if (this._replace !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.replace = this._replace;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ComputeRegionUrlMapPathMatcherHeaderActionRequestHeadersToAdd | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._headerName = undefined;
-      this._headerValue = undefined;
-      this._replace = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._headerName = value.headerName;
-      this._headerValue = value.headerValue;
-      this._replace = value.replace;
-    }
-  }
-
-  // header_name - computed: false, optional: true, required: false
-  private _headerName?: string; 
-  public get headerName() {
-    return this.getStringAttribute('header_name');
-  }
-  public set headerName(value: string) {
-    this._headerName = value;
-  }
-  public resetHeaderName() {
-    this._headerName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get headerNameInput() {
-    return this._headerName;
-  }
-
-  // header_value - computed: false, optional: true, required: false
-  private _headerValue?: string; 
-  public get headerValue() {
-    return this.getStringAttribute('header_value');
-  }
-  public set headerValue(value: string) {
-    this._headerValue = value;
-  }
-  public resetHeaderValue() {
-    this._headerValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get headerValueInput() {
-    return this._headerValue;
-  }
-
-  // replace - computed: false, optional: true, required: false
-  private _replace?: boolean | cdktn.IResolvable; 
-  public get replace() {
-    return this.getBooleanAttribute('replace');
-  }
-  public set replace(value: boolean | cdktn.IResolvable) {
-    this._replace = value;
-  }
-  public resetReplace() {
-    this._replace = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get replaceInput() {
-    return this._replace;
-  }
-}
-
-export class ComputeRegionUrlMapPathMatcherHeaderActionRequestHeadersToAddList extends cdktn.ComplexList {
-  public internalValue? : ComputeRegionUrlMapPathMatcherHeaderActionRequestHeadersToAdd[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): ComputeRegionUrlMapPathMatcherHeaderActionRequestHeadersToAddOutputReference {
-    return new ComputeRegionUrlMapPathMatcherHeaderActionRequestHeadersToAddOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return computeRegionUrlMapHeaderActionRequestHeadersToAddToHclTerraform(struct);
 }
 export interface ComputeRegionUrlMapPathMatcherHeaderActionResponseHeadersToAdd {
   /**
@@ -6948,171 +4013,11 @@ export interface ComputeRegionUrlMapPathMatcherHeaderActionResponseHeadersToAdd 
 }
 
 export function computeRegionUrlMapPathMatcherHeaderActionResponseHeadersToAddToTerraform(struct?: ComputeRegionUrlMapPathMatcherHeaderActionResponseHeadersToAdd | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    header_name: cdktn.stringToTerraform(struct!.headerName),
-    header_value: cdktn.stringToTerraform(struct!.headerValue),
-    replace: cdktn.booleanToTerraform(struct!.replace),
-  }
+  return computeRegionUrlMapHeaderActionRequestHeadersToAddToTerraform(struct);
 }
-
 
 export function computeRegionUrlMapPathMatcherHeaderActionResponseHeadersToAddToHclTerraform(struct?: ComputeRegionUrlMapPathMatcherHeaderActionResponseHeadersToAdd | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    header_name: {
-      value: cdktn.stringToHclTerraform(struct!.headerName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    header_value: {
-      value: cdktn.stringToHclTerraform(struct!.headerValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    replace: {
-      value: cdktn.booleanToHclTerraform(struct!.replace),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ComputeRegionUrlMapPathMatcherHeaderActionResponseHeadersToAddOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): ComputeRegionUrlMapPathMatcherHeaderActionResponseHeadersToAdd | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._headerName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.headerName = this._headerName;
-    }
-    if (this._headerValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.headerValue = this._headerValue;
-    }
-    if (this._replace !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.replace = this._replace;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ComputeRegionUrlMapPathMatcherHeaderActionResponseHeadersToAdd | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._headerName = undefined;
-      this._headerValue = undefined;
-      this._replace = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._headerName = value.headerName;
-      this._headerValue = value.headerValue;
-      this._replace = value.replace;
-    }
-  }
-
-  // header_name - computed: false, optional: true, required: false
-  private _headerName?: string; 
-  public get headerName() {
-    return this.getStringAttribute('header_name');
-  }
-  public set headerName(value: string) {
-    this._headerName = value;
-  }
-  public resetHeaderName() {
-    this._headerName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get headerNameInput() {
-    return this._headerName;
-  }
-
-  // header_value - computed: false, optional: true, required: false
-  private _headerValue?: string; 
-  public get headerValue() {
-    return this.getStringAttribute('header_value');
-  }
-  public set headerValue(value: string) {
-    this._headerValue = value;
-  }
-  public resetHeaderValue() {
-    this._headerValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get headerValueInput() {
-    return this._headerValue;
-  }
-
-  // replace - computed: false, optional: true, required: false
-  private _replace?: boolean | cdktn.IResolvable; 
-  public get replace() {
-    return this.getBooleanAttribute('replace');
-  }
-  public set replace(value: boolean | cdktn.IResolvable) {
-    this._replace = value;
-  }
-  public resetReplace() {
-    this._replace = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get replaceInput() {
-    return this._replace;
-  }
-}
-
-export class ComputeRegionUrlMapPathMatcherHeaderActionResponseHeadersToAddList extends cdktn.ComplexList {
-  public internalValue? : ComputeRegionUrlMapPathMatcherHeaderActionResponseHeadersToAdd[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): ComputeRegionUrlMapPathMatcherHeaderActionResponseHeadersToAddOutputReference {
-    return new ComputeRegionUrlMapPathMatcherHeaderActionResponseHeadersToAddOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return computeRegionUrlMapHeaderActionRequestHeadersToAddToHclTerraform(struct);
 }
 export interface ComputeRegionUrlMapPathMatcherHeaderAction {
   /**
@@ -7141,169 +4046,12 @@ export interface ComputeRegionUrlMapPathMatcherHeaderAction {
   readonly responseHeadersToAdd?: ComputeRegionUrlMapPathMatcherHeaderActionResponseHeadersToAdd[] | cdktn.IResolvable;
 }
 
-export function computeRegionUrlMapPathMatcherHeaderActionToTerraform(struct?: ComputeRegionUrlMapPathMatcherHeaderActionOutputReference | ComputeRegionUrlMapPathMatcherHeaderAction): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    request_headers_to_remove: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.requestHeadersToRemove),
-    response_headers_to_remove: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.responseHeadersToRemove),
-    request_headers_to_add: cdktn.listMapper(computeRegionUrlMapPathMatcherHeaderActionRequestHeadersToAddToTerraform, true)(struct!.requestHeadersToAdd),
-    response_headers_to_add: cdktn.listMapper(computeRegionUrlMapPathMatcherHeaderActionResponseHeadersToAddToTerraform, true)(struct!.responseHeadersToAdd),
-  }
+export function computeRegionUrlMapPathMatcherHeaderActionToTerraform(struct?: ComputeRegionUrlMapHeaderActionOutputReference | ComputeRegionUrlMapPathMatcherHeaderAction): any {
+  return computeRegionUrlMapHeaderActionToTerraform(struct);
 }
 
-
-export function computeRegionUrlMapPathMatcherHeaderActionToHclTerraform(struct?: ComputeRegionUrlMapPathMatcherHeaderActionOutputReference | ComputeRegionUrlMapPathMatcherHeaderAction): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    request_headers_to_remove: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.requestHeadersToRemove),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    response_headers_to_remove: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.responseHeadersToRemove),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    request_headers_to_add: {
-      value: cdktn.listMapperHcl(computeRegionUrlMapPathMatcherHeaderActionRequestHeadersToAddToHclTerraform, true)(struct!.requestHeadersToAdd),
-      isBlock: true,
-      type: "list",
-      storageClassType: "ComputeRegionUrlMapPathMatcherHeaderActionRequestHeadersToAddList",
-    },
-    response_headers_to_add: {
-      value: cdktn.listMapperHcl(computeRegionUrlMapPathMatcherHeaderActionResponseHeadersToAddToHclTerraform, true)(struct!.responseHeadersToAdd),
-      isBlock: true,
-      type: "list",
-      storageClassType: "ComputeRegionUrlMapPathMatcherHeaderActionResponseHeadersToAddList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ComputeRegionUrlMapPathMatcherHeaderActionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ComputeRegionUrlMapPathMatcherHeaderAction | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._requestHeadersToRemove !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.requestHeadersToRemove = this._requestHeadersToRemove;
-    }
-    if (this._responseHeadersToRemove !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.responseHeadersToRemove = this._responseHeadersToRemove;
-    }
-    if (this._requestHeadersToAdd?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.requestHeadersToAdd = this._requestHeadersToAdd?.internalValue;
-    }
-    if (this._responseHeadersToAdd?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.responseHeadersToAdd = this._responseHeadersToAdd?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ComputeRegionUrlMapPathMatcherHeaderAction | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._requestHeadersToRemove = undefined;
-      this._responseHeadersToRemove = undefined;
-      this._requestHeadersToAdd.internalValue = undefined;
-      this._responseHeadersToAdd.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._requestHeadersToRemove = value.requestHeadersToRemove;
-      this._responseHeadersToRemove = value.responseHeadersToRemove;
-      this._requestHeadersToAdd.internalValue = value.requestHeadersToAdd;
-      this._responseHeadersToAdd.internalValue = value.responseHeadersToAdd;
-    }
-  }
-
-  // request_headers_to_remove - computed: false, optional: true, required: false
-  private _requestHeadersToRemove?: string[]; 
-  public get requestHeadersToRemove() {
-    return this.getListAttribute('request_headers_to_remove');
-  }
-  public set requestHeadersToRemove(value: string[]) {
-    this._requestHeadersToRemove = value;
-  }
-  public resetRequestHeadersToRemove() {
-    this._requestHeadersToRemove = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get requestHeadersToRemoveInput() {
-    return this._requestHeadersToRemove;
-  }
-
-  // response_headers_to_remove - computed: false, optional: true, required: false
-  private _responseHeadersToRemove?: string[]; 
-  public get responseHeadersToRemove() {
-    return this.getListAttribute('response_headers_to_remove');
-  }
-  public set responseHeadersToRemove(value: string[]) {
-    this._responseHeadersToRemove = value;
-  }
-  public resetResponseHeadersToRemove() {
-    this._responseHeadersToRemove = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get responseHeadersToRemoveInput() {
-    return this._responseHeadersToRemove;
-  }
-
-  // request_headers_to_add - computed: false, optional: true, required: false
-  private _requestHeadersToAdd = new ComputeRegionUrlMapPathMatcherHeaderActionRequestHeadersToAddList(this, "request_headers_to_add", false);
-  public get requestHeadersToAdd() {
-    return this._requestHeadersToAdd;
-  }
-  public putRequestHeadersToAdd(value: ComputeRegionUrlMapPathMatcherHeaderActionRequestHeadersToAdd[] | cdktn.IResolvable) {
-    this._requestHeadersToAdd.internalValue = value;
-  }
-  public resetRequestHeadersToAdd() {
-    this._requestHeadersToAdd.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get requestHeadersToAddInput() {
-    return this._requestHeadersToAdd.internalValue;
-  }
-
-  // response_headers_to_add - computed: false, optional: true, required: false
-  private _responseHeadersToAdd = new ComputeRegionUrlMapPathMatcherHeaderActionResponseHeadersToAddList(this, "response_headers_to_add", false);
-  public get responseHeadersToAdd() {
-    return this._responseHeadersToAdd;
-  }
-  public putResponseHeadersToAdd(value: ComputeRegionUrlMapPathMatcherHeaderActionResponseHeadersToAdd[] | cdktn.IResolvable) {
-    this._responseHeadersToAdd.internalValue = value;
-  }
-  public resetResponseHeadersToAdd() {
-    this._responseHeadersToAdd.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get responseHeadersToAddInput() {
-    return this._responseHeadersToAdd.internalValue;
-  }
+export function computeRegionUrlMapPathMatcherHeaderActionToHclTerraform(struct?: ComputeRegionUrlMapHeaderActionOutputReference | ComputeRegionUrlMapPathMatcherHeaderAction): any {
+  return computeRegionUrlMapHeaderActionToHclTerraform(struct);
 }
 export interface ComputeRegionUrlMapPathMatcherPathRuleRouteActionCorsPolicy {
   /**
@@ -7775,108 +4523,12 @@ export interface ComputeRegionUrlMapPathMatcherPathRuleRouteActionFaultInjection
   readonly seconds: string;
 }
 
-export function computeRegionUrlMapPathMatcherPathRuleRouteActionFaultInjectionPolicyDelayFixedDelayToTerraform(struct?: ComputeRegionUrlMapPathMatcherPathRuleRouteActionFaultInjectionPolicyDelayFixedDelayOutputReference | ComputeRegionUrlMapPathMatcherPathRuleRouteActionFaultInjectionPolicyDelayFixedDelay): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    nanos: cdktn.numberToTerraform(struct!.nanos),
-    seconds: cdktn.stringToTerraform(struct!.seconds),
-  }
+export function computeRegionUrlMapPathMatcherPathRuleRouteActionFaultInjectionPolicyDelayFixedDelayToTerraform(struct?: ComputeRegionUrlMapPathMatcherPathRuleRouteActionTimeoutOutputReference | ComputeRegionUrlMapPathMatcherPathRuleRouteActionFaultInjectionPolicyDelayFixedDelay): any {
+  return computeRegionUrlMapPathMatcherPathRuleRouteActionTimeoutToTerraform(struct);
 }
 
-
-export function computeRegionUrlMapPathMatcherPathRuleRouteActionFaultInjectionPolicyDelayFixedDelayToHclTerraform(struct?: ComputeRegionUrlMapPathMatcherPathRuleRouteActionFaultInjectionPolicyDelayFixedDelayOutputReference | ComputeRegionUrlMapPathMatcherPathRuleRouteActionFaultInjectionPolicyDelayFixedDelay): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    nanos: {
-      value: cdktn.numberToHclTerraform(struct!.nanos),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    seconds: {
-      value: cdktn.stringToHclTerraform(struct!.seconds),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ComputeRegionUrlMapPathMatcherPathRuleRouteActionFaultInjectionPolicyDelayFixedDelayOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ComputeRegionUrlMapPathMatcherPathRuleRouteActionFaultInjectionPolicyDelayFixedDelay | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._nanos !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.nanos = this._nanos;
-    }
-    if (this._seconds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.seconds = this._seconds;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ComputeRegionUrlMapPathMatcherPathRuleRouteActionFaultInjectionPolicyDelayFixedDelay | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._nanos = undefined;
-      this._seconds = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._nanos = value.nanos;
-      this._seconds = value.seconds;
-    }
-  }
-
-  // nanos - computed: false, optional: true, required: false
-  private _nanos?: number; 
-  public get nanos() {
-    return this.getNumberAttribute('nanos');
-  }
-  public set nanos(value: number) {
-    this._nanos = value;
-  }
-  public resetNanos() {
-    this._nanos = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nanosInput() {
-    return this._nanos;
-  }
-
-  // seconds - computed: false, optional: false, required: true
-  private _seconds?: string; 
-  public get seconds() {
-    return this.getStringAttribute('seconds');
-  }
-  public set seconds(value: string) {
-    this._seconds = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get secondsInput() {
-    return this._seconds;
-  }
+export function computeRegionUrlMapPathMatcherPathRuleRouteActionFaultInjectionPolicyDelayFixedDelayToHclTerraform(struct?: ComputeRegionUrlMapPathMatcherPathRuleRouteActionTimeoutOutputReference | ComputeRegionUrlMapPathMatcherPathRuleRouteActionFaultInjectionPolicyDelayFixedDelay): any {
+  return computeRegionUrlMapPathMatcherPathRuleRouteActionTimeoutToHclTerraform(struct);
 }
 export interface ComputeRegionUrlMapPathMatcherPathRuleRouteActionFaultInjectionPolicyDelay {
   /**
@@ -7902,7 +4554,7 @@ export function computeRegionUrlMapPathMatcherPathRuleRouteActionFaultInjectionP
   }
   return {
     percentage: cdktn.numberToTerraform(struct!.percentage),
-    fixed_delay: computeRegionUrlMapPathMatcherPathRuleRouteActionFaultInjectionPolicyDelayFixedDelayToTerraform(struct!.fixedDelay),
+    fixed_delay: computeRegionUrlMapPathMatcherPathRuleRouteActionTimeoutToTerraform(struct!.fixedDelay),
   }
 }
 
@@ -7920,10 +4572,10 @@ export function computeRegionUrlMapPathMatcherPathRuleRouteActionFaultInjectionP
       storageClassType: "number",
     },
     fixed_delay: {
-      value: computeRegionUrlMapPathMatcherPathRuleRouteActionFaultInjectionPolicyDelayFixedDelayToHclTerraform(struct!.fixedDelay),
+      value: computeRegionUrlMapPathMatcherPathRuleRouteActionTimeoutToHclTerraform(struct!.fixedDelay),
       isBlock: true,
       type: "list",
-      storageClassType: "ComputeRegionUrlMapPathMatcherPathRuleRouteActionFaultInjectionPolicyDelayFixedDelayList",
+      storageClassType: "ComputeRegionUrlMapPathMatcherPathRuleRouteActionTimeoutList",
     },
   };
 
@@ -7983,7 +4635,7 @@ export class ComputeRegionUrlMapPathMatcherPathRuleRouteActionFaultInjectionPoli
   }
 
   // fixed_delay - computed: false, optional: false, required: true
-  private _fixedDelay = new ComputeRegionUrlMapPathMatcherPathRuleRouteActionFaultInjectionPolicyDelayFixedDelayOutputReference(this, "fixed_delay");
+  private _fixedDelay = new ComputeRegionUrlMapPathMatcherPathRuleRouteActionTimeoutOutputReference(this, "fixed_delay");
   public get fixedDelay() {
     return this._fixedDelay;
   }
@@ -7991,7 +4643,7 @@ export class ComputeRegionUrlMapPathMatcherPathRuleRouteActionFaultInjectionPoli
     this._fixedDelay.internalValue = value;
   }
   // Temporarily expose input value. Use with caution.
-  public get fixedDelayInput() {
+  public get fixedDelayInput(): ComputeRegionUrlMapPathMatcherPathRuleRouteActionFaultInjectionPolicyDelayFixedDelay | undefined {
     return this._fixedDelay.internalValue;
   }
 }
@@ -8132,108 +4784,12 @@ export interface ComputeRegionUrlMapPathMatcherPathRuleRouteActionRequestMirrorP
   readonly mirrorPercent?: number;
 }
 
-export function computeRegionUrlMapPathMatcherPathRuleRouteActionRequestMirrorPolicyToTerraform(struct?: ComputeRegionUrlMapPathMatcherPathRuleRouteActionRequestMirrorPolicyOutputReference | ComputeRegionUrlMapPathMatcherPathRuleRouteActionRequestMirrorPolicy): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    backend_service: cdktn.stringToTerraform(struct!.backendService),
-    mirror_percent: cdktn.numberToTerraform(struct!.mirrorPercent),
-  }
+export function computeRegionUrlMapPathMatcherPathRuleRouteActionRequestMirrorPolicyToTerraform(struct?: ComputeRegionUrlMapPathMatcherDefaultRouteActionRequestMirrorPolicyOutputReference | ComputeRegionUrlMapPathMatcherPathRuleRouteActionRequestMirrorPolicy): any {
+  return computeRegionUrlMapPathMatcherDefaultRouteActionRequestMirrorPolicyToTerraform(struct);
 }
 
-
-export function computeRegionUrlMapPathMatcherPathRuleRouteActionRequestMirrorPolicyToHclTerraform(struct?: ComputeRegionUrlMapPathMatcherPathRuleRouteActionRequestMirrorPolicyOutputReference | ComputeRegionUrlMapPathMatcherPathRuleRouteActionRequestMirrorPolicy): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    backend_service: {
-      value: cdktn.stringToHclTerraform(struct!.backendService),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    mirror_percent: {
-      value: cdktn.numberToHclTerraform(struct!.mirrorPercent),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ComputeRegionUrlMapPathMatcherPathRuleRouteActionRequestMirrorPolicyOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ComputeRegionUrlMapPathMatcherPathRuleRouteActionRequestMirrorPolicy | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._backendService !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.backendService = this._backendService;
-    }
-    if (this._mirrorPercent !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.mirrorPercent = this._mirrorPercent;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ComputeRegionUrlMapPathMatcherPathRuleRouteActionRequestMirrorPolicy | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._backendService = undefined;
-      this._mirrorPercent = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._backendService = value.backendService;
-      this._mirrorPercent = value.mirrorPercent;
-    }
-  }
-
-  // backend_service - computed: false, optional: false, required: true
-  private _backendService?: string; 
-  public get backendService() {
-    return this.getStringAttribute('backend_service');
-  }
-  public set backendService(value: string) {
-    this._backendService = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get backendServiceInput() {
-    return this._backendService;
-  }
-
-  // mirror_percent - computed: false, optional: true, required: false
-  private _mirrorPercent?: number; 
-  public get mirrorPercent() {
-    return this.getNumberAttribute('mirror_percent');
-  }
-  public set mirrorPercent(value: number) {
-    this._mirrorPercent = value;
-  }
-  public resetMirrorPercent() {
-    this._mirrorPercent = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get mirrorPercentInput() {
-    return this._mirrorPercent;
-  }
+export function computeRegionUrlMapPathMatcherPathRuleRouteActionRequestMirrorPolicyToHclTerraform(struct?: ComputeRegionUrlMapPathMatcherDefaultRouteActionRequestMirrorPolicyOutputReference | ComputeRegionUrlMapPathMatcherPathRuleRouteActionRequestMirrorPolicy): any {
+  return computeRegionUrlMapPathMatcherDefaultRouteActionRequestMirrorPolicyToHclTerraform(struct);
 }
 export interface ComputeRegionUrlMapPathMatcherPathRuleRouteActionRetryPolicyPerTryTimeout {
   /**
@@ -8253,108 +4809,12 @@ export interface ComputeRegionUrlMapPathMatcherPathRuleRouteActionRetryPolicyPer
   readonly seconds: string;
 }
 
-export function computeRegionUrlMapPathMatcherPathRuleRouteActionRetryPolicyPerTryTimeoutToTerraform(struct?: ComputeRegionUrlMapPathMatcherPathRuleRouteActionRetryPolicyPerTryTimeoutOutputReference | ComputeRegionUrlMapPathMatcherPathRuleRouteActionRetryPolicyPerTryTimeout): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    nanos: cdktn.numberToTerraform(struct!.nanos),
-    seconds: cdktn.stringToTerraform(struct!.seconds),
-  }
+export function computeRegionUrlMapPathMatcherPathRuleRouteActionRetryPolicyPerTryTimeoutToTerraform(struct?: ComputeRegionUrlMapPathMatcherPathRuleRouteActionTimeoutOutputReference | ComputeRegionUrlMapPathMatcherPathRuleRouteActionRetryPolicyPerTryTimeout): any {
+  return computeRegionUrlMapPathMatcherPathRuleRouteActionTimeoutToTerraform(struct);
 }
 
-
-export function computeRegionUrlMapPathMatcherPathRuleRouteActionRetryPolicyPerTryTimeoutToHclTerraform(struct?: ComputeRegionUrlMapPathMatcherPathRuleRouteActionRetryPolicyPerTryTimeoutOutputReference | ComputeRegionUrlMapPathMatcherPathRuleRouteActionRetryPolicyPerTryTimeout): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    nanos: {
-      value: cdktn.numberToHclTerraform(struct!.nanos),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    seconds: {
-      value: cdktn.stringToHclTerraform(struct!.seconds),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ComputeRegionUrlMapPathMatcherPathRuleRouteActionRetryPolicyPerTryTimeoutOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ComputeRegionUrlMapPathMatcherPathRuleRouteActionRetryPolicyPerTryTimeout | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._nanos !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.nanos = this._nanos;
-    }
-    if (this._seconds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.seconds = this._seconds;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ComputeRegionUrlMapPathMatcherPathRuleRouteActionRetryPolicyPerTryTimeout | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._nanos = undefined;
-      this._seconds = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._nanos = value.nanos;
-      this._seconds = value.seconds;
-    }
-  }
-
-  // nanos - computed: false, optional: true, required: false
-  private _nanos?: number; 
-  public get nanos() {
-    return this.getNumberAttribute('nanos');
-  }
-  public set nanos(value: number) {
-    this._nanos = value;
-  }
-  public resetNanos() {
-    this._nanos = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nanosInput() {
-    return this._nanos;
-  }
-
-  // seconds - computed: false, optional: false, required: true
-  private _seconds?: string; 
-  public get seconds() {
-    return this.getStringAttribute('seconds');
-  }
-  public set seconds(value: string) {
-    this._seconds = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get secondsInput() {
-    return this._seconds;
-  }
+export function computeRegionUrlMapPathMatcherPathRuleRouteActionRetryPolicyPerTryTimeoutToHclTerraform(struct?: ComputeRegionUrlMapPathMatcherPathRuleRouteActionTimeoutOutputReference | ComputeRegionUrlMapPathMatcherPathRuleRouteActionRetryPolicyPerTryTimeout): any {
+  return computeRegionUrlMapPathMatcherPathRuleRouteActionTimeoutToHclTerraform(struct);
 }
 export interface ComputeRegionUrlMapPathMatcherPathRuleRouteActionRetryPolicy {
   /**
@@ -8406,7 +4866,7 @@ export function computeRegionUrlMapPathMatcherPathRuleRouteActionRetryPolicyToTe
   return {
     num_retries: cdktn.numberToTerraform(struct!.numRetries),
     retry_conditions: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.retryConditions),
-    per_try_timeout: computeRegionUrlMapPathMatcherPathRuleRouteActionRetryPolicyPerTryTimeoutToTerraform(struct!.perTryTimeout),
+    per_try_timeout: computeRegionUrlMapPathMatcherPathRuleRouteActionTimeoutToTerraform(struct!.perTryTimeout),
   }
 }
 
@@ -8430,10 +4890,10 @@ export function computeRegionUrlMapPathMatcherPathRuleRouteActionRetryPolicyToHc
       storageClassType: "stringList",
     },
     per_try_timeout: {
-      value: computeRegionUrlMapPathMatcherPathRuleRouteActionRetryPolicyPerTryTimeoutToHclTerraform(struct!.perTryTimeout),
+      value: computeRegionUrlMapPathMatcherPathRuleRouteActionTimeoutToHclTerraform(struct!.perTryTimeout),
       isBlock: true,
       type: "list",
-      storageClassType: "ComputeRegionUrlMapPathMatcherPathRuleRouteActionRetryPolicyPerTryTimeoutList",
+      storageClassType: "ComputeRegionUrlMapPathMatcherPathRuleRouteActionTimeoutList",
     },
   };
 
@@ -8518,7 +4978,7 @@ export class ComputeRegionUrlMapPathMatcherPathRuleRouteActionRetryPolicyOutputR
   }
 
   // per_try_timeout - computed: false, optional: true, required: false
-  private _perTryTimeout = new ComputeRegionUrlMapPathMatcherPathRuleRouteActionRetryPolicyPerTryTimeoutOutputReference(this, "per_try_timeout");
+  private _perTryTimeout = new ComputeRegionUrlMapPathMatcherPathRuleRouteActionTimeoutOutputReference(this, "per_try_timeout");
   public get perTryTimeout() {
     return this._perTryTimeout;
   }
@@ -8529,7 +4989,7 @@ export class ComputeRegionUrlMapPathMatcherPathRuleRouteActionRetryPolicyOutputR
     this._perTryTimeout.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get perTryTimeoutInput() {
+  public get perTryTimeoutInput(): ComputeRegionUrlMapPathMatcherPathRuleRouteActionRetryPolicyPerTryTimeout | undefined {
     return this._perTryTimeout.internalValue;
   }
 }
@@ -8673,111 +5133,12 @@ export interface ComputeRegionUrlMapPathMatcherPathRuleRouteActionUrlRewrite {
   readonly pathPrefixRewrite?: string;
 }
 
-export function computeRegionUrlMapPathMatcherPathRuleRouteActionUrlRewriteToTerraform(struct?: ComputeRegionUrlMapPathMatcherPathRuleRouteActionUrlRewriteOutputReference | ComputeRegionUrlMapPathMatcherPathRuleRouteActionUrlRewrite): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    host_rewrite: cdktn.stringToTerraform(struct!.hostRewrite),
-    path_prefix_rewrite: cdktn.stringToTerraform(struct!.pathPrefixRewrite),
-  }
+export function computeRegionUrlMapPathMatcherPathRuleRouteActionUrlRewriteToTerraform(struct?: ComputeRegionUrlMapDefaultRouteActionUrlRewriteOutputReference | ComputeRegionUrlMapPathMatcherPathRuleRouteActionUrlRewrite): any {
+  return computeRegionUrlMapDefaultRouteActionUrlRewriteToTerraform(struct);
 }
 
-
-export function computeRegionUrlMapPathMatcherPathRuleRouteActionUrlRewriteToHclTerraform(struct?: ComputeRegionUrlMapPathMatcherPathRuleRouteActionUrlRewriteOutputReference | ComputeRegionUrlMapPathMatcherPathRuleRouteActionUrlRewrite): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    host_rewrite: {
-      value: cdktn.stringToHclTerraform(struct!.hostRewrite),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    path_prefix_rewrite: {
-      value: cdktn.stringToHclTerraform(struct!.pathPrefixRewrite),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ComputeRegionUrlMapPathMatcherPathRuleRouteActionUrlRewriteOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ComputeRegionUrlMapPathMatcherPathRuleRouteActionUrlRewrite | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._hostRewrite !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.hostRewrite = this._hostRewrite;
-    }
-    if (this._pathPrefixRewrite !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.pathPrefixRewrite = this._pathPrefixRewrite;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ComputeRegionUrlMapPathMatcherPathRuleRouteActionUrlRewrite | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._hostRewrite = undefined;
-      this._pathPrefixRewrite = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._hostRewrite = value.hostRewrite;
-      this._pathPrefixRewrite = value.pathPrefixRewrite;
-    }
-  }
-
-  // host_rewrite - computed: false, optional: true, required: false
-  private _hostRewrite?: string; 
-  public get hostRewrite() {
-    return this.getStringAttribute('host_rewrite');
-  }
-  public set hostRewrite(value: string) {
-    this._hostRewrite = value;
-  }
-  public resetHostRewrite() {
-    this._hostRewrite = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get hostRewriteInput() {
-    return this._hostRewrite;
-  }
-
-  // path_prefix_rewrite - computed: false, optional: true, required: false
-  private _pathPrefixRewrite?: string; 
-  public get pathPrefixRewrite() {
-    return this.getStringAttribute('path_prefix_rewrite');
-  }
-  public set pathPrefixRewrite(value: string) {
-    this._pathPrefixRewrite = value;
-  }
-  public resetPathPrefixRewrite() {
-    this._pathPrefixRewrite = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get pathPrefixRewriteInput() {
-    return this._pathPrefixRewrite;
-  }
+export function computeRegionUrlMapPathMatcherPathRuleRouteActionUrlRewriteToHclTerraform(struct?: ComputeRegionUrlMapDefaultRouteActionUrlRewriteOutputReference | ComputeRegionUrlMapPathMatcherPathRuleRouteActionUrlRewrite): any {
+  return computeRegionUrlMapDefaultRouteActionUrlRewriteToHclTerraform(struct);
 }
 export interface ComputeRegionUrlMapPathMatcherPathRuleRouteActionWeightedBackendServicesHeaderActionRequestHeadersToAdd {
   /**
@@ -8803,162 +5164,11 @@ export interface ComputeRegionUrlMapPathMatcherPathRuleRouteActionWeightedBacken
 }
 
 export function computeRegionUrlMapPathMatcherPathRuleRouteActionWeightedBackendServicesHeaderActionRequestHeadersToAddToTerraform(struct?: ComputeRegionUrlMapPathMatcherPathRuleRouteActionWeightedBackendServicesHeaderActionRequestHeadersToAdd | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    header_name: cdktn.stringToTerraform(struct!.headerName),
-    header_value: cdktn.stringToTerraform(struct!.headerValue),
-    replace: cdktn.booleanToTerraform(struct!.replace),
-  }
+  return computeRegionUrlMapPathMatcherRouteRulesHeaderActionRequestHeadersToAddToTerraform(struct);
 }
-
 
 export function computeRegionUrlMapPathMatcherPathRuleRouteActionWeightedBackendServicesHeaderActionRequestHeadersToAddToHclTerraform(struct?: ComputeRegionUrlMapPathMatcherPathRuleRouteActionWeightedBackendServicesHeaderActionRequestHeadersToAdd | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    header_name: {
-      value: cdktn.stringToHclTerraform(struct!.headerName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    header_value: {
-      value: cdktn.stringToHclTerraform(struct!.headerValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    replace: {
-      value: cdktn.booleanToHclTerraform(struct!.replace),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ComputeRegionUrlMapPathMatcherPathRuleRouteActionWeightedBackendServicesHeaderActionRequestHeadersToAddOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): ComputeRegionUrlMapPathMatcherPathRuleRouteActionWeightedBackendServicesHeaderActionRequestHeadersToAdd | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._headerName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.headerName = this._headerName;
-    }
-    if (this._headerValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.headerValue = this._headerValue;
-    }
-    if (this._replace !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.replace = this._replace;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ComputeRegionUrlMapPathMatcherPathRuleRouteActionWeightedBackendServicesHeaderActionRequestHeadersToAdd | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._headerName = undefined;
-      this._headerValue = undefined;
-      this._replace = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._headerName = value.headerName;
-      this._headerValue = value.headerValue;
-      this._replace = value.replace;
-    }
-  }
-
-  // header_name - computed: false, optional: false, required: true
-  private _headerName?: string; 
-  public get headerName() {
-    return this.getStringAttribute('header_name');
-  }
-  public set headerName(value: string) {
-    this._headerName = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get headerNameInput() {
-    return this._headerName;
-  }
-
-  // header_value - computed: false, optional: false, required: true
-  private _headerValue?: string; 
-  public get headerValue() {
-    return this.getStringAttribute('header_value');
-  }
-  public set headerValue(value: string) {
-    this._headerValue = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get headerValueInput() {
-    return this._headerValue;
-  }
-
-  // replace - computed: false, optional: false, required: true
-  private _replace?: boolean | cdktn.IResolvable; 
-  public get replace() {
-    return this.getBooleanAttribute('replace');
-  }
-  public set replace(value: boolean | cdktn.IResolvable) {
-    this._replace = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get replaceInput() {
-    return this._replace;
-  }
-}
-
-export class ComputeRegionUrlMapPathMatcherPathRuleRouteActionWeightedBackendServicesHeaderActionRequestHeadersToAddList extends cdktn.ComplexList {
-  public internalValue? : ComputeRegionUrlMapPathMatcherPathRuleRouteActionWeightedBackendServicesHeaderActionRequestHeadersToAdd[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): ComputeRegionUrlMapPathMatcherPathRuleRouteActionWeightedBackendServicesHeaderActionRequestHeadersToAddOutputReference {
-    return new ComputeRegionUrlMapPathMatcherPathRuleRouteActionWeightedBackendServicesHeaderActionRequestHeadersToAddOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return computeRegionUrlMapPathMatcherRouteRulesHeaderActionRequestHeadersToAddToHclTerraform(struct);
 }
 export interface ComputeRegionUrlMapPathMatcherPathRuleRouteActionWeightedBackendServicesHeaderActionResponseHeadersToAdd {
   /**
@@ -8984,162 +5194,11 @@ export interface ComputeRegionUrlMapPathMatcherPathRuleRouteActionWeightedBacken
 }
 
 export function computeRegionUrlMapPathMatcherPathRuleRouteActionWeightedBackendServicesHeaderActionResponseHeadersToAddToTerraform(struct?: ComputeRegionUrlMapPathMatcherPathRuleRouteActionWeightedBackendServicesHeaderActionResponseHeadersToAdd | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    header_name: cdktn.stringToTerraform(struct!.headerName),
-    header_value: cdktn.stringToTerraform(struct!.headerValue),
-    replace: cdktn.booleanToTerraform(struct!.replace),
-  }
+  return computeRegionUrlMapPathMatcherRouteRulesHeaderActionRequestHeadersToAddToTerraform(struct);
 }
-
 
 export function computeRegionUrlMapPathMatcherPathRuleRouteActionWeightedBackendServicesHeaderActionResponseHeadersToAddToHclTerraform(struct?: ComputeRegionUrlMapPathMatcherPathRuleRouteActionWeightedBackendServicesHeaderActionResponseHeadersToAdd | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    header_name: {
-      value: cdktn.stringToHclTerraform(struct!.headerName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    header_value: {
-      value: cdktn.stringToHclTerraform(struct!.headerValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    replace: {
-      value: cdktn.booleanToHclTerraform(struct!.replace),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ComputeRegionUrlMapPathMatcherPathRuleRouteActionWeightedBackendServicesHeaderActionResponseHeadersToAddOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): ComputeRegionUrlMapPathMatcherPathRuleRouteActionWeightedBackendServicesHeaderActionResponseHeadersToAdd | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._headerName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.headerName = this._headerName;
-    }
-    if (this._headerValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.headerValue = this._headerValue;
-    }
-    if (this._replace !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.replace = this._replace;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ComputeRegionUrlMapPathMatcherPathRuleRouteActionWeightedBackendServicesHeaderActionResponseHeadersToAdd | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._headerName = undefined;
-      this._headerValue = undefined;
-      this._replace = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._headerName = value.headerName;
-      this._headerValue = value.headerValue;
-      this._replace = value.replace;
-    }
-  }
-
-  // header_name - computed: false, optional: false, required: true
-  private _headerName?: string; 
-  public get headerName() {
-    return this.getStringAttribute('header_name');
-  }
-  public set headerName(value: string) {
-    this._headerName = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get headerNameInput() {
-    return this._headerName;
-  }
-
-  // header_value - computed: false, optional: false, required: true
-  private _headerValue?: string; 
-  public get headerValue() {
-    return this.getStringAttribute('header_value');
-  }
-  public set headerValue(value: string) {
-    this._headerValue = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get headerValueInput() {
-    return this._headerValue;
-  }
-
-  // replace - computed: false, optional: false, required: true
-  private _replace?: boolean | cdktn.IResolvable; 
-  public get replace() {
-    return this.getBooleanAttribute('replace');
-  }
-  public set replace(value: boolean | cdktn.IResolvable) {
-    this._replace = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get replaceInput() {
-    return this._replace;
-  }
-}
-
-export class ComputeRegionUrlMapPathMatcherPathRuleRouteActionWeightedBackendServicesHeaderActionResponseHeadersToAddList extends cdktn.ComplexList {
-  public internalValue? : ComputeRegionUrlMapPathMatcherPathRuleRouteActionWeightedBackendServicesHeaderActionResponseHeadersToAdd[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): ComputeRegionUrlMapPathMatcherPathRuleRouteActionWeightedBackendServicesHeaderActionResponseHeadersToAddOutputReference {
-    return new ComputeRegionUrlMapPathMatcherPathRuleRouteActionWeightedBackendServicesHeaderActionResponseHeadersToAddOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return computeRegionUrlMapPathMatcherRouteRulesHeaderActionRequestHeadersToAddToHclTerraform(struct);
 }
 export interface ComputeRegionUrlMapPathMatcherPathRuleRouteActionWeightedBackendServicesHeaderAction {
   /**
@@ -9170,169 +5229,12 @@ export interface ComputeRegionUrlMapPathMatcherPathRuleRouteActionWeightedBacken
   readonly responseHeadersToAdd?: ComputeRegionUrlMapPathMatcherPathRuleRouteActionWeightedBackendServicesHeaderActionResponseHeadersToAdd[] | cdktn.IResolvable;
 }
 
-export function computeRegionUrlMapPathMatcherPathRuleRouteActionWeightedBackendServicesHeaderActionToTerraform(struct?: ComputeRegionUrlMapPathMatcherPathRuleRouteActionWeightedBackendServicesHeaderActionOutputReference | ComputeRegionUrlMapPathMatcherPathRuleRouteActionWeightedBackendServicesHeaderAction): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    request_headers_to_remove: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.requestHeadersToRemove),
-    response_headers_to_remove: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.responseHeadersToRemove),
-    request_headers_to_add: cdktn.listMapper(computeRegionUrlMapPathMatcherPathRuleRouteActionWeightedBackendServicesHeaderActionRequestHeadersToAddToTerraform, true)(struct!.requestHeadersToAdd),
-    response_headers_to_add: cdktn.listMapper(computeRegionUrlMapPathMatcherPathRuleRouteActionWeightedBackendServicesHeaderActionResponseHeadersToAddToTerraform, true)(struct!.responseHeadersToAdd),
-  }
+export function computeRegionUrlMapPathMatcherPathRuleRouteActionWeightedBackendServicesHeaderActionToTerraform(struct?: ComputeRegionUrlMapPathMatcherRouteRulesHeaderActionOutputReference | ComputeRegionUrlMapPathMatcherPathRuleRouteActionWeightedBackendServicesHeaderAction): any {
+  return computeRegionUrlMapPathMatcherRouteRulesHeaderActionToTerraform(struct);
 }
 
-
-export function computeRegionUrlMapPathMatcherPathRuleRouteActionWeightedBackendServicesHeaderActionToHclTerraform(struct?: ComputeRegionUrlMapPathMatcherPathRuleRouteActionWeightedBackendServicesHeaderActionOutputReference | ComputeRegionUrlMapPathMatcherPathRuleRouteActionWeightedBackendServicesHeaderAction): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    request_headers_to_remove: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.requestHeadersToRemove),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    response_headers_to_remove: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.responseHeadersToRemove),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    request_headers_to_add: {
-      value: cdktn.listMapperHcl(computeRegionUrlMapPathMatcherPathRuleRouteActionWeightedBackendServicesHeaderActionRequestHeadersToAddToHclTerraform, true)(struct!.requestHeadersToAdd),
-      isBlock: true,
-      type: "list",
-      storageClassType: "ComputeRegionUrlMapPathMatcherPathRuleRouteActionWeightedBackendServicesHeaderActionRequestHeadersToAddList",
-    },
-    response_headers_to_add: {
-      value: cdktn.listMapperHcl(computeRegionUrlMapPathMatcherPathRuleRouteActionWeightedBackendServicesHeaderActionResponseHeadersToAddToHclTerraform, true)(struct!.responseHeadersToAdd),
-      isBlock: true,
-      type: "list",
-      storageClassType: "ComputeRegionUrlMapPathMatcherPathRuleRouteActionWeightedBackendServicesHeaderActionResponseHeadersToAddList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ComputeRegionUrlMapPathMatcherPathRuleRouteActionWeightedBackendServicesHeaderActionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ComputeRegionUrlMapPathMatcherPathRuleRouteActionWeightedBackendServicesHeaderAction | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._requestHeadersToRemove !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.requestHeadersToRemove = this._requestHeadersToRemove;
-    }
-    if (this._responseHeadersToRemove !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.responseHeadersToRemove = this._responseHeadersToRemove;
-    }
-    if (this._requestHeadersToAdd?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.requestHeadersToAdd = this._requestHeadersToAdd?.internalValue;
-    }
-    if (this._responseHeadersToAdd?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.responseHeadersToAdd = this._responseHeadersToAdd?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ComputeRegionUrlMapPathMatcherPathRuleRouteActionWeightedBackendServicesHeaderAction | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._requestHeadersToRemove = undefined;
-      this._responseHeadersToRemove = undefined;
-      this._requestHeadersToAdd.internalValue = undefined;
-      this._responseHeadersToAdd.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._requestHeadersToRemove = value.requestHeadersToRemove;
-      this._responseHeadersToRemove = value.responseHeadersToRemove;
-      this._requestHeadersToAdd.internalValue = value.requestHeadersToAdd;
-      this._responseHeadersToAdd.internalValue = value.responseHeadersToAdd;
-    }
-  }
-
-  // request_headers_to_remove - computed: false, optional: true, required: false
-  private _requestHeadersToRemove?: string[]; 
-  public get requestHeadersToRemove() {
-    return this.getListAttribute('request_headers_to_remove');
-  }
-  public set requestHeadersToRemove(value: string[]) {
-    this._requestHeadersToRemove = value;
-  }
-  public resetRequestHeadersToRemove() {
-    this._requestHeadersToRemove = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get requestHeadersToRemoveInput() {
-    return this._requestHeadersToRemove;
-  }
-
-  // response_headers_to_remove - computed: false, optional: true, required: false
-  private _responseHeadersToRemove?: string[]; 
-  public get responseHeadersToRemove() {
-    return this.getListAttribute('response_headers_to_remove');
-  }
-  public set responseHeadersToRemove(value: string[]) {
-    this._responseHeadersToRemove = value;
-  }
-  public resetResponseHeadersToRemove() {
-    this._responseHeadersToRemove = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get responseHeadersToRemoveInput() {
-    return this._responseHeadersToRemove;
-  }
-
-  // request_headers_to_add - computed: false, optional: true, required: false
-  private _requestHeadersToAdd = new ComputeRegionUrlMapPathMatcherPathRuleRouteActionWeightedBackendServicesHeaderActionRequestHeadersToAddList(this, "request_headers_to_add", false);
-  public get requestHeadersToAdd() {
-    return this._requestHeadersToAdd;
-  }
-  public putRequestHeadersToAdd(value: ComputeRegionUrlMapPathMatcherPathRuleRouteActionWeightedBackendServicesHeaderActionRequestHeadersToAdd[] | cdktn.IResolvable) {
-    this._requestHeadersToAdd.internalValue = value;
-  }
-  public resetRequestHeadersToAdd() {
-    this._requestHeadersToAdd.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get requestHeadersToAddInput() {
-    return this._requestHeadersToAdd.internalValue;
-  }
-
-  // response_headers_to_add - computed: false, optional: true, required: false
-  private _responseHeadersToAdd = new ComputeRegionUrlMapPathMatcherPathRuleRouteActionWeightedBackendServicesHeaderActionResponseHeadersToAddList(this, "response_headers_to_add", false);
-  public get responseHeadersToAdd() {
-    return this._responseHeadersToAdd;
-  }
-  public putResponseHeadersToAdd(value: ComputeRegionUrlMapPathMatcherPathRuleRouteActionWeightedBackendServicesHeaderActionResponseHeadersToAdd[] | cdktn.IResolvable) {
-    this._responseHeadersToAdd.internalValue = value;
-  }
-  public resetResponseHeadersToAdd() {
-    this._responseHeadersToAdd.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get responseHeadersToAddInput() {
-    return this._responseHeadersToAdd.internalValue;
-  }
+export function computeRegionUrlMapPathMatcherPathRuleRouteActionWeightedBackendServicesHeaderActionToHclTerraform(struct?: ComputeRegionUrlMapPathMatcherRouteRulesHeaderActionOutputReference | ComputeRegionUrlMapPathMatcherPathRuleRouteActionWeightedBackendServicesHeaderAction): any {
+  return computeRegionUrlMapPathMatcherRouteRulesHeaderActionToHclTerraform(struct);
 }
 export interface ComputeRegionUrlMapPathMatcherPathRuleRouteActionWeightedBackendServices {
   /**
@@ -9370,7 +5272,7 @@ export function computeRegionUrlMapPathMatcherPathRuleRouteActionWeightedBackend
   return {
     backend_service: cdktn.stringToTerraform(struct!.backendService),
     weight: cdktn.numberToTerraform(struct!.weight),
-    header_action: computeRegionUrlMapPathMatcherPathRuleRouteActionWeightedBackendServicesHeaderActionToTerraform(struct!.headerAction),
+    header_action: computeRegionUrlMapPathMatcherRouteRulesHeaderActionToTerraform(struct!.headerAction),
   }
 }
 
@@ -9394,10 +5296,10 @@ export function computeRegionUrlMapPathMatcherPathRuleRouteActionWeightedBackend
       storageClassType: "number",
     },
     header_action: {
-      value: computeRegionUrlMapPathMatcherPathRuleRouteActionWeightedBackendServicesHeaderActionToHclTerraform(struct!.headerAction),
+      value: computeRegionUrlMapPathMatcherRouteRulesHeaderActionToHclTerraform(struct!.headerAction),
       isBlock: true,
       type: "list",
-      storageClassType: "ComputeRegionUrlMapPathMatcherPathRuleRouteActionWeightedBackendServicesHeaderActionList",
+      storageClassType: "ComputeRegionUrlMapPathMatcherRouteRulesHeaderActionList",
     },
   };
 
@@ -9488,7 +5390,7 @@ export class ComputeRegionUrlMapPathMatcherPathRuleRouteActionWeightedBackendSer
   }
 
   // header_action - computed: false, optional: true, required: false
-  private _headerAction = new ComputeRegionUrlMapPathMatcherPathRuleRouteActionWeightedBackendServicesHeaderActionOutputReference(this, "header_action");
+  private _headerAction = new ComputeRegionUrlMapPathMatcherRouteRulesHeaderActionOutputReference(this, "header_action");
   public get headerAction() {
     return this._headerAction;
   }
@@ -9499,7 +5401,7 @@ export class ComputeRegionUrlMapPathMatcherPathRuleRouteActionWeightedBackendSer
     this._headerAction.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get headerActionInput() {
+  public get headerActionInput(): ComputeRegionUrlMapPathMatcherPathRuleRouteActionWeightedBackendServicesHeaderAction | undefined {
     return this._headerAction.internalValue;
   }
 }
@@ -9576,10 +5478,10 @@ export function computeRegionUrlMapPathMatcherPathRuleRouteActionToTerraform(str
   return {
     cors_policy: computeRegionUrlMapPathMatcherPathRuleRouteActionCorsPolicyToTerraform(struct!.corsPolicy),
     fault_injection_policy: computeRegionUrlMapPathMatcherPathRuleRouteActionFaultInjectionPolicyToTerraform(struct!.faultInjectionPolicy),
-    request_mirror_policy: computeRegionUrlMapPathMatcherPathRuleRouteActionRequestMirrorPolicyToTerraform(struct!.requestMirrorPolicy),
+    request_mirror_policy: computeRegionUrlMapPathMatcherDefaultRouteActionRequestMirrorPolicyToTerraform(struct!.requestMirrorPolicy),
     retry_policy: computeRegionUrlMapPathMatcherPathRuleRouteActionRetryPolicyToTerraform(struct!.retryPolicy),
     timeout: computeRegionUrlMapPathMatcherPathRuleRouteActionTimeoutToTerraform(struct!.timeout),
-    url_rewrite: computeRegionUrlMapPathMatcherPathRuleRouteActionUrlRewriteToTerraform(struct!.urlRewrite),
+    url_rewrite: computeRegionUrlMapDefaultRouteActionUrlRewriteToTerraform(struct!.urlRewrite),
     weighted_backend_services: cdktn.listMapper(computeRegionUrlMapPathMatcherPathRuleRouteActionWeightedBackendServicesToTerraform, true)(struct!.weightedBackendServices),
   }
 }
@@ -9604,10 +5506,10 @@ export function computeRegionUrlMapPathMatcherPathRuleRouteActionToHclTerraform(
       storageClassType: "ComputeRegionUrlMapPathMatcherPathRuleRouteActionFaultInjectionPolicyList",
     },
     request_mirror_policy: {
-      value: computeRegionUrlMapPathMatcherPathRuleRouteActionRequestMirrorPolicyToHclTerraform(struct!.requestMirrorPolicy),
+      value: computeRegionUrlMapPathMatcherDefaultRouteActionRequestMirrorPolicyToHclTerraform(struct!.requestMirrorPolicy),
       isBlock: true,
       type: "list",
-      storageClassType: "ComputeRegionUrlMapPathMatcherPathRuleRouteActionRequestMirrorPolicyList",
+      storageClassType: "ComputeRegionUrlMapPathMatcherDefaultRouteActionRequestMirrorPolicyList",
     },
     retry_policy: {
       value: computeRegionUrlMapPathMatcherPathRuleRouteActionRetryPolicyToHclTerraform(struct!.retryPolicy),
@@ -9622,10 +5524,10 @@ export function computeRegionUrlMapPathMatcherPathRuleRouteActionToHclTerraform(
       storageClassType: "ComputeRegionUrlMapPathMatcherPathRuleRouteActionTimeoutList",
     },
     url_rewrite: {
-      value: computeRegionUrlMapPathMatcherPathRuleRouteActionUrlRewriteToHclTerraform(struct!.urlRewrite),
+      value: computeRegionUrlMapDefaultRouteActionUrlRewriteToHclTerraform(struct!.urlRewrite),
       isBlock: true,
       type: "list",
-      storageClassType: "ComputeRegionUrlMapPathMatcherPathRuleRouteActionUrlRewriteList",
+      storageClassType: "ComputeRegionUrlMapDefaultRouteActionUrlRewriteList",
     },
     weighted_backend_services: {
       value: cdktn.listMapperHcl(computeRegionUrlMapPathMatcherPathRuleRouteActionWeightedBackendServicesToHclTerraform, true)(struct!.weightedBackendServices),
@@ -9740,7 +5642,7 @@ export class ComputeRegionUrlMapPathMatcherPathRuleRouteActionOutputReference ex
   }
 
   // request_mirror_policy - computed: false, optional: true, required: false
-  private _requestMirrorPolicy = new ComputeRegionUrlMapPathMatcherPathRuleRouteActionRequestMirrorPolicyOutputReference(this, "request_mirror_policy");
+  private _requestMirrorPolicy = new ComputeRegionUrlMapPathMatcherDefaultRouteActionRequestMirrorPolicyOutputReference(this, "request_mirror_policy");
   public get requestMirrorPolicy() {
     return this._requestMirrorPolicy;
   }
@@ -9751,7 +5653,7 @@ export class ComputeRegionUrlMapPathMatcherPathRuleRouteActionOutputReference ex
     this._requestMirrorPolicy.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get requestMirrorPolicyInput() {
+  public get requestMirrorPolicyInput(): ComputeRegionUrlMapPathMatcherPathRuleRouteActionRequestMirrorPolicy | undefined {
     return this._requestMirrorPolicy.internalValue;
   }
 
@@ -9788,7 +5690,7 @@ export class ComputeRegionUrlMapPathMatcherPathRuleRouteActionOutputReference ex
   }
 
   // url_rewrite - computed: false, optional: true, required: false
-  private _urlRewrite = new ComputeRegionUrlMapPathMatcherPathRuleRouteActionUrlRewriteOutputReference(this, "url_rewrite");
+  private _urlRewrite = new ComputeRegionUrlMapDefaultRouteActionUrlRewriteOutputReference(this, "url_rewrite");
   public get urlRewrite() {
     return this._urlRewrite;
   }
@@ -9799,7 +5701,7 @@ export class ComputeRegionUrlMapPathMatcherPathRuleRouteActionOutputReference ex
     this._urlRewrite.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get urlRewriteInput() {
+  public get urlRewriteInput(): ComputeRegionUrlMapPathMatcherPathRuleRouteActionUrlRewrite | undefined {
     return this._urlRewrite.internalValue;
   }
 
@@ -9888,224 +5790,12 @@ export interface ComputeRegionUrlMapPathMatcherPathRuleUrlRedirect {
   readonly stripQuery: boolean | cdktn.IResolvable;
 }
 
-export function computeRegionUrlMapPathMatcherPathRuleUrlRedirectToTerraform(struct?: ComputeRegionUrlMapPathMatcherPathRuleUrlRedirectOutputReference | ComputeRegionUrlMapPathMatcherPathRuleUrlRedirect): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    host_redirect: cdktn.stringToTerraform(struct!.hostRedirect),
-    https_redirect: cdktn.booleanToTerraform(struct!.httpsRedirect),
-    path_redirect: cdktn.stringToTerraform(struct!.pathRedirect),
-    prefix_redirect: cdktn.stringToTerraform(struct!.prefixRedirect),
-    redirect_response_code: cdktn.stringToTerraform(struct!.redirectResponseCode),
-    strip_query: cdktn.booleanToTerraform(struct!.stripQuery),
-  }
+export function computeRegionUrlMapPathMatcherPathRuleUrlRedirectToTerraform(struct?: ComputeRegionUrlMapDefaultUrlRedirectOutputReference | ComputeRegionUrlMapPathMatcherPathRuleUrlRedirect): any {
+  return computeRegionUrlMapDefaultUrlRedirectToTerraform(struct);
 }
 
-
-export function computeRegionUrlMapPathMatcherPathRuleUrlRedirectToHclTerraform(struct?: ComputeRegionUrlMapPathMatcherPathRuleUrlRedirectOutputReference | ComputeRegionUrlMapPathMatcherPathRuleUrlRedirect): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    host_redirect: {
-      value: cdktn.stringToHclTerraform(struct!.hostRedirect),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    https_redirect: {
-      value: cdktn.booleanToHclTerraform(struct!.httpsRedirect),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    path_redirect: {
-      value: cdktn.stringToHclTerraform(struct!.pathRedirect),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    prefix_redirect: {
-      value: cdktn.stringToHclTerraform(struct!.prefixRedirect),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    redirect_response_code: {
-      value: cdktn.stringToHclTerraform(struct!.redirectResponseCode),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    strip_query: {
-      value: cdktn.booleanToHclTerraform(struct!.stripQuery),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ComputeRegionUrlMapPathMatcherPathRuleUrlRedirectOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ComputeRegionUrlMapPathMatcherPathRuleUrlRedirect | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._hostRedirect !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.hostRedirect = this._hostRedirect;
-    }
-    if (this._httpsRedirect !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.httpsRedirect = this._httpsRedirect;
-    }
-    if (this._pathRedirect !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.pathRedirect = this._pathRedirect;
-    }
-    if (this._prefixRedirect !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.prefixRedirect = this._prefixRedirect;
-    }
-    if (this._redirectResponseCode !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.redirectResponseCode = this._redirectResponseCode;
-    }
-    if (this._stripQuery !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.stripQuery = this._stripQuery;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ComputeRegionUrlMapPathMatcherPathRuleUrlRedirect | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._hostRedirect = undefined;
-      this._httpsRedirect = undefined;
-      this._pathRedirect = undefined;
-      this._prefixRedirect = undefined;
-      this._redirectResponseCode = undefined;
-      this._stripQuery = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._hostRedirect = value.hostRedirect;
-      this._httpsRedirect = value.httpsRedirect;
-      this._pathRedirect = value.pathRedirect;
-      this._prefixRedirect = value.prefixRedirect;
-      this._redirectResponseCode = value.redirectResponseCode;
-      this._stripQuery = value.stripQuery;
-    }
-  }
-
-  // host_redirect - computed: false, optional: true, required: false
-  private _hostRedirect?: string; 
-  public get hostRedirect() {
-    return this.getStringAttribute('host_redirect');
-  }
-  public set hostRedirect(value: string) {
-    this._hostRedirect = value;
-  }
-  public resetHostRedirect() {
-    this._hostRedirect = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get hostRedirectInput() {
-    return this._hostRedirect;
-  }
-
-  // https_redirect - computed: false, optional: true, required: false
-  private _httpsRedirect?: boolean | cdktn.IResolvable; 
-  public get httpsRedirect() {
-    return this.getBooleanAttribute('https_redirect');
-  }
-  public set httpsRedirect(value: boolean | cdktn.IResolvable) {
-    this._httpsRedirect = value;
-  }
-  public resetHttpsRedirect() {
-    this._httpsRedirect = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get httpsRedirectInput() {
-    return this._httpsRedirect;
-  }
-
-  // path_redirect - computed: false, optional: true, required: false
-  private _pathRedirect?: string; 
-  public get pathRedirect() {
-    return this.getStringAttribute('path_redirect');
-  }
-  public set pathRedirect(value: string) {
-    this._pathRedirect = value;
-  }
-  public resetPathRedirect() {
-    this._pathRedirect = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get pathRedirectInput() {
-    return this._pathRedirect;
-  }
-
-  // prefix_redirect - computed: false, optional: true, required: false
-  private _prefixRedirect?: string; 
-  public get prefixRedirect() {
-    return this.getStringAttribute('prefix_redirect');
-  }
-  public set prefixRedirect(value: string) {
-    this._prefixRedirect = value;
-  }
-  public resetPrefixRedirect() {
-    this._prefixRedirect = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get prefixRedirectInput() {
-    return this._prefixRedirect;
-  }
-
-  // redirect_response_code - computed: false, optional: true, required: false
-  private _redirectResponseCode?: string; 
-  public get redirectResponseCode() {
-    return this.getStringAttribute('redirect_response_code');
-  }
-  public set redirectResponseCode(value: string) {
-    this._redirectResponseCode = value;
-  }
-  public resetRedirectResponseCode() {
-    this._redirectResponseCode = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get redirectResponseCodeInput() {
-    return this._redirectResponseCode;
-  }
-
-  // strip_query - computed: false, optional: false, required: true
-  private _stripQuery?: boolean | cdktn.IResolvable; 
-  public get stripQuery() {
-    return this.getBooleanAttribute('strip_query');
-  }
-  public set stripQuery(value: boolean | cdktn.IResolvable) {
-    this._stripQuery = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get stripQueryInput() {
-    return this._stripQuery;
-  }
+export function computeRegionUrlMapPathMatcherPathRuleUrlRedirectToHclTerraform(struct?: ComputeRegionUrlMapDefaultUrlRedirectOutputReference | ComputeRegionUrlMapPathMatcherPathRuleUrlRedirect): any {
+  return computeRegionUrlMapDefaultUrlRedirectToHclTerraform(struct);
 }
 export interface ComputeRegionUrlMapPathMatcherPathRule {
   /**
@@ -10152,7 +5842,7 @@ export function computeRegionUrlMapPathMatcherPathRuleToTerraform(struct?: Compu
     paths: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.paths),
     service: cdktn.stringToTerraform(struct!.service),
     route_action: computeRegionUrlMapPathMatcherPathRuleRouteActionToTerraform(struct!.routeAction),
-    url_redirect: computeRegionUrlMapPathMatcherPathRuleUrlRedirectToTerraform(struct!.urlRedirect),
+    url_redirect: computeRegionUrlMapDefaultUrlRedirectToTerraform(struct!.urlRedirect),
   }
 }
 
@@ -10182,10 +5872,10 @@ export function computeRegionUrlMapPathMatcherPathRuleToHclTerraform(struct?: Co
       storageClassType: "ComputeRegionUrlMapPathMatcherPathRuleRouteActionList",
     },
     url_redirect: {
-      value: computeRegionUrlMapPathMatcherPathRuleUrlRedirectToHclTerraform(struct!.urlRedirect),
+      value: computeRegionUrlMapDefaultUrlRedirectToHclTerraform(struct!.urlRedirect),
       isBlock: true,
       type: "list",
-      storageClassType: "ComputeRegionUrlMapPathMatcherPathRuleUrlRedirectList",
+      storageClassType: "ComputeRegionUrlMapDefaultUrlRedirectList",
     },
   };
 
@@ -10301,7 +5991,7 @@ export class ComputeRegionUrlMapPathMatcherPathRuleOutputReference extends cdktn
   }
 
   // url_redirect - computed: false, optional: true, required: false
-  private _urlRedirect = new ComputeRegionUrlMapPathMatcherPathRuleUrlRedirectOutputReference(this, "url_redirect");
+  private _urlRedirect = new ComputeRegionUrlMapDefaultUrlRedirectOutputReference(this, "url_redirect");
   public get urlRedirect() {
     return this._urlRedirect;
   }
@@ -10312,7 +6002,7 @@ export class ComputeRegionUrlMapPathMatcherPathRuleOutputReference extends cdktn
     this._urlRedirect.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get urlRedirectInput() {
+  public get urlRedirectInput(): ComputeRegionUrlMapPathMatcherPathRuleUrlRedirect | undefined {
     return this._urlRedirect.internalValue;
   }
 }
@@ -10541,162 +6231,11 @@ export interface ComputeRegionUrlMapPathMatcherRouteRulesHeaderActionResponseHea
 }
 
 export function computeRegionUrlMapPathMatcherRouteRulesHeaderActionResponseHeadersToAddToTerraform(struct?: ComputeRegionUrlMapPathMatcherRouteRulesHeaderActionResponseHeadersToAdd | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    header_name: cdktn.stringToTerraform(struct!.headerName),
-    header_value: cdktn.stringToTerraform(struct!.headerValue),
-    replace: cdktn.booleanToTerraform(struct!.replace),
-  }
+  return computeRegionUrlMapPathMatcherRouteRulesHeaderActionRequestHeadersToAddToTerraform(struct);
 }
-
 
 export function computeRegionUrlMapPathMatcherRouteRulesHeaderActionResponseHeadersToAddToHclTerraform(struct?: ComputeRegionUrlMapPathMatcherRouteRulesHeaderActionResponseHeadersToAdd | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    header_name: {
-      value: cdktn.stringToHclTerraform(struct!.headerName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    header_value: {
-      value: cdktn.stringToHclTerraform(struct!.headerValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    replace: {
-      value: cdktn.booleanToHclTerraform(struct!.replace),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ComputeRegionUrlMapPathMatcherRouteRulesHeaderActionResponseHeadersToAddOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): ComputeRegionUrlMapPathMatcherRouteRulesHeaderActionResponseHeadersToAdd | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._headerName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.headerName = this._headerName;
-    }
-    if (this._headerValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.headerValue = this._headerValue;
-    }
-    if (this._replace !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.replace = this._replace;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ComputeRegionUrlMapPathMatcherRouteRulesHeaderActionResponseHeadersToAdd | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._headerName = undefined;
-      this._headerValue = undefined;
-      this._replace = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._headerName = value.headerName;
-      this._headerValue = value.headerValue;
-      this._replace = value.replace;
-    }
-  }
-
-  // header_name - computed: false, optional: false, required: true
-  private _headerName?: string; 
-  public get headerName() {
-    return this.getStringAttribute('header_name');
-  }
-  public set headerName(value: string) {
-    this._headerName = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get headerNameInput() {
-    return this._headerName;
-  }
-
-  // header_value - computed: false, optional: false, required: true
-  private _headerValue?: string; 
-  public get headerValue() {
-    return this.getStringAttribute('header_value');
-  }
-  public set headerValue(value: string) {
-    this._headerValue = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get headerValueInput() {
-    return this._headerValue;
-  }
-
-  // replace - computed: false, optional: false, required: true
-  private _replace?: boolean | cdktn.IResolvable; 
-  public get replace() {
-    return this.getBooleanAttribute('replace');
-  }
-  public set replace(value: boolean | cdktn.IResolvable) {
-    this._replace = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get replaceInput() {
-    return this._replace;
-  }
-}
-
-export class ComputeRegionUrlMapPathMatcherRouteRulesHeaderActionResponseHeadersToAddList extends cdktn.ComplexList {
-  public internalValue? : ComputeRegionUrlMapPathMatcherRouteRulesHeaderActionResponseHeadersToAdd[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): ComputeRegionUrlMapPathMatcherRouteRulesHeaderActionResponseHeadersToAddOutputReference {
-    return new ComputeRegionUrlMapPathMatcherRouteRulesHeaderActionResponseHeadersToAddOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return computeRegionUrlMapPathMatcherRouteRulesHeaderActionRequestHeadersToAddToHclTerraform(struct);
 }
 export interface ComputeRegionUrlMapPathMatcherRouteRulesHeaderAction {
   /**
@@ -10736,7 +6275,7 @@ export function computeRegionUrlMapPathMatcherRouteRulesHeaderActionToTerraform(
     request_headers_to_remove: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.requestHeadersToRemove),
     response_headers_to_remove: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.responseHeadersToRemove),
     request_headers_to_add: cdktn.listMapper(computeRegionUrlMapPathMatcherRouteRulesHeaderActionRequestHeadersToAddToTerraform, true)(struct!.requestHeadersToAdd),
-    response_headers_to_add: cdktn.listMapper(computeRegionUrlMapPathMatcherRouteRulesHeaderActionResponseHeadersToAddToTerraform, true)(struct!.responseHeadersToAdd),
+    response_headers_to_add: cdktn.listMapper(computeRegionUrlMapPathMatcherRouteRulesHeaderActionRequestHeadersToAddToTerraform, true)(struct!.responseHeadersToAdd),
   }
 }
 
@@ -10766,10 +6305,10 @@ export function computeRegionUrlMapPathMatcherRouteRulesHeaderActionToHclTerrafo
       storageClassType: "ComputeRegionUrlMapPathMatcherRouteRulesHeaderActionRequestHeadersToAddList",
     },
     response_headers_to_add: {
-      value: cdktn.listMapperHcl(computeRegionUrlMapPathMatcherRouteRulesHeaderActionResponseHeadersToAddToHclTerraform, true)(struct!.responseHeadersToAdd),
+      value: cdktn.listMapperHcl(computeRegionUrlMapPathMatcherRouteRulesHeaderActionRequestHeadersToAddToHclTerraform, true)(struct!.responseHeadersToAdd),
       isBlock: true,
       type: "list",
-      storageClassType: "ComputeRegionUrlMapPathMatcherRouteRulesHeaderActionResponseHeadersToAddList",
+      storageClassType: "ComputeRegionUrlMapPathMatcherRouteRulesHeaderActionRequestHeadersToAddList",
     },
   };
 
@@ -10876,7 +6415,7 @@ export class ComputeRegionUrlMapPathMatcherRouteRulesHeaderActionOutputReference
   }
 
   // response_headers_to_add - computed: false, optional: true, required: false
-  private _responseHeadersToAdd = new ComputeRegionUrlMapPathMatcherRouteRulesHeaderActionResponseHeadersToAddList(this, "response_headers_to_add", false);
+  private _responseHeadersToAdd = new ComputeRegionUrlMapPathMatcherRouteRulesHeaderActionRequestHeadersToAddList(this, "response_headers_to_add", false);
   public get responseHeadersToAdd() {
     return this._responseHeadersToAdd;
   }
@@ -10887,7 +6426,7 @@ export class ComputeRegionUrlMapPathMatcherRouteRulesHeaderActionOutputReference
     this._responseHeadersToAdd.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get responseHeadersToAddInput() {
+  public get responseHeadersToAddInput(): ComputeRegionUrlMapPathMatcherRouteRulesHeaderActionResponseHeadersToAdd[] | cdktn.IResolvable | undefined {
     return this._responseHeadersToAdd.internalValue;
   }
 }
@@ -12354,285 +7893,12 @@ export interface ComputeRegionUrlMapPathMatcherRouteRulesRouteActionCorsPolicy {
   readonly maxAge?: number;
 }
 
-export function computeRegionUrlMapPathMatcherRouteRulesRouteActionCorsPolicyToTerraform(struct?: ComputeRegionUrlMapPathMatcherRouteRulesRouteActionCorsPolicyOutputReference | ComputeRegionUrlMapPathMatcherRouteRulesRouteActionCorsPolicy): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    allow_credentials: cdktn.booleanToTerraform(struct!.allowCredentials),
-    allow_headers: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.allowHeaders),
-    allow_methods: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.allowMethods),
-    allow_origin_regexes: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.allowOriginRegexes),
-    allow_origins: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.allowOrigins),
-    disabled: cdktn.booleanToTerraform(struct!.disabled),
-    expose_headers: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.exposeHeaders),
-    max_age: cdktn.numberToTerraform(struct!.maxAge),
-  }
+export function computeRegionUrlMapPathMatcherRouteRulesRouteActionCorsPolicyToTerraform(struct?: ComputeRegionUrlMapDefaultRouteActionCorsPolicyOutputReference | ComputeRegionUrlMapPathMatcherRouteRulesRouteActionCorsPolicy): any {
+  return computeRegionUrlMapDefaultRouteActionCorsPolicyToTerraform(struct);
 }
 
-
-export function computeRegionUrlMapPathMatcherRouteRulesRouteActionCorsPolicyToHclTerraform(struct?: ComputeRegionUrlMapPathMatcherRouteRulesRouteActionCorsPolicyOutputReference | ComputeRegionUrlMapPathMatcherRouteRulesRouteActionCorsPolicy): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    allow_credentials: {
-      value: cdktn.booleanToHclTerraform(struct!.allowCredentials),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    allow_headers: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.allowHeaders),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    allow_methods: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.allowMethods),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    allow_origin_regexes: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.allowOriginRegexes),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    allow_origins: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.allowOrigins),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    disabled: {
-      value: cdktn.booleanToHclTerraform(struct!.disabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    expose_headers: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.exposeHeaders),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    max_age: {
-      value: cdktn.numberToHclTerraform(struct!.maxAge),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ComputeRegionUrlMapPathMatcherRouteRulesRouteActionCorsPolicyOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ComputeRegionUrlMapPathMatcherRouteRulesRouteActionCorsPolicy | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._allowCredentials !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.allowCredentials = this._allowCredentials;
-    }
-    if (this._allowHeaders !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.allowHeaders = this._allowHeaders;
-    }
-    if (this._allowMethods !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.allowMethods = this._allowMethods;
-    }
-    if (this._allowOriginRegexes !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.allowOriginRegexes = this._allowOriginRegexes;
-    }
-    if (this._allowOrigins !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.allowOrigins = this._allowOrigins;
-    }
-    if (this._disabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.disabled = this._disabled;
-    }
-    if (this._exposeHeaders !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.exposeHeaders = this._exposeHeaders;
-    }
-    if (this._maxAge !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.maxAge = this._maxAge;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ComputeRegionUrlMapPathMatcherRouteRulesRouteActionCorsPolicy | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._allowCredentials = undefined;
-      this._allowHeaders = undefined;
-      this._allowMethods = undefined;
-      this._allowOriginRegexes = undefined;
-      this._allowOrigins = undefined;
-      this._disabled = undefined;
-      this._exposeHeaders = undefined;
-      this._maxAge = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._allowCredentials = value.allowCredentials;
-      this._allowHeaders = value.allowHeaders;
-      this._allowMethods = value.allowMethods;
-      this._allowOriginRegexes = value.allowOriginRegexes;
-      this._allowOrigins = value.allowOrigins;
-      this._disabled = value.disabled;
-      this._exposeHeaders = value.exposeHeaders;
-      this._maxAge = value.maxAge;
-    }
-  }
-
-  // allow_credentials - computed: false, optional: true, required: false
-  private _allowCredentials?: boolean | cdktn.IResolvable; 
-  public get allowCredentials() {
-    return this.getBooleanAttribute('allow_credentials');
-  }
-  public set allowCredentials(value: boolean | cdktn.IResolvable) {
-    this._allowCredentials = value;
-  }
-  public resetAllowCredentials() {
-    this._allowCredentials = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get allowCredentialsInput() {
-    return this._allowCredentials;
-  }
-
-  // allow_headers - computed: false, optional: true, required: false
-  private _allowHeaders?: string[]; 
-  public get allowHeaders() {
-    return this.getListAttribute('allow_headers');
-  }
-  public set allowHeaders(value: string[]) {
-    this._allowHeaders = value;
-  }
-  public resetAllowHeaders() {
-    this._allowHeaders = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get allowHeadersInput() {
-    return this._allowHeaders;
-  }
-
-  // allow_methods - computed: false, optional: true, required: false
-  private _allowMethods?: string[]; 
-  public get allowMethods() {
-    return this.getListAttribute('allow_methods');
-  }
-  public set allowMethods(value: string[]) {
-    this._allowMethods = value;
-  }
-  public resetAllowMethods() {
-    this._allowMethods = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get allowMethodsInput() {
-    return this._allowMethods;
-  }
-
-  // allow_origin_regexes - computed: false, optional: true, required: false
-  private _allowOriginRegexes?: string[]; 
-  public get allowOriginRegexes() {
-    return this.getListAttribute('allow_origin_regexes');
-  }
-  public set allowOriginRegexes(value: string[]) {
-    this._allowOriginRegexes = value;
-  }
-  public resetAllowOriginRegexes() {
-    this._allowOriginRegexes = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get allowOriginRegexesInput() {
-    return this._allowOriginRegexes;
-  }
-
-  // allow_origins - computed: false, optional: true, required: false
-  private _allowOrigins?: string[]; 
-  public get allowOrigins() {
-    return this.getListAttribute('allow_origins');
-  }
-  public set allowOrigins(value: string[]) {
-    this._allowOrigins = value;
-  }
-  public resetAllowOrigins() {
-    this._allowOrigins = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get allowOriginsInput() {
-    return this._allowOrigins;
-  }
-
-  // disabled - computed: false, optional: true, required: false
-  private _disabled?: boolean | cdktn.IResolvable; 
-  public get disabled() {
-    return this.getBooleanAttribute('disabled');
-  }
-  public set disabled(value: boolean | cdktn.IResolvable) {
-    this._disabled = value;
-  }
-  public resetDisabled() {
-    this._disabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get disabledInput() {
-    return this._disabled;
-  }
-
-  // expose_headers - computed: false, optional: true, required: false
-  private _exposeHeaders?: string[]; 
-  public get exposeHeaders() {
-    return this.getListAttribute('expose_headers');
-  }
-  public set exposeHeaders(value: string[]) {
-    this._exposeHeaders = value;
-  }
-  public resetExposeHeaders() {
-    this._exposeHeaders = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get exposeHeadersInput() {
-    return this._exposeHeaders;
-  }
-
-  // max_age - computed: false, optional: true, required: false
-  private _maxAge?: number; 
-  public get maxAge() {
-    return this.getNumberAttribute('max_age');
-  }
-  public set maxAge(value: number) {
-    this._maxAge = value;
-  }
-  public resetMaxAge() {
-    this._maxAge = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get maxAgeInput() {
-    return this._maxAge;
-  }
+export function computeRegionUrlMapPathMatcherRouteRulesRouteActionCorsPolicyToHclTerraform(struct?: ComputeRegionUrlMapDefaultRouteActionCorsPolicyOutputReference | ComputeRegionUrlMapPathMatcherRouteRulesRouteActionCorsPolicy): any {
+  return computeRegionUrlMapDefaultRouteActionCorsPolicyToHclTerraform(struct);
 }
 export interface ComputeRegionUrlMapPathMatcherRouteRulesRouteActionFaultInjectionPolicyAbort {
   /**
@@ -12652,111 +7918,12 @@ export interface ComputeRegionUrlMapPathMatcherRouteRulesRouteActionFaultInjecti
   readonly percentage?: number;
 }
 
-export function computeRegionUrlMapPathMatcherRouteRulesRouteActionFaultInjectionPolicyAbortToTerraform(struct?: ComputeRegionUrlMapPathMatcherRouteRulesRouteActionFaultInjectionPolicyAbortOutputReference | ComputeRegionUrlMapPathMatcherRouteRulesRouteActionFaultInjectionPolicyAbort): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    http_status: cdktn.numberToTerraform(struct!.httpStatus),
-    percentage: cdktn.numberToTerraform(struct!.percentage),
-  }
+export function computeRegionUrlMapPathMatcherRouteRulesRouteActionFaultInjectionPolicyAbortToTerraform(struct?: ComputeRegionUrlMapDefaultRouteActionFaultInjectionPolicyAbortOutputReference | ComputeRegionUrlMapPathMatcherRouteRulesRouteActionFaultInjectionPolicyAbort): any {
+  return computeRegionUrlMapDefaultRouteActionFaultInjectionPolicyAbortToTerraform(struct);
 }
 
-
-export function computeRegionUrlMapPathMatcherRouteRulesRouteActionFaultInjectionPolicyAbortToHclTerraform(struct?: ComputeRegionUrlMapPathMatcherRouteRulesRouteActionFaultInjectionPolicyAbortOutputReference | ComputeRegionUrlMapPathMatcherRouteRulesRouteActionFaultInjectionPolicyAbort): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    http_status: {
-      value: cdktn.numberToHclTerraform(struct!.httpStatus),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    percentage: {
-      value: cdktn.numberToHclTerraform(struct!.percentage),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ComputeRegionUrlMapPathMatcherRouteRulesRouteActionFaultInjectionPolicyAbortOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ComputeRegionUrlMapPathMatcherRouteRulesRouteActionFaultInjectionPolicyAbort | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._httpStatus !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.httpStatus = this._httpStatus;
-    }
-    if (this._percentage !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.percentage = this._percentage;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ComputeRegionUrlMapPathMatcherRouteRulesRouteActionFaultInjectionPolicyAbort | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._httpStatus = undefined;
-      this._percentage = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._httpStatus = value.httpStatus;
-      this._percentage = value.percentage;
-    }
-  }
-
-  // http_status - computed: false, optional: true, required: false
-  private _httpStatus?: number; 
-  public get httpStatus() {
-    return this.getNumberAttribute('http_status');
-  }
-  public set httpStatus(value: number) {
-    this._httpStatus = value;
-  }
-  public resetHttpStatus() {
-    this._httpStatus = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get httpStatusInput() {
-    return this._httpStatus;
-  }
-
-  // percentage - computed: false, optional: true, required: false
-  private _percentage?: number; 
-  public get percentage() {
-    return this.getNumberAttribute('percentage');
-  }
-  public set percentage(value: number) {
-    this._percentage = value;
-  }
-  public resetPercentage() {
-    this._percentage = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get percentageInput() {
-    return this._percentage;
-  }
+export function computeRegionUrlMapPathMatcherRouteRulesRouteActionFaultInjectionPolicyAbortToHclTerraform(struct?: ComputeRegionUrlMapDefaultRouteActionFaultInjectionPolicyAbortOutputReference | ComputeRegionUrlMapPathMatcherRouteRulesRouteActionFaultInjectionPolicyAbort): any {
+  return computeRegionUrlMapDefaultRouteActionFaultInjectionPolicyAbortToHclTerraform(struct);
 }
 export interface ComputeRegionUrlMapPathMatcherRouteRulesRouteActionFaultInjectionPolicyDelayFixedDelay {
   /**
@@ -12776,108 +7943,12 @@ export interface ComputeRegionUrlMapPathMatcherRouteRulesRouteActionFaultInjecti
   readonly seconds: string;
 }
 
-export function computeRegionUrlMapPathMatcherRouteRulesRouteActionFaultInjectionPolicyDelayFixedDelayToTerraform(struct?: ComputeRegionUrlMapPathMatcherRouteRulesRouteActionFaultInjectionPolicyDelayFixedDelayOutputReference | ComputeRegionUrlMapPathMatcherRouteRulesRouteActionFaultInjectionPolicyDelayFixedDelay): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    nanos: cdktn.numberToTerraform(struct!.nanos),
-    seconds: cdktn.stringToTerraform(struct!.seconds),
-  }
+export function computeRegionUrlMapPathMatcherRouteRulesRouteActionFaultInjectionPolicyDelayFixedDelayToTerraform(struct?: ComputeRegionUrlMapPathMatcherPathRuleRouteActionTimeoutOutputReference | ComputeRegionUrlMapPathMatcherRouteRulesRouteActionFaultInjectionPolicyDelayFixedDelay): any {
+  return computeRegionUrlMapPathMatcherPathRuleRouteActionTimeoutToTerraform(struct);
 }
 
-
-export function computeRegionUrlMapPathMatcherRouteRulesRouteActionFaultInjectionPolicyDelayFixedDelayToHclTerraform(struct?: ComputeRegionUrlMapPathMatcherRouteRulesRouteActionFaultInjectionPolicyDelayFixedDelayOutputReference | ComputeRegionUrlMapPathMatcherRouteRulesRouteActionFaultInjectionPolicyDelayFixedDelay): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    nanos: {
-      value: cdktn.numberToHclTerraform(struct!.nanos),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    seconds: {
-      value: cdktn.stringToHclTerraform(struct!.seconds),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ComputeRegionUrlMapPathMatcherRouteRulesRouteActionFaultInjectionPolicyDelayFixedDelayOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ComputeRegionUrlMapPathMatcherRouteRulesRouteActionFaultInjectionPolicyDelayFixedDelay | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._nanos !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.nanos = this._nanos;
-    }
-    if (this._seconds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.seconds = this._seconds;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ComputeRegionUrlMapPathMatcherRouteRulesRouteActionFaultInjectionPolicyDelayFixedDelay | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._nanos = undefined;
-      this._seconds = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._nanos = value.nanos;
-      this._seconds = value.seconds;
-    }
-  }
-
-  // nanos - computed: false, optional: true, required: false
-  private _nanos?: number; 
-  public get nanos() {
-    return this.getNumberAttribute('nanos');
-  }
-  public set nanos(value: number) {
-    this._nanos = value;
-  }
-  public resetNanos() {
-    this._nanos = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nanosInput() {
-    return this._nanos;
-  }
-
-  // seconds - computed: false, optional: false, required: true
-  private _seconds?: string; 
-  public get seconds() {
-    return this.getStringAttribute('seconds');
-  }
-  public set seconds(value: string) {
-    this._seconds = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get secondsInput() {
-    return this._seconds;
-  }
+export function computeRegionUrlMapPathMatcherRouteRulesRouteActionFaultInjectionPolicyDelayFixedDelayToHclTerraform(struct?: ComputeRegionUrlMapPathMatcherPathRuleRouteActionTimeoutOutputReference | ComputeRegionUrlMapPathMatcherRouteRulesRouteActionFaultInjectionPolicyDelayFixedDelay): any {
+  return computeRegionUrlMapPathMatcherPathRuleRouteActionTimeoutToHclTerraform(struct);
 }
 export interface ComputeRegionUrlMapPathMatcherRouteRulesRouteActionFaultInjectionPolicyDelay {
   /**
@@ -12903,7 +7974,7 @@ export function computeRegionUrlMapPathMatcherRouteRulesRouteActionFaultInjectio
   }
   return {
     percentage: cdktn.numberToTerraform(struct!.percentage),
-    fixed_delay: computeRegionUrlMapPathMatcherRouteRulesRouteActionFaultInjectionPolicyDelayFixedDelayToTerraform(struct!.fixedDelay),
+    fixed_delay: computeRegionUrlMapPathMatcherPathRuleRouteActionTimeoutToTerraform(struct!.fixedDelay),
   }
 }
 
@@ -12921,10 +7992,10 @@ export function computeRegionUrlMapPathMatcherRouteRulesRouteActionFaultInjectio
       storageClassType: "number",
     },
     fixed_delay: {
-      value: computeRegionUrlMapPathMatcherRouteRulesRouteActionFaultInjectionPolicyDelayFixedDelayToHclTerraform(struct!.fixedDelay),
+      value: computeRegionUrlMapPathMatcherPathRuleRouteActionTimeoutToHclTerraform(struct!.fixedDelay),
       isBlock: true,
       type: "list",
-      storageClassType: "ComputeRegionUrlMapPathMatcherRouteRulesRouteActionFaultInjectionPolicyDelayFixedDelayList",
+      storageClassType: "ComputeRegionUrlMapPathMatcherPathRuleRouteActionTimeoutList",
     },
   };
 
@@ -12987,7 +8058,7 @@ export class ComputeRegionUrlMapPathMatcherRouteRulesRouteActionFaultInjectionPo
   }
 
   // fixed_delay - computed: false, optional: true, required: false
-  private _fixedDelay = new ComputeRegionUrlMapPathMatcherRouteRulesRouteActionFaultInjectionPolicyDelayFixedDelayOutputReference(this, "fixed_delay");
+  private _fixedDelay = new ComputeRegionUrlMapPathMatcherPathRuleRouteActionTimeoutOutputReference(this, "fixed_delay");
   public get fixedDelay() {
     return this._fixedDelay;
   }
@@ -12998,7 +8069,7 @@ export class ComputeRegionUrlMapPathMatcherRouteRulesRouteActionFaultInjectionPo
     this._fixedDelay.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get fixedDelayInput() {
+  public get fixedDelayInput(): ComputeRegionUrlMapPathMatcherRouteRulesRouteActionFaultInjectionPolicyDelayFixedDelay | undefined {
     return this._fixedDelay.internalValue;
   }
 }
@@ -13023,7 +8094,7 @@ export function computeRegionUrlMapPathMatcherRouteRulesRouteActionFaultInjectio
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    abort: computeRegionUrlMapPathMatcherRouteRulesRouteActionFaultInjectionPolicyAbortToTerraform(struct!.abort),
+    abort: computeRegionUrlMapDefaultRouteActionFaultInjectionPolicyAbortToTerraform(struct!.abort),
     delay: computeRegionUrlMapPathMatcherRouteRulesRouteActionFaultInjectionPolicyDelayToTerraform(struct!.delay),
   }
 }
@@ -13036,10 +8107,10 @@ export function computeRegionUrlMapPathMatcherRouteRulesRouteActionFaultInjectio
   }
   const attrs = {
     abort: {
-      value: computeRegionUrlMapPathMatcherRouteRulesRouteActionFaultInjectionPolicyAbortToHclTerraform(struct!.abort),
+      value: computeRegionUrlMapDefaultRouteActionFaultInjectionPolicyAbortToHclTerraform(struct!.abort),
       isBlock: true,
       type: "list",
-      storageClassType: "ComputeRegionUrlMapPathMatcherRouteRulesRouteActionFaultInjectionPolicyAbortList",
+      storageClassType: "ComputeRegionUrlMapDefaultRouteActionFaultInjectionPolicyAbortList",
     },
     delay: {
       value: computeRegionUrlMapPathMatcherRouteRulesRouteActionFaultInjectionPolicyDelayToHclTerraform(struct!.delay),
@@ -13092,7 +8163,7 @@ export class ComputeRegionUrlMapPathMatcherRouteRulesRouteActionFaultInjectionPo
   }
 
   // abort - computed: false, optional: true, required: false
-  private _abort = new ComputeRegionUrlMapPathMatcherRouteRulesRouteActionFaultInjectionPolicyAbortOutputReference(this, "abort");
+  private _abort = new ComputeRegionUrlMapDefaultRouteActionFaultInjectionPolicyAbortOutputReference(this, "abort");
   public get abort() {
     return this._abort;
   }
@@ -13103,7 +8174,7 @@ export class ComputeRegionUrlMapPathMatcherRouteRulesRouteActionFaultInjectionPo
     this._abort.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get abortInput() {
+  public get abortInput(): ComputeRegionUrlMapPathMatcherRouteRulesRouteActionFaultInjectionPolicyAbort | undefined {
     return this._abort.internalValue;
   }
 
@@ -13139,108 +8210,12 @@ export interface ComputeRegionUrlMapPathMatcherRouteRulesRouteActionRequestMirro
   readonly mirrorPercent?: number;
 }
 
-export function computeRegionUrlMapPathMatcherRouteRulesRouteActionRequestMirrorPolicyToTerraform(struct?: ComputeRegionUrlMapPathMatcherRouteRulesRouteActionRequestMirrorPolicyOutputReference | ComputeRegionUrlMapPathMatcherRouteRulesRouteActionRequestMirrorPolicy): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    backend_service: cdktn.stringToTerraform(struct!.backendService),
-    mirror_percent: cdktn.numberToTerraform(struct!.mirrorPercent),
-  }
+export function computeRegionUrlMapPathMatcherRouteRulesRouteActionRequestMirrorPolicyToTerraform(struct?: ComputeRegionUrlMapPathMatcherDefaultRouteActionRequestMirrorPolicyOutputReference | ComputeRegionUrlMapPathMatcherRouteRulesRouteActionRequestMirrorPolicy): any {
+  return computeRegionUrlMapPathMatcherDefaultRouteActionRequestMirrorPolicyToTerraform(struct);
 }
 
-
-export function computeRegionUrlMapPathMatcherRouteRulesRouteActionRequestMirrorPolicyToHclTerraform(struct?: ComputeRegionUrlMapPathMatcherRouteRulesRouteActionRequestMirrorPolicyOutputReference | ComputeRegionUrlMapPathMatcherRouteRulesRouteActionRequestMirrorPolicy): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    backend_service: {
-      value: cdktn.stringToHclTerraform(struct!.backendService),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    mirror_percent: {
-      value: cdktn.numberToHclTerraform(struct!.mirrorPercent),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ComputeRegionUrlMapPathMatcherRouteRulesRouteActionRequestMirrorPolicyOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ComputeRegionUrlMapPathMatcherRouteRulesRouteActionRequestMirrorPolicy | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._backendService !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.backendService = this._backendService;
-    }
-    if (this._mirrorPercent !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.mirrorPercent = this._mirrorPercent;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ComputeRegionUrlMapPathMatcherRouteRulesRouteActionRequestMirrorPolicy | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._backendService = undefined;
-      this._mirrorPercent = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._backendService = value.backendService;
-      this._mirrorPercent = value.mirrorPercent;
-    }
-  }
-
-  // backend_service - computed: false, optional: false, required: true
-  private _backendService?: string; 
-  public get backendService() {
-    return this.getStringAttribute('backend_service');
-  }
-  public set backendService(value: string) {
-    this._backendService = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get backendServiceInput() {
-    return this._backendService;
-  }
-
-  // mirror_percent - computed: false, optional: true, required: false
-  private _mirrorPercent?: number; 
-  public get mirrorPercent() {
-    return this.getNumberAttribute('mirror_percent');
-  }
-  public set mirrorPercent(value: number) {
-    this._mirrorPercent = value;
-  }
-  public resetMirrorPercent() {
-    this._mirrorPercent = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get mirrorPercentInput() {
-    return this._mirrorPercent;
-  }
+export function computeRegionUrlMapPathMatcherRouteRulesRouteActionRequestMirrorPolicyToHclTerraform(struct?: ComputeRegionUrlMapPathMatcherDefaultRouteActionRequestMirrorPolicyOutputReference | ComputeRegionUrlMapPathMatcherRouteRulesRouteActionRequestMirrorPolicy): any {
+  return computeRegionUrlMapPathMatcherDefaultRouteActionRequestMirrorPolicyToHclTerraform(struct);
 }
 export interface ComputeRegionUrlMapPathMatcherRouteRulesRouteActionRetryPolicyPerTryTimeout {
   /**
@@ -13260,108 +8235,12 @@ export interface ComputeRegionUrlMapPathMatcherRouteRulesRouteActionRetryPolicyP
   readonly seconds: string;
 }
 
-export function computeRegionUrlMapPathMatcherRouteRulesRouteActionRetryPolicyPerTryTimeoutToTerraform(struct?: ComputeRegionUrlMapPathMatcherRouteRulesRouteActionRetryPolicyPerTryTimeoutOutputReference | ComputeRegionUrlMapPathMatcherRouteRulesRouteActionRetryPolicyPerTryTimeout): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    nanos: cdktn.numberToTerraform(struct!.nanos),
-    seconds: cdktn.stringToTerraform(struct!.seconds),
-  }
+export function computeRegionUrlMapPathMatcherRouteRulesRouteActionRetryPolicyPerTryTimeoutToTerraform(struct?: ComputeRegionUrlMapPathMatcherPathRuleRouteActionTimeoutOutputReference | ComputeRegionUrlMapPathMatcherRouteRulesRouteActionRetryPolicyPerTryTimeout): any {
+  return computeRegionUrlMapPathMatcherPathRuleRouteActionTimeoutToTerraform(struct);
 }
 
-
-export function computeRegionUrlMapPathMatcherRouteRulesRouteActionRetryPolicyPerTryTimeoutToHclTerraform(struct?: ComputeRegionUrlMapPathMatcherRouteRulesRouteActionRetryPolicyPerTryTimeoutOutputReference | ComputeRegionUrlMapPathMatcherRouteRulesRouteActionRetryPolicyPerTryTimeout): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    nanos: {
-      value: cdktn.numberToHclTerraform(struct!.nanos),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    seconds: {
-      value: cdktn.stringToHclTerraform(struct!.seconds),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ComputeRegionUrlMapPathMatcherRouteRulesRouteActionRetryPolicyPerTryTimeoutOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ComputeRegionUrlMapPathMatcherRouteRulesRouteActionRetryPolicyPerTryTimeout | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._nanos !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.nanos = this._nanos;
-    }
-    if (this._seconds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.seconds = this._seconds;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ComputeRegionUrlMapPathMatcherRouteRulesRouteActionRetryPolicyPerTryTimeout | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._nanos = undefined;
-      this._seconds = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._nanos = value.nanos;
-      this._seconds = value.seconds;
-    }
-  }
-
-  // nanos - computed: false, optional: true, required: false
-  private _nanos?: number; 
-  public get nanos() {
-    return this.getNumberAttribute('nanos');
-  }
-  public set nanos(value: number) {
-    this._nanos = value;
-  }
-  public resetNanos() {
-    this._nanos = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nanosInput() {
-    return this._nanos;
-  }
-
-  // seconds - computed: false, optional: false, required: true
-  private _seconds?: string; 
-  public get seconds() {
-    return this.getStringAttribute('seconds');
-  }
-  public set seconds(value: string) {
-    this._seconds = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get secondsInput() {
-    return this._seconds;
-  }
+export function computeRegionUrlMapPathMatcherRouteRulesRouteActionRetryPolicyPerTryTimeoutToHclTerraform(struct?: ComputeRegionUrlMapPathMatcherPathRuleRouteActionTimeoutOutputReference | ComputeRegionUrlMapPathMatcherRouteRulesRouteActionRetryPolicyPerTryTimeout): any {
+  return computeRegionUrlMapPathMatcherPathRuleRouteActionTimeoutToHclTerraform(struct);
 }
 export interface ComputeRegionUrlMapPathMatcherRouteRulesRouteActionRetryPolicy {
   /**
@@ -13413,7 +8292,7 @@ export function computeRegionUrlMapPathMatcherRouteRulesRouteActionRetryPolicyTo
   return {
     num_retries: cdktn.numberToTerraform(struct!.numRetries),
     retry_conditions: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.retryConditions),
-    per_try_timeout: computeRegionUrlMapPathMatcherRouteRulesRouteActionRetryPolicyPerTryTimeoutToTerraform(struct!.perTryTimeout),
+    per_try_timeout: computeRegionUrlMapPathMatcherPathRuleRouteActionTimeoutToTerraform(struct!.perTryTimeout),
   }
 }
 
@@ -13437,10 +8316,10 @@ export function computeRegionUrlMapPathMatcherRouteRulesRouteActionRetryPolicyTo
       storageClassType: "stringList",
     },
     per_try_timeout: {
-      value: computeRegionUrlMapPathMatcherRouteRulesRouteActionRetryPolicyPerTryTimeoutToHclTerraform(struct!.perTryTimeout),
+      value: computeRegionUrlMapPathMatcherPathRuleRouteActionTimeoutToHclTerraform(struct!.perTryTimeout),
       isBlock: true,
       type: "list",
-      storageClassType: "ComputeRegionUrlMapPathMatcherRouteRulesRouteActionRetryPolicyPerTryTimeoutList",
+      storageClassType: "ComputeRegionUrlMapPathMatcherPathRuleRouteActionTimeoutList",
     },
   };
 
@@ -13522,7 +8401,7 @@ export class ComputeRegionUrlMapPathMatcherRouteRulesRouteActionRetryPolicyOutpu
   }
 
   // per_try_timeout - computed: false, optional: true, required: false
-  private _perTryTimeout = new ComputeRegionUrlMapPathMatcherRouteRulesRouteActionRetryPolicyPerTryTimeoutOutputReference(this, "per_try_timeout");
+  private _perTryTimeout = new ComputeRegionUrlMapPathMatcherPathRuleRouteActionTimeoutOutputReference(this, "per_try_timeout");
   public get perTryTimeout() {
     return this._perTryTimeout;
   }
@@ -13533,7 +8412,7 @@ export class ComputeRegionUrlMapPathMatcherRouteRulesRouteActionRetryPolicyOutpu
     this._perTryTimeout.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get perTryTimeoutInput() {
+  public get perTryTimeoutInput(): ComputeRegionUrlMapPathMatcherRouteRulesRouteActionRetryPolicyPerTryTimeout | undefined {
     return this._perTryTimeout.internalValue;
   }
 }
@@ -13555,108 +8434,12 @@ export interface ComputeRegionUrlMapPathMatcherRouteRulesRouteActionTimeout {
   readonly seconds: string;
 }
 
-export function computeRegionUrlMapPathMatcherRouteRulesRouteActionTimeoutToTerraform(struct?: ComputeRegionUrlMapPathMatcherRouteRulesRouteActionTimeoutOutputReference | ComputeRegionUrlMapPathMatcherRouteRulesRouteActionTimeout): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    nanos: cdktn.numberToTerraform(struct!.nanos),
-    seconds: cdktn.stringToTerraform(struct!.seconds),
-  }
+export function computeRegionUrlMapPathMatcherRouteRulesRouteActionTimeoutToTerraform(struct?: ComputeRegionUrlMapPathMatcherPathRuleRouteActionTimeoutOutputReference | ComputeRegionUrlMapPathMatcherRouteRulesRouteActionTimeout): any {
+  return computeRegionUrlMapPathMatcherPathRuleRouteActionTimeoutToTerraform(struct);
 }
 
-
-export function computeRegionUrlMapPathMatcherRouteRulesRouteActionTimeoutToHclTerraform(struct?: ComputeRegionUrlMapPathMatcherRouteRulesRouteActionTimeoutOutputReference | ComputeRegionUrlMapPathMatcherRouteRulesRouteActionTimeout): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    nanos: {
-      value: cdktn.numberToHclTerraform(struct!.nanos),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    seconds: {
-      value: cdktn.stringToHclTerraform(struct!.seconds),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ComputeRegionUrlMapPathMatcherRouteRulesRouteActionTimeoutOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ComputeRegionUrlMapPathMatcherRouteRulesRouteActionTimeout | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._nanos !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.nanos = this._nanos;
-    }
-    if (this._seconds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.seconds = this._seconds;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ComputeRegionUrlMapPathMatcherRouteRulesRouteActionTimeout | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._nanos = undefined;
-      this._seconds = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._nanos = value.nanos;
-      this._seconds = value.seconds;
-    }
-  }
-
-  // nanos - computed: false, optional: true, required: false
-  private _nanos?: number; 
-  public get nanos() {
-    return this.getNumberAttribute('nanos');
-  }
-  public set nanos(value: number) {
-    this._nanos = value;
-  }
-  public resetNanos() {
-    this._nanos = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nanosInput() {
-    return this._nanos;
-  }
-
-  // seconds - computed: false, optional: false, required: true
-  private _seconds?: string; 
-  public get seconds() {
-    return this.getStringAttribute('seconds');
-  }
-  public set seconds(value: string) {
-    this._seconds = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get secondsInput() {
-    return this._seconds;
-  }
+export function computeRegionUrlMapPathMatcherRouteRulesRouteActionTimeoutToHclTerraform(struct?: ComputeRegionUrlMapPathMatcherPathRuleRouteActionTimeoutOutputReference | ComputeRegionUrlMapPathMatcherRouteRulesRouteActionTimeout): any {
+  return computeRegionUrlMapPathMatcherPathRuleRouteActionTimeoutToHclTerraform(struct);
 }
 export interface ComputeRegionUrlMapPathMatcherRouteRulesRouteActionUrlRewriteRegexRewrite {
   /**
@@ -14020,162 +8803,11 @@ export interface ComputeRegionUrlMapPathMatcherRouteRulesRouteActionWeightedBack
 }
 
 export function computeRegionUrlMapPathMatcherRouteRulesRouteActionWeightedBackendServicesHeaderActionRequestHeadersToAddToTerraform(struct?: ComputeRegionUrlMapPathMatcherRouteRulesRouteActionWeightedBackendServicesHeaderActionRequestHeadersToAdd | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    header_name: cdktn.stringToTerraform(struct!.headerName),
-    header_value: cdktn.stringToTerraform(struct!.headerValue),
-    replace: cdktn.booleanToTerraform(struct!.replace),
-  }
+  return computeRegionUrlMapPathMatcherRouteRulesHeaderActionRequestHeadersToAddToTerraform(struct);
 }
-
 
 export function computeRegionUrlMapPathMatcherRouteRulesRouteActionWeightedBackendServicesHeaderActionRequestHeadersToAddToHclTerraform(struct?: ComputeRegionUrlMapPathMatcherRouteRulesRouteActionWeightedBackendServicesHeaderActionRequestHeadersToAdd | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    header_name: {
-      value: cdktn.stringToHclTerraform(struct!.headerName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    header_value: {
-      value: cdktn.stringToHclTerraform(struct!.headerValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    replace: {
-      value: cdktn.booleanToHclTerraform(struct!.replace),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ComputeRegionUrlMapPathMatcherRouteRulesRouteActionWeightedBackendServicesHeaderActionRequestHeadersToAddOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): ComputeRegionUrlMapPathMatcherRouteRulesRouteActionWeightedBackendServicesHeaderActionRequestHeadersToAdd | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._headerName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.headerName = this._headerName;
-    }
-    if (this._headerValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.headerValue = this._headerValue;
-    }
-    if (this._replace !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.replace = this._replace;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ComputeRegionUrlMapPathMatcherRouteRulesRouteActionWeightedBackendServicesHeaderActionRequestHeadersToAdd | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._headerName = undefined;
-      this._headerValue = undefined;
-      this._replace = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._headerName = value.headerName;
-      this._headerValue = value.headerValue;
-      this._replace = value.replace;
-    }
-  }
-
-  // header_name - computed: false, optional: false, required: true
-  private _headerName?: string; 
-  public get headerName() {
-    return this.getStringAttribute('header_name');
-  }
-  public set headerName(value: string) {
-    this._headerName = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get headerNameInput() {
-    return this._headerName;
-  }
-
-  // header_value - computed: false, optional: false, required: true
-  private _headerValue?: string; 
-  public get headerValue() {
-    return this.getStringAttribute('header_value');
-  }
-  public set headerValue(value: string) {
-    this._headerValue = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get headerValueInput() {
-    return this._headerValue;
-  }
-
-  // replace - computed: false, optional: false, required: true
-  private _replace?: boolean | cdktn.IResolvable; 
-  public get replace() {
-    return this.getBooleanAttribute('replace');
-  }
-  public set replace(value: boolean | cdktn.IResolvable) {
-    this._replace = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get replaceInput() {
-    return this._replace;
-  }
-}
-
-export class ComputeRegionUrlMapPathMatcherRouteRulesRouteActionWeightedBackendServicesHeaderActionRequestHeadersToAddList extends cdktn.ComplexList {
-  public internalValue? : ComputeRegionUrlMapPathMatcherRouteRulesRouteActionWeightedBackendServicesHeaderActionRequestHeadersToAdd[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): ComputeRegionUrlMapPathMatcherRouteRulesRouteActionWeightedBackendServicesHeaderActionRequestHeadersToAddOutputReference {
-    return new ComputeRegionUrlMapPathMatcherRouteRulesRouteActionWeightedBackendServicesHeaderActionRequestHeadersToAddOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return computeRegionUrlMapPathMatcherRouteRulesHeaderActionRequestHeadersToAddToHclTerraform(struct);
 }
 export interface ComputeRegionUrlMapPathMatcherRouteRulesRouteActionWeightedBackendServicesHeaderActionResponseHeadersToAdd {
   /**
@@ -14201,162 +8833,11 @@ export interface ComputeRegionUrlMapPathMatcherRouteRulesRouteActionWeightedBack
 }
 
 export function computeRegionUrlMapPathMatcherRouteRulesRouteActionWeightedBackendServicesHeaderActionResponseHeadersToAddToTerraform(struct?: ComputeRegionUrlMapPathMatcherRouteRulesRouteActionWeightedBackendServicesHeaderActionResponseHeadersToAdd | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    header_name: cdktn.stringToTerraform(struct!.headerName),
-    header_value: cdktn.stringToTerraform(struct!.headerValue),
-    replace: cdktn.booleanToTerraform(struct!.replace),
-  }
+  return computeRegionUrlMapPathMatcherRouteRulesHeaderActionRequestHeadersToAddToTerraform(struct);
 }
-
 
 export function computeRegionUrlMapPathMatcherRouteRulesRouteActionWeightedBackendServicesHeaderActionResponseHeadersToAddToHclTerraform(struct?: ComputeRegionUrlMapPathMatcherRouteRulesRouteActionWeightedBackendServicesHeaderActionResponseHeadersToAdd | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    header_name: {
-      value: cdktn.stringToHclTerraform(struct!.headerName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    header_value: {
-      value: cdktn.stringToHclTerraform(struct!.headerValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    replace: {
-      value: cdktn.booleanToHclTerraform(struct!.replace),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ComputeRegionUrlMapPathMatcherRouteRulesRouteActionWeightedBackendServicesHeaderActionResponseHeadersToAddOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): ComputeRegionUrlMapPathMatcherRouteRulesRouteActionWeightedBackendServicesHeaderActionResponseHeadersToAdd | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._headerName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.headerName = this._headerName;
-    }
-    if (this._headerValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.headerValue = this._headerValue;
-    }
-    if (this._replace !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.replace = this._replace;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ComputeRegionUrlMapPathMatcherRouteRulesRouteActionWeightedBackendServicesHeaderActionResponseHeadersToAdd | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._headerName = undefined;
-      this._headerValue = undefined;
-      this._replace = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._headerName = value.headerName;
-      this._headerValue = value.headerValue;
-      this._replace = value.replace;
-    }
-  }
-
-  // header_name - computed: false, optional: false, required: true
-  private _headerName?: string; 
-  public get headerName() {
-    return this.getStringAttribute('header_name');
-  }
-  public set headerName(value: string) {
-    this._headerName = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get headerNameInput() {
-    return this._headerName;
-  }
-
-  // header_value - computed: false, optional: false, required: true
-  private _headerValue?: string; 
-  public get headerValue() {
-    return this.getStringAttribute('header_value');
-  }
-  public set headerValue(value: string) {
-    this._headerValue = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get headerValueInput() {
-    return this._headerValue;
-  }
-
-  // replace - computed: false, optional: false, required: true
-  private _replace?: boolean | cdktn.IResolvable; 
-  public get replace() {
-    return this.getBooleanAttribute('replace');
-  }
-  public set replace(value: boolean | cdktn.IResolvable) {
-    this._replace = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get replaceInput() {
-    return this._replace;
-  }
-}
-
-export class ComputeRegionUrlMapPathMatcherRouteRulesRouteActionWeightedBackendServicesHeaderActionResponseHeadersToAddList extends cdktn.ComplexList {
-  public internalValue? : ComputeRegionUrlMapPathMatcherRouteRulesRouteActionWeightedBackendServicesHeaderActionResponseHeadersToAdd[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): ComputeRegionUrlMapPathMatcherRouteRulesRouteActionWeightedBackendServicesHeaderActionResponseHeadersToAddOutputReference {
-    return new ComputeRegionUrlMapPathMatcherRouteRulesRouteActionWeightedBackendServicesHeaderActionResponseHeadersToAddOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return computeRegionUrlMapPathMatcherRouteRulesHeaderActionRequestHeadersToAddToHclTerraform(struct);
 }
 export interface ComputeRegionUrlMapPathMatcherRouteRulesRouteActionWeightedBackendServicesHeaderAction {
   /**
@@ -14387,169 +8868,12 @@ export interface ComputeRegionUrlMapPathMatcherRouteRulesRouteActionWeightedBack
   readonly responseHeadersToAdd?: ComputeRegionUrlMapPathMatcherRouteRulesRouteActionWeightedBackendServicesHeaderActionResponseHeadersToAdd[] | cdktn.IResolvable;
 }
 
-export function computeRegionUrlMapPathMatcherRouteRulesRouteActionWeightedBackendServicesHeaderActionToTerraform(struct?: ComputeRegionUrlMapPathMatcherRouteRulesRouteActionWeightedBackendServicesHeaderActionOutputReference | ComputeRegionUrlMapPathMatcherRouteRulesRouteActionWeightedBackendServicesHeaderAction): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    request_headers_to_remove: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.requestHeadersToRemove),
-    response_headers_to_remove: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.responseHeadersToRemove),
-    request_headers_to_add: cdktn.listMapper(computeRegionUrlMapPathMatcherRouteRulesRouteActionWeightedBackendServicesHeaderActionRequestHeadersToAddToTerraform, true)(struct!.requestHeadersToAdd),
-    response_headers_to_add: cdktn.listMapper(computeRegionUrlMapPathMatcherRouteRulesRouteActionWeightedBackendServicesHeaderActionResponseHeadersToAddToTerraform, true)(struct!.responseHeadersToAdd),
-  }
+export function computeRegionUrlMapPathMatcherRouteRulesRouteActionWeightedBackendServicesHeaderActionToTerraform(struct?: ComputeRegionUrlMapPathMatcherRouteRulesHeaderActionOutputReference | ComputeRegionUrlMapPathMatcherRouteRulesRouteActionWeightedBackendServicesHeaderAction): any {
+  return computeRegionUrlMapPathMatcherRouteRulesHeaderActionToTerraform(struct);
 }
 
-
-export function computeRegionUrlMapPathMatcherRouteRulesRouteActionWeightedBackendServicesHeaderActionToHclTerraform(struct?: ComputeRegionUrlMapPathMatcherRouteRulesRouteActionWeightedBackendServicesHeaderActionOutputReference | ComputeRegionUrlMapPathMatcherRouteRulesRouteActionWeightedBackendServicesHeaderAction): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    request_headers_to_remove: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.requestHeadersToRemove),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    response_headers_to_remove: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.responseHeadersToRemove),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    request_headers_to_add: {
-      value: cdktn.listMapperHcl(computeRegionUrlMapPathMatcherRouteRulesRouteActionWeightedBackendServicesHeaderActionRequestHeadersToAddToHclTerraform, true)(struct!.requestHeadersToAdd),
-      isBlock: true,
-      type: "list",
-      storageClassType: "ComputeRegionUrlMapPathMatcherRouteRulesRouteActionWeightedBackendServicesHeaderActionRequestHeadersToAddList",
-    },
-    response_headers_to_add: {
-      value: cdktn.listMapperHcl(computeRegionUrlMapPathMatcherRouteRulesRouteActionWeightedBackendServicesHeaderActionResponseHeadersToAddToHclTerraform, true)(struct!.responseHeadersToAdd),
-      isBlock: true,
-      type: "list",
-      storageClassType: "ComputeRegionUrlMapPathMatcherRouteRulesRouteActionWeightedBackendServicesHeaderActionResponseHeadersToAddList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ComputeRegionUrlMapPathMatcherRouteRulesRouteActionWeightedBackendServicesHeaderActionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ComputeRegionUrlMapPathMatcherRouteRulesRouteActionWeightedBackendServicesHeaderAction | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._requestHeadersToRemove !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.requestHeadersToRemove = this._requestHeadersToRemove;
-    }
-    if (this._responseHeadersToRemove !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.responseHeadersToRemove = this._responseHeadersToRemove;
-    }
-    if (this._requestHeadersToAdd?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.requestHeadersToAdd = this._requestHeadersToAdd?.internalValue;
-    }
-    if (this._responseHeadersToAdd?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.responseHeadersToAdd = this._responseHeadersToAdd?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ComputeRegionUrlMapPathMatcherRouteRulesRouteActionWeightedBackendServicesHeaderAction | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._requestHeadersToRemove = undefined;
-      this._responseHeadersToRemove = undefined;
-      this._requestHeadersToAdd.internalValue = undefined;
-      this._responseHeadersToAdd.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._requestHeadersToRemove = value.requestHeadersToRemove;
-      this._responseHeadersToRemove = value.responseHeadersToRemove;
-      this._requestHeadersToAdd.internalValue = value.requestHeadersToAdd;
-      this._responseHeadersToAdd.internalValue = value.responseHeadersToAdd;
-    }
-  }
-
-  // request_headers_to_remove - computed: false, optional: true, required: false
-  private _requestHeadersToRemove?: string[]; 
-  public get requestHeadersToRemove() {
-    return this.getListAttribute('request_headers_to_remove');
-  }
-  public set requestHeadersToRemove(value: string[]) {
-    this._requestHeadersToRemove = value;
-  }
-  public resetRequestHeadersToRemove() {
-    this._requestHeadersToRemove = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get requestHeadersToRemoveInput() {
-    return this._requestHeadersToRemove;
-  }
-
-  // response_headers_to_remove - computed: false, optional: true, required: false
-  private _responseHeadersToRemove?: string[]; 
-  public get responseHeadersToRemove() {
-    return this.getListAttribute('response_headers_to_remove');
-  }
-  public set responseHeadersToRemove(value: string[]) {
-    this._responseHeadersToRemove = value;
-  }
-  public resetResponseHeadersToRemove() {
-    this._responseHeadersToRemove = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get responseHeadersToRemoveInput() {
-    return this._responseHeadersToRemove;
-  }
-
-  // request_headers_to_add - computed: false, optional: true, required: false
-  private _requestHeadersToAdd = new ComputeRegionUrlMapPathMatcherRouteRulesRouteActionWeightedBackendServicesHeaderActionRequestHeadersToAddList(this, "request_headers_to_add", false);
-  public get requestHeadersToAdd() {
-    return this._requestHeadersToAdd;
-  }
-  public putRequestHeadersToAdd(value: ComputeRegionUrlMapPathMatcherRouteRulesRouteActionWeightedBackendServicesHeaderActionRequestHeadersToAdd[] | cdktn.IResolvable) {
-    this._requestHeadersToAdd.internalValue = value;
-  }
-  public resetRequestHeadersToAdd() {
-    this._requestHeadersToAdd.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get requestHeadersToAddInput() {
-    return this._requestHeadersToAdd.internalValue;
-  }
-
-  // response_headers_to_add - computed: false, optional: true, required: false
-  private _responseHeadersToAdd = new ComputeRegionUrlMapPathMatcherRouteRulesRouteActionWeightedBackendServicesHeaderActionResponseHeadersToAddList(this, "response_headers_to_add", false);
-  public get responseHeadersToAdd() {
-    return this._responseHeadersToAdd;
-  }
-  public putResponseHeadersToAdd(value: ComputeRegionUrlMapPathMatcherRouteRulesRouteActionWeightedBackendServicesHeaderActionResponseHeadersToAdd[] | cdktn.IResolvable) {
-    this._responseHeadersToAdd.internalValue = value;
-  }
-  public resetResponseHeadersToAdd() {
-    this._responseHeadersToAdd.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get responseHeadersToAddInput() {
-    return this._responseHeadersToAdd.internalValue;
-  }
+export function computeRegionUrlMapPathMatcherRouteRulesRouteActionWeightedBackendServicesHeaderActionToHclTerraform(struct?: ComputeRegionUrlMapPathMatcherRouteRulesHeaderActionOutputReference | ComputeRegionUrlMapPathMatcherRouteRulesRouteActionWeightedBackendServicesHeaderAction): any {
+  return computeRegionUrlMapPathMatcherRouteRulesHeaderActionToHclTerraform(struct);
 }
 export interface ComputeRegionUrlMapPathMatcherRouteRulesRouteActionWeightedBackendServices {
   /**
@@ -14580,165 +8904,11 @@ export interface ComputeRegionUrlMapPathMatcherRouteRulesRouteActionWeightedBack
 }
 
 export function computeRegionUrlMapPathMatcherRouteRulesRouteActionWeightedBackendServicesToTerraform(struct?: ComputeRegionUrlMapPathMatcherRouteRulesRouteActionWeightedBackendServices | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    backend_service: cdktn.stringToTerraform(struct!.backendService),
-    weight: cdktn.numberToTerraform(struct!.weight),
-    header_action: computeRegionUrlMapPathMatcherRouteRulesRouteActionWeightedBackendServicesHeaderActionToTerraform(struct!.headerAction),
-  }
+  return computeRegionUrlMapPathMatcherPathRuleRouteActionWeightedBackendServicesToTerraform(struct);
 }
-
 
 export function computeRegionUrlMapPathMatcherRouteRulesRouteActionWeightedBackendServicesToHclTerraform(struct?: ComputeRegionUrlMapPathMatcherRouteRulesRouteActionWeightedBackendServices | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    backend_service: {
-      value: cdktn.stringToHclTerraform(struct!.backendService),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    weight: {
-      value: cdktn.numberToHclTerraform(struct!.weight),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    header_action: {
-      value: computeRegionUrlMapPathMatcherRouteRulesRouteActionWeightedBackendServicesHeaderActionToHclTerraform(struct!.headerAction),
-      isBlock: true,
-      type: "list",
-      storageClassType: "ComputeRegionUrlMapPathMatcherRouteRulesRouteActionWeightedBackendServicesHeaderActionList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ComputeRegionUrlMapPathMatcherRouteRulesRouteActionWeightedBackendServicesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): ComputeRegionUrlMapPathMatcherRouteRulesRouteActionWeightedBackendServices | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._backendService !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.backendService = this._backendService;
-    }
-    if (this._weight !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.weight = this._weight;
-    }
-    if (this._headerAction?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.headerAction = this._headerAction?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ComputeRegionUrlMapPathMatcherRouteRulesRouteActionWeightedBackendServices | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._backendService = undefined;
-      this._weight = undefined;
-      this._headerAction.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._backendService = value.backendService;
-      this._weight = value.weight;
-      this._headerAction.internalValue = value.headerAction;
-    }
-  }
-
-  // backend_service - computed: false, optional: false, required: true
-  private _backendService?: string; 
-  public get backendService() {
-    return this.getStringAttribute('backend_service');
-  }
-  public set backendService(value: string) {
-    this._backendService = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get backendServiceInput() {
-    return this._backendService;
-  }
-
-  // weight - computed: false, optional: false, required: true
-  private _weight?: number; 
-  public get weight() {
-    return this.getNumberAttribute('weight');
-  }
-  public set weight(value: number) {
-    this._weight = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get weightInput() {
-    return this._weight;
-  }
-
-  // header_action - computed: false, optional: true, required: false
-  private _headerAction = new ComputeRegionUrlMapPathMatcherRouteRulesRouteActionWeightedBackendServicesHeaderActionOutputReference(this, "header_action");
-  public get headerAction() {
-    return this._headerAction;
-  }
-  public putHeaderAction(value: ComputeRegionUrlMapPathMatcherRouteRulesRouteActionWeightedBackendServicesHeaderAction) {
-    this._headerAction.internalValue = value;
-  }
-  public resetHeaderAction() {
-    this._headerAction.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get headerActionInput() {
-    return this._headerAction.internalValue;
-  }
-}
-
-export class ComputeRegionUrlMapPathMatcherRouteRulesRouteActionWeightedBackendServicesList extends cdktn.ComplexList {
-  public internalValue? : ComputeRegionUrlMapPathMatcherRouteRulesRouteActionWeightedBackendServices[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): ComputeRegionUrlMapPathMatcherRouteRulesRouteActionWeightedBackendServicesOutputReference {
-    return new ComputeRegionUrlMapPathMatcherRouteRulesRouteActionWeightedBackendServicesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return computeRegionUrlMapPathMatcherPathRuleRouteActionWeightedBackendServicesToHclTerraform(struct);
 }
 export interface ComputeRegionUrlMapPathMatcherRouteRulesRouteAction {
   /**
@@ -14791,13 +8961,13 @@ export function computeRegionUrlMapPathMatcherRouteRulesRouteActionToTerraform(s
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    cors_policy: computeRegionUrlMapPathMatcherRouteRulesRouteActionCorsPolicyToTerraform(struct!.corsPolicy),
+    cors_policy: computeRegionUrlMapDefaultRouteActionCorsPolicyToTerraform(struct!.corsPolicy),
     fault_injection_policy: computeRegionUrlMapPathMatcherRouteRulesRouteActionFaultInjectionPolicyToTerraform(struct!.faultInjectionPolicy),
-    request_mirror_policy: computeRegionUrlMapPathMatcherRouteRulesRouteActionRequestMirrorPolicyToTerraform(struct!.requestMirrorPolicy),
+    request_mirror_policy: computeRegionUrlMapPathMatcherDefaultRouteActionRequestMirrorPolicyToTerraform(struct!.requestMirrorPolicy),
     retry_policy: computeRegionUrlMapPathMatcherRouteRulesRouteActionRetryPolicyToTerraform(struct!.retryPolicy),
-    timeout: computeRegionUrlMapPathMatcherRouteRulesRouteActionTimeoutToTerraform(struct!.timeout),
+    timeout: computeRegionUrlMapPathMatcherPathRuleRouteActionTimeoutToTerraform(struct!.timeout),
     url_rewrite: computeRegionUrlMapPathMatcherRouteRulesRouteActionUrlRewriteToTerraform(struct!.urlRewrite),
-    weighted_backend_services: cdktn.listMapper(computeRegionUrlMapPathMatcherRouteRulesRouteActionWeightedBackendServicesToTerraform, true)(struct!.weightedBackendServices),
+    weighted_backend_services: cdktn.listMapper(computeRegionUrlMapPathMatcherPathRuleRouteActionWeightedBackendServicesToTerraform, true)(struct!.weightedBackendServices),
   }
 }
 
@@ -14809,10 +8979,10 @@ export function computeRegionUrlMapPathMatcherRouteRulesRouteActionToHclTerrafor
   }
   const attrs = {
     cors_policy: {
-      value: computeRegionUrlMapPathMatcherRouteRulesRouteActionCorsPolicyToHclTerraform(struct!.corsPolicy),
+      value: computeRegionUrlMapDefaultRouteActionCorsPolicyToHclTerraform(struct!.corsPolicy),
       isBlock: true,
       type: "list",
-      storageClassType: "ComputeRegionUrlMapPathMatcherRouteRulesRouteActionCorsPolicyList",
+      storageClassType: "ComputeRegionUrlMapDefaultRouteActionCorsPolicyList",
     },
     fault_injection_policy: {
       value: computeRegionUrlMapPathMatcherRouteRulesRouteActionFaultInjectionPolicyToHclTerraform(struct!.faultInjectionPolicy),
@@ -14821,10 +8991,10 @@ export function computeRegionUrlMapPathMatcherRouteRulesRouteActionToHclTerrafor
       storageClassType: "ComputeRegionUrlMapPathMatcherRouteRulesRouteActionFaultInjectionPolicyList",
     },
     request_mirror_policy: {
-      value: computeRegionUrlMapPathMatcherRouteRulesRouteActionRequestMirrorPolicyToHclTerraform(struct!.requestMirrorPolicy),
+      value: computeRegionUrlMapPathMatcherDefaultRouteActionRequestMirrorPolicyToHclTerraform(struct!.requestMirrorPolicy),
       isBlock: true,
       type: "list",
-      storageClassType: "ComputeRegionUrlMapPathMatcherRouteRulesRouteActionRequestMirrorPolicyList",
+      storageClassType: "ComputeRegionUrlMapPathMatcherDefaultRouteActionRequestMirrorPolicyList",
     },
     retry_policy: {
       value: computeRegionUrlMapPathMatcherRouteRulesRouteActionRetryPolicyToHclTerraform(struct!.retryPolicy),
@@ -14833,10 +9003,10 @@ export function computeRegionUrlMapPathMatcherRouteRulesRouteActionToHclTerrafor
       storageClassType: "ComputeRegionUrlMapPathMatcherRouteRulesRouteActionRetryPolicyList",
     },
     timeout: {
-      value: computeRegionUrlMapPathMatcherRouteRulesRouteActionTimeoutToHclTerraform(struct!.timeout),
+      value: computeRegionUrlMapPathMatcherPathRuleRouteActionTimeoutToHclTerraform(struct!.timeout),
       isBlock: true,
       type: "list",
-      storageClassType: "ComputeRegionUrlMapPathMatcherRouteRulesRouteActionTimeoutList",
+      storageClassType: "ComputeRegionUrlMapPathMatcherPathRuleRouteActionTimeoutList",
     },
     url_rewrite: {
       value: computeRegionUrlMapPathMatcherRouteRulesRouteActionUrlRewriteToHclTerraform(struct!.urlRewrite),
@@ -14845,10 +9015,10 @@ export function computeRegionUrlMapPathMatcherRouteRulesRouteActionToHclTerrafor
       storageClassType: "ComputeRegionUrlMapPathMatcherRouteRulesRouteActionUrlRewriteList",
     },
     weighted_backend_services: {
-      value: cdktn.listMapperHcl(computeRegionUrlMapPathMatcherRouteRulesRouteActionWeightedBackendServicesToHclTerraform, true)(struct!.weightedBackendServices),
+      value: cdktn.listMapperHcl(computeRegionUrlMapPathMatcherPathRuleRouteActionWeightedBackendServicesToHclTerraform, true)(struct!.weightedBackendServices),
       isBlock: true,
       type: "list",
-      storageClassType: "ComputeRegionUrlMapPathMatcherRouteRulesRouteActionWeightedBackendServicesList",
+      storageClassType: "ComputeRegionUrlMapPathMatcherPathRuleRouteActionWeightedBackendServicesList",
     },
   };
 
@@ -14925,7 +9095,7 @@ export class ComputeRegionUrlMapPathMatcherRouteRulesRouteActionOutputReference 
   }
 
   // cors_policy - computed: false, optional: true, required: false
-  private _corsPolicy = new ComputeRegionUrlMapPathMatcherRouteRulesRouteActionCorsPolicyOutputReference(this, "cors_policy");
+  private _corsPolicy = new ComputeRegionUrlMapDefaultRouteActionCorsPolicyOutputReference(this, "cors_policy");
   public get corsPolicy() {
     return this._corsPolicy;
   }
@@ -14936,7 +9106,7 @@ export class ComputeRegionUrlMapPathMatcherRouteRulesRouteActionOutputReference 
     this._corsPolicy.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get corsPolicyInput() {
+  public get corsPolicyInput(): ComputeRegionUrlMapPathMatcherRouteRulesRouteActionCorsPolicy | undefined {
     return this._corsPolicy.internalValue;
   }
 
@@ -14957,7 +9127,7 @@ export class ComputeRegionUrlMapPathMatcherRouteRulesRouteActionOutputReference 
   }
 
   // request_mirror_policy - computed: false, optional: true, required: false
-  private _requestMirrorPolicy = new ComputeRegionUrlMapPathMatcherRouteRulesRouteActionRequestMirrorPolicyOutputReference(this, "request_mirror_policy");
+  private _requestMirrorPolicy = new ComputeRegionUrlMapPathMatcherDefaultRouteActionRequestMirrorPolicyOutputReference(this, "request_mirror_policy");
   public get requestMirrorPolicy() {
     return this._requestMirrorPolicy;
   }
@@ -14968,7 +9138,7 @@ export class ComputeRegionUrlMapPathMatcherRouteRulesRouteActionOutputReference 
     this._requestMirrorPolicy.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get requestMirrorPolicyInput() {
+  public get requestMirrorPolicyInput(): ComputeRegionUrlMapPathMatcherRouteRulesRouteActionRequestMirrorPolicy | undefined {
     return this._requestMirrorPolicy.internalValue;
   }
 
@@ -14989,7 +9159,7 @@ export class ComputeRegionUrlMapPathMatcherRouteRulesRouteActionOutputReference 
   }
 
   // timeout - computed: false, optional: true, required: false
-  private _timeout = new ComputeRegionUrlMapPathMatcherRouteRulesRouteActionTimeoutOutputReference(this, "timeout");
+  private _timeout = new ComputeRegionUrlMapPathMatcherPathRuleRouteActionTimeoutOutputReference(this, "timeout");
   public get timeout() {
     return this._timeout;
   }
@@ -15000,7 +9170,7 @@ export class ComputeRegionUrlMapPathMatcherRouteRulesRouteActionOutputReference 
     this._timeout.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get timeoutInput() {
+  public get timeoutInput(): ComputeRegionUrlMapPathMatcherRouteRulesRouteActionTimeout | undefined {
     return this._timeout.internalValue;
   }
 
@@ -15021,7 +9191,7 @@ export class ComputeRegionUrlMapPathMatcherRouteRulesRouteActionOutputReference 
   }
 
   // weighted_backend_services - computed: false, optional: true, required: false
-  private _weightedBackendServices = new ComputeRegionUrlMapPathMatcherRouteRulesRouteActionWeightedBackendServicesList(this, "weighted_backend_services", false);
+  private _weightedBackendServices = new ComputeRegionUrlMapPathMatcherPathRuleRouteActionWeightedBackendServicesList(this, "weighted_backend_services", false);
   public get weightedBackendServices() {
     return this._weightedBackendServices;
   }
@@ -15032,7 +9202,7 @@ export class ComputeRegionUrlMapPathMatcherRouteRulesRouteActionOutputReference 
     this._weightedBackendServices.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get weightedBackendServicesInput() {
+  public get weightedBackendServicesInput(): ComputeRegionUrlMapPathMatcherRouteRulesRouteActionWeightedBackendServices[] | cdktn.IResolvable | undefined {
     return this._weightedBackendServices.internalValue;
   }
 }
@@ -15699,8 +9869,8 @@ export function computeRegionUrlMapPathMatcherToTerraform(struct?: ComputeRegion
     description: cdktn.stringToTerraform(struct!.description),
     name: cdktn.stringToTerraform(struct!.name),
     default_route_action: computeRegionUrlMapPathMatcherDefaultRouteActionToTerraform(struct!.defaultRouteAction),
-    default_url_redirect: computeRegionUrlMapPathMatcherDefaultUrlRedirectToTerraform(struct!.defaultUrlRedirect),
-    header_action: computeRegionUrlMapPathMatcherHeaderActionToTerraform(struct!.headerAction),
+    default_url_redirect: computeRegionUrlMapDefaultUrlRedirectToTerraform(struct!.defaultUrlRedirect),
+    header_action: computeRegionUrlMapHeaderActionToTerraform(struct!.headerAction),
     path_rule: cdktn.listMapper(computeRegionUrlMapPathMatcherPathRuleToTerraform, true)(struct!.pathRule),
     route_rules: cdktn.listMapper(computeRegionUrlMapPathMatcherRouteRulesToTerraform, true)(struct!.routeRules),
   }
@@ -15738,16 +9908,16 @@ export function computeRegionUrlMapPathMatcherToHclTerraform(struct?: ComputeReg
       storageClassType: "ComputeRegionUrlMapPathMatcherDefaultRouteActionList",
     },
     default_url_redirect: {
-      value: computeRegionUrlMapPathMatcherDefaultUrlRedirectToHclTerraform(struct!.defaultUrlRedirect),
+      value: computeRegionUrlMapDefaultUrlRedirectToHclTerraform(struct!.defaultUrlRedirect),
       isBlock: true,
       type: "list",
-      storageClassType: "ComputeRegionUrlMapPathMatcherDefaultUrlRedirectList",
+      storageClassType: "ComputeRegionUrlMapDefaultUrlRedirectList",
     },
     header_action: {
-      value: computeRegionUrlMapPathMatcherHeaderActionToHclTerraform(struct!.headerAction),
+      value: computeRegionUrlMapHeaderActionToHclTerraform(struct!.headerAction),
       isBlock: true,
       type: "list",
-      storageClassType: "ComputeRegionUrlMapPathMatcherHeaderActionList",
+      storageClassType: "ComputeRegionUrlMapHeaderActionList",
     },
     path_rule: {
       value: cdktn.listMapperHcl(computeRegionUrlMapPathMatcherPathRuleToHclTerraform, true)(struct!.pathRule),
@@ -15915,7 +10085,7 @@ export class ComputeRegionUrlMapPathMatcherOutputReference extends cdktn.Complex
   }
 
   // default_url_redirect - computed: false, optional: true, required: false
-  private _defaultUrlRedirect = new ComputeRegionUrlMapPathMatcherDefaultUrlRedirectOutputReference(this, "default_url_redirect");
+  private _defaultUrlRedirect = new ComputeRegionUrlMapDefaultUrlRedirectOutputReference(this, "default_url_redirect");
   public get defaultUrlRedirect() {
     return this._defaultUrlRedirect;
   }
@@ -15926,12 +10096,12 @@ export class ComputeRegionUrlMapPathMatcherOutputReference extends cdktn.Complex
     this._defaultUrlRedirect.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get defaultUrlRedirectInput() {
+  public get defaultUrlRedirectInput(): ComputeRegionUrlMapPathMatcherDefaultUrlRedirect | undefined {
     return this._defaultUrlRedirect.internalValue;
   }
 
   // header_action - computed: false, optional: true, required: false
-  private _headerAction = new ComputeRegionUrlMapPathMatcherHeaderActionOutputReference(this, "header_action");
+  private _headerAction = new ComputeRegionUrlMapHeaderActionOutputReference(this, "header_action");
   public get headerAction() {
     return this._headerAction;
   }
@@ -15942,7 +10112,7 @@ export class ComputeRegionUrlMapPathMatcherOutputReference extends cdktn.Complex
     this._headerAction.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get headerActionInput() {
+  public get headerActionInput(): ComputeRegionUrlMapPathMatcherHeaderAction | undefined {
     return this._headerAction.internalValue;
   }
 

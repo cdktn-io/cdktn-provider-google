@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.healthcareWorkspace.HealthcareWorkspace.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/healthcareworkspace"
+import "github.com/cdktn-io/cdktn-provider-google-go/healthcare/v23/healthcareworkspace"
 
 healthcareworkspace.NewHealthcareWorkspace(scope Construct, id *string, config HealthcareWorkspaceConfig) HealthcareWorkspace
 ```
@@ -489,7 +489,7 @@ func ResetTimeouts()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.healthcareWorkspace.HealthcareWorkspace.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/healthcareworkspace"
+import "github.com/cdktn-io/cdktn-provider-google-go/healthcare/v23/healthcareworkspace"
 
 healthcareworkspace.HealthcareWorkspace_IsConstruct(x interface{}) *bool
 ```
@@ -521,7 +521,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.healthcareWorkspace.HealthcareWorkspace.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/healthcareworkspace"
+import "github.com/cdktn-io/cdktn-provider-google-go/healthcare/v23/healthcareworkspace"
 
 healthcareworkspace.HealthcareWorkspace_IsTerraformElement(x interface{}) *bool
 ```
@@ -535,7 +535,7 @@ healthcareworkspace.HealthcareWorkspace_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.healthcareWorkspace.HealthcareWorkspace.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/healthcareworkspace"
+import "github.com/cdktn-io/cdktn-provider-google-go/healthcare/v23/healthcareworkspace"
 
 healthcareworkspace.HealthcareWorkspace_IsTerraformResource(x interface{}) *bool
 ```
@@ -549,7 +549,7 @@ healthcareworkspace.HealthcareWorkspace_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.healthcareWorkspace.HealthcareWorkspace.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/healthcareworkspace"
+import "github.com/cdktn-io/cdktn-provider-google-go/healthcare/v23/healthcareworkspace"
 
 healthcareworkspace.HealthcareWorkspace_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -954,7 +954,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.healthcareWorkspace.HealthcareWorkspaceConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/healthcareworkspace"
+import "github.com/cdktn-io/cdktn-provider-google-go/healthcare/v23/healthcareworkspace"
 
 &healthcareworkspace.HealthcareWorkspaceConfig {
 	Connection: interface{},
@@ -966,11 +966,11 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/healthcareworksp
 	Provisioners: *[]interface{},
 	Dataset: *string,
 	Name: *string,
-	Settings: github.com/cdktn-io/cdktn-provider-google-go/google/v22.healthcareWorkspace.HealthcareWorkspaceSettings,
+	Settings: github.com/cdktn-io/cdktn-provider-google-go/healthcare/v23.healthcareWorkspace.HealthcareWorkspaceSettings,
 	DeletionPolicy: *string,
 	Id: *string,
 	Labels: *map[string]*string,
-	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/google/v22.healthcareWorkspace.HealthcareWorkspaceTimeouts,
+	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/healthcare/v23.healthcareWorkspace.HealthcareWorkspaceTimeouts,
 }
 ```
 
@@ -1181,7 +1181,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.healthcareWorkspace.HealthcareWorkspaceSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/healthcareworkspace"
+import "github.com/cdktn-io/cdktn-provider-google-go/healthcare/v23/healthcareworkspace"
 
 &healthcareworkspace.HealthcareWorkspaceSettings {
 	DataProjectIds: *[]*string,
@@ -1215,7 +1215,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.healthcareWorkspace.HealthcareWorkspaceTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/healthcareworkspace"
+import "github.com/cdktn-io/cdktn-provider-google-go/healthcare/v23/healthcareworkspace"
 
 &healthcareworkspace.HealthcareWorkspaceTimeouts {
 	Create: *string,
@@ -1277,7 +1277,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.healthcareWorkspace.HealthcareWorkspaceSettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/healthcareworkspace"
+import "github.com/cdktn-io/cdktn-provider-google-go/healthcare/v23/healthcareworkspace"
 
 healthcareworkspace.NewHealthcareWorkspaceSettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) HealthcareWorkspaceSettingsOutputReference
 ```
@@ -1548,7 +1548,7 @@ func InternalValue() HealthcareWorkspaceSettings
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.healthcareWorkspace.HealthcareWorkspaceTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/healthcareworkspace"
+import "github.com/cdktn-io/cdktn-provider-google-go/healthcare/v23/healthcareworkspace"
 
 healthcareworkspace.NewHealthcareWorkspaceTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) HealthcareWorkspaceTimeoutsOutputReference
 ```

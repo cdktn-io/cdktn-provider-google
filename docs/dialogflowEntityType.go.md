@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dialogflowEntityType.DialogflowEntityType.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dialogflowentitytype"
+import "github.com/cdktn-io/cdktn-provider-google-go/dialogflow/v23/dialogflowentitytype"
 
 dialogflowentitytype.NewDialogflowEntityType(scope Construct, id *string, config DialogflowEntityTypeConfig) DialogflowEntityType
 ```
@@ -503,7 +503,7 @@ func ResetTimeouts()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.dialogflowEntityType.DialogflowEntityType.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dialogflowentitytype"
+import "github.com/cdktn-io/cdktn-provider-google-go/dialogflow/v23/dialogflowentitytype"
 
 dialogflowentitytype.DialogflowEntityType_IsConstruct(x interface{}) *bool
 ```
@@ -535,7 +535,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.dialogflowEntityType.DialogflowEntityType.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dialogflowentitytype"
+import "github.com/cdktn-io/cdktn-provider-google-go/dialogflow/v23/dialogflowentitytype"
 
 dialogflowentitytype.DialogflowEntityType_IsTerraformElement(x interface{}) *bool
 ```
@@ -549,7 +549,7 @@ dialogflowentitytype.DialogflowEntityType_IsTerraformElement(x interface{}) *boo
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.dialogflowEntityType.DialogflowEntityType.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dialogflowentitytype"
+import "github.com/cdktn-io/cdktn-provider-google-go/dialogflow/v23/dialogflowentitytype"
 
 dialogflowentitytype.DialogflowEntityType_IsTerraformResource(x interface{}) *bool
 ```
@@ -563,7 +563,7 @@ dialogflowentitytype.DialogflowEntityType_IsTerraformResource(x interface{}) *bo
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.dialogflowEntityType.DialogflowEntityType.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dialogflowentitytype"
+import "github.com/cdktn-io/cdktn-provider-google-go/dialogflow/v23/dialogflowentitytype"
 
 dialogflowentitytype.DialogflowEntityType_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -979,7 +979,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dialogflowEntityType.DialogflowEntityTypeConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dialogflowentitytype"
+import "github.com/cdktn-io/cdktn-provider-google-go/dialogflow/v23/dialogflowentitytype"
 
 &dialogflowentitytype.DialogflowEntityTypeConfig {
 	Connection: interface{},
@@ -996,7 +996,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dialogflowentity
 	Entities: interface{},
 	Id: *string,
 	Project: *string,
-	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/google/v22.dialogflowEntityType.DialogflowEntityTypeTimeouts,
+	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/dialogflow/v23.dialogflowEntityType.DialogflowEntityTypeTimeouts,
 }
 ```
 
@@ -1220,7 +1220,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dialogflowEntityType.DialogflowEntityTypeEntities.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dialogflowentitytype"
+import "github.com/cdktn-io/cdktn-provider-google-go/dialogflow/v23/dialogflowentitytype"
 
 &dialogflowentitytype.DialogflowEntityTypeEntities {
 	Synonyms: *[]*string,
@@ -1284,7 +1284,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dialogflowEntityType.DialogflowEntityTypeTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dialogflowentitytype"
+import "github.com/cdktn-io/cdktn-provider-google-go/dialogflow/v23/dialogflowentitytype"
 
 &dialogflowentitytype.DialogflowEntityTypeTimeouts {
 	Create: *string,
@@ -1346,7 +1346,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dialogflowEntityType.DialogflowEntityTypeEntitiesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dialogflowentitytype"
+import "github.com/cdktn-io/cdktn-provider-google-go/dialogflow/v23/dialogflowentitytype"
 
 dialogflowentitytype.NewDialogflowEntityTypeEntitiesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DialogflowEntityTypeEntitiesList
 ```
@@ -1506,7 +1506,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dialogflowEntityType.DialogflowEntityTypeEntitiesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dialogflowentitytype"
+import "github.com/cdktn-io/cdktn-provider-google-go/dialogflow/v23/dialogflowentitytype"
 
 dialogflowentitytype.NewDialogflowEntityTypeEntitiesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DialogflowEntityTypeEntitiesOutputReference
 ```
@@ -1817,7 +1817,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dialogflowEntityType.DialogflowEntityTypeTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dialogflowentitytype"
+import "github.com/cdktn-io/cdktn-provider-google-go/dialogflow/v23/dialogflowentitytype"
 
 dialogflowentitytype.NewDialogflowEntityTypeTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DialogflowEntityTypeTimeoutsOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.bigqueryAnalyticsHubDataExchangeIamMember.BigqueryAnalyticsHubDataExchangeIamMember.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigqueryanalyticshubdataexchangeiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigqueryanalyticshub/v23/bigqueryanalyticshubdataexchangeiammember"
 
 bigqueryanalyticshubdataexchangeiammember.NewBigqueryAnalyticsHubDataExchangeIamMember(scope Construct, id *string, config BigqueryAnalyticsHubDataExchangeIamMemberConfig) BigqueryAnalyticsHubDataExchangeIamMember
 ```
@@ -476,7 +476,7 @@ func ResetProject()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.bigqueryAnalyticsHubDataExchangeIamMember.BigqueryAnalyticsHubDataExchangeIamMember.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigqueryanalyticshubdataexchangeiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigqueryanalyticshub/v23/bigqueryanalyticshubdataexchangeiammember"
 
 bigqueryanalyticshubdataexchangeiammember.BigqueryAnalyticsHubDataExchangeIamMember_IsConstruct(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.bigqueryAnalyticsHubDataExchangeIamMember.BigqueryAnalyticsHubDataExchangeIamMember.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigqueryanalyticshubdataexchangeiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigqueryanalyticshub/v23/bigqueryanalyticshubdataexchangeiammember"
 
 bigqueryanalyticshubdataexchangeiammember.BigqueryAnalyticsHubDataExchangeIamMember_IsTerraformElement(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ bigqueryanalyticshubdataexchangeiammember.BigqueryAnalyticsHubDataExchangeIamMem
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.bigqueryAnalyticsHubDataExchangeIamMember.BigqueryAnalyticsHubDataExchangeIamMember.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigqueryanalyticshubdataexchangeiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigqueryanalyticshub/v23/bigqueryanalyticshubdataexchangeiammember"
 
 bigqueryanalyticshubdataexchangeiammember.BigqueryAnalyticsHubDataExchangeIamMember_IsTerraformResource(x interface{}) *bool
 ```
@@ -536,7 +536,7 @@ bigqueryanalyticshubdataexchangeiammember.BigqueryAnalyticsHubDataExchangeIamMem
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.bigqueryAnalyticsHubDataExchangeIamMember.BigqueryAnalyticsHubDataExchangeIamMember.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigqueryanalyticshubdataexchangeiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigqueryanalyticshub/v23/bigqueryanalyticshubdataexchangeiammember"
 
 bigqueryanalyticshubdataexchangeiammember.BigqueryAnalyticsHubDataExchangeIamMember_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -930,7 +930,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.bigqueryAnalyticsHubDataExchangeIamMember.BigqueryAnalyticsHubDataExchangeIamMemberCondition.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigqueryanalyticshubdataexchangeiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigqueryanalyticshub/v23/bigqueryanalyticshubdataexchangeiammember"
 
 &bigqueryanalyticshubdataexchangeiammember.BigqueryAnalyticsHubDataExchangeIamMemberCondition {
 	Expression: *string,
@@ -990,7 +990,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.bigqueryAnalyticsHubDataExchangeIamMember.BigqueryAnalyticsHubDataExchangeIamMemberConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigqueryanalyticshubdataexchangeiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigqueryanalyticshub/v23/bigqueryanalyticshubdataexchangeiammember"
 
 &bigqueryanalyticshubdataexchangeiammember.BigqueryAnalyticsHubDataExchangeIamMemberConfig {
 	Connection: interface{},
@@ -1003,7 +1003,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigqueryanalytic
 	DataExchangeId: *string,
 	Member: *string,
 	Role: *string,
-	Condition: github.com/cdktn-io/cdktn-provider-google-go/google/v22.bigqueryAnalyticsHubDataExchangeIamMember.BigqueryAnalyticsHubDataExchangeIamMemberCondition,
+	Condition: github.com/cdktn-io/cdktn-provider-google-go/bigqueryanalyticshub/v23.bigqueryAnalyticsHubDataExchangeIamMember.BigqueryAnalyticsHubDataExchangeIamMemberCondition,
 	Id: *string,
 	Location: *string,
 	Project: *string,
@@ -1197,7 +1197,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.bigqueryAnalyticsHubDataExchangeIamMember.BigqueryAnalyticsHubDataExchangeIamMemberConditionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigqueryanalyticshubdataexchangeiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigqueryanalyticshub/v23/bigqueryanalyticshubdataexchangeiammember"
 
 bigqueryanalyticshubdataexchangeiammember.NewBigqueryAnalyticsHubDataExchangeIamMemberConditionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) BigqueryAnalyticsHubDataExchangeIamMemberConditionOutputReference
 ```

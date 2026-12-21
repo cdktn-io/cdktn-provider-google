@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.observabilityLink.ObservabilityLink.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/observabilitylink"
+import "github.com/cdktn-io/cdktn-provider-google-go/observability/v23/observabilitylink"
 
 observabilitylink.NewObservabilityLink(scope Construct, id *string, config ObservabilityLinkConfig) ObservabilityLink
 ```
@@ -490,7 +490,7 @@ func ResetTimeouts()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.observabilityLink.ObservabilityLink.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/observabilitylink"
+import "github.com/cdktn-io/cdktn-provider-google-go/observability/v23/observabilitylink"
 
 observabilitylink.ObservabilityLink_IsConstruct(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.observabilityLink.ObservabilityLink.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/observabilitylink"
+import "github.com/cdktn-io/cdktn-provider-google-go/observability/v23/observabilitylink"
 
 observabilitylink.ObservabilityLink_IsTerraformElement(x interface{}) *bool
 ```
@@ -536,7 +536,7 @@ observabilitylink.ObservabilityLink_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.observabilityLink.ObservabilityLink.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/observabilitylink"
+import "github.com/cdktn-io/cdktn-provider-google-go/observability/v23/observabilitylink"
 
 observabilitylink.ObservabilityLink_IsTerraformResource(x interface{}) *bool
 ```
@@ -550,7 +550,7 @@ observabilitylink.ObservabilityLink_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.observabilityLink.ObservabilityLink.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/observabilitylink"
+import "github.com/cdktn-io/cdktn-provider-google-go/observability/v23/observabilitylink"
 
 observabilitylink.ObservabilityLink_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1021,7 +1021,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.observabilityLink.ObservabilityLinkConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/observabilitylink"
+import "github.com/cdktn-io/cdktn-provider-google-go/observability/v23/observabilitylink"
 
 &observabilitylink.ObservabilityLinkConfig {
 	Connection: interface{},
@@ -1040,7 +1040,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/observabilitylin
 	DisplayName: *string,
 	Id: *string,
 	Project: *string,
-	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/google/v22.observabilityLink.ObservabilityLinkTimeouts,
+	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/observability/v23.observabilityLink.ObservabilityLinkTimeouts,
 }
 ```
 
@@ -1289,7 +1289,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.observabilityLink.ObservabilityLinkTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/observabilitylink"
+import "github.com/cdktn-io/cdktn-provider-google-go/observability/v23/observabilitylink"
 
 &observabilitylink.ObservabilityLinkTimeouts {
 	Create: *string,
@@ -1351,7 +1351,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.observabilityLink.ObservabilityLinkTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/observabilitylink"
+import "github.com/cdktn-io/cdktn-provider-google-go/observability/v23/observabilitylink"
 
 observabilitylink.NewObservabilityLinkTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ObservabilityLinkTimeoutsOutputReference
 ```

@@ -172,111 +172,12 @@ export interface FolderOrganizationPolicyListPolicyAllow {
   readonly values?: string[];
 }
 
-export function folderOrganizationPolicyListPolicyAllowToTerraform(struct?: FolderOrganizationPolicyListPolicyAllowOutputReference | FolderOrganizationPolicyListPolicyAllow): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    all: cdktn.booleanToTerraform(struct!.all),
-    values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.values),
-  }
+export function folderOrganizationPolicyListPolicyAllowToTerraform(struct?: FolderOrganizationPolicyListPolicyDenyOutputReference | FolderOrganizationPolicyListPolicyAllow): any {
+  return folderOrganizationPolicyListPolicyDenyToTerraform(struct);
 }
 
-
-export function folderOrganizationPolicyListPolicyAllowToHclTerraform(struct?: FolderOrganizationPolicyListPolicyAllowOutputReference | FolderOrganizationPolicyListPolicyAllow): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    all: {
-      value: cdktn.booleanToHclTerraform(struct!.all),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.values),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class FolderOrganizationPolicyListPolicyAllowOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): FolderOrganizationPolicyListPolicyAllow | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._all !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.all = this._all;
-    }
-    if (this._values !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.values = this._values;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: FolderOrganizationPolicyListPolicyAllow | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._all = undefined;
-      this._values = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._all = value.all;
-      this._values = value.values;
-    }
-  }
-
-  // all - computed: false, optional: true, required: false
-  private _all?: boolean | cdktn.IResolvable; 
-  public get all() {
-    return this.getBooleanAttribute('all');
-  }
-  public set all(value: boolean | cdktn.IResolvable) {
-    this._all = value;
-  }
-  public resetAll() {
-    this._all = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get allInput() {
-    return this._all;
-  }
-
-  // values - computed: false, optional: true, required: false
-  private _values?: string[]; 
-  public get values() {
-    return cdktn.Fn.tolist(this.getListAttribute('values'));
-  }
-  public set values(value: string[]) {
-    this._values = value;
-  }
-  public resetValues() {
-    this._values = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valuesInput() {
-    return this._values;
-  }
+export function folderOrganizationPolicyListPolicyAllowToHclTerraform(struct?: FolderOrganizationPolicyListPolicyDenyOutputReference | FolderOrganizationPolicyListPolicyAllow): any {
+  return folderOrganizationPolicyListPolicyDenyToHclTerraform(struct);
 }
 export interface FolderOrganizationPolicyListPolicyDeny {
   /**
@@ -434,7 +335,7 @@ export function folderOrganizationPolicyListPolicyToTerraform(struct?: FolderOrg
   return {
     inherit_from_parent: cdktn.booleanToTerraform(struct!.inheritFromParent),
     suggested_value: cdktn.stringToTerraform(struct!.suggestedValue),
-    allow: folderOrganizationPolicyListPolicyAllowToTerraform(struct!.allow),
+    allow: folderOrganizationPolicyListPolicyDenyToTerraform(struct!.allow),
     deny: folderOrganizationPolicyListPolicyDenyToTerraform(struct!.deny),
   }
 }
@@ -459,10 +360,10 @@ export function folderOrganizationPolicyListPolicyToHclTerraform(struct?: Folder
       storageClassType: "string",
     },
     allow: {
-      value: folderOrganizationPolicyListPolicyAllowToHclTerraform(struct!.allow),
+      value: folderOrganizationPolicyListPolicyDenyToHclTerraform(struct!.allow),
       isBlock: true,
       type: "list",
-      storageClassType: "FolderOrganizationPolicyListPolicyAllowList",
+      storageClassType: "FolderOrganizationPolicyListPolicyDenyList",
     },
     deny: {
       value: folderOrganizationPolicyListPolicyDenyToHclTerraform(struct!.deny),
@@ -559,7 +460,7 @@ export class FolderOrganizationPolicyListPolicyOutputReference extends cdktn.Com
   }
 
   // allow - computed: false, optional: true, required: false
-  private _allow = new FolderOrganizationPolicyListPolicyAllowOutputReference(this, "allow");
+  private _allow = new FolderOrganizationPolicyListPolicyDenyOutputReference(this, "allow");
   public get allow() {
     return this._allow;
   }
@@ -570,7 +471,7 @@ export class FolderOrganizationPolicyListPolicyOutputReference extends cdktn.Com
     this._allow.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get allowInput() {
+  public get allowInput(): FolderOrganizationPolicyListPolicyAllow | undefined {
     return this._allow.internalValue;
   }
 

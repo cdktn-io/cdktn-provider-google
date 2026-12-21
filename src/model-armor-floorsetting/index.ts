@@ -248,82 +248,12 @@ export interface ModelArmorFloorsettingFilterConfigMaliciousUriFilterSettings {
   readonly filterEnforcement?: string;
 }
 
-export function modelArmorFloorsettingFilterConfigMaliciousUriFilterSettingsToTerraform(struct?: ModelArmorFloorsettingFilterConfigMaliciousUriFilterSettingsOutputReference | ModelArmorFloorsettingFilterConfigMaliciousUriFilterSettings): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    filter_enforcement: cdktn.stringToTerraform(struct!.filterEnforcement),
-  }
+export function modelArmorFloorsettingFilterConfigMaliciousUriFilterSettingsToTerraform(struct?: ModelArmorFloorsettingFilterConfigSdpSettingsBasicConfigOutputReference | ModelArmorFloorsettingFilterConfigMaliciousUriFilterSettings): any {
+  return modelArmorFloorsettingFilterConfigSdpSettingsBasicConfigToTerraform(struct);
 }
 
-
-export function modelArmorFloorsettingFilterConfigMaliciousUriFilterSettingsToHclTerraform(struct?: ModelArmorFloorsettingFilterConfigMaliciousUriFilterSettingsOutputReference | ModelArmorFloorsettingFilterConfigMaliciousUriFilterSettings): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    filter_enforcement: {
-      value: cdktn.stringToHclTerraform(struct!.filterEnforcement),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ModelArmorFloorsettingFilterConfigMaliciousUriFilterSettingsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ModelArmorFloorsettingFilterConfigMaliciousUriFilterSettings | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._filterEnforcement !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.filterEnforcement = this._filterEnforcement;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ModelArmorFloorsettingFilterConfigMaliciousUriFilterSettings | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._filterEnforcement = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._filterEnforcement = value.filterEnforcement;
-    }
-  }
-
-  // filter_enforcement - computed: false, optional: true, required: false
-  private _filterEnforcement?: string; 
-  public get filterEnforcement() {
-    return this.getStringAttribute('filter_enforcement');
-  }
-  public set filterEnforcement(value: string) {
-    this._filterEnforcement = value;
-  }
-  public resetFilterEnforcement() {
-    this._filterEnforcement = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get filterEnforcementInput() {
-    return this._filterEnforcement;
-  }
+export function modelArmorFloorsettingFilterConfigMaliciousUriFilterSettingsToHclTerraform(struct?: ModelArmorFloorsettingFilterConfigSdpSettingsBasicConfigOutputReference | ModelArmorFloorsettingFilterConfigMaliciousUriFilterSettings): any {
+  return modelArmorFloorsettingFilterConfigSdpSettingsBasicConfigToHclTerraform(struct);
 }
 export interface ModelArmorFloorsettingFilterConfigPiAndJailbreakFilterSettings {
   /**
@@ -1075,7 +1005,7 @@ export function modelArmorFloorsettingFilterConfigToTerraform(struct?: ModelArmo
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    malicious_uri_filter_settings: modelArmorFloorsettingFilterConfigMaliciousUriFilterSettingsToTerraform(struct!.maliciousUriFilterSettings),
+    malicious_uri_filter_settings: modelArmorFloorsettingFilterConfigSdpSettingsBasicConfigToTerraform(struct!.maliciousUriFilterSettings),
     pi_and_jailbreak_filter_settings: modelArmorFloorsettingFilterConfigPiAndJailbreakFilterSettingsToTerraform(struct!.piAndJailbreakFilterSettings),
     rai_settings: modelArmorFloorsettingFilterConfigRaiSettingsToTerraform(struct!.raiSettings),
     sdp_settings: modelArmorFloorsettingFilterConfigSdpSettingsToTerraform(struct!.sdpSettings),
@@ -1090,10 +1020,10 @@ export function modelArmorFloorsettingFilterConfigToHclTerraform(struct?: ModelA
   }
   const attrs = {
     malicious_uri_filter_settings: {
-      value: modelArmorFloorsettingFilterConfigMaliciousUriFilterSettingsToHclTerraform(struct!.maliciousUriFilterSettings),
+      value: modelArmorFloorsettingFilterConfigSdpSettingsBasicConfigToHclTerraform(struct!.maliciousUriFilterSettings),
       isBlock: true,
       type: "list",
-      storageClassType: "ModelArmorFloorsettingFilterConfigMaliciousUriFilterSettingsList",
+      storageClassType: "ModelArmorFloorsettingFilterConfigSdpSettingsBasicConfigList",
     },
     pi_and_jailbreak_filter_settings: {
       value: modelArmorFloorsettingFilterConfigPiAndJailbreakFilterSettingsToHclTerraform(struct!.piAndJailbreakFilterSettings),
@@ -1170,7 +1100,7 @@ export class ModelArmorFloorsettingFilterConfigOutputReference extends cdktn.Com
   }
 
   // malicious_uri_filter_settings - computed: false, optional: true, required: false
-  private _maliciousUriFilterSettings = new ModelArmorFloorsettingFilterConfigMaliciousUriFilterSettingsOutputReference(this, "malicious_uri_filter_settings");
+  private _maliciousUriFilterSettings = new ModelArmorFloorsettingFilterConfigSdpSettingsBasicConfigOutputReference(this, "malicious_uri_filter_settings");
   public get maliciousUriFilterSettings() {
     return this._maliciousUriFilterSettings;
   }
@@ -1181,7 +1111,7 @@ export class ModelArmorFloorsettingFilterConfigOutputReference extends cdktn.Com
     this._maliciousUriFilterSettings.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get maliciousUriFilterSettingsInput() {
+  public get maliciousUriFilterSettingsInput(): ModelArmorFloorsettingFilterConfigMaliciousUriFilterSettings | undefined {
     return this._maliciousUriFilterSettings.internalValue;
   }
 
@@ -1425,140 +1355,12 @@ export interface ModelArmorFloorsettingGoogleMcpServerFloorSetting {
   readonly inspectOnly?: boolean | cdktn.IResolvable;
 }
 
-export function modelArmorFloorsettingGoogleMcpServerFloorSettingToTerraform(struct?: ModelArmorFloorsettingGoogleMcpServerFloorSettingOutputReference | ModelArmorFloorsettingGoogleMcpServerFloorSetting): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enable_cloud_logging: cdktn.booleanToTerraform(struct!.enableCloudLogging),
-    inspect_and_block: cdktn.booleanToTerraform(struct!.inspectAndBlock),
-    inspect_only: cdktn.booleanToTerraform(struct!.inspectOnly),
-  }
+export function modelArmorFloorsettingGoogleMcpServerFloorSettingToTerraform(struct?: ModelArmorFloorsettingAiPlatformFloorSettingOutputReference | ModelArmorFloorsettingGoogleMcpServerFloorSetting): any {
+  return modelArmorFloorsettingAiPlatformFloorSettingToTerraform(struct);
 }
 
-
-export function modelArmorFloorsettingGoogleMcpServerFloorSettingToHclTerraform(struct?: ModelArmorFloorsettingGoogleMcpServerFloorSettingOutputReference | ModelArmorFloorsettingGoogleMcpServerFloorSetting): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enable_cloud_logging: {
-      value: cdktn.booleanToHclTerraform(struct!.enableCloudLogging),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    inspect_and_block: {
-      value: cdktn.booleanToHclTerraform(struct!.inspectAndBlock),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    inspect_only: {
-      value: cdktn.booleanToHclTerraform(struct!.inspectOnly),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ModelArmorFloorsettingGoogleMcpServerFloorSettingOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ModelArmorFloorsettingGoogleMcpServerFloorSetting | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enableCloudLogging !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enableCloudLogging = this._enableCloudLogging;
-    }
-    if (this._inspectAndBlock !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.inspectAndBlock = this._inspectAndBlock;
-    }
-    if (this._inspectOnly !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.inspectOnly = this._inspectOnly;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ModelArmorFloorsettingGoogleMcpServerFloorSetting | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._enableCloudLogging = undefined;
-      this._inspectAndBlock = undefined;
-      this._inspectOnly = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._enableCloudLogging = value.enableCloudLogging;
-      this._inspectAndBlock = value.inspectAndBlock;
-      this._inspectOnly = value.inspectOnly;
-    }
-  }
-
-  // enable_cloud_logging - computed: false, optional: true, required: false
-  private _enableCloudLogging?: boolean | cdktn.IResolvable; 
-  public get enableCloudLogging() {
-    return this.getBooleanAttribute('enable_cloud_logging');
-  }
-  public set enableCloudLogging(value: boolean | cdktn.IResolvable) {
-    this._enableCloudLogging = value;
-  }
-  public resetEnableCloudLogging() {
-    this._enableCloudLogging = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enableCloudLoggingInput() {
-    return this._enableCloudLogging;
-  }
-
-  // inspect_and_block - computed: false, optional: true, required: false
-  private _inspectAndBlock?: boolean | cdktn.IResolvable; 
-  public get inspectAndBlock() {
-    return this.getBooleanAttribute('inspect_and_block');
-  }
-  public set inspectAndBlock(value: boolean | cdktn.IResolvable) {
-    this._inspectAndBlock = value;
-  }
-  public resetInspectAndBlock() {
-    this._inspectAndBlock = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get inspectAndBlockInput() {
-    return this._inspectAndBlock;
-  }
-
-  // inspect_only - computed: false, optional: true, required: false
-  private _inspectOnly?: boolean | cdktn.IResolvable; 
-  public get inspectOnly() {
-    return this.getBooleanAttribute('inspect_only');
-  }
-  public set inspectOnly(value: boolean | cdktn.IResolvable) {
-    this._inspectOnly = value;
-  }
-  public resetInspectOnly() {
-    this._inspectOnly = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get inspectOnlyInput() {
-    return this._inspectOnly;
-  }
+export function modelArmorFloorsettingGoogleMcpServerFloorSettingToHclTerraform(struct?: ModelArmorFloorsettingAiPlatformFloorSettingOutputReference | ModelArmorFloorsettingGoogleMcpServerFloorSetting): any {
+  return modelArmorFloorsettingAiPlatformFloorSettingToHclTerraform(struct);
 }
 export interface ModelArmorFloorsettingTimeouts {
   /**
@@ -1923,7 +1725,7 @@ export class ModelArmorFloorsetting extends cdktn.TerraformResource {
   }
 
   // google_mcp_server_floor_setting - computed: false, optional: true, required: false
-  private _googleMcpServerFloorSetting = new ModelArmorFloorsettingGoogleMcpServerFloorSettingOutputReference(this, "google_mcp_server_floor_setting");
+  private _googleMcpServerFloorSetting = new ModelArmorFloorsettingAiPlatformFloorSettingOutputReference(this, "google_mcp_server_floor_setting");
   public get googleMcpServerFloorSetting() {
     return this._googleMcpServerFloorSetting;
   }
@@ -1934,7 +1736,7 @@ export class ModelArmorFloorsetting extends cdktn.TerraformResource {
     this._googleMcpServerFloorSetting.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get googleMcpServerFloorSettingInput() {
+  public get googleMcpServerFloorSettingInput(): ModelArmorFloorsettingGoogleMcpServerFloorSetting | undefined {
     return this._googleMcpServerFloorSetting.internalValue;
   }
 
@@ -1968,7 +1770,7 @@ export class ModelArmorFloorsetting extends cdktn.TerraformResource {
       ai_platform_floor_setting: modelArmorFloorsettingAiPlatformFloorSettingToTerraform(this._aiPlatformFloorSetting.internalValue),
       filter_config: modelArmorFloorsettingFilterConfigToTerraform(this._filterConfig.internalValue),
       floor_setting_metadata: modelArmorFloorsettingFloorSettingMetadataToTerraform(this._floorSettingMetadata.internalValue),
-      google_mcp_server_floor_setting: modelArmorFloorsettingGoogleMcpServerFloorSettingToTerraform(this._googleMcpServerFloorSetting.internalValue),
+      google_mcp_server_floor_setting: modelArmorFloorsettingAiPlatformFloorSettingToTerraform(this._googleMcpServerFloorSetting.internalValue),
       timeouts: modelArmorFloorsettingTimeoutsToTerraform(this._timeouts.internalValue),
     };
   }
@@ -2024,10 +1826,10 @@ export class ModelArmorFloorsetting extends cdktn.TerraformResource {
         storageClassType: "ModelArmorFloorsettingFloorSettingMetadataList",
       },
       google_mcp_server_floor_setting: {
-        value: modelArmorFloorsettingGoogleMcpServerFloorSettingToHclTerraform(this._googleMcpServerFloorSetting.internalValue),
+        value: modelArmorFloorsettingAiPlatformFloorSettingToHclTerraform(this._googleMcpServerFloorSetting.internalValue),
         isBlock: true,
         type: "list",
-        storageClassType: "ModelArmorFloorsettingGoogleMcpServerFloorSettingList",
+        storageClassType: "ModelArmorFloorsettingAiPlatformFloorSettingList",
       },
       timeouts: {
         value: modelArmorFloorsettingTimeoutsToHclTerraform(this._timeouts.internalValue),

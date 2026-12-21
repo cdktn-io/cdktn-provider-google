@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dnsManagedZone.DnsManagedZone.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dnsmanagedzone"
+import "github.com/cdktn-io/cdktn-provider-google-go/dns/v23/dnsmanagedzone"
 
 dnsmanagedzone.NewDnsManagedZone(scope Construct, id *string, config DnsManagedZoneConfig) DnsManagedZone
 ```
@@ -604,7 +604,7 @@ func ResetVisibility()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.dnsManagedZone.DnsManagedZone.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dnsmanagedzone"
+import "github.com/cdktn-io/cdktn-provider-google-go/dns/v23/dnsmanagedzone"
 
 dnsmanagedzone.DnsManagedZone_IsConstruct(x interface{}) *bool
 ```
@@ -636,7 +636,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.dnsManagedZone.DnsManagedZone.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dnsmanagedzone"
+import "github.com/cdktn-io/cdktn-provider-google-go/dns/v23/dnsmanagedzone"
 
 dnsmanagedzone.DnsManagedZone_IsTerraformElement(x interface{}) *bool
 ```
@@ -650,7 +650,7 @@ dnsmanagedzone.DnsManagedZone_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.dnsManagedZone.DnsManagedZone.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dnsmanagedzone"
+import "github.com/cdktn-io/cdktn-provider-google-go/dns/v23/dnsmanagedzone"
 
 dnsmanagedzone.DnsManagedZone_IsTerraformResource(x interface{}) *bool
 ```
@@ -664,7 +664,7 @@ dnsmanagedzone.DnsManagedZone_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.dnsManagedZone.DnsManagedZone.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dnsmanagedzone"
+import "github.com/cdktn-io/cdktn-provider-google-go/dns/v23/dnsmanagedzone"
 
 dnsmanagedzone.DnsManagedZone_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1278,7 +1278,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dnsManagedZone.DnsManagedZoneCloudLoggingConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dnsmanagedzone"
+import "github.com/cdktn-io/cdktn-provider-google-go/dns/v23/dnsmanagedzone"
 
 &dnsmanagedzone.DnsManagedZoneCloudLoggingConfig {
 	EnableLogging: interface{},
@@ -1312,7 +1312,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dnsManagedZone.DnsManagedZoneConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dnsmanagedzone"
+import "github.com/cdktn-io/cdktn-provider-google-go/dns/v23/dnsmanagedzone"
 
 &dnsmanagedzone.DnsManagedZoneConfig {
 	Connection: interface{},
@@ -1324,18 +1324,18 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dnsmanagedzone"
 	Provisioners: *[]interface{},
 	DnsName: *string,
 	Name: *string,
-	CloudLoggingConfig: github.com/cdktn-io/cdktn-provider-google-go/google/v22.dnsManagedZone.DnsManagedZoneCloudLoggingConfig,
+	CloudLoggingConfig: github.com/cdktn-io/cdktn-provider-google-go/dns/v23.dnsManagedZone.DnsManagedZoneCloudLoggingConfig,
 	DeletionPolicy: *string,
 	Description: *string,
-	DnssecConfig: github.com/cdktn-io/cdktn-provider-google-go/google/v22.dnsManagedZone.DnsManagedZoneDnssecConfig,
+	DnssecConfig: github.com/cdktn-io/cdktn-provider-google-go/dns/v23.dnsManagedZone.DnsManagedZoneDnssecConfig,
 	ForceDestroy: interface{},
-	ForwardingConfig: github.com/cdktn-io/cdktn-provider-google-go/google/v22.dnsManagedZone.DnsManagedZoneForwardingConfig,
+	ForwardingConfig: github.com/cdktn-io/cdktn-provider-google-go/dns/v23.dnsManagedZone.DnsManagedZoneForwardingConfig,
 	Id: *string,
 	Labels: *map[string]*string,
-	PeeringConfig: github.com/cdktn-io/cdktn-provider-google-go/google/v22.dnsManagedZone.DnsManagedZonePeeringConfig,
-	PrivateVisibilityConfig: github.com/cdktn-io/cdktn-provider-google-go/google/v22.dnsManagedZone.DnsManagedZonePrivateVisibilityConfig,
+	PeeringConfig: github.com/cdktn-io/cdktn-provider-google-go/dns/v23.dnsManagedZone.DnsManagedZonePeeringConfig,
+	PrivateVisibilityConfig: github.com/cdktn-io/cdktn-provider-google-go/dns/v23.dnsManagedZone.DnsManagedZonePrivateVisibilityConfig,
 	Project: *string,
-	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/google/v22.dnsManagedZone.DnsManagedZoneTimeouts,
+	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/dns/v23.dnsManagedZone.DnsManagedZoneTimeouts,
 	Visibility: *string,
 }
 ```
@@ -1665,7 +1665,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dnsManagedZone.DnsManagedZoneDnssecConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dnsmanagedzone"
+import "github.com/cdktn-io/cdktn-provider-google-go/dns/v23/dnsmanagedzone"
 
 &dnsmanagedzone.DnsManagedZoneDnssecConfig {
 	DefaultKeySpecs: interface{},
@@ -1749,7 +1749,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dnsManagedZone.DnsManagedZoneDnssecConfigDefaultKeySpecs.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dnsmanagedzone"
+import "github.com/cdktn-io/cdktn-provider-google-go/dns/v23/dnsmanagedzone"
 
 &dnsmanagedzone.DnsManagedZoneDnssecConfigDefaultKeySpecs {
 	Algorithm: *string,
@@ -1837,7 +1837,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dnsManagedZone.DnsManagedZoneForwardingConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dnsmanagedzone"
+import "github.com/cdktn-io/cdktn-provider-google-go/dns/v23/dnsmanagedzone"
 
 &dnsmanagedzone.DnsManagedZoneForwardingConfig {
 	TargetNameServers: interface{},
@@ -1887,7 +1887,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dnsManagedZone.DnsManagedZoneForwardingConfigOutboundEndpoints.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dnsmanagedzone"
+import "github.com/cdktn-io/cdktn-provider-google-go/dns/v23/dnsmanagedzone"
 
 &dnsmanagedzone.DnsManagedZoneForwardingConfigOutboundEndpoints {
 	Name: *string,
@@ -1921,7 +1921,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dnsManagedZone.DnsManagedZoneForwardingConfigTargetNameServers.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dnsmanagedzone"
+import "github.com/cdktn-io/cdktn-provider-google-go/dns/v23/dnsmanagedzone"
 
 &dnsmanagedzone.DnsManagedZoneForwardingConfigTargetNameServers {
 	DomainName: *string,
@@ -2009,10 +2009,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dnsManagedZone.DnsManagedZonePeeringConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dnsmanagedzone"
+import "github.com/cdktn-io/cdktn-provider-google-go/dns/v23/dnsmanagedzone"
 
 &dnsmanagedzone.DnsManagedZonePeeringConfig {
-	TargetNetwork: github.com/cdktn-io/cdktn-provider-google-go/google/v22.dnsManagedZone.DnsManagedZonePeeringConfigTargetNetwork,
+	TargetNetwork: github.com/cdktn-io/cdktn-provider-google-go/dns/v23.dnsManagedZone.DnsManagedZonePeeringConfigTargetNetwork,
 }
 ```
 
@@ -2043,7 +2043,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dnsManagedZone.DnsManagedZonePeeringConfigTargetNetwork.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dnsmanagedzone"
+import "github.com/cdktn-io/cdktn-provider-google-go/dns/v23/dnsmanagedzone"
 
 &dnsmanagedzone.DnsManagedZonePeeringConfigTargetNetwork {
 	NetworkUrl: *string,
@@ -2080,7 +2080,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dnsManagedZone.DnsManagedZonePrivateVisibilityConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dnsmanagedzone"
+import "github.com/cdktn-io/cdktn-provider-google-go/dns/v23/dnsmanagedzone"
 
 &dnsmanagedzone.DnsManagedZonePrivateVisibilityConfig {
 	GkeClusters: interface{},
@@ -2130,7 +2130,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dnsManagedZone.DnsManagedZonePrivateVisibilityConfigGkeClusters.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dnsmanagedzone"
+import "github.com/cdktn-io/cdktn-provider-google-go/dns/v23/dnsmanagedzone"
 
 &dnsmanagedzone.DnsManagedZonePrivateVisibilityConfigGkeClusters {
 	GkeClusterName: *string,
@@ -2169,7 +2169,7 @@ Note: The above comment contained a comment block ending sequence (* followed by
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dnsManagedZone.DnsManagedZonePrivateVisibilityConfigNetworks.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dnsmanagedzone"
+import "github.com/cdktn-io/cdktn-provider-google-go/dns/v23/dnsmanagedzone"
 
 &dnsmanagedzone.DnsManagedZonePrivateVisibilityConfigNetworks {
 	NetworkUrl: *string,
@@ -2203,7 +2203,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dnsManagedZone.DnsManagedZoneTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dnsmanagedzone"
+import "github.com/cdktn-io/cdktn-provider-google-go/dns/v23/dnsmanagedzone"
 
 &dnsmanagedzone.DnsManagedZoneTimeouts {
 	Create: *string,
@@ -2265,7 +2265,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dnsManagedZone.DnsManagedZoneCloudLoggingConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dnsmanagedzone"
+import "github.com/cdktn-io/cdktn-provider-google-go/dns/v23/dnsmanagedzone"
 
 dnsmanagedzone.NewDnsManagedZoneCloudLoggingConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DnsManagedZoneCloudLoggingConfigOutputReference
 ```
@@ -2536,7 +2536,7 @@ func InternalValue() DnsManagedZoneCloudLoggingConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dnsManagedZone.DnsManagedZoneDnssecConfigDefaultKeySpecsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dnsmanagedzone"
+import "github.com/cdktn-io/cdktn-provider-google-go/dns/v23/dnsmanagedzone"
 
 dnsmanagedzone.NewDnsManagedZoneDnssecConfigDefaultKeySpecsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DnsManagedZoneDnssecConfigDefaultKeySpecsList
 ```
@@ -2696,7 +2696,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dnsManagedZone.DnsManagedZoneDnssecConfigDefaultKeySpecsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dnsmanagedzone"
+import "github.com/cdktn-io/cdktn-provider-google-go/dns/v23/dnsmanagedzone"
 
 dnsmanagedzone.NewDnsManagedZoneDnssecConfigDefaultKeySpecsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DnsManagedZoneDnssecConfigDefaultKeySpecsOutputReference
 ```
@@ -3079,7 +3079,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dnsManagedZone.DnsManagedZoneDnssecConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dnsmanagedzone"
+import "github.com/cdktn-io/cdktn-provider-google-go/dns/v23/dnsmanagedzone"
 
 dnsmanagedzone.NewDnsManagedZoneDnssecConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DnsManagedZoneDnssecConfigOutputReference
 ```
@@ -3457,7 +3457,7 @@ func InternalValue() DnsManagedZoneDnssecConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dnsManagedZone.DnsManagedZoneForwardingConfigOutboundEndpointsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dnsmanagedzone"
+import "github.com/cdktn-io/cdktn-provider-google-go/dns/v23/dnsmanagedzone"
 
 dnsmanagedzone.NewDnsManagedZoneForwardingConfigOutboundEndpointsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DnsManagedZoneForwardingConfigOutboundEndpointsList
 ```
@@ -3617,7 +3617,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dnsManagedZone.DnsManagedZoneForwardingConfigOutboundEndpointsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dnsmanagedzone"
+import "github.com/cdktn-io/cdktn-provider-google-go/dns/v23/dnsmanagedzone"
 
 dnsmanagedzone.NewDnsManagedZoneForwardingConfigOutboundEndpointsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DnsManagedZoneForwardingConfigOutboundEndpointsOutputReference
 ```
@@ -3906,7 +3906,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dnsManagedZone.DnsManagedZoneForwardingConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dnsmanagedzone"
+import "github.com/cdktn-io/cdktn-provider-google-go/dns/v23/dnsmanagedzone"
 
 dnsmanagedzone.NewDnsManagedZoneForwardingConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DnsManagedZoneForwardingConfigOutputReference
 ```
@@ -4232,7 +4232,7 @@ func InternalValue() DnsManagedZoneForwardingConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dnsManagedZone.DnsManagedZoneForwardingConfigTargetNameServersList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dnsmanagedzone"
+import "github.com/cdktn-io/cdktn-provider-google-go/dns/v23/dnsmanagedzone"
 
 dnsmanagedzone.NewDnsManagedZoneForwardingConfigTargetNameServersList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DnsManagedZoneForwardingConfigTargetNameServersList
 ```
@@ -4392,7 +4392,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dnsManagedZone.DnsManagedZoneForwardingConfigTargetNameServersOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dnsmanagedzone"
+import "github.com/cdktn-io/cdktn-provider-google-go/dns/v23/dnsmanagedzone"
 
 dnsmanagedzone.NewDnsManagedZoneForwardingConfigTargetNameServersOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DnsManagedZoneForwardingConfigTargetNameServersOutputReference
 ```
@@ -4775,7 +4775,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dnsManagedZone.DnsManagedZonePeeringConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dnsmanagedzone"
+import "github.com/cdktn-io/cdktn-provider-google-go/dns/v23/dnsmanagedzone"
 
 dnsmanagedzone.NewDnsManagedZonePeeringConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DnsManagedZonePeeringConfigOutputReference
 ```
@@ -5059,7 +5059,7 @@ func InternalValue() DnsManagedZonePeeringConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dnsManagedZone.DnsManagedZonePeeringConfigTargetNetworkOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dnsmanagedzone"
+import "github.com/cdktn-io/cdktn-provider-google-go/dns/v23/dnsmanagedzone"
 
 dnsmanagedzone.NewDnsManagedZonePeeringConfigTargetNetworkOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DnsManagedZonePeeringConfigTargetNetworkOutputReference
 ```
@@ -5330,7 +5330,7 @@ func InternalValue() DnsManagedZonePeeringConfigTargetNetwork
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dnsManagedZone.DnsManagedZonePrivateVisibilityConfigGkeClustersList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dnsmanagedzone"
+import "github.com/cdktn-io/cdktn-provider-google-go/dns/v23/dnsmanagedzone"
 
 dnsmanagedzone.NewDnsManagedZonePrivateVisibilityConfigGkeClustersList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DnsManagedZonePrivateVisibilityConfigGkeClustersList
 ```
@@ -5490,7 +5490,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dnsManagedZone.DnsManagedZonePrivateVisibilityConfigGkeClustersOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dnsmanagedzone"
+import "github.com/cdktn-io/cdktn-provider-google-go/dns/v23/dnsmanagedzone"
 
 dnsmanagedzone.NewDnsManagedZonePrivateVisibilityConfigGkeClustersOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DnsManagedZonePrivateVisibilityConfigGkeClustersOutputReference
 ```
@@ -5779,7 +5779,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dnsManagedZone.DnsManagedZonePrivateVisibilityConfigNetworksList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dnsmanagedzone"
+import "github.com/cdktn-io/cdktn-provider-google-go/dns/v23/dnsmanagedzone"
 
 dnsmanagedzone.NewDnsManagedZonePrivateVisibilityConfigNetworksList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DnsManagedZonePrivateVisibilityConfigNetworksList
 ```
@@ -5939,7 +5939,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dnsManagedZone.DnsManagedZonePrivateVisibilityConfigNetworksOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dnsmanagedzone"
+import "github.com/cdktn-io/cdktn-provider-google-go/dns/v23/dnsmanagedzone"
 
 dnsmanagedzone.NewDnsManagedZonePrivateVisibilityConfigNetworksOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DnsManagedZonePrivateVisibilityConfigNetworksOutputReference
 ```
@@ -6228,7 +6228,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dnsManagedZone.DnsManagedZonePrivateVisibilityConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dnsmanagedzone"
+import "github.com/cdktn-io/cdktn-provider-google-go/dns/v23/dnsmanagedzone"
 
 dnsmanagedzone.NewDnsManagedZonePrivateVisibilityConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DnsManagedZonePrivateVisibilityConfigOutputReference
 ```
@@ -6561,7 +6561,7 @@ func InternalValue() DnsManagedZonePrivateVisibilityConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dnsManagedZone.DnsManagedZoneTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dnsmanagedzone"
+import "github.com/cdktn-io/cdktn-provider-google-go/dns/v23/dnsmanagedzone"
 
 dnsmanagedzone.NewDnsManagedZoneTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DnsManagedZoneTimeoutsOutputReference
 ```

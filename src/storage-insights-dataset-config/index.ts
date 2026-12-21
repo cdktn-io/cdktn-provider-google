@@ -652,142 +652,11 @@ export interface StorageInsightsDatasetConfigIncludeCloudStorageBucketsCloudStor
 }
 
 export function storageInsightsDatasetConfigIncludeCloudStorageBucketsCloudStorageBucketsToTerraform(struct?: StorageInsightsDatasetConfigIncludeCloudStorageBucketsCloudStorageBuckets | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    bucket_name: cdktn.stringToTerraform(struct!.bucketName),
-    bucket_prefix_regex: cdktn.stringToTerraform(struct!.bucketPrefixRegex),
-  }
+  return storageInsightsDatasetConfigExcludeCloudStorageBucketsCloudStorageBucketsToTerraform(struct);
 }
-
 
 export function storageInsightsDatasetConfigIncludeCloudStorageBucketsCloudStorageBucketsToHclTerraform(struct?: StorageInsightsDatasetConfigIncludeCloudStorageBucketsCloudStorageBuckets | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    bucket_name: {
-      value: cdktn.stringToHclTerraform(struct!.bucketName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    bucket_prefix_regex: {
-      value: cdktn.stringToHclTerraform(struct!.bucketPrefixRegex),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class StorageInsightsDatasetConfigIncludeCloudStorageBucketsCloudStorageBucketsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): StorageInsightsDatasetConfigIncludeCloudStorageBucketsCloudStorageBuckets | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._bucketName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bucketName = this._bucketName;
-    }
-    if (this._bucketPrefixRegex !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bucketPrefixRegex = this._bucketPrefixRegex;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: StorageInsightsDatasetConfigIncludeCloudStorageBucketsCloudStorageBuckets | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._bucketName = undefined;
-      this._bucketPrefixRegex = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._bucketName = value.bucketName;
-      this._bucketPrefixRegex = value.bucketPrefixRegex;
-    }
-  }
-
-  // bucket_name - computed: false, optional: true, required: false
-  private _bucketName?: string; 
-  public get bucketName() {
-    return this.getStringAttribute('bucket_name');
-  }
-  public set bucketName(value: string) {
-    this._bucketName = value;
-  }
-  public resetBucketName() {
-    this._bucketName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bucketNameInput() {
-    return this._bucketName;
-  }
-
-  // bucket_prefix_regex - computed: false, optional: true, required: false
-  private _bucketPrefixRegex?: string; 
-  public get bucketPrefixRegex() {
-    return this.getStringAttribute('bucket_prefix_regex');
-  }
-  public set bucketPrefixRegex(value: string) {
-    this._bucketPrefixRegex = value;
-  }
-  public resetBucketPrefixRegex() {
-    this._bucketPrefixRegex = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bucketPrefixRegexInput() {
-    return this._bucketPrefixRegex;
-  }
-}
-
-export class StorageInsightsDatasetConfigIncludeCloudStorageBucketsCloudStorageBucketsList extends cdktn.ComplexList {
-  public internalValue? : StorageInsightsDatasetConfigIncludeCloudStorageBucketsCloudStorageBuckets[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): StorageInsightsDatasetConfigIncludeCloudStorageBucketsCloudStorageBucketsOutputReference {
-    return new StorageInsightsDatasetConfigIncludeCloudStorageBucketsCloudStorageBucketsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return storageInsightsDatasetConfigExcludeCloudStorageBucketsCloudStorageBucketsToHclTerraform(struct);
 }
 export interface StorageInsightsDatasetConfigIncludeCloudStorageBuckets {
   /**
@@ -798,79 +667,12 @@ export interface StorageInsightsDatasetConfigIncludeCloudStorageBuckets {
   readonly cloudStorageBuckets: StorageInsightsDatasetConfigIncludeCloudStorageBucketsCloudStorageBuckets[] | cdktn.IResolvable;
 }
 
-export function storageInsightsDatasetConfigIncludeCloudStorageBucketsToTerraform(struct?: StorageInsightsDatasetConfigIncludeCloudStorageBucketsOutputReference | StorageInsightsDatasetConfigIncludeCloudStorageBuckets): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    cloud_storage_buckets: cdktn.listMapper(storageInsightsDatasetConfigIncludeCloudStorageBucketsCloudStorageBucketsToTerraform, true)(struct!.cloudStorageBuckets),
-  }
+export function storageInsightsDatasetConfigIncludeCloudStorageBucketsToTerraform(struct?: StorageInsightsDatasetConfigExcludeCloudStorageBucketsOutputReference | StorageInsightsDatasetConfigIncludeCloudStorageBuckets): any {
+  return storageInsightsDatasetConfigExcludeCloudStorageBucketsToTerraform(struct);
 }
 
-
-export function storageInsightsDatasetConfigIncludeCloudStorageBucketsToHclTerraform(struct?: StorageInsightsDatasetConfigIncludeCloudStorageBucketsOutputReference | StorageInsightsDatasetConfigIncludeCloudStorageBuckets): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    cloud_storage_buckets: {
-      value: cdktn.listMapperHcl(storageInsightsDatasetConfigIncludeCloudStorageBucketsCloudStorageBucketsToHclTerraform, true)(struct!.cloudStorageBuckets),
-      isBlock: true,
-      type: "list",
-      storageClassType: "StorageInsightsDatasetConfigIncludeCloudStorageBucketsCloudStorageBucketsList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class StorageInsightsDatasetConfigIncludeCloudStorageBucketsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): StorageInsightsDatasetConfigIncludeCloudStorageBuckets | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._cloudStorageBuckets?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.cloudStorageBuckets = this._cloudStorageBuckets?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: StorageInsightsDatasetConfigIncludeCloudStorageBuckets | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._cloudStorageBuckets.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._cloudStorageBuckets.internalValue = value.cloudStorageBuckets;
-    }
-  }
-
-  // cloud_storage_buckets - computed: false, optional: false, required: true
-  private _cloudStorageBuckets = new StorageInsightsDatasetConfigIncludeCloudStorageBucketsCloudStorageBucketsList(this, "cloud_storage_buckets", false);
-  public get cloudStorageBuckets() {
-    return this._cloudStorageBuckets;
-  }
-  public putCloudStorageBuckets(value: StorageInsightsDatasetConfigIncludeCloudStorageBucketsCloudStorageBuckets[] | cdktn.IResolvable) {
-    this._cloudStorageBuckets.internalValue = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get cloudStorageBucketsInput() {
-    return this._cloudStorageBuckets.internalValue;
-  }
+export function storageInsightsDatasetConfigIncludeCloudStorageBucketsToHclTerraform(struct?: StorageInsightsDatasetConfigExcludeCloudStorageBucketsOutputReference | StorageInsightsDatasetConfigIncludeCloudStorageBuckets): any {
+  return storageInsightsDatasetConfigExcludeCloudStorageBucketsToHclTerraform(struct);
 }
 export interface StorageInsightsDatasetConfigIncludeCloudStorageLocations {
   /**
@@ -881,79 +683,12 @@ export interface StorageInsightsDatasetConfigIncludeCloudStorageLocations {
   readonly locations: string[];
 }
 
-export function storageInsightsDatasetConfigIncludeCloudStorageLocationsToTerraform(struct?: StorageInsightsDatasetConfigIncludeCloudStorageLocationsOutputReference | StorageInsightsDatasetConfigIncludeCloudStorageLocations): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    locations: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.locations),
-  }
+export function storageInsightsDatasetConfigIncludeCloudStorageLocationsToTerraform(struct?: StorageInsightsDatasetConfigExcludeCloudStorageLocationsOutputReference | StorageInsightsDatasetConfigIncludeCloudStorageLocations): any {
+  return storageInsightsDatasetConfigExcludeCloudStorageLocationsToTerraform(struct);
 }
 
-
-export function storageInsightsDatasetConfigIncludeCloudStorageLocationsToHclTerraform(struct?: StorageInsightsDatasetConfigIncludeCloudStorageLocationsOutputReference | StorageInsightsDatasetConfigIncludeCloudStorageLocations): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    locations: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.locations),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class StorageInsightsDatasetConfigIncludeCloudStorageLocationsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): StorageInsightsDatasetConfigIncludeCloudStorageLocations | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._locations !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.locations = this._locations;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: StorageInsightsDatasetConfigIncludeCloudStorageLocations | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._locations = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._locations = value.locations;
-    }
-  }
-
-  // locations - computed: false, optional: false, required: true
-  private _locations?: string[]; 
-  public get locations() {
-    return this.getListAttribute('locations');
-  }
-  public set locations(value: string[]) {
-    this._locations = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get locationsInput() {
-    return this._locations;
-  }
+export function storageInsightsDatasetConfigIncludeCloudStorageLocationsToHclTerraform(struct?: StorageInsightsDatasetConfigExcludeCloudStorageLocationsOutputReference | StorageInsightsDatasetConfigIncludeCloudStorageLocations): any {
+  return storageInsightsDatasetConfigExcludeCloudStorageLocationsToHclTerraform(struct);
 }
 export interface StorageInsightsDatasetConfigSourceFolders {
   /**
@@ -1625,7 +1360,7 @@ export class StorageInsightsDatasetConfig extends cdktn.TerraformResource {
   }
 
   // include_cloud_storage_buckets - computed: false, optional: true, required: false
-  private _includeCloudStorageBuckets = new StorageInsightsDatasetConfigIncludeCloudStorageBucketsOutputReference(this, "include_cloud_storage_buckets");
+  private _includeCloudStorageBuckets = new StorageInsightsDatasetConfigExcludeCloudStorageBucketsOutputReference(this, "include_cloud_storage_buckets");
   public get includeCloudStorageBuckets() {
     return this._includeCloudStorageBuckets;
   }
@@ -1636,12 +1371,12 @@ export class StorageInsightsDatasetConfig extends cdktn.TerraformResource {
     this._includeCloudStorageBuckets.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get includeCloudStorageBucketsInput() {
+  public get includeCloudStorageBucketsInput(): StorageInsightsDatasetConfigIncludeCloudStorageBuckets | undefined {
     return this._includeCloudStorageBuckets.internalValue;
   }
 
   // include_cloud_storage_locations - computed: false, optional: true, required: false
-  private _includeCloudStorageLocations = new StorageInsightsDatasetConfigIncludeCloudStorageLocationsOutputReference(this, "include_cloud_storage_locations");
+  private _includeCloudStorageLocations = new StorageInsightsDatasetConfigExcludeCloudStorageLocationsOutputReference(this, "include_cloud_storage_locations");
   public get includeCloudStorageLocations() {
     return this._includeCloudStorageLocations;
   }
@@ -1652,7 +1387,7 @@ export class StorageInsightsDatasetConfig extends cdktn.TerraformResource {
     this._includeCloudStorageLocations.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get includeCloudStorageLocationsInput() {
+  public get includeCloudStorageLocationsInput(): StorageInsightsDatasetConfigIncludeCloudStorageLocations | undefined {
     return this._includeCloudStorageLocations.internalValue;
   }
 
@@ -1725,8 +1460,8 @@ export class StorageInsightsDatasetConfig extends cdktn.TerraformResource {
       exclude_cloud_storage_buckets: storageInsightsDatasetConfigExcludeCloudStorageBucketsToTerraform(this._excludeCloudStorageBuckets.internalValue),
       exclude_cloud_storage_locations: storageInsightsDatasetConfigExcludeCloudStorageLocationsToTerraform(this._excludeCloudStorageLocations.internalValue),
       identity: storageInsightsDatasetConfigIdentityToTerraform(this._identity.internalValue),
-      include_cloud_storage_buckets: storageInsightsDatasetConfigIncludeCloudStorageBucketsToTerraform(this._includeCloudStorageBuckets.internalValue),
-      include_cloud_storage_locations: storageInsightsDatasetConfigIncludeCloudStorageLocationsToTerraform(this._includeCloudStorageLocations.internalValue),
+      include_cloud_storage_buckets: storageInsightsDatasetConfigExcludeCloudStorageBucketsToTerraform(this._includeCloudStorageBuckets.internalValue),
+      include_cloud_storage_locations: storageInsightsDatasetConfigExcludeCloudStorageLocationsToTerraform(this._includeCloudStorageLocations.internalValue),
       source_folders: storageInsightsDatasetConfigSourceFoldersToTerraform(this._sourceFolders.internalValue),
       source_projects: storageInsightsDatasetConfigSourceProjectsToTerraform(this._sourceProjects.internalValue),
       timeouts: storageInsightsDatasetConfigTimeoutsToTerraform(this._timeouts.internalValue),
@@ -1826,16 +1561,16 @@ export class StorageInsightsDatasetConfig extends cdktn.TerraformResource {
         storageClassType: "StorageInsightsDatasetConfigIdentityList",
       },
       include_cloud_storage_buckets: {
-        value: storageInsightsDatasetConfigIncludeCloudStorageBucketsToHclTerraform(this._includeCloudStorageBuckets.internalValue),
+        value: storageInsightsDatasetConfigExcludeCloudStorageBucketsToHclTerraform(this._includeCloudStorageBuckets.internalValue),
         isBlock: true,
         type: "list",
-        storageClassType: "StorageInsightsDatasetConfigIncludeCloudStorageBucketsList",
+        storageClassType: "StorageInsightsDatasetConfigExcludeCloudStorageBucketsList",
       },
       include_cloud_storage_locations: {
-        value: storageInsightsDatasetConfigIncludeCloudStorageLocationsToHclTerraform(this._includeCloudStorageLocations.internalValue),
+        value: storageInsightsDatasetConfigExcludeCloudStorageLocationsToHclTerraform(this._includeCloudStorageLocations.internalValue),
         isBlock: true,
         type: "list",
-        storageClassType: "StorageInsightsDatasetConfigIncludeCloudStorageLocationsList",
+        storageClassType: "StorageInsightsDatasetConfigExcludeCloudStorageLocationsList",
       },
       source_folders: {
         value: storageInsightsDatasetConfigSourceFoldersToHclTerraform(this._sourceFolders.internalValue),

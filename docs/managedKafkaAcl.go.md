@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.managedKafkaAcl.ManagedKafkaAcl.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/managedkafkaacl"
+import "github.com/cdktn-io/cdktn-provider-google-go/managedkafka/v23/managedkafkaacl"
 
 managedkafkaacl.NewManagedKafkaAcl(scope Construct, id *string, config ManagedKafkaAclConfig) ManagedKafkaAcl
 ```
@@ -489,7 +489,7 @@ func ResetTimeouts()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.managedKafkaAcl.ManagedKafkaAcl.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/managedkafkaacl"
+import "github.com/cdktn-io/cdktn-provider-google-go/managedkafka/v23/managedkafkaacl"
 
 managedkafkaacl.ManagedKafkaAcl_IsConstruct(x interface{}) *bool
 ```
@@ -521,7 +521,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.managedKafkaAcl.ManagedKafkaAcl.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/managedkafkaacl"
+import "github.com/cdktn-io/cdktn-provider-google-go/managedkafka/v23/managedkafkaacl"
 
 managedkafkaacl.ManagedKafkaAcl_IsTerraformElement(x interface{}) *bool
 ```
@@ -535,7 +535,7 @@ managedkafkaacl.ManagedKafkaAcl_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.managedKafkaAcl.ManagedKafkaAcl.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/managedkafkaacl"
+import "github.com/cdktn-io/cdktn-provider-google-go/managedkafka/v23/managedkafkaacl"
 
 managedkafkaacl.ManagedKafkaAcl_IsTerraformResource(x interface{}) *bool
 ```
@@ -549,7 +549,7 @@ managedkafkaacl.ManagedKafkaAcl_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.managedKafkaAcl.ManagedKafkaAcl.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/managedkafkaacl"
+import "github.com/cdktn-io/cdktn-provider-google-go/managedkafka/v23/managedkafkaacl"
 
 managedkafkaacl.ManagedKafkaAcl_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1009,7 +1009,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.managedKafkaAcl.ManagedKafkaAclAclEntries.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/managedkafkaacl"
+import "github.com/cdktn-io/cdktn-provider-google-go/managedkafka/v23/managedkafkaacl"
 
 &managedkafkaacl.ManagedKafkaAclAclEntries {
 	Operation: *string,
@@ -1098,7 +1098,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.managedKafkaAcl.ManagedKafkaAclConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/managedkafkaacl"
+import "github.com/cdktn-io/cdktn-provider-google-go/managedkafka/v23/managedkafkaacl"
 
 &managedkafkaacl.ManagedKafkaAclConfig {
 	Connection: interface{},
@@ -1115,7 +1115,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/managedkafkaacl"
 	DeletionPolicy: *string,
 	Id: *string,
 	Project: *string,
-	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/google/v22.managedKafkaAcl.ManagedKafkaAclTimeouts,
+	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/managedkafka/v23.managedKafkaAcl.ManagedKafkaAclTimeouts,
 }
 ```
 
@@ -1340,7 +1340,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.managedKafkaAcl.ManagedKafkaAclTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/managedkafkaacl"
+import "github.com/cdktn-io/cdktn-provider-google-go/managedkafka/v23/managedkafkaacl"
 
 &managedkafkaacl.ManagedKafkaAclTimeouts {
 	Create: *string,
@@ -1402,7 +1402,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.managedKafkaAcl.ManagedKafkaAclAclEntriesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/managedkafkaacl"
+import "github.com/cdktn-io/cdktn-provider-google-go/managedkafka/v23/managedkafkaacl"
 
 managedkafkaacl.NewManagedKafkaAclAclEntriesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) ManagedKafkaAclAclEntriesList
 ```
@@ -1562,7 +1562,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.managedKafkaAcl.ManagedKafkaAclAclEntriesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/managedkafkaacl"
+import "github.com/cdktn-io/cdktn-provider-google-go/managedkafka/v23/managedkafkaacl"
 
 managedkafkaacl.NewManagedKafkaAclAclEntriesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) ManagedKafkaAclAclEntriesOutputReference
 ```
@@ -1931,7 +1931,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.managedKafkaAcl.ManagedKafkaAclTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/managedkafkaacl"
+import "github.com/cdktn-io/cdktn-provider-google-go/managedkafka/v23/managedkafkaacl"
 
 managedkafkaacl.NewManagedKafkaAclTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ManagedKafkaAclTimeoutsOutputReference
 ```

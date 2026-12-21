@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.iapWebTypeComputeIamPolicy.IapWebTypeComputeIamPolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/iapwebtypecomputeiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/iap/v23/iapwebtypecomputeiampolicy"
 
 iapwebtypecomputeiampolicy.NewIapWebTypeComputeIamPolicy(scope Construct, id *string, config IapWebTypeComputeIamPolicyConfig) IapWebTypeComputeIamPolicy
 ```
@@ -449,7 +449,7 @@ func ResetProject()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.iapWebTypeComputeIamPolicy.IapWebTypeComputeIamPolicy.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/iapwebtypecomputeiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/iap/v23/iapwebtypecomputeiampolicy"
 
 iapwebtypecomputeiampolicy.IapWebTypeComputeIamPolicy_IsConstruct(x interface{}) *bool
 ```
@@ -481,7 +481,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.iapWebTypeComputeIamPolicy.IapWebTypeComputeIamPolicy.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/iapwebtypecomputeiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/iap/v23/iapwebtypecomputeiampolicy"
 
 iapwebtypecomputeiampolicy.IapWebTypeComputeIamPolicy_IsTerraformElement(x interface{}) *bool
 ```
@@ -495,7 +495,7 @@ iapwebtypecomputeiampolicy.IapWebTypeComputeIamPolicy_IsTerraformElement(x inter
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.iapWebTypeComputeIamPolicy.IapWebTypeComputeIamPolicy.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/iapwebtypecomputeiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/iap/v23/iapwebtypecomputeiampolicy"
 
 iapwebtypecomputeiampolicy.IapWebTypeComputeIamPolicy_IsTerraformResource(x interface{}) *bool
 ```
@@ -509,7 +509,7 @@ iapwebtypecomputeiampolicy.IapWebTypeComputeIamPolicy_IsTerraformResource(x inte
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.iapWebTypeComputeIamPolicy.IapWebTypeComputeIamPolicy.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/iapwebtypecomputeiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/iap/v23/iapwebtypecomputeiampolicy"
 
 iapwebtypecomputeiampolicy.IapWebTypeComputeIamPolicy_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -815,7 +815,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.iapWebTypeComputeIamPolicy.IapWebTypeComputeIamPolicyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/iapwebtypecomputeiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/iap/v23/iapwebtypecomputeiampolicy"
 
 &iapwebtypecomputeiampolicy.IapWebTypeComputeIamPolicyConfig {
 	Connection: interface{},

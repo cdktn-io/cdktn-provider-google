@@ -484,82 +484,12 @@ export interface DialogflowCxPageEntryFulfillmentMessagesConversationSuccess {
   readonly metadata?: string;
 }
 
-export function dialogflowCxPageEntryFulfillmentMessagesConversationSuccessToTerraform(struct?: DialogflowCxPageEntryFulfillmentMessagesConversationSuccessOutputReference | DialogflowCxPageEntryFulfillmentMessagesConversationSuccess): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    metadata: cdktn.stringToTerraform(struct!.metadata),
-  }
+export function dialogflowCxPageEntryFulfillmentMessagesConversationSuccessToTerraform(struct?: DialogflowCxPageEntryFulfillmentMessagesLiveAgentHandoffOutputReference | DialogflowCxPageEntryFulfillmentMessagesConversationSuccess): any {
+  return dialogflowCxPageEntryFulfillmentMessagesLiveAgentHandoffToTerraform(struct);
 }
 
-
-export function dialogflowCxPageEntryFulfillmentMessagesConversationSuccessToHclTerraform(struct?: DialogflowCxPageEntryFulfillmentMessagesConversationSuccessOutputReference | DialogflowCxPageEntryFulfillmentMessagesConversationSuccess): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    metadata: {
-      value: cdktn.stringToHclTerraform(struct!.metadata),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DialogflowCxPageEntryFulfillmentMessagesConversationSuccessOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DialogflowCxPageEntryFulfillmentMessagesConversationSuccess | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._metadata !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.metadata = this._metadata;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DialogflowCxPageEntryFulfillmentMessagesConversationSuccess | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._metadata = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._metadata = value.metadata;
-    }
-  }
-
-  // metadata - computed: false, optional: true, required: false
-  private _metadata?: string; 
-  public get metadata() {
-    return this.getStringAttribute('metadata');
-  }
-  public set metadata(value: string) {
-    this._metadata = value;
-  }
-  public resetMetadata() {
-    this._metadata = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get metadataInput() {
-    return this._metadata;
-  }
+export function dialogflowCxPageEntryFulfillmentMessagesConversationSuccessToHclTerraform(struct?: DialogflowCxPageEntryFulfillmentMessagesLiveAgentHandoffOutputReference | DialogflowCxPageEntryFulfillmentMessagesConversationSuccess): any {
+  return dialogflowCxPageEntryFulfillmentMessagesLiveAgentHandoffToHclTerraform(struct);
 }
 export interface DialogflowCxPageEntryFulfillmentMessagesLiveAgentHandoff {
   /**
@@ -1094,7 +1024,7 @@ export function dialogflowCxPageEntryFulfillmentMessagesToTerraform(struct?: Dia
   return {
     channel: cdktn.stringToTerraform(struct!.channel),
     payload: cdktn.stringToTerraform(struct!.payload),
-    conversation_success: dialogflowCxPageEntryFulfillmentMessagesConversationSuccessToTerraform(struct!.conversationSuccess),
+    conversation_success: dialogflowCxPageEntryFulfillmentMessagesLiveAgentHandoffToTerraform(struct!.conversationSuccess),
     live_agent_handoff: dialogflowCxPageEntryFulfillmentMessagesLiveAgentHandoffToTerraform(struct!.liveAgentHandoff),
     output_audio_text: dialogflowCxPageEntryFulfillmentMessagesOutputAudioTextToTerraform(struct!.outputAudioText),
     play_audio: dialogflowCxPageEntryFulfillmentMessagesPlayAudioToTerraform(struct!.playAudio),
@@ -1123,10 +1053,10 @@ export function dialogflowCxPageEntryFulfillmentMessagesToHclTerraform(struct?: 
       storageClassType: "string",
     },
     conversation_success: {
-      value: dialogflowCxPageEntryFulfillmentMessagesConversationSuccessToHclTerraform(struct!.conversationSuccess),
+      value: dialogflowCxPageEntryFulfillmentMessagesLiveAgentHandoffToHclTerraform(struct!.conversationSuccess),
       isBlock: true,
       type: "list",
-      storageClassType: "DialogflowCxPageEntryFulfillmentMessagesConversationSuccessList",
+      storageClassType: "DialogflowCxPageEntryFulfillmentMessagesLiveAgentHandoffList",
     },
     live_agent_handoff: {
       value: dialogflowCxPageEntryFulfillmentMessagesLiveAgentHandoffToHclTerraform(struct!.liveAgentHandoff),
@@ -1283,7 +1213,7 @@ export class DialogflowCxPageEntryFulfillmentMessagesOutputReference extends cdk
   }
 
   // conversation_success - computed: false, optional: true, required: false
-  private _conversationSuccess = new DialogflowCxPageEntryFulfillmentMessagesConversationSuccessOutputReference(this, "conversation_success");
+  private _conversationSuccess = new DialogflowCxPageEntryFulfillmentMessagesLiveAgentHandoffOutputReference(this, "conversation_success");
   public get conversationSuccess() {
     return this._conversationSuccess;
   }
@@ -1294,7 +1224,7 @@ export class DialogflowCxPageEntryFulfillmentMessagesOutputReference extends cdk
     this._conversationSuccess.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get conversationSuccessInput() {
+  public get conversationSuccessInput(): DialogflowCxPageEntryFulfillmentMessagesConversationSuccess | undefined {
     return this._conversationSuccess.internalValue;
   }
 
@@ -1823,113 +1753,11 @@ export interface DialogflowCxPageEventHandlersTriggerFulfillmentConditionalCases
 }
 
 export function dialogflowCxPageEventHandlersTriggerFulfillmentConditionalCasesToTerraform(struct?: DialogflowCxPageEventHandlersTriggerFulfillmentConditionalCases | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    cases: cdktn.stringToTerraform(struct!.cases),
-  }
+  return dialogflowCxPageEntryFulfillmentConditionalCasesToTerraform(struct);
 }
-
 
 export function dialogflowCxPageEventHandlersTriggerFulfillmentConditionalCasesToHclTerraform(struct?: DialogflowCxPageEventHandlersTriggerFulfillmentConditionalCases | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    cases: {
-      value: cdktn.stringToHclTerraform(struct!.cases),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DialogflowCxPageEventHandlersTriggerFulfillmentConditionalCasesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DialogflowCxPageEventHandlersTriggerFulfillmentConditionalCases | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._cases !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.cases = this._cases;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DialogflowCxPageEventHandlersTriggerFulfillmentConditionalCases | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._cases = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._cases = value.cases;
-    }
-  }
-
-  // cases - computed: false, optional: true, required: false
-  private _cases?: string; 
-  public get cases() {
-    return this.getStringAttribute('cases');
-  }
-  public set cases(value: string) {
-    this._cases = value;
-  }
-  public resetCases() {
-    this._cases = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get casesInput() {
-    return this._cases;
-  }
-}
-
-export class DialogflowCxPageEventHandlersTriggerFulfillmentConditionalCasesList extends cdktn.ComplexList {
-  public internalValue? : DialogflowCxPageEventHandlersTriggerFulfillmentConditionalCases[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DialogflowCxPageEventHandlersTriggerFulfillmentConditionalCasesOutputReference {
-    return new DialogflowCxPageEventHandlersTriggerFulfillmentConditionalCasesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dialogflowCxPageEntryFulfillmentConditionalCasesToHclTerraform(struct);
 }
 export interface DialogflowCxPageEventHandlersTriggerFulfillmentMessagesConversationSuccess {
   /**
@@ -1940,82 +1768,12 @@ export interface DialogflowCxPageEventHandlersTriggerFulfillmentMessagesConversa
   readonly metadata?: string;
 }
 
-export function dialogflowCxPageEventHandlersTriggerFulfillmentMessagesConversationSuccessToTerraform(struct?: DialogflowCxPageEventHandlersTriggerFulfillmentMessagesConversationSuccessOutputReference | DialogflowCxPageEventHandlersTriggerFulfillmentMessagesConversationSuccess): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    metadata: cdktn.stringToTerraform(struct!.metadata),
-  }
+export function dialogflowCxPageEventHandlersTriggerFulfillmentMessagesConversationSuccessToTerraform(struct?: DialogflowCxPageEntryFulfillmentMessagesLiveAgentHandoffOutputReference | DialogflowCxPageEventHandlersTriggerFulfillmentMessagesConversationSuccess): any {
+  return dialogflowCxPageEntryFulfillmentMessagesLiveAgentHandoffToTerraform(struct);
 }
 
-
-export function dialogflowCxPageEventHandlersTriggerFulfillmentMessagesConversationSuccessToHclTerraform(struct?: DialogflowCxPageEventHandlersTriggerFulfillmentMessagesConversationSuccessOutputReference | DialogflowCxPageEventHandlersTriggerFulfillmentMessagesConversationSuccess): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    metadata: {
-      value: cdktn.stringToHclTerraform(struct!.metadata),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DialogflowCxPageEventHandlersTriggerFulfillmentMessagesConversationSuccessOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DialogflowCxPageEventHandlersTriggerFulfillmentMessagesConversationSuccess | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._metadata !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.metadata = this._metadata;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DialogflowCxPageEventHandlersTriggerFulfillmentMessagesConversationSuccess | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._metadata = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._metadata = value.metadata;
-    }
-  }
-
-  // metadata - computed: false, optional: true, required: false
-  private _metadata?: string; 
-  public get metadata() {
-    return this.getStringAttribute('metadata');
-  }
-  public set metadata(value: string) {
-    this._metadata = value;
-  }
-  public resetMetadata() {
-    this._metadata = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get metadataInput() {
-    return this._metadata;
-  }
+export function dialogflowCxPageEventHandlersTriggerFulfillmentMessagesConversationSuccessToHclTerraform(struct?: DialogflowCxPageEntryFulfillmentMessagesLiveAgentHandoffOutputReference | DialogflowCxPageEventHandlersTriggerFulfillmentMessagesConversationSuccess): any {
+  return dialogflowCxPageEntryFulfillmentMessagesLiveAgentHandoffToHclTerraform(struct);
 }
 export interface DialogflowCxPageEventHandlersTriggerFulfillmentMessagesLiveAgentHandoff {
   /**
@@ -2026,82 +1784,12 @@ export interface DialogflowCxPageEventHandlersTriggerFulfillmentMessagesLiveAgen
   readonly metadata?: string;
 }
 
-export function dialogflowCxPageEventHandlersTriggerFulfillmentMessagesLiveAgentHandoffToTerraform(struct?: DialogflowCxPageEventHandlersTriggerFulfillmentMessagesLiveAgentHandoffOutputReference | DialogflowCxPageEventHandlersTriggerFulfillmentMessagesLiveAgentHandoff): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    metadata: cdktn.stringToTerraform(struct!.metadata),
-  }
+export function dialogflowCxPageEventHandlersTriggerFulfillmentMessagesLiveAgentHandoffToTerraform(struct?: DialogflowCxPageEntryFulfillmentMessagesLiveAgentHandoffOutputReference | DialogflowCxPageEventHandlersTriggerFulfillmentMessagesLiveAgentHandoff): any {
+  return dialogflowCxPageEntryFulfillmentMessagesLiveAgentHandoffToTerraform(struct);
 }
 
-
-export function dialogflowCxPageEventHandlersTriggerFulfillmentMessagesLiveAgentHandoffToHclTerraform(struct?: DialogflowCxPageEventHandlersTriggerFulfillmentMessagesLiveAgentHandoffOutputReference | DialogflowCxPageEventHandlersTriggerFulfillmentMessagesLiveAgentHandoff): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    metadata: {
-      value: cdktn.stringToHclTerraform(struct!.metadata),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DialogflowCxPageEventHandlersTriggerFulfillmentMessagesLiveAgentHandoffOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DialogflowCxPageEventHandlersTriggerFulfillmentMessagesLiveAgentHandoff | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._metadata !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.metadata = this._metadata;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DialogflowCxPageEventHandlersTriggerFulfillmentMessagesLiveAgentHandoff | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._metadata = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._metadata = value.metadata;
-    }
-  }
-
-  // metadata - computed: false, optional: true, required: false
-  private _metadata?: string; 
-  public get metadata() {
-    return this.getStringAttribute('metadata');
-  }
-  public set metadata(value: string) {
-    this._metadata = value;
-  }
-  public resetMetadata() {
-    this._metadata = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get metadataInput() {
-    return this._metadata;
-  }
+export function dialogflowCxPageEventHandlersTriggerFulfillmentMessagesLiveAgentHandoffToHclTerraform(struct?: DialogflowCxPageEntryFulfillmentMessagesLiveAgentHandoffOutputReference | DialogflowCxPageEventHandlersTriggerFulfillmentMessagesLiveAgentHandoff): any {
+  return dialogflowCxPageEntryFulfillmentMessagesLiveAgentHandoffToHclTerraform(struct);
 }
 export interface DialogflowCxPageEventHandlersTriggerFulfillmentMessagesOutputAudioText {
   /**
@@ -2118,116 +1806,12 @@ export interface DialogflowCxPageEventHandlersTriggerFulfillmentMessagesOutputAu
   readonly text?: string;
 }
 
-export function dialogflowCxPageEventHandlersTriggerFulfillmentMessagesOutputAudioTextToTerraform(struct?: DialogflowCxPageEventHandlersTriggerFulfillmentMessagesOutputAudioTextOutputReference | DialogflowCxPageEventHandlersTriggerFulfillmentMessagesOutputAudioText): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    ssml: cdktn.stringToTerraform(struct!.ssml),
-    text: cdktn.stringToTerraform(struct!.text),
-  }
+export function dialogflowCxPageEventHandlersTriggerFulfillmentMessagesOutputAudioTextToTerraform(struct?: DialogflowCxPageEntryFulfillmentMessagesOutputAudioTextOutputReference | DialogflowCxPageEventHandlersTriggerFulfillmentMessagesOutputAudioText): any {
+  return dialogflowCxPageEntryFulfillmentMessagesOutputAudioTextToTerraform(struct);
 }
 
-
-export function dialogflowCxPageEventHandlersTriggerFulfillmentMessagesOutputAudioTextToHclTerraform(struct?: DialogflowCxPageEventHandlersTriggerFulfillmentMessagesOutputAudioTextOutputReference | DialogflowCxPageEventHandlersTriggerFulfillmentMessagesOutputAudioText): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    ssml: {
-      value: cdktn.stringToHclTerraform(struct!.ssml),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    text: {
-      value: cdktn.stringToHclTerraform(struct!.text),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DialogflowCxPageEventHandlersTriggerFulfillmentMessagesOutputAudioTextOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DialogflowCxPageEventHandlersTriggerFulfillmentMessagesOutputAudioText | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._ssml !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.ssml = this._ssml;
-    }
-    if (this._text !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.text = this._text;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DialogflowCxPageEventHandlersTriggerFulfillmentMessagesOutputAudioText | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._ssml = undefined;
-      this._text = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._ssml = value.ssml;
-      this._text = value.text;
-    }
-  }
-
-  // allow_playback_interruption - computed: true, optional: false, required: false
-  public get allowPlaybackInterruption() {
-    return this.getBooleanAttribute('allow_playback_interruption');
-  }
-
-  // ssml - computed: false, optional: true, required: false
-  private _ssml?: string; 
-  public get ssml() {
-    return this.getStringAttribute('ssml');
-  }
-  public set ssml(value: string) {
-    this._ssml = value;
-  }
-  public resetSsml() {
-    this._ssml = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get ssmlInput() {
-    return this._ssml;
-  }
-
-  // text - computed: false, optional: true, required: false
-  private _text?: string; 
-  public get text() {
-    return this.getStringAttribute('text');
-  }
-  public set text(value: string) {
-    this._text = value;
-  }
-  public resetText() {
-    this._text = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get textInput() {
-    return this._text;
-  }
+export function dialogflowCxPageEventHandlersTriggerFulfillmentMessagesOutputAudioTextToHclTerraform(struct?: DialogflowCxPageEntryFulfillmentMessagesOutputAudioTextOutputReference | DialogflowCxPageEventHandlersTriggerFulfillmentMessagesOutputAudioText): any {
+  return dialogflowCxPageEntryFulfillmentMessagesOutputAudioTextToHclTerraform(struct);
 }
 export interface DialogflowCxPageEventHandlersTriggerFulfillmentMessagesPlayAudio {
   /**
@@ -2238,84 +1822,12 @@ export interface DialogflowCxPageEventHandlersTriggerFulfillmentMessagesPlayAudi
   readonly audioUri: string;
 }
 
-export function dialogflowCxPageEventHandlersTriggerFulfillmentMessagesPlayAudioToTerraform(struct?: DialogflowCxPageEventHandlersTriggerFulfillmentMessagesPlayAudioOutputReference | DialogflowCxPageEventHandlersTriggerFulfillmentMessagesPlayAudio): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    audio_uri: cdktn.stringToTerraform(struct!.audioUri),
-  }
+export function dialogflowCxPageEventHandlersTriggerFulfillmentMessagesPlayAudioToTerraform(struct?: DialogflowCxPageEntryFulfillmentMessagesPlayAudioOutputReference | DialogflowCxPageEventHandlersTriggerFulfillmentMessagesPlayAudio): any {
+  return dialogflowCxPageEntryFulfillmentMessagesPlayAudioToTerraform(struct);
 }
 
-
-export function dialogflowCxPageEventHandlersTriggerFulfillmentMessagesPlayAudioToHclTerraform(struct?: DialogflowCxPageEventHandlersTriggerFulfillmentMessagesPlayAudioOutputReference | DialogflowCxPageEventHandlersTriggerFulfillmentMessagesPlayAudio): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    audio_uri: {
-      value: cdktn.stringToHclTerraform(struct!.audioUri),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DialogflowCxPageEventHandlersTriggerFulfillmentMessagesPlayAudioOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DialogflowCxPageEventHandlersTriggerFulfillmentMessagesPlayAudio | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._audioUri !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.audioUri = this._audioUri;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DialogflowCxPageEventHandlersTriggerFulfillmentMessagesPlayAudio | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._audioUri = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._audioUri = value.audioUri;
-    }
-  }
-
-  // allow_playback_interruption - computed: true, optional: false, required: false
-  public get allowPlaybackInterruption() {
-    return this.getBooleanAttribute('allow_playback_interruption');
-  }
-
-  // audio_uri - computed: false, optional: false, required: true
-  private _audioUri?: string; 
-  public get audioUri() {
-    return this.getStringAttribute('audio_uri');
-  }
-  public set audioUri(value: string) {
-    this._audioUri = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get audioUriInput() {
-    return this._audioUri;
-  }
+export function dialogflowCxPageEventHandlersTriggerFulfillmentMessagesPlayAudioToHclTerraform(struct?: DialogflowCxPageEntryFulfillmentMessagesPlayAudioOutputReference | DialogflowCxPageEventHandlersTriggerFulfillmentMessagesPlayAudio): any {
+  return dialogflowCxPageEntryFulfillmentMessagesPlayAudioToHclTerraform(struct);
 }
 export interface DialogflowCxPageEventHandlersTriggerFulfillmentMessagesTelephonyTransferCall {
   /**
@@ -2326,79 +1838,12 @@ export interface DialogflowCxPageEventHandlersTriggerFulfillmentMessagesTelephon
   readonly phoneNumber: string;
 }
 
-export function dialogflowCxPageEventHandlersTriggerFulfillmentMessagesTelephonyTransferCallToTerraform(struct?: DialogflowCxPageEventHandlersTriggerFulfillmentMessagesTelephonyTransferCallOutputReference | DialogflowCxPageEventHandlersTriggerFulfillmentMessagesTelephonyTransferCall): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    phone_number: cdktn.stringToTerraform(struct!.phoneNumber),
-  }
+export function dialogflowCxPageEventHandlersTriggerFulfillmentMessagesTelephonyTransferCallToTerraform(struct?: DialogflowCxPageEntryFulfillmentMessagesTelephonyTransferCallOutputReference | DialogflowCxPageEventHandlersTriggerFulfillmentMessagesTelephonyTransferCall): any {
+  return dialogflowCxPageEntryFulfillmentMessagesTelephonyTransferCallToTerraform(struct);
 }
 
-
-export function dialogflowCxPageEventHandlersTriggerFulfillmentMessagesTelephonyTransferCallToHclTerraform(struct?: DialogflowCxPageEventHandlersTriggerFulfillmentMessagesTelephonyTransferCallOutputReference | DialogflowCxPageEventHandlersTriggerFulfillmentMessagesTelephonyTransferCall): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    phone_number: {
-      value: cdktn.stringToHclTerraform(struct!.phoneNumber),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DialogflowCxPageEventHandlersTriggerFulfillmentMessagesTelephonyTransferCallOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DialogflowCxPageEventHandlersTriggerFulfillmentMessagesTelephonyTransferCall | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._phoneNumber !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.phoneNumber = this._phoneNumber;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DialogflowCxPageEventHandlersTriggerFulfillmentMessagesTelephonyTransferCall | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._phoneNumber = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._phoneNumber = value.phoneNumber;
-    }
-  }
-
-  // phone_number - computed: false, optional: false, required: true
-  private _phoneNumber?: string; 
-  public get phoneNumber() {
-    return this.getStringAttribute('phone_number');
-  }
-  public set phoneNumber(value: string) {
-    this._phoneNumber = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get phoneNumberInput() {
-    return this._phoneNumber;
-  }
+export function dialogflowCxPageEventHandlersTriggerFulfillmentMessagesTelephonyTransferCallToHclTerraform(struct?: DialogflowCxPageEntryFulfillmentMessagesTelephonyTransferCallOutputReference | DialogflowCxPageEventHandlersTriggerFulfillmentMessagesTelephonyTransferCall): any {
+  return dialogflowCxPageEntryFulfillmentMessagesTelephonyTransferCallToHclTerraform(struct);
 }
 export interface DialogflowCxPageEventHandlersTriggerFulfillmentMessagesText {
   /**
@@ -2409,87 +1854,12 @@ export interface DialogflowCxPageEventHandlersTriggerFulfillmentMessagesText {
   readonly text?: string[];
 }
 
-export function dialogflowCxPageEventHandlersTriggerFulfillmentMessagesTextToTerraform(struct?: DialogflowCxPageEventHandlersTriggerFulfillmentMessagesTextOutputReference | DialogflowCxPageEventHandlersTriggerFulfillmentMessagesText): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    text: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.text),
-  }
+export function dialogflowCxPageEventHandlersTriggerFulfillmentMessagesTextToTerraform(struct?: DialogflowCxPageEntryFulfillmentMessagesTextOutputReference | DialogflowCxPageEventHandlersTriggerFulfillmentMessagesText): any {
+  return dialogflowCxPageEntryFulfillmentMessagesTextToTerraform(struct);
 }
 
-
-export function dialogflowCxPageEventHandlersTriggerFulfillmentMessagesTextToHclTerraform(struct?: DialogflowCxPageEventHandlersTriggerFulfillmentMessagesTextOutputReference | DialogflowCxPageEventHandlersTriggerFulfillmentMessagesText): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    text: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.text),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DialogflowCxPageEventHandlersTriggerFulfillmentMessagesTextOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DialogflowCxPageEventHandlersTriggerFulfillmentMessagesText | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._text !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.text = this._text;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DialogflowCxPageEventHandlersTriggerFulfillmentMessagesText | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._text = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._text = value.text;
-    }
-  }
-
-  // allow_playback_interruption - computed: true, optional: false, required: false
-  public get allowPlaybackInterruption() {
-    return this.getBooleanAttribute('allow_playback_interruption');
-  }
-
-  // text - computed: false, optional: true, required: false
-  private _text?: string[]; 
-  public get text() {
-    return this.getListAttribute('text');
-  }
-  public set text(value: string[]) {
-    this._text = value;
-  }
-  public resetText() {
-    this._text = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get textInput() {
-    return this._text;
-  }
+export function dialogflowCxPageEventHandlersTriggerFulfillmentMessagesTextToHclTerraform(struct?: DialogflowCxPageEntryFulfillmentMessagesTextOutputReference | DialogflowCxPageEventHandlersTriggerFulfillmentMessagesText): any {
+  return dialogflowCxPageEntryFulfillmentMessagesTextToHclTerraform(struct);
 }
 export interface DialogflowCxPageEventHandlersTriggerFulfillmentMessages {
   /**
@@ -2543,316 +1913,11 @@ export interface DialogflowCxPageEventHandlersTriggerFulfillmentMessages {
 }
 
 export function dialogflowCxPageEventHandlersTriggerFulfillmentMessagesToTerraform(struct?: DialogflowCxPageEventHandlersTriggerFulfillmentMessages | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    channel: cdktn.stringToTerraform(struct!.channel),
-    payload: cdktn.stringToTerraform(struct!.payload),
-    conversation_success: dialogflowCxPageEventHandlersTriggerFulfillmentMessagesConversationSuccessToTerraform(struct!.conversationSuccess),
-    live_agent_handoff: dialogflowCxPageEventHandlersTriggerFulfillmentMessagesLiveAgentHandoffToTerraform(struct!.liveAgentHandoff),
-    output_audio_text: dialogflowCxPageEventHandlersTriggerFulfillmentMessagesOutputAudioTextToTerraform(struct!.outputAudioText),
-    play_audio: dialogflowCxPageEventHandlersTriggerFulfillmentMessagesPlayAudioToTerraform(struct!.playAudio),
-    telephony_transfer_call: dialogflowCxPageEventHandlersTriggerFulfillmentMessagesTelephonyTransferCallToTerraform(struct!.telephonyTransferCall),
-    text: dialogflowCxPageEventHandlersTriggerFulfillmentMessagesTextToTerraform(struct!.text),
-  }
+  return dialogflowCxPageEntryFulfillmentMessagesToTerraform(struct);
 }
-
 
 export function dialogflowCxPageEventHandlersTriggerFulfillmentMessagesToHclTerraform(struct?: DialogflowCxPageEventHandlersTriggerFulfillmentMessages | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    channel: {
-      value: cdktn.stringToHclTerraform(struct!.channel),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    payload: {
-      value: cdktn.stringToHclTerraform(struct!.payload),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    conversation_success: {
-      value: dialogflowCxPageEventHandlersTriggerFulfillmentMessagesConversationSuccessToHclTerraform(struct!.conversationSuccess),
-      isBlock: true,
-      type: "list",
-      storageClassType: "DialogflowCxPageEventHandlersTriggerFulfillmentMessagesConversationSuccessList",
-    },
-    live_agent_handoff: {
-      value: dialogflowCxPageEventHandlersTriggerFulfillmentMessagesLiveAgentHandoffToHclTerraform(struct!.liveAgentHandoff),
-      isBlock: true,
-      type: "list",
-      storageClassType: "DialogflowCxPageEventHandlersTriggerFulfillmentMessagesLiveAgentHandoffList",
-    },
-    output_audio_text: {
-      value: dialogflowCxPageEventHandlersTriggerFulfillmentMessagesOutputAudioTextToHclTerraform(struct!.outputAudioText),
-      isBlock: true,
-      type: "list",
-      storageClassType: "DialogflowCxPageEventHandlersTriggerFulfillmentMessagesOutputAudioTextList",
-    },
-    play_audio: {
-      value: dialogflowCxPageEventHandlersTriggerFulfillmentMessagesPlayAudioToHclTerraform(struct!.playAudio),
-      isBlock: true,
-      type: "list",
-      storageClassType: "DialogflowCxPageEventHandlersTriggerFulfillmentMessagesPlayAudioList",
-    },
-    telephony_transfer_call: {
-      value: dialogflowCxPageEventHandlersTriggerFulfillmentMessagesTelephonyTransferCallToHclTerraform(struct!.telephonyTransferCall),
-      isBlock: true,
-      type: "list",
-      storageClassType: "DialogflowCxPageEventHandlersTriggerFulfillmentMessagesTelephonyTransferCallList",
-    },
-    text: {
-      value: dialogflowCxPageEventHandlersTriggerFulfillmentMessagesTextToHclTerraform(struct!.text),
-      isBlock: true,
-      type: "list",
-      storageClassType: "DialogflowCxPageEventHandlersTriggerFulfillmentMessagesTextList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DialogflowCxPageEventHandlersTriggerFulfillmentMessagesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DialogflowCxPageEventHandlersTriggerFulfillmentMessages | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._channel !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.channel = this._channel;
-    }
-    if (this._payload !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.payload = this._payload;
-    }
-    if (this._conversationSuccess?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.conversationSuccess = this._conversationSuccess?.internalValue;
-    }
-    if (this._liveAgentHandoff?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.liveAgentHandoff = this._liveAgentHandoff?.internalValue;
-    }
-    if (this._outputAudioText?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.outputAudioText = this._outputAudioText?.internalValue;
-    }
-    if (this._playAudio?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.playAudio = this._playAudio?.internalValue;
-    }
-    if (this._telephonyTransferCall?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.telephonyTransferCall = this._telephonyTransferCall?.internalValue;
-    }
-    if (this._text?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.text = this._text?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DialogflowCxPageEventHandlersTriggerFulfillmentMessages | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._channel = undefined;
-      this._payload = undefined;
-      this._conversationSuccess.internalValue = undefined;
-      this._liveAgentHandoff.internalValue = undefined;
-      this._outputAudioText.internalValue = undefined;
-      this._playAudio.internalValue = undefined;
-      this._telephonyTransferCall.internalValue = undefined;
-      this._text.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._channel = value.channel;
-      this._payload = value.payload;
-      this._conversationSuccess.internalValue = value.conversationSuccess;
-      this._liveAgentHandoff.internalValue = value.liveAgentHandoff;
-      this._outputAudioText.internalValue = value.outputAudioText;
-      this._playAudio.internalValue = value.playAudio;
-      this._telephonyTransferCall.internalValue = value.telephonyTransferCall;
-      this._text.internalValue = value.text;
-    }
-  }
-
-  // channel - computed: false, optional: true, required: false
-  private _channel?: string; 
-  public get channel() {
-    return this.getStringAttribute('channel');
-  }
-  public set channel(value: string) {
-    this._channel = value;
-  }
-  public resetChannel() {
-    this._channel = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get channelInput() {
-    return this._channel;
-  }
-
-  // payload - computed: false, optional: true, required: false
-  private _payload?: string; 
-  public get payload() {
-    return this.getStringAttribute('payload');
-  }
-  public set payload(value: string) {
-    this._payload = value;
-  }
-  public resetPayload() {
-    this._payload = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get payloadInput() {
-    return this._payload;
-  }
-
-  // conversation_success - computed: false, optional: true, required: false
-  private _conversationSuccess = new DialogflowCxPageEventHandlersTriggerFulfillmentMessagesConversationSuccessOutputReference(this, "conversation_success");
-  public get conversationSuccess() {
-    return this._conversationSuccess;
-  }
-  public putConversationSuccess(value: DialogflowCxPageEventHandlersTriggerFulfillmentMessagesConversationSuccess) {
-    this._conversationSuccess.internalValue = value;
-  }
-  public resetConversationSuccess() {
-    this._conversationSuccess.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get conversationSuccessInput() {
-    return this._conversationSuccess.internalValue;
-  }
-
-  // live_agent_handoff - computed: false, optional: true, required: false
-  private _liveAgentHandoff = new DialogflowCxPageEventHandlersTriggerFulfillmentMessagesLiveAgentHandoffOutputReference(this, "live_agent_handoff");
-  public get liveAgentHandoff() {
-    return this._liveAgentHandoff;
-  }
-  public putLiveAgentHandoff(value: DialogflowCxPageEventHandlersTriggerFulfillmentMessagesLiveAgentHandoff) {
-    this._liveAgentHandoff.internalValue = value;
-  }
-  public resetLiveAgentHandoff() {
-    this._liveAgentHandoff.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get liveAgentHandoffInput() {
-    return this._liveAgentHandoff.internalValue;
-  }
-
-  // output_audio_text - computed: false, optional: true, required: false
-  private _outputAudioText = new DialogflowCxPageEventHandlersTriggerFulfillmentMessagesOutputAudioTextOutputReference(this, "output_audio_text");
-  public get outputAudioText() {
-    return this._outputAudioText;
-  }
-  public putOutputAudioText(value: DialogflowCxPageEventHandlersTriggerFulfillmentMessagesOutputAudioText) {
-    this._outputAudioText.internalValue = value;
-  }
-  public resetOutputAudioText() {
-    this._outputAudioText.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get outputAudioTextInput() {
-    return this._outputAudioText.internalValue;
-  }
-
-  // play_audio - computed: false, optional: true, required: false
-  private _playAudio = new DialogflowCxPageEventHandlersTriggerFulfillmentMessagesPlayAudioOutputReference(this, "play_audio");
-  public get playAudio() {
-    return this._playAudio;
-  }
-  public putPlayAudio(value: DialogflowCxPageEventHandlersTriggerFulfillmentMessagesPlayAudio) {
-    this._playAudio.internalValue = value;
-  }
-  public resetPlayAudio() {
-    this._playAudio.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get playAudioInput() {
-    return this._playAudio.internalValue;
-  }
-
-  // telephony_transfer_call - computed: false, optional: true, required: false
-  private _telephonyTransferCall = new DialogflowCxPageEventHandlersTriggerFulfillmentMessagesTelephonyTransferCallOutputReference(this, "telephony_transfer_call");
-  public get telephonyTransferCall() {
-    return this._telephonyTransferCall;
-  }
-  public putTelephonyTransferCall(value: DialogflowCxPageEventHandlersTriggerFulfillmentMessagesTelephonyTransferCall) {
-    this._telephonyTransferCall.internalValue = value;
-  }
-  public resetTelephonyTransferCall() {
-    this._telephonyTransferCall.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get telephonyTransferCallInput() {
-    return this._telephonyTransferCall.internalValue;
-  }
-
-  // text - computed: false, optional: true, required: false
-  private _text = new DialogflowCxPageEventHandlersTriggerFulfillmentMessagesTextOutputReference(this, "text");
-  public get text() {
-    return this._text;
-  }
-  public putText(value: DialogflowCxPageEventHandlersTriggerFulfillmentMessagesText) {
-    this._text.internalValue = value;
-  }
-  public resetText() {
-    this._text.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get textInput() {
-    return this._text.internalValue;
-  }
-}
-
-export class DialogflowCxPageEventHandlersTriggerFulfillmentMessagesList extends cdktn.ComplexList {
-  public internalValue? : DialogflowCxPageEventHandlersTriggerFulfillmentMessages[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DialogflowCxPageEventHandlersTriggerFulfillmentMessagesOutputReference {
-    return new DialogflowCxPageEventHandlersTriggerFulfillmentMessagesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dialogflowCxPageEntryFulfillmentMessagesToHclTerraform(struct);
 }
 export interface DialogflowCxPageEventHandlersTriggerFulfillmentSetParameterActions {
   /**
@@ -2870,142 +1935,11 @@ export interface DialogflowCxPageEventHandlersTriggerFulfillmentSetParameterActi
 }
 
 export function dialogflowCxPageEventHandlersTriggerFulfillmentSetParameterActionsToTerraform(struct?: DialogflowCxPageEventHandlersTriggerFulfillmentSetParameterActions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    parameter: cdktn.stringToTerraform(struct!.parameter),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return dialogflowCxPageEntryFulfillmentSetParameterActionsToTerraform(struct);
 }
-
 
 export function dialogflowCxPageEventHandlersTriggerFulfillmentSetParameterActionsToHclTerraform(struct?: DialogflowCxPageEventHandlersTriggerFulfillmentSetParameterActions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    parameter: {
-      value: cdktn.stringToHclTerraform(struct!.parameter),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DialogflowCxPageEventHandlersTriggerFulfillmentSetParameterActionsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DialogflowCxPageEventHandlersTriggerFulfillmentSetParameterActions | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._parameter !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.parameter = this._parameter;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DialogflowCxPageEventHandlersTriggerFulfillmentSetParameterActions | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._parameter = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._parameter = value.parameter;
-      this._value = value.value;
-    }
-  }
-
-  // parameter - computed: false, optional: true, required: false
-  private _parameter?: string; 
-  public get parameter() {
-    return this.getStringAttribute('parameter');
-  }
-  public set parameter(value: string) {
-    this._parameter = value;
-  }
-  public resetParameter() {
-    this._parameter = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get parameterInput() {
-    return this._parameter;
-  }
-
-  // value - computed: false, optional: true, required: false
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  public resetValue() {
-    this._value = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class DialogflowCxPageEventHandlersTriggerFulfillmentSetParameterActionsList extends cdktn.ComplexList {
-  public internalValue? : DialogflowCxPageEventHandlersTriggerFulfillmentSetParameterActions[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DialogflowCxPageEventHandlersTriggerFulfillmentSetParameterActionsOutputReference {
-    return new DialogflowCxPageEventHandlersTriggerFulfillmentSetParameterActionsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dialogflowCxPageEntryFulfillmentSetParameterActionsToHclTerraform(struct);
 }
 export interface DialogflowCxPageEventHandlersTriggerFulfillment {
   /**
@@ -3046,227 +1980,12 @@ export interface DialogflowCxPageEventHandlersTriggerFulfillment {
   readonly setParameterActions?: DialogflowCxPageEventHandlersTriggerFulfillmentSetParameterActions[] | cdktn.IResolvable;
 }
 
-export function dialogflowCxPageEventHandlersTriggerFulfillmentToTerraform(struct?: DialogflowCxPageEventHandlersTriggerFulfillmentOutputReference | DialogflowCxPageEventHandlersTriggerFulfillment): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    return_partial_responses: cdktn.booleanToTerraform(struct!.returnPartialResponses),
-    tag: cdktn.stringToTerraform(struct!.tag),
-    webhook: cdktn.stringToTerraform(struct!.webhook),
-    conditional_cases: cdktn.listMapper(dialogflowCxPageEventHandlersTriggerFulfillmentConditionalCasesToTerraform, true)(struct!.conditionalCases),
-    messages: cdktn.listMapper(dialogflowCxPageEventHandlersTriggerFulfillmentMessagesToTerraform, true)(struct!.messages),
-    set_parameter_actions: cdktn.listMapper(dialogflowCxPageEventHandlersTriggerFulfillmentSetParameterActionsToTerraform, true)(struct!.setParameterActions),
-  }
+export function dialogflowCxPageEventHandlersTriggerFulfillmentToTerraform(struct?: DialogflowCxPageEntryFulfillmentOutputReference | DialogflowCxPageEventHandlersTriggerFulfillment): any {
+  return dialogflowCxPageEntryFulfillmentToTerraform(struct);
 }
 
-
-export function dialogflowCxPageEventHandlersTriggerFulfillmentToHclTerraform(struct?: DialogflowCxPageEventHandlersTriggerFulfillmentOutputReference | DialogflowCxPageEventHandlersTriggerFulfillment): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    return_partial_responses: {
-      value: cdktn.booleanToHclTerraform(struct!.returnPartialResponses),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    tag: {
-      value: cdktn.stringToHclTerraform(struct!.tag),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    webhook: {
-      value: cdktn.stringToHclTerraform(struct!.webhook),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    conditional_cases: {
-      value: cdktn.listMapperHcl(dialogflowCxPageEventHandlersTriggerFulfillmentConditionalCasesToHclTerraform, true)(struct!.conditionalCases),
-      isBlock: true,
-      type: "list",
-      storageClassType: "DialogflowCxPageEventHandlersTriggerFulfillmentConditionalCasesList",
-    },
-    messages: {
-      value: cdktn.listMapperHcl(dialogflowCxPageEventHandlersTriggerFulfillmentMessagesToHclTerraform, true)(struct!.messages),
-      isBlock: true,
-      type: "list",
-      storageClassType: "DialogflowCxPageEventHandlersTriggerFulfillmentMessagesList",
-    },
-    set_parameter_actions: {
-      value: cdktn.listMapperHcl(dialogflowCxPageEventHandlersTriggerFulfillmentSetParameterActionsToHclTerraform, true)(struct!.setParameterActions),
-      isBlock: true,
-      type: "list",
-      storageClassType: "DialogflowCxPageEventHandlersTriggerFulfillmentSetParameterActionsList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DialogflowCxPageEventHandlersTriggerFulfillmentOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DialogflowCxPageEventHandlersTriggerFulfillment | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._returnPartialResponses !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.returnPartialResponses = this._returnPartialResponses;
-    }
-    if (this._tag !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.tag = this._tag;
-    }
-    if (this._webhook !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.webhook = this._webhook;
-    }
-    if (this._conditionalCases?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.conditionalCases = this._conditionalCases?.internalValue;
-    }
-    if (this._messages?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.messages = this._messages?.internalValue;
-    }
-    if (this._setParameterActions?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.setParameterActions = this._setParameterActions?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DialogflowCxPageEventHandlersTriggerFulfillment | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._returnPartialResponses = undefined;
-      this._tag = undefined;
-      this._webhook = undefined;
-      this._conditionalCases.internalValue = undefined;
-      this._messages.internalValue = undefined;
-      this._setParameterActions.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._returnPartialResponses = value.returnPartialResponses;
-      this._tag = value.tag;
-      this._webhook = value.webhook;
-      this._conditionalCases.internalValue = value.conditionalCases;
-      this._messages.internalValue = value.messages;
-      this._setParameterActions.internalValue = value.setParameterActions;
-    }
-  }
-
-  // return_partial_responses - computed: false, optional: true, required: false
-  private _returnPartialResponses?: boolean | cdktn.IResolvable; 
-  public get returnPartialResponses() {
-    return this.getBooleanAttribute('return_partial_responses');
-  }
-  public set returnPartialResponses(value: boolean | cdktn.IResolvable) {
-    this._returnPartialResponses = value;
-  }
-  public resetReturnPartialResponses() {
-    this._returnPartialResponses = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get returnPartialResponsesInput() {
-    return this._returnPartialResponses;
-  }
-
-  // tag - computed: false, optional: true, required: false
-  private _tag?: string; 
-  public get tag() {
-    return this.getStringAttribute('tag');
-  }
-  public set tag(value: string) {
-    this._tag = value;
-  }
-  public resetTag() {
-    this._tag = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get tagInput() {
-    return this._tag;
-  }
-
-  // webhook - computed: false, optional: true, required: false
-  private _webhook?: string; 
-  public get webhook() {
-    return this.getStringAttribute('webhook');
-  }
-  public set webhook(value: string) {
-    this._webhook = value;
-  }
-  public resetWebhook() {
-    this._webhook = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get webhookInput() {
-    return this._webhook;
-  }
-
-  // conditional_cases - computed: false, optional: true, required: false
-  private _conditionalCases = new DialogflowCxPageEventHandlersTriggerFulfillmentConditionalCasesList(this, "conditional_cases", false);
-  public get conditionalCases() {
-    return this._conditionalCases;
-  }
-  public putConditionalCases(value: DialogflowCxPageEventHandlersTriggerFulfillmentConditionalCases[] | cdktn.IResolvable) {
-    this._conditionalCases.internalValue = value;
-  }
-  public resetConditionalCases() {
-    this._conditionalCases.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get conditionalCasesInput() {
-    return this._conditionalCases.internalValue;
-  }
-
-  // messages - computed: false, optional: true, required: false
-  private _messages = new DialogflowCxPageEventHandlersTriggerFulfillmentMessagesList(this, "messages", false);
-  public get messages() {
-    return this._messages;
-  }
-  public putMessages(value: DialogflowCxPageEventHandlersTriggerFulfillmentMessages[] | cdktn.IResolvable) {
-    this._messages.internalValue = value;
-  }
-  public resetMessages() {
-    this._messages.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get messagesInput() {
-    return this._messages.internalValue;
-  }
-
-  // set_parameter_actions - computed: false, optional: true, required: false
-  private _setParameterActions = new DialogflowCxPageEventHandlersTriggerFulfillmentSetParameterActionsList(this, "set_parameter_actions", false);
-  public get setParameterActions() {
-    return this._setParameterActions;
-  }
-  public putSetParameterActions(value: DialogflowCxPageEventHandlersTriggerFulfillmentSetParameterActions[] | cdktn.IResolvable) {
-    this._setParameterActions.internalValue = value;
-  }
-  public resetSetParameterActions() {
-    this._setParameterActions.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get setParameterActionsInput() {
-    return this._setParameterActions.internalValue;
-  }
+export function dialogflowCxPageEventHandlersTriggerFulfillmentToHclTerraform(struct?: DialogflowCxPageEntryFulfillmentOutputReference | DialogflowCxPageEventHandlersTriggerFulfillment): any {
+  return dialogflowCxPageEntryFulfillmentToHclTerraform(struct);
 }
 export interface DialogflowCxPageEventHandlers {
   /**
@@ -3306,7 +2025,7 @@ export function dialogflowCxPageEventHandlersToTerraform(struct?: DialogflowCxPa
     event: cdktn.stringToTerraform(struct!.event),
     target_flow: cdktn.stringToTerraform(struct!.targetFlow),
     target_page: cdktn.stringToTerraform(struct!.targetPage),
-    trigger_fulfillment: dialogflowCxPageEventHandlersTriggerFulfillmentToTerraform(struct!.triggerFulfillment),
+    trigger_fulfillment: dialogflowCxPageEntryFulfillmentToTerraform(struct!.triggerFulfillment),
   }
 }
 
@@ -3336,10 +2055,10 @@ export function dialogflowCxPageEventHandlersToHclTerraform(struct?: DialogflowC
       storageClassType: "string",
     },
     trigger_fulfillment: {
-      value: dialogflowCxPageEventHandlersTriggerFulfillmentToHclTerraform(struct!.triggerFulfillment),
+      value: dialogflowCxPageEntryFulfillmentToHclTerraform(struct!.triggerFulfillment),
       isBlock: true,
       type: "list",
-      storageClassType: "DialogflowCxPageEventHandlersTriggerFulfillmentList",
+      storageClassType: "DialogflowCxPageEntryFulfillmentList",
     },
   };
 
@@ -3463,7 +2182,7 @@ export class DialogflowCxPageEventHandlersOutputReference extends cdktn.ComplexO
   }
 
   // trigger_fulfillment - computed: false, optional: true, required: false
-  private _triggerFulfillment = new DialogflowCxPageEventHandlersTriggerFulfillmentOutputReference(this, "trigger_fulfillment");
+  private _triggerFulfillment = new DialogflowCxPageEntryFulfillmentOutputReference(this, "trigger_fulfillment");
   public get triggerFulfillment() {
     return this._triggerFulfillment;
   }
@@ -3474,7 +2193,7 @@ export class DialogflowCxPageEventHandlersOutputReference extends cdktn.ComplexO
     this._triggerFulfillment.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get triggerFulfillmentInput() {
+  public get triggerFulfillmentInput(): DialogflowCxPageEventHandlersTriggerFulfillment | undefined {
     return this._triggerFulfillment.internalValue;
   }
 }
@@ -3519,140 +2238,12 @@ export interface DialogflowCxPageFormParametersAdvancedSettingsDtmfSettings {
   readonly maxDigits?: number;
 }
 
-export function dialogflowCxPageFormParametersAdvancedSettingsDtmfSettingsToTerraform(struct?: DialogflowCxPageFormParametersAdvancedSettingsDtmfSettingsOutputReference | DialogflowCxPageFormParametersAdvancedSettingsDtmfSettings): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-    finish_digit: cdktn.stringToTerraform(struct!.finishDigit),
-    max_digits: cdktn.numberToTerraform(struct!.maxDigits),
-  }
+export function dialogflowCxPageFormParametersAdvancedSettingsDtmfSettingsToTerraform(struct?: DialogflowCxPageAdvancedSettingsDtmfSettingsOutputReference | DialogflowCxPageFormParametersAdvancedSettingsDtmfSettings): any {
+  return dialogflowCxPageAdvancedSettingsDtmfSettingsToTerraform(struct);
 }
 
-
-export function dialogflowCxPageFormParametersAdvancedSettingsDtmfSettingsToHclTerraform(struct?: DialogflowCxPageFormParametersAdvancedSettingsDtmfSettingsOutputReference | DialogflowCxPageFormParametersAdvancedSettingsDtmfSettings): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    finish_digit: {
-      value: cdktn.stringToHclTerraform(struct!.finishDigit),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    max_digits: {
-      value: cdktn.numberToHclTerraform(struct!.maxDigits),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DialogflowCxPageFormParametersAdvancedSettingsDtmfSettingsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DialogflowCxPageFormParametersAdvancedSettingsDtmfSettings | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    if (this._finishDigit !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.finishDigit = this._finishDigit;
-    }
-    if (this._maxDigits !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.maxDigits = this._maxDigits;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DialogflowCxPageFormParametersAdvancedSettingsDtmfSettings | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._enabled = undefined;
-      this._finishDigit = undefined;
-      this._maxDigits = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._enabled = value.enabled;
-      this._finishDigit = value.finishDigit;
-      this._maxDigits = value.maxDigits;
-    }
-  }
-
-  // enabled - computed: false, optional: true, required: false
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  public resetEnabled() {
-    this._enabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
-
-  // finish_digit - computed: false, optional: true, required: false
-  private _finishDigit?: string; 
-  public get finishDigit() {
-    return this.getStringAttribute('finish_digit');
-  }
-  public set finishDigit(value: string) {
-    this._finishDigit = value;
-  }
-  public resetFinishDigit() {
-    this._finishDigit = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get finishDigitInput() {
-    return this._finishDigit;
-  }
-
-  // max_digits - computed: false, optional: true, required: false
-  private _maxDigits?: number; 
-  public get maxDigits() {
-    return this.getNumberAttribute('max_digits');
-  }
-  public set maxDigits(value: number) {
-    this._maxDigits = value;
-  }
-  public resetMaxDigits() {
-    this._maxDigits = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get maxDigitsInput() {
-    return this._maxDigits;
-  }
+export function dialogflowCxPageFormParametersAdvancedSettingsDtmfSettingsToHclTerraform(struct?: DialogflowCxPageAdvancedSettingsDtmfSettingsOutputReference | DialogflowCxPageFormParametersAdvancedSettingsDtmfSettings): any {
+  return dialogflowCxPageAdvancedSettingsDtmfSettingsToHclTerraform(struct);
 }
 export interface DialogflowCxPageFormParametersAdvancedSettings {
   /**
@@ -3663,82 +2254,12 @@ export interface DialogflowCxPageFormParametersAdvancedSettings {
   readonly dtmfSettings?: DialogflowCxPageFormParametersAdvancedSettingsDtmfSettings;
 }
 
-export function dialogflowCxPageFormParametersAdvancedSettingsToTerraform(struct?: DialogflowCxPageFormParametersAdvancedSettingsOutputReference | DialogflowCxPageFormParametersAdvancedSettings): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    dtmf_settings: dialogflowCxPageFormParametersAdvancedSettingsDtmfSettingsToTerraform(struct!.dtmfSettings),
-  }
+export function dialogflowCxPageFormParametersAdvancedSettingsToTerraform(struct?: DialogflowCxPageAdvancedSettingsOutputReference | DialogflowCxPageFormParametersAdvancedSettings): any {
+  return dialogflowCxPageAdvancedSettingsToTerraform(struct);
 }
 
-
-export function dialogflowCxPageFormParametersAdvancedSettingsToHclTerraform(struct?: DialogflowCxPageFormParametersAdvancedSettingsOutputReference | DialogflowCxPageFormParametersAdvancedSettings): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    dtmf_settings: {
-      value: dialogflowCxPageFormParametersAdvancedSettingsDtmfSettingsToHclTerraform(struct!.dtmfSettings),
-      isBlock: true,
-      type: "list",
-      storageClassType: "DialogflowCxPageFormParametersAdvancedSettingsDtmfSettingsList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DialogflowCxPageFormParametersAdvancedSettingsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DialogflowCxPageFormParametersAdvancedSettings | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._dtmfSettings?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.dtmfSettings = this._dtmfSettings?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DialogflowCxPageFormParametersAdvancedSettings | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._dtmfSettings.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._dtmfSettings.internalValue = value.dtmfSettings;
-    }
-  }
-
-  // dtmf_settings - computed: false, optional: true, required: false
-  private _dtmfSettings = new DialogflowCxPageFormParametersAdvancedSettingsDtmfSettingsOutputReference(this, "dtmf_settings");
-  public get dtmfSettings() {
-    return this._dtmfSettings;
-  }
-  public putDtmfSettings(value: DialogflowCxPageFormParametersAdvancedSettingsDtmfSettings) {
-    this._dtmfSettings.internalValue = value;
-  }
-  public resetDtmfSettings() {
-    this._dtmfSettings.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get dtmfSettingsInput() {
-    return this._dtmfSettings.internalValue;
-  }
+export function dialogflowCxPageFormParametersAdvancedSettingsToHclTerraform(struct?: DialogflowCxPageAdvancedSettingsOutputReference | DialogflowCxPageFormParametersAdvancedSettings): any {
+  return dialogflowCxPageAdvancedSettingsToHclTerraform(struct);
 }
 export interface DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentConditionalCases {
   /**
@@ -3751,113 +2272,11 @@ export interface DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillm
 }
 
 export function dialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentConditionalCasesToTerraform(struct?: DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentConditionalCases | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    cases: cdktn.stringToTerraform(struct!.cases),
-  }
+  return dialogflowCxPageEntryFulfillmentConditionalCasesToTerraform(struct);
 }
-
 
 export function dialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentConditionalCasesToHclTerraform(struct?: DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentConditionalCases | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    cases: {
-      value: cdktn.stringToHclTerraform(struct!.cases),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentConditionalCasesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentConditionalCases | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._cases !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.cases = this._cases;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentConditionalCases | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._cases = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._cases = value.cases;
-    }
-  }
-
-  // cases - computed: false, optional: true, required: false
-  private _cases?: string; 
-  public get cases() {
-    return this.getStringAttribute('cases');
-  }
-  public set cases(value: string) {
-    this._cases = value;
-  }
-  public resetCases() {
-    this._cases = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get casesInput() {
-    return this._cases;
-  }
-}
-
-export class DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentConditionalCasesList extends cdktn.ComplexList {
-  public internalValue? : DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentConditionalCases[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentConditionalCasesOutputReference {
-    return new DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentConditionalCasesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dialogflowCxPageEntryFulfillmentConditionalCasesToHclTerraform(struct);
 }
 export interface DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesConversationSuccess {
   /**
@@ -3868,82 +2287,12 @@ export interface DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillm
   readonly metadata?: string;
 }
 
-export function dialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesConversationSuccessToTerraform(struct?: DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesConversationSuccessOutputReference | DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesConversationSuccess): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    metadata: cdktn.stringToTerraform(struct!.metadata),
-  }
+export function dialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesConversationSuccessToTerraform(struct?: DialogflowCxPageEntryFulfillmentMessagesLiveAgentHandoffOutputReference | DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesConversationSuccess): any {
+  return dialogflowCxPageEntryFulfillmentMessagesLiveAgentHandoffToTerraform(struct);
 }
 
-
-export function dialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesConversationSuccessToHclTerraform(struct?: DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesConversationSuccessOutputReference | DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesConversationSuccess): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    metadata: {
-      value: cdktn.stringToHclTerraform(struct!.metadata),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesConversationSuccessOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesConversationSuccess | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._metadata !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.metadata = this._metadata;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesConversationSuccess | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._metadata = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._metadata = value.metadata;
-    }
-  }
-
-  // metadata - computed: false, optional: true, required: false
-  private _metadata?: string; 
-  public get metadata() {
-    return this.getStringAttribute('metadata');
-  }
-  public set metadata(value: string) {
-    this._metadata = value;
-  }
-  public resetMetadata() {
-    this._metadata = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get metadataInput() {
-    return this._metadata;
-  }
+export function dialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesConversationSuccessToHclTerraform(struct?: DialogflowCxPageEntryFulfillmentMessagesLiveAgentHandoffOutputReference | DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesConversationSuccess): any {
+  return dialogflowCxPageEntryFulfillmentMessagesLiveAgentHandoffToHclTerraform(struct);
 }
 export interface DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesLiveAgentHandoff {
   /**
@@ -3954,82 +2303,12 @@ export interface DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillm
   readonly metadata?: string;
 }
 
-export function dialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesLiveAgentHandoffToTerraform(struct?: DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesLiveAgentHandoffOutputReference | DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesLiveAgentHandoff): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    metadata: cdktn.stringToTerraform(struct!.metadata),
-  }
+export function dialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesLiveAgentHandoffToTerraform(struct?: DialogflowCxPageEntryFulfillmentMessagesLiveAgentHandoffOutputReference | DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesLiveAgentHandoff): any {
+  return dialogflowCxPageEntryFulfillmentMessagesLiveAgentHandoffToTerraform(struct);
 }
 
-
-export function dialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesLiveAgentHandoffToHclTerraform(struct?: DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesLiveAgentHandoffOutputReference | DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesLiveAgentHandoff): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    metadata: {
-      value: cdktn.stringToHclTerraform(struct!.metadata),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesLiveAgentHandoffOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesLiveAgentHandoff | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._metadata !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.metadata = this._metadata;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesLiveAgentHandoff | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._metadata = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._metadata = value.metadata;
-    }
-  }
-
-  // metadata - computed: false, optional: true, required: false
-  private _metadata?: string; 
-  public get metadata() {
-    return this.getStringAttribute('metadata');
-  }
-  public set metadata(value: string) {
-    this._metadata = value;
-  }
-  public resetMetadata() {
-    this._metadata = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get metadataInput() {
-    return this._metadata;
-  }
+export function dialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesLiveAgentHandoffToHclTerraform(struct?: DialogflowCxPageEntryFulfillmentMessagesLiveAgentHandoffOutputReference | DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesLiveAgentHandoff): any {
+  return dialogflowCxPageEntryFulfillmentMessagesLiveAgentHandoffToHclTerraform(struct);
 }
 export interface DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesOutputAudioText {
   /**
@@ -4046,116 +2325,12 @@ export interface DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillm
   readonly text?: string;
 }
 
-export function dialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesOutputAudioTextToTerraform(struct?: DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesOutputAudioTextOutputReference | DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesOutputAudioText): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    ssml: cdktn.stringToTerraform(struct!.ssml),
-    text: cdktn.stringToTerraform(struct!.text),
-  }
+export function dialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesOutputAudioTextToTerraform(struct?: DialogflowCxPageEntryFulfillmentMessagesOutputAudioTextOutputReference | DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesOutputAudioText): any {
+  return dialogflowCxPageEntryFulfillmentMessagesOutputAudioTextToTerraform(struct);
 }
 
-
-export function dialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesOutputAudioTextToHclTerraform(struct?: DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesOutputAudioTextOutputReference | DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesOutputAudioText): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    ssml: {
-      value: cdktn.stringToHclTerraform(struct!.ssml),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    text: {
-      value: cdktn.stringToHclTerraform(struct!.text),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesOutputAudioTextOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesOutputAudioText | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._ssml !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.ssml = this._ssml;
-    }
-    if (this._text !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.text = this._text;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesOutputAudioText | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._ssml = undefined;
-      this._text = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._ssml = value.ssml;
-      this._text = value.text;
-    }
-  }
-
-  // allow_playback_interruption - computed: true, optional: false, required: false
-  public get allowPlaybackInterruption() {
-    return this.getBooleanAttribute('allow_playback_interruption');
-  }
-
-  // ssml - computed: false, optional: true, required: false
-  private _ssml?: string; 
-  public get ssml() {
-    return this.getStringAttribute('ssml');
-  }
-  public set ssml(value: string) {
-    this._ssml = value;
-  }
-  public resetSsml() {
-    this._ssml = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get ssmlInput() {
-    return this._ssml;
-  }
-
-  // text - computed: false, optional: true, required: false
-  private _text?: string; 
-  public get text() {
-    return this.getStringAttribute('text');
-  }
-  public set text(value: string) {
-    this._text = value;
-  }
-  public resetText() {
-    this._text = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get textInput() {
-    return this._text;
-  }
+export function dialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesOutputAudioTextToHclTerraform(struct?: DialogflowCxPageEntryFulfillmentMessagesOutputAudioTextOutputReference | DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesOutputAudioText): any {
+  return dialogflowCxPageEntryFulfillmentMessagesOutputAudioTextToHclTerraform(struct);
 }
 export interface DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesPlayAudio {
   /**
@@ -4166,84 +2341,12 @@ export interface DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillm
   readonly audioUri: string;
 }
 
-export function dialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesPlayAudioToTerraform(struct?: DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesPlayAudioOutputReference | DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesPlayAudio): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    audio_uri: cdktn.stringToTerraform(struct!.audioUri),
-  }
+export function dialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesPlayAudioToTerraform(struct?: DialogflowCxPageEntryFulfillmentMessagesPlayAudioOutputReference | DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesPlayAudio): any {
+  return dialogflowCxPageEntryFulfillmentMessagesPlayAudioToTerraform(struct);
 }
 
-
-export function dialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesPlayAudioToHclTerraform(struct?: DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesPlayAudioOutputReference | DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesPlayAudio): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    audio_uri: {
-      value: cdktn.stringToHclTerraform(struct!.audioUri),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesPlayAudioOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesPlayAudio | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._audioUri !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.audioUri = this._audioUri;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesPlayAudio | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._audioUri = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._audioUri = value.audioUri;
-    }
-  }
-
-  // allow_playback_interruption - computed: true, optional: false, required: false
-  public get allowPlaybackInterruption() {
-    return this.getBooleanAttribute('allow_playback_interruption');
-  }
-
-  // audio_uri - computed: false, optional: false, required: true
-  private _audioUri?: string; 
-  public get audioUri() {
-    return this.getStringAttribute('audio_uri');
-  }
-  public set audioUri(value: string) {
-    this._audioUri = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get audioUriInput() {
-    return this._audioUri;
-  }
+export function dialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesPlayAudioToHclTerraform(struct?: DialogflowCxPageEntryFulfillmentMessagesPlayAudioOutputReference | DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesPlayAudio): any {
+  return dialogflowCxPageEntryFulfillmentMessagesPlayAudioToHclTerraform(struct);
 }
 export interface DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesTelephonyTransferCall {
   /**
@@ -4254,79 +2357,12 @@ export interface DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillm
   readonly phoneNumber: string;
 }
 
-export function dialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesTelephonyTransferCallToTerraform(struct?: DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesTelephonyTransferCallOutputReference | DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesTelephonyTransferCall): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    phone_number: cdktn.stringToTerraform(struct!.phoneNumber),
-  }
+export function dialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesTelephonyTransferCallToTerraform(struct?: DialogflowCxPageEntryFulfillmentMessagesTelephonyTransferCallOutputReference | DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesTelephonyTransferCall): any {
+  return dialogflowCxPageEntryFulfillmentMessagesTelephonyTransferCallToTerraform(struct);
 }
 
-
-export function dialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesTelephonyTransferCallToHclTerraform(struct?: DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesTelephonyTransferCallOutputReference | DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesTelephonyTransferCall): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    phone_number: {
-      value: cdktn.stringToHclTerraform(struct!.phoneNumber),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesTelephonyTransferCallOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesTelephonyTransferCall | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._phoneNumber !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.phoneNumber = this._phoneNumber;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesTelephonyTransferCall | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._phoneNumber = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._phoneNumber = value.phoneNumber;
-    }
-  }
-
-  // phone_number - computed: false, optional: false, required: true
-  private _phoneNumber?: string; 
-  public get phoneNumber() {
-    return this.getStringAttribute('phone_number');
-  }
-  public set phoneNumber(value: string) {
-    this._phoneNumber = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get phoneNumberInput() {
-    return this._phoneNumber;
-  }
+export function dialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesTelephonyTransferCallToHclTerraform(struct?: DialogflowCxPageEntryFulfillmentMessagesTelephonyTransferCallOutputReference | DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesTelephonyTransferCall): any {
+  return dialogflowCxPageEntryFulfillmentMessagesTelephonyTransferCallToHclTerraform(struct);
 }
 export interface DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesText {
   /**
@@ -4337,87 +2373,12 @@ export interface DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillm
   readonly text?: string[];
 }
 
-export function dialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesTextToTerraform(struct?: DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesTextOutputReference | DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesText): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    text: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.text),
-  }
+export function dialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesTextToTerraform(struct?: DialogflowCxPageEntryFulfillmentMessagesTextOutputReference | DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesText): any {
+  return dialogflowCxPageEntryFulfillmentMessagesTextToTerraform(struct);
 }
 
-
-export function dialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesTextToHclTerraform(struct?: DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesTextOutputReference | DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesText): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    text: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.text),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesTextOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesText | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._text !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.text = this._text;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesText | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._text = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._text = value.text;
-    }
-  }
-
-  // allow_playback_interruption - computed: true, optional: false, required: false
-  public get allowPlaybackInterruption() {
-    return this.getBooleanAttribute('allow_playback_interruption');
-  }
-
-  // text - computed: false, optional: true, required: false
-  private _text?: string[]; 
-  public get text() {
-    return this.getListAttribute('text');
-  }
-  public set text(value: string[]) {
-    this._text = value;
-  }
-  public resetText() {
-    this._text = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get textInput() {
-    return this._text;
-  }
+export function dialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesTextToHclTerraform(struct?: DialogflowCxPageEntryFulfillmentMessagesTextOutputReference | DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesText): any {
+  return dialogflowCxPageEntryFulfillmentMessagesTextToHclTerraform(struct);
 }
 export interface DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessages {
   /**
@@ -4471,316 +2432,11 @@ export interface DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillm
 }
 
 export function dialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesToTerraform(struct?: DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessages | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    channel: cdktn.stringToTerraform(struct!.channel),
-    payload: cdktn.stringToTerraform(struct!.payload),
-    conversation_success: dialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesConversationSuccessToTerraform(struct!.conversationSuccess),
-    live_agent_handoff: dialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesLiveAgentHandoffToTerraform(struct!.liveAgentHandoff),
-    output_audio_text: dialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesOutputAudioTextToTerraform(struct!.outputAudioText),
-    play_audio: dialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesPlayAudioToTerraform(struct!.playAudio),
-    telephony_transfer_call: dialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesTelephonyTransferCallToTerraform(struct!.telephonyTransferCall),
-    text: dialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesTextToTerraform(struct!.text),
-  }
+  return dialogflowCxPageEntryFulfillmentMessagesToTerraform(struct);
 }
-
 
 export function dialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesToHclTerraform(struct?: DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessages | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    channel: {
-      value: cdktn.stringToHclTerraform(struct!.channel),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    payload: {
-      value: cdktn.stringToHclTerraform(struct!.payload),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    conversation_success: {
-      value: dialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesConversationSuccessToHclTerraform(struct!.conversationSuccess),
-      isBlock: true,
-      type: "list",
-      storageClassType: "DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesConversationSuccessList",
-    },
-    live_agent_handoff: {
-      value: dialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesLiveAgentHandoffToHclTerraform(struct!.liveAgentHandoff),
-      isBlock: true,
-      type: "list",
-      storageClassType: "DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesLiveAgentHandoffList",
-    },
-    output_audio_text: {
-      value: dialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesOutputAudioTextToHclTerraform(struct!.outputAudioText),
-      isBlock: true,
-      type: "list",
-      storageClassType: "DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesOutputAudioTextList",
-    },
-    play_audio: {
-      value: dialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesPlayAudioToHclTerraform(struct!.playAudio),
-      isBlock: true,
-      type: "list",
-      storageClassType: "DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesPlayAudioList",
-    },
-    telephony_transfer_call: {
-      value: dialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesTelephonyTransferCallToHclTerraform(struct!.telephonyTransferCall),
-      isBlock: true,
-      type: "list",
-      storageClassType: "DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesTelephonyTransferCallList",
-    },
-    text: {
-      value: dialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesTextToHclTerraform(struct!.text),
-      isBlock: true,
-      type: "list",
-      storageClassType: "DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesTextList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessages | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._channel !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.channel = this._channel;
-    }
-    if (this._payload !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.payload = this._payload;
-    }
-    if (this._conversationSuccess?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.conversationSuccess = this._conversationSuccess?.internalValue;
-    }
-    if (this._liveAgentHandoff?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.liveAgentHandoff = this._liveAgentHandoff?.internalValue;
-    }
-    if (this._outputAudioText?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.outputAudioText = this._outputAudioText?.internalValue;
-    }
-    if (this._playAudio?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.playAudio = this._playAudio?.internalValue;
-    }
-    if (this._telephonyTransferCall?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.telephonyTransferCall = this._telephonyTransferCall?.internalValue;
-    }
-    if (this._text?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.text = this._text?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessages | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._channel = undefined;
-      this._payload = undefined;
-      this._conversationSuccess.internalValue = undefined;
-      this._liveAgentHandoff.internalValue = undefined;
-      this._outputAudioText.internalValue = undefined;
-      this._playAudio.internalValue = undefined;
-      this._telephonyTransferCall.internalValue = undefined;
-      this._text.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._channel = value.channel;
-      this._payload = value.payload;
-      this._conversationSuccess.internalValue = value.conversationSuccess;
-      this._liveAgentHandoff.internalValue = value.liveAgentHandoff;
-      this._outputAudioText.internalValue = value.outputAudioText;
-      this._playAudio.internalValue = value.playAudio;
-      this._telephonyTransferCall.internalValue = value.telephonyTransferCall;
-      this._text.internalValue = value.text;
-    }
-  }
-
-  // channel - computed: false, optional: true, required: false
-  private _channel?: string; 
-  public get channel() {
-    return this.getStringAttribute('channel');
-  }
-  public set channel(value: string) {
-    this._channel = value;
-  }
-  public resetChannel() {
-    this._channel = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get channelInput() {
-    return this._channel;
-  }
-
-  // payload - computed: false, optional: true, required: false
-  private _payload?: string; 
-  public get payload() {
-    return this.getStringAttribute('payload');
-  }
-  public set payload(value: string) {
-    this._payload = value;
-  }
-  public resetPayload() {
-    this._payload = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get payloadInput() {
-    return this._payload;
-  }
-
-  // conversation_success - computed: false, optional: true, required: false
-  private _conversationSuccess = new DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesConversationSuccessOutputReference(this, "conversation_success");
-  public get conversationSuccess() {
-    return this._conversationSuccess;
-  }
-  public putConversationSuccess(value: DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesConversationSuccess) {
-    this._conversationSuccess.internalValue = value;
-  }
-  public resetConversationSuccess() {
-    this._conversationSuccess.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get conversationSuccessInput() {
-    return this._conversationSuccess.internalValue;
-  }
-
-  // live_agent_handoff - computed: false, optional: true, required: false
-  private _liveAgentHandoff = new DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesLiveAgentHandoffOutputReference(this, "live_agent_handoff");
-  public get liveAgentHandoff() {
-    return this._liveAgentHandoff;
-  }
-  public putLiveAgentHandoff(value: DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesLiveAgentHandoff) {
-    this._liveAgentHandoff.internalValue = value;
-  }
-  public resetLiveAgentHandoff() {
-    this._liveAgentHandoff.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get liveAgentHandoffInput() {
-    return this._liveAgentHandoff.internalValue;
-  }
-
-  // output_audio_text - computed: false, optional: true, required: false
-  private _outputAudioText = new DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesOutputAudioTextOutputReference(this, "output_audio_text");
-  public get outputAudioText() {
-    return this._outputAudioText;
-  }
-  public putOutputAudioText(value: DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesOutputAudioText) {
-    this._outputAudioText.internalValue = value;
-  }
-  public resetOutputAudioText() {
-    this._outputAudioText.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get outputAudioTextInput() {
-    return this._outputAudioText.internalValue;
-  }
-
-  // play_audio - computed: false, optional: true, required: false
-  private _playAudio = new DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesPlayAudioOutputReference(this, "play_audio");
-  public get playAudio() {
-    return this._playAudio;
-  }
-  public putPlayAudio(value: DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesPlayAudio) {
-    this._playAudio.internalValue = value;
-  }
-  public resetPlayAudio() {
-    this._playAudio.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get playAudioInput() {
-    return this._playAudio.internalValue;
-  }
-
-  // telephony_transfer_call - computed: false, optional: true, required: false
-  private _telephonyTransferCall = new DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesTelephonyTransferCallOutputReference(this, "telephony_transfer_call");
-  public get telephonyTransferCall() {
-    return this._telephonyTransferCall;
-  }
-  public putTelephonyTransferCall(value: DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesTelephonyTransferCall) {
-    this._telephonyTransferCall.internalValue = value;
-  }
-  public resetTelephonyTransferCall() {
-    this._telephonyTransferCall.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get telephonyTransferCallInput() {
-    return this._telephonyTransferCall.internalValue;
-  }
-
-  // text - computed: false, optional: true, required: false
-  private _text = new DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesTextOutputReference(this, "text");
-  public get text() {
-    return this._text;
-  }
-  public putText(value: DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesText) {
-    this._text.internalValue = value;
-  }
-  public resetText() {
-    this._text.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get textInput() {
-    return this._text.internalValue;
-  }
-}
-
-export class DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesList extends cdktn.ComplexList {
-  public internalValue? : DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessages[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesOutputReference {
-    return new DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dialogflowCxPageEntryFulfillmentMessagesToHclTerraform(struct);
 }
 export interface DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentSetParameterActions {
   /**
@@ -4798,142 +2454,11 @@ export interface DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillm
 }
 
 export function dialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentSetParameterActionsToTerraform(struct?: DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentSetParameterActions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    parameter: cdktn.stringToTerraform(struct!.parameter),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return dialogflowCxPageEntryFulfillmentSetParameterActionsToTerraform(struct);
 }
-
 
 export function dialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentSetParameterActionsToHclTerraform(struct?: DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentSetParameterActions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    parameter: {
-      value: cdktn.stringToHclTerraform(struct!.parameter),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentSetParameterActionsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentSetParameterActions | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._parameter !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.parameter = this._parameter;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentSetParameterActions | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._parameter = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._parameter = value.parameter;
-      this._value = value.value;
-    }
-  }
-
-  // parameter - computed: false, optional: true, required: false
-  private _parameter?: string; 
-  public get parameter() {
-    return this.getStringAttribute('parameter');
-  }
-  public set parameter(value: string) {
-    this._parameter = value;
-  }
-  public resetParameter() {
-    this._parameter = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get parameterInput() {
-    return this._parameter;
-  }
-
-  // value - computed: false, optional: true, required: false
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  public resetValue() {
-    this._value = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentSetParameterActionsList extends cdktn.ComplexList {
-  public internalValue? : DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentSetParameterActions[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentSetParameterActionsOutputReference {
-    return new DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentSetParameterActionsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dialogflowCxPageEntryFulfillmentSetParameterActionsToHclTerraform(struct);
 }
 export interface DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillment {
   /**
@@ -4974,227 +2499,12 @@ export interface DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillm
   readonly setParameterActions?: DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentSetParameterActions[] | cdktn.IResolvable;
 }
 
-export function dialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentToTerraform(struct?: DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentOutputReference | DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillment): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    return_partial_responses: cdktn.booleanToTerraform(struct!.returnPartialResponses),
-    tag: cdktn.stringToTerraform(struct!.tag),
-    webhook: cdktn.stringToTerraform(struct!.webhook),
-    conditional_cases: cdktn.listMapper(dialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentConditionalCasesToTerraform, true)(struct!.conditionalCases),
-    messages: cdktn.listMapper(dialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesToTerraform, true)(struct!.messages),
-    set_parameter_actions: cdktn.listMapper(dialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentSetParameterActionsToTerraform, true)(struct!.setParameterActions),
-  }
+export function dialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentToTerraform(struct?: DialogflowCxPageEntryFulfillmentOutputReference | DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillment): any {
+  return dialogflowCxPageEntryFulfillmentToTerraform(struct);
 }
 
-
-export function dialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentToHclTerraform(struct?: DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentOutputReference | DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillment): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    return_partial_responses: {
-      value: cdktn.booleanToHclTerraform(struct!.returnPartialResponses),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    tag: {
-      value: cdktn.stringToHclTerraform(struct!.tag),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    webhook: {
-      value: cdktn.stringToHclTerraform(struct!.webhook),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    conditional_cases: {
-      value: cdktn.listMapperHcl(dialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentConditionalCasesToHclTerraform, true)(struct!.conditionalCases),
-      isBlock: true,
-      type: "list",
-      storageClassType: "DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentConditionalCasesList",
-    },
-    messages: {
-      value: cdktn.listMapperHcl(dialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesToHclTerraform, true)(struct!.messages),
-      isBlock: true,
-      type: "list",
-      storageClassType: "DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesList",
-    },
-    set_parameter_actions: {
-      value: cdktn.listMapperHcl(dialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentSetParameterActionsToHclTerraform, true)(struct!.setParameterActions),
-      isBlock: true,
-      type: "list",
-      storageClassType: "DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentSetParameterActionsList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillment | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._returnPartialResponses !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.returnPartialResponses = this._returnPartialResponses;
-    }
-    if (this._tag !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.tag = this._tag;
-    }
-    if (this._webhook !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.webhook = this._webhook;
-    }
-    if (this._conditionalCases?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.conditionalCases = this._conditionalCases?.internalValue;
-    }
-    if (this._messages?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.messages = this._messages?.internalValue;
-    }
-    if (this._setParameterActions?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.setParameterActions = this._setParameterActions?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillment | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._returnPartialResponses = undefined;
-      this._tag = undefined;
-      this._webhook = undefined;
-      this._conditionalCases.internalValue = undefined;
-      this._messages.internalValue = undefined;
-      this._setParameterActions.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._returnPartialResponses = value.returnPartialResponses;
-      this._tag = value.tag;
-      this._webhook = value.webhook;
-      this._conditionalCases.internalValue = value.conditionalCases;
-      this._messages.internalValue = value.messages;
-      this._setParameterActions.internalValue = value.setParameterActions;
-    }
-  }
-
-  // return_partial_responses - computed: false, optional: true, required: false
-  private _returnPartialResponses?: boolean | cdktn.IResolvable; 
-  public get returnPartialResponses() {
-    return this.getBooleanAttribute('return_partial_responses');
-  }
-  public set returnPartialResponses(value: boolean | cdktn.IResolvable) {
-    this._returnPartialResponses = value;
-  }
-  public resetReturnPartialResponses() {
-    this._returnPartialResponses = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get returnPartialResponsesInput() {
-    return this._returnPartialResponses;
-  }
-
-  // tag - computed: false, optional: true, required: false
-  private _tag?: string; 
-  public get tag() {
-    return this.getStringAttribute('tag');
-  }
-  public set tag(value: string) {
-    this._tag = value;
-  }
-  public resetTag() {
-    this._tag = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get tagInput() {
-    return this._tag;
-  }
-
-  // webhook - computed: false, optional: true, required: false
-  private _webhook?: string; 
-  public get webhook() {
-    return this.getStringAttribute('webhook');
-  }
-  public set webhook(value: string) {
-    this._webhook = value;
-  }
-  public resetWebhook() {
-    this._webhook = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get webhookInput() {
-    return this._webhook;
-  }
-
-  // conditional_cases - computed: false, optional: true, required: false
-  private _conditionalCases = new DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentConditionalCasesList(this, "conditional_cases", false);
-  public get conditionalCases() {
-    return this._conditionalCases;
-  }
-  public putConditionalCases(value: DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentConditionalCases[] | cdktn.IResolvable) {
-    this._conditionalCases.internalValue = value;
-  }
-  public resetConditionalCases() {
-    this._conditionalCases.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get conditionalCasesInput() {
-    return this._conditionalCases.internalValue;
-  }
-
-  // messages - computed: false, optional: true, required: false
-  private _messages = new DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessagesList(this, "messages", false);
-  public get messages() {
-    return this._messages;
-  }
-  public putMessages(value: DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentMessages[] | cdktn.IResolvable) {
-    this._messages.internalValue = value;
-  }
-  public resetMessages() {
-    this._messages.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get messagesInput() {
-    return this._messages.internalValue;
-  }
-
-  // set_parameter_actions - computed: false, optional: true, required: false
-  private _setParameterActions = new DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentSetParameterActionsList(this, "set_parameter_actions", false);
-  public get setParameterActions() {
-    return this._setParameterActions;
-  }
-  public putSetParameterActions(value: DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentSetParameterActions[] | cdktn.IResolvable) {
-    this._setParameterActions.internalValue = value;
-  }
-  public resetSetParameterActions() {
-    this._setParameterActions.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get setParameterActionsInput() {
-    return this._setParameterActions.internalValue;
-  }
+export function dialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentToHclTerraform(struct?: DialogflowCxPageEntryFulfillmentOutputReference | DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillment): any {
+  return dialogflowCxPageEntryFulfillmentToHclTerraform(struct);
 }
 export interface DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentConditionalCases {
   /**
@@ -5207,113 +2517,11 @@ export interface DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlers
 }
 
 export function dialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentConditionalCasesToTerraform(struct?: DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentConditionalCases | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    cases: cdktn.stringToTerraform(struct!.cases),
-  }
+  return dialogflowCxPageEntryFulfillmentConditionalCasesToTerraform(struct);
 }
-
 
 export function dialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentConditionalCasesToHclTerraform(struct?: DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentConditionalCases | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    cases: {
-      value: cdktn.stringToHclTerraform(struct!.cases),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentConditionalCasesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentConditionalCases | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._cases !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.cases = this._cases;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentConditionalCases | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._cases = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._cases = value.cases;
-    }
-  }
-
-  // cases - computed: false, optional: true, required: false
-  private _cases?: string; 
-  public get cases() {
-    return this.getStringAttribute('cases');
-  }
-  public set cases(value: string) {
-    this._cases = value;
-  }
-  public resetCases() {
-    this._cases = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get casesInput() {
-    return this._cases;
-  }
-}
-
-export class DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentConditionalCasesList extends cdktn.ComplexList {
-  public internalValue? : DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentConditionalCases[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentConditionalCasesOutputReference {
-    return new DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentConditionalCasesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dialogflowCxPageEntryFulfillmentConditionalCasesToHclTerraform(struct);
 }
 export interface DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesConversationSuccess {
   /**
@@ -5324,82 +2532,12 @@ export interface DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlers
   readonly metadata?: string;
 }
 
-export function dialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesConversationSuccessToTerraform(struct?: DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesConversationSuccessOutputReference | DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesConversationSuccess): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    metadata: cdktn.stringToTerraform(struct!.metadata),
-  }
+export function dialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesConversationSuccessToTerraform(struct?: DialogflowCxPageEntryFulfillmentMessagesLiveAgentHandoffOutputReference | DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesConversationSuccess): any {
+  return dialogflowCxPageEntryFulfillmentMessagesLiveAgentHandoffToTerraform(struct);
 }
 
-
-export function dialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesConversationSuccessToHclTerraform(struct?: DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesConversationSuccessOutputReference | DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesConversationSuccess): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    metadata: {
-      value: cdktn.stringToHclTerraform(struct!.metadata),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesConversationSuccessOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesConversationSuccess | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._metadata !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.metadata = this._metadata;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesConversationSuccess | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._metadata = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._metadata = value.metadata;
-    }
-  }
-
-  // metadata - computed: false, optional: true, required: false
-  private _metadata?: string; 
-  public get metadata() {
-    return this.getStringAttribute('metadata');
-  }
-  public set metadata(value: string) {
-    this._metadata = value;
-  }
-  public resetMetadata() {
-    this._metadata = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get metadataInput() {
-    return this._metadata;
-  }
+export function dialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesConversationSuccessToHclTerraform(struct?: DialogflowCxPageEntryFulfillmentMessagesLiveAgentHandoffOutputReference | DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesConversationSuccess): any {
+  return dialogflowCxPageEntryFulfillmentMessagesLiveAgentHandoffToHclTerraform(struct);
 }
 export interface DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesLiveAgentHandoff {
   /**
@@ -5410,82 +2548,12 @@ export interface DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlers
   readonly metadata?: string;
 }
 
-export function dialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesLiveAgentHandoffToTerraform(struct?: DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesLiveAgentHandoffOutputReference | DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesLiveAgentHandoff): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    metadata: cdktn.stringToTerraform(struct!.metadata),
-  }
+export function dialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesLiveAgentHandoffToTerraform(struct?: DialogflowCxPageEntryFulfillmentMessagesLiveAgentHandoffOutputReference | DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesLiveAgentHandoff): any {
+  return dialogflowCxPageEntryFulfillmentMessagesLiveAgentHandoffToTerraform(struct);
 }
 
-
-export function dialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesLiveAgentHandoffToHclTerraform(struct?: DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesLiveAgentHandoffOutputReference | DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesLiveAgentHandoff): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    metadata: {
-      value: cdktn.stringToHclTerraform(struct!.metadata),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesLiveAgentHandoffOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesLiveAgentHandoff | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._metadata !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.metadata = this._metadata;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesLiveAgentHandoff | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._metadata = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._metadata = value.metadata;
-    }
-  }
-
-  // metadata - computed: false, optional: true, required: false
-  private _metadata?: string; 
-  public get metadata() {
-    return this.getStringAttribute('metadata');
-  }
-  public set metadata(value: string) {
-    this._metadata = value;
-  }
-  public resetMetadata() {
-    this._metadata = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get metadataInput() {
-    return this._metadata;
-  }
+export function dialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesLiveAgentHandoffToHclTerraform(struct?: DialogflowCxPageEntryFulfillmentMessagesLiveAgentHandoffOutputReference | DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesLiveAgentHandoff): any {
+  return dialogflowCxPageEntryFulfillmentMessagesLiveAgentHandoffToHclTerraform(struct);
 }
 export interface DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesOutputAudioText {
   /**
@@ -5502,116 +2570,12 @@ export interface DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlers
   readonly text?: string;
 }
 
-export function dialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesOutputAudioTextToTerraform(struct?: DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesOutputAudioTextOutputReference | DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesOutputAudioText): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    ssml: cdktn.stringToTerraform(struct!.ssml),
-    text: cdktn.stringToTerraform(struct!.text),
-  }
+export function dialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesOutputAudioTextToTerraform(struct?: DialogflowCxPageEntryFulfillmentMessagesOutputAudioTextOutputReference | DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesOutputAudioText): any {
+  return dialogflowCxPageEntryFulfillmentMessagesOutputAudioTextToTerraform(struct);
 }
 
-
-export function dialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesOutputAudioTextToHclTerraform(struct?: DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesOutputAudioTextOutputReference | DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesOutputAudioText): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    ssml: {
-      value: cdktn.stringToHclTerraform(struct!.ssml),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    text: {
-      value: cdktn.stringToHclTerraform(struct!.text),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesOutputAudioTextOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesOutputAudioText | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._ssml !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.ssml = this._ssml;
-    }
-    if (this._text !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.text = this._text;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesOutputAudioText | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._ssml = undefined;
-      this._text = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._ssml = value.ssml;
-      this._text = value.text;
-    }
-  }
-
-  // allow_playback_interruption - computed: true, optional: false, required: false
-  public get allowPlaybackInterruption() {
-    return this.getBooleanAttribute('allow_playback_interruption');
-  }
-
-  // ssml - computed: false, optional: true, required: false
-  private _ssml?: string; 
-  public get ssml() {
-    return this.getStringAttribute('ssml');
-  }
-  public set ssml(value: string) {
-    this._ssml = value;
-  }
-  public resetSsml() {
-    this._ssml = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get ssmlInput() {
-    return this._ssml;
-  }
-
-  // text - computed: false, optional: true, required: false
-  private _text?: string; 
-  public get text() {
-    return this.getStringAttribute('text');
-  }
-  public set text(value: string) {
-    this._text = value;
-  }
-  public resetText() {
-    this._text = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get textInput() {
-    return this._text;
-  }
+export function dialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesOutputAudioTextToHclTerraform(struct?: DialogflowCxPageEntryFulfillmentMessagesOutputAudioTextOutputReference | DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesOutputAudioText): any {
+  return dialogflowCxPageEntryFulfillmentMessagesOutputAudioTextToHclTerraform(struct);
 }
 export interface DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesPlayAudio {
   /**
@@ -5622,84 +2586,12 @@ export interface DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlers
   readonly audioUri: string;
 }
 
-export function dialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesPlayAudioToTerraform(struct?: DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesPlayAudioOutputReference | DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesPlayAudio): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    audio_uri: cdktn.stringToTerraform(struct!.audioUri),
-  }
+export function dialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesPlayAudioToTerraform(struct?: DialogflowCxPageEntryFulfillmentMessagesPlayAudioOutputReference | DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesPlayAudio): any {
+  return dialogflowCxPageEntryFulfillmentMessagesPlayAudioToTerraform(struct);
 }
 
-
-export function dialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesPlayAudioToHclTerraform(struct?: DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesPlayAudioOutputReference | DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesPlayAudio): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    audio_uri: {
-      value: cdktn.stringToHclTerraform(struct!.audioUri),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesPlayAudioOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesPlayAudio | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._audioUri !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.audioUri = this._audioUri;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesPlayAudio | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._audioUri = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._audioUri = value.audioUri;
-    }
-  }
-
-  // allow_playback_interruption - computed: true, optional: false, required: false
-  public get allowPlaybackInterruption() {
-    return this.getBooleanAttribute('allow_playback_interruption');
-  }
-
-  // audio_uri - computed: false, optional: false, required: true
-  private _audioUri?: string; 
-  public get audioUri() {
-    return this.getStringAttribute('audio_uri');
-  }
-  public set audioUri(value: string) {
-    this._audioUri = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get audioUriInput() {
-    return this._audioUri;
-  }
+export function dialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesPlayAudioToHclTerraform(struct?: DialogflowCxPageEntryFulfillmentMessagesPlayAudioOutputReference | DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesPlayAudio): any {
+  return dialogflowCxPageEntryFulfillmentMessagesPlayAudioToHclTerraform(struct);
 }
 export interface DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesTelephonyTransferCall {
   /**
@@ -5710,79 +2602,12 @@ export interface DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlers
   readonly phoneNumber: string;
 }
 
-export function dialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesTelephonyTransferCallToTerraform(struct?: DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesTelephonyTransferCallOutputReference | DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesTelephonyTransferCall): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    phone_number: cdktn.stringToTerraform(struct!.phoneNumber),
-  }
+export function dialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesTelephonyTransferCallToTerraform(struct?: DialogflowCxPageEntryFulfillmentMessagesTelephonyTransferCallOutputReference | DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesTelephonyTransferCall): any {
+  return dialogflowCxPageEntryFulfillmentMessagesTelephonyTransferCallToTerraform(struct);
 }
 
-
-export function dialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesTelephonyTransferCallToHclTerraform(struct?: DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesTelephonyTransferCallOutputReference | DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesTelephonyTransferCall): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    phone_number: {
-      value: cdktn.stringToHclTerraform(struct!.phoneNumber),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesTelephonyTransferCallOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesTelephonyTransferCall | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._phoneNumber !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.phoneNumber = this._phoneNumber;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesTelephonyTransferCall | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._phoneNumber = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._phoneNumber = value.phoneNumber;
-    }
-  }
-
-  // phone_number - computed: false, optional: false, required: true
-  private _phoneNumber?: string; 
-  public get phoneNumber() {
-    return this.getStringAttribute('phone_number');
-  }
-  public set phoneNumber(value: string) {
-    this._phoneNumber = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get phoneNumberInput() {
-    return this._phoneNumber;
-  }
+export function dialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesTelephonyTransferCallToHclTerraform(struct?: DialogflowCxPageEntryFulfillmentMessagesTelephonyTransferCallOutputReference | DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesTelephonyTransferCall): any {
+  return dialogflowCxPageEntryFulfillmentMessagesTelephonyTransferCallToHclTerraform(struct);
 }
 export interface DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesText {
   /**
@@ -5793,87 +2618,12 @@ export interface DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlers
   readonly text?: string[];
 }
 
-export function dialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesTextToTerraform(struct?: DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesTextOutputReference | DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesText): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    text: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.text),
-  }
+export function dialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesTextToTerraform(struct?: DialogflowCxPageEntryFulfillmentMessagesTextOutputReference | DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesText): any {
+  return dialogflowCxPageEntryFulfillmentMessagesTextToTerraform(struct);
 }
 
-
-export function dialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesTextToHclTerraform(struct?: DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesTextOutputReference | DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesText): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    text: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.text),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesTextOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesText | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._text !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.text = this._text;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesText | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._text = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._text = value.text;
-    }
-  }
-
-  // allow_playback_interruption - computed: true, optional: false, required: false
-  public get allowPlaybackInterruption() {
-    return this.getBooleanAttribute('allow_playback_interruption');
-  }
-
-  // text - computed: false, optional: true, required: false
-  private _text?: string[]; 
-  public get text() {
-    return this.getListAttribute('text');
-  }
-  public set text(value: string[]) {
-    this._text = value;
-  }
-  public resetText() {
-    this._text = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get textInput() {
-    return this._text;
-  }
+export function dialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesTextToHclTerraform(struct?: DialogflowCxPageEntryFulfillmentMessagesTextOutputReference | DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesText): any {
+  return dialogflowCxPageEntryFulfillmentMessagesTextToHclTerraform(struct);
 }
 export interface DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessages {
   /**
@@ -5927,316 +2677,11 @@ export interface DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlers
 }
 
 export function dialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesToTerraform(struct?: DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessages | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    channel: cdktn.stringToTerraform(struct!.channel),
-    payload: cdktn.stringToTerraform(struct!.payload),
-    conversation_success: dialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesConversationSuccessToTerraform(struct!.conversationSuccess),
-    live_agent_handoff: dialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesLiveAgentHandoffToTerraform(struct!.liveAgentHandoff),
-    output_audio_text: dialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesOutputAudioTextToTerraform(struct!.outputAudioText),
-    play_audio: dialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesPlayAudioToTerraform(struct!.playAudio),
-    telephony_transfer_call: dialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesTelephonyTransferCallToTerraform(struct!.telephonyTransferCall),
-    text: dialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesTextToTerraform(struct!.text),
-  }
+  return dialogflowCxPageEntryFulfillmentMessagesToTerraform(struct);
 }
-
 
 export function dialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesToHclTerraform(struct?: DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessages | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    channel: {
-      value: cdktn.stringToHclTerraform(struct!.channel),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    payload: {
-      value: cdktn.stringToHclTerraform(struct!.payload),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    conversation_success: {
-      value: dialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesConversationSuccessToHclTerraform(struct!.conversationSuccess),
-      isBlock: true,
-      type: "list",
-      storageClassType: "DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesConversationSuccessList",
-    },
-    live_agent_handoff: {
-      value: dialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesLiveAgentHandoffToHclTerraform(struct!.liveAgentHandoff),
-      isBlock: true,
-      type: "list",
-      storageClassType: "DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesLiveAgentHandoffList",
-    },
-    output_audio_text: {
-      value: dialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesOutputAudioTextToHclTerraform(struct!.outputAudioText),
-      isBlock: true,
-      type: "list",
-      storageClassType: "DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesOutputAudioTextList",
-    },
-    play_audio: {
-      value: dialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesPlayAudioToHclTerraform(struct!.playAudio),
-      isBlock: true,
-      type: "list",
-      storageClassType: "DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesPlayAudioList",
-    },
-    telephony_transfer_call: {
-      value: dialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesTelephonyTransferCallToHclTerraform(struct!.telephonyTransferCall),
-      isBlock: true,
-      type: "list",
-      storageClassType: "DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesTelephonyTransferCallList",
-    },
-    text: {
-      value: dialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesTextToHclTerraform(struct!.text),
-      isBlock: true,
-      type: "list",
-      storageClassType: "DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesTextList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessages | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._channel !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.channel = this._channel;
-    }
-    if (this._payload !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.payload = this._payload;
-    }
-    if (this._conversationSuccess?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.conversationSuccess = this._conversationSuccess?.internalValue;
-    }
-    if (this._liveAgentHandoff?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.liveAgentHandoff = this._liveAgentHandoff?.internalValue;
-    }
-    if (this._outputAudioText?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.outputAudioText = this._outputAudioText?.internalValue;
-    }
-    if (this._playAudio?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.playAudio = this._playAudio?.internalValue;
-    }
-    if (this._telephonyTransferCall?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.telephonyTransferCall = this._telephonyTransferCall?.internalValue;
-    }
-    if (this._text?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.text = this._text?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessages | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._channel = undefined;
-      this._payload = undefined;
-      this._conversationSuccess.internalValue = undefined;
-      this._liveAgentHandoff.internalValue = undefined;
-      this._outputAudioText.internalValue = undefined;
-      this._playAudio.internalValue = undefined;
-      this._telephonyTransferCall.internalValue = undefined;
-      this._text.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._channel = value.channel;
-      this._payload = value.payload;
-      this._conversationSuccess.internalValue = value.conversationSuccess;
-      this._liveAgentHandoff.internalValue = value.liveAgentHandoff;
-      this._outputAudioText.internalValue = value.outputAudioText;
-      this._playAudio.internalValue = value.playAudio;
-      this._telephonyTransferCall.internalValue = value.telephonyTransferCall;
-      this._text.internalValue = value.text;
-    }
-  }
-
-  // channel - computed: false, optional: true, required: false
-  private _channel?: string; 
-  public get channel() {
-    return this.getStringAttribute('channel');
-  }
-  public set channel(value: string) {
-    this._channel = value;
-  }
-  public resetChannel() {
-    this._channel = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get channelInput() {
-    return this._channel;
-  }
-
-  // payload - computed: false, optional: true, required: false
-  private _payload?: string; 
-  public get payload() {
-    return this.getStringAttribute('payload');
-  }
-  public set payload(value: string) {
-    this._payload = value;
-  }
-  public resetPayload() {
-    this._payload = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get payloadInput() {
-    return this._payload;
-  }
-
-  // conversation_success - computed: false, optional: true, required: false
-  private _conversationSuccess = new DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesConversationSuccessOutputReference(this, "conversation_success");
-  public get conversationSuccess() {
-    return this._conversationSuccess;
-  }
-  public putConversationSuccess(value: DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesConversationSuccess) {
-    this._conversationSuccess.internalValue = value;
-  }
-  public resetConversationSuccess() {
-    this._conversationSuccess.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get conversationSuccessInput() {
-    return this._conversationSuccess.internalValue;
-  }
-
-  // live_agent_handoff - computed: false, optional: true, required: false
-  private _liveAgentHandoff = new DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesLiveAgentHandoffOutputReference(this, "live_agent_handoff");
-  public get liveAgentHandoff() {
-    return this._liveAgentHandoff;
-  }
-  public putLiveAgentHandoff(value: DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesLiveAgentHandoff) {
-    this._liveAgentHandoff.internalValue = value;
-  }
-  public resetLiveAgentHandoff() {
-    this._liveAgentHandoff.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get liveAgentHandoffInput() {
-    return this._liveAgentHandoff.internalValue;
-  }
-
-  // output_audio_text - computed: false, optional: true, required: false
-  private _outputAudioText = new DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesOutputAudioTextOutputReference(this, "output_audio_text");
-  public get outputAudioText() {
-    return this._outputAudioText;
-  }
-  public putOutputAudioText(value: DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesOutputAudioText) {
-    this._outputAudioText.internalValue = value;
-  }
-  public resetOutputAudioText() {
-    this._outputAudioText.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get outputAudioTextInput() {
-    return this._outputAudioText.internalValue;
-  }
-
-  // play_audio - computed: false, optional: true, required: false
-  private _playAudio = new DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesPlayAudioOutputReference(this, "play_audio");
-  public get playAudio() {
-    return this._playAudio;
-  }
-  public putPlayAudio(value: DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesPlayAudio) {
-    this._playAudio.internalValue = value;
-  }
-  public resetPlayAudio() {
-    this._playAudio.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get playAudioInput() {
-    return this._playAudio.internalValue;
-  }
-
-  // telephony_transfer_call - computed: false, optional: true, required: false
-  private _telephonyTransferCall = new DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesTelephonyTransferCallOutputReference(this, "telephony_transfer_call");
-  public get telephonyTransferCall() {
-    return this._telephonyTransferCall;
-  }
-  public putTelephonyTransferCall(value: DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesTelephonyTransferCall) {
-    this._telephonyTransferCall.internalValue = value;
-  }
-  public resetTelephonyTransferCall() {
-    this._telephonyTransferCall.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get telephonyTransferCallInput() {
-    return this._telephonyTransferCall.internalValue;
-  }
-
-  // text - computed: false, optional: true, required: false
-  private _text = new DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesTextOutputReference(this, "text");
-  public get text() {
-    return this._text;
-  }
-  public putText(value: DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesText) {
-    this._text.internalValue = value;
-  }
-  public resetText() {
-    this._text.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get textInput() {
-    return this._text.internalValue;
-  }
-}
-
-export class DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesList extends cdktn.ComplexList {
-  public internalValue? : DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessages[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesOutputReference {
-    return new DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dialogflowCxPageEntryFulfillmentMessagesToHclTerraform(struct);
 }
 export interface DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentSetParameterActions {
   /**
@@ -6254,142 +2699,11 @@ export interface DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlers
 }
 
 export function dialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentSetParameterActionsToTerraform(struct?: DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentSetParameterActions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    parameter: cdktn.stringToTerraform(struct!.parameter),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return dialogflowCxPageEntryFulfillmentSetParameterActionsToTerraform(struct);
 }
-
 
 export function dialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentSetParameterActionsToHclTerraform(struct?: DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentSetParameterActions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    parameter: {
-      value: cdktn.stringToHclTerraform(struct!.parameter),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentSetParameterActionsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentSetParameterActions | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._parameter !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.parameter = this._parameter;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentSetParameterActions | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._parameter = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._parameter = value.parameter;
-      this._value = value.value;
-    }
-  }
-
-  // parameter - computed: false, optional: true, required: false
-  private _parameter?: string; 
-  public get parameter() {
-    return this.getStringAttribute('parameter');
-  }
-  public set parameter(value: string) {
-    this._parameter = value;
-  }
-  public resetParameter() {
-    this._parameter = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get parameterInput() {
-    return this._parameter;
-  }
-
-  // value - computed: false, optional: true, required: false
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  public resetValue() {
-    this._value = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentSetParameterActionsList extends cdktn.ComplexList {
-  public internalValue? : DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentSetParameterActions[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentSetParameterActionsOutputReference {
-    return new DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentSetParameterActionsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dialogflowCxPageEntryFulfillmentSetParameterActionsToHclTerraform(struct);
 }
 export interface DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillment {
   /**
@@ -6430,227 +2744,12 @@ export interface DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlers
   readonly setParameterActions?: DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentSetParameterActions[] | cdktn.IResolvable;
 }
 
-export function dialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentToTerraform(struct?: DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentOutputReference | DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillment): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    return_partial_responses: cdktn.booleanToTerraform(struct!.returnPartialResponses),
-    tag: cdktn.stringToTerraform(struct!.tag),
-    webhook: cdktn.stringToTerraform(struct!.webhook),
-    conditional_cases: cdktn.listMapper(dialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentConditionalCasesToTerraform, true)(struct!.conditionalCases),
-    messages: cdktn.listMapper(dialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesToTerraform, true)(struct!.messages),
-    set_parameter_actions: cdktn.listMapper(dialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentSetParameterActionsToTerraform, true)(struct!.setParameterActions),
-  }
+export function dialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentToTerraform(struct?: DialogflowCxPageEntryFulfillmentOutputReference | DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillment): any {
+  return dialogflowCxPageEntryFulfillmentToTerraform(struct);
 }
 
-
-export function dialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentToHclTerraform(struct?: DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentOutputReference | DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillment): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    return_partial_responses: {
-      value: cdktn.booleanToHclTerraform(struct!.returnPartialResponses),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    tag: {
-      value: cdktn.stringToHclTerraform(struct!.tag),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    webhook: {
-      value: cdktn.stringToHclTerraform(struct!.webhook),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    conditional_cases: {
-      value: cdktn.listMapperHcl(dialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentConditionalCasesToHclTerraform, true)(struct!.conditionalCases),
-      isBlock: true,
-      type: "list",
-      storageClassType: "DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentConditionalCasesList",
-    },
-    messages: {
-      value: cdktn.listMapperHcl(dialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesToHclTerraform, true)(struct!.messages),
-      isBlock: true,
-      type: "list",
-      storageClassType: "DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesList",
-    },
-    set_parameter_actions: {
-      value: cdktn.listMapperHcl(dialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentSetParameterActionsToHclTerraform, true)(struct!.setParameterActions),
-      isBlock: true,
-      type: "list",
-      storageClassType: "DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentSetParameterActionsList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillment | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._returnPartialResponses !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.returnPartialResponses = this._returnPartialResponses;
-    }
-    if (this._tag !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.tag = this._tag;
-    }
-    if (this._webhook !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.webhook = this._webhook;
-    }
-    if (this._conditionalCases?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.conditionalCases = this._conditionalCases?.internalValue;
-    }
-    if (this._messages?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.messages = this._messages?.internalValue;
-    }
-    if (this._setParameterActions?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.setParameterActions = this._setParameterActions?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillment | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._returnPartialResponses = undefined;
-      this._tag = undefined;
-      this._webhook = undefined;
-      this._conditionalCases.internalValue = undefined;
-      this._messages.internalValue = undefined;
-      this._setParameterActions.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._returnPartialResponses = value.returnPartialResponses;
-      this._tag = value.tag;
-      this._webhook = value.webhook;
-      this._conditionalCases.internalValue = value.conditionalCases;
-      this._messages.internalValue = value.messages;
-      this._setParameterActions.internalValue = value.setParameterActions;
-    }
-  }
-
-  // return_partial_responses - computed: false, optional: true, required: false
-  private _returnPartialResponses?: boolean | cdktn.IResolvable; 
-  public get returnPartialResponses() {
-    return this.getBooleanAttribute('return_partial_responses');
-  }
-  public set returnPartialResponses(value: boolean | cdktn.IResolvable) {
-    this._returnPartialResponses = value;
-  }
-  public resetReturnPartialResponses() {
-    this._returnPartialResponses = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get returnPartialResponsesInput() {
-    return this._returnPartialResponses;
-  }
-
-  // tag - computed: false, optional: true, required: false
-  private _tag?: string; 
-  public get tag() {
-    return this.getStringAttribute('tag');
-  }
-  public set tag(value: string) {
-    this._tag = value;
-  }
-  public resetTag() {
-    this._tag = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get tagInput() {
-    return this._tag;
-  }
-
-  // webhook - computed: false, optional: true, required: false
-  private _webhook?: string; 
-  public get webhook() {
-    return this.getStringAttribute('webhook');
-  }
-  public set webhook(value: string) {
-    this._webhook = value;
-  }
-  public resetWebhook() {
-    this._webhook = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get webhookInput() {
-    return this._webhook;
-  }
-
-  // conditional_cases - computed: false, optional: true, required: false
-  private _conditionalCases = new DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentConditionalCasesList(this, "conditional_cases", false);
-  public get conditionalCases() {
-    return this._conditionalCases;
-  }
-  public putConditionalCases(value: DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentConditionalCases[] | cdktn.IResolvable) {
-    this._conditionalCases.internalValue = value;
-  }
-  public resetConditionalCases() {
-    this._conditionalCases.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get conditionalCasesInput() {
-    return this._conditionalCases.internalValue;
-  }
-
-  // messages - computed: false, optional: true, required: false
-  private _messages = new DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessagesList(this, "messages", false);
-  public get messages() {
-    return this._messages;
-  }
-  public putMessages(value: DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentMessages[] | cdktn.IResolvable) {
-    this._messages.internalValue = value;
-  }
-  public resetMessages() {
-    this._messages.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get messagesInput() {
-    return this._messages.internalValue;
-  }
-
-  // set_parameter_actions - computed: false, optional: true, required: false
-  private _setParameterActions = new DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentSetParameterActionsList(this, "set_parameter_actions", false);
-  public get setParameterActions() {
-    return this._setParameterActions;
-  }
-  public putSetParameterActions(value: DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentSetParameterActions[] | cdktn.IResolvable) {
-    this._setParameterActions.internalValue = value;
-  }
-  public resetSetParameterActions() {
-    this._setParameterActions.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get setParameterActionsInput() {
-    return this._setParameterActions.internalValue;
-  }
+export function dialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentToHclTerraform(struct?: DialogflowCxPageEntryFulfillmentOutputReference | DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillment): any {
+  return dialogflowCxPageEntryFulfillmentToHclTerraform(struct);
 }
 export interface DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlers {
   /**
@@ -6682,205 +2781,11 @@ export interface DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlers
 }
 
 export function dialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersToTerraform(struct?: DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlers | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    event: cdktn.stringToTerraform(struct!.event),
-    target_flow: cdktn.stringToTerraform(struct!.targetFlow),
-    target_page: cdktn.stringToTerraform(struct!.targetPage),
-    trigger_fulfillment: dialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentToTerraform(struct!.triggerFulfillment),
-  }
+  return dialogflowCxPageEventHandlersToTerraform(struct);
 }
-
 
 export function dialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersToHclTerraform(struct?: DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlers | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    event: {
-      value: cdktn.stringToHclTerraform(struct!.event),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    target_flow: {
-      value: cdktn.stringToHclTerraform(struct!.targetFlow),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    target_page: {
-      value: cdktn.stringToHclTerraform(struct!.targetPage),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    trigger_fulfillment: {
-      value: dialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentToHclTerraform(struct!.triggerFulfillment),
-      isBlock: true,
-      type: "list",
-      storageClassType: "DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlers | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._event !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.event = this._event;
-    }
-    if (this._targetFlow !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.targetFlow = this._targetFlow;
-    }
-    if (this._targetPage !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.targetPage = this._targetPage;
-    }
-    if (this._triggerFulfillment?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.triggerFulfillment = this._triggerFulfillment?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlers | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._event = undefined;
-      this._targetFlow = undefined;
-      this._targetPage = undefined;
-      this._triggerFulfillment.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._event = value.event;
-      this._targetFlow = value.targetFlow;
-      this._targetPage = value.targetPage;
-      this._triggerFulfillment.internalValue = value.triggerFulfillment;
-    }
-  }
-
-  // event - computed: false, optional: true, required: false
-  private _event?: string; 
-  public get event() {
-    return this.getStringAttribute('event');
-  }
-  public set event(value: string) {
-    this._event = value;
-  }
-  public resetEvent() {
-    this._event = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get eventInput() {
-    return this._event;
-  }
-
-  // name - computed: true, optional: false, required: false
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-
-  // target_flow - computed: false, optional: true, required: false
-  private _targetFlow?: string; 
-  public get targetFlow() {
-    return this.getStringAttribute('target_flow');
-  }
-  public set targetFlow(value: string) {
-    this._targetFlow = value;
-  }
-  public resetTargetFlow() {
-    this._targetFlow = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get targetFlowInput() {
-    return this._targetFlow;
-  }
-
-  // target_page - computed: false, optional: true, required: false
-  private _targetPage?: string; 
-  public get targetPage() {
-    return this.getStringAttribute('target_page');
-  }
-  public set targetPage(value: string) {
-    this._targetPage = value;
-  }
-  public resetTargetPage() {
-    this._targetPage = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get targetPageInput() {
-    return this._targetPage;
-  }
-
-  // trigger_fulfillment - computed: false, optional: true, required: false
-  private _triggerFulfillment = new DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillmentOutputReference(this, "trigger_fulfillment");
-  public get triggerFulfillment() {
-    return this._triggerFulfillment;
-  }
-  public putTriggerFulfillment(value: DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersTriggerFulfillment) {
-    this._triggerFulfillment.internalValue = value;
-  }
-  public resetTriggerFulfillment() {
-    this._triggerFulfillment.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get triggerFulfillmentInput() {
-    return this._triggerFulfillment.internalValue;
-  }
-}
-
-export class DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersList extends cdktn.ComplexList {
-  public internalValue? : DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlers[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersOutputReference {
-    return new DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dialogflowCxPageEventHandlersToHclTerraform(struct);
 }
 export interface DialogflowCxPageFormParametersFillBehavior {
   /**
@@ -6903,8 +2808,8 @@ export function dialogflowCxPageFormParametersFillBehaviorToTerraform(struct?: D
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    initial_prompt_fulfillment: dialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentToTerraform(struct!.initialPromptFulfillment),
-    reprompt_event_handlers: cdktn.listMapper(dialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersToTerraform, true)(struct!.repromptEventHandlers),
+    initial_prompt_fulfillment: dialogflowCxPageEntryFulfillmentToTerraform(struct!.initialPromptFulfillment),
+    reprompt_event_handlers: cdktn.listMapper(dialogflowCxPageEventHandlersToTerraform, true)(struct!.repromptEventHandlers),
   }
 }
 
@@ -6916,16 +2821,16 @@ export function dialogflowCxPageFormParametersFillBehaviorToHclTerraform(struct?
   }
   const attrs = {
     initial_prompt_fulfillment: {
-      value: dialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentToHclTerraform(struct!.initialPromptFulfillment),
+      value: dialogflowCxPageEntryFulfillmentToHclTerraform(struct!.initialPromptFulfillment),
       isBlock: true,
       type: "list",
-      storageClassType: "DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentList",
+      storageClassType: "DialogflowCxPageEntryFulfillmentList",
     },
     reprompt_event_handlers: {
-      value: cdktn.listMapperHcl(dialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersToHclTerraform, true)(struct!.repromptEventHandlers),
+      value: cdktn.listMapperHcl(dialogflowCxPageEventHandlersToHclTerraform, true)(struct!.repromptEventHandlers),
       isBlock: true,
       type: "list",
-      storageClassType: "DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersList",
+      storageClassType: "DialogflowCxPageEventHandlersList",
     },
   };
 
@@ -6972,7 +2877,7 @@ export class DialogflowCxPageFormParametersFillBehaviorOutputReference extends c
   }
 
   // initial_prompt_fulfillment - computed: false, optional: true, required: false
-  private _initialPromptFulfillment = new DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillmentOutputReference(this, "initial_prompt_fulfillment");
+  private _initialPromptFulfillment = new DialogflowCxPageEntryFulfillmentOutputReference(this, "initial_prompt_fulfillment");
   public get initialPromptFulfillment() {
     return this._initialPromptFulfillment;
   }
@@ -6983,12 +2888,12 @@ export class DialogflowCxPageFormParametersFillBehaviorOutputReference extends c
     this._initialPromptFulfillment.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get initialPromptFulfillmentInput() {
+  public get initialPromptFulfillmentInput(): DialogflowCxPageFormParametersFillBehaviorInitialPromptFulfillment | undefined {
     return this._initialPromptFulfillment.internalValue;
   }
 
   // reprompt_event_handlers - computed: false, optional: true, required: false
-  private _repromptEventHandlers = new DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlersList(this, "reprompt_event_handlers", false);
+  private _repromptEventHandlers = new DialogflowCxPageEventHandlersList(this, "reprompt_event_handlers", false);
   public get repromptEventHandlers() {
     return this._repromptEventHandlers;
   }
@@ -6999,7 +2904,7 @@ export class DialogflowCxPageFormParametersFillBehaviorOutputReference extends c
     this._repromptEventHandlers.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get repromptEventHandlersInput() {
+  public get repromptEventHandlersInput(): DialogflowCxPageFormParametersFillBehaviorRepromptEventHandlers[] | cdktn.IResolvable | undefined {
     return this._repromptEventHandlers.internalValue;
   }
 }
@@ -7069,7 +2974,7 @@ export function dialogflowCxPageFormParametersToTerraform(struct?: DialogflowCxP
     is_list: cdktn.booleanToTerraform(struct!.isList),
     redact: cdktn.booleanToTerraform(struct!.redact),
     required: cdktn.booleanToTerraform(struct!.required),
-    advanced_settings: dialogflowCxPageFormParametersAdvancedSettingsToTerraform(struct!.advancedSettings),
+    advanced_settings: dialogflowCxPageAdvancedSettingsToTerraform(struct!.advancedSettings),
     fill_behavior: dialogflowCxPageFormParametersFillBehaviorToTerraform(struct!.fillBehavior),
   }
 }
@@ -7118,10 +3023,10 @@ export function dialogflowCxPageFormParametersToHclTerraform(struct?: Dialogflow
       storageClassType: "boolean",
     },
     advanced_settings: {
-      value: dialogflowCxPageFormParametersAdvancedSettingsToHclTerraform(struct!.advancedSettings),
+      value: dialogflowCxPageAdvancedSettingsToHclTerraform(struct!.advancedSettings),
       isBlock: true,
       type: "list",
-      storageClassType: "DialogflowCxPageFormParametersAdvancedSettingsList",
+      storageClassType: "DialogflowCxPageAdvancedSettingsList",
     },
     fill_behavior: {
       value: dialogflowCxPageFormParametersFillBehaviorToHclTerraform(struct!.fillBehavior),
@@ -7318,7 +3223,7 @@ export class DialogflowCxPageFormParametersOutputReference extends cdktn.Complex
   }
 
   // advanced_settings - computed: false, optional: true, required: false
-  private _advancedSettings = new DialogflowCxPageFormParametersAdvancedSettingsOutputReference(this, "advanced_settings");
+  private _advancedSettings = new DialogflowCxPageAdvancedSettingsOutputReference(this, "advanced_settings");
   public get advancedSettings() {
     return this._advancedSettings;
   }
@@ -7329,7 +3234,7 @@ export class DialogflowCxPageFormParametersOutputReference extends cdktn.Complex
     this._advancedSettings.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get advancedSettingsInput() {
+  public get advancedSettingsInput(): DialogflowCxPageFormParametersAdvancedSettings | undefined {
     return this._advancedSettings.internalValue;
   }
 
@@ -8392,113 +4297,11 @@ export interface DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentCon
 }
 
 export function dialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentConditionalCasesToTerraform(struct?: DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentConditionalCases | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    cases: cdktn.stringToTerraform(struct!.cases),
-  }
+  return dialogflowCxPageEntryFulfillmentConditionalCasesToTerraform(struct);
 }
-
 
 export function dialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentConditionalCasesToHclTerraform(struct?: DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentConditionalCases | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    cases: {
-      value: cdktn.stringToHclTerraform(struct!.cases),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentConditionalCasesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentConditionalCases | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._cases !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.cases = this._cases;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentConditionalCases | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._cases = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._cases = value.cases;
-    }
-  }
-
-  // cases - computed: false, optional: true, required: false
-  private _cases?: string; 
-  public get cases() {
-    return this.getStringAttribute('cases');
-  }
-  public set cases(value: string) {
-    this._cases = value;
-  }
-  public resetCases() {
-    this._cases = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get casesInput() {
-    return this._cases;
-  }
-}
-
-export class DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentConditionalCasesList extends cdktn.ComplexList {
-  public internalValue? : DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentConditionalCases[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentConditionalCasesOutputReference {
-    return new DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentConditionalCasesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dialogflowCxPageEntryFulfillmentConditionalCasesToHclTerraform(struct);
 }
 export interface DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesEndInteraction {
 }
@@ -8740,82 +4543,12 @@ export interface DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMes
   readonly metadata?: string;
 }
 
-export function dialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesConversationSuccessToTerraform(struct?: DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesConversationSuccessOutputReference | DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesConversationSuccess): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    metadata: cdktn.stringToTerraform(struct!.metadata),
-  }
+export function dialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesConversationSuccessToTerraform(struct?: DialogflowCxPageEntryFulfillmentMessagesLiveAgentHandoffOutputReference | DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesConversationSuccess): any {
+  return dialogflowCxPageEntryFulfillmentMessagesLiveAgentHandoffToTerraform(struct);
 }
 
-
-export function dialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesConversationSuccessToHclTerraform(struct?: DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesConversationSuccessOutputReference | DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesConversationSuccess): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    metadata: {
-      value: cdktn.stringToHclTerraform(struct!.metadata),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesConversationSuccessOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesConversationSuccess | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._metadata !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.metadata = this._metadata;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesConversationSuccess | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._metadata = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._metadata = value.metadata;
-    }
-  }
-
-  // metadata - computed: false, optional: true, required: false
-  private _metadata?: string; 
-  public get metadata() {
-    return this.getStringAttribute('metadata');
-  }
-  public set metadata(value: string) {
-    this._metadata = value;
-  }
-  public resetMetadata() {
-    this._metadata = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get metadataInput() {
-    return this._metadata;
-  }
+export function dialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesConversationSuccessToHclTerraform(struct?: DialogflowCxPageEntryFulfillmentMessagesLiveAgentHandoffOutputReference | DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesConversationSuccess): any {
+  return dialogflowCxPageEntryFulfillmentMessagesLiveAgentHandoffToHclTerraform(struct);
 }
 export interface DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesKnowledgeInfoCard {
 }
@@ -8875,82 +4608,12 @@ export interface DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMes
   readonly metadata?: string;
 }
 
-export function dialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesLiveAgentHandoffToTerraform(struct?: DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesLiveAgentHandoffOutputReference | DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesLiveAgentHandoff): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    metadata: cdktn.stringToTerraform(struct!.metadata),
-  }
+export function dialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesLiveAgentHandoffToTerraform(struct?: DialogflowCxPageEntryFulfillmentMessagesLiveAgentHandoffOutputReference | DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesLiveAgentHandoff): any {
+  return dialogflowCxPageEntryFulfillmentMessagesLiveAgentHandoffToTerraform(struct);
 }
 
-
-export function dialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesLiveAgentHandoffToHclTerraform(struct?: DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesLiveAgentHandoffOutputReference | DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesLiveAgentHandoff): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    metadata: {
-      value: cdktn.stringToHclTerraform(struct!.metadata),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesLiveAgentHandoffOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesLiveAgentHandoff | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._metadata !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.metadata = this._metadata;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesLiveAgentHandoff | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._metadata = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._metadata = value.metadata;
-    }
-  }
-
-  // metadata - computed: false, optional: true, required: false
-  private _metadata?: string; 
-  public get metadata() {
-    return this.getStringAttribute('metadata');
-  }
-  public set metadata(value: string) {
-    this._metadata = value;
-  }
-  public resetMetadata() {
-    this._metadata = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get metadataInput() {
-    return this._metadata;
-  }
+export function dialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesLiveAgentHandoffToHclTerraform(struct?: DialogflowCxPageEntryFulfillmentMessagesLiveAgentHandoffOutputReference | DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesLiveAgentHandoff): any {
+  return dialogflowCxPageEntryFulfillmentMessagesLiveAgentHandoffToHclTerraform(struct);
 }
 export interface DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesOutputAudioText {
   /**
@@ -8969,116 +4632,12 @@ export interface DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMes
   readonly text?: string;
 }
 
-export function dialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesOutputAudioTextToTerraform(struct?: DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesOutputAudioTextOutputReference | DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesOutputAudioText): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    ssml: cdktn.stringToTerraform(struct!.ssml),
-    text: cdktn.stringToTerraform(struct!.text),
-  }
+export function dialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesOutputAudioTextToTerraform(struct?: DialogflowCxPageEntryFulfillmentMessagesOutputAudioTextOutputReference | DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesOutputAudioText): any {
+  return dialogflowCxPageEntryFulfillmentMessagesOutputAudioTextToTerraform(struct);
 }
 
-
-export function dialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesOutputAudioTextToHclTerraform(struct?: DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesOutputAudioTextOutputReference | DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesOutputAudioText): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    ssml: {
-      value: cdktn.stringToHclTerraform(struct!.ssml),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    text: {
-      value: cdktn.stringToHclTerraform(struct!.text),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesOutputAudioTextOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesOutputAudioText | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._ssml !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.ssml = this._ssml;
-    }
-    if (this._text !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.text = this._text;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesOutputAudioText | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._ssml = undefined;
-      this._text = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._ssml = value.ssml;
-      this._text = value.text;
-    }
-  }
-
-  // allow_playback_interruption - computed: true, optional: false, required: false
-  public get allowPlaybackInterruption() {
-    return this.getBooleanAttribute('allow_playback_interruption');
-  }
-
-  // ssml - computed: false, optional: true, required: false
-  private _ssml?: string; 
-  public get ssml() {
-    return this.getStringAttribute('ssml');
-  }
-  public set ssml(value: string) {
-    this._ssml = value;
-  }
-  public resetSsml() {
-    this._ssml = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get ssmlInput() {
-    return this._ssml;
-  }
-
-  // text - computed: false, optional: true, required: false
-  private _text?: string; 
-  public get text() {
-    return this.getStringAttribute('text');
-  }
-  public set text(value: string) {
-    this._text = value;
-  }
-  public resetText() {
-    this._text = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get textInput() {
-    return this._text;
-  }
+export function dialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesOutputAudioTextToHclTerraform(struct?: DialogflowCxPageEntryFulfillmentMessagesOutputAudioTextOutputReference | DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesOutputAudioText): any {
+  return dialogflowCxPageEntryFulfillmentMessagesOutputAudioTextToHclTerraform(struct);
 }
 export interface DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesPlayAudio {
   /**
@@ -9089,84 +4648,12 @@ export interface DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMes
   readonly audioUri: string;
 }
 
-export function dialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesPlayAudioToTerraform(struct?: DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesPlayAudioOutputReference | DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesPlayAudio): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    audio_uri: cdktn.stringToTerraform(struct!.audioUri),
-  }
+export function dialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesPlayAudioToTerraform(struct?: DialogflowCxPageEntryFulfillmentMessagesPlayAudioOutputReference | DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesPlayAudio): any {
+  return dialogflowCxPageEntryFulfillmentMessagesPlayAudioToTerraform(struct);
 }
 
-
-export function dialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesPlayAudioToHclTerraform(struct?: DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesPlayAudioOutputReference | DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesPlayAudio): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    audio_uri: {
-      value: cdktn.stringToHclTerraform(struct!.audioUri),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesPlayAudioOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesPlayAudio | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._audioUri !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.audioUri = this._audioUri;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesPlayAudio | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._audioUri = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._audioUri = value.audioUri;
-    }
-  }
-
-  // allow_playback_interruption - computed: true, optional: false, required: false
-  public get allowPlaybackInterruption() {
-    return this.getBooleanAttribute('allow_playback_interruption');
-  }
-
-  // audio_uri - computed: false, optional: false, required: true
-  private _audioUri?: string; 
-  public get audioUri() {
-    return this.getStringAttribute('audio_uri');
-  }
-  public set audioUri(value: string) {
-    this._audioUri = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get audioUriInput() {
-    return this._audioUri;
-  }
+export function dialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesPlayAudioToHclTerraform(struct?: DialogflowCxPageEntryFulfillmentMessagesPlayAudioOutputReference | DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesPlayAudio): any {
+  return dialogflowCxPageEntryFulfillmentMessagesPlayAudioToHclTerraform(struct);
 }
 export interface DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesTelephonyTransferCall {
   /**
@@ -9177,79 +4664,12 @@ export interface DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMes
   readonly phoneNumber: string;
 }
 
-export function dialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesTelephonyTransferCallToTerraform(struct?: DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesTelephonyTransferCallOutputReference | DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesTelephonyTransferCall): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    phone_number: cdktn.stringToTerraform(struct!.phoneNumber),
-  }
+export function dialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesTelephonyTransferCallToTerraform(struct?: DialogflowCxPageEntryFulfillmentMessagesTelephonyTransferCallOutputReference | DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesTelephonyTransferCall): any {
+  return dialogflowCxPageEntryFulfillmentMessagesTelephonyTransferCallToTerraform(struct);
 }
 
-
-export function dialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesTelephonyTransferCallToHclTerraform(struct?: DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesTelephonyTransferCallOutputReference | DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesTelephonyTransferCall): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    phone_number: {
-      value: cdktn.stringToHclTerraform(struct!.phoneNumber),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesTelephonyTransferCallOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesTelephonyTransferCall | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._phoneNumber !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.phoneNumber = this._phoneNumber;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesTelephonyTransferCall | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._phoneNumber = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._phoneNumber = value.phoneNumber;
-    }
-  }
-
-  // phone_number - computed: false, optional: false, required: true
-  private _phoneNumber?: string; 
-  public get phoneNumber() {
-    return this.getStringAttribute('phone_number');
-  }
-  public set phoneNumber(value: string) {
-    this._phoneNumber = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get phoneNumberInput() {
-    return this._phoneNumber;
-  }
+export function dialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesTelephonyTransferCallToHclTerraform(struct?: DialogflowCxPageEntryFulfillmentMessagesTelephonyTransferCallOutputReference | DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesTelephonyTransferCall): any {
+  return dialogflowCxPageEntryFulfillmentMessagesTelephonyTransferCallToHclTerraform(struct);
 }
 export interface DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesText {
   /**
@@ -9261,87 +4681,12 @@ export interface DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMes
   readonly text?: string[];
 }
 
-export function dialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesTextToTerraform(struct?: DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesTextOutputReference | DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesText): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    text: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.text),
-  }
+export function dialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesTextToTerraform(struct?: DialogflowCxPageEntryFulfillmentMessagesTextOutputReference | DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesText): any {
+  return dialogflowCxPageEntryFulfillmentMessagesTextToTerraform(struct);
 }
 
-
-export function dialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesTextToHclTerraform(struct?: DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesTextOutputReference | DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesText): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    text: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.text),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesTextOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesText | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._text !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.text = this._text;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesText | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._text = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._text = value.text;
-    }
-  }
-
-  // allow_playback_interruption - computed: true, optional: false, required: false
-  public get allowPlaybackInterruption() {
-    return this.getBooleanAttribute('allow_playback_interruption');
-  }
-
-  // text - computed: false, optional: true, required: false
-  private _text?: string[]; 
-  public get text() {
-    return this.getListAttribute('text');
-  }
-  public set text(value: string[]) {
-    this._text = value;
-  }
-  public resetText() {
-    this._text = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get textInput() {
-    return this._text;
-  }
+export function dialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesTextToHclTerraform(struct?: DialogflowCxPageEntryFulfillmentMessagesTextOutputReference | DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesText): any {
+  return dialogflowCxPageEntryFulfillmentMessagesTextToHclTerraform(struct);
 }
 export interface DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessages {
   /**
@@ -9409,13 +4754,13 @@ export function dialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMess
   return {
     channel: cdktn.stringToTerraform(struct!.channel),
     payload: cdktn.stringToTerraform(struct!.payload),
-    conversation_success: dialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesConversationSuccessToTerraform(struct!.conversationSuccess),
+    conversation_success: dialogflowCxPageEntryFulfillmentMessagesLiveAgentHandoffToTerraform(struct!.conversationSuccess),
     knowledge_info_card: dialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesKnowledgeInfoCardToTerraform(struct!.knowledgeInfoCard),
-    live_agent_handoff: dialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesLiveAgentHandoffToTerraform(struct!.liveAgentHandoff),
-    output_audio_text: dialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesOutputAudioTextToTerraform(struct!.outputAudioText),
-    play_audio: dialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesPlayAudioToTerraform(struct!.playAudio),
-    telephony_transfer_call: dialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesTelephonyTransferCallToTerraform(struct!.telephonyTransferCall),
-    text: dialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesTextToTerraform(struct!.text),
+    live_agent_handoff: dialogflowCxPageEntryFulfillmentMessagesLiveAgentHandoffToTerraform(struct!.liveAgentHandoff),
+    output_audio_text: dialogflowCxPageEntryFulfillmentMessagesOutputAudioTextToTerraform(struct!.outputAudioText),
+    play_audio: dialogflowCxPageEntryFulfillmentMessagesPlayAudioToTerraform(struct!.playAudio),
+    telephony_transfer_call: dialogflowCxPageEntryFulfillmentMessagesTelephonyTransferCallToTerraform(struct!.telephonyTransferCall),
+    text: dialogflowCxPageEntryFulfillmentMessagesTextToTerraform(struct!.text),
   }
 }
 
@@ -9439,10 +4784,10 @@ export function dialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMess
       storageClassType: "string",
     },
     conversation_success: {
-      value: dialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesConversationSuccessToHclTerraform(struct!.conversationSuccess),
+      value: dialogflowCxPageEntryFulfillmentMessagesLiveAgentHandoffToHclTerraform(struct!.conversationSuccess),
       isBlock: true,
       type: "list",
-      storageClassType: "DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesConversationSuccessList",
+      storageClassType: "DialogflowCxPageEntryFulfillmentMessagesLiveAgentHandoffList",
     },
     knowledge_info_card: {
       value: dialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesKnowledgeInfoCardToHclTerraform(struct!.knowledgeInfoCard),
@@ -9451,34 +4796,34 @@ export function dialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMess
       storageClassType: "DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesKnowledgeInfoCardList",
     },
     live_agent_handoff: {
-      value: dialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesLiveAgentHandoffToHclTerraform(struct!.liveAgentHandoff),
+      value: dialogflowCxPageEntryFulfillmentMessagesLiveAgentHandoffToHclTerraform(struct!.liveAgentHandoff),
       isBlock: true,
       type: "list",
-      storageClassType: "DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesLiveAgentHandoffList",
+      storageClassType: "DialogflowCxPageEntryFulfillmentMessagesLiveAgentHandoffList",
     },
     output_audio_text: {
-      value: dialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesOutputAudioTextToHclTerraform(struct!.outputAudioText),
+      value: dialogflowCxPageEntryFulfillmentMessagesOutputAudioTextToHclTerraform(struct!.outputAudioText),
       isBlock: true,
       type: "list",
-      storageClassType: "DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesOutputAudioTextList",
+      storageClassType: "DialogflowCxPageEntryFulfillmentMessagesOutputAudioTextList",
     },
     play_audio: {
-      value: dialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesPlayAudioToHclTerraform(struct!.playAudio),
+      value: dialogflowCxPageEntryFulfillmentMessagesPlayAudioToHclTerraform(struct!.playAudio),
       isBlock: true,
       type: "list",
-      storageClassType: "DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesPlayAudioList",
+      storageClassType: "DialogflowCxPageEntryFulfillmentMessagesPlayAudioList",
     },
     telephony_transfer_call: {
-      value: dialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesTelephonyTransferCallToHclTerraform(struct!.telephonyTransferCall),
+      value: dialogflowCxPageEntryFulfillmentMessagesTelephonyTransferCallToHclTerraform(struct!.telephonyTransferCall),
       isBlock: true,
       type: "list",
-      storageClassType: "DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesTelephonyTransferCallList",
+      storageClassType: "DialogflowCxPageEntryFulfillmentMessagesTelephonyTransferCallList",
     },
     text: {
-      value: dialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesTextToHclTerraform(struct!.text),
+      value: dialogflowCxPageEntryFulfillmentMessagesTextToHclTerraform(struct!.text),
       isBlock: true,
       type: "list",
-      storageClassType: "DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesTextList",
+      storageClassType: "DialogflowCxPageEntryFulfillmentMessagesTextList",
     },
   };
 
@@ -9623,7 +4968,7 @@ export class DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessage
   }
 
   // conversation_success - computed: false, optional: true, required: false
-  private _conversationSuccess = new DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesConversationSuccessOutputReference(this, "conversation_success");
+  private _conversationSuccess = new DialogflowCxPageEntryFulfillmentMessagesLiveAgentHandoffOutputReference(this, "conversation_success");
   public get conversationSuccess() {
     return this._conversationSuccess;
   }
@@ -9634,7 +4979,7 @@ export class DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessage
     this._conversationSuccess.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get conversationSuccessInput() {
+  public get conversationSuccessInput(): DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesConversationSuccess | undefined {
     return this._conversationSuccess.internalValue;
   }
 
@@ -9655,7 +5000,7 @@ export class DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessage
   }
 
   // live_agent_handoff - computed: false, optional: true, required: false
-  private _liveAgentHandoff = new DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesLiveAgentHandoffOutputReference(this, "live_agent_handoff");
+  private _liveAgentHandoff = new DialogflowCxPageEntryFulfillmentMessagesLiveAgentHandoffOutputReference(this, "live_agent_handoff");
   public get liveAgentHandoff() {
     return this._liveAgentHandoff;
   }
@@ -9666,12 +5011,12 @@ export class DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessage
     this._liveAgentHandoff.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get liveAgentHandoffInput() {
+  public get liveAgentHandoffInput(): DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesLiveAgentHandoff | undefined {
     return this._liveAgentHandoff.internalValue;
   }
 
   // output_audio_text - computed: false, optional: true, required: false
-  private _outputAudioText = new DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesOutputAudioTextOutputReference(this, "output_audio_text");
+  private _outputAudioText = new DialogflowCxPageEntryFulfillmentMessagesOutputAudioTextOutputReference(this, "output_audio_text");
   public get outputAudioText() {
     return this._outputAudioText;
   }
@@ -9682,12 +5027,12 @@ export class DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessage
     this._outputAudioText.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get outputAudioTextInput() {
+  public get outputAudioTextInput(): DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesOutputAudioText | undefined {
     return this._outputAudioText.internalValue;
   }
 
   // play_audio - computed: false, optional: true, required: false
-  private _playAudio = new DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesPlayAudioOutputReference(this, "play_audio");
+  private _playAudio = new DialogflowCxPageEntryFulfillmentMessagesPlayAudioOutputReference(this, "play_audio");
   public get playAudio() {
     return this._playAudio;
   }
@@ -9698,12 +5043,12 @@ export class DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessage
     this._playAudio.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get playAudioInput() {
+  public get playAudioInput(): DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesPlayAudio | undefined {
     return this._playAudio.internalValue;
   }
 
   // telephony_transfer_call - computed: false, optional: true, required: false
-  private _telephonyTransferCall = new DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesTelephonyTransferCallOutputReference(this, "telephony_transfer_call");
+  private _telephonyTransferCall = new DialogflowCxPageEntryFulfillmentMessagesTelephonyTransferCallOutputReference(this, "telephony_transfer_call");
   public get telephonyTransferCall() {
     return this._telephonyTransferCall;
   }
@@ -9714,12 +5059,12 @@ export class DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessage
     this._telephonyTransferCall.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get telephonyTransferCallInput() {
+  public get telephonyTransferCallInput(): DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesTelephonyTransferCall | undefined {
     return this._telephonyTransferCall.internalValue;
   }
 
   // text - computed: false, optional: true, required: false
-  private _text = new DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesTextOutputReference(this, "text");
+  private _text = new DialogflowCxPageEntryFulfillmentMessagesTextOutputReference(this, "text");
   public get text() {
     return this._text;
   }
@@ -9730,7 +5075,7 @@ export class DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessage
     this._text.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get textInput() {
+  public get textInput(): DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesText | undefined {
     return this._text.internalValue;
   }
 }
@@ -9770,142 +5115,11 @@ export interface DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentSet
 }
 
 export function dialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentSetParameterActionsToTerraform(struct?: DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentSetParameterActions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    parameter: cdktn.stringToTerraform(struct!.parameter),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return dialogflowCxPageEntryFulfillmentSetParameterActionsToTerraform(struct);
 }
-
 
 export function dialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentSetParameterActionsToHclTerraform(struct?: DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentSetParameterActions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    parameter: {
-      value: cdktn.stringToHclTerraform(struct!.parameter),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentSetParameterActionsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentSetParameterActions | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._parameter !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.parameter = this._parameter;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentSetParameterActions | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._parameter = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._parameter = value.parameter;
-      this._value = value.value;
-    }
-  }
-
-  // parameter - computed: false, optional: true, required: false
-  private _parameter?: string; 
-  public get parameter() {
-    return this.getStringAttribute('parameter');
-  }
-  public set parameter(value: string) {
-    this._parameter = value;
-  }
-  public resetParameter() {
-    this._parameter = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get parameterInput() {
-    return this._parameter;
-  }
-
-  // value - computed: false, optional: true, required: false
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  public resetValue() {
-    this._value = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentSetParameterActionsList extends cdktn.ComplexList {
-  public internalValue? : DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentSetParameterActions[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentSetParameterActionsOutputReference {
-    return new DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentSetParameterActionsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dialogflowCxPageEntryFulfillmentSetParameterActionsToHclTerraform(struct);
 }
 export interface DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillment {
   /**
@@ -9969,9 +5183,9 @@ export function dialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentToTe
     tag: cdktn.stringToTerraform(struct!.tag),
     webhook: cdktn.stringToTerraform(struct!.webhook),
     advanced_settings: dialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentAdvancedSettingsToTerraform(struct!.advancedSettings),
-    conditional_cases: cdktn.listMapper(dialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentConditionalCasesToTerraform, true)(struct!.conditionalCases),
+    conditional_cases: cdktn.listMapper(dialogflowCxPageEntryFulfillmentConditionalCasesToTerraform, true)(struct!.conditionalCases),
     messages: cdktn.listMapper(dialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesToTerraform, true)(struct!.messages),
-    set_parameter_actions: cdktn.listMapper(dialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentSetParameterActionsToTerraform, true)(struct!.setParameterActions),
+    set_parameter_actions: cdktn.listMapper(dialogflowCxPageEntryFulfillmentSetParameterActionsToTerraform, true)(struct!.setParameterActions),
   }
 }
 
@@ -10013,10 +5227,10 @@ export function dialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentToHc
       storageClassType: "DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentAdvancedSettingsList",
     },
     conditional_cases: {
-      value: cdktn.listMapperHcl(dialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentConditionalCasesToHclTerraform, true)(struct!.conditionalCases),
+      value: cdktn.listMapperHcl(dialogflowCxPageEntryFulfillmentConditionalCasesToHclTerraform, true)(struct!.conditionalCases),
       isBlock: true,
       type: "list",
-      storageClassType: "DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentConditionalCasesList",
+      storageClassType: "DialogflowCxPageEntryFulfillmentConditionalCasesList",
     },
     messages: {
       value: cdktn.listMapperHcl(dialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesToHclTerraform, true)(struct!.messages),
@@ -10025,10 +5239,10 @@ export function dialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentToHc
       storageClassType: "DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentMessagesList",
     },
     set_parameter_actions: {
-      value: cdktn.listMapperHcl(dialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentSetParameterActionsToHclTerraform, true)(struct!.setParameterActions),
+      value: cdktn.listMapperHcl(dialogflowCxPageEntryFulfillmentSetParameterActionsToHclTerraform, true)(struct!.setParameterActions),
       isBlock: true,
       type: "list",
-      storageClassType: "DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentSetParameterActionsList",
+      storageClassType: "DialogflowCxPageEntryFulfillmentSetParameterActionsList",
     },
   };
 
@@ -10191,7 +5405,7 @@ export class DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentOutputR
   }
 
   // conditional_cases - computed: false, optional: true, required: false
-  private _conditionalCases = new DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentConditionalCasesList(this, "conditional_cases", false);
+  private _conditionalCases = new DialogflowCxPageEntryFulfillmentConditionalCasesList(this, "conditional_cases", false);
   public get conditionalCases() {
     return this._conditionalCases;
   }
@@ -10202,7 +5416,7 @@ export class DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentOutputR
     this._conditionalCases.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get conditionalCasesInput() {
+  public get conditionalCasesInput(): DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentConditionalCases[] | cdktn.IResolvable | undefined {
     return this._conditionalCases.internalValue;
   }
 
@@ -10223,7 +5437,7 @@ export class DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentOutputR
   }
 
   // set_parameter_actions - computed: false, optional: true, required: false
-  private _setParameterActions = new DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentSetParameterActionsList(this, "set_parameter_actions", false);
+  private _setParameterActions = new DialogflowCxPageEntryFulfillmentSetParameterActionsList(this, "set_parameter_actions", false);
   public get setParameterActions() {
     return this._setParameterActions;
   }
@@ -10234,7 +5448,7 @@ export class DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentOutputR
     this._setParameterActions.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get setParameterActionsInput() {
+  public get setParameterActionsInput(): DialogflowCxPageKnowledgeConnectorSettingsTriggerFulfillmentSetParameterActions[] | cdktn.IResolvable | undefined {
     return this._setParameterActions.internalValue;
   }
 }
@@ -10638,113 +5852,11 @@ export interface DialogflowCxPageTransitionRoutesTriggerFulfillmentConditionalCa
 }
 
 export function dialogflowCxPageTransitionRoutesTriggerFulfillmentConditionalCasesToTerraform(struct?: DialogflowCxPageTransitionRoutesTriggerFulfillmentConditionalCases | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    cases: cdktn.stringToTerraform(struct!.cases),
-  }
+  return dialogflowCxPageEntryFulfillmentConditionalCasesToTerraform(struct);
 }
-
 
 export function dialogflowCxPageTransitionRoutesTriggerFulfillmentConditionalCasesToHclTerraform(struct?: DialogflowCxPageTransitionRoutesTriggerFulfillmentConditionalCases | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    cases: {
-      value: cdktn.stringToHclTerraform(struct!.cases),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DialogflowCxPageTransitionRoutesTriggerFulfillmentConditionalCasesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DialogflowCxPageTransitionRoutesTriggerFulfillmentConditionalCases | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._cases !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.cases = this._cases;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DialogflowCxPageTransitionRoutesTriggerFulfillmentConditionalCases | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._cases = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._cases = value.cases;
-    }
-  }
-
-  // cases - computed: false, optional: true, required: false
-  private _cases?: string; 
-  public get cases() {
-    return this.getStringAttribute('cases');
-  }
-  public set cases(value: string) {
-    this._cases = value;
-  }
-  public resetCases() {
-    this._cases = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get casesInput() {
-    return this._cases;
-  }
-}
-
-export class DialogflowCxPageTransitionRoutesTriggerFulfillmentConditionalCasesList extends cdktn.ComplexList {
-  public internalValue? : DialogflowCxPageTransitionRoutesTriggerFulfillmentConditionalCases[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DialogflowCxPageTransitionRoutesTriggerFulfillmentConditionalCasesOutputReference {
-    return new DialogflowCxPageTransitionRoutesTriggerFulfillmentConditionalCasesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dialogflowCxPageEntryFulfillmentConditionalCasesToHclTerraform(struct);
 }
 export interface DialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesConversationSuccess {
   /**
@@ -10755,82 +5867,12 @@ export interface DialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesConve
   readonly metadata?: string;
 }
 
-export function dialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesConversationSuccessToTerraform(struct?: DialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesConversationSuccessOutputReference | DialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesConversationSuccess): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    metadata: cdktn.stringToTerraform(struct!.metadata),
-  }
+export function dialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesConversationSuccessToTerraform(struct?: DialogflowCxPageEntryFulfillmentMessagesLiveAgentHandoffOutputReference | DialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesConversationSuccess): any {
+  return dialogflowCxPageEntryFulfillmentMessagesLiveAgentHandoffToTerraform(struct);
 }
 
-
-export function dialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesConversationSuccessToHclTerraform(struct?: DialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesConversationSuccessOutputReference | DialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesConversationSuccess): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    metadata: {
-      value: cdktn.stringToHclTerraform(struct!.metadata),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesConversationSuccessOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesConversationSuccess | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._metadata !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.metadata = this._metadata;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesConversationSuccess | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._metadata = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._metadata = value.metadata;
-    }
-  }
-
-  // metadata - computed: false, optional: true, required: false
-  private _metadata?: string; 
-  public get metadata() {
-    return this.getStringAttribute('metadata');
-  }
-  public set metadata(value: string) {
-    this._metadata = value;
-  }
-  public resetMetadata() {
-    this._metadata = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get metadataInput() {
-    return this._metadata;
-  }
+export function dialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesConversationSuccessToHclTerraform(struct?: DialogflowCxPageEntryFulfillmentMessagesLiveAgentHandoffOutputReference | DialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesConversationSuccess): any {
+  return dialogflowCxPageEntryFulfillmentMessagesLiveAgentHandoffToHclTerraform(struct);
 }
 export interface DialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesLiveAgentHandoff {
   /**
@@ -10841,82 +5883,12 @@ export interface DialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesLiveA
   readonly metadata?: string;
 }
 
-export function dialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesLiveAgentHandoffToTerraform(struct?: DialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesLiveAgentHandoffOutputReference | DialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesLiveAgentHandoff): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    metadata: cdktn.stringToTerraform(struct!.metadata),
-  }
+export function dialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesLiveAgentHandoffToTerraform(struct?: DialogflowCxPageEntryFulfillmentMessagesLiveAgentHandoffOutputReference | DialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesLiveAgentHandoff): any {
+  return dialogflowCxPageEntryFulfillmentMessagesLiveAgentHandoffToTerraform(struct);
 }
 
-
-export function dialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesLiveAgentHandoffToHclTerraform(struct?: DialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesLiveAgentHandoffOutputReference | DialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesLiveAgentHandoff): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    metadata: {
-      value: cdktn.stringToHclTerraform(struct!.metadata),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesLiveAgentHandoffOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesLiveAgentHandoff | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._metadata !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.metadata = this._metadata;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesLiveAgentHandoff | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._metadata = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._metadata = value.metadata;
-    }
-  }
-
-  // metadata - computed: false, optional: true, required: false
-  private _metadata?: string; 
-  public get metadata() {
-    return this.getStringAttribute('metadata');
-  }
-  public set metadata(value: string) {
-    this._metadata = value;
-  }
-  public resetMetadata() {
-    this._metadata = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get metadataInput() {
-    return this._metadata;
-  }
+export function dialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesLiveAgentHandoffToHclTerraform(struct?: DialogflowCxPageEntryFulfillmentMessagesLiveAgentHandoffOutputReference | DialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesLiveAgentHandoff): any {
+  return dialogflowCxPageEntryFulfillmentMessagesLiveAgentHandoffToHclTerraform(struct);
 }
 export interface DialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesOutputAudioText {
   /**
@@ -10933,116 +5905,12 @@ export interface DialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesOutpu
   readonly text?: string;
 }
 
-export function dialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesOutputAudioTextToTerraform(struct?: DialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesOutputAudioTextOutputReference | DialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesOutputAudioText): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    ssml: cdktn.stringToTerraform(struct!.ssml),
-    text: cdktn.stringToTerraform(struct!.text),
-  }
+export function dialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesOutputAudioTextToTerraform(struct?: DialogflowCxPageEntryFulfillmentMessagesOutputAudioTextOutputReference | DialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesOutputAudioText): any {
+  return dialogflowCxPageEntryFulfillmentMessagesOutputAudioTextToTerraform(struct);
 }
 
-
-export function dialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesOutputAudioTextToHclTerraform(struct?: DialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesOutputAudioTextOutputReference | DialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesOutputAudioText): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    ssml: {
-      value: cdktn.stringToHclTerraform(struct!.ssml),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    text: {
-      value: cdktn.stringToHclTerraform(struct!.text),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesOutputAudioTextOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesOutputAudioText | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._ssml !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.ssml = this._ssml;
-    }
-    if (this._text !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.text = this._text;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesOutputAudioText | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._ssml = undefined;
-      this._text = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._ssml = value.ssml;
-      this._text = value.text;
-    }
-  }
-
-  // allow_playback_interruption - computed: true, optional: false, required: false
-  public get allowPlaybackInterruption() {
-    return this.getBooleanAttribute('allow_playback_interruption');
-  }
-
-  // ssml - computed: false, optional: true, required: false
-  private _ssml?: string; 
-  public get ssml() {
-    return this.getStringAttribute('ssml');
-  }
-  public set ssml(value: string) {
-    this._ssml = value;
-  }
-  public resetSsml() {
-    this._ssml = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get ssmlInput() {
-    return this._ssml;
-  }
-
-  // text - computed: false, optional: true, required: false
-  private _text?: string; 
-  public get text() {
-    return this.getStringAttribute('text');
-  }
-  public set text(value: string) {
-    this._text = value;
-  }
-  public resetText() {
-    this._text = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get textInput() {
-    return this._text;
-  }
+export function dialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesOutputAudioTextToHclTerraform(struct?: DialogflowCxPageEntryFulfillmentMessagesOutputAudioTextOutputReference | DialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesOutputAudioText): any {
+  return dialogflowCxPageEntryFulfillmentMessagesOutputAudioTextToHclTerraform(struct);
 }
 export interface DialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesPlayAudio {
   /**
@@ -11053,84 +5921,12 @@ export interface DialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesPlayA
   readonly audioUri: string;
 }
 
-export function dialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesPlayAudioToTerraform(struct?: DialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesPlayAudioOutputReference | DialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesPlayAudio): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    audio_uri: cdktn.stringToTerraform(struct!.audioUri),
-  }
+export function dialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesPlayAudioToTerraform(struct?: DialogflowCxPageEntryFulfillmentMessagesPlayAudioOutputReference | DialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesPlayAudio): any {
+  return dialogflowCxPageEntryFulfillmentMessagesPlayAudioToTerraform(struct);
 }
 
-
-export function dialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesPlayAudioToHclTerraform(struct?: DialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesPlayAudioOutputReference | DialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesPlayAudio): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    audio_uri: {
-      value: cdktn.stringToHclTerraform(struct!.audioUri),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesPlayAudioOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesPlayAudio | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._audioUri !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.audioUri = this._audioUri;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesPlayAudio | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._audioUri = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._audioUri = value.audioUri;
-    }
-  }
-
-  // allow_playback_interruption - computed: true, optional: false, required: false
-  public get allowPlaybackInterruption() {
-    return this.getBooleanAttribute('allow_playback_interruption');
-  }
-
-  // audio_uri - computed: false, optional: false, required: true
-  private _audioUri?: string; 
-  public get audioUri() {
-    return this.getStringAttribute('audio_uri');
-  }
-  public set audioUri(value: string) {
-    this._audioUri = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get audioUriInput() {
-    return this._audioUri;
-  }
+export function dialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesPlayAudioToHclTerraform(struct?: DialogflowCxPageEntryFulfillmentMessagesPlayAudioOutputReference | DialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesPlayAudio): any {
+  return dialogflowCxPageEntryFulfillmentMessagesPlayAudioToHclTerraform(struct);
 }
 export interface DialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesTelephonyTransferCall {
   /**
@@ -11141,79 +5937,12 @@ export interface DialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesTelep
   readonly phoneNumber: string;
 }
 
-export function dialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesTelephonyTransferCallToTerraform(struct?: DialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesTelephonyTransferCallOutputReference | DialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesTelephonyTransferCall): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    phone_number: cdktn.stringToTerraform(struct!.phoneNumber),
-  }
+export function dialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesTelephonyTransferCallToTerraform(struct?: DialogflowCxPageEntryFulfillmentMessagesTelephonyTransferCallOutputReference | DialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesTelephonyTransferCall): any {
+  return dialogflowCxPageEntryFulfillmentMessagesTelephonyTransferCallToTerraform(struct);
 }
 
-
-export function dialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesTelephonyTransferCallToHclTerraform(struct?: DialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesTelephonyTransferCallOutputReference | DialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesTelephonyTransferCall): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    phone_number: {
-      value: cdktn.stringToHclTerraform(struct!.phoneNumber),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesTelephonyTransferCallOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesTelephonyTransferCall | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._phoneNumber !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.phoneNumber = this._phoneNumber;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesTelephonyTransferCall | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._phoneNumber = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._phoneNumber = value.phoneNumber;
-    }
-  }
-
-  // phone_number - computed: false, optional: false, required: true
-  private _phoneNumber?: string; 
-  public get phoneNumber() {
-    return this.getStringAttribute('phone_number');
-  }
-  public set phoneNumber(value: string) {
-    this._phoneNumber = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get phoneNumberInput() {
-    return this._phoneNumber;
-  }
+export function dialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesTelephonyTransferCallToHclTerraform(struct?: DialogflowCxPageEntryFulfillmentMessagesTelephonyTransferCallOutputReference | DialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesTelephonyTransferCall): any {
+  return dialogflowCxPageEntryFulfillmentMessagesTelephonyTransferCallToHclTerraform(struct);
 }
 export interface DialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesText {
   /**
@@ -11224,87 +5953,12 @@ export interface DialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesText 
   readonly text?: string[];
 }
 
-export function dialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesTextToTerraform(struct?: DialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesTextOutputReference | DialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesText): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    text: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.text),
-  }
+export function dialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesTextToTerraform(struct?: DialogflowCxPageEntryFulfillmentMessagesTextOutputReference | DialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesText): any {
+  return dialogflowCxPageEntryFulfillmentMessagesTextToTerraform(struct);
 }
 
-
-export function dialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesTextToHclTerraform(struct?: DialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesTextOutputReference | DialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesText): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    text: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.text),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesTextOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesText | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._text !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.text = this._text;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesText | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._text = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._text = value.text;
-    }
-  }
-
-  // allow_playback_interruption - computed: true, optional: false, required: false
-  public get allowPlaybackInterruption() {
-    return this.getBooleanAttribute('allow_playback_interruption');
-  }
-
-  // text - computed: false, optional: true, required: false
-  private _text?: string[]; 
-  public get text() {
-    return this.getListAttribute('text');
-  }
-  public set text(value: string[]) {
-    this._text = value;
-  }
-  public resetText() {
-    this._text = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get textInput() {
-    return this._text;
-  }
+export function dialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesTextToHclTerraform(struct?: DialogflowCxPageEntryFulfillmentMessagesTextOutputReference | DialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesText): any {
+  return dialogflowCxPageEntryFulfillmentMessagesTextToHclTerraform(struct);
 }
 export interface DialogflowCxPageTransitionRoutesTriggerFulfillmentMessages {
   /**
@@ -11358,316 +6012,11 @@ export interface DialogflowCxPageTransitionRoutesTriggerFulfillmentMessages {
 }
 
 export function dialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesToTerraform(struct?: DialogflowCxPageTransitionRoutesTriggerFulfillmentMessages | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    channel: cdktn.stringToTerraform(struct!.channel),
-    payload: cdktn.stringToTerraform(struct!.payload),
-    conversation_success: dialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesConversationSuccessToTerraform(struct!.conversationSuccess),
-    live_agent_handoff: dialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesLiveAgentHandoffToTerraform(struct!.liveAgentHandoff),
-    output_audio_text: dialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesOutputAudioTextToTerraform(struct!.outputAudioText),
-    play_audio: dialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesPlayAudioToTerraform(struct!.playAudio),
-    telephony_transfer_call: dialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesTelephonyTransferCallToTerraform(struct!.telephonyTransferCall),
-    text: dialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesTextToTerraform(struct!.text),
-  }
+  return dialogflowCxPageEntryFulfillmentMessagesToTerraform(struct);
 }
-
 
 export function dialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesToHclTerraform(struct?: DialogflowCxPageTransitionRoutesTriggerFulfillmentMessages | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    channel: {
-      value: cdktn.stringToHclTerraform(struct!.channel),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    payload: {
-      value: cdktn.stringToHclTerraform(struct!.payload),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    conversation_success: {
-      value: dialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesConversationSuccessToHclTerraform(struct!.conversationSuccess),
-      isBlock: true,
-      type: "list",
-      storageClassType: "DialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesConversationSuccessList",
-    },
-    live_agent_handoff: {
-      value: dialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesLiveAgentHandoffToHclTerraform(struct!.liveAgentHandoff),
-      isBlock: true,
-      type: "list",
-      storageClassType: "DialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesLiveAgentHandoffList",
-    },
-    output_audio_text: {
-      value: dialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesOutputAudioTextToHclTerraform(struct!.outputAudioText),
-      isBlock: true,
-      type: "list",
-      storageClassType: "DialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesOutputAudioTextList",
-    },
-    play_audio: {
-      value: dialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesPlayAudioToHclTerraform(struct!.playAudio),
-      isBlock: true,
-      type: "list",
-      storageClassType: "DialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesPlayAudioList",
-    },
-    telephony_transfer_call: {
-      value: dialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesTelephonyTransferCallToHclTerraform(struct!.telephonyTransferCall),
-      isBlock: true,
-      type: "list",
-      storageClassType: "DialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesTelephonyTransferCallList",
-    },
-    text: {
-      value: dialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesTextToHclTerraform(struct!.text),
-      isBlock: true,
-      type: "list",
-      storageClassType: "DialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesTextList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DialogflowCxPageTransitionRoutesTriggerFulfillmentMessages | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._channel !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.channel = this._channel;
-    }
-    if (this._payload !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.payload = this._payload;
-    }
-    if (this._conversationSuccess?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.conversationSuccess = this._conversationSuccess?.internalValue;
-    }
-    if (this._liveAgentHandoff?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.liveAgentHandoff = this._liveAgentHandoff?.internalValue;
-    }
-    if (this._outputAudioText?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.outputAudioText = this._outputAudioText?.internalValue;
-    }
-    if (this._playAudio?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.playAudio = this._playAudio?.internalValue;
-    }
-    if (this._telephonyTransferCall?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.telephonyTransferCall = this._telephonyTransferCall?.internalValue;
-    }
-    if (this._text?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.text = this._text?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DialogflowCxPageTransitionRoutesTriggerFulfillmentMessages | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._channel = undefined;
-      this._payload = undefined;
-      this._conversationSuccess.internalValue = undefined;
-      this._liveAgentHandoff.internalValue = undefined;
-      this._outputAudioText.internalValue = undefined;
-      this._playAudio.internalValue = undefined;
-      this._telephonyTransferCall.internalValue = undefined;
-      this._text.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._channel = value.channel;
-      this._payload = value.payload;
-      this._conversationSuccess.internalValue = value.conversationSuccess;
-      this._liveAgentHandoff.internalValue = value.liveAgentHandoff;
-      this._outputAudioText.internalValue = value.outputAudioText;
-      this._playAudio.internalValue = value.playAudio;
-      this._telephonyTransferCall.internalValue = value.telephonyTransferCall;
-      this._text.internalValue = value.text;
-    }
-  }
-
-  // channel - computed: false, optional: true, required: false
-  private _channel?: string; 
-  public get channel() {
-    return this.getStringAttribute('channel');
-  }
-  public set channel(value: string) {
-    this._channel = value;
-  }
-  public resetChannel() {
-    this._channel = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get channelInput() {
-    return this._channel;
-  }
-
-  // payload - computed: false, optional: true, required: false
-  private _payload?: string; 
-  public get payload() {
-    return this.getStringAttribute('payload');
-  }
-  public set payload(value: string) {
-    this._payload = value;
-  }
-  public resetPayload() {
-    this._payload = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get payloadInput() {
-    return this._payload;
-  }
-
-  // conversation_success - computed: false, optional: true, required: false
-  private _conversationSuccess = new DialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesConversationSuccessOutputReference(this, "conversation_success");
-  public get conversationSuccess() {
-    return this._conversationSuccess;
-  }
-  public putConversationSuccess(value: DialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesConversationSuccess) {
-    this._conversationSuccess.internalValue = value;
-  }
-  public resetConversationSuccess() {
-    this._conversationSuccess.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get conversationSuccessInput() {
-    return this._conversationSuccess.internalValue;
-  }
-
-  // live_agent_handoff - computed: false, optional: true, required: false
-  private _liveAgentHandoff = new DialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesLiveAgentHandoffOutputReference(this, "live_agent_handoff");
-  public get liveAgentHandoff() {
-    return this._liveAgentHandoff;
-  }
-  public putLiveAgentHandoff(value: DialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesLiveAgentHandoff) {
-    this._liveAgentHandoff.internalValue = value;
-  }
-  public resetLiveAgentHandoff() {
-    this._liveAgentHandoff.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get liveAgentHandoffInput() {
-    return this._liveAgentHandoff.internalValue;
-  }
-
-  // output_audio_text - computed: false, optional: true, required: false
-  private _outputAudioText = new DialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesOutputAudioTextOutputReference(this, "output_audio_text");
-  public get outputAudioText() {
-    return this._outputAudioText;
-  }
-  public putOutputAudioText(value: DialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesOutputAudioText) {
-    this._outputAudioText.internalValue = value;
-  }
-  public resetOutputAudioText() {
-    this._outputAudioText.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get outputAudioTextInput() {
-    return this._outputAudioText.internalValue;
-  }
-
-  // play_audio - computed: false, optional: true, required: false
-  private _playAudio = new DialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesPlayAudioOutputReference(this, "play_audio");
-  public get playAudio() {
-    return this._playAudio;
-  }
-  public putPlayAudio(value: DialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesPlayAudio) {
-    this._playAudio.internalValue = value;
-  }
-  public resetPlayAudio() {
-    this._playAudio.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get playAudioInput() {
-    return this._playAudio.internalValue;
-  }
-
-  // telephony_transfer_call - computed: false, optional: true, required: false
-  private _telephonyTransferCall = new DialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesTelephonyTransferCallOutputReference(this, "telephony_transfer_call");
-  public get telephonyTransferCall() {
-    return this._telephonyTransferCall;
-  }
-  public putTelephonyTransferCall(value: DialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesTelephonyTransferCall) {
-    this._telephonyTransferCall.internalValue = value;
-  }
-  public resetTelephonyTransferCall() {
-    this._telephonyTransferCall.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get telephonyTransferCallInput() {
-    return this._telephonyTransferCall.internalValue;
-  }
-
-  // text - computed: false, optional: true, required: false
-  private _text = new DialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesTextOutputReference(this, "text");
-  public get text() {
-    return this._text;
-  }
-  public putText(value: DialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesText) {
-    this._text.internalValue = value;
-  }
-  public resetText() {
-    this._text.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get textInput() {
-    return this._text.internalValue;
-  }
-}
-
-export class DialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesList extends cdktn.ComplexList {
-  public internalValue? : DialogflowCxPageTransitionRoutesTriggerFulfillmentMessages[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesOutputReference {
-    return new DialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dialogflowCxPageEntryFulfillmentMessagesToHclTerraform(struct);
 }
 export interface DialogflowCxPageTransitionRoutesTriggerFulfillmentSetParameterActions {
   /**
@@ -11685,142 +6034,11 @@ export interface DialogflowCxPageTransitionRoutesTriggerFulfillmentSetParameterA
 }
 
 export function dialogflowCxPageTransitionRoutesTriggerFulfillmentSetParameterActionsToTerraform(struct?: DialogflowCxPageTransitionRoutesTriggerFulfillmentSetParameterActions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    parameter: cdktn.stringToTerraform(struct!.parameter),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return dialogflowCxPageEntryFulfillmentSetParameterActionsToTerraform(struct);
 }
-
 
 export function dialogflowCxPageTransitionRoutesTriggerFulfillmentSetParameterActionsToHclTerraform(struct?: DialogflowCxPageTransitionRoutesTriggerFulfillmentSetParameterActions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    parameter: {
-      value: cdktn.stringToHclTerraform(struct!.parameter),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DialogflowCxPageTransitionRoutesTriggerFulfillmentSetParameterActionsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DialogflowCxPageTransitionRoutesTriggerFulfillmentSetParameterActions | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._parameter !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.parameter = this._parameter;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DialogflowCxPageTransitionRoutesTriggerFulfillmentSetParameterActions | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._parameter = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._parameter = value.parameter;
-      this._value = value.value;
-    }
-  }
-
-  // parameter - computed: false, optional: true, required: false
-  private _parameter?: string; 
-  public get parameter() {
-    return this.getStringAttribute('parameter');
-  }
-  public set parameter(value: string) {
-    this._parameter = value;
-  }
-  public resetParameter() {
-    this._parameter = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get parameterInput() {
-    return this._parameter;
-  }
-
-  // value - computed: false, optional: true, required: false
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  public resetValue() {
-    this._value = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class DialogflowCxPageTransitionRoutesTriggerFulfillmentSetParameterActionsList extends cdktn.ComplexList {
-  public internalValue? : DialogflowCxPageTransitionRoutesTriggerFulfillmentSetParameterActions[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DialogflowCxPageTransitionRoutesTriggerFulfillmentSetParameterActionsOutputReference {
-    return new DialogflowCxPageTransitionRoutesTriggerFulfillmentSetParameterActionsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dialogflowCxPageEntryFulfillmentSetParameterActionsToHclTerraform(struct);
 }
 export interface DialogflowCxPageTransitionRoutesTriggerFulfillment {
   /**
@@ -11861,227 +6079,12 @@ export interface DialogflowCxPageTransitionRoutesTriggerFulfillment {
   readonly setParameterActions?: DialogflowCxPageTransitionRoutesTriggerFulfillmentSetParameterActions[] | cdktn.IResolvable;
 }
 
-export function dialogflowCxPageTransitionRoutesTriggerFulfillmentToTerraform(struct?: DialogflowCxPageTransitionRoutesTriggerFulfillmentOutputReference | DialogflowCxPageTransitionRoutesTriggerFulfillment): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    return_partial_responses: cdktn.booleanToTerraform(struct!.returnPartialResponses),
-    tag: cdktn.stringToTerraform(struct!.tag),
-    webhook: cdktn.stringToTerraform(struct!.webhook),
-    conditional_cases: cdktn.listMapper(dialogflowCxPageTransitionRoutesTriggerFulfillmentConditionalCasesToTerraform, true)(struct!.conditionalCases),
-    messages: cdktn.listMapper(dialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesToTerraform, true)(struct!.messages),
-    set_parameter_actions: cdktn.listMapper(dialogflowCxPageTransitionRoutesTriggerFulfillmentSetParameterActionsToTerraform, true)(struct!.setParameterActions),
-  }
+export function dialogflowCxPageTransitionRoutesTriggerFulfillmentToTerraform(struct?: DialogflowCxPageEntryFulfillmentOutputReference | DialogflowCxPageTransitionRoutesTriggerFulfillment): any {
+  return dialogflowCxPageEntryFulfillmentToTerraform(struct);
 }
 
-
-export function dialogflowCxPageTransitionRoutesTriggerFulfillmentToHclTerraform(struct?: DialogflowCxPageTransitionRoutesTriggerFulfillmentOutputReference | DialogflowCxPageTransitionRoutesTriggerFulfillment): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    return_partial_responses: {
-      value: cdktn.booleanToHclTerraform(struct!.returnPartialResponses),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    tag: {
-      value: cdktn.stringToHclTerraform(struct!.tag),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    webhook: {
-      value: cdktn.stringToHclTerraform(struct!.webhook),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    conditional_cases: {
-      value: cdktn.listMapperHcl(dialogflowCxPageTransitionRoutesTriggerFulfillmentConditionalCasesToHclTerraform, true)(struct!.conditionalCases),
-      isBlock: true,
-      type: "list",
-      storageClassType: "DialogflowCxPageTransitionRoutesTriggerFulfillmentConditionalCasesList",
-    },
-    messages: {
-      value: cdktn.listMapperHcl(dialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesToHclTerraform, true)(struct!.messages),
-      isBlock: true,
-      type: "list",
-      storageClassType: "DialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesList",
-    },
-    set_parameter_actions: {
-      value: cdktn.listMapperHcl(dialogflowCxPageTransitionRoutesTriggerFulfillmentSetParameterActionsToHclTerraform, true)(struct!.setParameterActions),
-      isBlock: true,
-      type: "list",
-      storageClassType: "DialogflowCxPageTransitionRoutesTriggerFulfillmentSetParameterActionsList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DialogflowCxPageTransitionRoutesTriggerFulfillmentOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DialogflowCxPageTransitionRoutesTriggerFulfillment | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._returnPartialResponses !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.returnPartialResponses = this._returnPartialResponses;
-    }
-    if (this._tag !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.tag = this._tag;
-    }
-    if (this._webhook !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.webhook = this._webhook;
-    }
-    if (this._conditionalCases?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.conditionalCases = this._conditionalCases?.internalValue;
-    }
-    if (this._messages?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.messages = this._messages?.internalValue;
-    }
-    if (this._setParameterActions?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.setParameterActions = this._setParameterActions?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DialogflowCxPageTransitionRoutesTriggerFulfillment | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._returnPartialResponses = undefined;
-      this._tag = undefined;
-      this._webhook = undefined;
-      this._conditionalCases.internalValue = undefined;
-      this._messages.internalValue = undefined;
-      this._setParameterActions.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._returnPartialResponses = value.returnPartialResponses;
-      this._tag = value.tag;
-      this._webhook = value.webhook;
-      this._conditionalCases.internalValue = value.conditionalCases;
-      this._messages.internalValue = value.messages;
-      this._setParameterActions.internalValue = value.setParameterActions;
-    }
-  }
-
-  // return_partial_responses - computed: false, optional: true, required: false
-  private _returnPartialResponses?: boolean | cdktn.IResolvable; 
-  public get returnPartialResponses() {
-    return this.getBooleanAttribute('return_partial_responses');
-  }
-  public set returnPartialResponses(value: boolean | cdktn.IResolvable) {
-    this._returnPartialResponses = value;
-  }
-  public resetReturnPartialResponses() {
-    this._returnPartialResponses = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get returnPartialResponsesInput() {
-    return this._returnPartialResponses;
-  }
-
-  // tag - computed: false, optional: true, required: false
-  private _tag?: string; 
-  public get tag() {
-    return this.getStringAttribute('tag');
-  }
-  public set tag(value: string) {
-    this._tag = value;
-  }
-  public resetTag() {
-    this._tag = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get tagInput() {
-    return this._tag;
-  }
-
-  // webhook - computed: false, optional: true, required: false
-  private _webhook?: string; 
-  public get webhook() {
-    return this.getStringAttribute('webhook');
-  }
-  public set webhook(value: string) {
-    this._webhook = value;
-  }
-  public resetWebhook() {
-    this._webhook = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get webhookInput() {
-    return this._webhook;
-  }
-
-  // conditional_cases - computed: false, optional: true, required: false
-  private _conditionalCases = new DialogflowCxPageTransitionRoutesTriggerFulfillmentConditionalCasesList(this, "conditional_cases", false);
-  public get conditionalCases() {
-    return this._conditionalCases;
-  }
-  public putConditionalCases(value: DialogflowCxPageTransitionRoutesTriggerFulfillmentConditionalCases[] | cdktn.IResolvable) {
-    this._conditionalCases.internalValue = value;
-  }
-  public resetConditionalCases() {
-    this._conditionalCases.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get conditionalCasesInput() {
-    return this._conditionalCases.internalValue;
-  }
-
-  // messages - computed: false, optional: true, required: false
-  private _messages = new DialogflowCxPageTransitionRoutesTriggerFulfillmentMessagesList(this, "messages", false);
-  public get messages() {
-    return this._messages;
-  }
-  public putMessages(value: DialogflowCxPageTransitionRoutesTriggerFulfillmentMessages[] | cdktn.IResolvable) {
-    this._messages.internalValue = value;
-  }
-  public resetMessages() {
-    this._messages.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get messagesInput() {
-    return this._messages.internalValue;
-  }
-
-  // set_parameter_actions - computed: false, optional: true, required: false
-  private _setParameterActions = new DialogflowCxPageTransitionRoutesTriggerFulfillmentSetParameterActionsList(this, "set_parameter_actions", false);
-  public get setParameterActions() {
-    return this._setParameterActions;
-  }
-  public putSetParameterActions(value: DialogflowCxPageTransitionRoutesTriggerFulfillmentSetParameterActions[] | cdktn.IResolvable) {
-    this._setParameterActions.internalValue = value;
-  }
-  public resetSetParameterActions() {
-    this._setParameterActions.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get setParameterActionsInput() {
-    return this._setParameterActions.internalValue;
-  }
+export function dialogflowCxPageTransitionRoutesTriggerFulfillmentToHclTerraform(struct?: DialogflowCxPageEntryFulfillmentOutputReference | DialogflowCxPageTransitionRoutesTriggerFulfillment): any {
+  return dialogflowCxPageEntryFulfillmentToHclTerraform(struct);
 }
 export interface DialogflowCxPageTransitionRoutes {
   /**
@@ -12130,7 +6133,7 @@ export function dialogflowCxPageTransitionRoutesToTerraform(struct?: DialogflowC
     intent: cdktn.stringToTerraform(struct!.intent),
     target_flow: cdktn.stringToTerraform(struct!.targetFlow),
     target_page: cdktn.stringToTerraform(struct!.targetPage),
-    trigger_fulfillment: dialogflowCxPageTransitionRoutesTriggerFulfillmentToTerraform(struct!.triggerFulfillment),
+    trigger_fulfillment: dialogflowCxPageEntryFulfillmentToTerraform(struct!.triggerFulfillment),
   }
 }
 
@@ -12166,10 +6169,10 @@ export function dialogflowCxPageTransitionRoutesToHclTerraform(struct?: Dialogfl
       storageClassType: "string",
     },
     trigger_fulfillment: {
-      value: dialogflowCxPageTransitionRoutesTriggerFulfillmentToHclTerraform(struct!.triggerFulfillment),
+      value: dialogflowCxPageEntryFulfillmentToHclTerraform(struct!.triggerFulfillment),
       isBlock: true,
       type: "list",
-      storageClassType: "DialogflowCxPageTransitionRoutesTriggerFulfillmentList",
+      storageClassType: "DialogflowCxPageEntryFulfillmentList",
     },
   };
 
@@ -12315,7 +6318,7 @@ export class DialogflowCxPageTransitionRoutesOutputReference extends cdktn.Compl
   }
 
   // trigger_fulfillment - computed: false, optional: true, required: false
-  private _triggerFulfillment = new DialogflowCxPageTransitionRoutesTriggerFulfillmentOutputReference(this, "trigger_fulfillment");
+  private _triggerFulfillment = new DialogflowCxPageEntryFulfillmentOutputReference(this, "trigger_fulfillment");
   public get triggerFulfillment() {
     return this._triggerFulfillment;
   }
@@ -12326,7 +6329,7 @@ export class DialogflowCxPageTransitionRoutesOutputReference extends cdktn.Compl
     this._triggerFulfillment.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get triggerFulfillmentInput() {
+  public get triggerFulfillmentInput(): DialogflowCxPageTransitionRoutesTriggerFulfillment | undefined {
     return this._triggerFulfillment.internalValue;
   }
 }

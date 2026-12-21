@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.pubsubSubscription.PubsubSubscription.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/pubsubsubscription"
+import "github.com/cdktn-io/cdktn-provider-google-go/pubsub/v23/pubsubsubscription"
 
 pubsubsubscription.NewPubsubSubscription(scope Construct, id *string, config PubsubSubscriptionConfig) PubsubSubscription
 ```
@@ -692,7 +692,7 @@ func ResetTimeouts()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.pubsubSubscription.PubsubSubscription.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/pubsubsubscription"
+import "github.com/cdktn-io/cdktn-provider-google-go/pubsub/v23/pubsubsubscription"
 
 pubsubsubscription.PubsubSubscription_IsConstruct(x interface{}) *bool
 ```
@@ -724,7 +724,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.pubsubSubscription.PubsubSubscription.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/pubsubsubscription"
+import "github.com/cdktn-io/cdktn-provider-google-go/pubsub/v23/pubsubsubscription"
 
 pubsubsubscription.PubsubSubscription_IsTerraformElement(x interface{}) *bool
 ```
@@ -738,7 +738,7 @@ pubsubsubscription.PubsubSubscription_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.pubsubSubscription.PubsubSubscription.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/pubsubsubscription"
+import "github.com/cdktn-io/cdktn-provider-google-go/pubsub/v23/pubsubsubscription"
 
 pubsubsubscription.PubsubSubscription_IsTerraformResource(x interface{}) *bool
 ```
@@ -752,7 +752,7 @@ pubsubsubscription.PubsubSubscription_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.pubsubSubscription.PubsubSubscription.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/pubsubsubscription"
+import "github.com/cdktn-io/cdktn-provider-google-go/pubsub/v23/pubsubsubscription"
 
 pubsubsubscription.PubsubSubscription_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1487,7 +1487,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.pubsubSubscription.PubsubSubscriptionBigqueryConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/pubsubsubscription"
+import "github.com/cdktn-io/cdktn-provider-google-go/pubsub/v23/pubsubsubscription"
 
 &pubsubsubscription.PubsubSubscriptionBigqueryConfig {
 	Table: *string,
@@ -1611,12 +1611,12 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.pubsubSubscription.PubsubSubscriptionBigtableConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/pubsubsubscription"
+import "github.com/cdktn-io/cdktn-provider-google-go/pubsub/v23/pubsubsubscription"
 
 &pubsubsubscription.PubsubSubscriptionBigtableConfig {
 	Table: *string,
 	AppProfileId: *string,
-	ColumnFamilyMapping: github.com/cdktn-io/cdktn-provider-google-go/google/v22.pubsubSubscription.PubsubSubscriptionBigtableConfigColumnFamilyMapping,
+	ColumnFamilyMapping: github.com/cdktn-io/cdktn-provider-google-go/pubsub/v23.pubsubSubscription.PubsubSubscriptionBigtableConfigColumnFamilyMapping,
 	ServiceAccountEmail: *string,
 	WriteMetadata: interface{},
 }
@@ -1721,11 +1721,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.pubsubSubscription.PubsubSubscriptionBigtableConfigColumnFamilyMapping.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/pubsubsubscription"
+import "github.com/cdktn-io/cdktn-provider-google-go/pubsub/v23/pubsubsubscription"
 
 &pubsubsubscription.PubsubSubscriptionBigtableConfigColumnFamilyMapping {
-	DelimitedKey: github.com/cdktn-io/cdktn-provider-google-go/google/v22.pubsubSubscription.PubsubSubscriptionBigtableConfigColumnFamilyMappingDelimitedKey,
-	RowKeySchema: github.com/cdktn-io/cdktn-provider-google-go/google/v22.pubsubSubscription.PubsubSubscriptionBigtableConfigColumnFamilyMappingRowKeySchema,
+	DelimitedKey: github.com/cdktn-io/cdktn-provider-google-go/pubsub/v23.pubsubSubscription.PubsubSubscriptionBigtableConfigColumnFamilyMappingDelimitedKey,
+	RowKeySchema: github.com/cdktn-io/cdktn-provider-google-go/pubsub/v23.pubsubSubscription.PubsubSubscriptionBigtableConfigColumnFamilyMappingRowKeySchema,
 }
 ```
 
@@ -1771,7 +1771,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.pubsubSubscription.PubsubSubscriptionBigtableConfigColumnFamilyMappingDelimitedKey.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/pubsubsubscription"
+import "github.com/cdktn-io/cdktn-provider-google-go/pubsub/v23/pubsubsubscription"
 
 &pubsubsubscription.PubsubSubscriptionBigtableConfigColumnFamilyMappingDelimitedKey {
 	KeyFields: *[]*string,
@@ -1827,7 +1827,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.pubsubSubscription.PubsubSubscriptionBigtableConfigColumnFamilyMappingRowKeySchema.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/pubsubsubscription"
+import "github.com/cdktn-io/cdktn-provider-google-go/pubsub/v23/pubsubsubscription"
 
 &pubsubsubscription.PubsubSubscriptionBigtableConfigColumnFamilyMappingRowKeySchema {
 
@@ -1840,11 +1840,11 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/pubsubsubscripti
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.pubsubSubscription.PubsubSubscriptionCloudStorageConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/pubsubsubscription"
+import "github.com/cdktn-io/cdktn-provider-google-go/pubsub/v23/pubsubsubscription"
 
 &pubsubsubscription.PubsubSubscriptionCloudStorageConfig {
 	Bucket: *string,
-	AvroConfig: github.com/cdktn-io/cdktn-provider-google-go/google/v22.pubsubSubscription.PubsubSubscriptionCloudStorageConfigAvroConfig,
+	AvroConfig: github.com/cdktn-io/cdktn-provider-google-go/pubsub/v23.pubsubSubscription.PubsubSubscriptionCloudStorageConfigAvroConfig,
 	FilenameDatetimeFormat: *string,
 	FilenamePrefix: *string,
 	FilenameSuffix: *string,
@@ -1852,7 +1852,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/pubsubsubscripti
 	MaxDuration: *string,
 	MaxMessages: *f64,
 	ServiceAccountEmail: *string,
-	TextConfig: github.com/cdktn-io/cdktn-provider-google-go/google/v22.pubsubSubscription.PubsubSubscriptionCloudStorageConfigTextConfig,
+	TextConfig: github.com/cdktn-io/cdktn-provider-google-go/pubsub/v23.pubsubSubscription.PubsubSubscriptionCloudStorageConfigTextConfig,
 }
 ```
 
@@ -2029,7 +2029,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.pubsubSubscription.PubsubSubscriptionCloudStorageConfigAvroConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/pubsubsubscription"
+import "github.com/cdktn-io/cdktn-provider-google-go/pubsub/v23/pubsubsubscription"
 
 &pubsubsubscription.PubsubSubscriptionCloudStorageConfigAvroConfig {
 	UseTopicSchema: interface{},
@@ -2079,7 +2079,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.pubsubSubscription.PubsubSubscriptionCloudStorageConfigTextConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/pubsubsubscription"
+import "github.com/cdktn-io/cdktn-provider-google-go/pubsub/v23/pubsubsubscription"
 
 &pubsubsubscription.PubsubSubscriptionCloudStorageConfigTextConfig {
 
@@ -2092,7 +2092,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/pubsubsubscripti
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.pubsubSubscription.PubsubSubscriptionConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/pubsubsubscription"
+import "github.com/cdktn-io/cdktn-provider-google-go/pubsub/v23/pubsubsubscription"
 
 &pubsubsubscription.PubsubSubscriptionConfig {
 	Connection: interface{},
@@ -2105,25 +2105,25 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/pubsubsubscripti
 	Name: *string,
 	Topic: *string,
 	AckDeadlineSeconds: *f64,
-	BigqueryConfig: github.com/cdktn-io/cdktn-provider-google-go/google/v22.pubsubSubscription.PubsubSubscriptionBigqueryConfig,
-	BigtableConfig: github.com/cdktn-io/cdktn-provider-google-go/google/v22.pubsubSubscription.PubsubSubscriptionBigtableConfig,
-	CloudStorageConfig: github.com/cdktn-io/cdktn-provider-google-go/google/v22.pubsubSubscription.PubsubSubscriptionCloudStorageConfig,
-	DeadLetterPolicy: github.com/cdktn-io/cdktn-provider-google-go/google/v22.pubsubSubscription.PubsubSubscriptionDeadLetterPolicy,
+	BigqueryConfig: github.com/cdktn-io/cdktn-provider-google-go/pubsub/v23.pubsubSubscription.PubsubSubscriptionBigqueryConfig,
+	BigtableConfig: github.com/cdktn-io/cdktn-provider-google-go/pubsub/v23.pubsubSubscription.PubsubSubscriptionBigtableConfig,
+	CloudStorageConfig: github.com/cdktn-io/cdktn-provider-google-go/pubsub/v23.pubsubSubscription.PubsubSubscriptionCloudStorageConfig,
+	DeadLetterPolicy: github.com/cdktn-io/cdktn-provider-google-go/pubsub/v23.pubsubSubscription.PubsubSubscriptionDeadLetterPolicy,
 	DeletionPolicy: *string,
 	EnableExactlyOnceDelivery: interface{},
 	EnableMessageOrdering: interface{},
-	ExpirationPolicy: github.com/cdktn-io/cdktn-provider-google-go/google/v22.pubsubSubscription.PubsubSubscriptionExpirationPolicy,
+	ExpirationPolicy: github.com/cdktn-io/cdktn-provider-google-go/pubsub/v23.pubsubSubscription.PubsubSubscriptionExpirationPolicy,
 	Filter: *string,
 	Id: *string,
 	Labels: *map[string]*string,
 	MessageRetentionDuration: *string,
 	MessageTransforms: interface{},
 	Project: *string,
-	PushConfig: github.com/cdktn-io/cdktn-provider-google-go/google/v22.pubsubSubscription.PubsubSubscriptionPushConfig,
+	PushConfig: github.com/cdktn-io/cdktn-provider-google-go/pubsub/v23.pubsubSubscription.PubsubSubscriptionPushConfig,
 	RetainAckedMessages: interface{},
-	RetryPolicy: github.com/cdktn-io/cdktn-provider-google-go/google/v22.pubsubSubscription.PubsubSubscriptionRetryPolicy,
+	RetryPolicy: github.com/cdktn-io/cdktn-provider-google-go/pubsub/v23.pubsubSubscription.PubsubSubscriptionRetryPolicy,
 	Tags: *map[string]*string,
-	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/google/v22.pubsubSubscription.PubsubSubscriptionTimeouts,
+	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/pubsub/v23.pubsubSubscription.PubsubSubscriptionTimeouts,
 }
 ```
 
@@ -2608,7 +2608,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.pubsubSubscription.PubsubSubscriptionDeadLetterPolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/pubsubsubscription"
+import "github.com/cdktn-io/cdktn-provider-google-go/pubsub/v23/pubsubsubscription"
 
 &pubsubsubscription.PubsubSubscriptionDeadLetterPolicy {
 	DeadLetterTopic: *string,
@@ -2677,7 +2677,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.pubsubSubscription.PubsubSubscriptionExpirationPolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/pubsubsubscription"
+import "github.com/cdktn-io/cdktn-provider-google-go/pubsub/v23/pubsubsubscription"
 
 &pubsubsubscription.PubsubSubscriptionExpirationPolicy {
 	Ttl: *string,
@@ -2717,13 +2717,13 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.pubsubSubscription.PubsubSubscriptionMessageTransforms.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/pubsubsubscription"
+import "github.com/cdktn-io/cdktn-provider-google-go/pubsub/v23/pubsubsubscription"
 
 &pubsubsubscription.PubsubSubscriptionMessageTransforms {
-	AiInference: github.com/cdktn-io/cdktn-provider-google-go/google/v22.pubsubSubscription.PubsubSubscriptionMessageTransformsAiInference,
-	Compression: github.com/cdktn-io/cdktn-provider-google-go/google/v22.pubsubSubscription.PubsubSubscriptionMessageTransformsCompression,
+	AiInference: github.com/cdktn-io/cdktn-provider-google-go/pubsub/v23.pubsubSubscription.PubsubSubscriptionMessageTransformsAiInference,
+	Compression: github.com/cdktn-io/cdktn-provider-google-go/pubsub/v23.pubsubSubscription.PubsubSubscriptionMessageTransformsCompression,
 	Disabled: interface{},
-	JavascriptUdf: github.com/cdktn-io/cdktn-provider-google-go/google/v22.pubsubSubscription.PubsubSubscriptionMessageTransformsJavascriptUdf,
+	JavascriptUdf: github.com/cdktn-io/cdktn-provider-google-go/pubsub/v23.pubsubSubscription.PubsubSubscriptionMessageTransformsJavascriptUdf,
 }
 ```
 
@@ -2802,12 +2802,12 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.pubsubSubscription.PubsubSubscriptionMessageTransformsAiInference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/pubsubsubscription"
+import "github.com/cdktn-io/cdktn-provider-google-go/pubsub/v23/pubsubsubscription"
 
 &pubsubsubscription.PubsubSubscriptionMessageTransformsAiInference {
 	Endpoint: *string,
 	ServiceAccountEmail: *string,
-	UnstructuredInference: github.com/cdktn-io/cdktn-provider-google-go/google/v22.pubsubSubscription.PubsubSubscriptionMessageTransformsAiInferenceUnstructuredInference,
+	UnstructuredInference: github.com/cdktn-io/cdktn-provider-google-go/pubsub/v23.pubsubSubscription.PubsubSubscriptionMessageTransformsAiInferenceUnstructuredInference,
 }
 ```
 
@@ -2870,7 +2870,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.pubsubSubscription.PubsubSubscriptionMessageTransformsAiInferenceUnstructuredInference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/pubsubsubscription"
+import "github.com/cdktn-io/cdktn-provider-google-go/pubsub/v23/pubsubsubscription"
 
 &pubsubsubscription.PubsubSubscriptionMessageTransformsAiInferenceUnstructuredInference {
 	Parameters: *map[string]*string,
@@ -2907,7 +2907,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.pubsubSubscription.PubsubSubscriptionMessageTransformsCompression.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/pubsubsubscription"
+import "github.com/cdktn-io/cdktn-provider-google-go/pubsub/v23/pubsubsubscription"
 
 &pubsubsubscription.PubsubSubscriptionMessageTransformsCompression {
 	CompressionAlgorithm: *string,
@@ -2957,7 +2957,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.pubsubSubscription.PubsubSubscriptionMessageTransformsJavascriptUdf.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/pubsubsubscription"
+import "github.com/cdktn-io/cdktn-provider-google-go/pubsub/v23/pubsubsubscription"
 
 &pubsubsubscription.PubsubSubscriptionMessageTransformsJavascriptUdf {
 	Code: *string,
@@ -3007,13 +3007,13 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.pubsubSubscription.PubsubSubscriptionPushConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/pubsubsubscription"
+import "github.com/cdktn-io/cdktn-provider-google-go/pubsub/v23/pubsubsubscription"
 
 &pubsubsubscription.PubsubSubscriptionPushConfig {
 	PushEndpoint: *string,
 	Attributes: *map[string]*string,
-	NoWrapper: github.com/cdktn-io/cdktn-provider-google-go/google/v22.pubsubSubscription.PubsubSubscriptionPushConfigNoWrapper,
-	OidcToken: github.com/cdktn-io/cdktn-provider-google-go/google/v22.pubsubSubscription.PubsubSubscriptionPushConfigOidcToken,
+	NoWrapper: github.com/cdktn-io/cdktn-provider-google-go/pubsub/v23.pubsubSubscription.PubsubSubscriptionPushConfigNoWrapper,
+	OidcToken: github.com/cdktn-io/cdktn-provider-google-go/pubsub/v23.pubsubSubscription.PubsubSubscriptionPushConfigOidcToken,
 }
 ```
 
@@ -3111,7 +3111,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.pubsubSubscription.PubsubSubscriptionPushConfigNoWrapper.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/pubsubsubscription"
+import "github.com/cdktn-io/cdktn-provider-google-go/pubsub/v23/pubsubsubscription"
 
 &pubsubsubscription.PubsubSubscriptionPushConfigNoWrapper {
 	WriteMetadata: interface{},
@@ -3148,7 +3148,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.pubsubSubscription.PubsubSubscriptionPushConfigOidcToken.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/pubsubsubscription"
+import "github.com/cdktn-io/cdktn-provider-google-go/pubsub/v23/pubsubsubscription"
 
 &pubsubsubscription.PubsubSubscriptionPushConfigOidcToken {
 	ServiceAccountEmail: *string,
@@ -3209,7 +3209,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.pubsubSubscription.PubsubSubscriptionRetryPolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/pubsubsubscription"
+import "github.com/cdktn-io/cdktn-provider-google-go/pubsub/v23/pubsubsubscription"
 
 &pubsubsubscription.PubsubSubscriptionRetryPolicy {
 	MaximumBackoff: *string,
@@ -3265,7 +3265,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.pubsubSubscription.PubsubSubscriptionTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/pubsubsubscription"
+import "github.com/cdktn-io/cdktn-provider-google-go/pubsub/v23/pubsubsubscription"
 
 &pubsubsubscription.PubsubSubscriptionTimeouts {
 	Create: *string,
@@ -3327,7 +3327,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.pubsubSubscription.PubsubSubscriptionBigqueryConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/pubsubsubscription"
+import "github.com/cdktn-io/cdktn-provider-google-go/pubsub/v23/pubsubsubscription"
 
 pubsubsubscription.NewPubsubSubscriptionBigqueryConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) PubsubSubscriptionBigqueryConfigOutputReference
 ```
@@ -3743,7 +3743,7 @@ func InternalValue() PubsubSubscriptionBigqueryConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.pubsubSubscription.PubsubSubscriptionBigtableConfigColumnFamilyMappingDelimitedKeyOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/pubsubsubscription"
+import "github.com/cdktn-io/cdktn-provider-google-go/pubsub/v23/pubsubsubscription"
 
 pubsubsubscription.NewPubsubSubscriptionBigtableConfigColumnFamilyMappingDelimitedKeyOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) PubsubSubscriptionBigtableConfigColumnFamilyMappingDelimitedKeyOutputReference
 ```
@@ -4043,7 +4043,7 @@ func InternalValue() PubsubSubscriptionBigtableConfigColumnFamilyMappingDelimite
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.pubsubSubscription.PubsubSubscriptionBigtableConfigColumnFamilyMappingOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/pubsubsubscription"
+import "github.com/cdktn-io/cdktn-provider-google-go/pubsub/v23/pubsubsubscription"
 
 pubsubsubscription.NewPubsubSubscriptionBigtableConfigColumnFamilyMappingOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) PubsubSubscriptionBigtableConfigColumnFamilyMappingOutputReference
 ```
@@ -4376,7 +4376,7 @@ func InternalValue() PubsubSubscriptionBigtableConfigColumnFamilyMapping
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.pubsubSubscription.PubsubSubscriptionBigtableConfigColumnFamilyMappingRowKeySchemaOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/pubsubsubscription"
+import "github.com/cdktn-io/cdktn-provider-google-go/pubsub/v23/pubsubsubscription"
 
 pubsubsubscription.NewPubsubSubscriptionBigtableConfigColumnFamilyMappingRowKeySchemaOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) PubsubSubscriptionBigtableConfigColumnFamilyMappingRowKeySchemaOutputReference
 ```
@@ -4625,7 +4625,7 @@ func InternalValue() PubsubSubscriptionBigtableConfigColumnFamilyMappingRowKeySc
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.pubsubSubscription.PubsubSubscriptionBigtableConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/pubsubsubscription"
+import "github.com/cdktn-io/cdktn-provider-google-go/pubsub/v23/pubsubsubscription"
 
 pubsubsubscription.NewPubsubSubscriptionBigtableConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) PubsubSubscriptionBigtableConfigOutputReference
 ```
@@ -5036,7 +5036,7 @@ func InternalValue() PubsubSubscriptionBigtableConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.pubsubSubscription.PubsubSubscriptionCloudStorageConfigAvroConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/pubsubsubscription"
+import "github.com/cdktn-io/cdktn-provider-google-go/pubsub/v23/pubsubsubscription"
 
 pubsubsubscription.NewPubsubSubscriptionCloudStorageConfigAvroConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) PubsubSubscriptionCloudStorageConfigAvroConfigOutputReference
 ```
@@ -5343,7 +5343,7 @@ func InternalValue() PubsubSubscriptionCloudStorageConfigAvroConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.pubsubSubscription.PubsubSubscriptionCloudStorageConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/pubsubsubscription"
+import "github.com/cdktn-io/cdktn-provider-google-go/pubsub/v23/pubsubsubscription"
 
 pubsubsubscription.NewPubsubSubscriptionCloudStorageConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) PubsubSubscriptionCloudStorageConfigOutputReference
 ```
@@ -5912,7 +5912,7 @@ func InternalValue() PubsubSubscriptionCloudStorageConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.pubsubSubscription.PubsubSubscriptionCloudStorageConfigTextConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/pubsubsubscription"
+import "github.com/cdktn-io/cdktn-provider-google-go/pubsub/v23/pubsubsubscription"
 
 pubsubsubscription.NewPubsubSubscriptionCloudStorageConfigTextConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) PubsubSubscriptionCloudStorageConfigTextConfigOutputReference
 ```
@@ -6172,7 +6172,7 @@ func InternalValue() PubsubSubscriptionCloudStorageConfigTextConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.pubsubSubscription.PubsubSubscriptionDeadLetterPolicyOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/pubsubsubscription"
+import "github.com/cdktn-io/cdktn-provider-google-go/pubsub/v23/pubsubsubscription"
 
 pubsubsubscription.NewPubsubSubscriptionDeadLetterPolicyOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) PubsubSubscriptionDeadLetterPolicyOutputReference
 ```
@@ -6479,7 +6479,7 @@ func InternalValue() PubsubSubscriptionDeadLetterPolicy
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.pubsubSubscription.PubsubSubscriptionExpirationPolicyOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/pubsubsubscription"
+import "github.com/cdktn-io/cdktn-provider-google-go/pubsub/v23/pubsubsubscription"
 
 pubsubsubscription.NewPubsubSubscriptionExpirationPolicyOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) PubsubSubscriptionExpirationPolicyOutputReference
 ```
@@ -6750,7 +6750,7 @@ func InternalValue() PubsubSubscriptionExpirationPolicy
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.pubsubSubscription.PubsubSubscriptionMessageTransformsAiInferenceOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/pubsubsubscription"
+import "github.com/cdktn-io/cdktn-provider-google-go/pubsub/v23/pubsubsubscription"
 
 pubsubsubscription.NewPubsubSubscriptionMessageTransformsAiInferenceOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) PubsubSubscriptionMessageTransformsAiInferenceOutputReference
 ```
@@ -7092,7 +7092,7 @@ func InternalValue() PubsubSubscriptionMessageTransformsAiInference
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.pubsubSubscription.PubsubSubscriptionMessageTransformsAiInferenceUnstructuredInferenceOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/pubsubsubscription"
+import "github.com/cdktn-io/cdktn-provider-google-go/pubsub/v23/pubsubsubscription"
 
 pubsubsubscription.NewPubsubSubscriptionMessageTransformsAiInferenceUnstructuredInferenceOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) PubsubSubscriptionMessageTransformsAiInferenceUnstructuredInferenceOutputReference
 ```
@@ -7370,7 +7370,7 @@ func InternalValue() PubsubSubscriptionMessageTransformsAiInferenceUnstructuredI
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.pubsubSubscription.PubsubSubscriptionMessageTransformsCompressionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/pubsubsubscription"
+import "github.com/cdktn-io/cdktn-provider-google-go/pubsub/v23/pubsubsubscription"
 
 pubsubsubscription.NewPubsubSubscriptionMessageTransformsCompressionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) PubsubSubscriptionMessageTransformsCompressionOutputReference
 ```
@@ -7663,7 +7663,7 @@ func InternalValue() PubsubSubscriptionMessageTransformsCompression
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.pubsubSubscription.PubsubSubscriptionMessageTransformsJavascriptUdfOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/pubsubsubscription"
+import "github.com/cdktn-io/cdktn-provider-google-go/pubsub/v23/pubsubsubscription"
 
 pubsubsubscription.NewPubsubSubscriptionMessageTransformsJavascriptUdfOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) PubsubSubscriptionMessageTransformsJavascriptUdfOutputReference
 ```
@@ -7956,7 +7956,7 @@ func InternalValue() PubsubSubscriptionMessageTransformsJavascriptUdf
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.pubsubSubscription.PubsubSubscriptionMessageTransformsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/pubsubsubscription"
+import "github.com/cdktn-io/cdktn-provider-google-go/pubsub/v23/pubsubsubscription"
 
 pubsubsubscription.NewPubsubSubscriptionMessageTransformsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) PubsubSubscriptionMessageTransformsList
 ```
@@ -8116,7 +8116,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.pubsubSubscription.PubsubSubscriptionMessageTransformsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/pubsubsubscription"
+import "github.com/cdktn-io/cdktn-provider-google-go/pubsub/v23/pubsubsubscription"
 
 pubsubsubscription.NewPubsubSubscriptionMessageTransformsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) PubsubSubscriptionMessageTransformsOutputReference
 ```
@@ -8538,7 +8538,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.pubsubSubscription.PubsubSubscriptionPushConfigNoWrapperOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/pubsubsubscription"
+import "github.com/cdktn-io/cdktn-provider-google-go/pubsub/v23/pubsubsubscription"
 
 pubsubsubscription.NewPubsubSubscriptionPushConfigNoWrapperOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) PubsubSubscriptionPushConfigNoWrapperOutputReference
 ```
@@ -8809,7 +8809,7 @@ func InternalValue() PubsubSubscriptionPushConfigNoWrapper
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.pubsubSubscription.PubsubSubscriptionPushConfigOidcTokenOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/pubsubsubscription"
+import "github.com/cdktn-io/cdktn-provider-google-go/pubsub/v23/pubsubsubscription"
 
 pubsubsubscription.NewPubsubSubscriptionPushConfigOidcTokenOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) PubsubSubscriptionPushConfigOidcTokenOutputReference
 ```
@@ -9109,7 +9109,7 @@ func InternalValue() PubsubSubscriptionPushConfigOidcToken
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.pubsubSubscription.PubsubSubscriptionPushConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/pubsubsubscription"
+import "github.com/cdktn-io/cdktn-provider-google-go/pubsub/v23/pubsubsubscription"
 
 pubsubsubscription.NewPubsubSubscriptionPushConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) PubsubSubscriptionPushConfigOutputReference
 ```
@@ -9493,7 +9493,7 @@ func InternalValue() PubsubSubscriptionPushConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.pubsubSubscription.PubsubSubscriptionRetryPolicyOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/pubsubsubscription"
+import "github.com/cdktn-io/cdktn-provider-google-go/pubsub/v23/pubsubsubscription"
 
 pubsubsubscription.NewPubsubSubscriptionRetryPolicyOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) PubsubSubscriptionRetryPolicyOutputReference
 ```
@@ -9800,7 +9800,7 @@ func InternalValue() PubsubSubscriptionRetryPolicy
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.pubsubSubscription.PubsubSubscriptionTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/pubsubsubscription"
+import "github.com/cdktn-io/cdktn-provider-google-go/pubsub/v23/pubsubsubscription"
 
 pubsubsubscription.NewPubsubSubscriptionTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) PubsubSubscriptionTimeoutsOutputReference
 ```

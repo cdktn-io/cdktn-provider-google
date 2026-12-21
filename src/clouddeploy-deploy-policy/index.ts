@@ -279,169 +279,12 @@ export interface ClouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsOneTim
   readonly seconds?: number;
 }
 
-export function clouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsOneTimeWindowsEndTimeToTerraform(struct?: ClouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsOneTimeWindowsEndTimeOutputReference | ClouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsOneTimeWindowsEndTime): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    hours: cdktn.numberToTerraform(struct!.hours),
-    minutes: cdktn.numberToTerraform(struct!.minutes),
-    nanos: cdktn.numberToTerraform(struct!.nanos),
-    seconds: cdktn.numberToTerraform(struct!.seconds),
-  }
+export function clouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsOneTimeWindowsEndTimeToTerraform(struct?: ClouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsWeeklyWindowsEndTimeOutputReference | ClouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsOneTimeWindowsEndTime): any {
+  return clouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsWeeklyWindowsEndTimeToTerraform(struct);
 }
 
-
-export function clouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsOneTimeWindowsEndTimeToHclTerraform(struct?: ClouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsOneTimeWindowsEndTimeOutputReference | ClouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsOneTimeWindowsEndTime): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    hours: {
-      value: cdktn.numberToHclTerraform(struct!.hours),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    minutes: {
-      value: cdktn.numberToHclTerraform(struct!.minutes),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    nanos: {
-      value: cdktn.numberToHclTerraform(struct!.nanos),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    seconds: {
-      value: cdktn.numberToHclTerraform(struct!.seconds),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ClouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsOneTimeWindowsEndTimeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ClouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsOneTimeWindowsEndTime | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._hours !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.hours = this._hours;
-    }
-    if (this._minutes !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.minutes = this._minutes;
-    }
-    if (this._nanos !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.nanos = this._nanos;
-    }
-    if (this._seconds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.seconds = this._seconds;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ClouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsOneTimeWindowsEndTime | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._hours = undefined;
-      this._minutes = undefined;
-      this._nanos = undefined;
-      this._seconds = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._hours = value.hours;
-      this._minutes = value.minutes;
-      this._nanos = value.nanos;
-      this._seconds = value.seconds;
-    }
-  }
-
-  // hours - computed: false, optional: true, required: false
-  private _hours?: number; 
-  public get hours() {
-    return this.getNumberAttribute('hours');
-  }
-  public set hours(value: number) {
-    this._hours = value;
-  }
-  public resetHours() {
-    this._hours = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get hoursInput() {
-    return this._hours;
-  }
-
-  // minutes - computed: false, optional: true, required: false
-  private _minutes?: number; 
-  public get minutes() {
-    return this.getNumberAttribute('minutes');
-  }
-  public set minutes(value: number) {
-    this._minutes = value;
-  }
-  public resetMinutes() {
-    this._minutes = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get minutesInput() {
-    return this._minutes;
-  }
-
-  // nanos - computed: false, optional: true, required: false
-  private _nanos?: number; 
-  public get nanos() {
-    return this.getNumberAttribute('nanos');
-  }
-  public set nanos(value: number) {
-    this._nanos = value;
-  }
-  public resetNanos() {
-    this._nanos = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nanosInput() {
-    return this._nanos;
-  }
-
-  // seconds - computed: false, optional: true, required: false
-  private _seconds?: number; 
-  public get seconds() {
-    return this.getNumberAttribute('seconds');
-  }
-  public set seconds(value: number) {
-    this._seconds = value;
-  }
-  public resetSeconds() {
-    this._seconds = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get secondsInput() {
-    return this._seconds;
-  }
+export function clouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsOneTimeWindowsEndTimeToHclTerraform(struct?: ClouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsWeeklyWindowsEndTimeOutputReference | ClouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsOneTimeWindowsEndTime): any {
+  return clouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsWeeklyWindowsEndTimeToHclTerraform(struct);
 }
 export interface ClouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsOneTimeWindowsStartDate {
   /**
@@ -464,140 +307,12 @@ export interface ClouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsOneTim
   readonly year?: number;
 }
 
-export function clouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsOneTimeWindowsStartDateToTerraform(struct?: ClouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsOneTimeWindowsStartDateOutputReference | ClouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsOneTimeWindowsStartDate): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    day: cdktn.numberToTerraform(struct!.day),
-    month: cdktn.numberToTerraform(struct!.month),
-    year: cdktn.numberToTerraform(struct!.year),
-  }
+export function clouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsOneTimeWindowsStartDateToTerraform(struct?: ClouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsOneTimeWindowsEndDateOutputReference | ClouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsOneTimeWindowsStartDate): any {
+  return clouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsOneTimeWindowsEndDateToTerraform(struct);
 }
 
-
-export function clouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsOneTimeWindowsStartDateToHclTerraform(struct?: ClouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsOneTimeWindowsStartDateOutputReference | ClouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsOneTimeWindowsStartDate): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    day: {
-      value: cdktn.numberToHclTerraform(struct!.day),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    month: {
-      value: cdktn.numberToHclTerraform(struct!.month),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    year: {
-      value: cdktn.numberToHclTerraform(struct!.year),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ClouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsOneTimeWindowsStartDateOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ClouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsOneTimeWindowsStartDate | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._day !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.day = this._day;
-    }
-    if (this._month !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.month = this._month;
-    }
-    if (this._year !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.year = this._year;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ClouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsOneTimeWindowsStartDate | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._day = undefined;
-      this._month = undefined;
-      this._year = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._day = value.day;
-      this._month = value.month;
-      this._year = value.year;
-    }
-  }
-
-  // day - computed: false, optional: true, required: false
-  private _day?: number; 
-  public get day() {
-    return this.getNumberAttribute('day');
-  }
-  public set day(value: number) {
-    this._day = value;
-  }
-  public resetDay() {
-    this._day = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get dayInput() {
-    return this._day;
-  }
-
-  // month - computed: false, optional: true, required: false
-  private _month?: number; 
-  public get month() {
-    return this.getNumberAttribute('month');
-  }
-  public set month(value: number) {
-    this._month = value;
-  }
-  public resetMonth() {
-    this._month = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get monthInput() {
-    return this._month;
-  }
-
-  // year - computed: false, optional: true, required: false
-  private _year?: number; 
-  public get year() {
-    return this.getNumberAttribute('year');
-  }
-  public set year(value: number) {
-    this._year = value;
-  }
-  public resetYear() {
-    this._year = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get yearInput() {
-    return this._year;
-  }
+export function clouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsOneTimeWindowsStartDateToHclTerraform(struct?: ClouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsOneTimeWindowsEndDateOutputReference | ClouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsOneTimeWindowsStartDate): any {
+  return clouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsOneTimeWindowsEndDateToHclTerraform(struct);
 }
 export interface ClouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsOneTimeWindowsStartTime {
   /**
@@ -626,169 +341,12 @@ export interface ClouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsOneTim
   readonly seconds?: number;
 }
 
-export function clouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsOneTimeWindowsStartTimeToTerraform(struct?: ClouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsOneTimeWindowsStartTimeOutputReference | ClouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsOneTimeWindowsStartTime): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    hours: cdktn.numberToTerraform(struct!.hours),
-    minutes: cdktn.numberToTerraform(struct!.minutes),
-    nanos: cdktn.numberToTerraform(struct!.nanos),
-    seconds: cdktn.numberToTerraform(struct!.seconds),
-  }
+export function clouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsOneTimeWindowsStartTimeToTerraform(struct?: ClouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsWeeklyWindowsEndTimeOutputReference | ClouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsOneTimeWindowsStartTime): any {
+  return clouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsWeeklyWindowsEndTimeToTerraform(struct);
 }
 
-
-export function clouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsOneTimeWindowsStartTimeToHclTerraform(struct?: ClouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsOneTimeWindowsStartTimeOutputReference | ClouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsOneTimeWindowsStartTime): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    hours: {
-      value: cdktn.numberToHclTerraform(struct!.hours),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    minutes: {
-      value: cdktn.numberToHclTerraform(struct!.minutes),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    nanos: {
-      value: cdktn.numberToHclTerraform(struct!.nanos),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    seconds: {
-      value: cdktn.numberToHclTerraform(struct!.seconds),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ClouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsOneTimeWindowsStartTimeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ClouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsOneTimeWindowsStartTime | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._hours !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.hours = this._hours;
-    }
-    if (this._minutes !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.minutes = this._minutes;
-    }
-    if (this._nanos !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.nanos = this._nanos;
-    }
-    if (this._seconds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.seconds = this._seconds;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ClouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsOneTimeWindowsStartTime | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._hours = undefined;
-      this._minutes = undefined;
-      this._nanos = undefined;
-      this._seconds = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._hours = value.hours;
-      this._minutes = value.minutes;
-      this._nanos = value.nanos;
-      this._seconds = value.seconds;
-    }
-  }
-
-  // hours - computed: false, optional: true, required: false
-  private _hours?: number; 
-  public get hours() {
-    return this.getNumberAttribute('hours');
-  }
-  public set hours(value: number) {
-    this._hours = value;
-  }
-  public resetHours() {
-    this._hours = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get hoursInput() {
-    return this._hours;
-  }
-
-  // minutes - computed: false, optional: true, required: false
-  private _minutes?: number; 
-  public get minutes() {
-    return this.getNumberAttribute('minutes');
-  }
-  public set minutes(value: number) {
-    this._minutes = value;
-  }
-  public resetMinutes() {
-    this._minutes = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get minutesInput() {
-    return this._minutes;
-  }
-
-  // nanos - computed: false, optional: true, required: false
-  private _nanos?: number; 
-  public get nanos() {
-    return this.getNumberAttribute('nanos');
-  }
-  public set nanos(value: number) {
-    this._nanos = value;
-  }
-  public resetNanos() {
-    this._nanos = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nanosInput() {
-    return this._nanos;
-  }
-
-  // seconds - computed: false, optional: true, required: false
-  private _seconds?: number; 
-  public get seconds() {
-    return this.getNumberAttribute('seconds');
-  }
-  public set seconds(value: number) {
-    this._seconds = value;
-  }
-  public resetSeconds() {
-    this._seconds = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get secondsInput() {
-    return this._seconds;
-  }
+export function clouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsOneTimeWindowsStartTimeToHclTerraform(struct?: ClouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsWeeklyWindowsEndTimeOutputReference | ClouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsOneTimeWindowsStartTime): any {
+  return clouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsWeeklyWindowsEndTimeToHclTerraform(struct);
 }
 export interface ClouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsOneTimeWindows {
   /**
@@ -824,9 +382,9 @@ export function clouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsOneTime
   }
   return {
     end_date: clouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsOneTimeWindowsEndDateToTerraform(struct!.endDate),
-    end_time: clouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsOneTimeWindowsEndTimeToTerraform(struct!.endTime),
-    start_date: clouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsOneTimeWindowsStartDateToTerraform(struct!.startDate),
-    start_time: clouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsOneTimeWindowsStartTimeToTerraform(struct!.startTime),
+    end_time: clouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsWeeklyWindowsEndTimeToTerraform(struct!.endTime),
+    start_date: clouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsOneTimeWindowsEndDateToTerraform(struct!.startDate),
+    start_time: clouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsWeeklyWindowsEndTimeToTerraform(struct!.startTime),
   }
 }
 
@@ -844,22 +402,22 @@ export function clouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsOneTime
       storageClassType: "ClouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsOneTimeWindowsEndDateList",
     },
     end_time: {
-      value: clouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsOneTimeWindowsEndTimeToHclTerraform(struct!.endTime),
+      value: clouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsWeeklyWindowsEndTimeToHclTerraform(struct!.endTime),
       isBlock: true,
       type: "list",
-      storageClassType: "ClouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsOneTimeWindowsEndTimeList",
+      storageClassType: "ClouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsWeeklyWindowsEndTimeList",
     },
     start_date: {
-      value: clouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsOneTimeWindowsStartDateToHclTerraform(struct!.startDate),
+      value: clouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsOneTimeWindowsEndDateToHclTerraform(struct!.startDate),
       isBlock: true,
       type: "list",
-      storageClassType: "ClouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsOneTimeWindowsStartDateList",
+      storageClassType: "ClouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsOneTimeWindowsEndDateList",
     },
     start_time: {
-      value: clouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsOneTimeWindowsStartTimeToHclTerraform(struct!.startTime),
+      value: clouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsWeeklyWindowsEndTimeToHclTerraform(struct!.startTime),
       isBlock: true,
       type: "list",
-      storageClassType: "ClouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsOneTimeWindowsStartTimeList",
+      storageClassType: "ClouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsWeeklyWindowsEndTimeList",
     },
   };
 
@@ -943,7 +501,7 @@ export class ClouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsOneTimeWin
   }
 
   // end_time - computed: false, optional: false, required: true
-  private _endTime = new ClouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsOneTimeWindowsEndTimeOutputReference(this, "end_time");
+  private _endTime = new ClouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsWeeklyWindowsEndTimeOutputReference(this, "end_time");
   public get endTime() {
     return this._endTime;
   }
@@ -951,12 +509,12 @@ export class ClouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsOneTimeWin
     this._endTime.internalValue = value;
   }
   // Temporarily expose input value. Use with caution.
-  public get endTimeInput() {
+  public get endTimeInput(): ClouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsOneTimeWindowsEndTime | undefined {
     return this._endTime.internalValue;
   }
 
   // start_date - computed: false, optional: false, required: true
-  private _startDate = new ClouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsOneTimeWindowsStartDateOutputReference(this, "start_date");
+  private _startDate = new ClouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsOneTimeWindowsEndDateOutputReference(this, "start_date");
   public get startDate() {
     return this._startDate;
   }
@@ -964,12 +522,12 @@ export class ClouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsOneTimeWin
     this._startDate.internalValue = value;
   }
   // Temporarily expose input value. Use with caution.
-  public get startDateInput() {
+  public get startDateInput(): ClouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsOneTimeWindowsStartDate | undefined {
     return this._startDate.internalValue;
   }
 
   // start_time - computed: false, optional: false, required: true
-  private _startTime = new ClouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsOneTimeWindowsStartTimeOutputReference(this, "start_time");
+  private _startTime = new ClouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsWeeklyWindowsEndTimeOutputReference(this, "start_time");
   public get startTime() {
     return this._startTime;
   }
@@ -977,7 +535,7 @@ export class ClouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsOneTimeWin
     this._startTime.internalValue = value;
   }
   // Temporarily expose input value. Use with caution.
-  public get startTimeInput() {
+  public get startTimeInput(): ClouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsOneTimeWindowsStartTime | undefined {
     return this._startTime.internalValue;
   }
 }
@@ -1219,169 +777,12 @@ export interface ClouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsWeekly
   readonly seconds?: number;
 }
 
-export function clouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsWeeklyWindowsStartTimeToTerraform(struct?: ClouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsWeeklyWindowsStartTimeOutputReference | ClouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsWeeklyWindowsStartTime): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    hours: cdktn.numberToTerraform(struct!.hours),
-    minutes: cdktn.numberToTerraform(struct!.minutes),
-    nanos: cdktn.numberToTerraform(struct!.nanos),
-    seconds: cdktn.numberToTerraform(struct!.seconds),
-  }
+export function clouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsWeeklyWindowsStartTimeToTerraform(struct?: ClouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsWeeklyWindowsEndTimeOutputReference | ClouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsWeeklyWindowsStartTime): any {
+  return clouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsWeeklyWindowsEndTimeToTerraform(struct);
 }
 
-
-export function clouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsWeeklyWindowsStartTimeToHclTerraform(struct?: ClouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsWeeklyWindowsStartTimeOutputReference | ClouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsWeeklyWindowsStartTime): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    hours: {
-      value: cdktn.numberToHclTerraform(struct!.hours),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    minutes: {
-      value: cdktn.numberToHclTerraform(struct!.minutes),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    nanos: {
-      value: cdktn.numberToHclTerraform(struct!.nanos),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    seconds: {
-      value: cdktn.numberToHclTerraform(struct!.seconds),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ClouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsWeeklyWindowsStartTimeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ClouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsWeeklyWindowsStartTime | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._hours !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.hours = this._hours;
-    }
-    if (this._minutes !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.minutes = this._minutes;
-    }
-    if (this._nanos !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.nanos = this._nanos;
-    }
-    if (this._seconds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.seconds = this._seconds;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ClouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsWeeklyWindowsStartTime | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._hours = undefined;
-      this._minutes = undefined;
-      this._nanos = undefined;
-      this._seconds = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._hours = value.hours;
-      this._minutes = value.minutes;
-      this._nanos = value.nanos;
-      this._seconds = value.seconds;
-    }
-  }
-
-  // hours - computed: false, optional: true, required: false
-  private _hours?: number; 
-  public get hours() {
-    return this.getNumberAttribute('hours');
-  }
-  public set hours(value: number) {
-    this._hours = value;
-  }
-  public resetHours() {
-    this._hours = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get hoursInput() {
-    return this._hours;
-  }
-
-  // minutes - computed: false, optional: true, required: false
-  private _minutes?: number; 
-  public get minutes() {
-    return this.getNumberAttribute('minutes');
-  }
-  public set minutes(value: number) {
-    this._minutes = value;
-  }
-  public resetMinutes() {
-    this._minutes = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get minutesInput() {
-    return this._minutes;
-  }
-
-  // nanos - computed: false, optional: true, required: false
-  private _nanos?: number; 
-  public get nanos() {
-    return this.getNumberAttribute('nanos');
-  }
-  public set nanos(value: number) {
-    this._nanos = value;
-  }
-  public resetNanos() {
-    this._nanos = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nanosInput() {
-    return this._nanos;
-  }
-
-  // seconds - computed: false, optional: true, required: false
-  private _seconds?: number; 
-  public get seconds() {
-    return this.getNumberAttribute('seconds');
-  }
-  public set seconds(value: number) {
-    this._seconds = value;
-  }
-  public resetSeconds() {
-    this._seconds = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get secondsInput() {
-    return this._seconds;
-  }
+export function clouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsWeeklyWindowsStartTimeToHclTerraform(struct?: ClouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsWeeklyWindowsEndTimeOutputReference | ClouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsWeeklyWindowsStartTime): any {
+  return clouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsWeeklyWindowsEndTimeToHclTerraform(struct);
 }
 export interface ClouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsWeeklyWindows {
   /**
@@ -1412,7 +813,7 @@ export function clouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsWeeklyW
   return {
     days_of_week: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.daysOfWeek),
     end_time: clouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsWeeklyWindowsEndTimeToTerraform(struct!.endTime),
-    start_time: clouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsWeeklyWindowsStartTimeToTerraform(struct!.startTime),
+    start_time: clouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsWeeklyWindowsEndTimeToTerraform(struct!.startTime),
   }
 }
 
@@ -1436,10 +837,10 @@ export function clouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsWeeklyW
       storageClassType: "ClouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsWeeklyWindowsEndTimeList",
     },
     start_time: {
-      value: clouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsWeeklyWindowsStartTimeToHclTerraform(struct!.startTime),
+      value: clouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsWeeklyWindowsEndTimeToHclTerraform(struct!.startTime),
       isBlock: true,
       type: "list",
-      storageClassType: "ClouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsWeeklyWindowsStartTimeList",
+      storageClassType: "ClouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsWeeklyWindowsEndTimeList",
     },
   };
 
@@ -1536,7 +937,7 @@ export class ClouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsWeeklyWind
   }
 
   // start_time - computed: false, optional: true, required: false
-  private _startTime = new ClouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsWeeklyWindowsStartTimeOutputReference(this, "start_time");
+  private _startTime = new ClouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsWeeklyWindowsEndTimeOutputReference(this, "start_time");
   public get startTime() {
     return this._startTime;
   }
@@ -1547,7 +948,7 @@ export class ClouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsWeeklyWind
     this._startTime.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get startTimeInput() {
+  public get startTimeInput(): ClouddeployDeployPolicyRulesRolloutRestrictionTimeWindowsWeeklyWindowsStartTime | undefined {
     return this._startTime.internalValue;
   }
 }
@@ -2053,111 +1454,12 @@ export interface ClouddeployDeployPolicySelectorsDeliveryPipeline {
   readonly labels?: { [key: string]: string };
 }
 
-export function clouddeployDeployPolicySelectorsDeliveryPipelineToTerraform(struct?: ClouddeployDeployPolicySelectorsDeliveryPipelineOutputReference | ClouddeployDeployPolicySelectorsDeliveryPipeline): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    id: cdktn.stringToTerraform(struct!.id),
-    labels: cdktn.hashMapper(cdktn.stringToTerraform)(struct!.labels),
-  }
+export function clouddeployDeployPolicySelectorsDeliveryPipelineToTerraform(struct?: ClouddeployDeployPolicySelectorsTargetOutputReference | ClouddeployDeployPolicySelectorsDeliveryPipeline): any {
+  return clouddeployDeployPolicySelectorsTargetToTerraform(struct);
 }
 
-
-export function clouddeployDeployPolicySelectorsDeliveryPipelineToHclTerraform(struct?: ClouddeployDeployPolicySelectorsDeliveryPipelineOutputReference | ClouddeployDeployPolicySelectorsDeliveryPipeline): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    id: {
-      value: cdktn.stringToHclTerraform(struct!.id),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    labels: {
-      value: cdktn.hashMapperHcl(cdktn.stringToHclTerraform)(struct!.labels),
-      isBlock: false,
-      type: "map",
-      storageClassType: "stringMap",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ClouddeployDeployPolicySelectorsDeliveryPipelineOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ClouddeployDeployPolicySelectorsDeliveryPipeline | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._id !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.id = this._id;
-    }
-    if (this._labels !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.labels = this._labels;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ClouddeployDeployPolicySelectorsDeliveryPipeline | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._id = undefined;
-      this._labels = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._id = value.id;
-      this._labels = value.labels;
-    }
-  }
-
-  // id - computed: false, optional: true, required: false
-  private _id?: string; 
-  public get id() {
-    return this.getStringAttribute('id');
-  }
-  public set id(value: string) {
-    this._id = value;
-  }
-  public resetId() {
-    this._id = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get idInput() {
-    return this._id;
-  }
-
-  // labels - computed: true, optional: true, required: false
-  private _labels?: { [key: string]: string }; 
-  public get labels() {
-    return this.getStringMapAttribute('labels');
-  }
-  public set labels(value: { [key: string]: string }) {
-    this._labels = value;
-  }
-  public resetLabels() {
-    this._labels = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get labelsInput() {
-    return this._labels;
-  }
+export function clouddeployDeployPolicySelectorsDeliveryPipelineToHclTerraform(struct?: ClouddeployDeployPolicySelectorsTargetOutputReference | ClouddeployDeployPolicySelectorsDeliveryPipeline): any {
+  return clouddeployDeployPolicySelectorsTargetToHclTerraform(struct);
 }
 export interface ClouddeployDeployPolicySelectorsTarget {
   /**
@@ -2304,7 +1606,7 @@ export function clouddeployDeployPolicySelectorsToTerraform(struct?: Clouddeploy
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    delivery_pipeline: clouddeployDeployPolicySelectorsDeliveryPipelineToTerraform(struct!.deliveryPipeline),
+    delivery_pipeline: clouddeployDeployPolicySelectorsTargetToTerraform(struct!.deliveryPipeline),
     target: clouddeployDeployPolicySelectorsTargetToTerraform(struct!.target),
   }
 }
@@ -2317,10 +1619,10 @@ export function clouddeployDeployPolicySelectorsToHclTerraform(struct?: Clouddep
   }
   const attrs = {
     delivery_pipeline: {
-      value: clouddeployDeployPolicySelectorsDeliveryPipelineToHclTerraform(struct!.deliveryPipeline),
+      value: clouddeployDeployPolicySelectorsTargetToHclTerraform(struct!.deliveryPipeline),
       isBlock: true,
       type: "list",
-      storageClassType: "ClouddeployDeployPolicySelectorsDeliveryPipelineList",
+      storageClassType: "ClouddeployDeployPolicySelectorsTargetList",
     },
     target: {
       value: clouddeployDeployPolicySelectorsTargetToHclTerraform(struct!.target),
@@ -2385,7 +1687,7 @@ export class ClouddeployDeployPolicySelectorsOutputReference extends cdktn.Compl
   }
 
   // delivery_pipeline - computed: false, optional: true, required: false
-  private _deliveryPipeline = new ClouddeployDeployPolicySelectorsDeliveryPipelineOutputReference(this, "delivery_pipeline");
+  private _deliveryPipeline = new ClouddeployDeployPolicySelectorsTargetOutputReference(this, "delivery_pipeline");
   public get deliveryPipeline() {
     return this._deliveryPipeline;
   }
@@ -2396,7 +1698,7 @@ export class ClouddeployDeployPolicySelectorsOutputReference extends cdktn.Compl
     this._deliveryPipeline.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get deliveryPipelineInput() {
+  public get deliveryPipelineInput(): ClouddeployDeployPolicySelectorsDeliveryPipeline | undefined {
     return this._deliveryPipeline.internalValue;
   }
 

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataCatalogTaxonomyIamBinding.DataCatalogTaxonomyIamBinding.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datacatalogtaxonomyiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/datacatalog/v23/datacatalogtaxonomyiambinding"
 
 datacatalogtaxonomyiambinding.NewDataCatalogTaxonomyIamBinding(scope Construct, id *string, config DataCatalogTaxonomyIamBindingConfig) DataCatalogTaxonomyIamBinding
 ```
@@ -476,7 +476,7 @@ func ResetRegion()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.dataCatalogTaxonomyIamBinding.DataCatalogTaxonomyIamBinding.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datacatalogtaxonomyiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/datacatalog/v23/datacatalogtaxonomyiambinding"
 
 datacatalogtaxonomyiambinding.DataCatalogTaxonomyIamBinding_IsConstruct(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.dataCatalogTaxonomyIamBinding.DataCatalogTaxonomyIamBinding.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datacatalogtaxonomyiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/datacatalog/v23/datacatalogtaxonomyiambinding"
 
 datacatalogtaxonomyiambinding.DataCatalogTaxonomyIamBinding_IsTerraformElement(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ datacatalogtaxonomyiambinding.DataCatalogTaxonomyIamBinding_IsTerraformElement(x
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.dataCatalogTaxonomyIamBinding.DataCatalogTaxonomyIamBinding.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datacatalogtaxonomyiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/datacatalog/v23/datacatalogtaxonomyiambinding"
 
 datacatalogtaxonomyiambinding.DataCatalogTaxonomyIamBinding_IsTerraformResource(x interface{}) *bool
 ```
@@ -536,7 +536,7 @@ datacatalogtaxonomyiambinding.DataCatalogTaxonomyIamBinding_IsTerraformResource(
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.dataCatalogTaxonomyIamBinding.DataCatalogTaxonomyIamBinding.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datacatalogtaxonomyiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/datacatalog/v23/datacatalogtaxonomyiambinding"
 
 datacatalogtaxonomyiambinding.DataCatalogTaxonomyIamBinding_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -930,7 +930,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dataCatalogTaxonomyIamBinding.DataCatalogTaxonomyIamBindingCondition.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datacatalogtaxonomyiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/datacatalog/v23/datacatalogtaxonomyiambinding"
 
 &datacatalogtaxonomyiambinding.DataCatalogTaxonomyIamBindingCondition {
 	Expression: *string,
@@ -990,7 +990,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dataCatalogTaxonomyIamBinding.DataCatalogTaxonomyIamBindingConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datacatalogtaxonomyiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/datacatalog/v23/datacatalogtaxonomyiambinding"
 
 &datacatalogtaxonomyiambinding.DataCatalogTaxonomyIamBindingConfig {
 	Connection: interface{},
@@ -1003,7 +1003,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datacatalogtaxon
 	Members: *[]*string,
 	Role: *string,
 	Taxonomy: *string,
-	Condition: github.com/cdktn-io/cdktn-provider-google-go/google/v22.dataCatalogTaxonomyIamBinding.DataCatalogTaxonomyIamBindingCondition,
+	Condition: github.com/cdktn-io/cdktn-provider-google-go/datacatalog/v23.dataCatalogTaxonomyIamBinding.DataCatalogTaxonomyIamBindingCondition,
 	Id: *string,
 	Project: *string,
 	Region: *string,
@@ -1197,7 +1197,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataCatalogTaxonomyIamBinding.DataCatalogTaxonomyIamBindingConditionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datacatalogtaxonomyiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/datacatalog/v23/datacatalogtaxonomyiambinding"
 
 datacatalogtaxonomyiambinding.NewDataCatalogTaxonomyIamBindingConditionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataCatalogTaxonomyIamBindingConditionOutputReference
 ```

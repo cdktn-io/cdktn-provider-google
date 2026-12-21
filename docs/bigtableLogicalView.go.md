@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.bigtableLogicalView.BigtableLogicalView.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigtablelogicalview"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigtable/v23/bigtablelogicalview"
 
 bigtablelogicalview.NewBigtableLogicalView(scope Construct, id *string, config BigtableLogicalViewConfig) BigtableLogicalView
 ```
@@ -490,7 +490,7 @@ func ResetTimeouts()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.bigtableLogicalView.BigtableLogicalView.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigtablelogicalview"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigtable/v23/bigtablelogicalview"
 
 bigtablelogicalview.BigtableLogicalView_IsConstruct(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.bigtableLogicalView.BigtableLogicalView.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigtablelogicalview"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigtable/v23/bigtablelogicalview"
 
 bigtablelogicalview.BigtableLogicalView_IsTerraformElement(x interface{}) *bool
 ```
@@ -536,7 +536,7 @@ bigtablelogicalview.BigtableLogicalView_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.bigtableLogicalView.BigtableLogicalView.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigtablelogicalview"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigtable/v23/bigtablelogicalview"
 
 bigtablelogicalview.BigtableLogicalView_IsTerraformResource(x interface{}) *bool
 ```
@@ -550,7 +550,7 @@ bigtablelogicalview.BigtableLogicalView_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.bigtableLogicalView.BigtableLogicalView.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigtablelogicalview"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigtable/v23/bigtablelogicalview"
 
 bigtablelogicalview.BigtableLogicalView_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -966,7 +966,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.bigtableLogicalView.BigtableLogicalViewConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigtablelogicalview"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigtable/v23/bigtablelogicalview"
 
 &bigtablelogicalview.BigtableLogicalViewConfig {
 	Connection: interface{},
@@ -983,7 +983,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigtablelogicalv
 	Id: *string,
 	Instance: *string,
 	Project: *string,
-	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/google/v22.bigtableLogicalView.BigtableLogicalViewTimeouts,
+	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/bigtable/v23.bigtableLogicalView.BigtableLogicalViewTimeouts,
 }
 ```
 
@@ -1202,7 +1202,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.bigtableLogicalView.BigtableLogicalViewTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigtablelogicalview"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigtable/v23/bigtablelogicalview"
 
 &bigtablelogicalview.BigtableLogicalViewTimeouts {
 	Create: *string,
@@ -1264,7 +1264,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.bigtableLogicalView.BigtableLogicalViewTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/bigtablelogicalview"
+import "github.com/cdktn-io/cdktn-provider-google-go/bigtable/v23/bigtablelogicalview"
 
 bigtablelogicalview.NewBigtableLogicalViewTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) BigtableLogicalViewTimeoutsOutputReference
 ```

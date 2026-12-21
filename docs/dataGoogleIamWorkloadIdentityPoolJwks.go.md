@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleIamWorkloadIdentityPoolJwks.DataGoogleIamWorkloadIdentityPoolJwks.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleiamworkloadidentitypooljwks"
+import "github.com/cdktn-io/cdktn-provider-google-go/iambeta/v23/datagoogleiamworkloadidentitypooljwks"
 
 datagoogleiamworkloadidentitypooljwks.NewDataGoogleIamWorkloadIdentityPoolJwks(scope Construct, id *string, config DataGoogleIamWorkloadIdentityPoolJwksConfig) DataGoogleIamWorkloadIdentityPoolJwks
 ```
@@ -360,7 +360,7 @@ func ResetTimeouts()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.dataGoogleIamWorkloadIdentityPoolJwks.DataGoogleIamWorkloadIdentityPoolJwks.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleiamworkloadidentitypooljwks"
+import "github.com/cdktn-io/cdktn-provider-google-go/iambeta/v23/datagoogleiamworkloadidentitypooljwks"
 
 datagoogleiamworkloadidentitypooljwks.DataGoogleIamWorkloadIdentityPoolJwks_IsConstruct(x interface{}) *bool
 ```
@@ -392,7 +392,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.dataGoogleIamWorkloadIdentityPoolJwks.DataGoogleIamWorkloadIdentityPoolJwks.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleiamworkloadidentitypooljwks"
+import "github.com/cdktn-io/cdktn-provider-google-go/iambeta/v23/datagoogleiamworkloadidentitypooljwks"
 
 datagoogleiamworkloadidentitypooljwks.DataGoogleIamWorkloadIdentityPoolJwks_IsTerraformElement(x interface{}) *bool
 ```
@@ -406,7 +406,7 @@ datagoogleiamworkloadidentitypooljwks.DataGoogleIamWorkloadIdentityPoolJwks_IsTe
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-google.dataGoogleIamWorkloadIdentityPoolJwks.DataGoogleIamWorkloadIdentityPoolJwks.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleiamworkloadidentitypooljwks"
+import "github.com/cdktn-io/cdktn-provider-google-go/iambeta/v23/datagoogleiamworkloadidentitypooljwks"
 
 datagoogleiamworkloadidentitypooljwks.DataGoogleIamWorkloadIdentityPoolJwks_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -420,7 +420,7 @@ datagoogleiamworkloadidentitypooljwks.DataGoogleIamWorkloadIdentityPoolJwks_IsTe
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.dataGoogleIamWorkloadIdentityPoolJwks.DataGoogleIamWorkloadIdentityPoolJwks.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleiamworkloadidentitypooljwks"
+import "github.com/cdktn-io/cdktn-provider-google-go/iambeta/v23/datagoogleiamworkloadidentitypooljwks"
 
 datagoogleiamworkloadidentitypooljwks.DataGoogleIamWorkloadIdentityPoolJwks_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -715,7 +715,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dataGoogleIamWorkloadIdentityPoolJwks.DataGoogleIamWorkloadIdentityPoolJwksConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleiamworkloadidentitypooljwks"
+import "github.com/cdktn-io/cdktn-provider-google-go/iambeta/v23/datagoogleiamworkloadidentitypooljwks"
 
 &datagoogleiamworkloadidentitypooljwks.DataGoogleIamWorkloadIdentityPoolJwksConfig {
 	Connection: interface{},
@@ -727,7 +727,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleiamwor
 	Provisioners: *[]interface{},
 	ResourceName: *string,
 	Id: *string,
-	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/google/v22.dataGoogleIamWorkloadIdentityPoolJwks.DataGoogleIamWorkloadIdentityPoolJwksTimeouts,
+	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/iambeta/v23.dataGoogleIamWorkloadIdentityPoolJwks.DataGoogleIamWorkloadIdentityPoolJwksTimeouts,
 }
 ```
 
@@ -866,7 +866,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dataGoogleIamWorkloadIdentityPoolJwks.DataGoogleIamWorkloadIdentityPoolJwksKeys.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleiamworkloadidentitypooljwks"
+import "github.com/cdktn-io/cdktn-provider-google-go/iambeta/v23/datagoogleiamworkloadidentitypooljwks"
 
 &datagoogleiamworkloadidentitypooljwks.DataGoogleIamWorkloadIdentityPoolJwksKeys {
 
@@ -879,7 +879,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleiamwor
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dataGoogleIamWorkloadIdentityPoolJwks.DataGoogleIamWorkloadIdentityPoolJwksTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleiamworkloadidentitypooljwks"
+import "github.com/cdktn-io/cdktn-provider-google-go/iambeta/v23/datagoogleiamworkloadidentitypooljwks"
 
 &datagoogleiamworkloadidentitypooljwks.DataGoogleIamWorkloadIdentityPoolJwksTimeouts {
 	Read: *string,
@@ -913,7 +913,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleIamWorkloadIdentityPoolJwks.DataGoogleIamWorkloadIdentityPoolJwksKeysList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleiamworkloadidentitypooljwks"
+import "github.com/cdktn-io/cdktn-provider-google-go/iambeta/v23/datagoogleiamworkloadidentitypooljwks"
 
 datagoogleiamworkloadidentitypooljwks.NewDataGoogleIamWorkloadIdentityPoolJwksKeysList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataGoogleIamWorkloadIdentityPoolJwksKeysList
 ```
@@ -1062,7 +1062,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleIamWorkloadIdentityPoolJwks.DataGoogleIamWorkloadIdentityPoolJwksKeysOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleiamworkloadidentitypooljwks"
+import "github.com/cdktn-io/cdktn-provider-google-go/iambeta/v23/datagoogleiamworkloadidentitypooljwks"
 
 datagoogleiamworkloadidentitypooljwks.NewDataGoogleIamWorkloadIdentityPoolJwksKeysOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataGoogleIamWorkloadIdentityPoolJwksKeysOutputReference
 ```
@@ -1395,7 +1395,7 @@ func InternalValue() DataGoogleIamWorkloadIdentityPoolJwksKeys
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleIamWorkloadIdentityPoolJwks.DataGoogleIamWorkloadIdentityPoolJwksTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleiamworkloadidentitypooljwks"
+import "github.com/cdktn-io/cdktn-provider-google-go/iambeta/v23/datagoogleiamworkloadidentitypooljwks"
 
 datagoogleiamworkloadidentitypooljwks.NewDataGoogleIamWorkloadIdentityPoolJwksTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataGoogleIamWorkloadIdentityPoolJwksTimeoutsOutputReference
 ```

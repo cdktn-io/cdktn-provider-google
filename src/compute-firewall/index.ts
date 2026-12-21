@@ -224,139 +224,11 @@ export interface ComputeFirewallAllow {
 }
 
 export function computeFirewallAllowToTerraform(struct?: ComputeFirewallAllow | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    ports: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.ports),
-    protocol: cdktn.stringToTerraform(struct!.protocol),
-  }
+  return computeFirewallDenyToTerraform(struct);
 }
-
 
 export function computeFirewallAllowToHclTerraform(struct?: ComputeFirewallAllow | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    ports: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.ports),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    protocol: {
-      value: cdktn.stringToHclTerraform(struct!.protocol),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ComputeFirewallAllowOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): ComputeFirewallAllow | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._ports !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.ports = this._ports;
-    }
-    if (this._protocol !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.protocol = this._protocol;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ComputeFirewallAllow | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._ports = undefined;
-      this._protocol = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._ports = value.ports;
-      this._protocol = value.protocol;
-    }
-  }
-
-  // ports - computed: false, optional: true, required: false
-  private _ports?: string[]; 
-  public get ports() {
-    return this.getListAttribute('ports');
-  }
-  public set ports(value: string[]) {
-    this._ports = value;
-  }
-  public resetPorts() {
-    this._ports = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get portsInput() {
-    return this._ports;
-  }
-
-  // protocol - computed: false, optional: false, required: true
-  private _protocol?: string; 
-  public get protocol() {
-    return this.getStringAttribute('protocol');
-  }
-  public set protocol(value: string) {
-    this._protocol = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get protocolInput() {
-    return this._protocol;
-  }
-}
-
-export class ComputeFirewallAllowList extends cdktn.ComplexList {
-  public internalValue? : ComputeFirewallAllow[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): ComputeFirewallAllowOutputReference {
-    return new ComputeFirewallAllowOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return computeFirewallDenyToHclTerraform(struct);
 }
 export interface ComputeFirewallDeny {
   /**
@@ -1196,7 +1068,7 @@ export class ComputeFirewall extends cdktn.TerraformResource {
   }
 
   // allow - computed: false, optional: true, required: false
-  private _allow = new ComputeFirewallAllowList(this, "allow", true);
+  private _allow = new ComputeFirewallDenyList(this, "allow", true);
   public get allow() {
     return this._allow;
   }
@@ -1207,7 +1079,7 @@ export class ComputeFirewall extends cdktn.TerraformResource {
     this._allow.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get allowInput() {
+  public get allowInput(): ComputeFirewallAllow[] | cdktn.IResolvable | undefined {
     return this._allow.internalValue;
   }
 
@@ -1297,7 +1169,7 @@ export class ComputeFirewall extends cdktn.TerraformResource {
       source_tags: cdktn.listMapper(cdktn.stringToTerraform, false)(this._sourceTags),
       target_service_accounts: cdktn.listMapper(cdktn.stringToTerraform, false)(this._targetServiceAccounts),
       target_tags: cdktn.listMapper(cdktn.stringToTerraform, false)(this._targetTags),
-      allow: cdktn.listMapper(computeFirewallAllowToTerraform, true)(this._allow.internalValue),
+      allow: cdktn.listMapper(computeFirewallDenyToTerraform, true)(this._allow.internalValue),
       deny: cdktn.listMapper(computeFirewallDenyToTerraform, true)(this._deny.internalValue),
       log_config: computeFirewallLogConfigToTerraform(this._logConfig.internalValue),
       params: computeFirewallParamsToTerraform(this._params.internalValue),
@@ -1404,10 +1276,10 @@ export class ComputeFirewall extends cdktn.TerraformResource {
         storageClassType: "stringList",
       },
       allow: {
-        value: cdktn.listMapperHcl(computeFirewallAllowToHclTerraform, true)(this._allow.internalValue),
+        value: cdktn.listMapperHcl(computeFirewallDenyToHclTerraform, true)(this._allow.internalValue),
         isBlock: true,
         type: "set",
-        storageClassType: "ComputeFirewallAllowList",
+        storageClassType: "ComputeFirewallDenyList",
       },
       deny: {
         value: cdktn.listMapperHcl(computeFirewallDenyToHclTerraform, true)(this._deny.internalValue),

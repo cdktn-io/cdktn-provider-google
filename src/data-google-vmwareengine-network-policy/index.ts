@@ -122,81 +122,11 @@ export interface DataGoogleVmwareengineNetworkPolicyInternetAccess {
 }
 
 export function dataGoogleVmwareengineNetworkPolicyInternetAccessToTerraform(struct?: DataGoogleVmwareengineNetworkPolicyInternetAccess): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataGoogleVmwareengineNetworkPolicyExternalIpToTerraform(struct);
 }
-
 
 export function dataGoogleVmwareengineNetworkPolicyInternetAccessToHclTerraform(struct?: DataGoogleVmwareengineNetworkPolicyInternetAccess): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataGoogleVmwareengineNetworkPolicyInternetAccessOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataGoogleVmwareengineNetworkPolicyInternetAccess | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataGoogleVmwareengineNetworkPolicyInternetAccess | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // enabled - computed: true, optional: false, required: false
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-
-  // state - computed: true, optional: false, required: false
-  public get state() {
-    return this.getStringAttribute('state');
-  }
-}
-
-export class DataGoogleVmwareengineNetworkPolicyInternetAccessList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataGoogleVmwareengineNetworkPolicyInternetAccessOutputReference {
-    return new DataGoogleVmwareengineNetworkPolicyInternetAccessOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataGoogleVmwareengineNetworkPolicyExternalIpToHclTerraform(struct);
 }
 
 /**
@@ -303,7 +233,7 @@ export class DataGoogleVmwareengineNetworkPolicy extends cdktn.TerraformDataSour
   }
 
   // internet_access - computed: true, optional: false, required: false
-  private _internetAccess = new DataGoogleVmwareengineNetworkPolicyInternetAccessList(this, "internet_access", false);
+  private _internetAccess = new DataGoogleVmwareengineNetworkPolicyExternalIpList(this, "internet_access", false);
   public get internetAccess() {
     return this._internetAccess;
   }

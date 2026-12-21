@@ -1773,142 +1773,11 @@ export interface ComputeInstanceGroupManagerStatefulInternalIp {
 }
 
 export function computeInstanceGroupManagerStatefulInternalIpToTerraform(struct?: ComputeInstanceGroupManagerStatefulInternalIp | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    delete_rule: cdktn.stringToTerraform(struct!.deleteRule),
-    interface_name: cdktn.stringToTerraform(struct!.interfaceName),
-  }
+  return computeInstanceGroupManagerStatefulExternalIpToTerraform(struct);
 }
-
 
 export function computeInstanceGroupManagerStatefulInternalIpToHclTerraform(struct?: ComputeInstanceGroupManagerStatefulInternalIp | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    delete_rule: {
-      value: cdktn.stringToHclTerraform(struct!.deleteRule),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    interface_name: {
-      value: cdktn.stringToHclTerraform(struct!.interfaceName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ComputeInstanceGroupManagerStatefulInternalIpOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): ComputeInstanceGroupManagerStatefulInternalIp | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._deleteRule !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.deleteRule = this._deleteRule;
-    }
-    if (this._interfaceName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.interfaceName = this._interfaceName;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ComputeInstanceGroupManagerStatefulInternalIp | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._deleteRule = undefined;
-      this._interfaceName = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._deleteRule = value.deleteRule;
-      this._interfaceName = value.interfaceName;
-    }
-  }
-
-  // delete_rule - computed: false, optional: true, required: false
-  private _deleteRule?: string; 
-  public get deleteRule() {
-    return this.getStringAttribute('delete_rule');
-  }
-  public set deleteRule(value: string) {
-    this._deleteRule = value;
-  }
-  public resetDeleteRule() {
-    this._deleteRule = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get deleteRuleInput() {
-    return this._deleteRule;
-  }
-
-  // interface_name - computed: false, optional: true, required: false
-  private _interfaceName?: string; 
-  public get interfaceName() {
-    return this.getStringAttribute('interface_name');
-  }
-  public set interfaceName(value: string) {
-    this._interfaceName = value;
-  }
-  public resetInterfaceName() {
-    this._interfaceName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get interfaceNameInput() {
-    return this._interfaceName;
-  }
-}
-
-export class ComputeInstanceGroupManagerStatefulInternalIpList extends cdktn.ComplexList {
-  public internalValue? : ComputeInstanceGroupManagerStatefulInternalIp[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): ComputeInstanceGroupManagerStatefulInternalIpOutputReference {
-    return new ComputeInstanceGroupManagerStatefulInternalIpOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return computeInstanceGroupManagerStatefulExternalIpToHclTerraform(struct);
 }
 export interface ComputeInstanceGroupManagerTargetSizePolicy {
   /**
@@ -3284,7 +3153,7 @@ export class ComputeInstanceGroupManager extends cdktn.TerraformResource {
   }
 
   // stateful_internal_ip - computed: false, optional: true, required: false
-  private _statefulInternalIp = new ComputeInstanceGroupManagerStatefulInternalIpList(this, "stateful_internal_ip", false);
+  private _statefulInternalIp = new ComputeInstanceGroupManagerStatefulExternalIpList(this, "stateful_internal_ip", false);
   public get statefulInternalIp() {
     return this._statefulInternalIp;
   }
@@ -3295,7 +3164,7 @@ export class ComputeInstanceGroupManager extends cdktn.TerraformResource {
     this._statefulInternalIp.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get statefulInternalIpInput() {
+  public get statefulInternalIpInput(): ComputeInstanceGroupManagerStatefulInternalIp[] | cdktn.IResolvable | undefined {
     return this._statefulInternalIp.internalValue;
   }
 
@@ -3388,7 +3257,7 @@ export class ComputeInstanceGroupManager extends cdktn.TerraformResource {
       standby_policy: computeInstanceGroupManagerStandbyPolicyToTerraform(this._standbyPolicy.internalValue),
       stateful_disk: cdktn.listMapper(computeInstanceGroupManagerStatefulDiskToTerraform, true)(this._statefulDisk.internalValue),
       stateful_external_ip: cdktn.listMapper(computeInstanceGroupManagerStatefulExternalIpToTerraform, true)(this._statefulExternalIp.internalValue),
-      stateful_internal_ip: cdktn.listMapper(computeInstanceGroupManagerStatefulInternalIpToTerraform, true)(this._statefulInternalIp.internalValue),
+      stateful_internal_ip: cdktn.listMapper(computeInstanceGroupManagerStatefulExternalIpToTerraform, true)(this._statefulInternalIp.internalValue),
       target_size_policy: cdktn.listMapper(computeInstanceGroupManagerTargetSizePolicyToTerraform, true)(this._targetSizePolicy.internalValue),
       timeouts: computeInstanceGroupManagerTimeoutsToTerraform(this._timeouts.internalValue),
       update_policy: computeInstanceGroupManagerUpdatePolicyToTerraform(this._updatePolicy.internalValue),
@@ -3531,10 +3400,10 @@ export class ComputeInstanceGroupManager extends cdktn.TerraformResource {
         storageClassType: "ComputeInstanceGroupManagerStatefulExternalIpList",
       },
       stateful_internal_ip: {
-        value: cdktn.listMapperHcl(computeInstanceGroupManagerStatefulInternalIpToHclTerraform, true)(this._statefulInternalIp.internalValue),
+        value: cdktn.listMapperHcl(computeInstanceGroupManagerStatefulExternalIpToHclTerraform, true)(this._statefulInternalIp.internalValue),
         isBlock: true,
         type: "list",
-        storageClassType: "ComputeInstanceGroupManagerStatefulInternalIpList",
+        storageClassType: "ComputeInstanceGroupManagerStatefulExternalIpList",
       },
       target_size_policy: {
         value: cdktn.listMapperHcl(computeInstanceGroupManagerTargetSizePolicyToHclTerraform, true)(this._targetSizePolicy.internalValue),

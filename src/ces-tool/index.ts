@@ -1261,737 +1261,91 @@ export interface CesToolOpenApiToolApiAuthenticationApiKeyConfig {
 }
 
 export function cesToolOpenApiToolApiAuthenticationApiKeyConfigToTerraform(struct?: CesToolOpenApiToolApiAuthenticationApiKeyConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return cesToolMcpToolApiAuthenticationApiKeyConfigToTerraform(struct);
 }
-
 
 export function cesToolOpenApiToolApiAuthenticationApiKeyConfigToHclTerraform(struct?: CesToolOpenApiToolApiAuthenticationApiKeyConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class CesToolOpenApiToolApiAuthenticationApiKeyConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): CesToolOpenApiToolApiAuthenticationApiKeyConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CesToolOpenApiToolApiAuthenticationApiKeyConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // api_key_secret_version - computed: true, optional: false, required: false
-  public get apiKeySecretVersion() {
-    return this.getStringAttribute('api_key_secret_version');
-  }
-
-  // key_name - computed: true, optional: false, required: false
-  public get keyName() {
-    return this.getStringAttribute('key_name');
-  }
-
-  // request_location - computed: true, optional: false, required: false
-  public get requestLocation() {
-    return this.getStringAttribute('request_location');
-  }
-}
-
-export class CesToolOpenApiToolApiAuthenticationApiKeyConfigList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): CesToolOpenApiToolApiAuthenticationApiKeyConfigOutputReference {
-    return new CesToolOpenApiToolApiAuthenticationApiKeyConfigOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return cesToolMcpToolApiAuthenticationApiKeyConfigToHclTerraform(struct);
 }
 export interface CesToolOpenApiToolApiAuthenticationBearerTokenConfig {
 }
 
 export function cesToolOpenApiToolApiAuthenticationBearerTokenConfigToTerraform(struct?: CesToolOpenApiToolApiAuthenticationBearerTokenConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return cesToolMcpToolApiAuthenticationBearerTokenConfigToTerraform(struct);
 }
-
 
 export function cesToolOpenApiToolApiAuthenticationBearerTokenConfigToHclTerraform(struct?: CesToolOpenApiToolApiAuthenticationBearerTokenConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class CesToolOpenApiToolApiAuthenticationBearerTokenConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): CesToolOpenApiToolApiAuthenticationBearerTokenConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CesToolOpenApiToolApiAuthenticationBearerTokenConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // token - computed: true, optional: false, required: false
-  public get token() {
-    return this.getStringAttribute('token');
-  }
-}
-
-export class CesToolOpenApiToolApiAuthenticationBearerTokenConfigList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): CesToolOpenApiToolApiAuthenticationBearerTokenConfigOutputReference {
-    return new CesToolOpenApiToolApiAuthenticationBearerTokenConfigOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return cesToolMcpToolApiAuthenticationBearerTokenConfigToHclTerraform(struct);
 }
 export interface CesToolOpenApiToolApiAuthenticationOauthConfig {
 }
 
 export function cesToolOpenApiToolApiAuthenticationOauthConfigToTerraform(struct?: CesToolOpenApiToolApiAuthenticationOauthConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return cesToolMcpToolApiAuthenticationOauthConfigToTerraform(struct);
 }
-
 
 export function cesToolOpenApiToolApiAuthenticationOauthConfigToHclTerraform(struct?: CesToolOpenApiToolApiAuthenticationOauthConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class CesToolOpenApiToolApiAuthenticationOauthConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): CesToolOpenApiToolApiAuthenticationOauthConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CesToolOpenApiToolApiAuthenticationOauthConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // client_id - computed: true, optional: false, required: false
-  public get clientId() {
-    return this.getStringAttribute('client_id');
-  }
-
-  // client_secret_version - computed: true, optional: false, required: false
-  public get clientSecretVersion() {
-    return this.getStringAttribute('client_secret_version');
-  }
-
-  // oauth_grant_type - computed: true, optional: false, required: false
-  public get oauthGrantType() {
-    return this.getStringAttribute('oauth_grant_type');
-  }
-
-  // scopes - computed: true, optional: false, required: false
-  public get scopes() {
-    return this.getListAttribute('scopes');
-  }
-
-  // token_endpoint - computed: true, optional: false, required: false
-  public get tokenEndpoint() {
-    return this.getStringAttribute('token_endpoint');
-  }
-}
-
-export class CesToolOpenApiToolApiAuthenticationOauthConfigList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): CesToolOpenApiToolApiAuthenticationOauthConfigOutputReference {
-    return new CesToolOpenApiToolApiAuthenticationOauthConfigOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return cesToolMcpToolApiAuthenticationOauthConfigToHclTerraform(struct);
 }
 export interface CesToolOpenApiToolApiAuthenticationServiceAccountAuthConfig {
 }
 
 export function cesToolOpenApiToolApiAuthenticationServiceAccountAuthConfigToTerraform(struct?: CesToolOpenApiToolApiAuthenticationServiceAccountAuthConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return cesToolMcpToolApiAuthenticationServiceAccountAuthConfigToTerraform(struct);
 }
-
 
 export function cesToolOpenApiToolApiAuthenticationServiceAccountAuthConfigToHclTerraform(struct?: CesToolOpenApiToolApiAuthenticationServiceAccountAuthConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class CesToolOpenApiToolApiAuthenticationServiceAccountAuthConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): CesToolOpenApiToolApiAuthenticationServiceAccountAuthConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CesToolOpenApiToolApiAuthenticationServiceAccountAuthConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // scopes - computed: true, optional: false, required: false
-  public get scopes() {
-    return this.getListAttribute('scopes');
-  }
-
-  // service_account - computed: true, optional: false, required: false
-  public get serviceAccount() {
-    return this.getStringAttribute('service_account');
-  }
-}
-
-export class CesToolOpenApiToolApiAuthenticationServiceAccountAuthConfigList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): CesToolOpenApiToolApiAuthenticationServiceAccountAuthConfigOutputReference {
-    return new CesToolOpenApiToolApiAuthenticationServiceAccountAuthConfigOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return cesToolMcpToolApiAuthenticationServiceAccountAuthConfigToHclTerraform(struct);
 }
 export interface CesToolOpenApiToolApiAuthenticationServiceAgentIdTokenAuthConfig {
 }
 
 export function cesToolOpenApiToolApiAuthenticationServiceAgentIdTokenAuthConfigToTerraform(struct?: CesToolOpenApiToolApiAuthenticationServiceAgentIdTokenAuthConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return cesToolMcpToolApiAuthenticationServiceAgentIdTokenAuthConfigToTerraform(struct);
 }
-
 
 export function cesToolOpenApiToolApiAuthenticationServiceAgentIdTokenAuthConfigToHclTerraform(struct?: CesToolOpenApiToolApiAuthenticationServiceAgentIdTokenAuthConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class CesToolOpenApiToolApiAuthenticationServiceAgentIdTokenAuthConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): CesToolOpenApiToolApiAuthenticationServiceAgentIdTokenAuthConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CesToolOpenApiToolApiAuthenticationServiceAgentIdTokenAuthConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-}
-
-export class CesToolOpenApiToolApiAuthenticationServiceAgentIdTokenAuthConfigList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): CesToolOpenApiToolApiAuthenticationServiceAgentIdTokenAuthConfigOutputReference {
-    return new CesToolOpenApiToolApiAuthenticationServiceAgentIdTokenAuthConfigOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return cesToolMcpToolApiAuthenticationServiceAgentIdTokenAuthConfigToHclTerraform(struct);
 }
 export interface CesToolOpenApiToolApiAuthentication {
 }
 
 export function cesToolOpenApiToolApiAuthenticationToTerraform(struct?: CesToolOpenApiToolApiAuthentication): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return cesToolMcpToolApiAuthenticationToTerraform(struct);
 }
-
 
 export function cesToolOpenApiToolApiAuthenticationToHclTerraform(struct?: CesToolOpenApiToolApiAuthentication): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class CesToolOpenApiToolApiAuthenticationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): CesToolOpenApiToolApiAuthentication | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CesToolOpenApiToolApiAuthentication | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // api_key_config - computed: true, optional: false, required: false
-  private _apiKeyConfig = new CesToolOpenApiToolApiAuthenticationApiKeyConfigList(this, "api_key_config", false);
-  public get apiKeyConfig() {
-    return this._apiKeyConfig;
-  }
-
-  // bearer_token_config - computed: true, optional: false, required: false
-  private _bearerTokenConfig = new CesToolOpenApiToolApiAuthenticationBearerTokenConfigList(this, "bearer_token_config", false);
-  public get bearerTokenConfig() {
-    return this._bearerTokenConfig;
-  }
-
-  // oauth_config - computed: true, optional: false, required: false
-  private _oauthConfig = new CesToolOpenApiToolApiAuthenticationOauthConfigList(this, "oauth_config", false);
-  public get oauthConfig() {
-    return this._oauthConfig;
-  }
-
-  // service_account_auth_config - computed: true, optional: false, required: false
-  private _serviceAccountAuthConfig = new CesToolOpenApiToolApiAuthenticationServiceAccountAuthConfigList(this, "service_account_auth_config", false);
-  public get serviceAccountAuthConfig() {
-    return this._serviceAccountAuthConfig;
-  }
-
-  // service_agent_id_token_auth_config - computed: true, optional: false, required: false
-  private _serviceAgentIdTokenAuthConfig = new CesToolOpenApiToolApiAuthenticationServiceAgentIdTokenAuthConfigList(this, "service_agent_id_token_auth_config", false);
-  public get serviceAgentIdTokenAuthConfig() {
-    return this._serviceAgentIdTokenAuthConfig;
-  }
-}
-
-export class CesToolOpenApiToolApiAuthenticationList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): CesToolOpenApiToolApiAuthenticationOutputReference {
-    return new CesToolOpenApiToolApiAuthenticationOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return cesToolMcpToolApiAuthenticationToHclTerraform(struct);
 }
 export interface CesToolOpenApiToolServiceDirectoryConfig {
 }
 
 export function cesToolOpenApiToolServiceDirectoryConfigToTerraform(struct?: CesToolOpenApiToolServiceDirectoryConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return cesToolMcpToolServiceDirectoryConfigToTerraform(struct);
 }
-
 
 export function cesToolOpenApiToolServiceDirectoryConfigToHclTerraform(struct?: CesToolOpenApiToolServiceDirectoryConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class CesToolOpenApiToolServiceDirectoryConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): CesToolOpenApiToolServiceDirectoryConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CesToolOpenApiToolServiceDirectoryConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // service - computed: true, optional: false, required: false
-  public get service() {
-    return this.getStringAttribute('service');
-  }
-}
-
-export class CesToolOpenApiToolServiceDirectoryConfigList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): CesToolOpenApiToolServiceDirectoryConfigOutputReference {
-    return new CesToolOpenApiToolServiceDirectoryConfigOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return cesToolMcpToolServiceDirectoryConfigToHclTerraform(struct);
 }
 export interface CesToolOpenApiToolTlsConfigCaCerts {
 }
 
 export function cesToolOpenApiToolTlsConfigCaCertsToTerraform(struct?: CesToolOpenApiToolTlsConfigCaCerts): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return cesToolMcpToolTlsConfigCaCertsToTerraform(struct);
 }
-
 
 export function cesToolOpenApiToolTlsConfigCaCertsToHclTerraform(struct?: CesToolOpenApiToolTlsConfigCaCerts): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class CesToolOpenApiToolTlsConfigCaCertsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): CesToolOpenApiToolTlsConfigCaCerts | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CesToolOpenApiToolTlsConfigCaCerts | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // cert - computed: true, optional: false, required: false
-  public get cert() {
-    return this.getStringAttribute('cert');
-  }
-
-  // display_name - computed: true, optional: false, required: false
-  public get displayName() {
-    return this.getStringAttribute('display_name');
-  }
-}
-
-export class CesToolOpenApiToolTlsConfigCaCertsList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): CesToolOpenApiToolTlsConfigCaCertsOutputReference {
-    return new CesToolOpenApiToolTlsConfigCaCertsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return cesToolMcpToolTlsConfigCaCertsToHclTerraform(struct);
 }
 export interface CesToolOpenApiToolTlsConfig {
 }
 
 export function cesToolOpenApiToolTlsConfigToTerraform(struct?: CesToolOpenApiToolTlsConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return cesToolMcpToolTlsConfigToTerraform(struct);
 }
-
 
 export function cesToolOpenApiToolTlsConfigToHclTerraform(struct?: CesToolOpenApiToolTlsConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class CesToolOpenApiToolTlsConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): CesToolOpenApiToolTlsConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CesToolOpenApiToolTlsConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // ca_certs - computed: true, optional: false, required: false
-  private _caCerts = new CesToolOpenApiToolTlsConfigCaCertsList(this, "ca_certs", false);
-  public get caCerts() {
-    return this._caCerts;
-  }
-}
-
-export class CesToolOpenApiToolTlsConfigList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): CesToolOpenApiToolTlsConfigOutputReference {
-    return new CesToolOpenApiToolTlsConfigOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return cesToolMcpToolTlsConfigToHclTerraform(struct);
 }
 export interface CesToolOpenApiTool {
 }
@@ -2045,7 +1399,7 @@ export class CesToolOpenApiToolOutputReference extends cdktn.ComplexObject {
   }
 
   // api_authentication - computed: true, optional: false, required: false
-  private _apiAuthentication = new CesToolOpenApiToolApiAuthenticationList(this, "api_authentication", false);
+  private _apiAuthentication = new CesToolMcpToolApiAuthenticationList(this, "api_authentication", false);
   public get apiAuthentication() {
     return this._apiAuthentication;
   }
@@ -2071,13 +1425,13 @@ export class CesToolOpenApiToolOutputReference extends cdktn.ComplexObject {
   }
 
   // service_directory_config - computed: true, optional: false, required: false
-  private _serviceDirectoryConfig = new CesToolOpenApiToolServiceDirectoryConfigList(this, "service_directory_config", false);
+  private _serviceDirectoryConfig = new CesToolMcpToolServiceDirectoryConfigList(this, "service_directory_config", false);
   public get serviceDirectoryConfig() {
     return this._serviceDirectoryConfig;
   }
 
   // tls_config - computed: true, optional: false, required: false
-  private _tlsConfig = new CesToolOpenApiToolTlsConfigList(this, "tls_config", false);
+  private _tlsConfig = new CesToolMcpToolTlsConfigList(this, "tls_config", false);
   public get tlsConfig() {
     return this._tlsConfig;
   }
@@ -2402,506 +1756,61 @@ export interface CesToolRemoteAgentToolApiAuthenticationApiKeyConfig {
 }
 
 export function cesToolRemoteAgentToolApiAuthenticationApiKeyConfigToTerraform(struct?: CesToolRemoteAgentToolApiAuthenticationApiKeyConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return cesToolMcpToolApiAuthenticationApiKeyConfigToTerraform(struct);
 }
-
 
 export function cesToolRemoteAgentToolApiAuthenticationApiKeyConfigToHclTerraform(struct?: CesToolRemoteAgentToolApiAuthenticationApiKeyConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class CesToolRemoteAgentToolApiAuthenticationApiKeyConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): CesToolRemoteAgentToolApiAuthenticationApiKeyConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CesToolRemoteAgentToolApiAuthenticationApiKeyConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // api_key_secret_version - computed: true, optional: false, required: false
-  public get apiKeySecretVersion() {
-    return this.getStringAttribute('api_key_secret_version');
-  }
-
-  // key_name - computed: true, optional: false, required: false
-  public get keyName() {
-    return this.getStringAttribute('key_name');
-  }
-
-  // request_location - computed: true, optional: false, required: false
-  public get requestLocation() {
-    return this.getStringAttribute('request_location');
-  }
-}
-
-export class CesToolRemoteAgentToolApiAuthenticationApiKeyConfigList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): CesToolRemoteAgentToolApiAuthenticationApiKeyConfigOutputReference {
-    return new CesToolRemoteAgentToolApiAuthenticationApiKeyConfigOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return cesToolMcpToolApiAuthenticationApiKeyConfigToHclTerraform(struct);
 }
 export interface CesToolRemoteAgentToolApiAuthenticationBearerTokenConfig {
 }
 
 export function cesToolRemoteAgentToolApiAuthenticationBearerTokenConfigToTerraform(struct?: CesToolRemoteAgentToolApiAuthenticationBearerTokenConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return cesToolMcpToolApiAuthenticationBearerTokenConfigToTerraform(struct);
 }
-
 
 export function cesToolRemoteAgentToolApiAuthenticationBearerTokenConfigToHclTerraform(struct?: CesToolRemoteAgentToolApiAuthenticationBearerTokenConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class CesToolRemoteAgentToolApiAuthenticationBearerTokenConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): CesToolRemoteAgentToolApiAuthenticationBearerTokenConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CesToolRemoteAgentToolApiAuthenticationBearerTokenConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // token - computed: true, optional: false, required: false
-  public get token() {
-    return this.getStringAttribute('token');
-  }
-}
-
-export class CesToolRemoteAgentToolApiAuthenticationBearerTokenConfigList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): CesToolRemoteAgentToolApiAuthenticationBearerTokenConfigOutputReference {
-    return new CesToolRemoteAgentToolApiAuthenticationBearerTokenConfigOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return cesToolMcpToolApiAuthenticationBearerTokenConfigToHclTerraform(struct);
 }
 export interface CesToolRemoteAgentToolApiAuthenticationOauthConfig {
 }
 
 export function cesToolRemoteAgentToolApiAuthenticationOauthConfigToTerraform(struct?: CesToolRemoteAgentToolApiAuthenticationOauthConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return cesToolMcpToolApiAuthenticationOauthConfigToTerraform(struct);
 }
-
 
 export function cesToolRemoteAgentToolApiAuthenticationOauthConfigToHclTerraform(struct?: CesToolRemoteAgentToolApiAuthenticationOauthConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class CesToolRemoteAgentToolApiAuthenticationOauthConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): CesToolRemoteAgentToolApiAuthenticationOauthConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CesToolRemoteAgentToolApiAuthenticationOauthConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // client_id - computed: true, optional: false, required: false
-  public get clientId() {
-    return this.getStringAttribute('client_id');
-  }
-
-  // client_secret_version - computed: true, optional: false, required: false
-  public get clientSecretVersion() {
-    return this.getStringAttribute('client_secret_version');
-  }
-
-  // oauth_grant_type - computed: true, optional: false, required: false
-  public get oauthGrantType() {
-    return this.getStringAttribute('oauth_grant_type');
-  }
-
-  // scopes - computed: true, optional: false, required: false
-  public get scopes() {
-    return this.getListAttribute('scopes');
-  }
-
-  // token_endpoint - computed: true, optional: false, required: false
-  public get tokenEndpoint() {
-    return this.getStringAttribute('token_endpoint');
-  }
-}
-
-export class CesToolRemoteAgentToolApiAuthenticationOauthConfigList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): CesToolRemoteAgentToolApiAuthenticationOauthConfigOutputReference {
-    return new CesToolRemoteAgentToolApiAuthenticationOauthConfigOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return cesToolMcpToolApiAuthenticationOauthConfigToHclTerraform(struct);
 }
 export interface CesToolRemoteAgentToolApiAuthenticationServiceAccountAuthConfig {
 }
 
 export function cesToolRemoteAgentToolApiAuthenticationServiceAccountAuthConfigToTerraform(struct?: CesToolRemoteAgentToolApiAuthenticationServiceAccountAuthConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return cesToolMcpToolApiAuthenticationServiceAccountAuthConfigToTerraform(struct);
 }
-
 
 export function cesToolRemoteAgentToolApiAuthenticationServiceAccountAuthConfigToHclTerraform(struct?: CesToolRemoteAgentToolApiAuthenticationServiceAccountAuthConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class CesToolRemoteAgentToolApiAuthenticationServiceAccountAuthConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): CesToolRemoteAgentToolApiAuthenticationServiceAccountAuthConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CesToolRemoteAgentToolApiAuthenticationServiceAccountAuthConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // scopes - computed: true, optional: false, required: false
-  public get scopes() {
-    return this.getListAttribute('scopes');
-  }
-
-  // service_account - computed: true, optional: false, required: false
-  public get serviceAccount() {
-    return this.getStringAttribute('service_account');
-  }
-}
-
-export class CesToolRemoteAgentToolApiAuthenticationServiceAccountAuthConfigList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): CesToolRemoteAgentToolApiAuthenticationServiceAccountAuthConfigOutputReference {
-    return new CesToolRemoteAgentToolApiAuthenticationServiceAccountAuthConfigOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return cesToolMcpToolApiAuthenticationServiceAccountAuthConfigToHclTerraform(struct);
 }
 export interface CesToolRemoteAgentToolApiAuthenticationServiceAgentIdTokenAuthConfig {
 }
 
 export function cesToolRemoteAgentToolApiAuthenticationServiceAgentIdTokenAuthConfigToTerraform(struct?: CesToolRemoteAgentToolApiAuthenticationServiceAgentIdTokenAuthConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return cesToolMcpToolApiAuthenticationServiceAgentIdTokenAuthConfigToTerraform(struct);
 }
-
 
 export function cesToolRemoteAgentToolApiAuthenticationServiceAgentIdTokenAuthConfigToHclTerraform(struct?: CesToolRemoteAgentToolApiAuthenticationServiceAgentIdTokenAuthConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class CesToolRemoteAgentToolApiAuthenticationServiceAgentIdTokenAuthConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): CesToolRemoteAgentToolApiAuthenticationServiceAgentIdTokenAuthConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CesToolRemoteAgentToolApiAuthenticationServiceAgentIdTokenAuthConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-}
-
-export class CesToolRemoteAgentToolApiAuthenticationServiceAgentIdTokenAuthConfigList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): CesToolRemoteAgentToolApiAuthenticationServiceAgentIdTokenAuthConfigOutputReference {
-    return new CesToolRemoteAgentToolApiAuthenticationServiceAgentIdTokenAuthConfigOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return cesToolMcpToolApiAuthenticationServiceAgentIdTokenAuthConfigToHclTerraform(struct);
 }
 export interface CesToolRemoteAgentToolApiAuthentication {
 }
 
 export function cesToolRemoteAgentToolApiAuthenticationToTerraform(struct?: CesToolRemoteAgentToolApiAuthentication): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return cesToolMcpToolApiAuthenticationToTerraform(struct);
 }
-
 
 export function cesToolRemoteAgentToolApiAuthenticationToHclTerraform(struct?: CesToolRemoteAgentToolApiAuthentication): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class CesToolRemoteAgentToolApiAuthenticationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): CesToolRemoteAgentToolApiAuthentication | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CesToolRemoteAgentToolApiAuthentication | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // api_key_config - computed: true, optional: false, required: false
-  private _apiKeyConfig = new CesToolRemoteAgentToolApiAuthenticationApiKeyConfigList(this, "api_key_config", false);
-  public get apiKeyConfig() {
-    return this._apiKeyConfig;
-  }
-
-  // bearer_token_config - computed: true, optional: false, required: false
-  private _bearerTokenConfig = new CesToolRemoteAgentToolApiAuthenticationBearerTokenConfigList(this, "bearer_token_config", false);
-  public get bearerTokenConfig() {
-    return this._bearerTokenConfig;
-  }
-
-  // oauth_config - computed: true, optional: false, required: false
-  private _oauthConfig = new CesToolRemoteAgentToolApiAuthenticationOauthConfigList(this, "oauth_config", false);
-  public get oauthConfig() {
-    return this._oauthConfig;
-  }
-
-  // service_account_auth_config - computed: true, optional: false, required: false
-  private _serviceAccountAuthConfig = new CesToolRemoteAgentToolApiAuthenticationServiceAccountAuthConfigList(this, "service_account_auth_config", false);
-  public get serviceAccountAuthConfig() {
-    return this._serviceAccountAuthConfig;
-  }
-
-  // service_agent_id_token_auth_config - computed: true, optional: false, required: false
-  private _serviceAgentIdTokenAuthConfig = new CesToolRemoteAgentToolApiAuthenticationServiceAgentIdTokenAuthConfigList(this, "service_agent_id_token_auth_config", false);
-  public get serviceAgentIdTokenAuthConfig() {
-    return this._serviceAgentIdTokenAuthConfig;
-  }
-}
-
-export class CesToolRemoteAgentToolApiAuthenticationList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): CesToolRemoteAgentToolApiAuthenticationOutputReference {
-    return new CesToolRemoteAgentToolApiAuthenticationOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return cesToolMcpToolApiAuthenticationToHclTerraform(struct);
 }
 export interface CesToolRemoteAgentTool {
 }
@@ -2961,7 +1870,7 @@ export class CesToolRemoteAgentToolOutputReference extends cdktn.ComplexObject {
   }
 
   // api_authentication - computed: true, optional: false, required: false
-  private _apiAuthentication = new CesToolRemoteAgentToolApiAuthenticationList(this, "api_authentication", false);
+  private _apiAuthentication = new CesToolMcpToolApiAuthenticationList(this, "api_authentication", false);
   public get apiAuthentication() {
     return this._apiAuthentication;
   }
@@ -3397,601 +2306,12 @@ export interface CesToolClientFunctionParameters {
   readonly uniqueItems?: boolean | cdktn.IResolvable;
 }
 
-export function cesToolClientFunctionParametersToTerraform(struct?: CesToolClientFunctionParametersOutputReference | CesToolClientFunctionParameters): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    additional_properties: cdktn.stringToTerraform(struct!.additionalProperties),
-    any_of: cdktn.stringToTerraform(struct!.anyOf),
-    default: cdktn.stringToTerraform(struct!.default),
-    defs: cdktn.stringToTerraform(struct!.defs),
-    description: cdktn.stringToTerraform(struct!.description),
-    enum: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.enum),
-    items: cdktn.stringToTerraform(struct!.items),
-    max_items: cdktn.numberToTerraform(struct!.maxItems),
-    maximum: cdktn.numberToTerraform(struct!.maximum),
-    min_items: cdktn.numberToTerraform(struct!.minItems),
-    minimum: cdktn.numberToTerraform(struct!.minimum),
-    nullable: cdktn.booleanToTerraform(struct!.nullable),
-    prefix_items: cdktn.stringToTerraform(struct!.prefixItems),
-    properties: cdktn.stringToTerraform(struct!.properties),
-    ref: cdktn.stringToTerraform(struct!.ref),
-    required: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.required),
-    title: cdktn.stringToTerraform(struct!.title),
-    type: cdktn.stringToTerraform(struct!.type),
-    unique_items: cdktn.booleanToTerraform(struct!.uniqueItems),
-  }
+export function cesToolClientFunctionParametersToTerraform(struct?: CesToolWidgetToolParametersOutputReference | CesToolClientFunctionParameters): any {
+  return cesToolWidgetToolParametersToTerraform(struct);
 }
 
-
-export function cesToolClientFunctionParametersToHclTerraform(struct?: CesToolClientFunctionParametersOutputReference | CesToolClientFunctionParameters): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    additional_properties: {
-      value: cdktn.stringToHclTerraform(struct!.additionalProperties),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    any_of: {
-      value: cdktn.stringToHclTerraform(struct!.anyOf),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    default: {
-      value: cdktn.stringToHclTerraform(struct!.default),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    defs: {
-      value: cdktn.stringToHclTerraform(struct!.defs),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    description: {
-      value: cdktn.stringToHclTerraform(struct!.description),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    enum: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.enum),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    items: {
-      value: cdktn.stringToHclTerraform(struct!.items),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    max_items: {
-      value: cdktn.numberToHclTerraform(struct!.maxItems),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    maximum: {
-      value: cdktn.numberToHclTerraform(struct!.maximum),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    min_items: {
-      value: cdktn.numberToHclTerraform(struct!.minItems),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    minimum: {
-      value: cdktn.numberToHclTerraform(struct!.minimum),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    nullable: {
-      value: cdktn.booleanToHclTerraform(struct!.nullable),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    prefix_items: {
-      value: cdktn.stringToHclTerraform(struct!.prefixItems),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    properties: {
-      value: cdktn.stringToHclTerraform(struct!.properties),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    ref: {
-      value: cdktn.stringToHclTerraform(struct!.ref),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    required: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.required),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    title: {
-      value: cdktn.stringToHclTerraform(struct!.title),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    type: {
-      value: cdktn.stringToHclTerraform(struct!.type),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    unique_items: {
-      value: cdktn.booleanToHclTerraform(struct!.uniqueItems),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CesToolClientFunctionParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): CesToolClientFunctionParameters | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._additionalProperties !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.additionalProperties = this._additionalProperties;
-    }
-    if (this._anyOf !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.anyOf = this._anyOf;
-    }
-    if (this._default !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.default = this._default;
-    }
-    if (this._defs !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.defs = this._defs;
-    }
-    if (this._description !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.description = this._description;
-    }
-    if (this._enum !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enum = this._enum;
-    }
-    if (this._items !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.items = this._items;
-    }
-    if (this._maxItems !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.maxItems = this._maxItems;
-    }
-    if (this._maximum !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.maximum = this._maximum;
-    }
-    if (this._minItems !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.minItems = this._minItems;
-    }
-    if (this._minimum !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.minimum = this._minimum;
-    }
-    if (this._nullable !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.nullable = this._nullable;
-    }
-    if (this._prefixItems !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.prefixItems = this._prefixItems;
-    }
-    if (this._properties !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.properties = this._properties;
-    }
-    if (this._ref !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.ref = this._ref;
-    }
-    if (this._required !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.required = this._required;
-    }
-    if (this._title !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.title = this._title;
-    }
-    if (this._type !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.type = this._type;
-    }
-    if (this._uniqueItems !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.uniqueItems = this._uniqueItems;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CesToolClientFunctionParameters | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._additionalProperties = undefined;
-      this._anyOf = undefined;
-      this._default = undefined;
-      this._defs = undefined;
-      this._description = undefined;
-      this._enum = undefined;
-      this._items = undefined;
-      this._maxItems = undefined;
-      this._maximum = undefined;
-      this._minItems = undefined;
-      this._minimum = undefined;
-      this._nullable = undefined;
-      this._prefixItems = undefined;
-      this._properties = undefined;
-      this._ref = undefined;
-      this._required = undefined;
-      this._title = undefined;
-      this._type = undefined;
-      this._uniqueItems = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._additionalProperties = value.additionalProperties;
-      this._anyOf = value.anyOf;
-      this._default = value.default;
-      this._defs = value.defs;
-      this._description = value.description;
-      this._enum = value.enum;
-      this._items = value.items;
-      this._maxItems = value.maxItems;
-      this._maximum = value.maximum;
-      this._minItems = value.minItems;
-      this._minimum = value.minimum;
-      this._nullable = value.nullable;
-      this._prefixItems = value.prefixItems;
-      this._properties = value.properties;
-      this._ref = value.ref;
-      this._required = value.required;
-      this._title = value.title;
-      this._type = value.type;
-      this._uniqueItems = value.uniqueItems;
-    }
-  }
-
-  // additional_properties - computed: false, optional: true, required: false
-  private _additionalProperties?: string; 
-  public get additionalProperties() {
-    return this.getStringAttribute('additional_properties');
-  }
-  public set additionalProperties(value: string) {
-    this._additionalProperties = value;
-  }
-  public resetAdditionalProperties() {
-    this._additionalProperties = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get additionalPropertiesInput() {
-    return this._additionalProperties;
-  }
-
-  // any_of - computed: false, optional: true, required: false
-  private _anyOf?: string; 
-  public get anyOf() {
-    return this.getStringAttribute('any_of');
-  }
-  public set anyOf(value: string) {
-    this._anyOf = value;
-  }
-  public resetAnyOf() {
-    this._anyOf = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get anyOfInput() {
-    return this._anyOf;
-  }
-
-  // default - computed: false, optional: true, required: false
-  private _default?: string; 
-  public get default() {
-    return this.getStringAttribute('default');
-  }
-  public set default(value: string) {
-    this._default = value;
-  }
-  public resetDefault() {
-    this._default = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get defaultInput() {
-    return this._default;
-  }
-
-  // defs - computed: false, optional: true, required: false
-  private _defs?: string; 
-  public get defs() {
-    return this.getStringAttribute('defs');
-  }
-  public set defs(value: string) {
-    this._defs = value;
-  }
-  public resetDefs() {
-    this._defs = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get defsInput() {
-    return this._defs;
-  }
-
-  // description - computed: false, optional: true, required: false
-  private _description?: string; 
-  public get description() {
-    return this.getStringAttribute('description');
-  }
-  public set description(value: string) {
-    this._description = value;
-  }
-  public resetDescription() {
-    this._description = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get descriptionInput() {
-    return this._description;
-  }
-
-  // enum - computed: false, optional: true, required: false
-  private _enum?: string[]; 
-  public get enum() {
-    return this.getListAttribute('enum');
-  }
-  public set enum(value: string[]) {
-    this._enum = value;
-  }
-  public resetEnum() {
-    this._enum = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enumInput() {
-    return this._enum;
-  }
-
-  // items - computed: false, optional: true, required: false
-  private _items?: string; 
-  public get items() {
-    return this.getStringAttribute('items');
-  }
-  public set items(value: string) {
-    this._items = value;
-  }
-  public resetItems() {
-    this._items = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get itemsInput() {
-    return this._items;
-  }
-
-  // max_items - computed: false, optional: true, required: false
-  private _maxItems?: number; 
-  public get maxItems() {
-    return this.getNumberAttribute('max_items');
-  }
-  public set maxItems(value: number) {
-    this._maxItems = value;
-  }
-  public resetMaxItems() {
-    this._maxItems = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get maxItemsInput() {
-    return this._maxItems;
-  }
-
-  // maximum - computed: false, optional: true, required: false
-  private _maximum?: number; 
-  public get maximum() {
-    return this.getNumberAttribute('maximum');
-  }
-  public set maximum(value: number) {
-    this._maximum = value;
-  }
-  public resetMaximum() {
-    this._maximum = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get maximumInput() {
-    return this._maximum;
-  }
-
-  // min_items - computed: false, optional: true, required: false
-  private _minItems?: number; 
-  public get minItems() {
-    return this.getNumberAttribute('min_items');
-  }
-  public set minItems(value: number) {
-    this._minItems = value;
-  }
-  public resetMinItems() {
-    this._minItems = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get minItemsInput() {
-    return this._minItems;
-  }
-
-  // minimum - computed: false, optional: true, required: false
-  private _minimum?: number; 
-  public get minimum() {
-    return this.getNumberAttribute('minimum');
-  }
-  public set minimum(value: number) {
-    this._minimum = value;
-  }
-  public resetMinimum() {
-    this._minimum = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get minimumInput() {
-    return this._minimum;
-  }
-
-  // nullable - computed: false, optional: true, required: false
-  private _nullable?: boolean | cdktn.IResolvable; 
-  public get nullable() {
-    return this.getBooleanAttribute('nullable');
-  }
-  public set nullable(value: boolean | cdktn.IResolvable) {
-    this._nullable = value;
-  }
-  public resetNullable() {
-    this._nullable = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nullableInput() {
-    return this._nullable;
-  }
-
-  // prefix_items - computed: false, optional: true, required: false
-  private _prefixItems?: string; 
-  public get prefixItems() {
-    return this.getStringAttribute('prefix_items');
-  }
-  public set prefixItems(value: string) {
-    this._prefixItems = value;
-  }
-  public resetPrefixItems() {
-    this._prefixItems = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get prefixItemsInput() {
-    return this._prefixItems;
-  }
-
-  // properties - computed: false, optional: true, required: false
-  private _properties?: string; 
-  public get properties() {
-    return this.getStringAttribute('properties');
-  }
-  public set properties(value: string) {
-    this._properties = value;
-  }
-  public resetProperties() {
-    this._properties = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get propertiesInput() {
-    return this._properties;
-  }
-
-  // ref - computed: false, optional: true, required: false
-  private _ref?: string; 
-  public get ref() {
-    return this.getStringAttribute('ref');
-  }
-  public set ref(value: string) {
-    this._ref = value;
-  }
-  public resetRef() {
-    this._ref = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get refInput() {
-    return this._ref;
-  }
-
-  // required - computed: false, optional: true, required: false
-  private _required?: string[]; 
-  public get required() {
-    return this.getListAttribute('required');
-  }
-  public set required(value: string[]) {
-    this._required = value;
-  }
-  public resetRequired() {
-    this._required = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get requiredInput() {
-    return this._required;
-  }
-
-  // title - computed: false, optional: true, required: false
-  private _title?: string; 
-  public get title() {
-    return this.getStringAttribute('title');
-  }
-  public set title(value: string) {
-    this._title = value;
-  }
-  public resetTitle() {
-    this._title = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get titleInput() {
-    return this._title;
-  }
-
-  // type - computed: false, optional: false, required: true
-  private _type?: string; 
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-  public set type(value: string) {
-    this._type = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typeInput() {
-    return this._type;
-  }
-
-  // unique_items - computed: false, optional: true, required: false
-  private _uniqueItems?: boolean | cdktn.IResolvable; 
-  public get uniqueItems() {
-    return this.getBooleanAttribute('unique_items');
-  }
-  public set uniqueItems(value: boolean | cdktn.IResolvable) {
-    this._uniqueItems = value;
-  }
-  public resetUniqueItems() {
-    this._uniqueItems = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get uniqueItemsInput() {
-    return this._uniqueItems;
-  }
+export function cesToolClientFunctionParametersToHclTerraform(struct?: CesToolWidgetToolParametersOutputReference | CesToolClientFunctionParameters): any {
+  return cesToolWidgetToolParametersToHclTerraform(struct);
 }
 export interface CesToolClientFunctionResponse {
   /**
@@ -4144,601 +2464,12 @@ export interface CesToolClientFunctionResponse {
   readonly uniqueItems?: boolean | cdktn.IResolvable;
 }
 
-export function cesToolClientFunctionResponseToTerraform(struct?: CesToolClientFunctionResponseOutputReference | CesToolClientFunctionResponse): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    additional_properties: cdktn.stringToTerraform(struct!.additionalProperties),
-    any_of: cdktn.stringToTerraform(struct!.anyOf),
-    default: cdktn.stringToTerraform(struct!.default),
-    defs: cdktn.stringToTerraform(struct!.defs),
-    description: cdktn.stringToTerraform(struct!.description),
-    enum: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.enum),
-    items: cdktn.stringToTerraform(struct!.items),
-    max_items: cdktn.numberToTerraform(struct!.maxItems),
-    maximum: cdktn.numberToTerraform(struct!.maximum),
-    min_items: cdktn.numberToTerraform(struct!.minItems),
-    minimum: cdktn.numberToTerraform(struct!.minimum),
-    nullable: cdktn.booleanToTerraform(struct!.nullable),
-    prefix_items: cdktn.stringToTerraform(struct!.prefixItems),
-    properties: cdktn.stringToTerraform(struct!.properties),
-    ref: cdktn.stringToTerraform(struct!.ref),
-    required: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.required),
-    title: cdktn.stringToTerraform(struct!.title),
-    type: cdktn.stringToTerraform(struct!.type),
-    unique_items: cdktn.booleanToTerraform(struct!.uniqueItems),
-  }
+export function cesToolClientFunctionResponseToTerraform(struct?: CesToolWidgetToolParametersOutputReference | CesToolClientFunctionResponse): any {
+  return cesToolWidgetToolParametersToTerraform(struct);
 }
 
-
-export function cesToolClientFunctionResponseToHclTerraform(struct?: CesToolClientFunctionResponseOutputReference | CesToolClientFunctionResponse): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    additional_properties: {
-      value: cdktn.stringToHclTerraform(struct!.additionalProperties),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    any_of: {
-      value: cdktn.stringToHclTerraform(struct!.anyOf),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    default: {
-      value: cdktn.stringToHclTerraform(struct!.default),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    defs: {
-      value: cdktn.stringToHclTerraform(struct!.defs),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    description: {
-      value: cdktn.stringToHclTerraform(struct!.description),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    enum: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.enum),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    items: {
-      value: cdktn.stringToHclTerraform(struct!.items),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    max_items: {
-      value: cdktn.numberToHclTerraform(struct!.maxItems),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    maximum: {
-      value: cdktn.numberToHclTerraform(struct!.maximum),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    min_items: {
-      value: cdktn.numberToHclTerraform(struct!.minItems),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    minimum: {
-      value: cdktn.numberToHclTerraform(struct!.minimum),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    nullable: {
-      value: cdktn.booleanToHclTerraform(struct!.nullable),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    prefix_items: {
-      value: cdktn.stringToHclTerraform(struct!.prefixItems),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    properties: {
-      value: cdktn.stringToHclTerraform(struct!.properties),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    ref: {
-      value: cdktn.stringToHclTerraform(struct!.ref),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    required: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.required),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    title: {
-      value: cdktn.stringToHclTerraform(struct!.title),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    type: {
-      value: cdktn.stringToHclTerraform(struct!.type),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    unique_items: {
-      value: cdktn.booleanToHclTerraform(struct!.uniqueItems),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CesToolClientFunctionResponseOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): CesToolClientFunctionResponse | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._additionalProperties !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.additionalProperties = this._additionalProperties;
-    }
-    if (this._anyOf !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.anyOf = this._anyOf;
-    }
-    if (this._default !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.default = this._default;
-    }
-    if (this._defs !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.defs = this._defs;
-    }
-    if (this._description !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.description = this._description;
-    }
-    if (this._enum !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enum = this._enum;
-    }
-    if (this._items !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.items = this._items;
-    }
-    if (this._maxItems !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.maxItems = this._maxItems;
-    }
-    if (this._maximum !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.maximum = this._maximum;
-    }
-    if (this._minItems !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.minItems = this._minItems;
-    }
-    if (this._minimum !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.minimum = this._minimum;
-    }
-    if (this._nullable !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.nullable = this._nullable;
-    }
-    if (this._prefixItems !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.prefixItems = this._prefixItems;
-    }
-    if (this._properties !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.properties = this._properties;
-    }
-    if (this._ref !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.ref = this._ref;
-    }
-    if (this._required !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.required = this._required;
-    }
-    if (this._title !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.title = this._title;
-    }
-    if (this._type !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.type = this._type;
-    }
-    if (this._uniqueItems !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.uniqueItems = this._uniqueItems;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CesToolClientFunctionResponse | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._additionalProperties = undefined;
-      this._anyOf = undefined;
-      this._default = undefined;
-      this._defs = undefined;
-      this._description = undefined;
-      this._enum = undefined;
-      this._items = undefined;
-      this._maxItems = undefined;
-      this._maximum = undefined;
-      this._minItems = undefined;
-      this._minimum = undefined;
-      this._nullable = undefined;
-      this._prefixItems = undefined;
-      this._properties = undefined;
-      this._ref = undefined;
-      this._required = undefined;
-      this._title = undefined;
-      this._type = undefined;
-      this._uniqueItems = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._additionalProperties = value.additionalProperties;
-      this._anyOf = value.anyOf;
-      this._default = value.default;
-      this._defs = value.defs;
-      this._description = value.description;
-      this._enum = value.enum;
-      this._items = value.items;
-      this._maxItems = value.maxItems;
-      this._maximum = value.maximum;
-      this._minItems = value.minItems;
-      this._minimum = value.minimum;
-      this._nullable = value.nullable;
-      this._prefixItems = value.prefixItems;
-      this._properties = value.properties;
-      this._ref = value.ref;
-      this._required = value.required;
-      this._title = value.title;
-      this._type = value.type;
-      this._uniqueItems = value.uniqueItems;
-    }
-  }
-
-  // additional_properties - computed: false, optional: true, required: false
-  private _additionalProperties?: string; 
-  public get additionalProperties() {
-    return this.getStringAttribute('additional_properties');
-  }
-  public set additionalProperties(value: string) {
-    this._additionalProperties = value;
-  }
-  public resetAdditionalProperties() {
-    this._additionalProperties = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get additionalPropertiesInput() {
-    return this._additionalProperties;
-  }
-
-  // any_of - computed: false, optional: true, required: false
-  private _anyOf?: string; 
-  public get anyOf() {
-    return this.getStringAttribute('any_of');
-  }
-  public set anyOf(value: string) {
-    this._anyOf = value;
-  }
-  public resetAnyOf() {
-    this._anyOf = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get anyOfInput() {
-    return this._anyOf;
-  }
-
-  // default - computed: false, optional: true, required: false
-  private _default?: string; 
-  public get default() {
-    return this.getStringAttribute('default');
-  }
-  public set default(value: string) {
-    this._default = value;
-  }
-  public resetDefault() {
-    this._default = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get defaultInput() {
-    return this._default;
-  }
-
-  // defs - computed: false, optional: true, required: false
-  private _defs?: string; 
-  public get defs() {
-    return this.getStringAttribute('defs');
-  }
-  public set defs(value: string) {
-    this._defs = value;
-  }
-  public resetDefs() {
-    this._defs = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get defsInput() {
-    return this._defs;
-  }
-
-  // description - computed: false, optional: true, required: false
-  private _description?: string; 
-  public get description() {
-    return this.getStringAttribute('description');
-  }
-  public set description(value: string) {
-    this._description = value;
-  }
-  public resetDescription() {
-    this._description = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get descriptionInput() {
-    return this._description;
-  }
-
-  // enum - computed: false, optional: true, required: false
-  private _enum?: string[]; 
-  public get enum() {
-    return this.getListAttribute('enum');
-  }
-  public set enum(value: string[]) {
-    this._enum = value;
-  }
-  public resetEnum() {
-    this._enum = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enumInput() {
-    return this._enum;
-  }
-
-  // items - computed: false, optional: true, required: false
-  private _items?: string; 
-  public get items() {
-    return this.getStringAttribute('items');
-  }
-  public set items(value: string) {
-    this._items = value;
-  }
-  public resetItems() {
-    this._items = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get itemsInput() {
-    return this._items;
-  }
-
-  // max_items - computed: false, optional: true, required: false
-  private _maxItems?: number; 
-  public get maxItems() {
-    return this.getNumberAttribute('max_items');
-  }
-  public set maxItems(value: number) {
-    this._maxItems = value;
-  }
-  public resetMaxItems() {
-    this._maxItems = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get maxItemsInput() {
-    return this._maxItems;
-  }
-
-  // maximum - computed: false, optional: true, required: false
-  private _maximum?: number; 
-  public get maximum() {
-    return this.getNumberAttribute('maximum');
-  }
-  public set maximum(value: number) {
-    this._maximum = value;
-  }
-  public resetMaximum() {
-    this._maximum = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get maximumInput() {
-    return this._maximum;
-  }
-
-  // min_items - computed: false, optional: true, required: false
-  private _minItems?: number; 
-  public get minItems() {
-    return this.getNumberAttribute('min_items');
-  }
-  public set minItems(value: number) {
-    this._minItems = value;
-  }
-  public resetMinItems() {
-    this._minItems = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get minItemsInput() {
-    return this._minItems;
-  }
-
-  // minimum - computed: false, optional: true, required: false
-  private _minimum?: number; 
-  public get minimum() {
-    return this.getNumberAttribute('minimum');
-  }
-  public set minimum(value: number) {
-    this._minimum = value;
-  }
-  public resetMinimum() {
-    this._minimum = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get minimumInput() {
-    return this._minimum;
-  }
-
-  // nullable - computed: false, optional: true, required: false
-  private _nullable?: boolean | cdktn.IResolvable; 
-  public get nullable() {
-    return this.getBooleanAttribute('nullable');
-  }
-  public set nullable(value: boolean | cdktn.IResolvable) {
-    this._nullable = value;
-  }
-  public resetNullable() {
-    this._nullable = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nullableInput() {
-    return this._nullable;
-  }
-
-  // prefix_items - computed: false, optional: true, required: false
-  private _prefixItems?: string; 
-  public get prefixItems() {
-    return this.getStringAttribute('prefix_items');
-  }
-  public set prefixItems(value: string) {
-    this._prefixItems = value;
-  }
-  public resetPrefixItems() {
-    this._prefixItems = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get prefixItemsInput() {
-    return this._prefixItems;
-  }
-
-  // properties - computed: false, optional: true, required: false
-  private _properties?: string; 
-  public get properties() {
-    return this.getStringAttribute('properties');
-  }
-  public set properties(value: string) {
-    this._properties = value;
-  }
-  public resetProperties() {
-    this._properties = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get propertiesInput() {
-    return this._properties;
-  }
-
-  // ref - computed: false, optional: true, required: false
-  private _ref?: string; 
-  public get ref() {
-    return this.getStringAttribute('ref');
-  }
-  public set ref(value: string) {
-    this._ref = value;
-  }
-  public resetRef() {
-    this._ref = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get refInput() {
-    return this._ref;
-  }
-
-  // required - computed: false, optional: true, required: false
-  private _required?: string[]; 
-  public get required() {
-    return this.getListAttribute('required');
-  }
-  public set required(value: string[]) {
-    this._required = value;
-  }
-  public resetRequired() {
-    this._required = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get requiredInput() {
-    return this._required;
-  }
-
-  // title - computed: false, optional: true, required: false
-  private _title?: string; 
-  public get title() {
-    return this.getStringAttribute('title');
-  }
-  public set title(value: string) {
-    this._title = value;
-  }
-  public resetTitle() {
-    this._title = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get titleInput() {
-    return this._title;
-  }
-
-  // type - computed: false, optional: false, required: true
-  private _type?: string; 
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-  public set type(value: string) {
-    this._type = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typeInput() {
-    return this._type;
-  }
-
-  // unique_items - computed: false, optional: true, required: false
-  private _uniqueItems?: boolean | cdktn.IResolvable; 
-  public get uniqueItems() {
-    return this.getBooleanAttribute('unique_items');
-  }
-  public set uniqueItems(value: boolean | cdktn.IResolvable) {
-    this._uniqueItems = value;
-  }
-  public resetUniqueItems() {
-    this._uniqueItems = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get uniqueItemsInput() {
-    return this._uniqueItems;
-  }
+export function cesToolClientFunctionResponseToHclTerraform(struct?: CesToolWidgetToolParametersOutputReference | CesToolClientFunctionResponse): any {
+  return cesToolWidgetToolParametersToHclTerraform(struct);
 }
 export interface CesToolClientFunction {
   /**
@@ -4775,8 +2506,8 @@ export function cesToolClientFunctionToTerraform(struct?: CesToolClientFunctionO
   return {
     description: cdktn.stringToTerraform(struct!.description),
     name: cdktn.stringToTerraform(struct!.name),
-    parameters: cesToolClientFunctionParametersToTerraform(struct!.parameters),
-    response: cesToolClientFunctionResponseToTerraform(struct!.response),
+    parameters: cesToolWidgetToolParametersToTerraform(struct!.parameters),
+    response: cesToolWidgetToolParametersToTerraform(struct!.response),
   }
 }
 
@@ -4800,16 +2531,16 @@ export function cesToolClientFunctionToHclTerraform(struct?: CesToolClientFuncti
       storageClassType: "string",
     },
     parameters: {
-      value: cesToolClientFunctionParametersToHclTerraform(struct!.parameters),
+      value: cesToolWidgetToolParametersToHclTerraform(struct!.parameters),
       isBlock: true,
       type: "list",
-      storageClassType: "CesToolClientFunctionParametersList",
+      storageClassType: "CesToolWidgetToolParametersList",
     },
     response: {
-      value: cesToolClientFunctionResponseToHclTerraform(struct!.response),
+      value: cesToolWidgetToolParametersToHclTerraform(struct!.response),
       isBlock: true,
       type: "list",
-      storageClassType: "CesToolClientFunctionResponseList",
+      storageClassType: "CesToolWidgetToolParametersList",
     },
   };
 
@@ -4897,7 +2628,7 @@ export class CesToolClientFunctionOutputReference extends cdktn.ComplexObject {
   }
 
   // parameters - computed: false, optional: true, required: false
-  private _parameters = new CesToolClientFunctionParametersOutputReference(this, "parameters");
+  private _parameters = new CesToolWidgetToolParametersOutputReference(this, "parameters");
   public get parameters() {
     return this._parameters;
   }
@@ -4908,12 +2639,12 @@ export class CesToolClientFunctionOutputReference extends cdktn.ComplexObject {
     this._parameters.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get parametersInput() {
+  public get parametersInput(): CesToolClientFunctionParameters | undefined {
     return this._parameters.internalValue;
   }
 
   // response - computed: false, optional: true, required: false
-  private _response = new CesToolClientFunctionResponseOutputReference(this, "response");
+  private _response = new CesToolWidgetToolParametersOutputReference(this, "response");
   public get response() {
     return this._response;
   }
@@ -4924,7 +2655,7 @@ export class CesToolClientFunctionOutputReference extends cdktn.ComplexObject {
     this._response.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get responseInput() {
+  public get responseInput(): CesToolClientFunctionResponse | undefined {
     return this._response.internalValue;
   }
 }
@@ -6070,86 +3801,11 @@ export interface CesToolDataStoreToolEngineSourceDataStoreSourcesDataStoreConnec
 }
 
 export function cesToolDataStoreToolEngineSourceDataStoreSourcesDataStoreConnectorConfigToTerraform(struct?: CesToolDataStoreToolEngineSourceDataStoreSourcesDataStoreConnectorConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return cesToolDataStoreToolDataStoreSourceDataStoreConnectorConfigToTerraform(struct);
 }
-
 
 export function cesToolDataStoreToolEngineSourceDataStoreSourcesDataStoreConnectorConfigToHclTerraform(struct?: CesToolDataStoreToolEngineSourceDataStoreSourcesDataStoreConnectorConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class CesToolDataStoreToolEngineSourceDataStoreSourcesDataStoreConnectorConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): CesToolDataStoreToolEngineSourceDataStoreSourcesDataStoreConnectorConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CesToolDataStoreToolEngineSourceDataStoreSourcesDataStoreConnectorConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // collection - computed: true, optional: false, required: false
-  public get collection() {
-    return this.getStringAttribute('collection');
-  }
-
-  // collection_display_name - computed: true, optional: false, required: false
-  public get collectionDisplayName() {
-    return this.getStringAttribute('collection_display_name');
-  }
-
-  // data_source - computed: true, optional: false, required: false
-  public get dataSource() {
-    return this.getStringAttribute('data_source');
-  }
-}
-
-export class CesToolDataStoreToolEngineSourceDataStoreSourcesDataStoreConnectorConfigList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): CesToolDataStoreToolEngineSourceDataStoreSourcesDataStoreConnectorConfigOutputReference {
-    return new CesToolDataStoreToolEngineSourceDataStoreSourcesDataStoreConnectorConfigOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return cesToolDataStoreToolDataStoreSourceDataStoreConnectorConfigToHclTerraform(struct);
 }
 export interface CesToolDataStoreToolEngineSourceDataStoreSourcesDataStore {
   /**
@@ -6162,105 +3818,12 @@ export interface CesToolDataStoreToolEngineSourceDataStoreSourcesDataStore {
   readonly name: string;
 }
 
-export function cesToolDataStoreToolEngineSourceDataStoreSourcesDataStoreToTerraform(struct?: CesToolDataStoreToolEngineSourceDataStoreSourcesDataStoreOutputReference | CesToolDataStoreToolEngineSourceDataStoreSourcesDataStore): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    name: cdktn.stringToTerraform(struct!.name),
-  }
+export function cesToolDataStoreToolEngineSourceDataStoreSourcesDataStoreToTerraform(struct?: CesToolDataStoreToolDataStoreSourceDataStoreOutputReference | CesToolDataStoreToolEngineSourceDataStoreSourcesDataStore): any {
+  return cesToolDataStoreToolDataStoreSourceDataStoreToTerraform(struct);
 }
 
-
-export function cesToolDataStoreToolEngineSourceDataStoreSourcesDataStoreToHclTerraform(struct?: CesToolDataStoreToolEngineSourceDataStoreSourcesDataStoreOutputReference | CesToolDataStoreToolEngineSourceDataStoreSourcesDataStore): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CesToolDataStoreToolEngineSourceDataStoreSourcesDataStoreOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): CesToolDataStoreToolEngineSourceDataStoreSourcesDataStore | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CesToolDataStoreToolEngineSourceDataStoreSourcesDataStore | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._name = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._name = value.name;
-    }
-  }
-
-  // connector_config - computed: true, optional: false, required: false
-  private _connectorConfig = new CesToolDataStoreToolEngineSourceDataStoreSourcesDataStoreConnectorConfigList(this, "connector_config", false);
-  public get connectorConfig() {
-    return this._connectorConfig;
-  }
-
-  // create_time - computed: true, optional: false, required: false
-  public get createTime() {
-    return this.getStringAttribute('create_time');
-  }
-
-  // display_name - computed: true, optional: false, required: false
-  public get displayName() {
-    return this.getStringAttribute('display_name');
-  }
-
-  // document_processing_mode - computed: true, optional: false, required: false
-  public get documentProcessingMode() {
-    return this.getStringAttribute('document_processing_mode');
-  }
-
-  // name - computed: false, optional: false, required: true
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // type - computed: true, optional: false, required: false
-  public get type() {
-    return this.getStringAttribute('type');
-  }
+export function cesToolDataStoreToolEngineSourceDataStoreSourcesDataStoreToHclTerraform(struct?: CesToolDataStoreToolDataStoreSourceDataStoreOutputReference | CesToolDataStoreToolEngineSourceDataStoreSourcesDataStore): any {
+  return cesToolDataStoreToolDataStoreSourceDataStoreToHclTerraform(struct);
 }
 export interface CesToolDataStoreToolEngineSourceDataStoreSources {
   /**
@@ -6286,7 +3849,7 @@ export function cesToolDataStoreToolEngineSourceDataStoreSourcesToTerraform(stru
   }
   return {
     filter: cdktn.stringToTerraform(struct!.filter),
-    data_store: cesToolDataStoreToolEngineSourceDataStoreSourcesDataStoreToTerraform(struct!.dataStore),
+    data_store: cesToolDataStoreToolDataStoreSourceDataStoreToTerraform(struct!.dataStore),
   }
 }
 
@@ -6304,10 +3867,10 @@ export function cesToolDataStoreToolEngineSourceDataStoreSourcesToHclTerraform(s
       storageClassType: "string",
     },
     data_store: {
-      value: cesToolDataStoreToolEngineSourceDataStoreSourcesDataStoreToHclTerraform(struct!.dataStore),
+      value: cesToolDataStoreToolDataStoreSourceDataStoreToHclTerraform(struct!.dataStore),
       isBlock: true,
       type: "list",
-      storageClassType: "CesToolDataStoreToolEngineSourceDataStoreSourcesDataStoreList",
+      storageClassType: "CesToolDataStoreToolDataStoreSourceDataStoreList",
     },
   };
 
@@ -6382,7 +3945,7 @@ export class CesToolDataStoreToolEngineSourceDataStoreSourcesOutputReference ext
   }
 
   // data_store - computed: false, optional: true, required: false
-  private _dataStore = new CesToolDataStoreToolEngineSourceDataStoreSourcesDataStoreOutputReference(this, "data_store");
+  private _dataStore = new CesToolDataStoreToolDataStoreSourceDataStoreOutputReference(this, "data_store");
   public get dataStore() {
     return this._dataStore;
   }
@@ -6393,7 +3956,7 @@ export class CesToolDataStoreToolEngineSourceDataStoreSourcesOutputReference ext
     this._dataStore.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get dataStoreInput() {
+  public get dataStoreInput(): CesToolDataStoreToolEngineSourceDataStoreSourcesDataStore | undefined {
     return this._dataStore.internalValue;
   }
 }
@@ -7172,140 +4735,12 @@ export interface CesToolDataStoreToolModalityConfigsSummarizationConfigModelSett
   readonly thinkingLevel?: string;
 }
 
-export function cesToolDataStoreToolModalityConfigsSummarizationConfigModelSettingsToTerraform(struct?: CesToolDataStoreToolModalityConfigsSummarizationConfigModelSettingsOutputReference | CesToolDataStoreToolModalityConfigsSummarizationConfigModelSettings): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    model: cdktn.stringToTerraform(struct!.model),
-    temperature: cdktn.numberToTerraform(struct!.temperature),
-    thinking_level: cdktn.stringToTerraform(struct!.thinkingLevel),
-  }
+export function cesToolDataStoreToolModalityConfigsSummarizationConfigModelSettingsToTerraform(struct?: CesToolDataStoreToolModalityConfigsRewriterConfigModelSettingsOutputReference | CesToolDataStoreToolModalityConfigsSummarizationConfigModelSettings): any {
+  return cesToolDataStoreToolModalityConfigsRewriterConfigModelSettingsToTerraform(struct);
 }
 
-
-export function cesToolDataStoreToolModalityConfigsSummarizationConfigModelSettingsToHclTerraform(struct?: CesToolDataStoreToolModalityConfigsSummarizationConfigModelSettingsOutputReference | CesToolDataStoreToolModalityConfigsSummarizationConfigModelSettings): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    model: {
-      value: cdktn.stringToHclTerraform(struct!.model),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    temperature: {
-      value: cdktn.numberToHclTerraform(struct!.temperature),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    thinking_level: {
-      value: cdktn.stringToHclTerraform(struct!.thinkingLevel),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CesToolDataStoreToolModalityConfigsSummarizationConfigModelSettingsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): CesToolDataStoreToolModalityConfigsSummarizationConfigModelSettings | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._model !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.model = this._model;
-    }
-    if (this._temperature !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.temperature = this._temperature;
-    }
-    if (this._thinkingLevel !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.thinkingLevel = this._thinkingLevel;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CesToolDataStoreToolModalityConfigsSummarizationConfigModelSettings | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._model = undefined;
-      this._temperature = undefined;
-      this._thinkingLevel = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._model = value.model;
-      this._temperature = value.temperature;
-      this._thinkingLevel = value.thinkingLevel;
-    }
-  }
-
-  // model - computed: false, optional: true, required: false
-  private _model?: string; 
-  public get model() {
-    return this.getStringAttribute('model');
-  }
-  public set model(value: string) {
-    this._model = value;
-  }
-  public resetModel() {
-    this._model = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get modelInput() {
-    return this._model;
-  }
-
-  // temperature - computed: false, optional: true, required: false
-  private _temperature?: number; 
-  public get temperature() {
-    return this.getNumberAttribute('temperature');
-  }
-  public set temperature(value: number) {
-    this._temperature = value;
-  }
-  public resetTemperature() {
-    this._temperature = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get temperatureInput() {
-    return this._temperature;
-  }
-
-  // thinking_level - computed: false, optional: true, required: false
-  private _thinkingLevel?: string; 
-  public get thinkingLevel() {
-    return this.getStringAttribute('thinking_level');
-  }
-  public set thinkingLevel(value: string) {
-    this._thinkingLevel = value;
-  }
-  public resetThinkingLevel() {
-    this._thinkingLevel = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get thinkingLevelInput() {
-    return this._thinkingLevel;
-  }
+export function cesToolDataStoreToolModalityConfigsSummarizationConfigModelSettingsToHclTerraform(struct?: CesToolDataStoreToolModalityConfigsRewriterConfigModelSettingsOutputReference | CesToolDataStoreToolModalityConfigsSummarizationConfigModelSettings): any {
+  return cesToolDataStoreToolModalityConfigsRewriterConfigModelSettingsToHclTerraform(struct);
 }
 export interface CesToolDataStoreToolModalityConfigsSummarizationConfig {
   /**
@@ -7336,7 +4771,7 @@ export function cesToolDataStoreToolModalityConfigsSummarizationConfigToTerrafor
   return {
     disabled: cdktn.booleanToTerraform(struct!.disabled),
     prompt: cdktn.stringToTerraform(struct!.prompt),
-    model_settings: cesToolDataStoreToolModalityConfigsSummarizationConfigModelSettingsToTerraform(struct!.modelSettings),
+    model_settings: cesToolDataStoreToolModalityConfigsRewriterConfigModelSettingsToTerraform(struct!.modelSettings),
   }
 }
 
@@ -7360,10 +4795,10 @@ export function cesToolDataStoreToolModalityConfigsSummarizationConfigToHclTerra
       storageClassType: "string",
     },
     model_settings: {
-      value: cesToolDataStoreToolModalityConfigsSummarizationConfigModelSettingsToHclTerraform(struct!.modelSettings),
+      value: cesToolDataStoreToolModalityConfigsRewriterConfigModelSettingsToHclTerraform(struct!.modelSettings),
       isBlock: true,
       type: "list",
-      storageClassType: "CesToolDataStoreToolModalityConfigsSummarizationConfigModelSettingsList",
+      storageClassType: "CesToolDataStoreToolModalityConfigsRewriterConfigModelSettingsList",
     },
   };
 
@@ -7448,7 +4883,7 @@ export class CesToolDataStoreToolModalityConfigsSummarizationConfigOutputReferen
   }
 
   // model_settings - computed: false, optional: true, required: false
-  private _modelSettings = new CesToolDataStoreToolModalityConfigsSummarizationConfigModelSettingsOutputReference(this, "model_settings");
+  private _modelSettings = new CesToolDataStoreToolModalityConfigsRewriterConfigModelSettingsOutputReference(this, "model_settings");
   public get modelSettings() {
     return this._modelSettings;
   }
@@ -7459,7 +4894,7 @@ export class CesToolDataStoreToolModalityConfigsSummarizationConfigOutputReferen
     this._modelSettings.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get modelSettingsInput() {
+  public get modelSettingsInput(): CesToolDataStoreToolModalityConfigsSummarizationConfigModelSettings | undefined {
     return this._modelSettings.internalValue;
   }
 }

@@ -602,100 +602,22 @@ export class TranscoderJobTemplateConfigElementaryStreamsAudioStreamOutputRefere
 export interface TranscoderJobTemplateConfigElementaryStreamsVideoStreamH264Hlg {
 }
 
-export function transcoderJobTemplateConfigElementaryStreamsVideoStreamH264HlgToTerraform(struct?: TranscoderJobTemplateConfigElementaryStreamsVideoStreamH264HlgOutputReference | TranscoderJobTemplateConfigElementaryStreamsVideoStreamH264Hlg): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+export function transcoderJobTemplateConfigElementaryStreamsVideoStreamH264HlgToTerraform(struct?: TranscoderJobTemplateConfigEncryptionsAes128OutputReference | TranscoderJobTemplateConfigElementaryStreamsVideoStreamH264Hlg): any {
+  return transcoderJobTemplateConfigEncryptionsAes128ToTerraform(struct);
 }
 
-
-export function transcoderJobTemplateConfigElementaryStreamsVideoStreamH264HlgToHclTerraform(struct?: TranscoderJobTemplateConfigElementaryStreamsVideoStreamH264HlgOutputReference | TranscoderJobTemplateConfigElementaryStreamsVideoStreamH264Hlg): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class TranscoderJobTemplateConfigElementaryStreamsVideoStreamH264HlgOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): TranscoderJobTemplateConfigElementaryStreamsVideoStreamH264Hlg | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: TranscoderJobTemplateConfigElementaryStreamsVideoStreamH264Hlg | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
+export function transcoderJobTemplateConfigElementaryStreamsVideoStreamH264HlgToHclTerraform(struct?: TranscoderJobTemplateConfigEncryptionsAes128OutputReference | TranscoderJobTemplateConfigElementaryStreamsVideoStreamH264Hlg): any {
+  return transcoderJobTemplateConfigEncryptionsAes128ToHclTerraform(struct);
 }
 export interface TranscoderJobTemplateConfigElementaryStreamsVideoStreamH264Sdr {
 }
 
-export function transcoderJobTemplateConfigElementaryStreamsVideoStreamH264SdrToTerraform(struct?: TranscoderJobTemplateConfigElementaryStreamsVideoStreamH264SdrOutputReference | TranscoderJobTemplateConfigElementaryStreamsVideoStreamH264Sdr): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+export function transcoderJobTemplateConfigElementaryStreamsVideoStreamH264SdrToTerraform(struct?: TranscoderJobTemplateConfigEncryptionsAes128OutputReference | TranscoderJobTemplateConfigElementaryStreamsVideoStreamH264Sdr): any {
+  return transcoderJobTemplateConfigEncryptionsAes128ToTerraform(struct);
 }
 
-
-export function transcoderJobTemplateConfigElementaryStreamsVideoStreamH264SdrToHclTerraform(struct?: TranscoderJobTemplateConfigElementaryStreamsVideoStreamH264SdrOutputReference | TranscoderJobTemplateConfigElementaryStreamsVideoStreamH264Sdr): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class TranscoderJobTemplateConfigElementaryStreamsVideoStreamH264SdrOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): TranscoderJobTemplateConfigElementaryStreamsVideoStreamH264Sdr | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: TranscoderJobTemplateConfigElementaryStreamsVideoStreamH264Sdr | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
+export function transcoderJobTemplateConfigElementaryStreamsVideoStreamH264SdrToHclTerraform(struct?: TranscoderJobTemplateConfigEncryptionsAes128OutputReference | TranscoderJobTemplateConfigElementaryStreamsVideoStreamH264Sdr): any {
+  return transcoderJobTemplateConfigEncryptionsAes128ToHclTerraform(struct);
 }
 export interface TranscoderJobTemplateConfigElementaryStreamsVideoStreamH264 {
   /**
@@ -809,8 +731,8 @@ export function transcoderJobTemplateConfigElementaryStreamsVideoStreamH264ToTer
     vbv_fullness_bits: cdktn.numberToTerraform(struct!.vbvFullnessBits),
     vbv_size_bits: cdktn.numberToTerraform(struct!.vbvSizeBits),
     width_pixels: cdktn.numberToTerraform(struct!.widthPixels),
-    hlg: transcoderJobTemplateConfigElementaryStreamsVideoStreamH264HlgToTerraform(struct!.hlg),
-    sdr: transcoderJobTemplateConfigElementaryStreamsVideoStreamH264SdrToTerraform(struct!.sdr),
+    hlg: transcoderJobTemplateConfigEncryptionsAes128ToTerraform(struct!.hlg),
+    sdr: transcoderJobTemplateConfigEncryptionsAes128ToTerraform(struct!.sdr),
   }
 }
 
@@ -900,16 +822,16 @@ export function transcoderJobTemplateConfigElementaryStreamsVideoStreamH264ToHcl
       storageClassType: "number",
     },
     hlg: {
-      value: transcoderJobTemplateConfigElementaryStreamsVideoStreamH264HlgToHclTerraform(struct!.hlg),
+      value: transcoderJobTemplateConfigEncryptionsAes128ToHclTerraform(struct!.hlg),
       isBlock: true,
       type: "list",
-      storageClassType: "TranscoderJobTemplateConfigElementaryStreamsVideoStreamH264HlgList",
+      storageClassType: "TranscoderJobTemplateConfigEncryptionsAes128List",
     },
     sdr: {
-      value: transcoderJobTemplateConfigElementaryStreamsVideoStreamH264SdrToHclTerraform(struct!.sdr),
+      value: transcoderJobTemplateConfigEncryptionsAes128ToHclTerraform(struct!.sdr),
       isBlock: true,
       type: "list",
-      storageClassType: "TranscoderJobTemplateConfigElementaryStreamsVideoStreamH264SdrList",
+      storageClassType: "TranscoderJobTemplateConfigEncryptionsAes128List",
     },
   };
 
@@ -1236,7 +1158,7 @@ export class TranscoderJobTemplateConfigElementaryStreamsVideoStreamH264OutputRe
   }
 
   // hlg - computed: false, optional: true, required: false
-  private _hlg = new TranscoderJobTemplateConfigElementaryStreamsVideoStreamH264HlgOutputReference(this, "hlg");
+  private _hlg = new TranscoderJobTemplateConfigEncryptionsAes128OutputReference(this, "hlg");
   public get hlg() {
     return this._hlg;
   }
@@ -1247,12 +1169,12 @@ export class TranscoderJobTemplateConfigElementaryStreamsVideoStreamH264OutputRe
     this._hlg.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get hlgInput() {
+  public get hlgInput(): TranscoderJobTemplateConfigElementaryStreamsVideoStreamH264Hlg | undefined {
     return this._hlg.internalValue;
   }
 
   // sdr - computed: false, optional: true, required: false
-  private _sdr = new TranscoderJobTemplateConfigElementaryStreamsVideoStreamH264SdrOutputReference(this, "sdr");
+  private _sdr = new TranscoderJobTemplateConfigEncryptionsAes128OutputReference(this, "sdr");
   public get sdr() {
     return this._sdr;
   }
@@ -1263,7 +1185,7 @@ export class TranscoderJobTemplateConfigElementaryStreamsVideoStreamH264OutputRe
     this._sdr.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get sdrInput() {
+  public get sdrInput(): TranscoderJobTemplateConfigElementaryStreamsVideoStreamH264Sdr | undefined {
     return this._sdr.internalValue;
   }
 }
@@ -1593,198 +1515,42 @@ export class TranscoderJobTemplateConfigEncryptionsAes128OutputReference extends
 export interface TranscoderJobTemplateConfigEncryptionsDrmSystemsClearkey {
 }
 
-export function transcoderJobTemplateConfigEncryptionsDrmSystemsClearkeyToTerraform(struct?: TranscoderJobTemplateConfigEncryptionsDrmSystemsClearkeyOutputReference | TranscoderJobTemplateConfigEncryptionsDrmSystemsClearkey): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+export function transcoderJobTemplateConfigEncryptionsDrmSystemsClearkeyToTerraform(struct?: TranscoderJobTemplateConfigEncryptionsAes128OutputReference | TranscoderJobTemplateConfigEncryptionsDrmSystemsClearkey): any {
+  return transcoderJobTemplateConfigEncryptionsAes128ToTerraform(struct);
 }
 
-
-export function transcoderJobTemplateConfigEncryptionsDrmSystemsClearkeyToHclTerraform(struct?: TranscoderJobTemplateConfigEncryptionsDrmSystemsClearkeyOutputReference | TranscoderJobTemplateConfigEncryptionsDrmSystemsClearkey): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class TranscoderJobTemplateConfigEncryptionsDrmSystemsClearkeyOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): TranscoderJobTemplateConfigEncryptionsDrmSystemsClearkey | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: TranscoderJobTemplateConfigEncryptionsDrmSystemsClearkey | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
+export function transcoderJobTemplateConfigEncryptionsDrmSystemsClearkeyToHclTerraform(struct?: TranscoderJobTemplateConfigEncryptionsAes128OutputReference | TranscoderJobTemplateConfigEncryptionsDrmSystemsClearkey): any {
+  return transcoderJobTemplateConfigEncryptionsAes128ToHclTerraform(struct);
 }
 export interface TranscoderJobTemplateConfigEncryptionsDrmSystemsFairplay {
 }
 
-export function transcoderJobTemplateConfigEncryptionsDrmSystemsFairplayToTerraform(struct?: TranscoderJobTemplateConfigEncryptionsDrmSystemsFairplayOutputReference | TranscoderJobTemplateConfigEncryptionsDrmSystemsFairplay): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+export function transcoderJobTemplateConfigEncryptionsDrmSystemsFairplayToTerraform(struct?: TranscoderJobTemplateConfigEncryptionsAes128OutputReference | TranscoderJobTemplateConfigEncryptionsDrmSystemsFairplay): any {
+  return transcoderJobTemplateConfigEncryptionsAes128ToTerraform(struct);
 }
 
-
-export function transcoderJobTemplateConfigEncryptionsDrmSystemsFairplayToHclTerraform(struct?: TranscoderJobTemplateConfigEncryptionsDrmSystemsFairplayOutputReference | TranscoderJobTemplateConfigEncryptionsDrmSystemsFairplay): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class TranscoderJobTemplateConfigEncryptionsDrmSystemsFairplayOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): TranscoderJobTemplateConfigEncryptionsDrmSystemsFairplay | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: TranscoderJobTemplateConfigEncryptionsDrmSystemsFairplay | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
+export function transcoderJobTemplateConfigEncryptionsDrmSystemsFairplayToHclTerraform(struct?: TranscoderJobTemplateConfigEncryptionsAes128OutputReference | TranscoderJobTemplateConfigEncryptionsDrmSystemsFairplay): any {
+  return transcoderJobTemplateConfigEncryptionsAes128ToHclTerraform(struct);
 }
 export interface TranscoderJobTemplateConfigEncryptionsDrmSystemsPlayready {
 }
 
-export function transcoderJobTemplateConfigEncryptionsDrmSystemsPlayreadyToTerraform(struct?: TranscoderJobTemplateConfigEncryptionsDrmSystemsPlayreadyOutputReference | TranscoderJobTemplateConfigEncryptionsDrmSystemsPlayready): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+export function transcoderJobTemplateConfigEncryptionsDrmSystemsPlayreadyToTerraform(struct?: TranscoderJobTemplateConfigEncryptionsAes128OutputReference | TranscoderJobTemplateConfigEncryptionsDrmSystemsPlayready): any {
+  return transcoderJobTemplateConfigEncryptionsAes128ToTerraform(struct);
 }
 
-
-export function transcoderJobTemplateConfigEncryptionsDrmSystemsPlayreadyToHclTerraform(struct?: TranscoderJobTemplateConfigEncryptionsDrmSystemsPlayreadyOutputReference | TranscoderJobTemplateConfigEncryptionsDrmSystemsPlayready): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class TranscoderJobTemplateConfigEncryptionsDrmSystemsPlayreadyOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): TranscoderJobTemplateConfigEncryptionsDrmSystemsPlayready | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: TranscoderJobTemplateConfigEncryptionsDrmSystemsPlayready | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
+export function transcoderJobTemplateConfigEncryptionsDrmSystemsPlayreadyToHclTerraform(struct?: TranscoderJobTemplateConfigEncryptionsAes128OutputReference | TranscoderJobTemplateConfigEncryptionsDrmSystemsPlayready): any {
+  return transcoderJobTemplateConfigEncryptionsAes128ToHclTerraform(struct);
 }
 export interface TranscoderJobTemplateConfigEncryptionsDrmSystemsWidevine {
 }
 
-export function transcoderJobTemplateConfigEncryptionsDrmSystemsWidevineToTerraform(struct?: TranscoderJobTemplateConfigEncryptionsDrmSystemsWidevineOutputReference | TranscoderJobTemplateConfigEncryptionsDrmSystemsWidevine): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+export function transcoderJobTemplateConfigEncryptionsDrmSystemsWidevineToTerraform(struct?: TranscoderJobTemplateConfigEncryptionsAes128OutputReference | TranscoderJobTemplateConfigEncryptionsDrmSystemsWidevine): any {
+  return transcoderJobTemplateConfigEncryptionsAes128ToTerraform(struct);
 }
 
-
-export function transcoderJobTemplateConfigEncryptionsDrmSystemsWidevineToHclTerraform(struct?: TranscoderJobTemplateConfigEncryptionsDrmSystemsWidevineOutputReference | TranscoderJobTemplateConfigEncryptionsDrmSystemsWidevine): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class TranscoderJobTemplateConfigEncryptionsDrmSystemsWidevineOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): TranscoderJobTemplateConfigEncryptionsDrmSystemsWidevine | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: TranscoderJobTemplateConfigEncryptionsDrmSystemsWidevine | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
+export function transcoderJobTemplateConfigEncryptionsDrmSystemsWidevineToHclTerraform(struct?: TranscoderJobTemplateConfigEncryptionsAes128OutputReference | TranscoderJobTemplateConfigEncryptionsDrmSystemsWidevine): any {
+  return transcoderJobTemplateConfigEncryptionsAes128ToHclTerraform(struct);
 }
 export interface TranscoderJobTemplateConfigEncryptionsDrmSystems {
   /**
@@ -1819,10 +1585,10 @@ export function transcoderJobTemplateConfigEncryptionsDrmSystemsToTerraform(stru
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    clearkey: transcoderJobTemplateConfigEncryptionsDrmSystemsClearkeyToTerraform(struct!.clearkey),
-    fairplay: transcoderJobTemplateConfigEncryptionsDrmSystemsFairplayToTerraform(struct!.fairplay),
-    playready: transcoderJobTemplateConfigEncryptionsDrmSystemsPlayreadyToTerraform(struct!.playready),
-    widevine: transcoderJobTemplateConfigEncryptionsDrmSystemsWidevineToTerraform(struct!.widevine),
+    clearkey: transcoderJobTemplateConfigEncryptionsAes128ToTerraform(struct!.clearkey),
+    fairplay: transcoderJobTemplateConfigEncryptionsAes128ToTerraform(struct!.fairplay),
+    playready: transcoderJobTemplateConfigEncryptionsAes128ToTerraform(struct!.playready),
+    widevine: transcoderJobTemplateConfigEncryptionsAes128ToTerraform(struct!.widevine),
   }
 }
 
@@ -1834,28 +1600,28 @@ export function transcoderJobTemplateConfigEncryptionsDrmSystemsToHclTerraform(s
   }
   const attrs = {
     clearkey: {
-      value: transcoderJobTemplateConfigEncryptionsDrmSystemsClearkeyToHclTerraform(struct!.clearkey),
+      value: transcoderJobTemplateConfigEncryptionsAes128ToHclTerraform(struct!.clearkey),
       isBlock: true,
       type: "list",
-      storageClassType: "TranscoderJobTemplateConfigEncryptionsDrmSystemsClearkeyList",
+      storageClassType: "TranscoderJobTemplateConfigEncryptionsAes128List",
     },
     fairplay: {
-      value: transcoderJobTemplateConfigEncryptionsDrmSystemsFairplayToHclTerraform(struct!.fairplay),
+      value: transcoderJobTemplateConfigEncryptionsAes128ToHclTerraform(struct!.fairplay),
       isBlock: true,
       type: "list",
-      storageClassType: "TranscoderJobTemplateConfigEncryptionsDrmSystemsFairplayList",
+      storageClassType: "TranscoderJobTemplateConfigEncryptionsAes128List",
     },
     playready: {
-      value: transcoderJobTemplateConfigEncryptionsDrmSystemsPlayreadyToHclTerraform(struct!.playready),
+      value: transcoderJobTemplateConfigEncryptionsAes128ToHclTerraform(struct!.playready),
       isBlock: true,
       type: "list",
-      storageClassType: "TranscoderJobTemplateConfigEncryptionsDrmSystemsPlayreadyList",
+      storageClassType: "TranscoderJobTemplateConfigEncryptionsAes128List",
     },
     widevine: {
-      value: transcoderJobTemplateConfigEncryptionsDrmSystemsWidevineToHclTerraform(struct!.widevine),
+      value: transcoderJobTemplateConfigEncryptionsAes128ToHclTerraform(struct!.widevine),
       isBlock: true,
       type: "list",
-      storageClassType: "TranscoderJobTemplateConfigEncryptionsDrmSystemsWidevineList",
+      storageClassType: "TranscoderJobTemplateConfigEncryptionsAes128List",
     },
   };
 
@@ -1914,7 +1680,7 @@ export class TranscoderJobTemplateConfigEncryptionsDrmSystemsOutputReference ext
   }
 
   // clearkey - computed: false, optional: true, required: false
-  private _clearkey = new TranscoderJobTemplateConfigEncryptionsDrmSystemsClearkeyOutputReference(this, "clearkey");
+  private _clearkey = new TranscoderJobTemplateConfigEncryptionsAes128OutputReference(this, "clearkey");
   public get clearkey() {
     return this._clearkey;
   }
@@ -1925,12 +1691,12 @@ export class TranscoderJobTemplateConfigEncryptionsDrmSystemsOutputReference ext
     this._clearkey.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get clearkeyInput() {
+  public get clearkeyInput(): TranscoderJobTemplateConfigEncryptionsDrmSystemsClearkey | undefined {
     return this._clearkey.internalValue;
   }
 
   // fairplay - computed: false, optional: true, required: false
-  private _fairplay = new TranscoderJobTemplateConfigEncryptionsDrmSystemsFairplayOutputReference(this, "fairplay");
+  private _fairplay = new TranscoderJobTemplateConfigEncryptionsAes128OutputReference(this, "fairplay");
   public get fairplay() {
     return this._fairplay;
   }
@@ -1941,12 +1707,12 @@ export class TranscoderJobTemplateConfigEncryptionsDrmSystemsOutputReference ext
     this._fairplay.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get fairplayInput() {
+  public get fairplayInput(): TranscoderJobTemplateConfigEncryptionsDrmSystemsFairplay | undefined {
     return this._fairplay.internalValue;
   }
 
   // playready - computed: false, optional: true, required: false
-  private _playready = new TranscoderJobTemplateConfigEncryptionsDrmSystemsPlayreadyOutputReference(this, "playready");
+  private _playready = new TranscoderJobTemplateConfigEncryptionsAes128OutputReference(this, "playready");
   public get playready() {
     return this._playready;
   }
@@ -1957,12 +1723,12 @@ export class TranscoderJobTemplateConfigEncryptionsDrmSystemsOutputReference ext
     this._playready.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get playreadyInput() {
+  public get playreadyInput(): TranscoderJobTemplateConfigEncryptionsDrmSystemsPlayready | undefined {
     return this._playready.internalValue;
   }
 
   // widevine - computed: false, optional: true, required: false
-  private _widevine = new TranscoderJobTemplateConfigEncryptionsDrmSystemsWidevineOutputReference(this, "widevine");
+  private _widevine = new TranscoderJobTemplateConfigEncryptionsAes128OutputReference(this, "widevine");
   public get widevine() {
     return this._widevine;
   }
@@ -1973,7 +1739,7 @@ export class TranscoderJobTemplateConfigEncryptionsDrmSystemsOutputReference ext
     this._widevine.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get widevineInput() {
+  public get widevineInput(): TranscoderJobTemplateConfigEncryptionsDrmSystemsWidevine | undefined {
     return this._widevine.internalValue;
   }
 }
@@ -2063,51 +1829,12 @@ export class TranscoderJobTemplateConfigEncryptionsMpegCencOutputReference exten
 export interface TranscoderJobTemplateConfigEncryptionsSampleAes {
 }
 
-export function transcoderJobTemplateConfigEncryptionsSampleAesToTerraform(struct?: TranscoderJobTemplateConfigEncryptionsSampleAesOutputReference | TranscoderJobTemplateConfigEncryptionsSampleAes): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+export function transcoderJobTemplateConfigEncryptionsSampleAesToTerraform(struct?: TranscoderJobTemplateConfigEncryptionsAes128OutputReference | TranscoderJobTemplateConfigEncryptionsSampleAes): any {
+  return transcoderJobTemplateConfigEncryptionsAes128ToTerraform(struct);
 }
 
-
-export function transcoderJobTemplateConfigEncryptionsSampleAesToHclTerraform(struct?: TranscoderJobTemplateConfigEncryptionsSampleAesOutputReference | TranscoderJobTemplateConfigEncryptionsSampleAes): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class TranscoderJobTemplateConfigEncryptionsSampleAesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): TranscoderJobTemplateConfigEncryptionsSampleAes | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: TranscoderJobTemplateConfigEncryptionsSampleAes | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
+export function transcoderJobTemplateConfigEncryptionsSampleAesToHclTerraform(struct?: TranscoderJobTemplateConfigEncryptionsAes128OutputReference | TranscoderJobTemplateConfigEncryptionsSampleAes): any {
+  return transcoderJobTemplateConfigEncryptionsAes128ToHclTerraform(struct);
 }
 export interface TranscoderJobTemplateConfigEncryptionsSecretManagerKeySource {
   /**
@@ -2244,7 +1971,7 @@ export function transcoderJobTemplateConfigEncryptionsToTerraform(struct?: Trans
     aes128: transcoderJobTemplateConfigEncryptionsAes128ToTerraform(struct!.aes128),
     drm_systems: transcoderJobTemplateConfigEncryptionsDrmSystemsToTerraform(struct!.drmSystems),
     mpeg_cenc: transcoderJobTemplateConfigEncryptionsMpegCencToTerraform(struct!.mpegCenc),
-    sample_aes: transcoderJobTemplateConfigEncryptionsSampleAesToTerraform(struct!.sampleAes),
+    sample_aes: transcoderJobTemplateConfigEncryptionsAes128ToTerraform(struct!.sampleAes),
     secret_manager_key_source: transcoderJobTemplateConfigEncryptionsSecretManagerKeySourceToTerraform(struct!.secretManagerKeySource),
   }
 }
@@ -2281,10 +2008,10 @@ export function transcoderJobTemplateConfigEncryptionsToHclTerraform(struct?: Tr
       storageClassType: "TranscoderJobTemplateConfigEncryptionsMpegCencList",
     },
     sample_aes: {
-      value: transcoderJobTemplateConfigEncryptionsSampleAesToHclTerraform(struct!.sampleAes),
+      value: transcoderJobTemplateConfigEncryptionsAes128ToHclTerraform(struct!.sampleAes),
       isBlock: true,
       type: "list",
-      storageClassType: "TranscoderJobTemplateConfigEncryptionsSampleAesList",
+      storageClassType: "TranscoderJobTemplateConfigEncryptionsAes128List",
     },
     secret_manager_key_source: {
       value: transcoderJobTemplateConfigEncryptionsSecretManagerKeySourceToHclTerraform(struct!.secretManagerKeySource),
@@ -2434,7 +2161,7 @@ export class TranscoderJobTemplateConfigEncryptionsOutputReference extends cdktn
   }
 
   // sample_aes - computed: false, optional: true, required: false
-  private _sampleAes = new TranscoderJobTemplateConfigEncryptionsSampleAesOutputReference(this, "sample_aes");
+  private _sampleAes = new TranscoderJobTemplateConfigEncryptionsAes128OutputReference(this, "sample_aes");
   public get sampleAes() {
     return this._sampleAes;
   }
@@ -2445,7 +2172,7 @@ export class TranscoderJobTemplateConfigEncryptionsOutputReference extends cdktn
     this._sampleAes.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get sampleAesInput() {
+  public get sampleAesInput(): TranscoderJobTemplateConfigEncryptionsSampleAes | undefined {
     return this._sampleAes.internalValue;
   }
 

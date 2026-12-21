@@ -776,79 +776,12 @@ export interface MonitoringUptimeCheckConfigHttpCheckPingConfig {
   readonly pingsCount: number;
 }
 
-export function monitoringUptimeCheckConfigHttpCheckPingConfigToTerraform(struct?: MonitoringUptimeCheckConfigHttpCheckPingConfigOutputReference | MonitoringUptimeCheckConfigHttpCheckPingConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    pings_count: cdktn.numberToTerraform(struct!.pingsCount),
-  }
+export function monitoringUptimeCheckConfigHttpCheckPingConfigToTerraform(struct?: MonitoringUptimeCheckConfigTcpCheckPingConfigOutputReference | MonitoringUptimeCheckConfigHttpCheckPingConfig): any {
+  return monitoringUptimeCheckConfigTcpCheckPingConfigToTerraform(struct);
 }
 
-
-export function monitoringUptimeCheckConfigHttpCheckPingConfigToHclTerraform(struct?: MonitoringUptimeCheckConfigHttpCheckPingConfigOutputReference | MonitoringUptimeCheckConfigHttpCheckPingConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    pings_count: {
-      value: cdktn.numberToHclTerraform(struct!.pingsCount),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class MonitoringUptimeCheckConfigHttpCheckPingConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): MonitoringUptimeCheckConfigHttpCheckPingConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._pingsCount !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.pingsCount = this._pingsCount;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MonitoringUptimeCheckConfigHttpCheckPingConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._pingsCount = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._pingsCount = value.pingsCount;
-    }
-  }
-
-  // pings_count - computed: false, optional: false, required: true
-  private _pingsCount?: number; 
-  public get pingsCount() {
-    return this.getNumberAttribute('pings_count');
-  }
-  public set pingsCount(value: number) {
-    this._pingsCount = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get pingsCountInput() {
-    return this._pingsCount;
-  }
+export function monitoringUptimeCheckConfigHttpCheckPingConfigToHclTerraform(struct?: MonitoringUptimeCheckConfigTcpCheckPingConfigOutputReference | MonitoringUptimeCheckConfigHttpCheckPingConfig): any {
+  return monitoringUptimeCheckConfigTcpCheckPingConfigToHclTerraform(struct);
 }
 export interface MonitoringUptimeCheckConfigHttpCheckServiceAgentAuthentication {
   /**
@@ -1041,7 +974,7 @@ export function monitoringUptimeCheckConfigHttpCheckToTerraform(struct?: Monitor
     validate_ssl: cdktn.booleanToTerraform(struct!.validateSsl),
     accepted_response_status_codes: cdktn.listMapper(monitoringUptimeCheckConfigHttpCheckAcceptedResponseStatusCodesToTerraform, true)(struct!.acceptedResponseStatusCodes),
     auth_info: monitoringUptimeCheckConfigHttpCheckAuthInfoToTerraform(struct!.authInfo),
-    ping_config: monitoringUptimeCheckConfigHttpCheckPingConfigToTerraform(struct!.pingConfig),
+    ping_config: monitoringUptimeCheckConfigTcpCheckPingConfigToTerraform(struct!.pingConfig),
     service_agent_authentication: monitoringUptimeCheckConfigHttpCheckServiceAgentAuthenticationToTerraform(struct!.serviceAgentAuthentication),
   }
 }
@@ -1126,10 +1059,10 @@ export function monitoringUptimeCheckConfigHttpCheckToHclTerraform(struct?: Moni
       storageClassType: "MonitoringUptimeCheckConfigHttpCheckAuthInfoList",
     },
     ping_config: {
-      value: monitoringUptimeCheckConfigHttpCheckPingConfigToHclTerraform(struct!.pingConfig),
+      value: monitoringUptimeCheckConfigTcpCheckPingConfigToHclTerraform(struct!.pingConfig),
       isBlock: true,
       type: "list",
-      storageClassType: "MonitoringUptimeCheckConfigHttpCheckPingConfigList",
+      storageClassType: "MonitoringUptimeCheckConfigTcpCheckPingConfigList",
     },
     service_agent_authentication: {
       value: monitoringUptimeCheckConfigHttpCheckServiceAgentAuthenticationToHclTerraform(struct!.serviceAgentAuthentication),
@@ -1446,7 +1379,7 @@ export class MonitoringUptimeCheckConfigHttpCheckOutputReference extends cdktn.C
   }
 
   // ping_config - computed: false, optional: true, required: false
-  private _pingConfig = new MonitoringUptimeCheckConfigHttpCheckPingConfigOutputReference(this, "ping_config");
+  private _pingConfig = new MonitoringUptimeCheckConfigTcpCheckPingConfigOutputReference(this, "ping_config");
   public get pingConfig() {
     return this._pingConfig;
   }
@@ -1457,7 +1390,7 @@ export class MonitoringUptimeCheckConfigHttpCheckOutputReference extends cdktn.C
     this._pingConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get pingConfigInput() {
+  public get pingConfigInput(): MonitoringUptimeCheckConfigHttpCheckPingConfig | undefined {
     return this._pingConfig.internalValue;
   }
 

@@ -1191,166 +1191,12 @@ export interface ClouddeployCustomTargetTypeTasksRenderContainer {
   readonly image: string;
 }
 
-export function clouddeployCustomTargetTypeTasksRenderContainerToTerraform(struct?: ClouddeployCustomTargetTypeTasksRenderContainerOutputReference | ClouddeployCustomTargetTypeTasksRenderContainer): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    args: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.args),
-    command: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.command),
-    env: cdktn.hashMapper(cdktn.stringToTerraform)(struct!.env),
-    image: cdktn.stringToTerraform(struct!.image),
-  }
+export function clouddeployCustomTargetTypeTasksRenderContainerToTerraform(struct?: ClouddeployCustomTargetTypeTasksDeployContainerOutputReference | ClouddeployCustomTargetTypeTasksRenderContainer): any {
+  return clouddeployCustomTargetTypeTasksDeployContainerToTerraform(struct);
 }
 
-
-export function clouddeployCustomTargetTypeTasksRenderContainerToHclTerraform(struct?: ClouddeployCustomTargetTypeTasksRenderContainerOutputReference | ClouddeployCustomTargetTypeTasksRenderContainer): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    args: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.args),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    command: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.command),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    env: {
-      value: cdktn.hashMapperHcl(cdktn.stringToHclTerraform)(struct!.env),
-      isBlock: false,
-      type: "map",
-      storageClassType: "stringMap",
-    },
-    image: {
-      value: cdktn.stringToHclTerraform(struct!.image),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ClouddeployCustomTargetTypeTasksRenderContainerOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ClouddeployCustomTargetTypeTasksRenderContainer | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._args !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.args = this._args;
-    }
-    if (this._command !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.command = this._command;
-    }
-    if (this._env !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.env = this._env;
-    }
-    if (this._image !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.image = this._image;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ClouddeployCustomTargetTypeTasksRenderContainer | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._args = undefined;
-      this._command = undefined;
-      this._env = undefined;
-      this._image = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._args = value.args;
-      this._command = value.command;
-      this._env = value.env;
-      this._image = value.image;
-    }
-  }
-
-  // args - computed: false, optional: true, required: false
-  private _args?: string[]; 
-  public get args() {
-    return this.getListAttribute('args');
-  }
-  public set args(value: string[]) {
-    this._args = value;
-  }
-  public resetArgs() {
-    this._args = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get argsInput() {
-    return this._args;
-  }
-
-  // command - computed: false, optional: true, required: false
-  private _command?: string[]; 
-  public get command() {
-    return this.getListAttribute('command');
-  }
-  public set command(value: string[]) {
-    this._command = value;
-  }
-  public resetCommand() {
-    this._command = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get commandInput() {
-    return this._command;
-  }
-
-  // env - computed: false, optional: true, required: false
-  private _env?: { [key: string]: string }; 
-  public get env() {
-    return this.getStringMapAttribute('env');
-  }
-  public set env(value: { [key: string]: string }) {
-    this._env = value;
-  }
-  public resetEnv() {
-    this._env = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get envInput() {
-    return this._env;
-  }
-
-  // image - computed: false, optional: false, required: true
-  private _image?: string; 
-  public get image() {
-    return this.getStringAttribute('image');
-  }
-  public set image(value: string) {
-    this._image = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get imageInput() {
-    return this._image;
-  }
+export function clouddeployCustomTargetTypeTasksRenderContainerToHclTerraform(struct?: ClouddeployCustomTargetTypeTasksDeployContainerOutputReference | ClouddeployCustomTargetTypeTasksRenderContainer): any {
+  return clouddeployCustomTargetTypeTasksDeployContainerToHclTerraform(struct);
 }
 export interface ClouddeployCustomTargetTypeTasksRender {
   /**
@@ -1361,82 +1207,12 @@ export interface ClouddeployCustomTargetTypeTasksRender {
   readonly container?: ClouddeployCustomTargetTypeTasksRenderContainer;
 }
 
-export function clouddeployCustomTargetTypeTasksRenderToTerraform(struct?: ClouddeployCustomTargetTypeTasksRenderOutputReference | ClouddeployCustomTargetTypeTasksRender): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    container: clouddeployCustomTargetTypeTasksRenderContainerToTerraform(struct!.container),
-  }
+export function clouddeployCustomTargetTypeTasksRenderToTerraform(struct?: ClouddeployCustomTargetTypeTasksDeployOutputReference | ClouddeployCustomTargetTypeTasksRender): any {
+  return clouddeployCustomTargetTypeTasksDeployToTerraform(struct);
 }
 
-
-export function clouddeployCustomTargetTypeTasksRenderToHclTerraform(struct?: ClouddeployCustomTargetTypeTasksRenderOutputReference | ClouddeployCustomTargetTypeTasksRender): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    container: {
-      value: clouddeployCustomTargetTypeTasksRenderContainerToHclTerraform(struct!.container),
-      isBlock: true,
-      type: "list",
-      storageClassType: "ClouddeployCustomTargetTypeTasksRenderContainerList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ClouddeployCustomTargetTypeTasksRenderOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ClouddeployCustomTargetTypeTasksRender | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._container?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.container = this._container?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ClouddeployCustomTargetTypeTasksRender | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._container.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._container.internalValue = value.container;
-    }
-  }
-
-  // container - computed: false, optional: true, required: false
-  private _container = new ClouddeployCustomTargetTypeTasksRenderContainerOutputReference(this, "container");
-  public get container() {
-    return this._container;
-  }
-  public putContainer(value: ClouddeployCustomTargetTypeTasksRenderContainer) {
-    this._container.internalValue = value;
-  }
-  public resetContainer() {
-    this._container.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get containerInput() {
-    return this._container.internalValue;
-  }
+export function clouddeployCustomTargetTypeTasksRenderToHclTerraform(struct?: ClouddeployCustomTargetTypeTasksDeployOutputReference | ClouddeployCustomTargetTypeTasksRender): any {
+  return clouddeployCustomTargetTypeTasksDeployToHclTerraform(struct);
 }
 export interface ClouddeployCustomTargetTypeTasks {
   /**
@@ -1460,7 +1236,7 @@ export function clouddeployCustomTargetTypeTasksToTerraform(struct?: Clouddeploy
   }
   return {
     deploy: clouddeployCustomTargetTypeTasksDeployToTerraform(struct!.deploy),
-    render: clouddeployCustomTargetTypeTasksRenderToTerraform(struct!.render),
+    render: clouddeployCustomTargetTypeTasksDeployToTerraform(struct!.render),
   }
 }
 
@@ -1478,10 +1254,10 @@ export function clouddeployCustomTargetTypeTasksToHclTerraform(struct?: Clouddep
       storageClassType: "ClouddeployCustomTargetTypeTasksDeployList",
     },
     render: {
-      value: clouddeployCustomTargetTypeTasksRenderToHclTerraform(struct!.render),
+      value: clouddeployCustomTargetTypeTasksDeployToHclTerraform(struct!.render),
       isBlock: true,
       type: "list",
-      storageClassType: "ClouddeployCustomTargetTypeTasksRenderList",
+      storageClassType: "ClouddeployCustomTargetTypeTasksDeployList",
     },
   };
 
@@ -1541,7 +1317,7 @@ export class ClouddeployCustomTargetTypeTasksOutputReference extends cdktn.Compl
   }
 
   // render - computed: false, optional: true, required: false
-  private _render = new ClouddeployCustomTargetTypeTasksRenderOutputReference(this, "render");
+  private _render = new ClouddeployCustomTargetTypeTasksDeployOutputReference(this, "render");
   public get render() {
     return this._render;
   }
@@ -1552,7 +1328,7 @@ export class ClouddeployCustomTargetTypeTasksOutputReference extends cdktn.Compl
     this._render.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get renderInput() {
+  public get renderInput(): ClouddeployCustomTargetTypeTasksRender | undefined {
     return this._render.internalValue;
   }
 }

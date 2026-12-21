@@ -898,139 +898,11 @@ export interface DesignCenterApplicationAttributesDeveloperOwners {
 }
 
 export function designCenterApplicationAttributesDeveloperOwnersToTerraform(struct?: DesignCenterApplicationAttributesDeveloperOwners | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    display_name: cdktn.stringToTerraform(struct!.displayName),
-    email: cdktn.stringToTerraform(struct!.email),
-  }
+  return designCenterApplicationAttributesBusinessOwnersToTerraform(struct);
 }
-
 
 export function designCenterApplicationAttributesDeveloperOwnersToHclTerraform(struct?: DesignCenterApplicationAttributesDeveloperOwners | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    display_name: {
-      value: cdktn.stringToHclTerraform(struct!.displayName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    email: {
-      value: cdktn.stringToHclTerraform(struct!.email),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DesignCenterApplicationAttributesDeveloperOwnersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DesignCenterApplicationAttributesDeveloperOwners | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._displayName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.displayName = this._displayName;
-    }
-    if (this._email !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.email = this._email;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DesignCenterApplicationAttributesDeveloperOwners | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._displayName = undefined;
-      this._email = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._displayName = value.displayName;
-      this._email = value.email;
-    }
-  }
-
-  // display_name - computed: false, optional: true, required: false
-  private _displayName?: string; 
-  public get displayName() {
-    return this.getStringAttribute('display_name');
-  }
-  public set displayName(value: string) {
-    this._displayName = value;
-  }
-  public resetDisplayName() {
-    this._displayName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get displayNameInput() {
-    return this._displayName;
-  }
-
-  // email - computed: false, optional: false, required: true
-  private _email?: string; 
-  public get email() {
-    return this.getStringAttribute('email');
-  }
-  public set email(value: string) {
-    this._email = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get emailInput() {
-    return this._email;
-  }
-}
-
-export class DesignCenterApplicationAttributesDeveloperOwnersList extends cdktn.ComplexList {
-  public internalValue? : DesignCenterApplicationAttributesDeveloperOwners[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DesignCenterApplicationAttributesDeveloperOwnersOutputReference {
-    return new DesignCenterApplicationAttributesDeveloperOwnersOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return designCenterApplicationAttributesBusinessOwnersToHclTerraform(struct);
 }
 export interface DesignCenterApplicationAttributesEnvironment {
   /**
@@ -1042,79 +914,12 @@ export interface DesignCenterApplicationAttributesEnvironment {
   readonly type: string;
 }
 
-export function designCenterApplicationAttributesEnvironmentToTerraform(struct?: DesignCenterApplicationAttributesEnvironmentOutputReference | DesignCenterApplicationAttributesEnvironment): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    type: cdktn.stringToTerraform(struct!.type),
-  }
+export function designCenterApplicationAttributesEnvironmentToTerraform(struct?: DesignCenterApplicationAttributesCriticalityOutputReference | DesignCenterApplicationAttributesEnvironment): any {
+  return designCenterApplicationAttributesCriticalityToTerraform(struct);
 }
 
-
-export function designCenterApplicationAttributesEnvironmentToHclTerraform(struct?: DesignCenterApplicationAttributesEnvironmentOutputReference | DesignCenterApplicationAttributesEnvironment): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    type: {
-      value: cdktn.stringToHclTerraform(struct!.type),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DesignCenterApplicationAttributesEnvironmentOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DesignCenterApplicationAttributesEnvironment | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._type !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.type = this._type;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DesignCenterApplicationAttributesEnvironment | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._type = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._type = value.type;
-    }
-  }
-
-  // type - computed: false, optional: false, required: true
-  private _type?: string; 
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-  public set type(value: string) {
-    this._type = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typeInput() {
-    return this._type;
-  }
+export function designCenterApplicationAttributesEnvironmentToHclTerraform(struct?: DesignCenterApplicationAttributesCriticalityOutputReference | DesignCenterApplicationAttributesEnvironment): any {
+  return designCenterApplicationAttributesCriticalityToHclTerraform(struct);
 }
 export interface DesignCenterApplicationAttributesOperatorOwners {
   /**
@@ -1132,139 +937,11 @@ export interface DesignCenterApplicationAttributesOperatorOwners {
 }
 
 export function designCenterApplicationAttributesOperatorOwnersToTerraform(struct?: DesignCenterApplicationAttributesOperatorOwners | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    display_name: cdktn.stringToTerraform(struct!.displayName),
-    email: cdktn.stringToTerraform(struct!.email),
-  }
+  return designCenterApplicationAttributesBusinessOwnersToTerraform(struct);
 }
-
 
 export function designCenterApplicationAttributesOperatorOwnersToHclTerraform(struct?: DesignCenterApplicationAttributesOperatorOwners | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    display_name: {
-      value: cdktn.stringToHclTerraform(struct!.displayName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    email: {
-      value: cdktn.stringToHclTerraform(struct!.email),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DesignCenterApplicationAttributesOperatorOwnersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DesignCenterApplicationAttributesOperatorOwners | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._displayName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.displayName = this._displayName;
-    }
-    if (this._email !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.email = this._email;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DesignCenterApplicationAttributesOperatorOwners | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._displayName = undefined;
-      this._email = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._displayName = value.displayName;
-      this._email = value.email;
-    }
-  }
-
-  // display_name - computed: false, optional: true, required: false
-  private _displayName?: string; 
-  public get displayName() {
-    return this.getStringAttribute('display_name');
-  }
-  public set displayName(value: string) {
-    this._displayName = value;
-  }
-  public resetDisplayName() {
-    this._displayName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get displayNameInput() {
-    return this._displayName;
-  }
-
-  // email - computed: false, optional: false, required: true
-  private _email?: string; 
-  public get email() {
-    return this.getStringAttribute('email');
-  }
-  public set email(value: string) {
-    this._email = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get emailInput() {
-    return this._email;
-  }
-}
-
-export class DesignCenterApplicationAttributesOperatorOwnersList extends cdktn.ComplexList {
-  public internalValue? : DesignCenterApplicationAttributesOperatorOwners[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DesignCenterApplicationAttributesOperatorOwnersOutputReference {
-    return new DesignCenterApplicationAttributesOperatorOwnersOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return designCenterApplicationAttributesBusinessOwnersToHclTerraform(struct);
 }
 export interface DesignCenterApplicationAttributes {
   /**
@@ -1307,9 +984,9 @@ export function designCenterApplicationAttributesToTerraform(struct?: DesignCent
   return {
     business_owners: cdktn.listMapper(designCenterApplicationAttributesBusinessOwnersToTerraform, true)(struct!.businessOwners),
     criticality: designCenterApplicationAttributesCriticalityToTerraform(struct!.criticality),
-    developer_owners: cdktn.listMapper(designCenterApplicationAttributesDeveloperOwnersToTerraform, true)(struct!.developerOwners),
-    environment: designCenterApplicationAttributesEnvironmentToTerraform(struct!.environment),
-    operator_owners: cdktn.listMapper(designCenterApplicationAttributesOperatorOwnersToTerraform, true)(struct!.operatorOwners),
+    developer_owners: cdktn.listMapper(designCenterApplicationAttributesBusinessOwnersToTerraform, true)(struct!.developerOwners),
+    environment: designCenterApplicationAttributesCriticalityToTerraform(struct!.environment),
+    operator_owners: cdktn.listMapper(designCenterApplicationAttributesBusinessOwnersToTerraform, true)(struct!.operatorOwners),
   }
 }
 
@@ -1333,22 +1010,22 @@ export function designCenterApplicationAttributesToHclTerraform(struct?: DesignC
       storageClassType: "DesignCenterApplicationAttributesCriticalityList",
     },
     developer_owners: {
-      value: cdktn.listMapperHcl(designCenterApplicationAttributesDeveloperOwnersToHclTerraform, true)(struct!.developerOwners),
+      value: cdktn.listMapperHcl(designCenterApplicationAttributesBusinessOwnersToHclTerraform, true)(struct!.developerOwners),
       isBlock: true,
       type: "list",
-      storageClassType: "DesignCenterApplicationAttributesDeveloperOwnersList",
+      storageClassType: "DesignCenterApplicationAttributesBusinessOwnersList",
     },
     environment: {
-      value: designCenterApplicationAttributesEnvironmentToHclTerraform(struct!.environment),
+      value: designCenterApplicationAttributesCriticalityToHclTerraform(struct!.environment),
       isBlock: true,
       type: "list",
-      storageClassType: "DesignCenterApplicationAttributesEnvironmentList",
+      storageClassType: "DesignCenterApplicationAttributesCriticalityList",
     },
     operator_owners: {
-      value: cdktn.listMapperHcl(designCenterApplicationAttributesOperatorOwnersToHclTerraform, true)(struct!.operatorOwners),
+      value: cdktn.listMapperHcl(designCenterApplicationAttributesBusinessOwnersToHclTerraform, true)(struct!.operatorOwners),
       isBlock: true,
       type: "list",
-      storageClassType: "DesignCenterApplicationAttributesOperatorOwnersList",
+      storageClassType: "DesignCenterApplicationAttributesBusinessOwnersList",
     },
   };
 
@@ -1445,7 +1122,7 @@ export class DesignCenterApplicationAttributesOutputReference extends cdktn.Comp
   }
 
   // developer_owners - computed: false, optional: true, required: false
-  private _developerOwners = new DesignCenterApplicationAttributesDeveloperOwnersList(this, "developer_owners", false);
+  private _developerOwners = new DesignCenterApplicationAttributesBusinessOwnersList(this, "developer_owners", false);
   public get developerOwners() {
     return this._developerOwners;
   }
@@ -1456,12 +1133,12 @@ export class DesignCenterApplicationAttributesOutputReference extends cdktn.Comp
     this._developerOwners.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get developerOwnersInput() {
+  public get developerOwnersInput(): DesignCenterApplicationAttributesDeveloperOwners[] | cdktn.IResolvable | undefined {
     return this._developerOwners.internalValue;
   }
 
   // environment - computed: false, optional: true, required: false
-  private _environment = new DesignCenterApplicationAttributesEnvironmentOutputReference(this, "environment");
+  private _environment = new DesignCenterApplicationAttributesCriticalityOutputReference(this, "environment");
   public get environment() {
     return this._environment;
   }
@@ -1472,12 +1149,12 @@ export class DesignCenterApplicationAttributesOutputReference extends cdktn.Comp
     this._environment.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get environmentInput() {
+  public get environmentInput(): DesignCenterApplicationAttributesEnvironment | undefined {
     return this._environment.internalValue;
   }
 
   // operator_owners - computed: false, optional: true, required: false
-  private _operatorOwners = new DesignCenterApplicationAttributesOperatorOwnersList(this, "operator_owners", false);
+  private _operatorOwners = new DesignCenterApplicationAttributesBusinessOwnersList(this, "operator_owners", false);
   public get operatorOwners() {
     return this._operatorOwners;
   }
@@ -1488,7 +1165,7 @@ export class DesignCenterApplicationAttributesOutputReference extends cdktn.Comp
     this._operatorOwners.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get operatorOwnersInput() {
+  public get operatorOwnersInput(): DesignCenterApplicationAttributesOperatorOwners[] | cdktn.IResolvable | undefined {
     return this._operatorOwners.internalValue;
   }
 }
@@ -1509,139 +1186,11 @@ export interface DesignCenterApplicationComponentParametersParameters {
 }
 
 export function designCenterApplicationComponentParametersParametersToTerraform(struct?: DesignCenterApplicationComponentParametersParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    key: cdktn.stringToTerraform(struct!.key),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return designCenterApplicationAppParametersToTerraform(struct);
 }
-
 
 export function designCenterApplicationComponentParametersParametersToHclTerraform(struct?: DesignCenterApplicationComponentParametersParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DesignCenterApplicationComponentParametersParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DesignCenterApplicationComponentParametersParameters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DesignCenterApplicationComponentParametersParameters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._key = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._key = value.key;
-      this._value = value.value;
-    }
-  }
-
-  // key - computed: false, optional: false, required: true
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // value - computed: false, optional: true, required: false
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  public resetValue() {
-    this._value = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class DesignCenterApplicationComponentParametersParametersList extends cdktn.ComplexList {
-  public internalValue? : DesignCenterApplicationComponentParametersParameters[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DesignCenterApplicationComponentParametersParametersOutputReference {
-    return new DesignCenterApplicationComponentParametersParametersOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return designCenterApplicationAppParametersToHclTerraform(struct);
 }
 export interface DesignCenterApplicationComponentParameters {
   /**
@@ -1665,7 +1214,7 @@ export function designCenterApplicationComponentParametersToTerraform(struct?: D
   }
   return {
     component: cdktn.stringToTerraform(struct!.component),
-    parameters: cdktn.listMapper(designCenterApplicationComponentParametersParametersToTerraform, true)(struct!.parameters),
+    parameters: cdktn.listMapper(designCenterApplicationAppParametersToTerraform, true)(struct!.parameters),
   }
 }
 
@@ -1683,10 +1232,10 @@ export function designCenterApplicationComponentParametersToHclTerraform(struct?
       storageClassType: "string",
     },
     parameters: {
-      value: cdktn.listMapperHcl(designCenterApplicationComponentParametersParametersToHclTerraform, true)(struct!.parameters),
+      value: cdktn.listMapperHcl(designCenterApplicationAppParametersToHclTerraform, true)(struct!.parameters),
       isBlock: true,
       type: "list",
-      storageClassType: "DesignCenterApplicationComponentParametersParametersList",
+      storageClassType: "DesignCenterApplicationAppParametersList",
     },
   };
 
@@ -1763,7 +1312,7 @@ export class DesignCenterApplicationComponentParametersOutputReference extends c
   }
 
   // parameters - computed: false, optional: true, required: false
-  private _parameters = new DesignCenterApplicationComponentParametersParametersList(this, "parameters", false);
+  private _parameters = new DesignCenterApplicationAppParametersList(this, "parameters", false);
   public get parameters() {
     return this._parameters;
   }
@@ -1774,7 +1323,7 @@ export class DesignCenterApplicationComponentParametersOutputReference extends c
     this._parameters.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get parametersInput() {
+  public get parametersInput(): DesignCenterApplicationComponentParametersParameters[] | cdktn.IResolvable | undefined {
     return this._parameters.internalValue;
   }
 }
@@ -1905,139 +1454,11 @@ export interface DesignCenterApplicationConnectionConfigsDestinationComponentPar
 }
 
 export function designCenterApplicationConnectionConfigsDestinationComponentParametersToTerraform(struct?: DesignCenterApplicationConnectionConfigsDestinationComponentParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    key: cdktn.stringToTerraform(struct!.key),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return designCenterApplicationAppParametersToTerraform(struct);
 }
-
 
 export function designCenterApplicationConnectionConfigsDestinationComponentParametersToHclTerraform(struct?: DesignCenterApplicationConnectionConfigsDestinationComponentParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DesignCenterApplicationConnectionConfigsDestinationComponentParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DesignCenterApplicationConnectionConfigsDestinationComponentParameters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DesignCenterApplicationConnectionConfigsDestinationComponentParameters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._key = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._key = value.key;
-      this._value = value.value;
-    }
-  }
-
-  // key - computed: false, optional: false, required: true
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // value - computed: false, optional: true, required: false
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  public resetValue() {
-    this._value = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class DesignCenterApplicationConnectionConfigsDestinationComponentParametersList extends cdktn.ComplexList {
-  public internalValue? : DesignCenterApplicationConnectionConfigsDestinationComponentParameters[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DesignCenterApplicationConnectionConfigsDestinationComponentParametersOutputReference {
-    return new DesignCenterApplicationConnectionConfigsDestinationComponentParametersOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return designCenterApplicationAppParametersToHclTerraform(struct);
 }
 export interface DesignCenterApplicationConnectionConfigsSourceComponentParameters {
   /**
@@ -2056,139 +1477,11 @@ export interface DesignCenterApplicationConnectionConfigsSourceComponentParamete
 }
 
 export function designCenterApplicationConnectionConfigsSourceComponentParametersToTerraform(struct?: DesignCenterApplicationConnectionConfigsSourceComponentParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    key: cdktn.stringToTerraform(struct!.key),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return designCenterApplicationAppParametersToTerraform(struct);
 }
-
 
 export function designCenterApplicationConnectionConfigsSourceComponentParametersToHclTerraform(struct?: DesignCenterApplicationConnectionConfigsSourceComponentParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DesignCenterApplicationConnectionConfigsSourceComponentParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DesignCenterApplicationConnectionConfigsSourceComponentParameters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DesignCenterApplicationConnectionConfigsSourceComponentParameters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._key = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._key = value.key;
-      this._value = value.value;
-    }
-  }
-
-  // key - computed: false, optional: false, required: true
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // value - computed: false, optional: true, required: false
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  public resetValue() {
-    this._value = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class DesignCenterApplicationConnectionConfigsSourceComponentParametersList extends cdktn.ComplexList {
-  public internalValue? : DesignCenterApplicationConnectionConfigsSourceComponentParameters[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DesignCenterApplicationConnectionConfigsSourceComponentParametersOutputReference {
-    return new DesignCenterApplicationConnectionConfigsSourceComponentParametersOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return designCenterApplicationAppParametersToHclTerraform(struct);
 }
 export interface DesignCenterApplicationConnectionConfigs {
   /**
@@ -2218,8 +1511,8 @@ export function designCenterApplicationConnectionConfigsToTerraform(struct?: Des
   }
   return {
     connection_uri: cdktn.stringToTerraform(struct!.connectionUri),
-    destination_component_parameters: cdktn.listMapper(designCenterApplicationConnectionConfigsDestinationComponentParametersToTerraform, true)(struct!.destinationComponentParameters),
-    source_component_parameters: cdktn.listMapper(designCenterApplicationConnectionConfigsSourceComponentParametersToTerraform, true)(struct!.sourceComponentParameters),
+    destination_component_parameters: cdktn.listMapper(designCenterApplicationAppParametersToTerraform, true)(struct!.destinationComponentParameters),
+    source_component_parameters: cdktn.listMapper(designCenterApplicationAppParametersToTerraform, true)(struct!.sourceComponentParameters),
   }
 }
 
@@ -2237,16 +1530,16 @@ export function designCenterApplicationConnectionConfigsToHclTerraform(struct?: 
       storageClassType: "string",
     },
     destination_component_parameters: {
-      value: cdktn.listMapperHcl(designCenterApplicationConnectionConfigsDestinationComponentParametersToHclTerraform, true)(struct!.destinationComponentParameters),
+      value: cdktn.listMapperHcl(designCenterApplicationAppParametersToHclTerraform, true)(struct!.destinationComponentParameters),
       isBlock: true,
       type: "list",
-      storageClassType: "DesignCenterApplicationConnectionConfigsDestinationComponentParametersList",
+      storageClassType: "DesignCenterApplicationAppParametersList",
     },
     source_component_parameters: {
-      value: cdktn.listMapperHcl(designCenterApplicationConnectionConfigsSourceComponentParametersToHclTerraform, true)(struct!.sourceComponentParameters),
+      value: cdktn.listMapperHcl(designCenterApplicationAppParametersToHclTerraform, true)(struct!.sourceComponentParameters),
       isBlock: true,
       type: "list",
-      storageClassType: "DesignCenterApplicationConnectionConfigsSourceComponentParametersList",
+      storageClassType: "DesignCenterApplicationAppParametersList",
     },
   };
 
@@ -2324,7 +1617,7 @@ export class DesignCenterApplicationConnectionConfigsOutputReference extends cdk
   }
 
   // destination_component_parameters - computed: false, optional: true, required: false
-  private _destinationComponentParameters = new DesignCenterApplicationConnectionConfigsDestinationComponentParametersList(this, "destination_component_parameters", false);
+  private _destinationComponentParameters = new DesignCenterApplicationAppParametersList(this, "destination_component_parameters", false);
   public get destinationComponentParameters() {
     return this._destinationComponentParameters;
   }
@@ -2335,12 +1628,12 @@ export class DesignCenterApplicationConnectionConfigsOutputReference extends cdk
     this._destinationComponentParameters.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get destinationComponentParametersInput() {
+  public get destinationComponentParametersInput(): DesignCenterApplicationConnectionConfigsDestinationComponentParameters[] | cdktn.IResolvable | undefined {
     return this._destinationComponentParameters.internalValue;
   }
 
   // source_component_parameters - computed: false, optional: true, required: false
-  private _sourceComponentParameters = new DesignCenterApplicationConnectionConfigsSourceComponentParametersList(this, "source_component_parameters", false);
+  private _sourceComponentParameters = new DesignCenterApplicationAppParametersList(this, "source_component_parameters", false);
   public get sourceComponentParameters() {
     return this._sourceComponentParameters;
   }
@@ -2351,7 +1644,7 @@ export class DesignCenterApplicationConnectionConfigsOutputReference extends cdk
     this._sourceComponentParameters.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get sourceComponentParametersInput() {
+  public get sourceComponentParametersInput(): DesignCenterApplicationConnectionConfigsSourceComponentParameters[] | cdktn.IResolvable | undefined {
     return this._sourceComponentParameters.internalValue;
   }
 }

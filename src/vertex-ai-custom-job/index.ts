@@ -2093,136 +2093,11 @@ export interface VertexAiCustomJobJobSpecWorkerPoolSpecsPythonPackageSpecEnv {
 }
 
 export function vertexAiCustomJobJobSpecWorkerPoolSpecsPythonPackageSpecEnvToTerraform(struct?: VertexAiCustomJobJobSpecWorkerPoolSpecsPythonPackageSpecEnv | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    name: cdktn.stringToTerraform(struct!.name),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return vertexAiCustomJobJobSpecWorkerPoolSpecsContainerSpecEnvToTerraform(struct);
 }
-
 
 export function vertexAiCustomJobJobSpecWorkerPoolSpecsPythonPackageSpecEnvToHclTerraform(struct?: VertexAiCustomJobJobSpecWorkerPoolSpecsPythonPackageSpecEnv | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class VertexAiCustomJobJobSpecWorkerPoolSpecsPythonPackageSpecEnvOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): VertexAiCustomJobJobSpecWorkerPoolSpecsPythonPackageSpecEnv | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: VertexAiCustomJobJobSpecWorkerPoolSpecsPythonPackageSpecEnv | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._name = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._name = value.name;
-      this._value = value.value;
-    }
-  }
-
-  // name - computed: false, optional: false, required: true
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // value - computed: false, optional: false, required: true
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class VertexAiCustomJobJobSpecWorkerPoolSpecsPythonPackageSpecEnvList extends cdktn.ComplexList {
-  public internalValue? : VertexAiCustomJobJobSpecWorkerPoolSpecsPythonPackageSpecEnv[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): VertexAiCustomJobJobSpecWorkerPoolSpecsPythonPackageSpecEnvOutputReference {
-    return new VertexAiCustomJobJobSpecWorkerPoolSpecsPythonPackageSpecEnvOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return vertexAiCustomJobJobSpecWorkerPoolSpecsContainerSpecEnvToHclTerraform(struct);
 }
 export interface VertexAiCustomJobJobSpecWorkerPoolSpecsPythonPackageSpec {
   /**
@@ -2267,7 +2142,7 @@ export function vertexAiCustomJobJobSpecWorkerPoolSpecsPythonPackageSpecToTerraf
     executor_image_uri: cdktn.stringToTerraform(struct!.executorImageUri),
     package_uris: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.packageUris),
     python_module: cdktn.stringToTerraform(struct!.pythonModule),
-    env: cdktn.listMapper(vertexAiCustomJobJobSpecWorkerPoolSpecsPythonPackageSpecEnvToTerraform, true)(struct!.env),
+    env: cdktn.listMapper(vertexAiCustomJobJobSpecWorkerPoolSpecsContainerSpecEnvToTerraform, true)(struct!.env),
   }
 }
 
@@ -2303,10 +2178,10 @@ export function vertexAiCustomJobJobSpecWorkerPoolSpecsPythonPackageSpecToHclTer
       storageClassType: "string",
     },
     env: {
-      value: cdktn.listMapperHcl(vertexAiCustomJobJobSpecWorkerPoolSpecsPythonPackageSpecEnvToHclTerraform, true)(struct!.env),
+      value: cdktn.listMapperHcl(vertexAiCustomJobJobSpecWorkerPoolSpecsContainerSpecEnvToHclTerraform, true)(struct!.env),
       isBlock: true,
       type: "list",
-      storageClassType: "VertexAiCustomJobJobSpecWorkerPoolSpecsPythonPackageSpecEnvList",
+      storageClassType: "VertexAiCustomJobJobSpecWorkerPoolSpecsContainerSpecEnvList",
     },
   };
 
@@ -2426,7 +2301,7 @@ export class VertexAiCustomJobJobSpecWorkerPoolSpecsPythonPackageSpecOutputRefer
   }
 
   // env - computed: false, optional: true, required: false
-  private _env = new VertexAiCustomJobJobSpecWorkerPoolSpecsPythonPackageSpecEnvList(this, "env", false);
+  private _env = new VertexAiCustomJobJobSpecWorkerPoolSpecsContainerSpecEnvList(this, "env", false);
   public get env() {
     return this._env;
   }
@@ -2437,7 +2312,7 @@ export class VertexAiCustomJobJobSpecWorkerPoolSpecsPythonPackageSpecOutputRefer
     this._env.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get envInput() {
+  public get envInput(): VertexAiCustomJobJobSpecWorkerPoolSpecsPythonPackageSpecEnv[] | cdktn.IResolvable | undefined {
     return this._env.internalValue;
   }
 }

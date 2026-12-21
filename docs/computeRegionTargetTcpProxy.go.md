@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.computeRegionTargetTcpProxy.ComputeRegionTargetTcpProxy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computeregiontargettcpproxy"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computeregiontargettcpproxy"
 
 computeregiontargettcpproxy.NewComputeRegionTargetTcpProxy(scope Construct, id *string, config ComputeRegionTargetTcpProxyConfig) ComputeRegionTargetTcpProxy
 ```
@@ -518,7 +518,7 @@ func ResetTimeouts()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.computeRegionTargetTcpProxy.ComputeRegionTargetTcpProxy.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computeregiontargettcpproxy"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computeregiontargettcpproxy"
 
 computeregiontargettcpproxy.ComputeRegionTargetTcpProxy_IsConstruct(x interface{}) *bool
 ```
@@ -550,7 +550,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.computeRegionTargetTcpProxy.ComputeRegionTargetTcpProxy.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computeregiontargettcpproxy"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computeregiontargettcpproxy"
 
 computeregiontargettcpproxy.ComputeRegionTargetTcpProxy_IsTerraformElement(x interface{}) *bool
 ```
@@ -564,7 +564,7 @@ computeregiontargettcpproxy.ComputeRegionTargetTcpProxy_IsTerraformElement(x int
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.computeRegionTargetTcpProxy.ComputeRegionTargetTcpProxy.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computeregiontargettcpproxy"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computeregiontargettcpproxy"
 
 computeregiontargettcpproxy.ComputeRegionTargetTcpProxy_IsTerraformResource(x interface{}) *bool
 ```
@@ -578,7 +578,7 @@ computeregiontargettcpproxy.ComputeRegionTargetTcpProxy_IsTerraformResource(x in
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.computeRegionTargetTcpProxy.ComputeRegionTargetTcpProxy.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computeregiontargettcpproxy"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computeregiontargettcpproxy"
 
 computeregiontargettcpproxy.ComputeRegionTargetTcpProxy_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1082,7 +1082,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.computeRegionTargetTcpProxy.ComputeRegionTargetTcpProxyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computeregiontargettcpproxy"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computeregiontargettcpproxy"
 
 &computeregiontargettcpproxy.ComputeRegionTargetTcpProxyConfig {
 	Connection: interface{},
@@ -1102,7 +1102,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computeregiontar
 	ProxyBind: interface{},
 	ProxyHeader: *string,
 	Region: *string,
-	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/google/v22.computeRegionTargetTcpProxy.ComputeRegionTargetTcpProxyTimeouts,
+	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/compute/v23.computeRegionTargetTcpProxy.ComputeRegionTargetTcpProxyTimeouts,
 }
 ```
 
@@ -1382,7 +1382,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.computeRegionTargetTcpProxy.ComputeRegionTargetTcpProxyTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computeregiontargettcpproxy"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computeregiontargettcpproxy"
 
 &computeregiontargettcpproxy.ComputeRegionTargetTcpProxyTimeouts {
 	Create: *string,
@@ -1430,7 +1430,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.computeRegionTargetTcpProxy.ComputeRegionTargetTcpProxyTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computeregiontargettcpproxy"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computeregiontargettcpproxy"
 
 computeregiontargettcpproxy.NewComputeRegionTargetTcpProxyTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ComputeRegionTargetTcpProxyTimeoutsOutputReference
 ```

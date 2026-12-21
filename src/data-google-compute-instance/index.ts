@@ -358,96 +358,11 @@ export interface DataGoogleComputeInstanceBootDiskInitializeParamsSourceSnapshot
 }
 
 export function dataGoogleComputeInstanceBootDiskInitializeParamsSourceSnapshotEncryptionKeyToTerraform(struct?: DataGoogleComputeInstanceBootDiskInitializeParamsSourceSnapshotEncryptionKey): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataGoogleComputeInstanceBootDiskInitializeParamsSourceImageEncryptionKeyToTerraform(struct);
 }
-
 
 export function dataGoogleComputeInstanceBootDiskInitializeParamsSourceSnapshotEncryptionKeyToHclTerraform(struct?: DataGoogleComputeInstanceBootDiskInitializeParamsSourceSnapshotEncryptionKey): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataGoogleComputeInstanceBootDiskInitializeParamsSourceSnapshotEncryptionKeyOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataGoogleComputeInstanceBootDiskInitializeParamsSourceSnapshotEncryptionKey | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataGoogleComputeInstanceBootDiskInitializeParamsSourceSnapshotEncryptionKey | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // kms_key_self_link - computed: true, optional: false, required: false
-  public get kmsKeySelfLink() {
-    return this.getStringAttribute('kms_key_self_link');
-  }
-
-  // kms_key_service_account - computed: true, optional: false, required: false
-  public get kmsKeyServiceAccount() {
-    return this.getStringAttribute('kms_key_service_account');
-  }
-
-  // raw_key - computed: true, optional: false, required: false
-  public get rawKey() {
-    return this.getStringAttribute('raw_key');
-  }
-
-  // rsa_encrypted_key - computed: true, optional: false, required: false
-  public get rsaEncryptedKey() {
-    return this.getStringAttribute('rsa_encrypted_key');
-  }
-
-  // sha256 - computed: true, optional: false, required: false
-  public get sha256() {
-    return this.getStringAttribute('sha256');
-  }
-}
-
-export class DataGoogleComputeInstanceBootDiskInitializeParamsSourceSnapshotEncryptionKeyList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataGoogleComputeInstanceBootDiskInitializeParamsSourceSnapshotEncryptionKeyOutputReference {
-    return new DataGoogleComputeInstanceBootDiskInitializeParamsSourceSnapshotEncryptionKeyOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataGoogleComputeInstanceBootDiskInitializeParamsSourceImageEncryptionKeyToHclTerraform(struct);
 }
 export interface DataGoogleComputeInstanceBootDiskInitializeParams {
 }
@@ -564,7 +479,7 @@ export class DataGoogleComputeInstanceBootDiskInitializeParamsOutputReference ex
   }
 
   // source_snapshot_encryption_key - computed: true, optional: false, required: false
-  private _sourceSnapshotEncryptionKey = new DataGoogleComputeInstanceBootDiskInitializeParamsSourceSnapshotEncryptionKeyList(this, "source_snapshot_encryption_key", false);
+  private _sourceSnapshotEncryptionKey = new DataGoogleComputeInstanceBootDiskInitializeParamsSourceImageEncryptionKeyList(this, "source_snapshot_encryption_key", false);
   public get sourceSnapshotEncryptionKey() {
     return this._sourceSnapshotEncryptionKey;
   }
@@ -1728,81 +1643,11 @@ export interface DataGoogleComputeInstanceSchedulingLocalSsdRecoveryTimeout {
 }
 
 export function dataGoogleComputeInstanceSchedulingLocalSsdRecoveryTimeoutToTerraform(struct?: DataGoogleComputeInstanceSchedulingLocalSsdRecoveryTimeout): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataGoogleComputeInstanceSchedulingMaxRunDurationToTerraform(struct);
 }
-
 
 export function dataGoogleComputeInstanceSchedulingLocalSsdRecoveryTimeoutToHclTerraform(struct?: DataGoogleComputeInstanceSchedulingLocalSsdRecoveryTimeout): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataGoogleComputeInstanceSchedulingLocalSsdRecoveryTimeoutOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataGoogleComputeInstanceSchedulingLocalSsdRecoveryTimeout | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataGoogleComputeInstanceSchedulingLocalSsdRecoveryTimeout | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // nanos - computed: true, optional: false, required: false
-  public get nanos() {
-    return this.getNumberAttribute('nanos');
-  }
-
-  // seconds - computed: true, optional: false, required: false
-  public get seconds() {
-    return this.getNumberAttribute('seconds');
-  }
-}
-
-export class DataGoogleComputeInstanceSchedulingLocalSsdRecoveryTimeoutList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataGoogleComputeInstanceSchedulingLocalSsdRecoveryTimeoutOutputReference {
-    return new DataGoogleComputeInstanceSchedulingLocalSsdRecoveryTimeoutOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataGoogleComputeInstanceSchedulingMaxRunDurationToHclTerraform(struct);
 }
 export interface DataGoogleComputeInstanceSchedulingMaxRunDuration {
 }
@@ -2048,81 +1893,11 @@ export interface DataGoogleComputeInstanceSchedulingPreemptionNoticeDuration {
 }
 
 export function dataGoogleComputeInstanceSchedulingPreemptionNoticeDurationToTerraform(struct?: DataGoogleComputeInstanceSchedulingPreemptionNoticeDuration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataGoogleComputeInstanceSchedulingMaxRunDurationToTerraform(struct);
 }
-
 
 export function dataGoogleComputeInstanceSchedulingPreemptionNoticeDurationToHclTerraform(struct?: DataGoogleComputeInstanceSchedulingPreemptionNoticeDuration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataGoogleComputeInstanceSchedulingPreemptionNoticeDurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataGoogleComputeInstanceSchedulingPreemptionNoticeDuration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataGoogleComputeInstanceSchedulingPreemptionNoticeDuration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // nanos - computed: true, optional: false, required: false
-  public get nanos() {
-    return this.getNumberAttribute('nanos');
-  }
-
-  // seconds - computed: true, optional: false, required: false
-  public get seconds() {
-    return this.getNumberAttribute('seconds');
-  }
-}
-
-export class DataGoogleComputeInstanceSchedulingPreemptionNoticeDurationList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataGoogleComputeInstanceSchedulingPreemptionNoticeDurationOutputReference {
-    return new DataGoogleComputeInstanceSchedulingPreemptionNoticeDurationOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataGoogleComputeInstanceSchedulingMaxRunDurationToHclTerraform(struct);
 }
 export interface DataGoogleComputeInstanceScheduling {
 }
@@ -2196,7 +1971,7 @@ export class DataGoogleComputeInstanceSchedulingOutputReference extends cdktn.Co
   }
 
   // local_ssd_recovery_timeout - computed: true, optional: false, required: false
-  private _localSsdRecoveryTimeout = new DataGoogleComputeInstanceSchedulingLocalSsdRecoveryTimeoutList(this, "local_ssd_recovery_timeout", false);
+  private _localSsdRecoveryTimeout = new DataGoogleComputeInstanceSchedulingMaxRunDurationList(this, "local_ssd_recovery_timeout", false);
   public get localSsdRecoveryTimeout() {
     return this._localSsdRecoveryTimeout;
   }
@@ -2235,7 +2010,7 @@ export class DataGoogleComputeInstanceSchedulingOutputReference extends cdktn.Co
   }
 
   // preemption_notice_duration - computed: true, optional: false, required: false
-  private _preemptionNoticeDuration = new DataGoogleComputeInstanceSchedulingPreemptionNoticeDurationList(this, "preemption_notice_duration", false);
+  private _preemptionNoticeDuration = new DataGoogleComputeInstanceSchedulingMaxRunDurationList(this, "preemption_notice_duration", false);
   public get preemptionNoticeDuration() {
     return this._preemptionNoticeDuration;
   }

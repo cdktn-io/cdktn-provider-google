@@ -8,181 +8,21 @@ export interface CesAppVersionSnapshotAgentsAfterAgentCallbacks {
 }
 
 export function cesAppVersionSnapshotAgentsAfterAgentCallbacksToTerraform(struct?: CesAppVersionSnapshotAgentsAfterAgentCallbacks): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return cesAppVersionSnapshotAgentsAfterToolCallbacksToTerraform(struct);
 }
-
 
 export function cesAppVersionSnapshotAgentsAfterAgentCallbacksToHclTerraform(struct?: CesAppVersionSnapshotAgentsAfterAgentCallbacks): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class CesAppVersionSnapshotAgentsAfterAgentCallbacksOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): CesAppVersionSnapshotAgentsAfterAgentCallbacks | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CesAppVersionSnapshotAgentsAfterAgentCallbacks | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // description - computed: true, optional: false, required: false
-  public get description() {
-    return this.getStringAttribute('description');
-  }
-
-  // disabled - computed: true, optional: false, required: false
-  public get disabled() {
-    return this.getBooleanAttribute('disabled');
-  }
-
-  // proactive_execution_enabled - computed: true, optional: false, required: false
-  public get proactiveExecutionEnabled() {
-    return this.getBooleanAttribute('proactive_execution_enabled');
-  }
-
-  // python_code - computed: true, optional: false, required: false
-  public get pythonCode() {
-    return this.getStringAttribute('python_code');
-  }
-}
-
-export class CesAppVersionSnapshotAgentsAfterAgentCallbacksList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): CesAppVersionSnapshotAgentsAfterAgentCallbacksOutputReference {
-    return new CesAppVersionSnapshotAgentsAfterAgentCallbacksOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return cesAppVersionSnapshotAgentsAfterToolCallbacksToHclTerraform(struct);
 }
 export interface CesAppVersionSnapshotAgentsAfterModelCallbacks {
 }
 
 export function cesAppVersionSnapshotAgentsAfterModelCallbacksToTerraform(struct?: CesAppVersionSnapshotAgentsAfterModelCallbacks): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return cesAppVersionSnapshotAgentsAfterToolCallbacksToTerraform(struct);
 }
-
 
 export function cesAppVersionSnapshotAgentsAfterModelCallbacksToHclTerraform(struct?: CesAppVersionSnapshotAgentsAfterModelCallbacks): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class CesAppVersionSnapshotAgentsAfterModelCallbacksOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): CesAppVersionSnapshotAgentsAfterModelCallbacks | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CesAppVersionSnapshotAgentsAfterModelCallbacks | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // description - computed: true, optional: false, required: false
-  public get description() {
-    return this.getStringAttribute('description');
-  }
-
-  // disabled - computed: true, optional: false, required: false
-  public get disabled() {
-    return this.getBooleanAttribute('disabled');
-  }
-
-  // proactive_execution_enabled - computed: true, optional: false, required: false
-  public get proactiveExecutionEnabled() {
-    return this.getBooleanAttribute('proactive_execution_enabled');
-  }
-
-  // python_code - computed: true, optional: false, required: false
-  public get pythonCode() {
-    return this.getStringAttribute('python_code');
-  }
-}
-
-export class CesAppVersionSnapshotAgentsAfterModelCallbacksList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): CesAppVersionSnapshotAgentsAfterModelCallbacksOutputReference {
-    return new CesAppVersionSnapshotAgentsAfterModelCallbacksOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return cesAppVersionSnapshotAgentsAfterToolCallbacksToHclTerraform(struct);
 }
 export interface CesAppVersionSnapshotAgentsAfterToolCallbacks {
 }
@@ -278,271 +118,31 @@ export interface CesAppVersionSnapshotAgentsBeforeAgentCallbacks {
 }
 
 export function cesAppVersionSnapshotAgentsBeforeAgentCallbacksToTerraform(struct?: CesAppVersionSnapshotAgentsBeforeAgentCallbacks): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return cesAppVersionSnapshotAgentsAfterToolCallbacksToTerraform(struct);
 }
-
 
 export function cesAppVersionSnapshotAgentsBeforeAgentCallbacksToHclTerraform(struct?: CesAppVersionSnapshotAgentsBeforeAgentCallbacks): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class CesAppVersionSnapshotAgentsBeforeAgentCallbacksOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): CesAppVersionSnapshotAgentsBeforeAgentCallbacks | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CesAppVersionSnapshotAgentsBeforeAgentCallbacks | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // description - computed: true, optional: false, required: false
-  public get description() {
-    return this.getStringAttribute('description');
-  }
-
-  // disabled - computed: true, optional: false, required: false
-  public get disabled() {
-    return this.getBooleanAttribute('disabled');
-  }
-
-  // proactive_execution_enabled - computed: true, optional: false, required: false
-  public get proactiveExecutionEnabled() {
-    return this.getBooleanAttribute('proactive_execution_enabled');
-  }
-
-  // python_code - computed: true, optional: false, required: false
-  public get pythonCode() {
-    return this.getStringAttribute('python_code');
-  }
-}
-
-export class CesAppVersionSnapshotAgentsBeforeAgentCallbacksList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): CesAppVersionSnapshotAgentsBeforeAgentCallbacksOutputReference {
-    return new CesAppVersionSnapshotAgentsBeforeAgentCallbacksOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return cesAppVersionSnapshotAgentsAfterToolCallbacksToHclTerraform(struct);
 }
 export interface CesAppVersionSnapshotAgentsBeforeModelCallbacks {
 }
 
 export function cesAppVersionSnapshotAgentsBeforeModelCallbacksToTerraform(struct?: CesAppVersionSnapshotAgentsBeforeModelCallbacks): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return cesAppVersionSnapshotAgentsAfterToolCallbacksToTerraform(struct);
 }
-
 
 export function cesAppVersionSnapshotAgentsBeforeModelCallbacksToHclTerraform(struct?: CesAppVersionSnapshotAgentsBeforeModelCallbacks): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class CesAppVersionSnapshotAgentsBeforeModelCallbacksOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): CesAppVersionSnapshotAgentsBeforeModelCallbacks | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CesAppVersionSnapshotAgentsBeforeModelCallbacks | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // description - computed: true, optional: false, required: false
-  public get description() {
-    return this.getStringAttribute('description');
-  }
-
-  // disabled - computed: true, optional: false, required: false
-  public get disabled() {
-    return this.getBooleanAttribute('disabled');
-  }
-
-  // proactive_execution_enabled - computed: true, optional: false, required: false
-  public get proactiveExecutionEnabled() {
-    return this.getBooleanAttribute('proactive_execution_enabled');
-  }
-
-  // python_code - computed: true, optional: false, required: false
-  public get pythonCode() {
-    return this.getStringAttribute('python_code');
-  }
-}
-
-export class CesAppVersionSnapshotAgentsBeforeModelCallbacksList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): CesAppVersionSnapshotAgentsBeforeModelCallbacksOutputReference {
-    return new CesAppVersionSnapshotAgentsBeforeModelCallbacksOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return cesAppVersionSnapshotAgentsAfterToolCallbacksToHclTerraform(struct);
 }
 export interface CesAppVersionSnapshotAgentsBeforeToolCallbacks {
 }
 
 export function cesAppVersionSnapshotAgentsBeforeToolCallbacksToTerraform(struct?: CesAppVersionSnapshotAgentsBeforeToolCallbacks): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return cesAppVersionSnapshotAgentsAfterToolCallbacksToTerraform(struct);
 }
-
 
 export function cesAppVersionSnapshotAgentsBeforeToolCallbacksToHclTerraform(struct?: CesAppVersionSnapshotAgentsBeforeToolCallbacks): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class CesAppVersionSnapshotAgentsBeforeToolCallbacksOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): CesAppVersionSnapshotAgentsBeforeToolCallbacks | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CesAppVersionSnapshotAgentsBeforeToolCallbacks | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // description - computed: true, optional: false, required: false
-  public get description() {
-    return this.getStringAttribute('description');
-  }
-
-  // disabled - computed: true, optional: false, required: false
-  public get disabled() {
-    return this.getBooleanAttribute('disabled');
-  }
-
-  // proactive_execution_enabled - computed: true, optional: false, required: false
-  public get proactiveExecutionEnabled() {
-    return this.getBooleanAttribute('proactive_execution_enabled');
-  }
-
-  // python_code - computed: true, optional: false, required: false
-  public get pythonCode() {
-    return this.getStringAttribute('python_code');
-  }
-}
-
-export class CesAppVersionSnapshotAgentsBeforeToolCallbacksList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): CesAppVersionSnapshotAgentsBeforeToolCallbacksOutputReference {
-    return new CesAppVersionSnapshotAgentsBeforeToolCallbacksOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return cesAppVersionSnapshotAgentsAfterToolCallbacksToHclTerraform(struct);
 }
 export interface CesAppVersionSnapshotAgentsLlmAgent {
 }
@@ -618,81 +218,11 @@ export interface CesAppVersionSnapshotAgentsModelSettings {
 }
 
 export function cesAppVersionSnapshotAgentsModelSettingsToTerraform(struct?: CesAppVersionSnapshotAgentsModelSettings): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return cesAppVersionSnapshotAppModelSettingsToTerraform(struct);
 }
-
 
 export function cesAppVersionSnapshotAgentsModelSettingsToHclTerraform(struct?: CesAppVersionSnapshotAgentsModelSettings): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class CesAppVersionSnapshotAgentsModelSettingsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): CesAppVersionSnapshotAgentsModelSettings | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CesAppVersionSnapshotAgentsModelSettings | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // model - computed: true, optional: false, required: false
-  public get model() {
-    return this.getStringAttribute('model');
-  }
-
-  // temperature - computed: true, optional: false, required: false
-  public get temperature() {
-    return this.getNumberAttribute('temperature');
-  }
-}
-
-export class CesAppVersionSnapshotAgentsModelSettingsList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): CesAppVersionSnapshotAgentsModelSettingsOutputReference {
-    return new CesAppVersionSnapshotAgentsModelSettingsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return cesAppVersionSnapshotAppModelSettingsToHclTerraform(struct);
 }
 export interface CesAppVersionSnapshotAgentsRemoteDialogflowAgent {
 }
@@ -1112,76 +642,11 @@ export interface CesAppVersionSnapshotAgentsTransferRulesDisablePlannerTransferE
 }
 
 export function cesAppVersionSnapshotAgentsTransferRulesDisablePlannerTransferExpressionConditionToTerraform(struct?: CesAppVersionSnapshotAgentsTransferRulesDisablePlannerTransferExpressionCondition): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return cesAppVersionSnapshotAgentsTransferRulesDeterministicTransferExpressionConditionToTerraform(struct);
 }
-
 
 export function cesAppVersionSnapshotAgentsTransferRulesDisablePlannerTransferExpressionConditionToHclTerraform(struct?: CesAppVersionSnapshotAgentsTransferRulesDisablePlannerTransferExpressionCondition): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class CesAppVersionSnapshotAgentsTransferRulesDisablePlannerTransferExpressionConditionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): CesAppVersionSnapshotAgentsTransferRulesDisablePlannerTransferExpressionCondition | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CesAppVersionSnapshotAgentsTransferRulesDisablePlannerTransferExpressionCondition | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // expression - computed: true, optional: false, required: false
-  public get expression() {
-    return this.getStringAttribute('expression');
-  }
-}
-
-export class CesAppVersionSnapshotAgentsTransferRulesDisablePlannerTransferExpressionConditionList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): CesAppVersionSnapshotAgentsTransferRulesDisablePlannerTransferExpressionConditionOutputReference {
-    return new CesAppVersionSnapshotAgentsTransferRulesDisablePlannerTransferExpressionConditionOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return cesAppVersionSnapshotAgentsTransferRulesDeterministicTransferExpressionConditionToHclTerraform(struct);
 }
 export interface CesAppVersionSnapshotAgentsTransferRulesDisablePlannerTransfer {
 }
@@ -1235,7 +700,7 @@ export class CesAppVersionSnapshotAgentsTransferRulesDisablePlannerTransferOutpu
   }
 
   // expression_condition - computed: true, optional: false, required: false
-  private _expressionCondition = new CesAppVersionSnapshotAgentsTransferRulesDisablePlannerTransferExpressionConditionList(this, "expression_condition", false);
+  private _expressionCondition = new CesAppVersionSnapshotAgentsTransferRulesDeterministicTransferExpressionConditionList(this, "expression_condition", false);
   public get expressionCondition() {
     return this._expressionCondition;
   }
@@ -1403,13 +868,13 @@ export class CesAppVersionSnapshotAgentsOutputReference extends cdktn.ComplexObj
   }
 
   // after_agent_callbacks - computed: true, optional: false, required: false
-  private _afterAgentCallbacks = new CesAppVersionSnapshotAgentsAfterAgentCallbacksList(this, "after_agent_callbacks", false);
+  private _afterAgentCallbacks = new CesAppVersionSnapshotAgentsAfterToolCallbacksList(this, "after_agent_callbacks", false);
   public get afterAgentCallbacks() {
     return this._afterAgentCallbacks;
   }
 
   // after_model_callbacks - computed: true, optional: false, required: false
-  private _afterModelCallbacks = new CesAppVersionSnapshotAgentsAfterModelCallbacksList(this, "after_model_callbacks", false);
+  private _afterModelCallbacks = new CesAppVersionSnapshotAgentsAfterToolCallbacksList(this, "after_model_callbacks", false);
   public get afterModelCallbacks() {
     return this._afterModelCallbacks;
   }
@@ -1421,19 +886,19 @@ export class CesAppVersionSnapshotAgentsOutputReference extends cdktn.ComplexObj
   }
 
   // before_agent_callbacks - computed: true, optional: false, required: false
-  private _beforeAgentCallbacks = new CesAppVersionSnapshotAgentsBeforeAgentCallbacksList(this, "before_agent_callbacks", false);
+  private _beforeAgentCallbacks = new CesAppVersionSnapshotAgentsAfterToolCallbacksList(this, "before_agent_callbacks", false);
   public get beforeAgentCallbacks() {
     return this._beforeAgentCallbacks;
   }
 
   // before_model_callbacks - computed: true, optional: false, required: false
-  private _beforeModelCallbacks = new CesAppVersionSnapshotAgentsBeforeModelCallbacksList(this, "before_model_callbacks", false);
+  private _beforeModelCallbacks = new CesAppVersionSnapshotAgentsAfterToolCallbacksList(this, "before_model_callbacks", false);
   public get beforeModelCallbacks() {
     return this._beforeModelCallbacks;
   }
 
   // before_tool_callbacks - computed: true, optional: false, required: false
-  private _beforeToolCallbacks = new CesAppVersionSnapshotAgentsBeforeToolCallbacksList(this, "before_tool_callbacks", false);
+  private _beforeToolCallbacks = new CesAppVersionSnapshotAgentsAfterToolCallbacksList(this, "before_tool_callbacks", false);
   public get beforeToolCallbacks() {
     return this._beforeToolCallbacks;
   }
@@ -1485,7 +950,7 @@ export class CesAppVersionSnapshotAgentsOutputReference extends cdktn.ComplexObj
   }
 
   // model_settings - computed: true, optional: false, required: false
-  private _modelSettings = new CesAppVersionSnapshotAgentsModelSettingsList(this, "model_settings", false);
+  private _modelSettings = new CesAppVersionSnapshotAppModelSettingsList(this, "model_settings", false);
   public get modelSettings() {
     return this._modelSettings;
   }
@@ -3976,141 +3441,11 @@ export interface CesAppVersionSnapshotAppVariableDeclarationsSchema {
 }
 
 export function cesAppVersionSnapshotAppVariableDeclarationsSchemaToTerraform(struct?: CesAppVersionSnapshotAppVariableDeclarationsSchema): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return cesAppVersionSnapshotToolsClientFunctionResponseToTerraform(struct);
 }
-
 
 export function cesAppVersionSnapshotAppVariableDeclarationsSchemaToHclTerraform(struct?: CesAppVersionSnapshotAppVariableDeclarationsSchema): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class CesAppVersionSnapshotAppVariableDeclarationsSchemaOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): CesAppVersionSnapshotAppVariableDeclarationsSchema | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CesAppVersionSnapshotAppVariableDeclarationsSchema | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // additional_properties - computed: true, optional: false, required: false
-  public get additionalProperties() {
-    return this.getStringAttribute('additional_properties');
-  }
-
-  // any_of - computed: true, optional: false, required: false
-  public get anyOf() {
-    return this.getStringAttribute('any_of');
-  }
-
-  // default - computed: true, optional: false, required: false
-  public get default() {
-    return this.getStringAttribute('default');
-  }
-
-  // defs - computed: true, optional: false, required: false
-  public get defs() {
-    return this.getStringAttribute('defs');
-  }
-
-  // description - computed: true, optional: false, required: false
-  public get description() {
-    return this.getStringAttribute('description');
-  }
-
-  // enum - computed: true, optional: false, required: false
-  public get enum() {
-    return this.getListAttribute('enum');
-  }
-
-  // items - computed: true, optional: false, required: false
-  public get items() {
-    return this.getStringAttribute('items');
-  }
-
-  // nullable - computed: true, optional: false, required: false
-  public get nullable() {
-    return this.getBooleanAttribute('nullable');
-  }
-
-  // prefix_items - computed: true, optional: false, required: false
-  public get prefixItems() {
-    return this.getStringAttribute('prefix_items');
-  }
-
-  // properties - computed: true, optional: false, required: false
-  public get properties() {
-    return this.getStringAttribute('properties');
-  }
-
-  // ref - computed: true, optional: false, required: false
-  public get ref() {
-    return this.getStringAttribute('ref');
-  }
-
-  // required - computed: true, optional: false, required: false
-  public get required() {
-    return this.getListAttribute('required');
-  }
-
-  // type - computed: true, optional: false, required: false
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-
-  // unique_items - computed: true, optional: false, required: false
-  public get uniqueItems() {
-    return this.getBooleanAttribute('unique_items');
-  }
-}
-
-export class CesAppVersionSnapshotAppVariableDeclarationsSchemaList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): CesAppVersionSnapshotAppVariableDeclarationsSchemaOutputReference {
-    return new CesAppVersionSnapshotAppVariableDeclarationsSchemaOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return cesAppVersionSnapshotToolsClientFunctionResponseToHclTerraform(struct);
 }
 export interface CesAppVersionSnapshotAppVariableDeclarations {
 }
@@ -4174,7 +3509,7 @@ export class CesAppVersionSnapshotAppVariableDeclarationsOutputReference extends
   }
 
   // schema - computed: true, optional: false, required: false
-  private _schema = new CesAppVersionSnapshotAppVariableDeclarationsSchemaList(this, "schema", false);
+  private _schema = new CesAppVersionSnapshotToolsClientFunctionResponseList(this, "schema", false);
   public get schema() {
     return this._schema;
   }
@@ -4811,81 +4146,11 @@ export interface CesAppVersionSnapshotExamplesMessagesChunksToolResponseToolsetT
 }
 
 export function cesAppVersionSnapshotExamplesMessagesChunksToolResponseToolsetToolToTerraform(struct?: CesAppVersionSnapshotExamplesMessagesChunksToolResponseToolsetTool): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return cesAppVersionSnapshotExamplesMessagesChunksToolCallToolsetToolToTerraform(struct);
 }
-
 
 export function cesAppVersionSnapshotExamplesMessagesChunksToolResponseToolsetToolToHclTerraform(struct?: CesAppVersionSnapshotExamplesMessagesChunksToolResponseToolsetTool): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class CesAppVersionSnapshotExamplesMessagesChunksToolResponseToolsetToolOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): CesAppVersionSnapshotExamplesMessagesChunksToolResponseToolsetTool | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CesAppVersionSnapshotExamplesMessagesChunksToolResponseToolsetTool | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // tool_id - computed: true, optional: false, required: false
-  public get toolId() {
-    return this.getStringAttribute('tool_id');
-  }
-
-  // toolset - computed: true, optional: false, required: false
-  public get toolset() {
-    return this.getStringAttribute('toolset');
-  }
-}
-
-export class CesAppVersionSnapshotExamplesMessagesChunksToolResponseToolsetToolList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): CesAppVersionSnapshotExamplesMessagesChunksToolResponseToolsetToolOutputReference {
-    return new CesAppVersionSnapshotExamplesMessagesChunksToolResponseToolsetToolOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return cesAppVersionSnapshotExamplesMessagesChunksToolCallToolsetToolToHclTerraform(struct);
 }
 export interface CesAppVersionSnapshotExamplesMessagesChunksToolResponse {
 }
@@ -4959,7 +4224,7 @@ export class CesAppVersionSnapshotExamplesMessagesChunksToolResponseOutputRefere
   }
 
   // toolset_tool - computed: true, optional: false, required: false
-  private _toolsetTool = new CesAppVersionSnapshotExamplesMessagesChunksToolResponseToolsetToolList(this, "toolset_tool", false);
+  private _toolsetTool = new CesAppVersionSnapshotExamplesMessagesChunksToolCallToolsetToolList(this, "toolset_tool", false);
   public get toolsetTool() {
     return this._toolsetTool;
   }
@@ -5682,361 +4947,41 @@ export interface CesAppVersionSnapshotGuardrailsCodeCallbackAfterAgentCallback {
 }
 
 export function cesAppVersionSnapshotGuardrailsCodeCallbackAfterAgentCallbackToTerraform(struct?: CesAppVersionSnapshotGuardrailsCodeCallbackAfterAgentCallback): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return cesAppVersionSnapshotAgentsAfterToolCallbacksToTerraform(struct);
 }
-
 
 export function cesAppVersionSnapshotGuardrailsCodeCallbackAfterAgentCallbackToHclTerraform(struct?: CesAppVersionSnapshotGuardrailsCodeCallbackAfterAgentCallback): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class CesAppVersionSnapshotGuardrailsCodeCallbackAfterAgentCallbackOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): CesAppVersionSnapshotGuardrailsCodeCallbackAfterAgentCallback | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CesAppVersionSnapshotGuardrailsCodeCallbackAfterAgentCallback | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // description - computed: true, optional: false, required: false
-  public get description() {
-    return this.getStringAttribute('description');
-  }
-
-  // disabled - computed: true, optional: false, required: false
-  public get disabled() {
-    return this.getBooleanAttribute('disabled');
-  }
-
-  // proactive_execution_enabled - computed: true, optional: false, required: false
-  public get proactiveExecutionEnabled() {
-    return this.getBooleanAttribute('proactive_execution_enabled');
-  }
-
-  // python_code - computed: true, optional: false, required: false
-  public get pythonCode() {
-    return this.getStringAttribute('python_code');
-  }
-}
-
-export class CesAppVersionSnapshotGuardrailsCodeCallbackAfterAgentCallbackList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): CesAppVersionSnapshotGuardrailsCodeCallbackAfterAgentCallbackOutputReference {
-    return new CesAppVersionSnapshotGuardrailsCodeCallbackAfterAgentCallbackOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return cesAppVersionSnapshotAgentsAfterToolCallbacksToHclTerraform(struct);
 }
 export interface CesAppVersionSnapshotGuardrailsCodeCallbackAfterModelCallback {
 }
 
 export function cesAppVersionSnapshotGuardrailsCodeCallbackAfterModelCallbackToTerraform(struct?: CesAppVersionSnapshotGuardrailsCodeCallbackAfterModelCallback): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return cesAppVersionSnapshotAgentsAfterToolCallbacksToTerraform(struct);
 }
-
 
 export function cesAppVersionSnapshotGuardrailsCodeCallbackAfterModelCallbackToHclTerraform(struct?: CesAppVersionSnapshotGuardrailsCodeCallbackAfterModelCallback): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class CesAppVersionSnapshotGuardrailsCodeCallbackAfterModelCallbackOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): CesAppVersionSnapshotGuardrailsCodeCallbackAfterModelCallback | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CesAppVersionSnapshotGuardrailsCodeCallbackAfterModelCallback | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // description - computed: true, optional: false, required: false
-  public get description() {
-    return this.getStringAttribute('description');
-  }
-
-  // disabled - computed: true, optional: false, required: false
-  public get disabled() {
-    return this.getBooleanAttribute('disabled');
-  }
-
-  // proactive_execution_enabled - computed: true, optional: false, required: false
-  public get proactiveExecutionEnabled() {
-    return this.getBooleanAttribute('proactive_execution_enabled');
-  }
-
-  // python_code - computed: true, optional: false, required: false
-  public get pythonCode() {
-    return this.getStringAttribute('python_code');
-  }
-}
-
-export class CesAppVersionSnapshotGuardrailsCodeCallbackAfterModelCallbackList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): CesAppVersionSnapshotGuardrailsCodeCallbackAfterModelCallbackOutputReference {
-    return new CesAppVersionSnapshotGuardrailsCodeCallbackAfterModelCallbackOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return cesAppVersionSnapshotAgentsAfterToolCallbacksToHclTerraform(struct);
 }
 export interface CesAppVersionSnapshotGuardrailsCodeCallbackBeforeAgentCallback {
 }
 
 export function cesAppVersionSnapshotGuardrailsCodeCallbackBeforeAgentCallbackToTerraform(struct?: CesAppVersionSnapshotGuardrailsCodeCallbackBeforeAgentCallback): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return cesAppVersionSnapshotAgentsAfterToolCallbacksToTerraform(struct);
 }
-
 
 export function cesAppVersionSnapshotGuardrailsCodeCallbackBeforeAgentCallbackToHclTerraform(struct?: CesAppVersionSnapshotGuardrailsCodeCallbackBeforeAgentCallback): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class CesAppVersionSnapshotGuardrailsCodeCallbackBeforeAgentCallbackOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): CesAppVersionSnapshotGuardrailsCodeCallbackBeforeAgentCallback | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CesAppVersionSnapshotGuardrailsCodeCallbackBeforeAgentCallback | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // description - computed: true, optional: false, required: false
-  public get description() {
-    return this.getStringAttribute('description');
-  }
-
-  // disabled - computed: true, optional: false, required: false
-  public get disabled() {
-    return this.getBooleanAttribute('disabled');
-  }
-
-  // proactive_execution_enabled - computed: true, optional: false, required: false
-  public get proactiveExecutionEnabled() {
-    return this.getBooleanAttribute('proactive_execution_enabled');
-  }
-
-  // python_code - computed: true, optional: false, required: false
-  public get pythonCode() {
-    return this.getStringAttribute('python_code');
-  }
-}
-
-export class CesAppVersionSnapshotGuardrailsCodeCallbackBeforeAgentCallbackList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): CesAppVersionSnapshotGuardrailsCodeCallbackBeforeAgentCallbackOutputReference {
-    return new CesAppVersionSnapshotGuardrailsCodeCallbackBeforeAgentCallbackOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return cesAppVersionSnapshotAgentsAfterToolCallbacksToHclTerraform(struct);
 }
 export interface CesAppVersionSnapshotGuardrailsCodeCallbackBeforeModelCallback {
 }
 
 export function cesAppVersionSnapshotGuardrailsCodeCallbackBeforeModelCallbackToTerraform(struct?: CesAppVersionSnapshotGuardrailsCodeCallbackBeforeModelCallback): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return cesAppVersionSnapshotAgentsAfterToolCallbacksToTerraform(struct);
 }
-
 
 export function cesAppVersionSnapshotGuardrailsCodeCallbackBeforeModelCallbackToHclTerraform(struct?: CesAppVersionSnapshotGuardrailsCodeCallbackBeforeModelCallback): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class CesAppVersionSnapshotGuardrailsCodeCallbackBeforeModelCallbackOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): CesAppVersionSnapshotGuardrailsCodeCallbackBeforeModelCallback | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CesAppVersionSnapshotGuardrailsCodeCallbackBeforeModelCallback | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // description - computed: true, optional: false, required: false
-  public get description() {
-    return this.getStringAttribute('description');
-  }
-
-  // disabled - computed: true, optional: false, required: false
-  public get disabled() {
-    return this.getBooleanAttribute('disabled');
-  }
-
-  // proactive_execution_enabled - computed: true, optional: false, required: false
-  public get proactiveExecutionEnabled() {
-    return this.getBooleanAttribute('proactive_execution_enabled');
-  }
-
-  // python_code - computed: true, optional: false, required: false
-  public get pythonCode() {
-    return this.getStringAttribute('python_code');
-  }
-}
-
-export class CesAppVersionSnapshotGuardrailsCodeCallbackBeforeModelCallbackList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): CesAppVersionSnapshotGuardrailsCodeCallbackBeforeModelCallbackOutputReference {
-    return new CesAppVersionSnapshotGuardrailsCodeCallbackBeforeModelCallbackOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return cesAppVersionSnapshotAgentsAfterToolCallbacksToHclTerraform(struct);
 }
 export interface CesAppVersionSnapshotGuardrailsCodeCallback {
 }
@@ -6090,25 +5035,25 @@ export class CesAppVersionSnapshotGuardrailsCodeCallbackOutputReference extends 
   }
 
   // after_agent_callback - computed: true, optional: false, required: false
-  private _afterAgentCallback = new CesAppVersionSnapshotGuardrailsCodeCallbackAfterAgentCallbackList(this, "after_agent_callback", false);
+  private _afterAgentCallback = new CesAppVersionSnapshotAgentsAfterToolCallbacksList(this, "after_agent_callback", false);
   public get afterAgentCallback() {
     return this._afterAgentCallback;
   }
 
   // after_model_callback - computed: true, optional: false, required: false
-  private _afterModelCallback = new CesAppVersionSnapshotGuardrailsCodeCallbackAfterModelCallbackList(this, "after_model_callback", false);
+  private _afterModelCallback = new CesAppVersionSnapshotAgentsAfterToolCallbacksList(this, "after_model_callback", false);
   public get afterModelCallback() {
     return this._afterModelCallback;
   }
 
   // before_agent_callback - computed: true, optional: false, required: false
-  private _beforeAgentCallback = new CesAppVersionSnapshotGuardrailsCodeCallbackBeforeAgentCallbackList(this, "before_agent_callback", false);
+  private _beforeAgentCallback = new CesAppVersionSnapshotAgentsAfterToolCallbacksList(this, "before_agent_callback", false);
   public get beforeAgentCallback() {
     return this._beforeAgentCallback;
   }
 
   // before_model_callback - computed: true, optional: false, required: false
-  private _beforeModelCallback = new CesAppVersionSnapshotGuardrailsCodeCallbackBeforeModelCallbackList(this, "before_model_callback", false);
+  private _beforeModelCallback = new CesAppVersionSnapshotAgentsAfterToolCallbacksList(this, "before_model_callback", false);
   public get beforeModelCallback() {
     return this._beforeModelCallback;
   }
@@ -6231,81 +5176,11 @@ export interface CesAppVersionSnapshotGuardrailsLlmPolicyModelSettings {
 }
 
 export function cesAppVersionSnapshotGuardrailsLlmPolicyModelSettingsToTerraform(struct?: CesAppVersionSnapshotGuardrailsLlmPolicyModelSettings): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return cesAppVersionSnapshotAppModelSettingsToTerraform(struct);
 }
-
 
 export function cesAppVersionSnapshotGuardrailsLlmPolicyModelSettingsToHclTerraform(struct?: CesAppVersionSnapshotGuardrailsLlmPolicyModelSettings): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class CesAppVersionSnapshotGuardrailsLlmPolicyModelSettingsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): CesAppVersionSnapshotGuardrailsLlmPolicyModelSettings | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CesAppVersionSnapshotGuardrailsLlmPolicyModelSettings | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // model - computed: true, optional: false, required: false
-  public get model() {
-    return this.getStringAttribute('model');
-  }
-
-  // temperature - computed: true, optional: false, required: false
-  public get temperature() {
-    return this.getNumberAttribute('temperature');
-  }
-}
-
-export class CesAppVersionSnapshotGuardrailsLlmPolicyModelSettingsList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): CesAppVersionSnapshotGuardrailsLlmPolicyModelSettingsOutputReference {
-    return new CesAppVersionSnapshotGuardrailsLlmPolicyModelSettingsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return cesAppVersionSnapshotAppModelSettingsToHclTerraform(struct);
 }
 export interface CesAppVersionSnapshotGuardrailsLlmPolicy {
 }
@@ -6369,7 +5244,7 @@ export class CesAppVersionSnapshotGuardrailsLlmPolicyOutputReference extends cdk
   }
 
   // model_settings - computed: true, optional: false, required: false
-  private _modelSettings = new CesAppVersionSnapshotGuardrailsLlmPolicyModelSettingsList(this, "model_settings", false);
+  private _modelSettings = new CesAppVersionSnapshotAppModelSettingsList(this, "model_settings", false);
   public get modelSettings() {
     return this._modelSettings;
   }
@@ -6407,177 +5282,21 @@ export interface CesAppVersionSnapshotGuardrailsLlmPromptSecurityCustomPolicyMod
 }
 
 export function cesAppVersionSnapshotGuardrailsLlmPromptSecurityCustomPolicyModelSettingsToTerraform(struct?: CesAppVersionSnapshotGuardrailsLlmPromptSecurityCustomPolicyModelSettings): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return cesAppVersionSnapshotAppModelSettingsToTerraform(struct);
 }
-
 
 export function cesAppVersionSnapshotGuardrailsLlmPromptSecurityCustomPolicyModelSettingsToHclTerraform(struct?: CesAppVersionSnapshotGuardrailsLlmPromptSecurityCustomPolicyModelSettings): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class CesAppVersionSnapshotGuardrailsLlmPromptSecurityCustomPolicyModelSettingsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): CesAppVersionSnapshotGuardrailsLlmPromptSecurityCustomPolicyModelSettings | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CesAppVersionSnapshotGuardrailsLlmPromptSecurityCustomPolicyModelSettings | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // model - computed: true, optional: false, required: false
-  public get model() {
-    return this.getStringAttribute('model');
-  }
-
-  // temperature - computed: true, optional: false, required: false
-  public get temperature() {
-    return this.getNumberAttribute('temperature');
-  }
-}
-
-export class CesAppVersionSnapshotGuardrailsLlmPromptSecurityCustomPolicyModelSettingsList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): CesAppVersionSnapshotGuardrailsLlmPromptSecurityCustomPolicyModelSettingsOutputReference {
-    return new CesAppVersionSnapshotGuardrailsLlmPromptSecurityCustomPolicyModelSettingsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return cesAppVersionSnapshotAppModelSettingsToHclTerraform(struct);
 }
 export interface CesAppVersionSnapshotGuardrailsLlmPromptSecurityCustomPolicy {
 }
 
 export function cesAppVersionSnapshotGuardrailsLlmPromptSecurityCustomPolicyToTerraform(struct?: CesAppVersionSnapshotGuardrailsLlmPromptSecurityCustomPolicy): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return cesAppVersionSnapshotGuardrailsLlmPolicyToTerraform(struct);
 }
-
 
 export function cesAppVersionSnapshotGuardrailsLlmPromptSecurityCustomPolicyToHclTerraform(struct?: CesAppVersionSnapshotGuardrailsLlmPromptSecurityCustomPolicy): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class CesAppVersionSnapshotGuardrailsLlmPromptSecurityCustomPolicyOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): CesAppVersionSnapshotGuardrailsLlmPromptSecurityCustomPolicy | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CesAppVersionSnapshotGuardrailsLlmPromptSecurityCustomPolicy | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // fail_open - computed: true, optional: false, required: false
-  public get failOpen() {
-    return this.getBooleanAttribute('fail_open');
-  }
-
-  // max_conversation_messages - computed: true, optional: false, required: false
-  public get maxConversationMessages() {
-    return this.getNumberAttribute('max_conversation_messages');
-  }
-
-  // model_settings - computed: true, optional: false, required: false
-  private _modelSettings = new CesAppVersionSnapshotGuardrailsLlmPromptSecurityCustomPolicyModelSettingsList(this, "model_settings", false);
-  public get modelSettings() {
-    return this._modelSettings;
-  }
-
-  // policy_scope - computed: true, optional: false, required: false
-  public get policyScope() {
-    return this.getStringAttribute('policy_scope');
-  }
-
-  // prompt - computed: true, optional: false, required: false
-  public get prompt() {
-    return this.getStringAttribute('prompt');
-  }
-}
-
-export class CesAppVersionSnapshotGuardrailsLlmPromptSecurityCustomPolicyList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): CesAppVersionSnapshotGuardrailsLlmPromptSecurityCustomPolicyOutputReference {
-    return new CesAppVersionSnapshotGuardrailsLlmPromptSecurityCustomPolicyOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return cesAppVersionSnapshotGuardrailsLlmPolicyToHclTerraform(struct);
 }
 export interface CesAppVersionSnapshotGuardrailsLlmPromptSecurityDefaultSettings {
 }
@@ -6706,7 +5425,7 @@ export class CesAppVersionSnapshotGuardrailsLlmPromptSecurityOutputReference ext
   }
 
   // custom_policy - computed: true, optional: false, required: false
-  private _customPolicy = new CesAppVersionSnapshotGuardrailsLlmPromptSecurityCustomPolicyList(this, "custom_policy", false);
+  private _customPolicy = new CesAppVersionSnapshotGuardrailsLlmPolicyList(this, "custom_policy", false);
   public get customPolicy() {
     return this._customPolicy;
   }
@@ -7042,141 +5761,11 @@ export interface CesAppVersionSnapshotToolsClientFunctionParameters {
 }
 
 export function cesAppVersionSnapshotToolsClientFunctionParametersToTerraform(struct?: CesAppVersionSnapshotToolsClientFunctionParameters): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return cesAppVersionSnapshotToolsClientFunctionResponseToTerraform(struct);
 }
-
 
 export function cesAppVersionSnapshotToolsClientFunctionParametersToHclTerraform(struct?: CesAppVersionSnapshotToolsClientFunctionParameters): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class CesAppVersionSnapshotToolsClientFunctionParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): CesAppVersionSnapshotToolsClientFunctionParameters | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CesAppVersionSnapshotToolsClientFunctionParameters | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // additional_properties - computed: true, optional: false, required: false
-  public get additionalProperties() {
-    return this.getStringAttribute('additional_properties');
-  }
-
-  // any_of - computed: true, optional: false, required: false
-  public get anyOf() {
-    return this.getStringAttribute('any_of');
-  }
-
-  // default - computed: true, optional: false, required: false
-  public get default() {
-    return this.getStringAttribute('default');
-  }
-
-  // defs - computed: true, optional: false, required: false
-  public get defs() {
-    return this.getStringAttribute('defs');
-  }
-
-  // description - computed: true, optional: false, required: false
-  public get description() {
-    return this.getStringAttribute('description');
-  }
-
-  // enum - computed: true, optional: false, required: false
-  public get enum() {
-    return this.getListAttribute('enum');
-  }
-
-  // items - computed: true, optional: false, required: false
-  public get items() {
-    return this.getStringAttribute('items');
-  }
-
-  // nullable - computed: true, optional: false, required: false
-  public get nullable() {
-    return this.getBooleanAttribute('nullable');
-  }
-
-  // prefix_items - computed: true, optional: false, required: false
-  public get prefixItems() {
-    return this.getStringAttribute('prefix_items');
-  }
-
-  // properties - computed: true, optional: false, required: false
-  public get properties() {
-    return this.getStringAttribute('properties');
-  }
-
-  // ref - computed: true, optional: false, required: false
-  public get ref() {
-    return this.getStringAttribute('ref');
-  }
-
-  // required - computed: true, optional: false, required: false
-  public get required() {
-    return this.getListAttribute('required');
-  }
-
-  // type - computed: true, optional: false, required: false
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-
-  // unique_items - computed: true, optional: false, required: false
-  public get uniqueItems() {
-    return this.getBooleanAttribute('unique_items');
-  }
-}
-
-export class CesAppVersionSnapshotToolsClientFunctionParametersList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): CesAppVersionSnapshotToolsClientFunctionParametersOutputReference {
-    return new CesAppVersionSnapshotToolsClientFunctionParametersOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return cesAppVersionSnapshotToolsClientFunctionResponseToHclTerraform(struct);
 }
 export interface CesAppVersionSnapshotToolsClientFunctionResponse {
 }
@@ -7380,7 +5969,7 @@ export class CesAppVersionSnapshotToolsClientFunctionOutputReference extends cdk
   }
 
   // parameters - computed: true, optional: false, required: false
-  private _parameters = new CesAppVersionSnapshotToolsClientFunctionParametersList(this, "parameters", false);
+  private _parameters = new CesAppVersionSnapshotToolsClientFunctionResponseList(this, "parameters", false);
   public get parameters() {
     return this._parameters;
   }
@@ -8261,81 +6850,11 @@ export interface CesAppVersionSnapshotToolsDataStoreToolModalityConfigsRewriterC
 }
 
 export function cesAppVersionSnapshotToolsDataStoreToolModalityConfigsRewriterConfigModelSettingsToTerraform(struct?: CesAppVersionSnapshotToolsDataStoreToolModalityConfigsRewriterConfigModelSettings): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return cesAppVersionSnapshotAppModelSettingsToTerraform(struct);
 }
-
 
 export function cesAppVersionSnapshotToolsDataStoreToolModalityConfigsRewriterConfigModelSettingsToHclTerraform(struct?: CesAppVersionSnapshotToolsDataStoreToolModalityConfigsRewriterConfigModelSettings): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class CesAppVersionSnapshotToolsDataStoreToolModalityConfigsRewriterConfigModelSettingsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): CesAppVersionSnapshotToolsDataStoreToolModalityConfigsRewriterConfigModelSettings | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CesAppVersionSnapshotToolsDataStoreToolModalityConfigsRewriterConfigModelSettings | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // model - computed: true, optional: false, required: false
-  public get model() {
-    return this.getStringAttribute('model');
-  }
-
-  // temperature - computed: true, optional: false, required: false
-  public get temperature() {
-    return this.getNumberAttribute('temperature');
-  }
-}
-
-export class CesAppVersionSnapshotToolsDataStoreToolModalityConfigsRewriterConfigModelSettingsList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): CesAppVersionSnapshotToolsDataStoreToolModalityConfigsRewriterConfigModelSettingsOutputReference {
-    return new CesAppVersionSnapshotToolsDataStoreToolModalityConfigsRewriterConfigModelSettingsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return cesAppVersionSnapshotAppModelSettingsToHclTerraform(struct);
 }
 export interface CesAppVersionSnapshotToolsDataStoreToolModalityConfigsRewriterConfig {
 }
@@ -8394,7 +6913,7 @@ export class CesAppVersionSnapshotToolsDataStoreToolModalityConfigsRewriterConfi
   }
 
   // model_settings - computed: true, optional: false, required: false
-  private _modelSettings = new CesAppVersionSnapshotToolsDataStoreToolModalityConfigsRewriterConfigModelSettingsList(this, "model_settings", false);
+  private _modelSettings = new CesAppVersionSnapshotAppModelSettingsList(this, "model_settings", false);
   public get modelSettings() {
     return this._modelSettings;
   }
@@ -8427,167 +6946,21 @@ export interface CesAppVersionSnapshotToolsDataStoreToolModalityConfigsSummariza
 }
 
 export function cesAppVersionSnapshotToolsDataStoreToolModalityConfigsSummarizationConfigModelSettingsToTerraform(struct?: CesAppVersionSnapshotToolsDataStoreToolModalityConfigsSummarizationConfigModelSettings): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return cesAppVersionSnapshotAppModelSettingsToTerraform(struct);
 }
-
 
 export function cesAppVersionSnapshotToolsDataStoreToolModalityConfigsSummarizationConfigModelSettingsToHclTerraform(struct?: CesAppVersionSnapshotToolsDataStoreToolModalityConfigsSummarizationConfigModelSettings): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class CesAppVersionSnapshotToolsDataStoreToolModalityConfigsSummarizationConfigModelSettingsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): CesAppVersionSnapshotToolsDataStoreToolModalityConfigsSummarizationConfigModelSettings | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CesAppVersionSnapshotToolsDataStoreToolModalityConfigsSummarizationConfigModelSettings | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // model - computed: true, optional: false, required: false
-  public get model() {
-    return this.getStringAttribute('model');
-  }
-
-  // temperature - computed: true, optional: false, required: false
-  public get temperature() {
-    return this.getNumberAttribute('temperature');
-  }
-}
-
-export class CesAppVersionSnapshotToolsDataStoreToolModalityConfigsSummarizationConfigModelSettingsList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): CesAppVersionSnapshotToolsDataStoreToolModalityConfigsSummarizationConfigModelSettingsOutputReference {
-    return new CesAppVersionSnapshotToolsDataStoreToolModalityConfigsSummarizationConfigModelSettingsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return cesAppVersionSnapshotAppModelSettingsToHclTerraform(struct);
 }
 export interface CesAppVersionSnapshotToolsDataStoreToolModalityConfigsSummarizationConfig {
 }
 
 export function cesAppVersionSnapshotToolsDataStoreToolModalityConfigsSummarizationConfigToTerraform(struct?: CesAppVersionSnapshotToolsDataStoreToolModalityConfigsSummarizationConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return cesAppVersionSnapshotToolsDataStoreToolModalityConfigsRewriterConfigToTerraform(struct);
 }
-
 
 export function cesAppVersionSnapshotToolsDataStoreToolModalityConfigsSummarizationConfigToHclTerraform(struct?: CesAppVersionSnapshotToolsDataStoreToolModalityConfigsSummarizationConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class CesAppVersionSnapshotToolsDataStoreToolModalityConfigsSummarizationConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): CesAppVersionSnapshotToolsDataStoreToolModalityConfigsSummarizationConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CesAppVersionSnapshotToolsDataStoreToolModalityConfigsSummarizationConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // disabled - computed: true, optional: false, required: false
-  public get disabled() {
-    return this.getBooleanAttribute('disabled');
-  }
-
-  // model_settings - computed: true, optional: false, required: false
-  private _modelSettings = new CesAppVersionSnapshotToolsDataStoreToolModalityConfigsSummarizationConfigModelSettingsList(this, "model_settings", false);
-  public get modelSettings() {
-    return this._modelSettings;
-  }
-
-  // prompt - computed: true, optional: false, required: false
-  public get prompt() {
-    return this.getStringAttribute('prompt');
-  }
-}
-
-export class CesAppVersionSnapshotToolsDataStoreToolModalityConfigsSummarizationConfigList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): CesAppVersionSnapshotToolsDataStoreToolModalityConfigsSummarizationConfigOutputReference {
-    return new CesAppVersionSnapshotToolsDataStoreToolModalityConfigsSummarizationConfigOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return cesAppVersionSnapshotToolsDataStoreToolModalityConfigsRewriterConfigToHclTerraform(struct);
 }
 export interface CesAppVersionSnapshotToolsDataStoreToolModalityConfigs {
 }
@@ -8658,7 +7031,7 @@ export class CesAppVersionSnapshotToolsDataStoreToolModalityConfigsOutputReferen
   }
 
   // summarization_config - computed: true, optional: false, required: false
-  private _summarizationConfig = new CesAppVersionSnapshotToolsDataStoreToolModalityConfigsSummarizationConfigList(this, "summarization_config", false);
+  private _summarizationConfig = new CesAppVersionSnapshotToolsDataStoreToolModalityConfigsRewriterConfigList(this, "summarization_config", false);
   public get summarizationConfig() {
     return this._summarizationConfig;
   }
@@ -8953,5 +7326,788 @@ export class CesAppVersionSnapshotToolsOpenApiToolApiAuthenticationApiKeyConfigL
   */
   public get(index: number): CesAppVersionSnapshotToolsOpenApiToolApiAuthenticationApiKeyConfigOutputReference {
     return new CesAppVersionSnapshotToolsOpenApiToolApiAuthenticationApiKeyConfigOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
+  }
+}
+export interface CesAppVersionSnapshotToolsOpenApiToolApiAuthenticationOauthConfig {
+}
+
+export function cesAppVersionSnapshotToolsOpenApiToolApiAuthenticationOauthConfigToTerraform(struct?: CesAppVersionSnapshotToolsOpenApiToolApiAuthenticationOauthConfig): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+  }
+}
+
+
+export function cesAppVersionSnapshotToolsOpenApiToolApiAuthenticationOauthConfigToHclTerraform(struct?: CesAppVersionSnapshotToolsOpenApiToolApiAuthenticationOauthConfig): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+  };
+  return attrs;
+}
+
+export class CesAppVersionSnapshotToolsOpenApiToolApiAuthenticationOauthConfigOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param complexObjectIndex the index of this item in the list
+  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
+    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
+  }
+
+  public get internalValue(): CesAppVersionSnapshotToolsOpenApiToolApiAuthenticationOauthConfig | undefined {
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: CesAppVersionSnapshotToolsOpenApiToolApiAuthenticationOauthConfig | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+    }
+  }
+
+  // client_id - computed: true, optional: false, required: false
+  public get clientId() {
+    return this.getStringAttribute('client_id');
+  }
+
+  // client_secret_version - computed: true, optional: false, required: false
+  public get clientSecretVersion() {
+    return this.getStringAttribute('client_secret_version');
+  }
+
+  // oauth_grant_type - computed: true, optional: false, required: false
+  public get oauthGrantType() {
+    return this.getStringAttribute('oauth_grant_type');
+  }
+
+  // scopes - computed: true, optional: false, required: false
+  public get scopes() {
+    return this.getListAttribute('scopes');
+  }
+
+  // token_endpoint - computed: true, optional: false, required: false
+  public get tokenEndpoint() {
+    return this.getStringAttribute('token_endpoint');
+  }
+}
+
+export class CesAppVersionSnapshotToolsOpenApiToolApiAuthenticationOauthConfigList extends cdktn.ComplexList {
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
+  */
+  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
+    super(terraformResource, terraformAttribute, wrapsSet);
+  }
+
+  /**
+  * @param index the index of the item to return
+  */
+  public get(index: number): CesAppVersionSnapshotToolsOpenApiToolApiAuthenticationOauthConfigOutputReference {
+    return new CesAppVersionSnapshotToolsOpenApiToolApiAuthenticationOauthConfigOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
+  }
+}
+export interface CesAppVersionSnapshotToolsOpenApiToolApiAuthenticationServiceAccountAuthConfig {
+}
+
+export function cesAppVersionSnapshotToolsOpenApiToolApiAuthenticationServiceAccountAuthConfigToTerraform(struct?: CesAppVersionSnapshotToolsOpenApiToolApiAuthenticationServiceAccountAuthConfig): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+  }
+}
+
+
+export function cesAppVersionSnapshotToolsOpenApiToolApiAuthenticationServiceAccountAuthConfigToHclTerraform(struct?: CesAppVersionSnapshotToolsOpenApiToolApiAuthenticationServiceAccountAuthConfig): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+  };
+  return attrs;
+}
+
+export class CesAppVersionSnapshotToolsOpenApiToolApiAuthenticationServiceAccountAuthConfigOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param complexObjectIndex the index of this item in the list
+  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
+    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
+  }
+
+  public get internalValue(): CesAppVersionSnapshotToolsOpenApiToolApiAuthenticationServiceAccountAuthConfig | undefined {
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: CesAppVersionSnapshotToolsOpenApiToolApiAuthenticationServiceAccountAuthConfig | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+    }
+  }
+
+  // service_account - computed: true, optional: false, required: false
+  public get serviceAccount() {
+    return this.getStringAttribute('service_account');
+  }
+}
+
+export class CesAppVersionSnapshotToolsOpenApiToolApiAuthenticationServiceAccountAuthConfigList extends cdktn.ComplexList {
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
+  */
+  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
+    super(terraformResource, terraformAttribute, wrapsSet);
+  }
+
+  /**
+  * @param index the index of the item to return
+  */
+  public get(index: number): CesAppVersionSnapshotToolsOpenApiToolApiAuthenticationServiceAccountAuthConfigOutputReference {
+    return new CesAppVersionSnapshotToolsOpenApiToolApiAuthenticationServiceAccountAuthConfigOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
+  }
+}
+export interface CesAppVersionSnapshotToolsOpenApiToolApiAuthenticationServiceAgentIdTokenAuthConfig {
+}
+
+export function cesAppVersionSnapshotToolsOpenApiToolApiAuthenticationServiceAgentIdTokenAuthConfigToTerraform(struct?: CesAppVersionSnapshotToolsOpenApiToolApiAuthenticationServiceAgentIdTokenAuthConfig): any {
+  return cesAppVersionSnapshotAgentsLlmAgentToTerraform(struct);
+}
+
+export function cesAppVersionSnapshotToolsOpenApiToolApiAuthenticationServiceAgentIdTokenAuthConfigToHclTerraform(struct?: CesAppVersionSnapshotToolsOpenApiToolApiAuthenticationServiceAgentIdTokenAuthConfig): any {
+  return cesAppVersionSnapshotAgentsLlmAgentToHclTerraform(struct);
+}
+export interface CesAppVersionSnapshotToolsOpenApiToolApiAuthentication {
+}
+
+export function cesAppVersionSnapshotToolsOpenApiToolApiAuthenticationToTerraform(struct?: CesAppVersionSnapshotToolsOpenApiToolApiAuthentication): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+  }
+}
+
+
+export function cesAppVersionSnapshotToolsOpenApiToolApiAuthenticationToHclTerraform(struct?: CesAppVersionSnapshotToolsOpenApiToolApiAuthentication): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+  };
+  return attrs;
+}
+
+export class CesAppVersionSnapshotToolsOpenApiToolApiAuthenticationOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param complexObjectIndex the index of this item in the list
+  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
+    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
+  }
+
+  public get internalValue(): CesAppVersionSnapshotToolsOpenApiToolApiAuthentication | undefined {
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: CesAppVersionSnapshotToolsOpenApiToolApiAuthentication | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+    }
+  }
+
+  // api_key_config - computed: true, optional: false, required: false
+  private _apiKeyConfig = new CesAppVersionSnapshotToolsOpenApiToolApiAuthenticationApiKeyConfigList(this, "api_key_config", false);
+  public get apiKeyConfig() {
+    return this._apiKeyConfig;
+  }
+
+  // oauth_config - computed: true, optional: false, required: false
+  private _oauthConfig = new CesAppVersionSnapshotToolsOpenApiToolApiAuthenticationOauthConfigList(this, "oauth_config", false);
+  public get oauthConfig() {
+    return this._oauthConfig;
+  }
+
+  // service_account_auth_config - computed: true, optional: false, required: false
+  private _serviceAccountAuthConfig = new CesAppVersionSnapshotToolsOpenApiToolApiAuthenticationServiceAccountAuthConfigList(this, "service_account_auth_config", false);
+  public get serviceAccountAuthConfig() {
+    return this._serviceAccountAuthConfig;
+  }
+
+  // service_agent_id_token_auth_config - computed: true, optional: false, required: false
+  private _serviceAgentIdTokenAuthConfig = new CesAppVersionSnapshotAgentsLlmAgentList(this, "service_agent_id_token_auth_config", false);
+  public get serviceAgentIdTokenAuthConfig() {
+    return this._serviceAgentIdTokenAuthConfig;
+  }
+}
+
+export class CesAppVersionSnapshotToolsOpenApiToolApiAuthenticationList extends cdktn.ComplexList {
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
+  */
+  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
+    super(terraformResource, terraformAttribute, wrapsSet);
+  }
+
+  /**
+  * @param index the index of the item to return
+  */
+  public get(index: number): CesAppVersionSnapshotToolsOpenApiToolApiAuthenticationOutputReference {
+    return new CesAppVersionSnapshotToolsOpenApiToolApiAuthenticationOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
+  }
+}
+export interface CesAppVersionSnapshotToolsOpenApiToolServiceDirectoryConfig {
+}
+
+export function cesAppVersionSnapshotToolsOpenApiToolServiceDirectoryConfigToTerraform(struct?: CesAppVersionSnapshotToolsOpenApiToolServiceDirectoryConfig): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+  }
+}
+
+
+export function cesAppVersionSnapshotToolsOpenApiToolServiceDirectoryConfigToHclTerraform(struct?: CesAppVersionSnapshotToolsOpenApiToolServiceDirectoryConfig): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+  };
+  return attrs;
+}
+
+export class CesAppVersionSnapshotToolsOpenApiToolServiceDirectoryConfigOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param complexObjectIndex the index of this item in the list
+  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
+    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
+  }
+
+  public get internalValue(): CesAppVersionSnapshotToolsOpenApiToolServiceDirectoryConfig | undefined {
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: CesAppVersionSnapshotToolsOpenApiToolServiceDirectoryConfig | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+    }
+  }
+
+  // service - computed: true, optional: false, required: false
+  public get service() {
+    return this.getStringAttribute('service');
+  }
+}
+
+export class CesAppVersionSnapshotToolsOpenApiToolServiceDirectoryConfigList extends cdktn.ComplexList {
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
+  */
+  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
+    super(terraformResource, terraformAttribute, wrapsSet);
+  }
+
+  /**
+  * @param index the index of the item to return
+  */
+  public get(index: number): CesAppVersionSnapshotToolsOpenApiToolServiceDirectoryConfigOutputReference {
+    return new CesAppVersionSnapshotToolsOpenApiToolServiceDirectoryConfigOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
+  }
+}
+export interface CesAppVersionSnapshotToolsOpenApiToolTlsConfigCaCerts {
+}
+
+export function cesAppVersionSnapshotToolsOpenApiToolTlsConfigCaCertsToTerraform(struct?: CesAppVersionSnapshotToolsOpenApiToolTlsConfigCaCerts): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+  }
+}
+
+
+export function cesAppVersionSnapshotToolsOpenApiToolTlsConfigCaCertsToHclTerraform(struct?: CesAppVersionSnapshotToolsOpenApiToolTlsConfigCaCerts): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+  };
+  return attrs;
+}
+
+export class CesAppVersionSnapshotToolsOpenApiToolTlsConfigCaCertsOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param complexObjectIndex the index of this item in the list
+  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
+    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
+  }
+
+  public get internalValue(): CesAppVersionSnapshotToolsOpenApiToolTlsConfigCaCerts | undefined {
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: CesAppVersionSnapshotToolsOpenApiToolTlsConfigCaCerts | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+    }
+  }
+
+  // cert - computed: true, optional: false, required: false
+  public get cert() {
+    return this.getStringAttribute('cert');
+  }
+
+  // display_name - computed: true, optional: false, required: false
+  public get displayName() {
+    return this.getStringAttribute('display_name');
+  }
+}
+
+export class CesAppVersionSnapshotToolsOpenApiToolTlsConfigCaCertsList extends cdktn.ComplexList {
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
+  */
+  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
+    super(terraformResource, terraformAttribute, wrapsSet);
+  }
+
+  /**
+  * @param index the index of the item to return
+  */
+  public get(index: number): CesAppVersionSnapshotToolsOpenApiToolTlsConfigCaCertsOutputReference {
+    return new CesAppVersionSnapshotToolsOpenApiToolTlsConfigCaCertsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
+  }
+}
+export interface CesAppVersionSnapshotToolsOpenApiToolTlsConfig {
+}
+
+export function cesAppVersionSnapshotToolsOpenApiToolTlsConfigToTerraform(struct?: CesAppVersionSnapshotToolsOpenApiToolTlsConfig): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+  }
+}
+
+
+export function cesAppVersionSnapshotToolsOpenApiToolTlsConfigToHclTerraform(struct?: CesAppVersionSnapshotToolsOpenApiToolTlsConfig): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+  };
+  return attrs;
+}
+
+export class CesAppVersionSnapshotToolsOpenApiToolTlsConfigOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param complexObjectIndex the index of this item in the list
+  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
+    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
+  }
+
+  public get internalValue(): CesAppVersionSnapshotToolsOpenApiToolTlsConfig | undefined {
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: CesAppVersionSnapshotToolsOpenApiToolTlsConfig | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+    }
+  }
+
+  // ca_certs - computed: true, optional: false, required: false
+  private _caCerts = new CesAppVersionSnapshotToolsOpenApiToolTlsConfigCaCertsList(this, "ca_certs", false);
+  public get caCerts() {
+    return this._caCerts;
+  }
+}
+
+export class CesAppVersionSnapshotToolsOpenApiToolTlsConfigList extends cdktn.ComplexList {
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
+  */
+  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
+    super(terraformResource, terraformAttribute, wrapsSet);
+  }
+
+  /**
+  * @param index the index of the item to return
+  */
+  public get(index: number): CesAppVersionSnapshotToolsOpenApiToolTlsConfigOutputReference {
+    return new CesAppVersionSnapshotToolsOpenApiToolTlsConfigOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
+  }
+}
+export interface CesAppVersionSnapshotToolsOpenApiTool {
+}
+
+export function cesAppVersionSnapshotToolsOpenApiToolToTerraform(struct?: CesAppVersionSnapshotToolsOpenApiTool): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+  }
+}
+
+
+export function cesAppVersionSnapshotToolsOpenApiToolToHclTerraform(struct?: CesAppVersionSnapshotToolsOpenApiTool): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+  };
+  return attrs;
+}
+
+export class CesAppVersionSnapshotToolsOpenApiToolOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param complexObjectIndex the index of this item in the list
+  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
+    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
+  }
+
+  public get internalValue(): CesAppVersionSnapshotToolsOpenApiTool | undefined {
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: CesAppVersionSnapshotToolsOpenApiTool | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+    }
+  }
+
+  // api_authentication - computed: true, optional: false, required: false
+  private _apiAuthentication = new CesAppVersionSnapshotToolsOpenApiToolApiAuthenticationList(this, "api_authentication", false);
+  public get apiAuthentication() {
+    return this._apiAuthentication;
+  }
+
+  // description - computed: true, optional: false, required: false
+  public get description() {
+    return this.getStringAttribute('description');
+  }
+
+  // ignore_unknown_fields - computed: true, optional: false, required: false
+  public get ignoreUnknownFields() {
+    return this.getBooleanAttribute('ignore_unknown_fields');
+  }
+
+  // name - computed: true, optional: false, required: false
+  public get name() {
+    return this.getStringAttribute('name');
+  }
+
+  // open_api_schema - computed: true, optional: false, required: false
+  public get openApiSchema() {
+    return this.getStringAttribute('open_api_schema');
+  }
+
+  // service_directory_config - computed: true, optional: false, required: false
+  private _serviceDirectoryConfig = new CesAppVersionSnapshotToolsOpenApiToolServiceDirectoryConfigList(this, "service_directory_config", false);
+  public get serviceDirectoryConfig() {
+    return this._serviceDirectoryConfig;
+  }
+
+  // tls_config - computed: true, optional: false, required: false
+  private _tlsConfig = new CesAppVersionSnapshotToolsOpenApiToolTlsConfigList(this, "tls_config", false);
+  public get tlsConfig() {
+    return this._tlsConfig;
+  }
+
+  // url - computed: true, optional: false, required: false
+  public get url() {
+    return this.getStringAttribute('url');
+  }
+}
+
+export class CesAppVersionSnapshotToolsOpenApiToolList extends cdktn.ComplexList {
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
+  */
+  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
+    super(terraformResource, terraformAttribute, wrapsSet);
+  }
+
+  /**
+  * @param index the index of the item to return
+  */
+  public get(index: number): CesAppVersionSnapshotToolsOpenApiToolOutputReference {
+    return new CesAppVersionSnapshotToolsOpenApiToolOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
+  }
+}
+export interface CesAppVersionSnapshotToolsPythonFunction {
+}
+
+export function cesAppVersionSnapshotToolsPythonFunctionToTerraform(struct?: CesAppVersionSnapshotToolsPythonFunction): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+  }
+}
+
+
+export function cesAppVersionSnapshotToolsPythonFunctionToHclTerraform(struct?: CesAppVersionSnapshotToolsPythonFunction): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+  };
+  return attrs;
+}
+
+export class CesAppVersionSnapshotToolsPythonFunctionOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param complexObjectIndex the index of this item in the list
+  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
+    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
+  }
+
+  public get internalValue(): CesAppVersionSnapshotToolsPythonFunction | undefined {
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: CesAppVersionSnapshotToolsPythonFunction | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+    }
+  }
+
+  // description - computed: true, optional: false, required: false
+  public get description() {
+    return this.getStringAttribute('description');
+  }
+
+  // name - computed: true, optional: false, required: false
+  public get name() {
+    return this.getStringAttribute('name');
+  }
+
+  // python_code - computed: true, optional: false, required: false
+  public get pythonCode() {
+    return this.getStringAttribute('python_code');
+  }
+}
+
+export class CesAppVersionSnapshotToolsPythonFunctionList extends cdktn.ComplexList {
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
+  */
+  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
+    super(terraformResource, terraformAttribute, wrapsSet);
+  }
+
+  /**
+  * @param index the index of the item to return
+  */
+  public get(index: number): CesAppVersionSnapshotToolsPythonFunctionOutputReference {
+    return new CesAppVersionSnapshotToolsPythonFunctionOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
+  }
+}
+export interface CesAppVersionSnapshotToolsSystemTool {
+}
+
+export function cesAppVersionSnapshotToolsSystemToolToTerraform(struct?: CesAppVersionSnapshotToolsSystemTool): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+  }
+}
+
+
+export function cesAppVersionSnapshotToolsSystemToolToHclTerraform(struct?: CesAppVersionSnapshotToolsSystemTool): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+  };
+  return attrs;
+}
+
+export class CesAppVersionSnapshotToolsSystemToolOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param complexObjectIndex the index of this item in the list
+  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
+    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
+  }
+
+  public get internalValue(): CesAppVersionSnapshotToolsSystemTool | undefined {
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: CesAppVersionSnapshotToolsSystemTool | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+    }
+  }
+
+  // description - computed: true, optional: false, required: false
+  public get description() {
+    return this.getStringAttribute('description');
+  }
+
+  // name - computed: true, optional: false, required: false
+  public get name() {
+    return this.getStringAttribute('name');
+  }
+}
+
+export class CesAppVersionSnapshotToolsSystemToolList extends cdktn.ComplexList {
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
+  */
+  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
+    super(terraformResource, terraformAttribute, wrapsSet);
+  }
+
+  /**
+  * @param index the index of the item to return
+  */
+  public get(index: number): CesAppVersionSnapshotToolsSystemToolOutputReference {
+    return new CesAppVersionSnapshotToolsSystemToolOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
   }
 }

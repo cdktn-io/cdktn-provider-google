@@ -836,79 +836,12 @@ export interface ContainerAwsClusterControlPlaneDatabaseEncryption {
   readonly kmsKeyArn: string;
 }
 
-export function containerAwsClusterControlPlaneDatabaseEncryptionToTerraform(struct?: ContainerAwsClusterControlPlaneDatabaseEncryptionOutputReference | ContainerAwsClusterControlPlaneDatabaseEncryption): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    kms_key_arn: cdktn.stringToTerraform(struct!.kmsKeyArn),
-  }
+export function containerAwsClusterControlPlaneDatabaseEncryptionToTerraform(struct?: ContainerAwsClusterControlPlaneConfigEncryptionOutputReference | ContainerAwsClusterControlPlaneDatabaseEncryption): any {
+  return containerAwsClusterControlPlaneConfigEncryptionToTerraform(struct);
 }
 
-
-export function containerAwsClusterControlPlaneDatabaseEncryptionToHclTerraform(struct?: ContainerAwsClusterControlPlaneDatabaseEncryptionOutputReference | ContainerAwsClusterControlPlaneDatabaseEncryption): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    kms_key_arn: {
-      value: cdktn.stringToHclTerraform(struct!.kmsKeyArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ContainerAwsClusterControlPlaneDatabaseEncryptionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ContainerAwsClusterControlPlaneDatabaseEncryption | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._kmsKeyArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.kmsKeyArn = this._kmsKeyArn;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ContainerAwsClusterControlPlaneDatabaseEncryption | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._kmsKeyArn = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._kmsKeyArn = value.kmsKeyArn;
-    }
-  }
-
-  // kms_key_arn - computed: false, optional: false, required: true
-  private _kmsKeyArn?: string; 
-  public get kmsKeyArn() {
-    return this.getStringAttribute('kms_key_arn');
-  }
-  public set kmsKeyArn(value: string) {
-    this._kmsKeyArn = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get kmsKeyArnInput() {
-    return this._kmsKeyArn;
-  }
+export function containerAwsClusterControlPlaneDatabaseEncryptionToHclTerraform(struct?: ContainerAwsClusterControlPlaneConfigEncryptionOutputReference | ContainerAwsClusterControlPlaneDatabaseEncryption): any {
+  return containerAwsClusterControlPlaneConfigEncryptionToHclTerraform(struct);
 }
 export interface ContainerAwsClusterControlPlaneMainVolume {
   /**
@@ -1284,198 +1217,12 @@ export interface ContainerAwsClusterControlPlaneRootVolume {
   readonly volumeType?: string;
 }
 
-export function containerAwsClusterControlPlaneRootVolumeToTerraform(struct?: ContainerAwsClusterControlPlaneRootVolumeOutputReference | ContainerAwsClusterControlPlaneRootVolume): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    iops: cdktn.numberToTerraform(struct!.iops),
-    kms_key_arn: cdktn.stringToTerraform(struct!.kmsKeyArn),
-    size_gib: cdktn.numberToTerraform(struct!.sizeGib),
-    throughput: cdktn.numberToTerraform(struct!.throughput),
-    volume_type: cdktn.stringToTerraform(struct!.volumeType),
-  }
+export function containerAwsClusterControlPlaneRootVolumeToTerraform(struct?: ContainerAwsClusterControlPlaneMainVolumeOutputReference | ContainerAwsClusterControlPlaneRootVolume): any {
+  return containerAwsClusterControlPlaneMainVolumeToTerraform(struct);
 }
 
-
-export function containerAwsClusterControlPlaneRootVolumeToHclTerraform(struct?: ContainerAwsClusterControlPlaneRootVolumeOutputReference | ContainerAwsClusterControlPlaneRootVolume): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    iops: {
-      value: cdktn.numberToHclTerraform(struct!.iops),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    kms_key_arn: {
-      value: cdktn.stringToHclTerraform(struct!.kmsKeyArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    size_gib: {
-      value: cdktn.numberToHclTerraform(struct!.sizeGib),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    throughput: {
-      value: cdktn.numberToHclTerraform(struct!.throughput),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    volume_type: {
-      value: cdktn.stringToHclTerraform(struct!.volumeType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ContainerAwsClusterControlPlaneRootVolumeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ContainerAwsClusterControlPlaneRootVolume | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._iops !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.iops = this._iops;
-    }
-    if (this._kmsKeyArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.kmsKeyArn = this._kmsKeyArn;
-    }
-    if (this._sizeGib !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sizeGib = this._sizeGib;
-    }
-    if (this._throughput !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.throughput = this._throughput;
-    }
-    if (this._volumeType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.volumeType = this._volumeType;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ContainerAwsClusterControlPlaneRootVolume | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._iops = undefined;
-      this._kmsKeyArn = undefined;
-      this._sizeGib = undefined;
-      this._throughput = undefined;
-      this._volumeType = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._iops = value.iops;
-      this._kmsKeyArn = value.kmsKeyArn;
-      this._sizeGib = value.sizeGib;
-      this._throughput = value.throughput;
-      this._volumeType = value.volumeType;
-    }
-  }
-
-  // iops - computed: true, optional: true, required: false
-  private _iops?: number; 
-  public get iops() {
-    return this.getNumberAttribute('iops');
-  }
-  public set iops(value: number) {
-    this._iops = value;
-  }
-  public resetIops() {
-    this._iops = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get iopsInput() {
-    return this._iops;
-  }
-
-  // kms_key_arn - computed: false, optional: true, required: false
-  private _kmsKeyArn?: string; 
-  public get kmsKeyArn() {
-    return this.getStringAttribute('kms_key_arn');
-  }
-  public set kmsKeyArn(value: string) {
-    this._kmsKeyArn = value;
-  }
-  public resetKmsKeyArn() {
-    this._kmsKeyArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get kmsKeyArnInput() {
-    return this._kmsKeyArn;
-  }
-
-  // size_gib - computed: true, optional: true, required: false
-  private _sizeGib?: number; 
-  public get sizeGib() {
-    return this.getNumberAttribute('size_gib');
-  }
-  public set sizeGib(value: number) {
-    this._sizeGib = value;
-  }
-  public resetSizeGib() {
-    this._sizeGib = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sizeGibInput() {
-    return this._sizeGib;
-  }
-
-  // throughput - computed: true, optional: true, required: false
-  private _throughput?: number; 
-  public get throughput() {
-    return this.getNumberAttribute('throughput');
-  }
-  public set throughput(value: number) {
-    this._throughput = value;
-  }
-  public resetThroughput() {
-    this._throughput = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get throughputInput() {
-    return this._throughput;
-  }
-
-  // volume_type - computed: true, optional: true, required: false
-  private _volumeType?: string; 
-  public get volumeType() {
-    return this.getStringAttribute('volume_type');
-  }
-  public set volumeType(value: string) {
-    this._volumeType = value;
-  }
-  public resetVolumeType() {
-    this._volumeType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get volumeTypeInput() {
-    return this._volumeType;
-  }
+export function containerAwsClusterControlPlaneRootVolumeToHclTerraform(struct?: ContainerAwsClusterControlPlaneMainVolumeOutputReference | ContainerAwsClusterControlPlaneRootVolume): any {
+  return containerAwsClusterControlPlaneMainVolumeToHclTerraform(struct);
 }
 export interface ContainerAwsClusterControlPlaneSshConfig {
   /**
@@ -1655,10 +1402,10 @@ export function containerAwsClusterControlPlaneToTerraform(struct?: ContainerAws
     version: cdktn.stringToTerraform(struct!.version),
     aws_services_authentication: containerAwsClusterControlPlaneAwsServicesAuthenticationToTerraform(struct!.awsServicesAuthentication),
     config_encryption: containerAwsClusterControlPlaneConfigEncryptionToTerraform(struct!.configEncryption),
-    database_encryption: containerAwsClusterControlPlaneDatabaseEncryptionToTerraform(struct!.databaseEncryption),
+    database_encryption: containerAwsClusterControlPlaneConfigEncryptionToTerraform(struct!.databaseEncryption),
     main_volume: containerAwsClusterControlPlaneMainVolumeToTerraform(struct!.mainVolume),
     proxy_config: containerAwsClusterControlPlaneProxyConfigToTerraform(struct!.proxyConfig),
-    root_volume: containerAwsClusterControlPlaneRootVolumeToTerraform(struct!.rootVolume),
+    root_volume: containerAwsClusterControlPlaneMainVolumeToTerraform(struct!.rootVolume),
     ssh_config: containerAwsClusterControlPlaneSshConfigToTerraform(struct!.sshConfig),
   }
 }
@@ -1719,10 +1466,10 @@ export function containerAwsClusterControlPlaneToHclTerraform(struct?: Container
       storageClassType: "ContainerAwsClusterControlPlaneConfigEncryptionList",
     },
     database_encryption: {
-      value: containerAwsClusterControlPlaneDatabaseEncryptionToHclTerraform(struct!.databaseEncryption),
+      value: containerAwsClusterControlPlaneConfigEncryptionToHclTerraform(struct!.databaseEncryption),
       isBlock: true,
       type: "list",
-      storageClassType: "ContainerAwsClusterControlPlaneDatabaseEncryptionList",
+      storageClassType: "ContainerAwsClusterControlPlaneConfigEncryptionList",
     },
     main_volume: {
       value: containerAwsClusterControlPlaneMainVolumeToHclTerraform(struct!.mainVolume),
@@ -1737,10 +1484,10 @@ export function containerAwsClusterControlPlaneToHclTerraform(struct?: Container
       storageClassType: "ContainerAwsClusterControlPlaneProxyConfigList",
     },
     root_volume: {
-      value: containerAwsClusterControlPlaneRootVolumeToHclTerraform(struct!.rootVolume),
+      value: containerAwsClusterControlPlaneMainVolumeToHclTerraform(struct!.rootVolume),
       isBlock: true,
       type: "list",
-      storageClassType: "ContainerAwsClusterControlPlaneRootVolumeList",
+      storageClassType: "ContainerAwsClusterControlPlaneMainVolumeList",
     },
     ssh_config: {
       value: containerAwsClusterControlPlaneSshConfigToHclTerraform(struct!.sshConfig),
@@ -1972,7 +1719,7 @@ export class ContainerAwsClusterControlPlaneOutputReference extends cdktn.Comple
   }
 
   // database_encryption - computed: false, optional: false, required: true
-  private _databaseEncryption = new ContainerAwsClusterControlPlaneDatabaseEncryptionOutputReference(this, "database_encryption");
+  private _databaseEncryption = new ContainerAwsClusterControlPlaneConfigEncryptionOutputReference(this, "database_encryption");
   public get databaseEncryption() {
     return this._databaseEncryption;
   }
@@ -1980,7 +1727,7 @@ export class ContainerAwsClusterControlPlaneOutputReference extends cdktn.Comple
     this._databaseEncryption.internalValue = value;
   }
   // Temporarily expose input value. Use with caution.
-  public get databaseEncryptionInput() {
+  public get databaseEncryptionInput(): ContainerAwsClusterControlPlaneDatabaseEncryption | undefined {
     return this._databaseEncryption.internalValue;
   }
 
@@ -2017,7 +1764,7 @@ export class ContainerAwsClusterControlPlaneOutputReference extends cdktn.Comple
   }
 
   // root_volume - computed: false, optional: true, required: false
-  private _rootVolume = new ContainerAwsClusterControlPlaneRootVolumeOutputReference(this, "root_volume");
+  private _rootVolume = new ContainerAwsClusterControlPlaneMainVolumeOutputReference(this, "root_volume");
   public get rootVolume() {
     return this._rootVolume;
   }
@@ -2028,7 +1775,7 @@ export class ContainerAwsClusterControlPlaneOutputReference extends cdktn.Comple
     this._rootVolume.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get rootVolumeInput() {
+  public get rootVolumeInput(): ContainerAwsClusterControlPlaneRootVolume | undefined {
     return this._rootVolume.internalValue;
   }
 

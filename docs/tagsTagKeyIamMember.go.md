@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.tagsTagKeyIamMember.TagsTagKeyIamMember.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/tagstagkeyiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/tags/v23/tagstagkeyiammember"
 
 tagstagkeyiammember.NewTagsTagKeyIamMember(scope Construct, id *string, config TagsTagKeyIamMemberConfig) TagsTagKeyIamMember
 ```
@@ -462,7 +462,7 @@ func ResetId()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.tagsTagKeyIamMember.TagsTagKeyIamMember.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/tagstagkeyiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/tags/v23/tagstagkeyiammember"
 
 tagstagkeyiammember.TagsTagKeyIamMember_IsConstruct(x interface{}) *bool
 ```
@@ -494,7 +494,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.tagsTagKeyIamMember.TagsTagKeyIamMember.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/tagstagkeyiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/tags/v23/tagstagkeyiammember"
 
 tagstagkeyiammember.TagsTagKeyIamMember_IsTerraformElement(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ tagstagkeyiammember.TagsTagKeyIamMember_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.tagsTagKeyIamMember.TagsTagKeyIamMember.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/tagstagkeyiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/tags/v23/tagstagkeyiammember"
 
 tagstagkeyiammember.TagsTagKeyIamMember_IsTerraformResource(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ tagstagkeyiammember.TagsTagKeyIamMember_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.tagsTagKeyIamMember.TagsTagKeyIamMember.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/tagstagkeyiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/tags/v23/tagstagkeyiammember"
 
 tagstagkeyiammember.TagsTagKeyIamMember_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -872,7 +872,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.tagsTagKeyIamMember.TagsTagKeyIamMemberCondition.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/tagstagkeyiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/tags/v23/tagstagkeyiammember"
 
 &tagstagkeyiammember.TagsTagKeyIamMemberCondition {
 	Expression: *string,
@@ -932,7 +932,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.tagsTagKeyIamMember.TagsTagKeyIamMemberConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/tagstagkeyiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/tags/v23/tagstagkeyiammember"
 
 &tagstagkeyiammember.TagsTagKeyIamMemberConfig {
 	Connection: interface{},
@@ -945,7 +945,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/tagstagkeyiammem
 	Member: *string,
 	Role: *string,
 	TagKey: *string,
-	Condition: github.com/cdktn-io/cdktn-provider-google-go/google/v22.tagsTagKeyIamMember.TagsTagKeyIamMemberCondition,
+	Condition: github.com/cdktn-io/cdktn-provider-google-go/tags/v23.tagsTagKeyIamMember.TagsTagKeyIamMemberCondition,
 	Id: *string,
 }
 ```
@@ -1111,7 +1111,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.tagsTagKeyIamMember.TagsTagKeyIamMemberConditionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/tagstagkeyiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/tags/v23/tagstagkeyiammember"
 
 tagstagkeyiammember.NewTagsTagKeyIamMemberConditionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) TagsTagKeyIamMemberConditionOutputReference
 ```

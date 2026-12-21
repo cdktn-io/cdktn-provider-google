@@ -109,79 +109,12 @@ export interface ComputePacketMirroringCollectorIlb {
   readonly url: string;
 }
 
-export function computePacketMirroringCollectorIlbToTerraform(struct?: ComputePacketMirroringCollectorIlbOutputReference | ComputePacketMirroringCollectorIlb): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    url: cdktn.stringToTerraform(struct!.url),
-  }
+export function computePacketMirroringCollectorIlbToTerraform(struct?: ComputePacketMirroringNetworkOutputReference | ComputePacketMirroringCollectorIlb): any {
+  return computePacketMirroringNetworkToTerraform(struct);
 }
 
-
-export function computePacketMirroringCollectorIlbToHclTerraform(struct?: ComputePacketMirroringCollectorIlbOutputReference | ComputePacketMirroringCollectorIlb): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    url: {
-      value: cdktn.stringToHclTerraform(struct!.url),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ComputePacketMirroringCollectorIlbOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ComputePacketMirroringCollectorIlb | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._url !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.url = this._url;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ComputePacketMirroringCollectorIlb | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._url = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._url = value.url;
-    }
-  }
-
-  // url - computed: false, optional: false, required: true
-  private _url?: string; 
-  public get url() {
-    return this.getStringAttribute('url');
-  }
-  public set url(value: string) {
-    this._url = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get urlInput() {
-    return this._url;
-  }
+export function computePacketMirroringCollectorIlbToHclTerraform(struct?: ComputePacketMirroringNetworkOutputReference | ComputePacketMirroringCollectorIlb): any {
+  return computePacketMirroringNetworkToHclTerraform(struct);
 }
 export interface ComputePacketMirroringFilter {
   /**
@@ -465,110 +398,11 @@ export interface ComputePacketMirroringMirroredResourcesSubnetworks {
 }
 
 export function computePacketMirroringMirroredResourcesSubnetworksToTerraform(struct?: ComputePacketMirroringMirroredResourcesSubnetworks | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    url: cdktn.stringToTerraform(struct!.url),
-  }
+  return computePacketMirroringMirroredResourcesInstancesToTerraform(struct);
 }
-
 
 export function computePacketMirroringMirroredResourcesSubnetworksToHclTerraform(struct?: ComputePacketMirroringMirroredResourcesSubnetworks | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    url: {
-      value: cdktn.stringToHclTerraform(struct!.url),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ComputePacketMirroringMirroredResourcesSubnetworksOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): ComputePacketMirroringMirroredResourcesSubnetworks | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._url !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.url = this._url;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ComputePacketMirroringMirroredResourcesSubnetworks | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._url = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._url = value.url;
-    }
-  }
-
-  // url - computed: false, optional: false, required: true
-  private _url?: string; 
-  public get url() {
-    return this.getStringAttribute('url');
-  }
-  public set url(value: string) {
-    this._url = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get urlInput() {
-    return this._url;
-  }
-}
-
-export class ComputePacketMirroringMirroredResourcesSubnetworksList extends cdktn.ComplexList {
-  public internalValue? : ComputePacketMirroringMirroredResourcesSubnetworks[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): ComputePacketMirroringMirroredResourcesSubnetworksOutputReference {
-    return new ComputePacketMirroringMirroredResourcesSubnetworksOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return computePacketMirroringMirroredResourcesInstancesToHclTerraform(struct);
 }
 export interface ComputePacketMirroringMirroredResources {
   /**
@@ -599,7 +433,7 @@ export function computePacketMirroringMirroredResourcesToTerraform(struct?: Comp
   return {
     tags: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.tags),
     instances: cdktn.listMapper(computePacketMirroringMirroredResourcesInstancesToTerraform, true)(struct!.instances),
-    subnetworks: cdktn.listMapper(computePacketMirroringMirroredResourcesSubnetworksToTerraform, true)(struct!.subnetworks),
+    subnetworks: cdktn.listMapper(computePacketMirroringMirroredResourcesInstancesToTerraform, true)(struct!.subnetworks),
   }
 }
 
@@ -623,10 +457,10 @@ export function computePacketMirroringMirroredResourcesToHclTerraform(struct?: C
       storageClassType: "ComputePacketMirroringMirroredResourcesInstancesList",
     },
     subnetworks: {
-      value: cdktn.listMapperHcl(computePacketMirroringMirroredResourcesSubnetworksToHclTerraform, true)(struct!.subnetworks),
+      value: cdktn.listMapperHcl(computePacketMirroringMirroredResourcesInstancesToHclTerraform, true)(struct!.subnetworks),
       isBlock: true,
       type: "set",
-      storageClassType: "ComputePacketMirroringMirroredResourcesSubnetworksList",
+      storageClassType: "ComputePacketMirroringMirroredResourcesInstancesList",
     },
   };
 
@@ -711,7 +545,7 @@ export class ComputePacketMirroringMirroredResourcesOutputReference extends cdkt
   }
 
   // subnetworks - computed: false, optional: true, required: false
-  private _subnetworks = new ComputePacketMirroringMirroredResourcesSubnetworksList(this, "subnetworks", true);
+  private _subnetworks = new ComputePacketMirroringMirroredResourcesInstancesList(this, "subnetworks", true);
   public get subnetworks() {
     return this._subnetworks;
   }
@@ -722,7 +556,7 @@ export class ComputePacketMirroringMirroredResourcesOutputReference extends cdkt
     this._subnetworks.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get subnetworksInput() {
+  public get subnetworksInput(): ComputePacketMirroringMirroredResourcesSubnetworks[] | cdktn.IResolvable | undefined {
     return this._subnetworks.internalValue;
   }
 }
@@ -1166,7 +1000,7 @@ export class ComputePacketMirroring extends cdktn.TerraformResource {
   }
 
   // collector_ilb - computed: false, optional: false, required: true
-  private _collectorIlb = new ComputePacketMirroringCollectorIlbOutputReference(this, "collector_ilb");
+  private _collectorIlb = new ComputePacketMirroringNetworkOutputReference(this, "collector_ilb");
   public get collectorIlb() {
     return this._collectorIlb;
   }
@@ -1174,7 +1008,7 @@ export class ComputePacketMirroring extends cdktn.TerraformResource {
     this._collectorIlb.internalValue = value;
   }
   // Temporarily expose input value. Use with caution.
-  public get collectorIlbInput() {
+  public get collectorIlbInput(): ComputePacketMirroringCollectorIlb | undefined {
     return this._collectorIlb.internalValue;
   }
 
@@ -1250,7 +1084,7 @@ export class ComputePacketMirroring extends cdktn.TerraformResource {
       priority: cdktn.numberToTerraform(this._priority),
       project: cdktn.stringToTerraform(this._project),
       region: cdktn.stringToTerraform(this._region),
-      collector_ilb: computePacketMirroringCollectorIlbToTerraform(this._collectorIlb.internalValue),
+      collector_ilb: computePacketMirroringNetworkToTerraform(this._collectorIlb.internalValue),
       filter: computePacketMirroringFilterToTerraform(this._filter.internalValue),
       mirrored_resources: computePacketMirroringMirroredResourcesToTerraform(this._mirroredResources.internalValue),
       network: computePacketMirroringNetworkToTerraform(this._network.internalValue),
@@ -1309,10 +1143,10 @@ export class ComputePacketMirroring extends cdktn.TerraformResource {
         storageClassType: "string",
       },
       collector_ilb: {
-        value: computePacketMirroringCollectorIlbToHclTerraform(this._collectorIlb.internalValue),
+        value: computePacketMirroringNetworkToHclTerraform(this._collectorIlb.internalValue),
         isBlock: true,
         type: "list",
-        storageClassType: "ComputePacketMirroringCollectorIlbList",
+        storageClassType: "ComputePacketMirroringNetworkList",
       },
       filter: {
         value: computePacketMirroringFilterToHclTerraform(this._filter.internalValue),

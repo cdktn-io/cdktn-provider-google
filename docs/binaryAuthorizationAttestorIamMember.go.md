@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.binaryAuthorizationAttestorIamMember.BinaryAuthorizationAttestorIamMember.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/binaryauthorizationattestoriammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/binaryauthorization/v23/binaryauthorizationattestoriammember"
 
 binaryauthorizationattestoriammember.NewBinaryAuthorizationAttestorIamMember(scope Construct, id *string, config BinaryAuthorizationAttestorIamMemberConfig) BinaryAuthorizationAttestorIamMember
 ```
@@ -469,7 +469,7 @@ func ResetProject()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.binaryAuthorizationAttestorIamMember.BinaryAuthorizationAttestorIamMember.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/binaryauthorizationattestoriammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/binaryauthorization/v23/binaryauthorizationattestoriammember"
 
 binaryauthorizationattestoriammember.BinaryAuthorizationAttestorIamMember_IsConstruct(x interface{}) *bool
 ```
@@ -501,7 +501,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.binaryAuthorizationAttestorIamMember.BinaryAuthorizationAttestorIamMember.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/binaryauthorizationattestoriammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/binaryauthorization/v23/binaryauthorizationattestoriammember"
 
 binaryauthorizationattestoriammember.BinaryAuthorizationAttestorIamMember_IsTerraformElement(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ binaryauthorizationattestoriammember.BinaryAuthorizationAttestorIamMember_IsTerr
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.binaryAuthorizationAttestorIamMember.BinaryAuthorizationAttestorIamMember.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/binaryauthorizationattestoriammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/binaryauthorization/v23/binaryauthorizationattestoriammember"
 
 binaryauthorizationattestoriammember.BinaryAuthorizationAttestorIamMember_IsTerraformResource(x interface{}) *bool
 ```
@@ -529,7 +529,7 @@ binaryauthorizationattestoriammember.BinaryAuthorizationAttestorIamMember_IsTerr
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.binaryAuthorizationAttestorIamMember.BinaryAuthorizationAttestorIamMember.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/binaryauthorizationattestoriammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/binaryauthorization/v23/binaryauthorizationattestoriammember"
 
 binaryauthorizationattestoriammember.BinaryAuthorizationAttestorIamMember_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -901,7 +901,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.binaryAuthorizationAttestorIamMember.BinaryAuthorizationAttestorIamMemberCondition.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/binaryauthorizationattestoriammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/binaryauthorization/v23/binaryauthorizationattestoriammember"
 
 &binaryauthorizationattestoriammember.BinaryAuthorizationAttestorIamMemberCondition {
 	Expression: *string,
@@ -961,7 +961,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.binaryAuthorizationAttestorIamMember.BinaryAuthorizationAttestorIamMemberConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/binaryauthorizationattestoriammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/binaryauthorization/v23/binaryauthorizationattestoriammember"
 
 &binaryauthorizationattestoriammember.BinaryAuthorizationAttestorIamMemberConfig {
 	Connection: interface{},
@@ -974,7 +974,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/binaryauthorizat
 	Attestor: *string,
 	Member: *string,
 	Role: *string,
-	Condition: github.com/cdktn-io/cdktn-provider-google-go/google/v22.binaryAuthorizationAttestorIamMember.BinaryAuthorizationAttestorIamMemberCondition,
+	Condition: github.com/cdktn-io/cdktn-provider-google-go/binaryauthorization/v23.binaryAuthorizationAttestorIamMember.BinaryAuthorizationAttestorIamMemberCondition,
 	Id: *string,
 	Project: *string,
 }
@@ -1154,7 +1154,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.binaryAuthorizationAttestorIamMember.BinaryAuthorizationAttestorIamMemberConditionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/binaryauthorizationattestoriammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/binaryauthorization/v23/binaryauthorizationattestoriammember"
 
 binaryauthorizationattestoriammember.NewBinaryAuthorizationAttestorIamMemberConditionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) BinaryAuthorizationAttestorIamMemberConditionOutputReference
 ```

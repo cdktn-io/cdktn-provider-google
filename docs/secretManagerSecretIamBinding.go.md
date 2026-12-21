@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.secretManagerSecretIamBinding.SecretManagerSecretIamBinding.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/secretmanagersecretiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/secretmanager/v23/secretmanagersecretiambinding"
 
 secretmanagersecretiambinding.NewSecretManagerSecretIamBinding(scope Construct, id *string, config SecretManagerSecretIamBindingConfig) SecretManagerSecretIamBinding
 ```
@@ -469,7 +469,7 @@ func ResetProject()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.secretManagerSecretIamBinding.SecretManagerSecretIamBinding.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/secretmanagersecretiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/secretmanager/v23/secretmanagersecretiambinding"
 
 secretmanagersecretiambinding.SecretManagerSecretIamBinding_IsConstruct(x interface{}) *bool
 ```
@@ -501,7 +501,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.secretManagerSecretIamBinding.SecretManagerSecretIamBinding.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/secretmanagersecretiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/secretmanager/v23/secretmanagersecretiambinding"
 
 secretmanagersecretiambinding.SecretManagerSecretIamBinding_IsTerraformElement(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ secretmanagersecretiambinding.SecretManagerSecretIamBinding_IsTerraformElement(x
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.secretManagerSecretIamBinding.SecretManagerSecretIamBinding.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/secretmanagersecretiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/secretmanager/v23/secretmanagersecretiambinding"
 
 secretmanagersecretiambinding.SecretManagerSecretIamBinding_IsTerraformResource(x interface{}) *bool
 ```
@@ -529,7 +529,7 @@ secretmanagersecretiambinding.SecretManagerSecretIamBinding_IsTerraformResource(
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.secretManagerSecretIamBinding.SecretManagerSecretIamBinding.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/secretmanagersecretiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/secretmanager/v23/secretmanagersecretiambinding"
 
 secretmanagersecretiambinding.SecretManagerSecretIamBinding_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -901,7 +901,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.secretManagerSecretIamBinding.SecretManagerSecretIamBindingCondition.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/secretmanagersecretiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/secretmanager/v23/secretmanagersecretiambinding"
 
 &secretmanagersecretiambinding.SecretManagerSecretIamBindingCondition {
 	Expression: *string,
@@ -961,7 +961,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.secretManagerSecretIamBinding.SecretManagerSecretIamBindingConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/secretmanagersecretiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/secretmanager/v23/secretmanagersecretiambinding"
 
 &secretmanagersecretiambinding.SecretManagerSecretIamBindingConfig {
 	Connection: interface{},
@@ -974,7 +974,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/secretmanagersec
 	Members: *[]*string,
 	Role: *string,
 	SecretId: *string,
-	Condition: github.com/cdktn-io/cdktn-provider-google-go/google/v22.secretManagerSecretIamBinding.SecretManagerSecretIamBindingCondition,
+	Condition: github.com/cdktn-io/cdktn-provider-google-go/secretmanager/v23.secretManagerSecretIamBinding.SecretManagerSecretIamBindingCondition,
 	Id: *string,
 	Project: *string,
 }
@@ -1154,7 +1154,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.secretManagerSecretIamBinding.SecretManagerSecretIamBindingConditionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/secretmanagersecretiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/secretmanager/v23/secretmanagersecretiambinding"
 
 secretmanagersecretiambinding.NewSecretManagerSecretIamBindingConditionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SecretManagerSecretIamBindingConditionOutputReference
 ```

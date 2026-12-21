@@ -840,51 +840,12 @@ export class PubsubTopicIngestionDataSourceSettingsCloudStorageAvroFormatOutputR
 export interface PubsubTopicIngestionDataSourceSettingsCloudStoragePubsubAvroFormat {
 }
 
-export function pubsubTopicIngestionDataSourceSettingsCloudStoragePubsubAvroFormatToTerraform(struct?: PubsubTopicIngestionDataSourceSettingsCloudStoragePubsubAvroFormatOutputReference | PubsubTopicIngestionDataSourceSettingsCloudStoragePubsubAvroFormat): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+export function pubsubTopicIngestionDataSourceSettingsCloudStoragePubsubAvroFormatToTerraform(struct?: PubsubTopicIngestionDataSourceSettingsCloudStorageAvroFormatOutputReference | PubsubTopicIngestionDataSourceSettingsCloudStoragePubsubAvroFormat): any {
+  return pubsubTopicIngestionDataSourceSettingsCloudStorageAvroFormatToTerraform(struct);
 }
 
-
-export function pubsubTopicIngestionDataSourceSettingsCloudStoragePubsubAvroFormatToHclTerraform(struct?: PubsubTopicIngestionDataSourceSettingsCloudStoragePubsubAvroFormatOutputReference | PubsubTopicIngestionDataSourceSettingsCloudStoragePubsubAvroFormat): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class PubsubTopicIngestionDataSourceSettingsCloudStoragePubsubAvroFormatOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): PubsubTopicIngestionDataSourceSettingsCloudStoragePubsubAvroFormat | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: PubsubTopicIngestionDataSourceSettingsCloudStoragePubsubAvroFormat | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
+export function pubsubTopicIngestionDataSourceSettingsCloudStoragePubsubAvroFormatToHclTerraform(struct?: PubsubTopicIngestionDataSourceSettingsCloudStorageAvroFormatOutputReference | PubsubTopicIngestionDataSourceSettingsCloudStoragePubsubAvroFormat): any {
+  return pubsubTopicIngestionDataSourceSettingsCloudStorageAvroFormatToHclTerraform(struct);
 }
 export interface PubsubTopicIngestionDataSourceSettingsCloudStorageTextFormat {
   /**
@@ -1029,7 +990,7 @@ export function pubsubTopicIngestionDataSourceSettingsCloudStorageToTerraform(st
     match_glob: cdktn.stringToTerraform(struct!.matchGlob),
     minimum_object_create_time: cdktn.stringToTerraform(struct!.minimumObjectCreateTime),
     avro_format: pubsubTopicIngestionDataSourceSettingsCloudStorageAvroFormatToTerraform(struct!.avroFormat),
-    pubsub_avro_format: pubsubTopicIngestionDataSourceSettingsCloudStoragePubsubAvroFormatToTerraform(struct!.pubsubAvroFormat),
+    pubsub_avro_format: pubsubTopicIngestionDataSourceSettingsCloudStorageAvroFormatToTerraform(struct!.pubsubAvroFormat),
     text_format: pubsubTopicIngestionDataSourceSettingsCloudStorageTextFormatToTerraform(struct!.textFormat),
   }
 }
@@ -1066,10 +1027,10 @@ export function pubsubTopicIngestionDataSourceSettingsCloudStorageToHclTerraform
       storageClassType: "PubsubTopicIngestionDataSourceSettingsCloudStorageAvroFormatList",
     },
     pubsub_avro_format: {
-      value: pubsubTopicIngestionDataSourceSettingsCloudStoragePubsubAvroFormatToHclTerraform(struct!.pubsubAvroFormat),
+      value: pubsubTopicIngestionDataSourceSettingsCloudStorageAvroFormatToHclTerraform(struct!.pubsubAvroFormat),
       isBlock: true,
       type: "list",
-      storageClassType: "PubsubTopicIngestionDataSourceSettingsCloudStoragePubsubAvroFormatList",
+      storageClassType: "PubsubTopicIngestionDataSourceSettingsCloudStorageAvroFormatList",
     },
     text_format: {
       value: pubsubTopicIngestionDataSourceSettingsCloudStorageTextFormatToHclTerraform(struct!.textFormat),
@@ -1207,7 +1168,7 @@ export class PubsubTopicIngestionDataSourceSettingsCloudStorageOutputReference e
   }
 
   // pubsub_avro_format - computed: false, optional: true, required: false
-  private _pubsubAvroFormat = new PubsubTopicIngestionDataSourceSettingsCloudStoragePubsubAvroFormatOutputReference(this, "pubsub_avro_format");
+  private _pubsubAvroFormat = new PubsubTopicIngestionDataSourceSettingsCloudStorageAvroFormatOutputReference(this, "pubsub_avro_format");
   public get pubsubAvroFormat() {
     return this._pubsubAvroFormat;
   }
@@ -1218,7 +1179,7 @@ export class PubsubTopicIngestionDataSourceSettingsCloudStorageOutputReference e
     this._pubsubAvroFormat.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get pubsubAvroFormatInput() {
+  public get pubsubAvroFormatInput(): PubsubTopicIngestionDataSourceSettingsCloudStoragePubsubAvroFormat | undefined {
     return this._pubsubAvroFormat.internalValue;
   }
 

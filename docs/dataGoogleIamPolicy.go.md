@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleIamPolicy.DataGoogleIamPolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/resourcemanager/v23/datagoogleiampolicy"
 
 datagoogleiampolicy.NewDataGoogleIamPolicy(scope Construct, id *string, config DataGoogleIamPolicyConfig) DataGoogleIamPolicy
 ```
@@ -380,7 +380,7 @@ func ResetId()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.dataGoogleIamPolicy.DataGoogleIamPolicy.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/resourcemanager/v23/datagoogleiampolicy"
 
 datagoogleiampolicy.DataGoogleIamPolicy_IsConstruct(x interface{}) *bool
 ```
@@ -412,7 +412,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.dataGoogleIamPolicy.DataGoogleIamPolicy.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/resourcemanager/v23/datagoogleiampolicy"
 
 datagoogleiampolicy.DataGoogleIamPolicy_IsTerraformElement(x interface{}) *bool
 ```
@@ -426,7 +426,7 @@ datagoogleiampolicy.DataGoogleIamPolicy_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-google.dataGoogleIamPolicy.DataGoogleIamPolicy.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/resourcemanager/v23/datagoogleiampolicy"
 
 datagoogleiampolicy.DataGoogleIamPolicy_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -440,7 +440,7 @@ datagoogleiampolicy.DataGoogleIamPolicy_IsTerraformDataSource(x interface{}) *bo
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.dataGoogleIamPolicy.DataGoogleIamPolicy.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/resourcemanager/v23/datagoogleiampolicy"
 
 datagoogleiampolicy.DataGoogleIamPolicy_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -724,7 +724,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dataGoogleIamPolicy.DataGoogleIamPolicyAuditConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/resourcemanager/v23/datagoogleiampolicy"
 
 &datagoogleiampolicy.DataGoogleIamPolicyAuditConfig {
 	AuditLogConfigs: interface{},
@@ -772,7 +772,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dataGoogleIamPolicy.DataGoogleIamPolicyAuditConfigAuditLogConfigs.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/resourcemanager/v23/datagoogleiampolicy"
 
 &datagoogleiampolicy.DataGoogleIamPolicyAuditConfigAuditLogConfigs {
 	LogType: *string,
@@ -818,12 +818,12 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dataGoogleIamPolicy.DataGoogleIamPolicyBinding.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/resourcemanager/v23/datagoogleiampolicy"
 
 &datagoogleiampolicy.DataGoogleIamPolicyBinding {
 	Members: *[]*string,
 	Role: *string,
-	Condition: github.com/cdktn-io/cdktn-provider-google-go/google/v22.dataGoogleIamPolicy.DataGoogleIamPolicyBindingCondition,
+	Condition: github.com/cdktn-io/cdktn-provider-google-go/resourcemanager/v23.dataGoogleIamPolicy.DataGoogleIamPolicyBindingCondition,
 }
 ```
 
@@ -880,7 +880,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dataGoogleIamPolicy.DataGoogleIamPolicyBindingCondition.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/resourcemanager/v23/datagoogleiampolicy"
 
 &datagoogleiampolicy.DataGoogleIamPolicyBindingCondition {
 	Expression: *string,
@@ -940,7 +940,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dataGoogleIamPolicy.DataGoogleIamPolicyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/resourcemanager/v23/datagoogleiampolicy"
 
 &datagoogleiampolicy.DataGoogleIamPolicyConfig {
 	Connection: interface{},
@@ -1093,7 +1093,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleIamPolicy.DataGoogleIamPolicyAuditConfigAuditLogConfigsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/resourcemanager/v23/datagoogleiampolicy"
 
 datagoogleiampolicy.NewDataGoogleIamPolicyAuditConfigAuditLogConfigsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataGoogleIamPolicyAuditConfigAuditLogConfigsList
 ```
@@ -1253,7 +1253,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleIamPolicy.DataGoogleIamPolicyAuditConfigAuditLogConfigsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/resourcemanager/v23/datagoogleiampolicy"
 
 datagoogleiampolicy.NewDataGoogleIamPolicyAuditConfigAuditLogConfigsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataGoogleIamPolicyAuditConfigAuditLogConfigsOutputReference
 ```
@@ -1571,7 +1571,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleIamPolicy.DataGoogleIamPolicyAuditConfigList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/resourcemanager/v23/datagoogleiampolicy"
 
 datagoogleiampolicy.NewDataGoogleIamPolicyAuditConfigList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataGoogleIamPolicyAuditConfigList
 ```
@@ -1731,7 +1731,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleIamPolicy.DataGoogleIamPolicyAuditConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/resourcemanager/v23/datagoogleiampolicy"
 
 datagoogleiampolicy.NewDataGoogleIamPolicyAuditConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataGoogleIamPolicyAuditConfigOutputReference
 ```
@@ -2055,7 +2055,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleIamPolicy.DataGoogleIamPolicyBindingConditionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/resourcemanager/v23/datagoogleiampolicy"
 
 datagoogleiampolicy.NewDataGoogleIamPolicyBindingConditionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataGoogleIamPolicyBindingConditionOutputReference
 ```
@@ -2377,7 +2377,7 @@ func InternalValue() DataGoogleIamPolicyBindingCondition
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleIamPolicy.DataGoogleIamPolicyBindingList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/resourcemanager/v23/datagoogleiampolicy"
 
 datagoogleiampolicy.NewDataGoogleIamPolicyBindingList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataGoogleIamPolicyBindingList
 ```
@@ -2537,7 +2537,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleIamPolicy.DataGoogleIamPolicyBindingOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/resourcemanager/v23/datagoogleiampolicy"
 
 datagoogleiampolicy.NewDataGoogleIamPolicyBindingOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataGoogleIamPolicyBindingOutputReference
 ```

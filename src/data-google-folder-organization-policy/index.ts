@@ -111,81 +111,11 @@ export interface DataGoogleFolderOrganizationPolicyListPolicyAllow {
 }
 
 export function dataGoogleFolderOrganizationPolicyListPolicyAllowToTerraform(struct?: DataGoogleFolderOrganizationPolicyListPolicyAllow): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataGoogleFolderOrganizationPolicyListPolicyDenyToTerraform(struct);
 }
-
 
 export function dataGoogleFolderOrganizationPolicyListPolicyAllowToHclTerraform(struct?: DataGoogleFolderOrganizationPolicyListPolicyAllow): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataGoogleFolderOrganizationPolicyListPolicyAllowOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataGoogleFolderOrganizationPolicyListPolicyAllow | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataGoogleFolderOrganizationPolicyListPolicyAllow | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // all - computed: true, optional: false, required: false
-  public get all() {
-    return this.getBooleanAttribute('all');
-  }
-
-  // values - computed: true, optional: false, required: false
-  public get values() {
-    return cdktn.Fn.tolist(this.getListAttribute('values'));
-  }
-}
-
-export class DataGoogleFolderOrganizationPolicyListPolicyAllowList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataGoogleFolderOrganizationPolicyListPolicyAllowOutputReference {
-    return new DataGoogleFolderOrganizationPolicyListPolicyAllowOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataGoogleFolderOrganizationPolicyListPolicyDenyToHclTerraform(struct);
 }
 export interface DataGoogleFolderOrganizationPolicyListPolicyDeny {
 }
@@ -319,7 +249,7 @@ export class DataGoogleFolderOrganizationPolicyListPolicyOutputReference extends
   }
 
   // allow - computed: true, optional: false, required: false
-  private _allow = new DataGoogleFolderOrganizationPolicyListPolicyAllowList(this, "allow", false);
+  private _allow = new DataGoogleFolderOrganizationPolicyListPolicyDenyList(this, "allow", false);
   public get allow() {
     return this._allow;
   }

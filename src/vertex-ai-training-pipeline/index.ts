@@ -848,166 +848,12 @@ export interface VertexAiTrainingPipelineInputDataConfigStratifiedSplit {
   readonly validationFraction?: number;
 }
 
-export function vertexAiTrainingPipelineInputDataConfigStratifiedSplitToTerraform(struct?: VertexAiTrainingPipelineInputDataConfigStratifiedSplitOutputReference | VertexAiTrainingPipelineInputDataConfigStratifiedSplit): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    key: cdktn.stringToTerraform(struct!.key),
-    test_fraction: cdktn.numberToTerraform(struct!.testFraction),
-    training_fraction: cdktn.numberToTerraform(struct!.trainingFraction),
-    validation_fraction: cdktn.numberToTerraform(struct!.validationFraction),
-  }
+export function vertexAiTrainingPipelineInputDataConfigStratifiedSplitToTerraform(struct?: VertexAiTrainingPipelineInputDataConfigTimestampSplitOutputReference | VertexAiTrainingPipelineInputDataConfigStratifiedSplit): any {
+  return vertexAiTrainingPipelineInputDataConfigTimestampSplitToTerraform(struct);
 }
 
-
-export function vertexAiTrainingPipelineInputDataConfigStratifiedSplitToHclTerraform(struct?: VertexAiTrainingPipelineInputDataConfigStratifiedSplitOutputReference | VertexAiTrainingPipelineInputDataConfigStratifiedSplit): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    test_fraction: {
-      value: cdktn.numberToHclTerraform(struct!.testFraction),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    training_fraction: {
-      value: cdktn.numberToHclTerraform(struct!.trainingFraction),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    validation_fraction: {
-      value: cdktn.numberToHclTerraform(struct!.validationFraction),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class VertexAiTrainingPipelineInputDataConfigStratifiedSplitOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): VertexAiTrainingPipelineInputDataConfigStratifiedSplit | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._testFraction !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.testFraction = this._testFraction;
-    }
-    if (this._trainingFraction !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.trainingFraction = this._trainingFraction;
-    }
-    if (this._validationFraction !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.validationFraction = this._validationFraction;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: VertexAiTrainingPipelineInputDataConfigStratifiedSplit | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._key = undefined;
-      this._testFraction = undefined;
-      this._trainingFraction = undefined;
-      this._validationFraction = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._key = value.key;
-      this._testFraction = value.testFraction;
-      this._trainingFraction = value.trainingFraction;
-      this._validationFraction = value.validationFraction;
-    }
-  }
-
-  // key - computed: false, optional: false, required: true
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // test_fraction - computed: false, optional: true, required: false
-  private _testFraction?: number; 
-  public get testFraction() {
-    return this.getNumberAttribute('test_fraction');
-  }
-  public set testFraction(value: number) {
-    this._testFraction = value;
-  }
-  public resetTestFraction() {
-    this._testFraction = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get testFractionInput() {
-    return this._testFraction;
-  }
-
-  // training_fraction - computed: false, optional: true, required: false
-  private _trainingFraction?: number; 
-  public get trainingFraction() {
-    return this.getNumberAttribute('training_fraction');
-  }
-  public set trainingFraction(value: number) {
-    this._trainingFraction = value;
-  }
-  public resetTrainingFraction() {
-    this._trainingFraction = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get trainingFractionInput() {
-    return this._trainingFraction;
-  }
-
-  // validation_fraction - computed: false, optional: true, required: false
-  private _validationFraction?: number; 
-  public get validationFraction() {
-    return this.getNumberAttribute('validation_fraction');
-  }
-  public set validationFraction(value: number) {
-    this._validationFraction = value;
-  }
-  public resetValidationFraction() {
-    this._validationFraction = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get validationFractionInput() {
-    return this._validationFraction;
-  }
+export function vertexAiTrainingPipelineInputDataConfigStratifiedSplitToHclTerraform(struct?: VertexAiTrainingPipelineInputDataConfigTimestampSplitOutputReference | VertexAiTrainingPipelineInputDataConfigStratifiedSplit): any {
+  return vertexAiTrainingPipelineInputDataConfigTimestampSplitToHclTerraform(struct);
 }
 export interface VertexAiTrainingPipelineInputDataConfigTimestampSplit {
   /**
@@ -1288,7 +1134,7 @@ export function vertexAiTrainingPipelineInputDataConfigToTerraform(struct?: Vert
     fraction_split: vertexAiTrainingPipelineInputDataConfigFractionSplitToTerraform(struct!.fractionSplit),
     gcs_destination: vertexAiTrainingPipelineInputDataConfigGcsDestinationToTerraform(struct!.gcsDestination),
     predefined_split: vertexAiTrainingPipelineInputDataConfigPredefinedSplitToTerraform(struct!.predefinedSplit),
-    stratified_split: vertexAiTrainingPipelineInputDataConfigStratifiedSplitToTerraform(struct!.stratifiedSplit),
+    stratified_split: vertexAiTrainingPipelineInputDataConfigTimestampSplitToTerraform(struct!.stratifiedSplit),
     timestamp_split: vertexAiTrainingPipelineInputDataConfigTimestampSplitToTerraform(struct!.timestampSplit),
   }
 }
@@ -1361,10 +1207,10 @@ export function vertexAiTrainingPipelineInputDataConfigToHclTerraform(struct?: V
       storageClassType: "VertexAiTrainingPipelineInputDataConfigPredefinedSplitList",
     },
     stratified_split: {
-      value: vertexAiTrainingPipelineInputDataConfigStratifiedSplitToHclTerraform(struct!.stratifiedSplit),
+      value: vertexAiTrainingPipelineInputDataConfigTimestampSplitToHclTerraform(struct!.stratifiedSplit),
       isBlock: true,
       type: "list",
-      storageClassType: "VertexAiTrainingPipelineInputDataConfigStratifiedSplitList",
+      storageClassType: "VertexAiTrainingPipelineInputDataConfigTimestampSplitList",
     },
     timestamp_split: {
       value: vertexAiTrainingPipelineInputDataConfigTimestampSplitToHclTerraform(struct!.timestampSplit),
@@ -1634,7 +1480,7 @@ export class VertexAiTrainingPipelineInputDataConfigOutputReference extends cdkt
   }
 
   // stratified_split - computed: false, optional: true, required: false
-  private _stratifiedSplit = new VertexAiTrainingPipelineInputDataConfigStratifiedSplitOutputReference(this, "stratified_split");
+  private _stratifiedSplit = new VertexAiTrainingPipelineInputDataConfigTimestampSplitOutputReference(this, "stratified_split");
   public get stratifiedSplit() {
     return this._stratifiedSplit;
   }
@@ -1645,7 +1491,7 @@ export class VertexAiTrainingPipelineInputDataConfigOutputReference extends cdkt
     this._stratifiedSplit.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get stratifiedSplitInput() {
+  public get stratifiedSplitInput(): VertexAiTrainingPipelineInputDataConfigStratifiedSplit | undefined {
     return this._stratifiedSplit.internalValue;
   }
 
@@ -1822,110 +1668,11 @@ export interface VertexAiTrainingPipelineModelToUploadContainerSpecGrpcPorts {
 }
 
 export function vertexAiTrainingPipelineModelToUploadContainerSpecGrpcPortsToTerraform(struct?: VertexAiTrainingPipelineModelToUploadContainerSpecGrpcPorts | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    container_port: cdktn.numberToTerraform(struct!.containerPort),
-  }
+  return vertexAiTrainingPipelineModelToUploadContainerSpecPortsToTerraform(struct);
 }
-
 
 export function vertexAiTrainingPipelineModelToUploadContainerSpecGrpcPortsToHclTerraform(struct?: VertexAiTrainingPipelineModelToUploadContainerSpecGrpcPorts | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    container_port: {
-      value: cdktn.numberToHclTerraform(struct!.containerPort),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class VertexAiTrainingPipelineModelToUploadContainerSpecGrpcPortsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): VertexAiTrainingPipelineModelToUploadContainerSpecGrpcPorts | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._containerPort !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.containerPort = this._containerPort;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: VertexAiTrainingPipelineModelToUploadContainerSpecGrpcPorts | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._containerPort = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._containerPort = value.containerPort;
-    }
-  }
-
-  // container_port - computed: false, optional: false, required: true
-  private _containerPort?: number; 
-  public get containerPort() {
-    return this.getNumberAttribute('container_port');
-  }
-  public set containerPort(value: number) {
-    this._containerPort = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get containerPortInput() {
-    return this._containerPort;
-  }
-}
-
-export class VertexAiTrainingPipelineModelToUploadContainerSpecGrpcPortsList extends cdktn.ComplexList {
-  public internalValue? : VertexAiTrainingPipelineModelToUploadContainerSpecGrpcPorts[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): VertexAiTrainingPipelineModelToUploadContainerSpecGrpcPortsOutputReference {
-    return new VertexAiTrainingPipelineModelToUploadContainerSpecGrpcPortsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return vertexAiTrainingPipelineModelToUploadContainerSpecPortsToHclTerraform(struct);
 }
 export interface VertexAiTrainingPipelineModelToUploadContainerSpecHealthProbeExec {
   /**
@@ -2293,82 +2040,12 @@ export interface VertexAiTrainingPipelineModelToUploadContainerSpecStartupProbeE
   readonly command?: string[];
 }
 
-export function vertexAiTrainingPipelineModelToUploadContainerSpecStartupProbeExecToTerraform(struct?: VertexAiTrainingPipelineModelToUploadContainerSpecStartupProbeExecOutputReference | VertexAiTrainingPipelineModelToUploadContainerSpecStartupProbeExec): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    command: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.command),
-  }
+export function vertexAiTrainingPipelineModelToUploadContainerSpecStartupProbeExecToTerraform(struct?: VertexAiTrainingPipelineModelToUploadContainerSpecHealthProbeExecOutputReference | VertexAiTrainingPipelineModelToUploadContainerSpecStartupProbeExec): any {
+  return vertexAiTrainingPipelineModelToUploadContainerSpecHealthProbeExecToTerraform(struct);
 }
 
-
-export function vertexAiTrainingPipelineModelToUploadContainerSpecStartupProbeExecToHclTerraform(struct?: VertexAiTrainingPipelineModelToUploadContainerSpecStartupProbeExecOutputReference | VertexAiTrainingPipelineModelToUploadContainerSpecStartupProbeExec): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    command: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.command),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class VertexAiTrainingPipelineModelToUploadContainerSpecStartupProbeExecOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): VertexAiTrainingPipelineModelToUploadContainerSpecStartupProbeExec | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._command !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.command = this._command;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: VertexAiTrainingPipelineModelToUploadContainerSpecStartupProbeExec | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._command = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._command = value.command;
-    }
-  }
-
-  // command - computed: false, optional: true, required: false
-  private _command?: string[]; 
-  public get command() {
-    return this.getListAttribute('command');
-  }
-  public set command(value: string[]) {
-    this._command = value;
-  }
-  public resetCommand() {
-    this._command = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get commandInput() {
-    return this._command;
-  }
+export function vertexAiTrainingPipelineModelToUploadContainerSpecStartupProbeExecToHclTerraform(struct?: VertexAiTrainingPipelineModelToUploadContainerSpecHealthProbeExecOutputReference | VertexAiTrainingPipelineModelToUploadContainerSpecStartupProbeExec): any {
+  return vertexAiTrainingPipelineModelToUploadContainerSpecHealthProbeExecToHclTerraform(struct);
 }
 export interface VertexAiTrainingPipelineModelToUploadContainerSpecStartupProbe {
   /**
@@ -2391,140 +2068,12 @@ export interface VertexAiTrainingPipelineModelToUploadContainerSpecStartupProbe 
   readonly exec?: VertexAiTrainingPipelineModelToUploadContainerSpecStartupProbeExec;
 }
 
-export function vertexAiTrainingPipelineModelToUploadContainerSpecStartupProbeToTerraform(struct?: VertexAiTrainingPipelineModelToUploadContainerSpecStartupProbeOutputReference | VertexAiTrainingPipelineModelToUploadContainerSpecStartupProbe): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    period_seconds: cdktn.numberToTerraform(struct!.periodSeconds),
-    timeout_seconds: cdktn.numberToTerraform(struct!.timeoutSeconds),
-    exec: vertexAiTrainingPipelineModelToUploadContainerSpecStartupProbeExecToTerraform(struct!.exec),
-  }
+export function vertexAiTrainingPipelineModelToUploadContainerSpecStartupProbeToTerraform(struct?: VertexAiTrainingPipelineModelToUploadContainerSpecHealthProbeOutputReference | VertexAiTrainingPipelineModelToUploadContainerSpecStartupProbe): any {
+  return vertexAiTrainingPipelineModelToUploadContainerSpecHealthProbeToTerraform(struct);
 }
 
-
-export function vertexAiTrainingPipelineModelToUploadContainerSpecStartupProbeToHclTerraform(struct?: VertexAiTrainingPipelineModelToUploadContainerSpecStartupProbeOutputReference | VertexAiTrainingPipelineModelToUploadContainerSpecStartupProbe): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    period_seconds: {
-      value: cdktn.numberToHclTerraform(struct!.periodSeconds),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    timeout_seconds: {
-      value: cdktn.numberToHclTerraform(struct!.timeoutSeconds),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    exec: {
-      value: vertexAiTrainingPipelineModelToUploadContainerSpecStartupProbeExecToHclTerraform(struct!.exec),
-      isBlock: true,
-      type: "list",
-      storageClassType: "VertexAiTrainingPipelineModelToUploadContainerSpecStartupProbeExecList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class VertexAiTrainingPipelineModelToUploadContainerSpecStartupProbeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): VertexAiTrainingPipelineModelToUploadContainerSpecStartupProbe | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._periodSeconds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.periodSeconds = this._periodSeconds;
-    }
-    if (this._timeoutSeconds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.timeoutSeconds = this._timeoutSeconds;
-    }
-    if (this._exec?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.exec = this._exec?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: VertexAiTrainingPipelineModelToUploadContainerSpecStartupProbe | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._periodSeconds = undefined;
-      this._timeoutSeconds = undefined;
-      this._exec.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._periodSeconds = value.periodSeconds;
-      this._timeoutSeconds = value.timeoutSeconds;
-      this._exec.internalValue = value.exec;
-    }
-  }
-
-  // period_seconds - computed: false, optional: true, required: false
-  private _periodSeconds?: number; 
-  public get periodSeconds() {
-    return this.getNumberAttribute('period_seconds');
-  }
-  public set periodSeconds(value: number) {
-    this._periodSeconds = value;
-  }
-  public resetPeriodSeconds() {
-    this._periodSeconds = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get periodSecondsInput() {
-    return this._periodSeconds;
-  }
-
-  // timeout_seconds - computed: false, optional: true, required: false
-  private _timeoutSeconds?: number; 
-  public get timeoutSeconds() {
-    return this.getNumberAttribute('timeout_seconds');
-  }
-  public set timeoutSeconds(value: number) {
-    this._timeoutSeconds = value;
-  }
-  public resetTimeoutSeconds() {
-    this._timeoutSeconds = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get timeoutSecondsInput() {
-    return this._timeoutSeconds;
-  }
-
-  // exec - computed: false, optional: true, required: false
-  private _exec = new VertexAiTrainingPipelineModelToUploadContainerSpecStartupProbeExecOutputReference(this, "exec");
-  public get exec() {
-    return this._exec;
-  }
-  public putExec(value: VertexAiTrainingPipelineModelToUploadContainerSpecStartupProbeExec) {
-    this._exec.internalValue = value;
-  }
-  public resetExec() {
-    this._exec.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get execInput() {
-    return this._exec.internalValue;
-  }
+export function vertexAiTrainingPipelineModelToUploadContainerSpecStartupProbeToHclTerraform(struct?: VertexAiTrainingPipelineModelToUploadContainerSpecHealthProbeOutputReference | VertexAiTrainingPipelineModelToUploadContainerSpecStartupProbe): any {
+  return vertexAiTrainingPipelineModelToUploadContainerSpecHealthProbeToHclTerraform(struct);
 }
 export interface VertexAiTrainingPipelineModelToUploadContainerSpec {
   /**
@@ -2615,10 +2164,10 @@ export function vertexAiTrainingPipelineModelToUploadContainerSpecToTerraform(st
     predict_route: cdktn.stringToTerraform(struct!.predictRoute),
     shared_memory_size_mb: cdktn.stringToTerraform(struct!.sharedMemorySizeMb),
     env: cdktn.listMapper(vertexAiTrainingPipelineModelToUploadContainerSpecEnvToTerraform, true)(struct!.env),
-    grpc_ports: cdktn.listMapper(vertexAiTrainingPipelineModelToUploadContainerSpecGrpcPortsToTerraform, true)(struct!.grpcPorts),
+    grpc_ports: cdktn.listMapper(vertexAiTrainingPipelineModelToUploadContainerSpecPortsToTerraform, true)(struct!.grpcPorts),
     health_probe: vertexAiTrainingPipelineModelToUploadContainerSpecHealthProbeToTerraform(struct!.healthProbe),
     ports: cdktn.listMapper(vertexAiTrainingPipelineModelToUploadContainerSpecPortsToTerraform, true)(struct!.ports),
-    startup_probe: vertexAiTrainingPipelineModelToUploadContainerSpecStartupProbeToTerraform(struct!.startupProbe),
+    startup_probe: vertexAiTrainingPipelineModelToUploadContainerSpecHealthProbeToTerraform(struct!.startupProbe),
   }
 }
 
@@ -2678,10 +2227,10 @@ export function vertexAiTrainingPipelineModelToUploadContainerSpecToHclTerraform
       storageClassType: "VertexAiTrainingPipelineModelToUploadContainerSpecEnvList",
     },
     grpc_ports: {
-      value: cdktn.listMapperHcl(vertexAiTrainingPipelineModelToUploadContainerSpecGrpcPortsToHclTerraform, true)(struct!.grpcPorts),
+      value: cdktn.listMapperHcl(vertexAiTrainingPipelineModelToUploadContainerSpecPortsToHclTerraform, true)(struct!.grpcPorts),
       isBlock: true,
       type: "list",
-      storageClassType: "VertexAiTrainingPipelineModelToUploadContainerSpecGrpcPortsList",
+      storageClassType: "VertexAiTrainingPipelineModelToUploadContainerSpecPortsList",
     },
     health_probe: {
       value: vertexAiTrainingPipelineModelToUploadContainerSpecHealthProbeToHclTerraform(struct!.healthProbe),
@@ -2696,10 +2245,10 @@ export function vertexAiTrainingPipelineModelToUploadContainerSpecToHclTerraform
       storageClassType: "VertexAiTrainingPipelineModelToUploadContainerSpecPortsList",
     },
     startup_probe: {
-      value: vertexAiTrainingPipelineModelToUploadContainerSpecStartupProbeToHclTerraform(struct!.startupProbe),
+      value: vertexAiTrainingPipelineModelToUploadContainerSpecHealthProbeToHclTerraform(struct!.startupProbe),
       isBlock: true,
       type: "list",
-      storageClassType: "VertexAiTrainingPipelineModelToUploadContainerSpecStartupProbeList",
+      storageClassType: "VertexAiTrainingPipelineModelToUploadContainerSpecHealthProbeList",
     },
   };
 
@@ -2931,7 +2480,7 @@ export class VertexAiTrainingPipelineModelToUploadContainerSpecOutputReference e
   }
 
   // grpc_ports - computed: false, optional: true, required: false
-  private _grpcPorts = new VertexAiTrainingPipelineModelToUploadContainerSpecGrpcPortsList(this, "grpc_ports", false);
+  private _grpcPorts = new VertexAiTrainingPipelineModelToUploadContainerSpecPortsList(this, "grpc_ports", false);
   public get grpcPorts() {
     return this._grpcPorts;
   }
@@ -2942,7 +2491,7 @@ export class VertexAiTrainingPipelineModelToUploadContainerSpecOutputReference e
     this._grpcPorts.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get grpcPortsInput() {
+  public get grpcPortsInput(): VertexAiTrainingPipelineModelToUploadContainerSpecGrpcPorts[] | cdktn.IResolvable | undefined {
     return this._grpcPorts.internalValue;
   }
 
@@ -2979,7 +2528,7 @@ export class VertexAiTrainingPipelineModelToUploadContainerSpecOutputReference e
   }
 
   // startup_probe - computed: false, optional: true, required: false
-  private _startupProbe = new VertexAiTrainingPipelineModelToUploadContainerSpecStartupProbeOutputReference(this, "startup_probe");
+  private _startupProbe = new VertexAiTrainingPipelineModelToUploadContainerSpecHealthProbeOutputReference(this, "startup_probe");
   public get startupProbe() {
     return this._startupProbe;
   }
@@ -2990,7 +2539,7 @@ export class VertexAiTrainingPipelineModelToUploadContainerSpecOutputReference e
     this._startupProbe.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get startupProbeInput() {
+  public get startupProbeInput(): VertexAiTrainingPipelineModelToUploadContainerSpecStartupProbe | undefined {
     return this._startupProbe.internalValue;
   }
 }
@@ -3003,79 +2552,12 @@ export interface VertexAiTrainingPipelineModelToUploadEncryptionSpec {
   readonly kmsKeyName: string;
 }
 
-export function vertexAiTrainingPipelineModelToUploadEncryptionSpecToTerraform(struct?: VertexAiTrainingPipelineModelToUploadEncryptionSpecOutputReference | VertexAiTrainingPipelineModelToUploadEncryptionSpec): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    kms_key_name: cdktn.stringToTerraform(struct!.kmsKeyName),
-  }
+export function vertexAiTrainingPipelineModelToUploadEncryptionSpecToTerraform(struct?: VertexAiTrainingPipelineEncryptionSpecOutputReference | VertexAiTrainingPipelineModelToUploadEncryptionSpec): any {
+  return vertexAiTrainingPipelineEncryptionSpecToTerraform(struct);
 }
 
-
-export function vertexAiTrainingPipelineModelToUploadEncryptionSpecToHclTerraform(struct?: VertexAiTrainingPipelineModelToUploadEncryptionSpecOutputReference | VertexAiTrainingPipelineModelToUploadEncryptionSpec): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    kms_key_name: {
-      value: cdktn.stringToHclTerraform(struct!.kmsKeyName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class VertexAiTrainingPipelineModelToUploadEncryptionSpecOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): VertexAiTrainingPipelineModelToUploadEncryptionSpec | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._kmsKeyName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.kmsKeyName = this._kmsKeyName;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: VertexAiTrainingPipelineModelToUploadEncryptionSpec | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._kmsKeyName = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._kmsKeyName = value.kmsKeyName;
-    }
-  }
-
-  // kms_key_name - computed: false, optional: false, required: true
-  private _kmsKeyName?: string; 
-  public get kmsKeyName() {
-    return this.getStringAttribute('kms_key_name');
-  }
-  public set kmsKeyName(value: string) {
-    this._kmsKeyName = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get kmsKeyNameInput() {
-    return this._kmsKeyName;
-  }
+export function vertexAiTrainingPipelineModelToUploadEncryptionSpecToHclTerraform(struct?: VertexAiTrainingPipelineEncryptionSpecOutputReference | VertexAiTrainingPipelineModelToUploadEncryptionSpec): any {
+  return vertexAiTrainingPipelineEncryptionSpecToHclTerraform(struct);
 }
 export interface VertexAiTrainingPipelineModelToUploadExplanationSpec {
   /**
@@ -3268,7 +2750,7 @@ export function vertexAiTrainingPipelineModelToUploadToTerraform(struct?: Vertex
     version_aliases: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.versionAliases),
     version_description: cdktn.stringToTerraform(struct!.versionDescription),
     container_spec: vertexAiTrainingPipelineModelToUploadContainerSpecToTerraform(struct!.containerSpec),
-    encryption_spec: vertexAiTrainingPipelineModelToUploadEncryptionSpecToTerraform(struct!.encryptionSpec),
+    encryption_spec: vertexAiTrainingPipelineEncryptionSpecToTerraform(struct!.encryptionSpec),
     explanation_spec: vertexAiTrainingPipelineModelToUploadExplanationSpecToTerraform(struct!.explanationSpec),
   }
 }
@@ -3323,10 +2805,10 @@ export function vertexAiTrainingPipelineModelToUploadToHclTerraform(struct?: Ver
       storageClassType: "VertexAiTrainingPipelineModelToUploadContainerSpecList",
     },
     encryption_spec: {
-      value: vertexAiTrainingPipelineModelToUploadEncryptionSpecToHclTerraform(struct!.encryptionSpec),
+      value: vertexAiTrainingPipelineEncryptionSpecToHclTerraform(struct!.encryptionSpec),
       isBlock: true,
       type: "list",
-      storageClassType: "VertexAiTrainingPipelineModelToUploadEncryptionSpecList",
+      storageClassType: "VertexAiTrainingPipelineEncryptionSpecList",
     },
     explanation_spec: {
       value: vertexAiTrainingPipelineModelToUploadExplanationSpecToHclTerraform(struct!.explanationSpec),
@@ -3535,7 +3017,7 @@ export class VertexAiTrainingPipelineModelToUploadOutputReference extends cdktn.
   }
 
   // encryption_spec - computed: false, optional: true, required: false
-  private _encryptionSpec = new VertexAiTrainingPipelineModelToUploadEncryptionSpecOutputReference(this, "encryption_spec");
+  private _encryptionSpec = new VertexAiTrainingPipelineEncryptionSpecOutputReference(this, "encryption_spec");
   public get encryptionSpec() {
     return this._encryptionSpec;
   }
@@ -3546,7 +3028,7 @@ export class VertexAiTrainingPipelineModelToUploadOutputReference extends cdktn.
     this._encryptionSpec.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get encryptionSpecInput() {
+  public get encryptionSpecInput(): VertexAiTrainingPipelineModelToUploadEncryptionSpec | undefined {
     return this._encryptionSpec.internalValue;
   }
 

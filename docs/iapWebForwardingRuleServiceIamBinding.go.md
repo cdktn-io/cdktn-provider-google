@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.iapWebForwardingRuleServiceIamBinding.IapWebForwardingRuleServiceIamBinding.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/iapwebforwardingruleserviceiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/iap/v23/iapwebforwardingruleserviceiambinding"
 
 iapwebforwardingruleserviceiambinding.NewIapWebForwardingRuleServiceIamBinding(scope Construct, id *string, config IapWebForwardingRuleServiceIamBindingConfig) IapWebForwardingRuleServiceIamBinding
 ```
@@ -469,7 +469,7 @@ func ResetProject()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.iapWebForwardingRuleServiceIamBinding.IapWebForwardingRuleServiceIamBinding.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/iapwebforwardingruleserviceiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/iap/v23/iapwebforwardingruleserviceiambinding"
 
 iapwebforwardingruleserviceiambinding.IapWebForwardingRuleServiceIamBinding_IsConstruct(x interface{}) *bool
 ```
@@ -501,7 +501,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.iapWebForwardingRuleServiceIamBinding.IapWebForwardingRuleServiceIamBinding.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/iapwebforwardingruleserviceiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/iap/v23/iapwebforwardingruleserviceiambinding"
 
 iapwebforwardingruleserviceiambinding.IapWebForwardingRuleServiceIamBinding_IsTerraformElement(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ iapwebforwardingruleserviceiambinding.IapWebForwardingRuleServiceIamBinding_IsTe
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.iapWebForwardingRuleServiceIamBinding.IapWebForwardingRuleServiceIamBinding.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/iapwebforwardingruleserviceiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/iap/v23/iapwebforwardingruleserviceiambinding"
 
 iapwebforwardingruleserviceiambinding.IapWebForwardingRuleServiceIamBinding_IsTerraformResource(x interface{}) *bool
 ```
@@ -529,7 +529,7 @@ iapwebforwardingruleserviceiambinding.IapWebForwardingRuleServiceIamBinding_IsTe
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.iapWebForwardingRuleServiceIamBinding.IapWebForwardingRuleServiceIamBinding.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/iapwebforwardingruleserviceiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/iap/v23/iapwebforwardingruleserviceiambinding"
 
 iapwebforwardingruleserviceiambinding.IapWebForwardingRuleServiceIamBinding_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -901,7 +901,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.iapWebForwardingRuleServiceIamBinding.IapWebForwardingRuleServiceIamBindingCondition.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/iapwebforwardingruleserviceiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/iap/v23/iapwebforwardingruleserviceiambinding"
 
 &iapwebforwardingruleserviceiambinding.IapWebForwardingRuleServiceIamBindingCondition {
 	Expression: *string,
@@ -961,7 +961,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.iapWebForwardingRuleServiceIamBinding.IapWebForwardingRuleServiceIamBindingConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/iapwebforwardingruleserviceiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/iap/v23/iapwebforwardingruleserviceiambinding"
 
 &iapwebforwardingruleserviceiambinding.IapWebForwardingRuleServiceIamBindingConfig {
 	Connection: interface{},
@@ -974,7 +974,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/iapwebforwarding
 	ForwardingRuleServiceName: *string,
 	Members: *[]*string,
 	Role: *string,
-	Condition: github.com/cdktn-io/cdktn-provider-google-go/google/v22.iapWebForwardingRuleServiceIamBinding.IapWebForwardingRuleServiceIamBindingCondition,
+	Condition: github.com/cdktn-io/cdktn-provider-google-go/iap/v23.iapWebForwardingRuleServiceIamBinding.IapWebForwardingRuleServiceIamBindingCondition,
 	Id: *string,
 	Project: *string,
 }
@@ -1154,7 +1154,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.iapWebForwardingRuleServiceIamBinding.IapWebForwardingRuleServiceIamBindingConditionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/iapwebforwardingruleserviceiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/iap/v23/iapwebforwardingruleserviceiambinding"
 
 iapwebforwardingruleserviceiambinding.NewIapWebForwardingRuleServiceIamBindingConditionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) IapWebForwardingRuleServiceIamBindingConditionOutputReference
 ```

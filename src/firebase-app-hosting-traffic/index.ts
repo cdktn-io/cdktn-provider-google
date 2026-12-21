@@ -373,136 +373,11 @@ export interface FirebaseAppHostingTrafficRolloutPolicyRequiredPaths {
 }
 
 export function firebaseAppHostingTrafficRolloutPolicyRequiredPathsToTerraform(struct?: FirebaseAppHostingTrafficRolloutPolicyRequiredPaths | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    pattern: cdktn.stringToTerraform(struct!.pattern),
-    type: cdktn.stringToTerraform(struct!.type),
-  }
+  return firebaseAppHostingTrafficRolloutPolicyIgnoredPathsToTerraform(struct);
 }
-
 
 export function firebaseAppHostingTrafficRolloutPolicyRequiredPathsToHclTerraform(struct?: FirebaseAppHostingTrafficRolloutPolicyRequiredPaths | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    pattern: {
-      value: cdktn.stringToHclTerraform(struct!.pattern),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    type: {
-      value: cdktn.stringToHclTerraform(struct!.type),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class FirebaseAppHostingTrafficRolloutPolicyRequiredPathsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): FirebaseAppHostingTrafficRolloutPolicyRequiredPaths | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._pattern !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.pattern = this._pattern;
-    }
-    if (this._type !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.type = this._type;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: FirebaseAppHostingTrafficRolloutPolicyRequiredPaths | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._pattern = undefined;
-      this._type = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._pattern = value.pattern;
-      this._type = value.type;
-    }
-  }
-
-  // pattern - computed: false, optional: false, required: true
-  private _pattern?: string; 
-  public get pattern() {
-    return this.getStringAttribute('pattern');
-  }
-  public set pattern(value: string) {
-    this._pattern = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get patternInput() {
-    return this._pattern;
-  }
-
-  // type - computed: false, optional: false, required: true
-  private _type?: string; 
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-  public set type(value: string) {
-    this._type = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typeInput() {
-    return this._type;
-  }
-}
-
-export class FirebaseAppHostingTrafficRolloutPolicyRequiredPathsList extends cdktn.ComplexList {
-  public internalValue? : FirebaseAppHostingTrafficRolloutPolicyRequiredPaths[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): FirebaseAppHostingTrafficRolloutPolicyRequiredPathsOutputReference {
-    return new FirebaseAppHostingTrafficRolloutPolicyRequiredPathsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return firebaseAppHostingTrafficRolloutPolicyIgnoredPathsToHclTerraform(struct);
 }
 export interface FirebaseAppHostingTrafficRolloutPolicy {
   /**
@@ -541,7 +416,7 @@ export function firebaseAppHostingTrafficRolloutPolicyToTerraform(struct?: Fireb
     codebase_branch: cdktn.stringToTerraform(struct!.codebaseBranch),
     disabled: cdktn.booleanToTerraform(struct!.disabled),
     ignored_paths: cdktn.listMapper(firebaseAppHostingTrafficRolloutPolicyIgnoredPathsToTerraform, true)(struct!.ignoredPaths),
-    required_paths: cdktn.listMapper(firebaseAppHostingTrafficRolloutPolicyRequiredPathsToTerraform, true)(struct!.requiredPaths),
+    required_paths: cdktn.listMapper(firebaseAppHostingTrafficRolloutPolicyIgnoredPathsToTerraform, true)(struct!.requiredPaths),
   }
 }
 
@@ -571,10 +446,10 @@ export function firebaseAppHostingTrafficRolloutPolicyToHclTerraform(struct?: Fi
       storageClassType: "FirebaseAppHostingTrafficRolloutPolicyIgnoredPathsList",
     },
     required_paths: {
-      value: cdktn.listMapperHcl(firebaseAppHostingTrafficRolloutPolicyRequiredPathsToHclTerraform, true)(struct!.requiredPaths),
+      value: cdktn.listMapperHcl(firebaseAppHostingTrafficRolloutPolicyIgnoredPathsToHclTerraform, true)(struct!.requiredPaths),
       isBlock: true,
       type: "list",
-      storageClassType: "FirebaseAppHostingTrafficRolloutPolicyRequiredPathsList",
+      storageClassType: "FirebaseAppHostingTrafficRolloutPolicyIgnoredPathsList",
     },
   };
 
@@ -686,7 +561,7 @@ export class FirebaseAppHostingTrafficRolloutPolicyOutputReference extends cdktn
   }
 
   // required_paths - computed: false, optional: true, required: false
-  private _requiredPaths = new FirebaseAppHostingTrafficRolloutPolicyRequiredPathsList(this, "required_paths", false);
+  private _requiredPaths = new FirebaseAppHostingTrafficRolloutPolicyIgnoredPathsList(this, "required_paths", false);
   public get requiredPaths() {
     return this._requiredPaths;
   }
@@ -697,7 +572,7 @@ export class FirebaseAppHostingTrafficRolloutPolicyOutputReference extends cdktn
     this._requiredPaths.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get requiredPathsInput() {
+  public get requiredPathsInput(): FirebaseAppHostingTrafficRolloutPolicyRequiredPaths[] | cdktn.IResolvable | undefined {
     return this._requiredPaths.internalValue;
   }
 }

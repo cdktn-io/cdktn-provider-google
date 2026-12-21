@@ -332,79 +332,12 @@ export interface AgentRegistryBindingTarget {
   readonly identifier: string;
 }
 
-export function agentRegistryBindingTargetToTerraform(struct?: AgentRegistryBindingTargetOutputReference | AgentRegistryBindingTarget): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    identifier: cdktn.stringToTerraform(struct!.identifier),
-  }
+export function agentRegistryBindingTargetToTerraform(struct?: AgentRegistryBindingSourceOutputReference | AgentRegistryBindingTarget): any {
+  return agentRegistryBindingSourceToTerraform(struct);
 }
 
-
-export function agentRegistryBindingTargetToHclTerraform(struct?: AgentRegistryBindingTargetOutputReference | AgentRegistryBindingTarget): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    identifier: {
-      value: cdktn.stringToHclTerraform(struct!.identifier),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AgentRegistryBindingTargetOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): AgentRegistryBindingTarget | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._identifier !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.identifier = this._identifier;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AgentRegistryBindingTarget | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._identifier = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._identifier = value.identifier;
-    }
-  }
-
-  // identifier - computed: false, optional: false, required: true
-  private _identifier?: string; 
-  public get identifier() {
-    return this.getStringAttribute('identifier');
-  }
-  public set identifier(value: string) {
-    this._identifier = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get identifierInput() {
-    return this._identifier;
-  }
+export function agentRegistryBindingTargetToHclTerraform(struct?: AgentRegistryBindingSourceOutputReference | AgentRegistryBindingTarget): any {
+  return agentRegistryBindingSourceToHclTerraform(struct);
 }
 export interface AgentRegistryBindingTimeouts {
   /**
@@ -786,7 +719,7 @@ export class AgentRegistryBinding extends cdktn.TerraformResource {
   }
 
   // target - computed: false, optional: false, required: true
-  private _target = new AgentRegistryBindingTargetOutputReference(this, "target");
+  private _target = new AgentRegistryBindingSourceOutputReference(this, "target");
   public get target() {
     return this._target;
   }
@@ -794,7 +727,7 @@ export class AgentRegistryBinding extends cdktn.TerraformResource {
     this._target.internalValue = value;
   }
   // Temporarily expose input value. Use with caution.
-  public get targetInput() {
+  public get targetInput(): AgentRegistryBindingTarget | undefined {
     return this._target.internalValue;
   }
 
@@ -829,7 +762,7 @@ export class AgentRegistryBinding extends cdktn.TerraformResource {
       project: cdktn.stringToTerraform(this._project),
       auth_provider_binding: agentRegistryBindingAuthProviderBindingToTerraform(this._authProviderBinding.internalValue),
       source: agentRegistryBindingSourceToTerraform(this._source.internalValue),
-      target: agentRegistryBindingTargetToTerraform(this._target.internalValue),
+      target: agentRegistryBindingSourceToTerraform(this._target.internalValue),
       timeouts: agentRegistryBindingTimeoutsToTerraform(this._timeouts.internalValue),
     };
   }
@@ -891,10 +824,10 @@ export class AgentRegistryBinding extends cdktn.TerraformResource {
         storageClassType: "AgentRegistryBindingSourceList",
       },
       target: {
-        value: agentRegistryBindingTargetToHclTerraform(this._target.internalValue),
+        value: agentRegistryBindingSourceToHclTerraform(this._target.internalValue),
         isBlock: true,
         type: "list",
-        storageClassType: "AgentRegistryBindingTargetList",
+        storageClassType: "AgentRegistryBindingSourceList",
       },
       timeouts: {
         value: agentRegistryBindingTimeoutsToHclTerraform(this._timeouts.internalValue),

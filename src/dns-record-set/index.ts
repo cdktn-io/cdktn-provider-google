@@ -120,272 +120,11 @@ export interface DnsRecordSetRoutingPolicyGeoHealthCheckedTargetsInternalLoadBal
 }
 
 export function dnsRecordSetRoutingPolicyGeoHealthCheckedTargetsInternalLoadBalancersToTerraform(struct?: DnsRecordSetRoutingPolicyGeoHealthCheckedTargetsInternalLoadBalancers | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    ip_address: cdktn.stringToTerraform(struct!.ipAddress),
-    ip_protocol: cdktn.stringToTerraform(struct!.ipProtocol),
-    load_balancer_type: cdktn.stringToTerraform(struct!.loadBalancerType),
-    network_url: cdktn.stringToTerraform(struct!.networkUrl),
-    port: cdktn.stringToTerraform(struct!.port),
-    project: cdktn.stringToTerraform(struct!.project),
-    region: cdktn.stringToTerraform(struct!.region),
-  }
+  return dnsRecordSetRoutingPolicyPrimaryBackupPrimaryInternalLoadBalancersToTerraform(struct);
 }
-
 
 export function dnsRecordSetRoutingPolicyGeoHealthCheckedTargetsInternalLoadBalancersToHclTerraform(struct?: DnsRecordSetRoutingPolicyGeoHealthCheckedTargetsInternalLoadBalancers | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    ip_address: {
-      value: cdktn.stringToHclTerraform(struct!.ipAddress),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    ip_protocol: {
-      value: cdktn.stringToHclTerraform(struct!.ipProtocol),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    load_balancer_type: {
-      value: cdktn.stringToHclTerraform(struct!.loadBalancerType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    network_url: {
-      value: cdktn.stringToHclTerraform(struct!.networkUrl),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    port: {
-      value: cdktn.stringToHclTerraform(struct!.port),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    project: {
-      value: cdktn.stringToHclTerraform(struct!.project),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    region: {
-      value: cdktn.stringToHclTerraform(struct!.region),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DnsRecordSetRoutingPolicyGeoHealthCheckedTargetsInternalLoadBalancersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DnsRecordSetRoutingPolicyGeoHealthCheckedTargetsInternalLoadBalancers | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._ipAddress !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.ipAddress = this._ipAddress;
-    }
-    if (this._ipProtocol !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.ipProtocol = this._ipProtocol;
-    }
-    if (this._loadBalancerType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.loadBalancerType = this._loadBalancerType;
-    }
-    if (this._networkUrl !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.networkUrl = this._networkUrl;
-    }
-    if (this._port !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.port = this._port;
-    }
-    if (this._project !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.project = this._project;
-    }
-    if (this._region !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.region = this._region;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DnsRecordSetRoutingPolicyGeoHealthCheckedTargetsInternalLoadBalancers | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._ipAddress = undefined;
-      this._ipProtocol = undefined;
-      this._loadBalancerType = undefined;
-      this._networkUrl = undefined;
-      this._port = undefined;
-      this._project = undefined;
-      this._region = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._ipAddress = value.ipAddress;
-      this._ipProtocol = value.ipProtocol;
-      this._loadBalancerType = value.loadBalancerType;
-      this._networkUrl = value.networkUrl;
-      this._port = value.port;
-      this._project = value.project;
-      this._region = value.region;
-    }
-  }
-
-  // ip_address - computed: false, optional: false, required: true
-  private _ipAddress?: string; 
-  public get ipAddress() {
-    return this.getStringAttribute('ip_address');
-  }
-  public set ipAddress(value: string) {
-    this._ipAddress = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get ipAddressInput() {
-    return this._ipAddress;
-  }
-
-  // ip_protocol - computed: false, optional: false, required: true
-  private _ipProtocol?: string; 
-  public get ipProtocol() {
-    return this.getStringAttribute('ip_protocol');
-  }
-  public set ipProtocol(value: string) {
-    this._ipProtocol = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get ipProtocolInput() {
-    return this._ipProtocol;
-  }
-
-  // load_balancer_type - computed: false, optional: true, required: false
-  private _loadBalancerType?: string; 
-  public get loadBalancerType() {
-    return this.getStringAttribute('load_balancer_type');
-  }
-  public set loadBalancerType(value: string) {
-    this._loadBalancerType = value;
-  }
-  public resetLoadBalancerType() {
-    this._loadBalancerType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get loadBalancerTypeInput() {
-    return this._loadBalancerType;
-  }
-
-  // network_url - computed: false, optional: false, required: true
-  private _networkUrl?: string; 
-  public get networkUrl() {
-    return this.getStringAttribute('network_url');
-  }
-  public set networkUrl(value: string) {
-    this._networkUrl = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get networkUrlInput() {
-    return this._networkUrl;
-  }
-
-  // port - computed: false, optional: false, required: true
-  private _port?: string; 
-  public get port() {
-    return this.getStringAttribute('port');
-  }
-  public set port(value: string) {
-    this._port = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get portInput() {
-    return this._port;
-  }
-
-  // project - computed: false, optional: false, required: true
-  private _project?: string; 
-  public get project() {
-    return this.getStringAttribute('project');
-  }
-  public set project(value: string) {
-    this._project = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get projectInput() {
-    return this._project;
-  }
-
-  // region - computed: false, optional: true, required: false
-  private _region?: string; 
-  public get region() {
-    return this.getStringAttribute('region');
-  }
-  public set region(value: string) {
-    this._region = value;
-  }
-  public resetRegion() {
-    this._region = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get regionInput() {
-    return this._region;
-  }
-}
-
-export class DnsRecordSetRoutingPolicyGeoHealthCheckedTargetsInternalLoadBalancersList extends cdktn.ComplexList {
-  public internalValue? : DnsRecordSetRoutingPolicyGeoHealthCheckedTargetsInternalLoadBalancers[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DnsRecordSetRoutingPolicyGeoHealthCheckedTargetsInternalLoadBalancersOutputReference {
-    return new DnsRecordSetRoutingPolicyGeoHealthCheckedTargetsInternalLoadBalancersOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dnsRecordSetRoutingPolicyPrimaryBackupPrimaryInternalLoadBalancersToHclTerraform(struct);
 }
 export interface DnsRecordSetRoutingPolicyGeoHealthCheckedTargets {
   /**
@@ -402,111 +141,12 @@ export interface DnsRecordSetRoutingPolicyGeoHealthCheckedTargets {
   readonly internalLoadBalancers?: DnsRecordSetRoutingPolicyGeoHealthCheckedTargetsInternalLoadBalancers[] | cdktn.IResolvable;
 }
 
-export function dnsRecordSetRoutingPolicyGeoHealthCheckedTargetsToTerraform(struct?: DnsRecordSetRoutingPolicyGeoHealthCheckedTargetsOutputReference | DnsRecordSetRoutingPolicyGeoHealthCheckedTargets): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    external_endpoints: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.externalEndpoints),
-    internal_load_balancers: cdktn.listMapper(dnsRecordSetRoutingPolicyGeoHealthCheckedTargetsInternalLoadBalancersToTerraform, true)(struct!.internalLoadBalancers),
-  }
+export function dnsRecordSetRoutingPolicyGeoHealthCheckedTargetsToTerraform(struct?: DnsRecordSetRoutingPolicyPrimaryBackupPrimaryOutputReference | DnsRecordSetRoutingPolicyGeoHealthCheckedTargets): any {
+  return dnsRecordSetRoutingPolicyPrimaryBackupPrimaryToTerraform(struct);
 }
 
-
-export function dnsRecordSetRoutingPolicyGeoHealthCheckedTargetsToHclTerraform(struct?: DnsRecordSetRoutingPolicyGeoHealthCheckedTargetsOutputReference | DnsRecordSetRoutingPolicyGeoHealthCheckedTargets): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    external_endpoints: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.externalEndpoints),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    internal_load_balancers: {
-      value: cdktn.listMapperHcl(dnsRecordSetRoutingPolicyGeoHealthCheckedTargetsInternalLoadBalancersToHclTerraform, true)(struct!.internalLoadBalancers),
-      isBlock: true,
-      type: "list",
-      storageClassType: "DnsRecordSetRoutingPolicyGeoHealthCheckedTargetsInternalLoadBalancersList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DnsRecordSetRoutingPolicyGeoHealthCheckedTargetsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DnsRecordSetRoutingPolicyGeoHealthCheckedTargets | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._externalEndpoints !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.externalEndpoints = this._externalEndpoints;
-    }
-    if (this._internalLoadBalancers?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.internalLoadBalancers = this._internalLoadBalancers?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DnsRecordSetRoutingPolicyGeoHealthCheckedTargets | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._externalEndpoints = undefined;
-      this._internalLoadBalancers.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._externalEndpoints = value.externalEndpoints;
-      this._internalLoadBalancers.internalValue = value.internalLoadBalancers;
-    }
-  }
-
-  // external_endpoints - computed: false, optional: true, required: false
-  private _externalEndpoints?: string[]; 
-  public get externalEndpoints() {
-    return this.getListAttribute('external_endpoints');
-  }
-  public set externalEndpoints(value: string[]) {
-    this._externalEndpoints = value;
-  }
-  public resetExternalEndpoints() {
-    this._externalEndpoints = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get externalEndpointsInput() {
-    return this._externalEndpoints;
-  }
-
-  // internal_load_balancers - computed: false, optional: true, required: false
-  private _internalLoadBalancers = new DnsRecordSetRoutingPolicyGeoHealthCheckedTargetsInternalLoadBalancersList(this, "internal_load_balancers", false);
-  public get internalLoadBalancers() {
-    return this._internalLoadBalancers;
-  }
-  public putInternalLoadBalancers(value: DnsRecordSetRoutingPolicyGeoHealthCheckedTargetsInternalLoadBalancers[] | cdktn.IResolvable) {
-    this._internalLoadBalancers.internalValue = value;
-  }
-  public resetInternalLoadBalancers() {
-    this._internalLoadBalancers.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get internalLoadBalancersInput() {
-    return this._internalLoadBalancers.internalValue;
-  }
+export function dnsRecordSetRoutingPolicyGeoHealthCheckedTargetsToHclTerraform(struct?: DnsRecordSetRoutingPolicyPrimaryBackupPrimaryOutputReference | DnsRecordSetRoutingPolicyGeoHealthCheckedTargets): any {
+  return dnsRecordSetRoutingPolicyPrimaryBackupPrimaryToHclTerraform(struct);
 }
 export interface DnsRecordSetRoutingPolicyGeo {
   /**
@@ -535,7 +175,7 @@ export function dnsRecordSetRoutingPolicyGeoToTerraform(struct?: DnsRecordSetRou
   return {
     location: cdktn.stringToTerraform(struct!.location),
     rrdatas: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.rrdatas),
-    health_checked_targets: dnsRecordSetRoutingPolicyGeoHealthCheckedTargetsToTerraform(struct!.healthCheckedTargets),
+    health_checked_targets: dnsRecordSetRoutingPolicyPrimaryBackupPrimaryToTerraform(struct!.healthCheckedTargets),
   }
 }
 
@@ -559,10 +199,10 @@ export function dnsRecordSetRoutingPolicyGeoToHclTerraform(struct?: DnsRecordSet
       storageClassType: "stringList",
     },
     health_checked_targets: {
-      value: dnsRecordSetRoutingPolicyGeoHealthCheckedTargetsToHclTerraform(struct!.healthCheckedTargets),
+      value: dnsRecordSetRoutingPolicyPrimaryBackupPrimaryToHclTerraform(struct!.healthCheckedTargets),
       isBlock: true,
       type: "list",
-      storageClassType: "DnsRecordSetRoutingPolicyGeoHealthCheckedTargetsList",
+      storageClassType: "DnsRecordSetRoutingPolicyPrimaryBackupPrimaryList",
     },
   };
 
@@ -656,7 +296,7 @@ export class DnsRecordSetRoutingPolicyGeoOutputReference extends cdktn.ComplexOb
   }
 
   // health_checked_targets - computed: false, optional: true, required: false
-  private _healthCheckedTargets = new DnsRecordSetRoutingPolicyGeoHealthCheckedTargetsOutputReference(this, "health_checked_targets");
+  private _healthCheckedTargets = new DnsRecordSetRoutingPolicyPrimaryBackupPrimaryOutputReference(this, "health_checked_targets");
   public get healthCheckedTargets() {
     return this._healthCheckedTargets;
   }
@@ -667,7 +307,7 @@ export class DnsRecordSetRoutingPolicyGeoOutputReference extends cdktn.ComplexOb
     this._healthCheckedTargets.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get healthCheckedTargetsInput() {
+  public get healthCheckedTargetsInput(): DnsRecordSetRoutingPolicyGeoHealthCheckedTargets | undefined {
     return this._healthCheckedTargets.internalValue;
   }
 }
@@ -737,272 +377,11 @@ export interface DnsRecordSetRoutingPolicyPrimaryBackupBackupGeoHealthCheckedTar
 }
 
 export function dnsRecordSetRoutingPolicyPrimaryBackupBackupGeoHealthCheckedTargetsInternalLoadBalancersToTerraform(struct?: DnsRecordSetRoutingPolicyPrimaryBackupBackupGeoHealthCheckedTargetsInternalLoadBalancers | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    ip_address: cdktn.stringToTerraform(struct!.ipAddress),
-    ip_protocol: cdktn.stringToTerraform(struct!.ipProtocol),
-    load_balancer_type: cdktn.stringToTerraform(struct!.loadBalancerType),
-    network_url: cdktn.stringToTerraform(struct!.networkUrl),
-    port: cdktn.stringToTerraform(struct!.port),
-    project: cdktn.stringToTerraform(struct!.project),
-    region: cdktn.stringToTerraform(struct!.region),
-  }
+  return dnsRecordSetRoutingPolicyPrimaryBackupPrimaryInternalLoadBalancersToTerraform(struct);
 }
-
 
 export function dnsRecordSetRoutingPolicyPrimaryBackupBackupGeoHealthCheckedTargetsInternalLoadBalancersToHclTerraform(struct?: DnsRecordSetRoutingPolicyPrimaryBackupBackupGeoHealthCheckedTargetsInternalLoadBalancers | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    ip_address: {
-      value: cdktn.stringToHclTerraform(struct!.ipAddress),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    ip_protocol: {
-      value: cdktn.stringToHclTerraform(struct!.ipProtocol),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    load_balancer_type: {
-      value: cdktn.stringToHclTerraform(struct!.loadBalancerType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    network_url: {
-      value: cdktn.stringToHclTerraform(struct!.networkUrl),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    port: {
-      value: cdktn.stringToHclTerraform(struct!.port),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    project: {
-      value: cdktn.stringToHclTerraform(struct!.project),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    region: {
-      value: cdktn.stringToHclTerraform(struct!.region),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DnsRecordSetRoutingPolicyPrimaryBackupBackupGeoHealthCheckedTargetsInternalLoadBalancersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DnsRecordSetRoutingPolicyPrimaryBackupBackupGeoHealthCheckedTargetsInternalLoadBalancers | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._ipAddress !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.ipAddress = this._ipAddress;
-    }
-    if (this._ipProtocol !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.ipProtocol = this._ipProtocol;
-    }
-    if (this._loadBalancerType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.loadBalancerType = this._loadBalancerType;
-    }
-    if (this._networkUrl !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.networkUrl = this._networkUrl;
-    }
-    if (this._port !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.port = this._port;
-    }
-    if (this._project !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.project = this._project;
-    }
-    if (this._region !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.region = this._region;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DnsRecordSetRoutingPolicyPrimaryBackupBackupGeoHealthCheckedTargetsInternalLoadBalancers | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._ipAddress = undefined;
-      this._ipProtocol = undefined;
-      this._loadBalancerType = undefined;
-      this._networkUrl = undefined;
-      this._port = undefined;
-      this._project = undefined;
-      this._region = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._ipAddress = value.ipAddress;
-      this._ipProtocol = value.ipProtocol;
-      this._loadBalancerType = value.loadBalancerType;
-      this._networkUrl = value.networkUrl;
-      this._port = value.port;
-      this._project = value.project;
-      this._region = value.region;
-    }
-  }
-
-  // ip_address - computed: false, optional: false, required: true
-  private _ipAddress?: string; 
-  public get ipAddress() {
-    return this.getStringAttribute('ip_address');
-  }
-  public set ipAddress(value: string) {
-    this._ipAddress = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get ipAddressInput() {
-    return this._ipAddress;
-  }
-
-  // ip_protocol - computed: false, optional: false, required: true
-  private _ipProtocol?: string; 
-  public get ipProtocol() {
-    return this.getStringAttribute('ip_protocol');
-  }
-  public set ipProtocol(value: string) {
-    this._ipProtocol = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get ipProtocolInput() {
-    return this._ipProtocol;
-  }
-
-  // load_balancer_type - computed: false, optional: true, required: false
-  private _loadBalancerType?: string; 
-  public get loadBalancerType() {
-    return this.getStringAttribute('load_balancer_type');
-  }
-  public set loadBalancerType(value: string) {
-    this._loadBalancerType = value;
-  }
-  public resetLoadBalancerType() {
-    this._loadBalancerType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get loadBalancerTypeInput() {
-    return this._loadBalancerType;
-  }
-
-  // network_url - computed: false, optional: false, required: true
-  private _networkUrl?: string; 
-  public get networkUrl() {
-    return this.getStringAttribute('network_url');
-  }
-  public set networkUrl(value: string) {
-    this._networkUrl = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get networkUrlInput() {
-    return this._networkUrl;
-  }
-
-  // port - computed: false, optional: false, required: true
-  private _port?: string; 
-  public get port() {
-    return this.getStringAttribute('port');
-  }
-  public set port(value: string) {
-    this._port = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get portInput() {
-    return this._port;
-  }
-
-  // project - computed: false, optional: false, required: true
-  private _project?: string; 
-  public get project() {
-    return this.getStringAttribute('project');
-  }
-  public set project(value: string) {
-    this._project = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get projectInput() {
-    return this._project;
-  }
-
-  // region - computed: false, optional: true, required: false
-  private _region?: string; 
-  public get region() {
-    return this.getStringAttribute('region');
-  }
-  public set region(value: string) {
-    this._region = value;
-  }
-  public resetRegion() {
-    this._region = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get regionInput() {
-    return this._region;
-  }
-}
-
-export class DnsRecordSetRoutingPolicyPrimaryBackupBackupGeoHealthCheckedTargetsInternalLoadBalancersList extends cdktn.ComplexList {
-  public internalValue? : DnsRecordSetRoutingPolicyPrimaryBackupBackupGeoHealthCheckedTargetsInternalLoadBalancers[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DnsRecordSetRoutingPolicyPrimaryBackupBackupGeoHealthCheckedTargetsInternalLoadBalancersOutputReference {
-    return new DnsRecordSetRoutingPolicyPrimaryBackupBackupGeoHealthCheckedTargetsInternalLoadBalancersOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dnsRecordSetRoutingPolicyPrimaryBackupPrimaryInternalLoadBalancersToHclTerraform(struct);
 }
 export interface DnsRecordSetRoutingPolicyPrimaryBackupBackupGeoHealthCheckedTargets {
   /**
@@ -1019,111 +398,12 @@ export interface DnsRecordSetRoutingPolicyPrimaryBackupBackupGeoHealthCheckedTar
   readonly internalLoadBalancers?: DnsRecordSetRoutingPolicyPrimaryBackupBackupGeoHealthCheckedTargetsInternalLoadBalancers[] | cdktn.IResolvable;
 }
 
-export function dnsRecordSetRoutingPolicyPrimaryBackupBackupGeoHealthCheckedTargetsToTerraform(struct?: DnsRecordSetRoutingPolicyPrimaryBackupBackupGeoHealthCheckedTargetsOutputReference | DnsRecordSetRoutingPolicyPrimaryBackupBackupGeoHealthCheckedTargets): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    external_endpoints: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.externalEndpoints),
-    internal_load_balancers: cdktn.listMapper(dnsRecordSetRoutingPolicyPrimaryBackupBackupGeoHealthCheckedTargetsInternalLoadBalancersToTerraform, true)(struct!.internalLoadBalancers),
-  }
+export function dnsRecordSetRoutingPolicyPrimaryBackupBackupGeoHealthCheckedTargetsToTerraform(struct?: DnsRecordSetRoutingPolicyPrimaryBackupPrimaryOutputReference | DnsRecordSetRoutingPolicyPrimaryBackupBackupGeoHealthCheckedTargets): any {
+  return dnsRecordSetRoutingPolicyPrimaryBackupPrimaryToTerraform(struct);
 }
 
-
-export function dnsRecordSetRoutingPolicyPrimaryBackupBackupGeoHealthCheckedTargetsToHclTerraform(struct?: DnsRecordSetRoutingPolicyPrimaryBackupBackupGeoHealthCheckedTargetsOutputReference | DnsRecordSetRoutingPolicyPrimaryBackupBackupGeoHealthCheckedTargets): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    external_endpoints: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.externalEndpoints),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    internal_load_balancers: {
-      value: cdktn.listMapperHcl(dnsRecordSetRoutingPolicyPrimaryBackupBackupGeoHealthCheckedTargetsInternalLoadBalancersToHclTerraform, true)(struct!.internalLoadBalancers),
-      isBlock: true,
-      type: "list",
-      storageClassType: "DnsRecordSetRoutingPolicyPrimaryBackupBackupGeoHealthCheckedTargetsInternalLoadBalancersList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DnsRecordSetRoutingPolicyPrimaryBackupBackupGeoHealthCheckedTargetsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DnsRecordSetRoutingPolicyPrimaryBackupBackupGeoHealthCheckedTargets | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._externalEndpoints !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.externalEndpoints = this._externalEndpoints;
-    }
-    if (this._internalLoadBalancers?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.internalLoadBalancers = this._internalLoadBalancers?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DnsRecordSetRoutingPolicyPrimaryBackupBackupGeoHealthCheckedTargets | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._externalEndpoints = undefined;
-      this._internalLoadBalancers.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._externalEndpoints = value.externalEndpoints;
-      this._internalLoadBalancers.internalValue = value.internalLoadBalancers;
-    }
-  }
-
-  // external_endpoints - computed: false, optional: true, required: false
-  private _externalEndpoints?: string[]; 
-  public get externalEndpoints() {
-    return this.getListAttribute('external_endpoints');
-  }
-  public set externalEndpoints(value: string[]) {
-    this._externalEndpoints = value;
-  }
-  public resetExternalEndpoints() {
-    this._externalEndpoints = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get externalEndpointsInput() {
-    return this._externalEndpoints;
-  }
-
-  // internal_load_balancers - computed: false, optional: true, required: false
-  private _internalLoadBalancers = new DnsRecordSetRoutingPolicyPrimaryBackupBackupGeoHealthCheckedTargetsInternalLoadBalancersList(this, "internal_load_balancers", false);
-  public get internalLoadBalancers() {
-    return this._internalLoadBalancers;
-  }
-  public putInternalLoadBalancers(value: DnsRecordSetRoutingPolicyPrimaryBackupBackupGeoHealthCheckedTargetsInternalLoadBalancers[] | cdktn.IResolvable) {
-    this._internalLoadBalancers.internalValue = value;
-  }
-  public resetInternalLoadBalancers() {
-    this._internalLoadBalancers.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get internalLoadBalancersInput() {
-    return this._internalLoadBalancers.internalValue;
-  }
+export function dnsRecordSetRoutingPolicyPrimaryBackupBackupGeoHealthCheckedTargetsToHclTerraform(struct?: DnsRecordSetRoutingPolicyPrimaryBackupPrimaryOutputReference | DnsRecordSetRoutingPolicyPrimaryBackupBackupGeoHealthCheckedTargets): any {
+  return dnsRecordSetRoutingPolicyPrimaryBackupPrimaryToHclTerraform(struct);
 }
 export interface DnsRecordSetRoutingPolicyPrimaryBackupBackupGeo {
   /**
@@ -1145,168 +425,11 @@ export interface DnsRecordSetRoutingPolicyPrimaryBackupBackupGeo {
 }
 
 export function dnsRecordSetRoutingPolicyPrimaryBackupBackupGeoToTerraform(struct?: DnsRecordSetRoutingPolicyPrimaryBackupBackupGeo | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    location: cdktn.stringToTerraform(struct!.location),
-    rrdatas: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.rrdatas),
-    health_checked_targets: dnsRecordSetRoutingPolicyPrimaryBackupBackupGeoHealthCheckedTargetsToTerraform(struct!.healthCheckedTargets),
-  }
+  return dnsRecordSetRoutingPolicyGeoToTerraform(struct);
 }
-
 
 export function dnsRecordSetRoutingPolicyPrimaryBackupBackupGeoToHclTerraform(struct?: DnsRecordSetRoutingPolicyPrimaryBackupBackupGeo | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    location: {
-      value: cdktn.stringToHclTerraform(struct!.location),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    rrdatas: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.rrdatas),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    health_checked_targets: {
-      value: dnsRecordSetRoutingPolicyPrimaryBackupBackupGeoHealthCheckedTargetsToHclTerraform(struct!.healthCheckedTargets),
-      isBlock: true,
-      type: "list",
-      storageClassType: "DnsRecordSetRoutingPolicyPrimaryBackupBackupGeoHealthCheckedTargetsList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DnsRecordSetRoutingPolicyPrimaryBackupBackupGeoOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DnsRecordSetRoutingPolicyPrimaryBackupBackupGeo | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._location !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.location = this._location;
-    }
-    if (this._rrdatas !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.rrdatas = this._rrdatas;
-    }
-    if (this._healthCheckedTargets?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.healthCheckedTargets = this._healthCheckedTargets?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DnsRecordSetRoutingPolicyPrimaryBackupBackupGeo | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._location = undefined;
-      this._rrdatas = undefined;
-      this._healthCheckedTargets.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._location = value.location;
-      this._rrdatas = value.rrdatas;
-      this._healthCheckedTargets.internalValue = value.healthCheckedTargets;
-    }
-  }
-
-  // location - computed: false, optional: false, required: true
-  private _location?: string; 
-  public get location() {
-    return this.getStringAttribute('location');
-  }
-  public set location(value: string) {
-    this._location = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get locationInput() {
-    return this._location;
-  }
-
-  // rrdatas - computed: false, optional: true, required: false
-  private _rrdatas?: string[]; 
-  public get rrdatas() {
-    return this.getListAttribute('rrdatas');
-  }
-  public set rrdatas(value: string[]) {
-    this._rrdatas = value;
-  }
-  public resetRrdatas() {
-    this._rrdatas = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get rrdatasInput() {
-    return this._rrdatas;
-  }
-
-  // health_checked_targets - computed: false, optional: true, required: false
-  private _healthCheckedTargets = new DnsRecordSetRoutingPolicyPrimaryBackupBackupGeoHealthCheckedTargetsOutputReference(this, "health_checked_targets");
-  public get healthCheckedTargets() {
-    return this._healthCheckedTargets;
-  }
-  public putHealthCheckedTargets(value: DnsRecordSetRoutingPolicyPrimaryBackupBackupGeoHealthCheckedTargets) {
-    this._healthCheckedTargets.internalValue = value;
-  }
-  public resetHealthCheckedTargets() {
-    this._healthCheckedTargets.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get healthCheckedTargetsInput() {
-    return this._healthCheckedTargets.internalValue;
-  }
-}
-
-export class DnsRecordSetRoutingPolicyPrimaryBackupBackupGeoList extends cdktn.ComplexList {
-  public internalValue? : DnsRecordSetRoutingPolicyPrimaryBackupBackupGeo[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DnsRecordSetRoutingPolicyPrimaryBackupBackupGeoOutputReference {
-    return new DnsRecordSetRoutingPolicyPrimaryBackupBackupGeoOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dnsRecordSetRoutingPolicyGeoToHclTerraform(struct);
 }
 export interface DnsRecordSetRoutingPolicyPrimaryBackupPrimaryInternalLoadBalancers {
   /**
@@ -1777,7 +900,7 @@ export function dnsRecordSetRoutingPolicyPrimaryBackupToTerraform(struct?: DnsRe
   return {
     enable_geo_fencing_for_backups: cdktn.booleanToTerraform(struct!.enableGeoFencingForBackups),
     trickle_ratio: cdktn.numberToTerraform(struct!.trickleRatio),
-    backup_geo: cdktn.listMapper(dnsRecordSetRoutingPolicyPrimaryBackupBackupGeoToTerraform, true)(struct!.backupGeo),
+    backup_geo: cdktn.listMapper(dnsRecordSetRoutingPolicyGeoToTerraform, true)(struct!.backupGeo),
     primary: dnsRecordSetRoutingPolicyPrimaryBackupPrimaryToTerraform(struct!.primary),
   }
 }
@@ -1802,10 +925,10 @@ export function dnsRecordSetRoutingPolicyPrimaryBackupToHclTerraform(struct?: Dn
       storageClassType: "number",
     },
     backup_geo: {
-      value: cdktn.listMapperHcl(dnsRecordSetRoutingPolicyPrimaryBackupBackupGeoToHclTerraform, true)(struct!.backupGeo),
+      value: cdktn.listMapperHcl(dnsRecordSetRoutingPolicyGeoToHclTerraform, true)(struct!.backupGeo),
       isBlock: true,
       type: "list",
-      storageClassType: "DnsRecordSetRoutingPolicyPrimaryBackupBackupGeoList",
+      storageClassType: "DnsRecordSetRoutingPolicyGeoList",
     },
     primary: {
       value: dnsRecordSetRoutingPolicyPrimaryBackupPrimaryToHclTerraform(struct!.primary),
@@ -1902,7 +1025,7 @@ export class DnsRecordSetRoutingPolicyPrimaryBackupOutputReference extends cdktn
   }
 
   // backup_geo - computed: false, optional: false, required: true
-  private _backupGeo = new DnsRecordSetRoutingPolicyPrimaryBackupBackupGeoList(this, "backup_geo", false);
+  private _backupGeo = new DnsRecordSetRoutingPolicyGeoList(this, "backup_geo", false);
   public get backupGeo() {
     return this._backupGeo;
   }
@@ -1910,7 +1033,7 @@ export class DnsRecordSetRoutingPolicyPrimaryBackupOutputReference extends cdktn
     this._backupGeo.internalValue = value;
   }
   // Temporarily expose input value. Use with caution.
-  public get backupGeoInput() {
+  public get backupGeoInput(): DnsRecordSetRoutingPolicyPrimaryBackupBackupGeo[] | cdktn.IResolvable | undefined {
     return this._backupGeo.internalValue;
   }
 
@@ -1973,272 +1096,11 @@ export interface DnsRecordSetRoutingPolicyWrrHealthCheckedTargetsInternalLoadBal
 }
 
 export function dnsRecordSetRoutingPolicyWrrHealthCheckedTargetsInternalLoadBalancersToTerraform(struct?: DnsRecordSetRoutingPolicyWrrHealthCheckedTargetsInternalLoadBalancers | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    ip_address: cdktn.stringToTerraform(struct!.ipAddress),
-    ip_protocol: cdktn.stringToTerraform(struct!.ipProtocol),
-    load_balancer_type: cdktn.stringToTerraform(struct!.loadBalancerType),
-    network_url: cdktn.stringToTerraform(struct!.networkUrl),
-    port: cdktn.stringToTerraform(struct!.port),
-    project: cdktn.stringToTerraform(struct!.project),
-    region: cdktn.stringToTerraform(struct!.region),
-  }
+  return dnsRecordSetRoutingPolicyPrimaryBackupPrimaryInternalLoadBalancersToTerraform(struct);
 }
-
 
 export function dnsRecordSetRoutingPolicyWrrHealthCheckedTargetsInternalLoadBalancersToHclTerraform(struct?: DnsRecordSetRoutingPolicyWrrHealthCheckedTargetsInternalLoadBalancers | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    ip_address: {
-      value: cdktn.stringToHclTerraform(struct!.ipAddress),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    ip_protocol: {
-      value: cdktn.stringToHclTerraform(struct!.ipProtocol),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    load_balancer_type: {
-      value: cdktn.stringToHclTerraform(struct!.loadBalancerType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    network_url: {
-      value: cdktn.stringToHclTerraform(struct!.networkUrl),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    port: {
-      value: cdktn.stringToHclTerraform(struct!.port),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    project: {
-      value: cdktn.stringToHclTerraform(struct!.project),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    region: {
-      value: cdktn.stringToHclTerraform(struct!.region),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DnsRecordSetRoutingPolicyWrrHealthCheckedTargetsInternalLoadBalancersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DnsRecordSetRoutingPolicyWrrHealthCheckedTargetsInternalLoadBalancers | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._ipAddress !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.ipAddress = this._ipAddress;
-    }
-    if (this._ipProtocol !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.ipProtocol = this._ipProtocol;
-    }
-    if (this._loadBalancerType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.loadBalancerType = this._loadBalancerType;
-    }
-    if (this._networkUrl !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.networkUrl = this._networkUrl;
-    }
-    if (this._port !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.port = this._port;
-    }
-    if (this._project !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.project = this._project;
-    }
-    if (this._region !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.region = this._region;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DnsRecordSetRoutingPolicyWrrHealthCheckedTargetsInternalLoadBalancers | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._ipAddress = undefined;
-      this._ipProtocol = undefined;
-      this._loadBalancerType = undefined;
-      this._networkUrl = undefined;
-      this._port = undefined;
-      this._project = undefined;
-      this._region = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._ipAddress = value.ipAddress;
-      this._ipProtocol = value.ipProtocol;
-      this._loadBalancerType = value.loadBalancerType;
-      this._networkUrl = value.networkUrl;
-      this._port = value.port;
-      this._project = value.project;
-      this._region = value.region;
-    }
-  }
-
-  // ip_address - computed: false, optional: false, required: true
-  private _ipAddress?: string; 
-  public get ipAddress() {
-    return this.getStringAttribute('ip_address');
-  }
-  public set ipAddress(value: string) {
-    this._ipAddress = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get ipAddressInput() {
-    return this._ipAddress;
-  }
-
-  // ip_protocol - computed: false, optional: false, required: true
-  private _ipProtocol?: string; 
-  public get ipProtocol() {
-    return this.getStringAttribute('ip_protocol');
-  }
-  public set ipProtocol(value: string) {
-    this._ipProtocol = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get ipProtocolInput() {
-    return this._ipProtocol;
-  }
-
-  // load_balancer_type - computed: false, optional: true, required: false
-  private _loadBalancerType?: string; 
-  public get loadBalancerType() {
-    return this.getStringAttribute('load_balancer_type');
-  }
-  public set loadBalancerType(value: string) {
-    this._loadBalancerType = value;
-  }
-  public resetLoadBalancerType() {
-    this._loadBalancerType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get loadBalancerTypeInput() {
-    return this._loadBalancerType;
-  }
-
-  // network_url - computed: false, optional: false, required: true
-  private _networkUrl?: string; 
-  public get networkUrl() {
-    return this.getStringAttribute('network_url');
-  }
-  public set networkUrl(value: string) {
-    this._networkUrl = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get networkUrlInput() {
-    return this._networkUrl;
-  }
-
-  // port - computed: false, optional: false, required: true
-  private _port?: string; 
-  public get port() {
-    return this.getStringAttribute('port');
-  }
-  public set port(value: string) {
-    this._port = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get portInput() {
-    return this._port;
-  }
-
-  // project - computed: false, optional: false, required: true
-  private _project?: string; 
-  public get project() {
-    return this.getStringAttribute('project');
-  }
-  public set project(value: string) {
-    this._project = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get projectInput() {
-    return this._project;
-  }
-
-  // region - computed: false, optional: true, required: false
-  private _region?: string; 
-  public get region() {
-    return this.getStringAttribute('region');
-  }
-  public set region(value: string) {
-    this._region = value;
-  }
-  public resetRegion() {
-    this._region = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get regionInput() {
-    return this._region;
-  }
-}
-
-export class DnsRecordSetRoutingPolicyWrrHealthCheckedTargetsInternalLoadBalancersList extends cdktn.ComplexList {
-  public internalValue? : DnsRecordSetRoutingPolicyWrrHealthCheckedTargetsInternalLoadBalancers[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DnsRecordSetRoutingPolicyWrrHealthCheckedTargetsInternalLoadBalancersOutputReference {
-    return new DnsRecordSetRoutingPolicyWrrHealthCheckedTargetsInternalLoadBalancersOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dnsRecordSetRoutingPolicyPrimaryBackupPrimaryInternalLoadBalancersToHclTerraform(struct);
 }
 export interface DnsRecordSetRoutingPolicyWrrHealthCheckedTargets {
   /**
@@ -2255,111 +1117,12 @@ export interface DnsRecordSetRoutingPolicyWrrHealthCheckedTargets {
   readonly internalLoadBalancers?: DnsRecordSetRoutingPolicyWrrHealthCheckedTargetsInternalLoadBalancers[] | cdktn.IResolvable;
 }
 
-export function dnsRecordSetRoutingPolicyWrrHealthCheckedTargetsToTerraform(struct?: DnsRecordSetRoutingPolicyWrrHealthCheckedTargetsOutputReference | DnsRecordSetRoutingPolicyWrrHealthCheckedTargets): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    external_endpoints: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.externalEndpoints),
-    internal_load_balancers: cdktn.listMapper(dnsRecordSetRoutingPolicyWrrHealthCheckedTargetsInternalLoadBalancersToTerraform, true)(struct!.internalLoadBalancers),
-  }
+export function dnsRecordSetRoutingPolicyWrrHealthCheckedTargetsToTerraform(struct?: DnsRecordSetRoutingPolicyPrimaryBackupPrimaryOutputReference | DnsRecordSetRoutingPolicyWrrHealthCheckedTargets): any {
+  return dnsRecordSetRoutingPolicyPrimaryBackupPrimaryToTerraform(struct);
 }
 
-
-export function dnsRecordSetRoutingPolicyWrrHealthCheckedTargetsToHclTerraform(struct?: DnsRecordSetRoutingPolicyWrrHealthCheckedTargetsOutputReference | DnsRecordSetRoutingPolicyWrrHealthCheckedTargets): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    external_endpoints: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.externalEndpoints),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    internal_load_balancers: {
-      value: cdktn.listMapperHcl(dnsRecordSetRoutingPolicyWrrHealthCheckedTargetsInternalLoadBalancersToHclTerraform, true)(struct!.internalLoadBalancers),
-      isBlock: true,
-      type: "list",
-      storageClassType: "DnsRecordSetRoutingPolicyWrrHealthCheckedTargetsInternalLoadBalancersList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DnsRecordSetRoutingPolicyWrrHealthCheckedTargetsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DnsRecordSetRoutingPolicyWrrHealthCheckedTargets | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._externalEndpoints !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.externalEndpoints = this._externalEndpoints;
-    }
-    if (this._internalLoadBalancers?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.internalLoadBalancers = this._internalLoadBalancers?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DnsRecordSetRoutingPolicyWrrHealthCheckedTargets | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._externalEndpoints = undefined;
-      this._internalLoadBalancers.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._externalEndpoints = value.externalEndpoints;
-      this._internalLoadBalancers.internalValue = value.internalLoadBalancers;
-    }
-  }
-
-  // external_endpoints - computed: false, optional: true, required: false
-  private _externalEndpoints?: string[]; 
-  public get externalEndpoints() {
-    return this.getListAttribute('external_endpoints');
-  }
-  public set externalEndpoints(value: string[]) {
-    this._externalEndpoints = value;
-  }
-  public resetExternalEndpoints() {
-    this._externalEndpoints = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get externalEndpointsInput() {
-    return this._externalEndpoints;
-  }
-
-  // internal_load_balancers - computed: false, optional: true, required: false
-  private _internalLoadBalancers = new DnsRecordSetRoutingPolicyWrrHealthCheckedTargetsInternalLoadBalancersList(this, "internal_load_balancers", false);
-  public get internalLoadBalancers() {
-    return this._internalLoadBalancers;
-  }
-  public putInternalLoadBalancers(value: DnsRecordSetRoutingPolicyWrrHealthCheckedTargetsInternalLoadBalancers[] | cdktn.IResolvable) {
-    this._internalLoadBalancers.internalValue = value;
-  }
-  public resetInternalLoadBalancers() {
-    this._internalLoadBalancers.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get internalLoadBalancersInput() {
-    return this._internalLoadBalancers.internalValue;
-  }
+export function dnsRecordSetRoutingPolicyWrrHealthCheckedTargetsToHclTerraform(struct?: DnsRecordSetRoutingPolicyPrimaryBackupPrimaryOutputReference | DnsRecordSetRoutingPolicyWrrHealthCheckedTargets): any {
+  return dnsRecordSetRoutingPolicyPrimaryBackupPrimaryToHclTerraform(struct);
 }
 export interface DnsRecordSetRoutingPolicyWrr {
   /**
@@ -2388,7 +1151,7 @@ export function dnsRecordSetRoutingPolicyWrrToTerraform(struct?: DnsRecordSetRou
   return {
     rrdatas: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.rrdatas),
     weight: cdktn.numberToTerraform(struct!.weight),
-    health_checked_targets: dnsRecordSetRoutingPolicyWrrHealthCheckedTargetsToTerraform(struct!.healthCheckedTargets),
+    health_checked_targets: dnsRecordSetRoutingPolicyPrimaryBackupPrimaryToTerraform(struct!.healthCheckedTargets),
   }
 }
 
@@ -2412,10 +1175,10 @@ export function dnsRecordSetRoutingPolicyWrrToHclTerraform(struct?: DnsRecordSet
       storageClassType: "number",
     },
     health_checked_targets: {
-      value: dnsRecordSetRoutingPolicyWrrHealthCheckedTargetsToHclTerraform(struct!.healthCheckedTargets),
+      value: dnsRecordSetRoutingPolicyPrimaryBackupPrimaryToHclTerraform(struct!.healthCheckedTargets),
       isBlock: true,
       type: "list",
-      storageClassType: "DnsRecordSetRoutingPolicyWrrHealthCheckedTargetsList",
+      storageClassType: "DnsRecordSetRoutingPolicyPrimaryBackupPrimaryList",
     },
   };
 
@@ -2509,7 +1272,7 @@ export class DnsRecordSetRoutingPolicyWrrOutputReference extends cdktn.ComplexOb
   }
 
   // health_checked_targets - computed: false, optional: true, required: false
-  private _healthCheckedTargets = new DnsRecordSetRoutingPolicyWrrHealthCheckedTargetsOutputReference(this, "health_checked_targets");
+  private _healthCheckedTargets = new DnsRecordSetRoutingPolicyPrimaryBackupPrimaryOutputReference(this, "health_checked_targets");
   public get healthCheckedTargets() {
     return this._healthCheckedTargets;
   }
@@ -2520,7 +1283,7 @@ export class DnsRecordSetRoutingPolicyWrrOutputReference extends cdktn.ComplexOb
     this._healthCheckedTargets.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get healthCheckedTargetsInput() {
+  public get healthCheckedTargetsInput(): DnsRecordSetRoutingPolicyWrrHealthCheckedTargets | undefined {
     return this._healthCheckedTargets.internalValue;
   }
 }

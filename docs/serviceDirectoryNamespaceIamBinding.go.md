@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.serviceDirectoryNamespaceIamBinding.ServiceDirectoryNamespaceIamBinding.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/servicedirectorynamespaceiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/servicedirectory/v23/servicedirectorynamespaceiambinding"
 
 servicedirectorynamespaceiambinding.NewServiceDirectoryNamespaceIamBinding(scope Construct, id *string, config ServiceDirectoryNamespaceIamBindingConfig) ServiceDirectoryNamespaceIamBinding
 ```
@@ -462,7 +462,7 @@ func ResetId()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.serviceDirectoryNamespaceIamBinding.ServiceDirectoryNamespaceIamBinding.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/servicedirectorynamespaceiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/servicedirectory/v23/servicedirectorynamespaceiambinding"
 
 servicedirectorynamespaceiambinding.ServiceDirectoryNamespaceIamBinding_IsConstruct(x interface{}) *bool
 ```
@@ -494,7 +494,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.serviceDirectoryNamespaceIamBinding.ServiceDirectoryNamespaceIamBinding.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/servicedirectorynamespaceiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/servicedirectory/v23/servicedirectorynamespaceiambinding"
 
 servicedirectorynamespaceiambinding.ServiceDirectoryNamespaceIamBinding_IsTerraformElement(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ servicedirectorynamespaceiambinding.ServiceDirectoryNamespaceIamBinding_IsTerraf
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.serviceDirectoryNamespaceIamBinding.ServiceDirectoryNamespaceIamBinding.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/servicedirectorynamespaceiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/servicedirectory/v23/servicedirectorynamespaceiambinding"
 
 servicedirectorynamespaceiambinding.ServiceDirectoryNamespaceIamBinding_IsTerraformResource(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ servicedirectorynamespaceiambinding.ServiceDirectoryNamespaceIamBinding_IsTerraf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.serviceDirectoryNamespaceIamBinding.ServiceDirectoryNamespaceIamBinding.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/servicedirectorynamespaceiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/servicedirectory/v23/servicedirectorynamespaceiambinding"
 
 servicedirectorynamespaceiambinding.ServiceDirectoryNamespaceIamBinding_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -872,7 +872,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.serviceDirectoryNamespaceIamBinding.ServiceDirectoryNamespaceIamBindingCondition.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/servicedirectorynamespaceiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/servicedirectory/v23/servicedirectorynamespaceiambinding"
 
 &servicedirectorynamespaceiambinding.ServiceDirectoryNamespaceIamBindingCondition {
 	Expression: *string,
@@ -932,7 +932,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.serviceDirectoryNamespaceIamBinding.ServiceDirectoryNamespaceIamBindingConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/servicedirectorynamespaceiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/servicedirectory/v23/servicedirectorynamespaceiambinding"
 
 &servicedirectorynamespaceiambinding.ServiceDirectoryNamespaceIamBindingConfig {
 	Connection: interface{},
@@ -945,7 +945,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/servicedirectory
 	Members: *[]*string,
 	Name: *string,
 	Role: *string,
-	Condition: github.com/cdktn-io/cdktn-provider-google-go/google/v22.serviceDirectoryNamespaceIamBinding.ServiceDirectoryNamespaceIamBindingCondition,
+	Condition: github.com/cdktn-io/cdktn-provider-google-go/servicedirectory/v23.serviceDirectoryNamespaceIamBinding.ServiceDirectoryNamespaceIamBindingCondition,
 	Id: *string,
 }
 ```
@@ -1111,7 +1111,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.serviceDirectoryNamespaceIamBinding.ServiceDirectoryNamespaceIamBindingConditionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/servicedirectorynamespaceiambinding"
+import "github.com/cdktn-io/cdktn-provider-google-go/servicedirectory/v23/servicedirectorynamespaceiambinding"
 
 servicedirectorynamespaceiambinding.NewServiceDirectoryNamespaceIamBindingConditionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ServiceDirectoryNamespaceIamBindingConditionOutputReference
 ```

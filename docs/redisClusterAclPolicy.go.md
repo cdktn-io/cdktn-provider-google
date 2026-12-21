@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.redisClusterAclPolicy.RedisClusterAclPolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/redisclusteraclpolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/redis/v23/redisclusteraclpolicy"
 
 redisclusteraclpolicy.NewRedisClusterAclPolicy(scope Construct, id *string, config RedisClusterAclPolicyConfig) RedisClusterAclPolicy
 ```
@@ -489,7 +489,7 @@ func ResetTimeouts()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.redisClusterAclPolicy.RedisClusterAclPolicy.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/redisclusteraclpolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/redis/v23/redisclusteraclpolicy"
 
 redisclusteraclpolicy.RedisClusterAclPolicy_IsConstruct(x interface{}) *bool
 ```
@@ -521,7 +521,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.redisClusterAclPolicy.RedisClusterAclPolicy.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/redisclusteraclpolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/redis/v23/redisclusteraclpolicy"
 
 redisclusteraclpolicy.RedisClusterAclPolicy_IsTerraformElement(x interface{}) *bool
 ```
@@ -535,7 +535,7 @@ redisclusteraclpolicy.RedisClusterAclPolicy_IsTerraformElement(x interface{}) *b
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.redisClusterAclPolicy.RedisClusterAclPolicy.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/redisclusteraclpolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/redis/v23/redisclusteraclpolicy"
 
 redisclusteraclpolicy.RedisClusterAclPolicy_IsTerraformResource(x interface{}) *bool
 ```
@@ -549,7 +549,7 @@ redisclusteraclpolicy.RedisClusterAclPolicy_IsTerraformResource(x interface{}) *
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.redisClusterAclPolicy.RedisClusterAclPolicy.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/redisclusteraclpolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/redis/v23/redisclusteraclpolicy"
 
 redisclusteraclpolicy.RedisClusterAclPolicy_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -965,7 +965,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.redisClusterAclPolicy.RedisClusterAclPolicyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/redisclusteraclpolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/redis/v23/redisclusteraclpolicy"
 
 &redisclusteraclpolicy.RedisClusterAclPolicyConfig {
 	Connection: interface{},
@@ -981,7 +981,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/redisclusteraclp
 	DeletionPolicy: *string,
 	Id: *string,
 	Project: *string,
-	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/google/v22.redisClusterAclPolicy.RedisClusterAclPolicyTimeouts,
+	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/redis/v23.redisClusterAclPolicy.RedisClusterAclPolicyTimeouts,
 }
 ```
 
@@ -1191,7 +1191,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.redisClusterAclPolicy.RedisClusterAclPolicyRules.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/redisclusteraclpolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/redis/v23/redisclusteraclpolicy"
 
 &redisclusteraclpolicy.RedisClusterAclPolicyRules {
 	Rule: *string,
@@ -1247,7 +1247,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.redisClusterAclPolicy.RedisClusterAclPolicyTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/redisclusteraclpolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/redis/v23/redisclusteraclpolicy"
 
 &redisclusteraclpolicy.RedisClusterAclPolicyTimeouts {
 	Create: *string,
@@ -1309,7 +1309,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.redisClusterAclPolicy.RedisClusterAclPolicyRulesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/redisclusteraclpolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/redis/v23/redisclusteraclpolicy"
 
 redisclusteraclpolicy.NewRedisClusterAclPolicyRulesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) RedisClusterAclPolicyRulesList
 ```
@@ -1469,7 +1469,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.redisClusterAclPolicy.RedisClusterAclPolicyRulesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/redisclusteraclpolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/redis/v23/redisclusteraclpolicy"
 
 redisclusteraclpolicy.NewRedisClusterAclPolicyRulesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) RedisClusterAclPolicyRulesOutputReference
 ```
@@ -1780,7 +1780,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.redisClusterAclPolicy.RedisClusterAclPolicyTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/redisclusteraclpolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/redis/v23/redisclusteraclpolicy"
 
 redisclusteraclpolicy.NewRedisClusterAclPolicyTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) RedisClusterAclPolicyTimeoutsOutputReference
 ```

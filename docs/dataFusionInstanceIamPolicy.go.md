@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataFusionInstanceIamPolicy.DataFusionInstanceIamPolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datafusioninstanceiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/datafusion/v23/datafusioninstanceiampolicy"
 
 datafusioninstanceiampolicy.NewDataFusionInstanceIamPolicy(scope Construct, id *string, config DataFusionInstanceIamPolicyConfig) DataFusionInstanceIamPolicy
 ```
@@ -456,7 +456,7 @@ func ResetRegion()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.dataFusionInstanceIamPolicy.DataFusionInstanceIamPolicy.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datafusioninstanceiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/datafusion/v23/datafusioninstanceiampolicy"
 
 datafusioninstanceiampolicy.DataFusionInstanceIamPolicy_IsConstruct(x interface{}) *bool
 ```
@@ -488,7 +488,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.dataFusionInstanceIamPolicy.DataFusionInstanceIamPolicy.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datafusioninstanceiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/datafusion/v23/datafusioninstanceiampolicy"
 
 datafusioninstanceiampolicy.DataFusionInstanceIamPolicy_IsTerraformElement(x interface{}) *bool
 ```
@@ -502,7 +502,7 @@ datafusioninstanceiampolicy.DataFusionInstanceIamPolicy_IsTerraformElement(x int
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.dataFusionInstanceIamPolicy.DataFusionInstanceIamPolicy.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datafusioninstanceiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/datafusion/v23/datafusioninstanceiampolicy"
 
 datafusioninstanceiampolicy.DataFusionInstanceIamPolicy_IsTerraformResource(x interface{}) *bool
 ```
@@ -516,7 +516,7 @@ datafusioninstanceiampolicy.DataFusionInstanceIamPolicy_IsTerraformResource(x in
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.dataFusionInstanceIamPolicy.DataFusionInstanceIamPolicy.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datafusioninstanceiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/datafusion/v23/datafusioninstanceiampolicy"
 
 datafusioninstanceiampolicy.DataFusionInstanceIamPolicy_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -866,7 +866,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dataFusionInstanceIamPolicy.DataFusionInstanceIamPolicyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datafusioninstanceiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/datafusion/v23/datafusioninstanceiampolicy"
 
 &datafusioninstanceiampolicy.DataFusionInstanceIamPolicyConfig {
 	Connection: interface{},

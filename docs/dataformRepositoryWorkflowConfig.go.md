@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataformRepositoryWorkflowConfig.DataformRepositoryWorkflowConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataformrepositoryworkflowconfig"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataform/v23/dataformrepositoryworkflowconfig"
 
 dataformrepositoryworkflowconfig.NewDataformRepositoryWorkflowConfig(scope Construct, id *string, config DataformRepositoryWorkflowConfigConfig) DataformRepositoryWorkflowConfig
 ```
@@ -531,7 +531,7 @@ func ResetTimeZone()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.dataformRepositoryWorkflowConfig.DataformRepositoryWorkflowConfig.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataformrepositoryworkflowconfig"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataform/v23/dataformrepositoryworkflowconfig"
 
 dataformrepositoryworkflowconfig.DataformRepositoryWorkflowConfig_IsConstruct(x interface{}) *bool
 ```
@@ -563,7 +563,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.dataformRepositoryWorkflowConfig.DataformRepositoryWorkflowConfig.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataformrepositoryworkflowconfig"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataform/v23/dataformrepositoryworkflowconfig"
 
 dataformrepositoryworkflowconfig.DataformRepositoryWorkflowConfig_IsTerraformElement(x interface{}) *bool
 ```
@@ -577,7 +577,7 @@ dataformrepositoryworkflowconfig.DataformRepositoryWorkflowConfig_IsTerraformEle
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.dataformRepositoryWorkflowConfig.DataformRepositoryWorkflowConfig.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataformrepositoryworkflowconfig"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataform/v23/dataformrepositoryworkflowconfig"
 
 dataformrepositoryworkflowconfig.DataformRepositoryWorkflowConfig_IsTerraformResource(x interface{}) *bool
 ```
@@ -591,7 +591,7 @@ dataformrepositoryworkflowconfig.DataformRepositoryWorkflowConfig_IsTerraformRes
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.dataformRepositoryWorkflowConfig.DataformRepositoryWorkflowConfig.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataformrepositoryworkflowconfig"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataform/v23/dataformrepositoryworkflowconfig"
 
 dataformrepositoryworkflowconfig.DataformRepositoryWorkflowConfig_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1095,7 +1095,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dataformRepositoryWorkflowConfig.DataformRepositoryWorkflowConfigConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataformrepositoryworkflowconfig"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataform/v23/dataformrepositoryworkflowconfig"
 
 &dataformrepositoryworkflowconfig.DataformRepositoryWorkflowConfigConfig {
 	Connection: interface{},
@@ -1111,11 +1111,11 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataformreposito
 	DeletionPolicy: *string,
 	Disabled: interface{},
 	Id: *string,
-	InvocationConfig: github.com/cdktn-io/cdktn-provider-google-go/google/v22.dataformRepositoryWorkflowConfig.DataformRepositoryWorkflowConfigInvocationConfig,
+	InvocationConfig: github.com/cdktn-io/cdktn-provider-google-go/dataform/v23.dataformRepositoryWorkflowConfig.DataformRepositoryWorkflowConfigInvocationConfig,
 	Project: *string,
 	Region: *string,
 	Repository: *string,
-	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/google/v22.dataformRepositoryWorkflowConfig.DataformRepositoryWorkflowConfigTimeouts,
+	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/dataform/v23.dataformRepositoryWorkflowConfig.DataformRepositoryWorkflowConfigTimeouts,
 	TimeZone: *string,
 }
 ```
@@ -1401,7 +1401,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dataformRepositoryWorkflowConfig.DataformRepositoryWorkflowConfigInvocationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataformrepositoryworkflowconfig"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataform/v23/dataformrepositoryworkflowconfig"
 
 &dataformrepositoryworkflowconfig.DataformRepositoryWorkflowConfigInvocationConfig {
 	FullyRefreshIncrementalTablesEnabled: interface{},
@@ -1515,7 +1515,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dataformRepositoryWorkflowConfig.DataformRepositoryWorkflowConfigInvocationConfigIncludedTargets.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataformrepositoryworkflowconfig"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataform/v23/dataformrepositoryworkflowconfig"
 
 &dataformrepositoryworkflowconfig.DataformRepositoryWorkflowConfigInvocationConfigIncludedTargets {
 	Database: *string,
@@ -1581,7 +1581,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dataformRepositoryWorkflowConfig.DataformRepositoryWorkflowConfigRecentScheduledExecutionRecords.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataformrepositoryworkflowconfig"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataform/v23/dataformrepositoryworkflowconfig"
 
 &dataformrepositoryworkflowconfig.DataformRepositoryWorkflowConfigRecentScheduledExecutionRecords {
 
@@ -1594,7 +1594,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataformreposito
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dataformRepositoryWorkflowConfig.DataformRepositoryWorkflowConfigRecentScheduledExecutionRecordsErrorStatus.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataformrepositoryworkflowconfig"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataform/v23/dataformrepositoryworkflowconfig"
 
 &dataformrepositoryworkflowconfig.DataformRepositoryWorkflowConfigRecentScheduledExecutionRecordsErrorStatus {
 
@@ -1607,7 +1607,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataformreposito
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dataformRepositoryWorkflowConfig.DataformRepositoryWorkflowConfigTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataformrepositoryworkflowconfig"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataform/v23/dataformrepositoryworkflowconfig"
 
 &dataformrepositoryworkflowconfig.DataformRepositoryWorkflowConfigTimeouts {
 	Create: *string,
@@ -1669,7 +1669,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataformRepositoryWorkflowConfig.DataformRepositoryWorkflowConfigInvocationConfigIncludedTargetsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataformrepositoryworkflowconfig"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataform/v23/dataformrepositoryworkflowconfig"
 
 dataformrepositoryworkflowconfig.NewDataformRepositoryWorkflowConfigInvocationConfigIncludedTargetsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataformRepositoryWorkflowConfigInvocationConfigIncludedTargetsList
 ```
@@ -1829,7 +1829,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataformRepositoryWorkflowConfig.DataformRepositoryWorkflowConfigInvocationConfigIncludedTargetsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataformrepositoryworkflowconfig"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataform/v23/dataformrepositoryworkflowconfig"
 
 dataformrepositoryworkflowconfig.NewDataformRepositoryWorkflowConfigInvocationConfigIncludedTargetsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataformRepositoryWorkflowConfigInvocationConfigIncludedTargetsOutputReference
 ```
@@ -2183,7 +2183,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataformRepositoryWorkflowConfig.DataformRepositoryWorkflowConfigInvocationConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataformrepositoryworkflowconfig"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataform/v23/dataformrepositoryworkflowconfig"
 
 dataformrepositoryworkflowconfig.NewDataformRepositoryWorkflowConfigInvocationConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataformRepositoryWorkflowConfigInvocationConfigOutputReference
 ```
@@ -2619,7 +2619,7 @@ func InternalValue() DataformRepositoryWorkflowConfigInvocationConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataformRepositoryWorkflowConfig.DataformRepositoryWorkflowConfigRecentScheduledExecutionRecordsErrorStatusList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataformrepositoryworkflowconfig"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataform/v23/dataformrepositoryworkflowconfig"
 
 dataformrepositoryworkflowconfig.NewDataformRepositoryWorkflowConfigRecentScheduledExecutionRecordsErrorStatusList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataformRepositoryWorkflowConfigRecentScheduledExecutionRecordsErrorStatusList
 ```
@@ -2768,7 +2768,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataformRepositoryWorkflowConfig.DataformRepositoryWorkflowConfigRecentScheduledExecutionRecordsErrorStatusOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataformrepositoryworkflowconfig"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataform/v23/dataformrepositoryworkflowconfig"
 
 dataformrepositoryworkflowconfig.NewDataformRepositoryWorkflowConfigRecentScheduledExecutionRecordsErrorStatusOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataformRepositoryWorkflowConfigRecentScheduledExecutionRecordsErrorStatusOutputReference
 ```
@@ -3057,7 +3057,7 @@ func InternalValue() DataformRepositoryWorkflowConfigRecentScheduledExecutionRec
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataformRepositoryWorkflowConfig.DataformRepositoryWorkflowConfigRecentScheduledExecutionRecordsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataformrepositoryworkflowconfig"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataform/v23/dataformrepositoryworkflowconfig"
 
 dataformrepositoryworkflowconfig.NewDataformRepositoryWorkflowConfigRecentScheduledExecutionRecordsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataformRepositoryWorkflowConfigRecentScheduledExecutionRecordsList
 ```
@@ -3206,7 +3206,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataformRepositoryWorkflowConfig.DataformRepositoryWorkflowConfigRecentScheduledExecutionRecordsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataformrepositoryworkflowconfig"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataform/v23/dataformrepositoryworkflowconfig"
 
 dataformrepositoryworkflowconfig.NewDataformRepositoryWorkflowConfigRecentScheduledExecutionRecordsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataformRepositoryWorkflowConfigRecentScheduledExecutionRecordsOutputReference
 ```
@@ -3506,7 +3506,7 @@ func InternalValue() DataformRepositoryWorkflowConfigRecentScheduledExecutionRec
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataformRepositoryWorkflowConfig.DataformRepositoryWorkflowConfigTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataformrepositoryworkflowconfig"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataform/v23/dataformrepositoryworkflowconfig"
 
 dataformrepositoryworkflowconfig.NewDataformRepositoryWorkflowConfigTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataformRepositoryWorkflowConfigTimeoutsOutputReference
 ```

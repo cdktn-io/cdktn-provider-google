@@ -93,120 +93,12 @@ export interface ChronicleBigQueryExportEntityGraphSettings {
   readonly retentionDays: number;
 }
 
-export function chronicleBigQueryExportEntityGraphSettingsToTerraform(struct?: ChronicleBigQueryExportEntityGraphSettingsOutputReference | ChronicleBigQueryExportEntityGraphSettings): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-    retention_days: cdktn.numberToTerraform(struct!.retentionDays),
-  }
+export function chronicleBigQueryExportEntityGraphSettingsToTerraform(struct?: ChronicleBigQueryExportUdmEventsSettingsOutputReference | ChronicleBigQueryExportEntityGraphSettings): any {
+  return chronicleBigQueryExportUdmEventsSettingsToTerraform(struct);
 }
 
-
-export function chronicleBigQueryExportEntityGraphSettingsToHclTerraform(struct?: ChronicleBigQueryExportEntityGraphSettingsOutputReference | ChronicleBigQueryExportEntityGraphSettings): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    retention_days: {
-      value: cdktn.numberToHclTerraform(struct!.retentionDays),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ChronicleBigQueryExportEntityGraphSettingsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ChronicleBigQueryExportEntityGraphSettings | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    if (this._retentionDays !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.retentionDays = this._retentionDays;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ChronicleBigQueryExportEntityGraphSettings | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._enabled = undefined;
-      this._retentionDays = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._enabled = value.enabled;
-      this._retentionDays = value.retentionDays;
-    }
-  }
-
-  // data_freshness_time - computed: true, optional: false, required: false
-  public get dataFreshnessTime() {
-    return this.getStringAttribute('data_freshness_time');
-  }
-
-  // data_volume - computed: true, optional: false, required: false
-  public get dataVolume() {
-    return this.getStringAttribute('data_volume');
-  }
-
-  // enabled - computed: false, optional: false, required: true
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
-
-  // latest_export_job_state - computed: true, optional: false, required: false
-  public get latestExportJobState() {
-    return this.getStringAttribute('latest_export_job_state');
-  }
-
-  // retention_days - computed: false, optional: false, required: true
-  private _retentionDays?: number; 
-  public get retentionDays() {
-    return this.getNumberAttribute('retention_days');
-  }
-  public set retentionDays(value: number) {
-    this._retentionDays = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get retentionDaysInput() {
-    return this._retentionDays;
-  }
+export function chronicleBigQueryExportEntityGraphSettingsToHclTerraform(struct?: ChronicleBigQueryExportUdmEventsSettingsOutputReference | ChronicleBigQueryExportEntityGraphSettings): any {
+  return chronicleBigQueryExportUdmEventsSettingsToHclTerraform(struct);
 }
 export interface ChronicleBigQueryExportIocMatchesSettings {
   /**
@@ -223,120 +115,12 @@ export interface ChronicleBigQueryExportIocMatchesSettings {
   readonly retentionDays: number;
 }
 
-export function chronicleBigQueryExportIocMatchesSettingsToTerraform(struct?: ChronicleBigQueryExportIocMatchesSettingsOutputReference | ChronicleBigQueryExportIocMatchesSettings): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-    retention_days: cdktn.numberToTerraform(struct!.retentionDays),
-  }
+export function chronicleBigQueryExportIocMatchesSettingsToTerraform(struct?: ChronicleBigQueryExportUdmEventsSettingsOutputReference | ChronicleBigQueryExportIocMatchesSettings): any {
+  return chronicleBigQueryExportUdmEventsSettingsToTerraform(struct);
 }
 
-
-export function chronicleBigQueryExportIocMatchesSettingsToHclTerraform(struct?: ChronicleBigQueryExportIocMatchesSettingsOutputReference | ChronicleBigQueryExportIocMatchesSettings): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    retention_days: {
-      value: cdktn.numberToHclTerraform(struct!.retentionDays),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ChronicleBigQueryExportIocMatchesSettingsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ChronicleBigQueryExportIocMatchesSettings | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    if (this._retentionDays !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.retentionDays = this._retentionDays;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ChronicleBigQueryExportIocMatchesSettings | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._enabled = undefined;
-      this._retentionDays = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._enabled = value.enabled;
-      this._retentionDays = value.retentionDays;
-    }
-  }
-
-  // data_freshness_time - computed: true, optional: false, required: false
-  public get dataFreshnessTime() {
-    return this.getStringAttribute('data_freshness_time');
-  }
-
-  // data_volume - computed: true, optional: false, required: false
-  public get dataVolume() {
-    return this.getStringAttribute('data_volume');
-  }
-
-  // enabled - computed: false, optional: false, required: true
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
-
-  // latest_export_job_state - computed: true, optional: false, required: false
-  public get latestExportJobState() {
-    return this.getStringAttribute('latest_export_job_state');
-  }
-
-  // retention_days - computed: false, optional: false, required: true
-  private _retentionDays?: number; 
-  public get retentionDays() {
-    return this.getNumberAttribute('retention_days');
-  }
-  public set retentionDays(value: number) {
-    this._retentionDays = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get retentionDaysInput() {
-    return this._retentionDays;
-  }
+export function chronicleBigQueryExportIocMatchesSettingsToHclTerraform(struct?: ChronicleBigQueryExportUdmEventsSettingsOutputReference | ChronicleBigQueryExportIocMatchesSettings): any {
+  return chronicleBigQueryExportUdmEventsSettingsToHclTerraform(struct);
 }
 export interface ChronicleBigQueryExportRuleDetectionsSettings {
   /**
@@ -353,120 +137,12 @@ export interface ChronicleBigQueryExportRuleDetectionsSettings {
   readonly retentionDays: number;
 }
 
-export function chronicleBigQueryExportRuleDetectionsSettingsToTerraform(struct?: ChronicleBigQueryExportRuleDetectionsSettingsOutputReference | ChronicleBigQueryExportRuleDetectionsSettings): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-    retention_days: cdktn.numberToTerraform(struct!.retentionDays),
-  }
+export function chronicleBigQueryExportRuleDetectionsSettingsToTerraform(struct?: ChronicleBigQueryExportUdmEventsSettingsOutputReference | ChronicleBigQueryExportRuleDetectionsSettings): any {
+  return chronicleBigQueryExportUdmEventsSettingsToTerraform(struct);
 }
 
-
-export function chronicleBigQueryExportRuleDetectionsSettingsToHclTerraform(struct?: ChronicleBigQueryExportRuleDetectionsSettingsOutputReference | ChronicleBigQueryExportRuleDetectionsSettings): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    retention_days: {
-      value: cdktn.numberToHclTerraform(struct!.retentionDays),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ChronicleBigQueryExportRuleDetectionsSettingsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ChronicleBigQueryExportRuleDetectionsSettings | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    if (this._retentionDays !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.retentionDays = this._retentionDays;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ChronicleBigQueryExportRuleDetectionsSettings | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._enabled = undefined;
-      this._retentionDays = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._enabled = value.enabled;
-      this._retentionDays = value.retentionDays;
-    }
-  }
-
-  // data_freshness_time - computed: true, optional: false, required: false
-  public get dataFreshnessTime() {
-    return this.getStringAttribute('data_freshness_time');
-  }
-
-  // data_volume - computed: true, optional: false, required: false
-  public get dataVolume() {
-    return this.getStringAttribute('data_volume');
-  }
-
-  // enabled - computed: false, optional: false, required: true
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
-
-  // latest_export_job_state - computed: true, optional: false, required: false
-  public get latestExportJobState() {
-    return this.getStringAttribute('latest_export_job_state');
-  }
-
-  // retention_days - computed: false, optional: false, required: true
-  private _retentionDays?: number; 
-  public get retentionDays() {
-    return this.getNumberAttribute('retention_days');
-  }
-  public set retentionDays(value: number) {
-    this._retentionDays = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get retentionDaysInput() {
-    return this._retentionDays;
-  }
+export function chronicleBigQueryExportRuleDetectionsSettingsToHclTerraform(struct?: ChronicleBigQueryExportUdmEventsSettingsOutputReference | ChronicleBigQueryExportRuleDetectionsSettings): any {
+  return chronicleBigQueryExportUdmEventsSettingsToHclTerraform(struct);
 }
 export interface ChronicleBigQueryExportTimeouts {
   /**
@@ -643,120 +319,12 @@ export interface ChronicleBigQueryExportUdmEventsAggregatesSettings {
   readonly retentionDays: number;
 }
 
-export function chronicleBigQueryExportUdmEventsAggregatesSettingsToTerraform(struct?: ChronicleBigQueryExportUdmEventsAggregatesSettingsOutputReference | ChronicleBigQueryExportUdmEventsAggregatesSettings): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-    retention_days: cdktn.numberToTerraform(struct!.retentionDays),
-  }
+export function chronicleBigQueryExportUdmEventsAggregatesSettingsToTerraform(struct?: ChronicleBigQueryExportUdmEventsSettingsOutputReference | ChronicleBigQueryExportUdmEventsAggregatesSettings): any {
+  return chronicleBigQueryExportUdmEventsSettingsToTerraform(struct);
 }
 
-
-export function chronicleBigQueryExportUdmEventsAggregatesSettingsToHclTerraform(struct?: ChronicleBigQueryExportUdmEventsAggregatesSettingsOutputReference | ChronicleBigQueryExportUdmEventsAggregatesSettings): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    retention_days: {
-      value: cdktn.numberToHclTerraform(struct!.retentionDays),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ChronicleBigQueryExportUdmEventsAggregatesSettingsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ChronicleBigQueryExportUdmEventsAggregatesSettings | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    if (this._retentionDays !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.retentionDays = this._retentionDays;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ChronicleBigQueryExportUdmEventsAggregatesSettings | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._enabled = undefined;
-      this._retentionDays = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._enabled = value.enabled;
-      this._retentionDays = value.retentionDays;
-    }
-  }
-
-  // data_freshness_time - computed: true, optional: false, required: false
-  public get dataFreshnessTime() {
-    return this.getStringAttribute('data_freshness_time');
-  }
-
-  // data_volume - computed: true, optional: false, required: false
-  public get dataVolume() {
-    return this.getStringAttribute('data_volume');
-  }
-
-  // enabled - computed: false, optional: false, required: true
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
-
-  // latest_export_job_state - computed: true, optional: false, required: false
-  public get latestExportJobState() {
-    return this.getStringAttribute('latest_export_job_state');
-  }
-
-  // retention_days - computed: false, optional: false, required: true
-  private _retentionDays?: number; 
-  public get retentionDays() {
-    return this.getNumberAttribute('retention_days');
-  }
-  public set retentionDays(value: number) {
-    this._retentionDays = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get retentionDaysInput() {
-    return this._retentionDays;
-  }
+export function chronicleBigQueryExportUdmEventsAggregatesSettingsToHclTerraform(struct?: ChronicleBigQueryExportUdmEventsSettingsOutputReference | ChronicleBigQueryExportUdmEventsAggregatesSettings): any {
+  return chronicleBigQueryExportUdmEventsSettingsToHclTerraform(struct);
 }
 export interface ChronicleBigQueryExportUdmEventsSettings {
   /**
@@ -1042,7 +610,7 @@ export class ChronicleBigQueryExport extends cdktn.TerraformResource {
   }
 
   // entity_graph_settings - computed: false, optional: true, required: false
-  private _entityGraphSettings = new ChronicleBigQueryExportEntityGraphSettingsOutputReference(this, "entity_graph_settings");
+  private _entityGraphSettings = new ChronicleBigQueryExportUdmEventsSettingsOutputReference(this, "entity_graph_settings");
   public get entityGraphSettings() {
     return this._entityGraphSettings;
   }
@@ -1053,12 +621,12 @@ export class ChronicleBigQueryExport extends cdktn.TerraformResource {
     this._entityGraphSettings.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get entityGraphSettingsInput() {
+  public get entityGraphSettingsInput(): ChronicleBigQueryExportEntityGraphSettings | undefined {
     return this._entityGraphSettings.internalValue;
   }
 
   // ioc_matches_settings - computed: false, optional: true, required: false
-  private _iocMatchesSettings = new ChronicleBigQueryExportIocMatchesSettingsOutputReference(this, "ioc_matches_settings");
+  private _iocMatchesSettings = new ChronicleBigQueryExportUdmEventsSettingsOutputReference(this, "ioc_matches_settings");
   public get iocMatchesSettings() {
     return this._iocMatchesSettings;
   }
@@ -1069,12 +637,12 @@ export class ChronicleBigQueryExport extends cdktn.TerraformResource {
     this._iocMatchesSettings.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get iocMatchesSettingsInput() {
+  public get iocMatchesSettingsInput(): ChronicleBigQueryExportIocMatchesSettings | undefined {
     return this._iocMatchesSettings.internalValue;
   }
 
   // rule_detections_settings - computed: false, optional: true, required: false
-  private _ruleDetectionsSettings = new ChronicleBigQueryExportRuleDetectionsSettingsOutputReference(this, "rule_detections_settings");
+  private _ruleDetectionsSettings = new ChronicleBigQueryExportUdmEventsSettingsOutputReference(this, "rule_detections_settings");
   public get ruleDetectionsSettings() {
     return this._ruleDetectionsSettings;
   }
@@ -1085,7 +653,7 @@ export class ChronicleBigQueryExport extends cdktn.TerraformResource {
     this._ruleDetectionsSettings.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get ruleDetectionsSettingsInput() {
+  public get ruleDetectionsSettingsInput(): ChronicleBigQueryExportRuleDetectionsSettings | undefined {
     return this._ruleDetectionsSettings.internalValue;
   }
 
@@ -1106,7 +674,7 @@ export class ChronicleBigQueryExport extends cdktn.TerraformResource {
   }
 
   // udm_events_aggregates_settings - computed: false, optional: true, required: false
-  private _udmEventsAggregatesSettings = new ChronicleBigQueryExportUdmEventsAggregatesSettingsOutputReference(this, "udm_events_aggregates_settings");
+  private _udmEventsAggregatesSettings = new ChronicleBigQueryExportUdmEventsSettingsOutputReference(this, "udm_events_aggregates_settings");
   public get udmEventsAggregatesSettings() {
     return this._udmEventsAggregatesSettings;
   }
@@ -1117,7 +685,7 @@ export class ChronicleBigQueryExport extends cdktn.TerraformResource {
     this._udmEventsAggregatesSettings.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get udmEventsAggregatesSettingsInput() {
+  public get udmEventsAggregatesSettingsInput(): ChronicleBigQueryExportUdmEventsAggregatesSettings | undefined {
     return this._udmEventsAggregatesSettings.internalValue;
   }
 
@@ -1148,11 +716,11 @@ export class ChronicleBigQueryExport extends cdktn.TerraformResource {
       instance: cdktn.stringToTerraform(this._instance),
       location: cdktn.stringToTerraform(this._location),
       project: cdktn.stringToTerraform(this._project),
-      entity_graph_settings: chronicleBigQueryExportEntityGraphSettingsToTerraform(this._entityGraphSettings.internalValue),
-      ioc_matches_settings: chronicleBigQueryExportIocMatchesSettingsToTerraform(this._iocMatchesSettings.internalValue),
-      rule_detections_settings: chronicleBigQueryExportRuleDetectionsSettingsToTerraform(this._ruleDetectionsSettings.internalValue),
+      entity_graph_settings: chronicleBigQueryExportUdmEventsSettingsToTerraform(this._entityGraphSettings.internalValue),
+      ioc_matches_settings: chronicleBigQueryExportUdmEventsSettingsToTerraform(this._iocMatchesSettings.internalValue),
+      rule_detections_settings: chronicleBigQueryExportUdmEventsSettingsToTerraform(this._ruleDetectionsSettings.internalValue),
       timeouts: chronicleBigQueryExportTimeoutsToTerraform(this._timeouts.internalValue),
-      udm_events_aggregates_settings: chronicleBigQueryExportUdmEventsAggregatesSettingsToTerraform(this._udmEventsAggregatesSettings.internalValue),
+      udm_events_aggregates_settings: chronicleBigQueryExportUdmEventsSettingsToTerraform(this._udmEventsAggregatesSettings.internalValue),
       udm_events_settings: chronicleBigQueryExportUdmEventsSettingsToTerraform(this._udmEventsSettings.internalValue),
     };
   }
@@ -1190,22 +758,22 @@ export class ChronicleBigQueryExport extends cdktn.TerraformResource {
         storageClassType: "string",
       },
       entity_graph_settings: {
-        value: chronicleBigQueryExportEntityGraphSettingsToHclTerraform(this._entityGraphSettings.internalValue),
+        value: chronicleBigQueryExportUdmEventsSettingsToHclTerraform(this._entityGraphSettings.internalValue),
         isBlock: true,
         type: "list",
-        storageClassType: "ChronicleBigQueryExportEntityGraphSettingsList",
+        storageClassType: "ChronicleBigQueryExportUdmEventsSettingsList",
       },
       ioc_matches_settings: {
-        value: chronicleBigQueryExportIocMatchesSettingsToHclTerraform(this._iocMatchesSettings.internalValue),
+        value: chronicleBigQueryExportUdmEventsSettingsToHclTerraform(this._iocMatchesSettings.internalValue),
         isBlock: true,
         type: "list",
-        storageClassType: "ChronicleBigQueryExportIocMatchesSettingsList",
+        storageClassType: "ChronicleBigQueryExportUdmEventsSettingsList",
       },
       rule_detections_settings: {
-        value: chronicleBigQueryExportRuleDetectionsSettingsToHclTerraform(this._ruleDetectionsSettings.internalValue),
+        value: chronicleBigQueryExportUdmEventsSettingsToHclTerraform(this._ruleDetectionsSettings.internalValue),
         isBlock: true,
         type: "list",
-        storageClassType: "ChronicleBigQueryExportRuleDetectionsSettingsList",
+        storageClassType: "ChronicleBigQueryExportUdmEventsSettingsList",
       },
       timeouts: {
         value: chronicleBigQueryExportTimeoutsToHclTerraform(this._timeouts.internalValue),
@@ -1214,10 +782,10 @@ export class ChronicleBigQueryExport extends cdktn.TerraformResource {
         storageClassType: "ChronicleBigQueryExportTimeouts",
       },
       udm_events_aggregates_settings: {
-        value: chronicleBigQueryExportUdmEventsAggregatesSettingsToHclTerraform(this._udmEventsAggregatesSettings.internalValue),
+        value: chronicleBigQueryExportUdmEventsSettingsToHclTerraform(this._udmEventsAggregatesSettings.internalValue),
         isBlock: true,
         type: "list",
-        storageClassType: "ChronicleBigQueryExportUdmEventsAggregatesSettingsList",
+        storageClassType: "ChronicleBigQueryExportUdmEventsSettingsList",
       },
       udm_events_settings: {
         value: chronicleBigQueryExportUdmEventsSettingsToHclTerraform(this._udmEventsSettings.internalValue),

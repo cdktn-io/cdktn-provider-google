@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.networkConnectivityDestination.NetworkConnectivityDestination.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkconnectivitydestination"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkconnectivity/v23/networkconnectivitydestination"
 
 networkconnectivitydestination.NewNetworkConnectivityDestination(scope Construct, id *string, config NetworkConnectivityDestinationConfig) NetworkConnectivityDestination
 ```
@@ -503,7 +503,7 @@ func ResetTimeouts()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.networkConnectivityDestination.NetworkConnectivityDestination.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkconnectivitydestination"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkconnectivity/v23/networkconnectivitydestination"
 
 networkconnectivitydestination.NetworkConnectivityDestination_IsConstruct(x interface{}) *bool
 ```
@@ -535,7 +535,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.networkConnectivityDestination.NetworkConnectivityDestination.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkconnectivitydestination"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkconnectivity/v23/networkconnectivitydestination"
 
 networkconnectivitydestination.NetworkConnectivityDestination_IsTerraformElement(x interface{}) *bool
 ```
@@ -549,7 +549,7 @@ networkconnectivitydestination.NetworkConnectivityDestination_IsTerraformElement
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.networkConnectivityDestination.NetworkConnectivityDestination.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkconnectivitydestination"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkconnectivity/v23/networkconnectivitydestination"
 
 networkconnectivitydestination.NetworkConnectivityDestination_IsTerraformResource(x interface{}) *bool
 ```
@@ -563,7 +563,7 @@ networkconnectivitydestination.NetworkConnectivityDestination_IsTerraformResourc
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.networkConnectivityDestination.NetworkConnectivityDestination.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkconnectivitydestination"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkconnectivity/v23/networkconnectivitydestination"
 
 networkconnectivitydestination.NetworkConnectivityDestination_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1111,7 +1111,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.networkConnectivityDestination.NetworkConnectivityDestinationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkconnectivitydestination"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkconnectivity/v23/networkconnectivitydestination"
 
 &networkconnectivitydestination.NetworkConnectivityDestinationConfig {
 	Connection: interface{},
@@ -1131,7 +1131,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkconnectiv
 	Id: *string,
 	Labels: *map[string]*string,
 	Project: *string,
-	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/google/v22.networkConnectivityDestination.NetworkConnectivityDestinationTimeouts,
+	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/networkconnectivity/v23.networkConnectivityDestination.NetworkConnectivityDestinationTimeouts,
 }
 ```
 
@@ -1398,7 +1398,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.networkConnectivityDestination.NetworkConnectivityDestinationEndpoints.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkconnectivitydestination"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkconnectivity/v23/networkconnectivitydestination"
 
 &networkconnectivitydestination.NetworkConnectivityDestinationEndpoints {
 	Asn: *string,
@@ -1448,7 +1448,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.networkConnectivityDestination.NetworkConnectivityDestinationStateTimeline.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkconnectivitydestination"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkconnectivity/v23/networkconnectivitydestination"
 
 &networkconnectivitydestination.NetworkConnectivityDestinationStateTimeline {
 
@@ -1461,7 +1461,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkconnectiv
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.networkConnectivityDestination.NetworkConnectivityDestinationStateTimelineStates.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkconnectivitydestination"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkconnectivity/v23/networkconnectivitydestination"
 
 &networkconnectivitydestination.NetworkConnectivityDestinationStateTimelineStates {
 
@@ -1474,7 +1474,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkconnectiv
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.networkConnectivityDestination.NetworkConnectivityDestinationTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkconnectivitydestination"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkconnectivity/v23/networkconnectivitydestination"
 
 &networkconnectivitydestination.NetworkConnectivityDestinationTimeouts {
 	Create: *string,
@@ -1536,7 +1536,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.networkConnectivityDestination.NetworkConnectivityDestinationEndpointsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkconnectivitydestination"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkconnectivity/v23/networkconnectivitydestination"
 
 networkconnectivitydestination.NewNetworkConnectivityDestinationEndpointsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) NetworkConnectivityDestinationEndpointsList
 ```
@@ -1696,7 +1696,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.networkConnectivityDestination.NetworkConnectivityDestinationEndpointsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkconnectivitydestination"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkconnectivity/v23/networkconnectivitydestination"
 
 networkconnectivitydestination.NewNetworkConnectivityDestinationEndpointsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) NetworkConnectivityDestinationEndpointsOutputReference
 ```
@@ -2029,7 +2029,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.networkConnectivityDestination.NetworkConnectivityDestinationStateTimelineList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkconnectivitydestination"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkconnectivity/v23/networkconnectivitydestination"
 
 networkconnectivitydestination.NewNetworkConnectivityDestinationStateTimelineList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) NetworkConnectivityDestinationStateTimelineList
 ```
@@ -2178,7 +2178,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.networkConnectivityDestination.NetworkConnectivityDestinationStateTimelineOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkconnectivitydestination"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkconnectivity/v23/networkconnectivitydestination"
 
 networkconnectivitydestination.NewNetworkConnectivityDestinationStateTimelineOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) NetworkConnectivityDestinationStateTimelineOutputReference
 ```
@@ -2456,7 +2456,7 @@ func InternalValue() NetworkConnectivityDestinationStateTimeline
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.networkConnectivityDestination.NetworkConnectivityDestinationStateTimelineStatesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkconnectivitydestination"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkconnectivity/v23/networkconnectivitydestination"
 
 networkconnectivitydestination.NewNetworkConnectivityDestinationStateTimelineStatesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) NetworkConnectivityDestinationStateTimelineStatesList
 ```
@@ -2605,7 +2605,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.networkConnectivityDestination.NetworkConnectivityDestinationStateTimelineStatesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkconnectivitydestination"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkconnectivity/v23/networkconnectivitydestination"
 
 networkconnectivitydestination.NewNetworkConnectivityDestinationStateTimelineStatesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) NetworkConnectivityDestinationStateTimelineStatesOutputReference
 ```
@@ -2894,7 +2894,7 @@ func InternalValue() NetworkConnectivityDestinationStateTimelineStates
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.networkConnectivityDestination.NetworkConnectivityDestinationTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkconnectivitydestination"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkconnectivity/v23/networkconnectivitydestination"
 
 networkconnectivitydestination.NewNetworkConnectivityDestinationTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) NetworkConnectivityDestinationTimeoutsOutputReference
 ```

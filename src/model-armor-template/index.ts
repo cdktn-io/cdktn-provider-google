@@ -857,82 +857,12 @@ export interface ModelArmorTemplateFilterConfigMaliciousUriFilterSettings {
   readonly filterEnforcement?: string;
 }
 
-export function modelArmorTemplateFilterConfigMaliciousUriFilterSettingsToTerraform(struct?: ModelArmorTemplateFilterConfigMaliciousUriFilterSettingsOutputReference | ModelArmorTemplateFilterConfigMaliciousUriFilterSettings): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    filter_enforcement: cdktn.stringToTerraform(struct!.filterEnforcement),
-  }
+export function modelArmorTemplateFilterConfigMaliciousUriFilterSettingsToTerraform(struct?: ModelArmorTemplateFilterConfigSdpSettingsBasicConfigOutputReference | ModelArmorTemplateFilterConfigMaliciousUriFilterSettings): any {
+  return modelArmorTemplateFilterConfigSdpSettingsBasicConfigToTerraform(struct);
 }
 
-
-export function modelArmorTemplateFilterConfigMaliciousUriFilterSettingsToHclTerraform(struct?: ModelArmorTemplateFilterConfigMaliciousUriFilterSettingsOutputReference | ModelArmorTemplateFilterConfigMaliciousUriFilterSettings): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    filter_enforcement: {
-      value: cdktn.stringToHclTerraform(struct!.filterEnforcement),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ModelArmorTemplateFilterConfigMaliciousUriFilterSettingsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ModelArmorTemplateFilterConfigMaliciousUriFilterSettings | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._filterEnforcement !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.filterEnforcement = this._filterEnforcement;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ModelArmorTemplateFilterConfigMaliciousUriFilterSettings | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._filterEnforcement = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._filterEnforcement = value.filterEnforcement;
-    }
-  }
-
-  // filter_enforcement - computed: false, optional: true, required: false
-  private _filterEnforcement?: string; 
-  public get filterEnforcement() {
-    return this.getStringAttribute('filter_enforcement');
-  }
-  public set filterEnforcement(value: string) {
-    this._filterEnforcement = value;
-  }
-  public resetFilterEnforcement() {
-    this._filterEnforcement = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get filterEnforcementInput() {
-    return this._filterEnforcement;
-  }
+export function modelArmorTemplateFilterConfigMaliciousUriFilterSettingsToHclTerraform(struct?: ModelArmorTemplateFilterConfigSdpSettingsBasicConfigOutputReference | ModelArmorTemplateFilterConfigMaliciousUriFilterSettings): any {
+  return modelArmorTemplateFilterConfigSdpSettingsBasicConfigToHclTerraform(struct);
 }
 export interface ModelArmorTemplateFilterConfigPiAndJailbreakFilterSettings {
   /**
@@ -1687,7 +1617,7 @@ export function modelArmorTemplateFilterConfigToTerraform(struct?: ModelArmorTem
   }
   return {
     filter_rule_settings: modelArmorTemplateFilterConfigFilterRuleSettingsToTerraform(struct!.filterRuleSettings),
-    malicious_uri_filter_settings: modelArmorTemplateFilterConfigMaliciousUriFilterSettingsToTerraform(struct!.maliciousUriFilterSettings),
+    malicious_uri_filter_settings: modelArmorTemplateFilterConfigSdpSettingsBasicConfigToTerraform(struct!.maliciousUriFilterSettings),
     pi_and_jailbreak_filter_settings: modelArmorTemplateFilterConfigPiAndJailbreakFilterSettingsToTerraform(struct!.piAndJailbreakFilterSettings),
     rai_settings: modelArmorTemplateFilterConfigRaiSettingsToTerraform(struct!.raiSettings),
     sdp_settings: modelArmorTemplateFilterConfigSdpSettingsToTerraform(struct!.sdpSettings),
@@ -1708,10 +1638,10 @@ export function modelArmorTemplateFilterConfigToHclTerraform(struct?: ModelArmor
       storageClassType: "ModelArmorTemplateFilterConfigFilterRuleSettingsList",
     },
     malicious_uri_filter_settings: {
-      value: modelArmorTemplateFilterConfigMaliciousUriFilterSettingsToHclTerraform(struct!.maliciousUriFilterSettings),
+      value: modelArmorTemplateFilterConfigSdpSettingsBasicConfigToHclTerraform(struct!.maliciousUriFilterSettings),
       isBlock: true,
       type: "list",
-      storageClassType: "ModelArmorTemplateFilterConfigMaliciousUriFilterSettingsList",
+      storageClassType: "ModelArmorTemplateFilterConfigSdpSettingsBasicConfigList",
     },
     pi_and_jailbreak_filter_settings: {
       value: modelArmorTemplateFilterConfigPiAndJailbreakFilterSettingsToHclTerraform(struct!.piAndJailbreakFilterSettings),
@@ -1810,7 +1740,7 @@ export class ModelArmorTemplateFilterConfigOutputReference extends cdktn.Complex
   }
 
   // malicious_uri_filter_settings - computed: false, optional: true, required: false
-  private _maliciousUriFilterSettings = new ModelArmorTemplateFilterConfigMaliciousUriFilterSettingsOutputReference(this, "malicious_uri_filter_settings");
+  private _maliciousUriFilterSettings = new ModelArmorTemplateFilterConfigSdpSettingsBasicConfigOutputReference(this, "malicious_uri_filter_settings");
   public get maliciousUriFilterSettings() {
     return this._maliciousUriFilterSettings;
   }
@@ -1821,7 +1751,7 @@ export class ModelArmorTemplateFilterConfigOutputReference extends cdktn.Complex
     this._maliciousUriFilterSettings.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get maliciousUriFilterSettingsInput() {
+  public get maliciousUriFilterSettingsInput(): ModelArmorTemplateFilterConfigMaliciousUriFilterSettings | undefined {
     return this._maliciousUriFilterSettings.internalValue;
   }
 

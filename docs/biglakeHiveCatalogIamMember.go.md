@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.biglakeHiveCatalogIamMember.BiglakeHiveCatalogIamMember.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/biglakehivecatalogiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/biglakehive/v23/biglakehivecatalogiammember"
 
 biglakehivecatalogiammember.NewBiglakeHiveCatalogIamMember(scope Construct, id *string, config BiglakeHiveCatalogIamMemberConfig) BiglakeHiveCatalogIamMember
 ```
@@ -469,7 +469,7 @@ func ResetProject()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.biglakeHiveCatalogIamMember.BiglakeHiveCatalogIamMember.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/biglakehivecatalogiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/biglakehive/v23/biglakehivecatalogiammember"
 
 biglakehivecatalogiammember.BiglakeHiveCatalogIamMember_IsConstruct(x interface{}) *bool
 ```
@@ -501,7 +501,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.biglakeHiveCatalogIamMember.BiglakeHiveCatalogIamMember.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/biglakehivecatalogiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/biglakehive/v23/biglakehivecatalogiammember"
 
 biglakehivecatalogiammember.BiglakeHiveCatalogIamMember_IsTerraformElement(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ biglakehivecatalogiammember.BiglakeHiveCatalogIamMember_IsTerraformElement(x int
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.biglakeHiveCatalogIamMember.BiglakeHiveCatalogIamMember.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/biglakehivecatalogiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/biglakehive/v23/biglakehivecatalogiammember"
 
 biglakehivecatalogiammember.BiglakeHiveCatalogIamMember_IsTerraformResource(x interface{}) *bool
 ```
@@ -529,7 +529,7 @@ biglakehivecatalogiammember.BiglakeHiveCatalogIamMember_IsTerraformResource(x in
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.biglakeHiveCatalogIamMember.BiglakeHiveCatalogIamMember.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/biglakehivecatalogiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/biglakehive/v23/biglakehivecatalogiammember"
 
 biglakehivecatalogiammember.BiglakeHiveCatalogIamMember_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -901,7 +901,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.biglakeHiveCatalogIamMember.BiglakeHiveCatalogIamMemberCondition.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/biglakehivecatalogiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/biglakehive/v23/biglakehivecatalogiammember"
 
 &biglakehivecatalogiammember.BiglakeHiveCatalogIamMemberCondition {
 	Expression: *string,
@@ -961,7 +961,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.biglakeHiveCatalogIamMember.BiglakeHiveCatalogIamMemberConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/biglakehivecatalogiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/biglakehive/v23/biglakehivecatalogiammember"
 
 &biglakehivecatalogiammember.BiglakeHiveCatalogIamMemberConfig {
 	Connection: interface{},
@@ -974,7 +974,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/biglakehivecatal
 	Member: *string,
 	Name: *string,
 	Role: *string,
-	Condition: github.com/cdktn-io/cdktn-provider-google-go/google/v22.biglakeHiveCatalogIamMember.BiglakeHiveCatalogIamMemberCondition,
+	Condition: github.com/cdktn-io/cdktn-provider-google-go/biglakehive/v23.biglakeHiveCatalogIamMember.BiglakeHiveCatalogIamMemberCondition,
 	Id: *string,
 	Project: *string,
 }
@@ -1154,7 +1154,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.biglakeHiveCatalogIamMember.BiglakeHiveCatalogIamMemberConditionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/biglakehivecatalogiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/biglakehive/v23/biglakehivecatalogiammember"
 
 biglakehivecatalogiammember.NewBiglakeHiveCatalogIamMemberConditionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) BiglakeHiveCatalogIamMemberConditionOutputReference
 ```

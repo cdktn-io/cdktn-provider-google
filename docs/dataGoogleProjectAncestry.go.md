@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleProjectAncestry.DataGoogleProjectAncestry.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleprojectancestry"
+import "github.com/cdktn-io/cdktn-provider-google-go/resourcemanager/v23/datagoogleprojectancestry"
 
 datagoogleprojectancestry.NewDataGoogleProjectAncestry(scope Construct, id *string, config DataGoogleProjectAncestryConfig) DataGoogleProjectAncestry
 ```
@@ -347,7 +347,7 @@ func ResetProject()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.dataGoogleProjectAncestry.DataGoogleProjectAncestry.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleprojectancestry"
+import "github.com/cdktn-io/cdktn-provider-google-go/resourcemanager/v23/datagoogleprojectancestry"
 
 datagoogleprojectancestry.DataGoogleProjectAncestry_IsConstruct(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.dataGoogleProjectAncestry.DataGoogleProjectAncestry.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleprojectancestry"
+import "github.com/cdktn-io/cdktn-provider-google-go/resourcemanager/v23/datagoogleprojectancestry"
 
 datagoogleprojectancestry.DataGoogleProjectAncestry_IsTerraformElement(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ datagoogleprojectancestry.DataGoogleProjectAncestry_IsTerraformElement(x interfa
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-google.dataGoogleProjectAncestry.DataGoogleProjectAncestry.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleprojectancestry"
+import "github.com/cdktn-io/cdktn-provider-google-go/resourcemanager/v23/datagoogleprojectancestry"
 
 datagoogleprojectancestry.DataGoogleProjectAncestry_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -407,7 +407,7 @@ datagoogleprojectancestry.DataGoogleProjectAncestry_IsTerraformDataSource(x inte
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.dataGoogleProjectAncestry.DataGoogleProjectAncestry.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleprojectancestry"
+import "github.com/cdktn-io/cdktn-provider-google-go/resourcemanager/v23/datagoogleprojectancestry"
 
 datagoogleprojectancestry.DataGoogleProjectAncestry_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -702,7 +702,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dataGoogleProjectAncestry.DataGoogleProjectAncestryAncestors.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleprojectancestry"
+import "github.com/cdktn-io/cdktn-provider-google-go/resourcemanager/v23/datagoogleprojectancestry"
 
 &datagoogleprojectancestry.DataGoogleProjectAncestryAncestors {
 
@@ -715,7 +715,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleprojec
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dataGoogleProjectAncestry.DataGoogleProjectAncestryConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleprojectancestry"
+import "github.com/cdktn-io/cdktn-provider-google-go/resourcemanager/v23/datagoogleprojectancestry"
 
 &datagoogleprojectancestry.DataGoogleProjectAncestryConfig {
 	Connection: interface{},
@@ -850,7 +850,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleProjectAncestry.DataGoogleProjectAncestryAncestorsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleprojectancestry"
+import "github.com/cdktn-io/cdktn-provider-google-go/resourcemanager/v23/datagoogleprojectancestry"
 
 datagoogleprojectancestry.NewDataGoogleProjectAncestryAncestorsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataGoogleProjectAncestryAncestorsList
 ```
@@ -999,7 +999,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleProjectAncestry.DataGoogleProjectAncestryAncestorsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleprojectancestry"
+import "github.com/cdktn-io/cdktn-provider-google-go/resourcemanager/v23/datagoogleprojectancestry"
 
 datagoogleprojectancestry.NewDataGoogleProjectAncestryAncestorsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataGoogleProjectAncestryAncestorsOutputReference
 ```

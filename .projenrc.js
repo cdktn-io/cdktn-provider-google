@@ -51,10 +51,10 @@ const project = new CdktnProviderProject({
   pypiTrustedPublishing: true,
   // Per-provider Go module split from providersWithGoModuleSplit.json. It
   // changes the Go import paths, so collect-changes.js treats it as breaking.
-  goModuleSplit: undefined,
+  goModuleSplit: {"grouping":"services-directory"},
   // Per-provider struct dedup from providersWithStructDedup.json. It changes
   // the generated API, so collect-changes.js treats it as breaking.
-  structDedup: undefined,
+  structDedup: {"mode":"compat"},
 });
 
 project.synth();

@@ -281,161 +281,21 @@ export interface DataGoogleStorageBucketEncryptionCustomerManagedEncryptionEnfor
 }
 
 export function dataGoogleStorageBucketEncryptionCustomerManagedEncryptionEnforcementConfigToTerraform(struct?: DataGoogleStorageBucketEncryptionCustomerManagedEncryptionEnforcementConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataGoogleStorageBucketEncryptionGoogleManagedEncryptionEnforcementConfigToTerraform(struct);
 }
-
 
 export function dataGoogleStorageBucketEncryptionCustomerManagedEncryptionEnforcementConfigToHclTerraform(struct?: DataGoogleStorageBucketEncryptionCustomerManagedEncryptionEnforcementConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataGoogleStorageBucketEncryptionCustomerManagedEncryptionEnforcementConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataGoogleStorageBucketEncryptionCustomerManagedEncryptionEnforcementConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataGoogleStorageBucketEncryptionCustomerManagedEncryptionEnforcementConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // effective_time - computed: true, optional: false, required: false
-  public get effectiveTime() {
-    return this.getStringAttribute('effective_time');
-  }
-
-  // restriction_mode - computed: true, optional: false, required: false
-  public get restrictionMode() {
-    return this.getStringAttribute('restriction_mode');
-  }
-}
-
-export class DataGoogleStorageBucketEncryptionCustomerManagedEncryptionEnforcementConfigList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataGoogleStorageBucketEncryptionCustomerManagedEncryptionEnforcementConfigOutputReference {
-    return new DataGoogleStorageBucketEncryptionCustomerManagedEncryptionEnforcementConfigOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataGoogleStorageBucketEncryptionGoogleManagedEncryptionEnforcementConfigToHclTerraform(struct);
 }
 export interface DataGoogleStorageBucketEncryptionCustomerSuppliedEncryptionEnforcementConfig {
 }
 
 export function dataGoogleStorageBucketEncryptionCustomerSuppliedEncryptionEnforcementConfigToTerraform(struct?: DataGoogleStorageBucketEncryptionCustomerSuppliedEncryptionEnforcementConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataGoogleStorageBucketEncryptionGoogleManagedEncryptionEnforcementConfigToTerraform(struct);
 }
-
 
 export function dataGoogleStorageBucketEncryptionCustomerSuppliedEncryptionEnforcementConfigToHclTerraform(struct?: DataGoogleStorageBucketEncryptionCustomerSuppliedEncryptionEnforcementConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataGoogleStorageBucketEncryptionCustomerSuppliedEncryptionEnforcementConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataGoogleStorageBucketEncryptionCustomerSuppliedEncryptionEnforcementConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataGoogleStorageBucketEncryptionCustomerSuppliedEncryptionEnforcementConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // effective_time - computed: true, optional: false, required: false
-  public get effectiveTime() {
-    return this.getStringAttribute('effective_time');
-  }
-
-  // restriction_mode - computed: true, optional: false, required: false
-  public get restrictionMode() {
-    return this.getStringAttribute('restriction_mode');
-  }
-}
-
-export class DataGoogleStorageBucketEncryptionCustomerSuppliedEncryptionEnforcementConfigList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataGoogleStorageBucketEncryptionCustomerSuppliedEncryptionEnforcementConfigOutputReference {
-    return new DataGoogleStorageBucketEncryptionCustomerSuppliedEncryptionEnforcementConfigOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataGoogleStorageBucketEncryptionGoogleManagedEncryptionEnforcementConfigToHclTerraform(struct);
 }
 export interface DataGoogleStorageBucketEncryptionGoogleManagedEncryptionEnforcementConfig {
 }
@@ -569,13 +429,13 @@ export class DataGoogleStorageBucketEncryptionOutputReference extends cdktn.Comp
   }
 
   // customer_managed_encryption_enforcement_config - computed: true, optional: false, required: false
-  private _customerManagedEncryptionEnforcementConfig = new DataGoogleStorageBucketEncryptionCustomerManagedEncryptionEnforcementConfigList(this, "customer_managed_encryption_enforcement_config", false);
+  private _customerManagedEncryptionEnforcementConfig = new DataGoogleStorageBucketEncryptionGoogleManagedEncryptionEnforcementConfigList(this, "customer_managed_encryption_enforcement_config", false);
   public get customerManagedEncryptionEnforcementConfig() {
     return this._customerManagedEncryptionEnforcementConfig;
   }
 
   // customer_supplied_encryption_enforcement_config - computed: true, optional: false, required: false
-  private _customerSuppliedEncryptionEnforcementConfig = new DataGoogleStorageBucketEncryptionCustomerSuppliedEncryptionEnforcementConfigList(this, "customer_supplied_encryption_enforcement_config", false);
+  private _customerSuppliedEncryptionEnforcementConfig = new DataGoogleStorageBucketEncryptionGoogleManagedEncryptionEnforcementConfigList(this, "customer_supplied_encryption_enforcement_config", false);
   public get customerSuppliedEncryptionEnforcementConfig() {
     return this._customerSuppliedEncryptionEnforcementConfig;
   }
@@ -614,76 +474,11 @@ export interface DataGoogleStorageBucketHierarchicalNamespace {
 }
 
 export function dataGoogleStorageBucketHierarchicalNamespaceToTerraform(struct?: DataGoogleStorageBucketHierarchicalNamespace): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataGoogleStorageBucketVersioningToTerraform(struct);
 }
-
 
 export function dataGoogleStorageBucketHierarchicalNamespaceToHclTerraform(struct?: DataGoogleStorageBucketHierarchicalNamespace): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataGoogleStorageBucketHierarchicalNamespaceOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataGoogleStorageBucketHierarchicalNamespace | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataGoogleStorageBucketHierarchicalNamespace | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // enabled - computed: true, optional: false, required: false
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-}
-
-export class DataGoogleStorageBucketHierarchicalNamespaceList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataGoogleStorageBucketHierarchicalNamespaceOutputReference {
-    return new DataGoogleStorageBucketHierarchicalNamespaceOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataGoogleStorageBucketVersioningToHclTerraform(struct);
 }
 export interface DataGoogleStorageBucketIpFilterPublicNetworkSource {
 }
@@ -1761,7 +1556,7 @@ export class DataGoogleStorageBucket extends cdktn.TerraformDataSource {
   }
 
   // hierarchical_namespace - computed: true, optional: false, required: false
-  private _hierarchicalNamespace = new DataGoogleStorageBucketHierarchicalNamespaceList(this, "hierarchical_namespace", false);
+  private _hierarchicalNamespace = new DataGoogleStorageBucketVersioningList(this, "hierarchical_namespace", false);
   public get hierarchicalNamespace() {
     return this._hierarchicalNamespace;
   }

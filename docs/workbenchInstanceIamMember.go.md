@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.workbenchInstanceIamMember.WorkbenchInstanceIamMember.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/workbenchinstanceiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/workbench/v23/workbenchinstanceiammember"
 
 workbenchinstanceiammember.NewWorkbenchInstanceIamMember(scope Construct, id *string, config WorkbenchInstanceIamMemberConfig) WorkbenchInstanceIamMember
 ```
@@ -476,7 +476,7 @@ func ResetProject()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.workbenchInstanceIamMember.WorkbenchInstanceIamMember.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/workbenchinstanceiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/workbench/v23/workbenchinstanceiammember"
 
 workbenchinstanceiammember.WorkbenchInstanceIamMember_IsConstruct(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.workbenchInstanceIamMember.WorkbenchInstanceIamMember.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/workbenchinstanceiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/workbench/v23/workbenchinstanceiammember"
 
 workbenchinstanceiammember.WorkbenchInstanceIamMember_IsTerraformElement(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ workbenchinstanceiammember.WorkbenchInstanceIamMember_IsTerraformElement(x inter
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.workbenchInstanceIamMember.WorkbenchInstanceIamMember.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/workbenchinstanceiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/workbench/v23/workbenchinstanceiammember"
 
 workbenchinstanceiammember.WorkbenchInstanceIamMember_IsTerraformResource(x interface{}) *bool
 ```
@@ -536,7 +536,7 @@ workbenchinstanceiammember.WorkbenchInstanceIamMember_IsTerraformResource(x inte
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.workbenchInstanceIamMember.WorkbenchInstanceIamMember.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/workbenchinstanceiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/workbench/v23/workbenchinstanceiammember"
 
 workbenchinstanceiammember.WorkbenchInstanceIamMember_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -930,7 +930,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.workbenchInstanceIamMember.WorkbenchInstanceIamMemberCondition.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/workbenchinstanceiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/workbench/v23/workbenchinstanceiammember"
 
 &workbenchinstanceiammember.WorkbenchInstanceIamMemberCondition {
 	Expression: *string,
@@ -990,7 +990,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.workbenchInstanceIamMember.WorkbenchInstanceIamMemberConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/workbenchinstanceiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/workbench/v23/workbenchinstanceiammember"
 
 &workbenchinstanceiammember.WorkbenchInstanceIamMemberConfig {
 	Connection: interface{},
@@ -1003,7 +1003,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/workbenchinstanc
 	Member: *string,
 	Name: *string,
 	Role: *string,
-	Condition: github.com/cdktn-io/cdktn-provider-google-go/google/v22.workbenchInstanceIamMember.WorkbenchInstanceIamMemberCondition,
+	Condition: github.com/cdktn-io/cdktn-provider-google-go/workbench/v23.workbenchInstanceIamMember.WorkbenchInstanceIamMemberCondition,
 	Id: *string,
 	Location: *string,
 	Project: *string,
@@ -1197,7 +1197,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.workbenchInstanceIamMember.WorkbenchInstanceIamMemberConditionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/workbenchinstanceiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/workbench/v23/workbenchinstanceiammember"
 
 workbenchinstanceiammember.NewWorkbenchInstanceIamMemberConditionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) WorkbenchInstanceIamMemberConditionOutputReference
 ```

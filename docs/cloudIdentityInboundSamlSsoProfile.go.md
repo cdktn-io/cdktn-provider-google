@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cloudIdentityInboundSamlSsoProfile.CloudIdentityInboundSamlSsoProfile.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cloudidentityinboundsamlssoprofile"
+import "github.com/cdktn-io/cdktn-provider-google-go/cloudidentity/v23/cloudidentityinboundsamlssoprofile"
 
 cloudidentityinboundsamlssoprofile.NewCloudIdentityInboundSamlSsoProfile(scope Construct, id *string, config CloudIdentityInboundSamlSsoProfileConfig) CloudIdentityInboundSamlSsoProfile
 ```
@@ -496,7 +496,7 @@ func ResetTimeouts()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.cloudIdentityInboundSamlSsoProfile.CloudIdentityInboundSamlSsoProfile.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cloudidentityinboundsamlssoprofile"
+import "github.com/cdktn-io/cdktn-provider-google-go/cloudidentity/v23/cloudidentityinboundsamlssoprofile"
 
 cloudidentityinboundsamlssoprofile.CloudIdentityInboundSamlSsoProfile_IsConstruct(x interface{}) *bool
 ```
@@ -528,7 +528,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.cloudIdentityInboundSamlSsoProfile.CloudIdentityInboundSamlSsoProfile.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cloudidentityinboundsamlssoprofile"
+import "github.com/cdktn-io/cdktn-provider-google-go/cloudidentity/v23/cloudidentityinboundsamlssoprofile"
 
 cloudidentityinboundsamlssoprofile.CloudIdentityInboundSamlSsoProfile_IsTerraformElement(x interface{}) *bool
 ```
@@ -542,7 +542,7 @@ cloudidentityinboundsamlssoprofile.CloudIdentityInboundSamlSsoProfile_IsTerrafor
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.cloudIdentityInboundSamlSsoProfile.CloudIdentityInboundSamlSsoProfile.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cloudidentityinboundsamlssoprofile"
+import "github.com/cdktn-io/cdktn-provider-google-go/cloudidentity/v23/cloudidentityinboundsamlssoprofile"
 
 cloudidentityinboundsamlssoprofile.CloudIdentityInboundSamlSsoProfile_IsTerraformResource(x interface{}) *bool
 ```
@@ -556,7 +556,7 @@ cloudidentityinboundsamlssoprofile.CloudIdentityInboundSamlSsoProfile_IsTerrafor
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.cloudIdentityInboundSamlSsoProfile.CloudIdentityInboundSamlSsoProfile.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cloudidentityinboundsamlssoprofile"
+import "github.com/cdktn-io/cdktn-provider-google-go/cloudidentity/v23/cloudidentityinboundsamlssoprofile"
 
 cloudidentityinboundsamlssoprofile.CloudIdentityInboundSamlSsoProfile_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -950,7 +950,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.cloudIdentityInboundSamlSsoProfile.CloudIdentityInboundSamlSsoProfileConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cloudidentityinboundsamlssoprofile"
+import "github.com/cdktn-io/cdktn-provider-google-go/cloudidentity/v23/cloudidentityinboundsamlssoprofile"
 
 &cloudidentityinboundsamlssoprofile.CloudIdentityInboundSamlSsoProfileConfig {
 	Connection: interface{},
@@ -960,12 +960,12 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cloudidentityinb
 	Lifecycle: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle,
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
-	IdpConfig: github.com/cdktn-io/cdktn-provider-google-go/google/v22.cloudIdentityInboundSamlSsoProfile.CloudIdentityInboundSamlSsoProfileIdpConfig,
+	IdpConfig: github.com/cdktn-io/cdktn-provider-google-go/cloudidentity/v23.cloudIdentityInboundSamlSsoProfile.CloudIdentityInboundSamlSsoProfileIdpConfig,
 	Customer: *string,
 	DeletionPolicy: *string,
 	DisplayName: *string,
 	Id: *string,
-	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/google/v22.cloudIdentityInboundSamlSsoProfile.CloudIdentityInboundSamlSsoProfileTimeouts,
+	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/cloudidentity/v23.cloudIdentityInboundSamlSsoProfile.CloudIdentityInboundSamlSsoProfileTimeouts,
 }
 ```
 
@@ -1156,7 +1156,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.cloudIdentityInboundSamlSsoProfile.CloudIdentityInboundSamlSsoProfileIdpConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cloudidentityinboundsamlssoprofile"
+import "github.com/cdktn-io/cdktn-provider-google-go/cloudidentity/v23/cloudidentityinboundsamlssoprofile"
 
 &cloudidentityinboundsamlssoprofile.CloudIdentityInboundSamlSsoProfileIdpConfig {
 	EntityId: *string,
@@ -1250,7 +1250,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.cloudIdentityInboundSamlSsoProfile.CloudIdentityInboundSamlSsoProfileSpConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cloudidentityinboundsamlssoprofile"
+import "github.com/cdktn-io/cdktn-provider-google-go/cloudidentity/v23/cloudidentityinboundsamlssoprofile"
 
 &cloudidentityinboundsamlssoprofile.CloudIdentityInboundSamlSsoProfileSpConfig {
 
@@ -1263,7 +1263,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cloudidentityinb
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.cloudIdentityInboundSamlSsoProfile.CloudIdentityInboundSamlSsoProfileTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cloudidentityinboundsamlssoprofile"
+import "github.com/cdktn-io/cdktn-provider-google-go/cloudidentity/v23/cloudidentityinboundsamlssoprofile"
 
 &cloudidentityinboundsamlssoprofile.CloudIdentityInboundSamlSsoProfileTimeouts {
 	Create: *string,
@@ -1325,7 +1325,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cloudIdentityInboundSamlSsoProfile.CloudIdentityInboundSamlSsoProfileIdpConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cloudidentityinboundsamlssoprofile"
+import "github.com/cdktn-io/cdktn-provider-google-go/cloudidentity/v23/cloudidentityinboundsamlssoprofile"
 
 cloudidentityinboundsamlssoprofile.NewCloudIdentityInboundSamlSsoProfileIdpConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CloudIdentityInboundSamlSsoProfileIdpConfigOutputReference
 ```
@@ -1676,7 +1676,7 @@ func InternalValue() CloudIdentityInboundSamlSsoProfileIdpConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cloudIdentityInboundSamlSsoProfile.CloudIdentityInboundSamlSsoProfileSpConfigList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cloudidentityinboundsamlssoprofile"
+import "github.com/cdktn-io/cdktn-provider-google-go/cloudidentity/v23/cloudidentityinboundsamlssoprofile"
 
 cloudidentityinboundsamlssoprofile.NewCloudIdentityInboundSamlSsoProfileSpConfigList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) CloudIdentityInboundSamlSsoProfileSpConfigList
 ```
@@ -1825,7 +1825,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cloudIdentityInboundSamlSsoProfile.CloudIdentityInboundSamlSsoProfileSpConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cloudidentityinboundsamlssoprofile"
+import "github.com/cdktn-io/cdktn-provider-google-go/cloudidentity/v23/cloudidentityinboundsamlssoprofile"
 
 cloudidentityinboundsamlssoprofile.NewCloudIdentityInboundSamlSsoProfileSpConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) CloudIdentityInboundSamlSsoProfileSpConfigOutputReference
 ```
@@ -2114,7 +2114,7 @@ func InternalValue() CloudIdentityInboundSamlSsoProfileSpConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cloudIdentityInboundSamlSsoProfile.CloudIdentityInboundSamlSsoProfileTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cloudidentityinboundsamlssoprofile"
+import "github.com/cdktn-io/cdktn-provider-google-go/cloudidentity/v23/cloudidentityinboundsamlssoprofile"
 
 cloudidentityinboundsamlssoprofile.NewCloudIdentityInboundSamlSsoProfileTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CloudIdentityInboundSamlSsoProfileTimeoutsOutputReference
 ```

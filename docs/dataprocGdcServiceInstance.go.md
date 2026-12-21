@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataprocGdcServiceInstance.DataprocGdcServiceInstance.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataprocgdcserviceinstance"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataprocgdc/v23/dataprocgdcserviceinstance"
 
 dataprocgdcserviceinstance.NewDataprocGdcServiceInstance(scope Construct, id *string, config DataprocGdcServiceInstanceConfig) DataprocGdcServiceInstance
 ```
@@ -537,7 +537,7 @@ func ResetTimeouts()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.dataprocGdcServiceInstance.DataprocGdcServiceInstance.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataprocgdcserviceinstance"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataprocgdc/v23/dataprocgdcserviceinstance"
 
 dataprocgdcserviceinstance.DataprocGdcServiceInstance_IsConstruct(x interface{}) *bool
 ```
@@ -569,7 +569,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.dataprocGdcServiceInstance.DataprocGdcServiceInstance.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataprocgdcserviceinstance"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataprocgdc/v23/dataprocgdcserviceinstance"
 
 dataprocgdcserviceinstance.DataprocGdcServiceInstance_IsTerraformElement(x interface{}) *bool
 ```
@@ -583,7 +583,7 @@ dataprocgdcserviceinstance.DataprocGdcServiceInstance_IsTerraformElement(x inter
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.dataprocGdcServiceInstance.DataprocGdcServiceInstance.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataprocgdcserviceinstance"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataprocgdc/v23/dataprocgdcserviceinstance"
 
 dataprocgdcserviceinstance.DataprocGdcServiceInstance_IsTerraformResource(x interface{}) *bool
 ```
@@ -597,7 +597,7 @@ dataprocgdcserviceinstance.DataprocGdcServiceInstance_IsTerraformResource(x inte
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.dataprocGdcServiceInstance.DataprocGdcServiceInstance.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataprocgdcserviceinstance"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataprocgdc/v23/dataprocgdcserviceinstance"
 
 dataprocgdcserviceinstance.DataprocGdcServiceInstance_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1189,7 +1189,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dataprocGdcServiceInstance.DataprocGdcServiceInstanceConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataprocgdcserviceinstance"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataprocgdc/v23/dataprocgdcserviceinstance"
 
 &dataprocgdcserviceinstance.DataprocGdcServiceInstanceConfig {
 	Connection: interface{},
@@ -1203,13 +1203,13 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataprocgdcservi
 	ServiceInstanceId: *string,
 	DeletionPolicy: *string,
 	DisplayName: *string,
-	GdceCluster: github.com/cdktn-io/cdktn-provider-google-go/google/v22.dataprocGdcServiceInstance.DataprocGdcServiceInstanceGdceCluster,
+	GdceCluster: github.com/cdktn-io/cdktn-provider-google-go/dataprocgdc/v23.dataprocGdcServiceInstance.DataprocGdcServiceInstanceGdceCluster,
 	Id: *string,
 	Labels: *map[string]*string,
 	Project: *string,
 	ServiceAccount: *string,
-	SparkServiceInstanceConfig: github.com/cdktn-io/cdktn-provider-google-go/google/v22.dataprocGdcServiceInstance.DataprocGdcServiceInstanceSparkServiceInstanceConfig,
-	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/google/v22.dataprocGdcServiceInstance.DataprocGdcServiceInstanceTimeouts,
+	SparkServiceInstanceConfig: github.com/cdktn-io/cdktn-provider-google-go/dataprocgdc/v23.dataprocGdcServiceInstance.DataprocGdcServiceInstanceSparkServiceInstanceConfig,
+	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/dataprocgdc/v23.dataprocGdcServiceInstance.DataprocGdcServiceInstanceTimeouts,
 }
 ```
 
@@ -1476,7 +1476,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dataprocGdcServiceInstance.DataprocGdcServiceInstanceGdceCluster.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataprocgdcserviceinstance"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataprocgdc/v23/dataprocgdcserviceinstance"
 
 &dataprocgdcserviceinstance.DataprocGdcServiceInstanceGdceCluster {
 	GdceCluster: *string,
@@ -1510,7 +1510,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dataprocGdcServiceInstance.DataprocGdcServiceInstanceSparkServiceInstanceConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataprocgdcserviceinstance"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataprocgdc/v23/dataprocgdcserviceinstance"
 
 &dataprocgdcserviceinstance.DataprocGdcServiceInstanceSparkServiceInstanceConfig {
 
@@ -1523,7 +1523,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataprocgdcservi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dataprocGdcServiceInstance.DataprocGdcServiceInstanceTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataprocgdcserviceinstance"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataprocgdc/v23/dataprocgdcserviceinstance"
 
 &dataprocgdcserviceinstance.DataprocGdcServiceInstanceTimeouts {
 	Create: *string,
@@ -1585,7 +1585,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataprocGdcServiceInstance.DataprocGdcServiceInstanceGdceClusterOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataprocgdcserviceinstance"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataprocgdc/v23/dataprocgdcserviceinstance"
 
 dataprocgdcserviceinstance.NewDataprocGdcServiceInstanceGdceClusterOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataprocGdcServiceInstanceGdceClusterOutputReference
 ```
@@ -1856,7 +1856,7 @@ func InternalValue() DataprocGdcServiceInstanceGdceCluster
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataprocGdcServiceInstance.DataprocGdcServiceInstanceSparkServiceInstanceConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataprocgdcserviceinstance"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataprocgdc/v23/dataprocgdcserviceinstance"
 
 dataprocgdcserviceinstance.NewDataprocGdcServiceInstanceSparkServiceInstanceConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataprocGdcServiceInstanceSparkServiceInstanceConfigOutputReference
 ```
@@ -2105,7 +2105,7 @@ func InternalValue() DataprocGdcServiceInstanceSparkServiceInstanceConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataprocGdcServiceInstance.DataprocGdcServiceInstanceTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataprocgdcserviceinstance"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataprocgdc/v23/dataprocgdcserviceinstance"
 
 dataprocgdcserviceinstance.NewDataprocGdcServiceInstanceTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataprocGdcServiceInstanceTimeoutsOutputReference
 ```

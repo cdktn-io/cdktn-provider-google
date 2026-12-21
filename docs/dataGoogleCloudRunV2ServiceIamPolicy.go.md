@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2ServiceIamPolicy.DataGoogleCloudRunV2ServiceIamPolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglecloudrunv2serviceiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/cloudrunv2/v23/datagooglecloudrunv2serviceiampolicy"
 
 datagooglecloudrunv2serviceiampolicy.NewDataGoogleCloudRunV2ServiceIamPolicy(scope Construct, id *string, config DataGoogleCloudRunV2ServiceIamPolicyConfig) DataGoogleCloudRunV2ServiceIamPolicy
 ```
@@ -354,7 +354,7 @@ func ResetProject()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.dataGoogleCloudRunV2ServiceIamPolicy.DataGoogleCloudRunV2ServiceIamPolicy.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglecloudrunv2serviceiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/cloudrunv2/v23/datagooglecloudrunv2serviceiampolicy"
 
 datagooglecloudrunv2serviceiampolicy.DataGoogleCloudRunV2ServiceIamPolicy_IsConstruct(x interface{}) *bool
 ```
@@ -386,7 +386,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.dataGoogleCloudRunV2ServiceIamPolicy.DataGoogleCloudRunV2ServiceIamPolicy.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglecloudrunv2serviceiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/cloudrunv2/v23/datagooglecloudrunv2serviceiampolicy"
 
 datagooglecloudrunv2serviceiampolicy.DataGoogleCloudRunV2ServiceIamPolicy_IsTerraformElement(x interface{}) *bool
 ```
@@ -400,7 +400,7 @@ datagooglecloudrunv2serviceiampolicy.DataGoogleCloudRunV2ServiceIamPolicy_IsTerr
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-google.dataGoogleCloudRunV2ServiceIamPolicy.DataGoogleCloudRunV2ServiceIamPolicy.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglecloudrunv2serviceiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/cloudrunv2/v23/datagooglecloudrunv2serviceiampolicy"
 
 datagooglecloudrunv2serviceiampolicy.DataGoogleCloudRunV2ServiceIamPolicy_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -414,7 +414,7 @@ datagooglecloudrunv2serviceiampolicy.DataGoogleCloudRunV2ServiceIamPolicy_IsTerr
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.dataGoogleCloudRunV2ServiceIamPolicy.DataGoogleCloudRunV2ServiceIamPolicy.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglecloudrunv2serviceiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/cloudrunv2/v23/datagooglecloudrunv2serviceiampolicy"
 
 datagooglecloudrunv2serviceiampolicy.DataGoogleCloudRunV2ServiceIamPolicy_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -731,7 +731,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dataGoogleCloudRunV2ServiceIamPolicy.DataGoogleCloudRunV2ServiceIamPolicyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglecloudrunv2serviceiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/cloudrunv2/v23/datagooglecloudrunv2serviceiampolicy"
 
 &datagooglecloudrunv2serviceiampolicy.DataGoogleCloudRunV2ServiceIamPolicyConfig {
 	Connection: interface{},

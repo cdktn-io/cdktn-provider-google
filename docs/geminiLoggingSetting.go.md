@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.geminiLoggingSetting.GeminiLoggingSetting.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/geminiloggingsetting"
+import "github.com/cdktn-io/cdktn-provider-google-go/gemini/v23/geminiloggingsetting"
 
 geminiloggingsetting.NewGeminiLoggingSetting(scope Construct, id *string, config GeminiLoggingSettingConfig) GeminiLoggingSetting
 ```
@@ -497,7 +497,7 @@ func ResetTimeouts()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.geminiLoggingSetting.GeminiLoggingSetting.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/geminiloggingsetting"
+import "github.com/cdktn-io/cdktn-provider-google-go/gemini/v23/geminiloggingsetting"
 
 geminiloggingsetting.GeminiLoggingSetting_IsConstruct(x interface{}) *bool
 ```
@@ -529,7 +529,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.geminiLoggingSetting.GeminiLoggingSetting.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/geminiloggingsetting"
+import "github.com/cdktn-io/cdktn-provider-google-go/gemini/v23/geminiloggingsetting"
 
 geminiloggingsetting.GeminiLoggingSetting_IsTerraformElement(x interface{}) *bool
 ```
@@ -543,7 +543,7 @@ geminiloggingsetting.GeminiLoggingSetting_IsTerraformElement(x interface{}) *boo
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.geminiLoggingSetting.GeminiLoggingSetting.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/geminiloggingsetting"
+import "github.com/cdktn-io/cdktn-provider-google-go/gemini/v23/geminiloggingsetting"
 
 geminiloggingsetting.GeminiLoggingSetting_IsTerraformResource(x interface{}) *bool
 ```
@@ -557,7 +557,7 @@ geminiloggingsetting.GeminiLoggingSetting_IsTerraformResource(x interface{}) *bo
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.geminiLoggingSetting.GeminiLoggingSetting.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/geminiloggingsetting"
+import "github.com/cdktn-io/cdktn-provider-google-go/gemini/v23/geminiloggingsetting"
 
 geminiloggingsetting.GeminiLoggingSetting_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1039,7 +1039,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.geminiLoggingSetting.GeminiLoggingSettingConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/geminiloggingsetting"
+import "github.com/cdktn-io/cdktn-provider-google-go/gemini/v23/geminiloggingsetting"
 
 &geminiloggingsetting.GeminiLoggingSettingConfig {
 	Connection: interface{},
@@ -1057,7 +1057,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/geminiloggingset
 	LogMetadata: interface{},
 	LogPromptsAndResponses: interface{},
 	Project: *string,
-	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/google/v22.geminiLoggingSetting.GeminiLoggingSettingTimeouts,
+	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/gemini/v23.geminiLoggingSetting.GeminiLoggingSettingTimeouts,
 }
 ```
 
@@ -1294,7 +1294,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.geminiLoggingSetting.GeminiLoggingSettingTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/geminiloggingsetting"
+import "github.com/cdktn-io/cdktn-provider-google-go/gemini/v23/geminiloggingsetting"
 
 &geminiloggingsetting.GeminiLoggingSettingTimeouts {
 	Create: *string,
@@ -1356,7 +1356,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.geminiLoggingSetting.GeminiLoggingSettingTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/geminiloggingsetting"
+import "github.com/cdktn-io/cdktn-provider-google-go/gemini/v23/geminiloggingsetting"
 
 geminiloggingsetting.NewGeminiLoggingSettingTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GeminiLoggingSettingTimeoutsOutputReference
 ```

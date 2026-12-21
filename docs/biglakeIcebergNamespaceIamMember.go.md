@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.biglakeIcebergNamespaceIamMember.BiglakeIcebergNamespaceIamMember.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/biglakeicebergnamespaceiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/biglakeiceberg/v23/biglakeicebergnamespaceiammember"
 
 biglakeicebergnamespaceiammember.NewBiglakeIcebergNamespaceIamMember(scope Construct, id *string, config BiglakeIcebergNamespaceIamMemberConfig) BiglakeIcebergNamespaceIamMember
 ```
@@ -469,7 +469,7 @@ func ResetProject()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.biglakeIcebergNamespaceIamMember.BiglakeIcebergNamespaceIamMember.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/biglakeicebergnamespaceiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/biglakeiceberg/v23/biglakeicebergnamespaceiammember"
 
 biglakeicebergnamespaceiammember.BiglakeIcebergNamespaceIamMember_IsConstruct(x interface{}) *bool
 ```
@@ -501,7 +501,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.biglakeIcebergNamespaceIamMember.BiglakeIcebergNamespaceIamMember.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/biglakeicebergnamespaceiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/biglakeiceberg/v23/biglakeicebergnamespaceiammember"
 
 biglakeicebergnamespaceiammember.BiglakeIcebergNamespaceIamMember_IsTerraformElement(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ biglakeicebergnamespaceiammember.BiglakeIcebergNamespaceIamMember_IsTerraformEle
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.biglakeIcebergNamespaceIamMember.BiglakeIcebergNamespaceIamMember.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/biglakeicebergnamespaceiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/biglakeiceberg/v23/biglakeicebergnamespaceiammember"
 
 biglakeicebergnamespaceiammember.BiglakeIcebergNamespaceIamMember_IsTerraformResource(x interface{}) *bool
 ```
@@ -529,7 +529,7 @@ biglakeicebergnamespaceiammember.BiglakeIcebergNamespaceIamMember_IsTerraformRes
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.biglakeIcebergNamespaceIamMember.BiglakeIcebergNamespaceIamMember.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/biglakeicebergnamespaceiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/biglakeiceberg/v23/biglakeicebergnamespaceiammember"
 
 biglakeicebergnamespaceiammember.BiglakeIcebergNamespaceIamMember_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -923,7 +923,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.biglakeIcebergNamespaceIamMember.BiglakeIcebergNamespaceIamMemberCondition.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/biglakeicebergnamespaceiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/biglakeiceberg/v23/biglakeicebergnamespaceiammember"
 
 &biglakeicebergnamespaceiammember.BiglakeIcebergNamespaceIamMemberCondition {
 	Expression: *string,
@@ -983,7 +983,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.biglakeIcebergNamespaceIamMember.BiglakeIcebergNamespaceIamMemberConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/biglakeicebergnamespaceiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/biglakeiceberg/v23/biglakeicebergnamespaceiammember"
 
 &biglakeicebergnamespaceiammember.BiglakeIcebergNamespaceIamMemberConfig {
 	Connection: interface{},
@@ -997,7 +997,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/biglakeicebergna
 	Member: *string,
 	NamespaceId: *string,
 	Role: *string,
-	Condition: github.com/cdktn-io/cdktn-provider-google-go/google/v22.biglakeIcebergNamespaceIamMember.BiglakeIcebergNamespaceIamMemberCondition,
+	Condition: github.com/cdktn-io/cdktn-provider-google-go/biglakeiceberg/v23.biglakeIcebergNamespaceIamMember.BiglakeIcebergNamespaceIamMemberCondition,
 	Id: *string,
 	Project: *string,
 }
@@ -1190,7 +1190,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.biglakeIcebergNamespaceIamMember.BiglakeIcebergNamespaceIamMemberConditionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/biglakeicebergnamespaceiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/biglakeiceberg/v23/biglakeicebergnamespaceiammember"
 
 biglakeicebergnamespaceiammember.NewBiglakeIcebergNamespaceIamMemberConditionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) BiglakeIcebergNamespaceIamMemberConditionOutputReference
 ```

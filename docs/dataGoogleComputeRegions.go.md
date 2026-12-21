@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleComputeRegions.DataGoogleComputeRegions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglecomputeregions"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/datagooglecomputeregions"
 
 datagooglecomputeregions.NewDataGoogleComputeRegions(scope Construct, id *string, config DataGoogleComputeRegionsConfig) DataGoogleComputeRegions
 ```
@@ -354,7 +354,7 @@ func ResetStatus()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.dataGoogleComputeRegions.DataGoogleComputeRegions.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglecomputeregions"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/datagooglecomputeregions"
 
 datagooglecomputeregions.DataGoogleComputeRegions_IsConstruct(x interface{}) *bool
 ```
@@ -386,7 +386,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.dataGoogleComputeRegions.DataGoogleComputeRegions.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglecomputeregions"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/datagooglecomputeregions"
 
 datagooglecomputeregions.DataGoogleComputeRegions_IsTerraformElement(x interface{}) *bool
 ```
@@ -400,7 +400,7 @@ datagooglecomputeregions.DataGoogleComputeRegions_IsTerraformElement(x interface
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-google.dataGoogleComputeRegions.DataGoogleComputeRegions.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglecomputeregions"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/datagooglecomputeregions"
 
 datagooglecomputeregions.DataGoogleComputeRegions_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -414,7 +414,7 @@ datagooglecomputeregions.DataGoogleComputeRegions_IsTerraformDataSource(x interf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.dataGoogleComputeRegions.DataGoogleComputeRegions.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglecomputeregions"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/datagooglecomputeregions"
 
 datagooglecomputeregions.DataGoogleComputeRegions_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -698,7 +698,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dataGoogleComputeRegions.DataGoogleComputeRegionsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglecomputeregions"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/datagooglecomputeregions"
 
 &datagooglecomputeregions.DataGoogleComputeRegionsConfig {
 	Connection: interface{},

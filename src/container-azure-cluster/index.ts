@@ -1109,82 +1109,12 @@ export interface ContainerAzureClusterControlPlaneRootVolume {
   readonly sizeGib?: number;
 }
 
-export function containerAzureClusterControlPlaneRootVolumeToTerraform(struct?: ContainerAzureClusterControlPlaneRootVolumeOutputReference | ContainerAzureClusterControlPlaneRootVolume): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    size_gib: cdktn.numberToTerraform(struct!.sizeGib),
-  }
+export function containerAzureClusterControlPlaneRootVolumeToTerraform(struct?: ContainerAzureClusterControlPlaneMainVolumeOutputReference | ContainerAzureClusterControlPlaneRootVolume): any {
+  return containerAzureClusterControlPlaneMainVolumeToTerraform(struct);
 }
 
-
-export function containerAzureClusterControlPlaneRootVolumeToHclTerraform(struct?: ContainerAzureClusterControlPlaneRootVolumeOutputReference | ContainerAzureClusterControlPlaneRootVolume): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    size_gib: {
-      value: cdktn.numberToHclTerraform(struct!.sizeGib),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ContainerAzureClusterControlPlaneRootVolumeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ContainerAzureClusterControlPlaneRootVolume | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._sizeGib !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sizeGib = this._sizeGib;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ContainerAzureClusterControlPlaneRootVolume | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._sizeGib = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._sizeGib = value.sizeGib;
-    }
-  }
-
-  // size_gib - computed: true, optional: true, required: false
-  private _sizeGib?: number; 
-  public get sizeGib() {
-    return this.getNumberAttribute('size_gib');
-  }
-  public set sizeGib(value: number) {
-    this._sizeGib = value;
-  }
-  public resetSizeGib() {
-    this._sizeGib = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sizeGibInput() {
-    return this._sizeGib;
-  }
+export function containerAzureClusterControlPlaneRootVolumeToHclTerraform(struct?: ContainerAzureClusterControlPlaneMainVolumeOutputReference | ContainerAzureClusterControlPlaneRootVolume): any {
+  return containerAzureClusterControlPlaneMainVolumeToHclTerraform(struct);
 }
 export interface ContainerAzureClusterControlPlaneSshConfig {
   /**
@@ -1346,7 +1276,7 @@ export function containerAzureClusterControlPlaneToTerraform(struct?: ContainerA
     main_volume: containerAzureClusterControlPlaneMainVolumeToTerraform(struct!.mainVolume),
     proxy_config: containerAzureClusterControlPlaneProxyConfigToTerraform(struct!.proxyConfig),
     replica_placements: cdktn.listMapper(containerAzureClusterControlPlaneReplicaPlacementsToTerraform, true)(struct!.replicaPlacements),
-    root_volume: containerAzureClusterControlPlaneRootVolumeToTerraform(struct!.rootVolume),
+    root_volume: containerAzureClusterControlPlaneMainVolumeToTerraform(struct!.rootVolume),
     ssh_config: containerAzureClusterControlPlaneSshConfigToTerraform(struct!.sshConfig),
   }
 }
@@ -1407,10 +1337,10 @@ export function containerAzureClusterControlPlaneToHclTerraform(struct?: Contain
       storageClassType: "ContainerAzureClusterControlPlaneReplicaPlacementsList",
     },
     root_volume: {
-      value: containerAzureClusterControlPlaneRootVolumeToHclTerraform(struct!.rootVolume),
+      value: containerAzureClusterControlPlaneMainVolumeToHclTerraform(struct!.rootVolume),
       isBlock: true,
       type: "list",
-      storageClassType: "ContainerAzureClusterControlPlaneRootVolumeList",
+      storageClassType: "ContainerAzureClusterControlPlaneMainVolumeList",
     },
     ssh_config: {
       value: containerAzureClusterControlPlaneSshConfigToHclTerraform(struct!.sshConfig),
@@ -1633,7 +1563,7 @@ export class ContainerAzureClusterControlPlaneOutputReference extends cdktn.Comp
   }
 
   // root_volume - computed: false, optional: true, required: false
-  private _rootVolume = new ContainerAzureClusterControlPlaneRootVolumeOutputReference(this, "root_volume");
+  private _rootVolume = new ContainerAzureClusterControlPlaneMainVolumeOutputReference(this, "root_volume");
   public get rootVolume() {
     return this._rootVolume;
   }
@@ -1644,7 +1574,7 @@ export class ContainerAzureClusterControlPlaneOutputReference extends cdktn.Comp
     this._rootVolume.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get rootVolumeInput() {
+  public get rootVolumeInput(): ContainerAzureClusterControlPlaneRootVolume | undefined {
     return this._rootVolume.internalValue;
   }
 

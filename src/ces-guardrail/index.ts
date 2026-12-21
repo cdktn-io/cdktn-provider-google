@@ -902,166 +902,12 @@ export interface CesGuardrailCodeCallbackAfterModelCallback {
   readonly pythonCode: string;
 }
 
-export function cesGuardrailCodeCallbackAfterModelCallbackToTerraform(struct?: CesGuardrailCodeCallbackAfterModelCallbackOutputReference | CesGuardrailCodeCallbackAfterModelCallback): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    description: cdktn.stringToTerraform(struct!.description),
-    disabled: cdktn.booleanToTerraform(struct!.disabled),
-    proactive_execution_enabled: cdktn.booleanToTerraform(struct!.proactiveExecutionEnabled),
-    python_code: cdktn.stringToTerraform(struct!.pythonCode),
-  }
+export function cesGuardrailCodeCallbackAfterModelCallbackToTerraform(struct?: CesGuardrailCodeCallbackAfterAgentCallbackOutputReference | CesGuardrailCodeCallbackAfterModelCallback): any {
+  return cesGuardrailCodeCallbackAfterAgentCallbackToTerraform(struct);
 }
 
-
-export function cesGuardrailCodeCallbackAfterModelCallbackToHclTerraform(struct?: CesGuardrailCodeCallbackAfterModelCallbackOutputReference | CesGuardrailCodeCallbackAfterModelCallback): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    description: {
-      value: cdktn.stringToHclTerraform(struct!.description),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    disabled: {
-      value: cdktn.booleanToHclTerraform(struct!.disabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    proactive_execution_enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.proactiveExecutionEnabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    python_code: {
-      value: cdktn.stringToHclTerraform(struct!.pythonCode),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CesGuardrailCodeCallbackAfterModelCallbackOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): CesGuardrailCodeCallbackAfterModelCallback | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._description !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.description = this._description;
-    }
-    if (this._disabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.disabled = this._disabled;
-    }
-    if (this._proactiveExecutionEnabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.proactiveExecutionEnabled = this._proactiveExecutionEnabled;
-    }
-    if (this._pythonCode !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.pythonCode = this._pythonCode;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CesGuardrailCodeCallbackAfterModelCallback | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._description = undefined;
-      this._disabled = undefined;
-      this._proactiveExecutionEnabled = undefined;
-      this._pythonCode = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._description = value.description;
-      this._disabled = value.disabled;
-      this._proactiveExecutionEnabled = value.proactiveExecutionEnabled;
-      this._pythonCode = value.pythonCode;
-    }
-  }
-
-  // description - computed: false, optional: true, required: false
-  private _description?: string; 
-  public get description() {
-    return this.getStringAttribute('description');
-  }
-  public set description(value: string) {
-    this._description = value;
-  }
-  public resetDescription() {
-    this._description = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get descriptionInput() {
-    return this._description;
-  }
-
-  // disabled - computed: false, optional: true, required: false
-  private _disabled?: boolean | cdktn.IResolvable; 
-  public get disabled() {
-    return this.getBooleanAttribute('disabled');
-  }
-  public set disabled(value: boolean | cdktn.IResolvable) {
-    this._disabled = value;
-  }
-  public resetDisabled() {
-    this._disabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get disabledInput() {
-    return this._disabled;
-  }
-
-  // proactive_execution_enabled - computed: false, optional: true, required: false
-  private _proactiveExecutionEnabled?: boolean | cdktn.IResolvable; 
-  public get proactiveExecutionEnabled() {
-    return this.getBooleanAttribute('proactive_execution_enabled');
-  }
-  public set proactiveExecutionEnabled(value: boolean | cdktn.IResolvable) {
-    this._proactiveExecutionEnabled = value;
-  }
-  public resetProactiveExecutionEnabled() {
-    this._proactiveExecutionEnabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get proactiveExecutionEnabledInput() {
-    return this._proactiveExecutionEnabled;
-  }
-
-  // python_code - computed: false, optional: false, required: true
-  private _pythonCode?: string; 
-  public get pythonCode() {
-    return this.getStringAttribute('python_code');
-  }
-  public set pythonCode(value: string) {
-    this._pythonCode = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get pythonCodeInput() {
-    return this._pythonCode;
-  }
+export function cesGuardrailCodeCallbackAfterModelCallbackToHclTerraform(struct?: CesGuardrailCodeCallbackAfterAgentCallbackOutputReference | CesGuardrailCodeCallbackAfterModelCallback): any {
+  return cesGuardrailCodeCallbackAfterAgentCallbackToHclTerraform(struct);
 }
 export interface CesGuardrailCodeCallbackBeforeAgentCallback {
   /**
@@ -1096,166 +942,12 @@ export interface CesGuardrailCodeCallbackBeforeAgentCallback {
   readonly pythonCode: string;
 }
 
-export function cesGuardrailCodeCallbackBeforeAgentCallbackToTerraform(struct?: CesGuardrailCodeCallbackBeforeAgentCallbackOutputReference | CesGuardrailCodeCallbackBeforeAgentCallback): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    description: cdktn.stringToTerraform(struct!.description),
-    disabled: cdktn.booleanToTerraform(struct!.disabled),
-    proactive_execution_enabled: cdktn.booleanToTerraform(struct!.proactiveExecutionEnabled),
-    python_code: cdktn.stringToTerraform(struct!.pythonCode),
-  }
+export function cesGuardrailCodeCallbackBeforeAgentCallbackToTerraform(struct?: CesGuardrailCodeCallbackAfterAgentCallbackOutputReference | CesGuardrailCodeCallbackBeforeAgentCallback): any {
+  return cesGuardrailCodeCallbackAfterAgentCallbackToTerraform(struct);
 }
 
-
-export function cesGuardrailCodeCallbackBeforeAgentCallbackToHclTerraform(struct?: CesGuardrailCodeCallbackBeforeAgentCallbackOutputReference | CesGuardrailCodeCallbackBeforeAgentCallback): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    description: {
-      value: cdktn.stringToHclTerraform(struct!.description),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    disabled: {
-      value: cdktn.booleanToHclTerraform(struct!.disabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    proactive_execution_enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.proactiveExecutionEnabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    python_code: {
-      value: cdktn.stringToHclTerraform(struct!.pythonCode),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CesGuardrailCodeCallbackBeforeAgentCallbackOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): CesGuardrailCodeCallbackBeforeAgentCallback | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._description !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.description = this._description;
-    }
-    if (this._disabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.disabled = this._disabled;
-    }
-    if (this._proactiveExecutionEnabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.proactiveExecutionEnabled = this._proactiveExecutionEnabled;
-    }
-    if (this._pythonCode !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.pythonCode = this._pythonCode;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CesGuardrailCodeCallbackBeforeAgentCallback | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._description = undefined;
-      this._disabled = undefined;
-      this._proactiveExecutionEnabled = undefined;
-      this._pythonCode = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._description = value.description;
-      this._disabled = value.disabled;
-      this._proactiveExecutionEnabled = value.proactiveExecutionEnabled;
-      this._pythonCode = value.pythonCode;
-    }
-  }
-
-  // description - computed: false, optional: true, required: false
-  private _description?: string; 
-  public get description() {
-    return this.getStringAttribute('description');
-  }
-  public set description(value: string) {
-    this._description = value;
-  }
-  public resetDescription() {
-    this._description = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get descriptionInput() {
-    return this._description;
-  }
-
-  // disabled - computed: false, optional: true, required: false
-  private _disabled?: boolean | cdktn.IResolvable; 
-  public get disabled() {
-    return this.getBooleanAttribute('disabled');
-  }
-  public set disabled(value: boolean | cdktn.IResolvable) {
-    this._disabled = value;
-  }
-  public resetDisabled() {
-    this._disabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get disabledInput() {
-    return this._disabled;
-  }
-
-  // proactive_execution_enabled - computed: false, optional: true, required: false
-  private _proactiveExecutionEnabled?: boolean | cdktn.IResolvable; 
-  public get proactiveExecutionEnabled() {
-    return this.getBooleanAttribute('proactive_execution_enabled');
-  }
-  public set proactiveExecutionEnabled(value: boolean | cdktn.IResolvable) {
-    this._proactiveExecutionEnabled = value;
-  }
-  public resetProactiveExecutionEnabled() {
-    this._proactiveExecutionEnabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get proactiveExecutionEnabledInput() {
-    return this._proactiveExecutionEnabled;
-  }
-
-  // python_code - computed: false, optional: false, required: true
-  private _pythonCode?: string; 
-  public get pythonCode() {
-    return this.getStringAttribute('python_code');
-  }
-  public set pythonCode(value: string) {
-    this._pythonCode = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get pythonCodeInput() {
-    return this._pythonCode;
-  }
+export function cesGuardrailCodeCallbackBeforeAgentCallbackToHclTerraform(struct?: CesGuardrailCodeCallbackAfterAgentCallbackOutputReference | CesGuardrailCodeCallbackBeforeAgentCallback): any {
+  return cesGuardrailCodeCallbackAfterAgentCallbackToHclTerraform(struct);
 }
 export interface CesGuardrailCodeCallbackBeforeModelCallback {
   /**
@@ -1290,166 +982,12 @@ export interface CesGuardrailCodeCallbackBeforeModelCallback {
   readonly pythonCode: string;
 }
 
-export function cesGuardrailCodeCallbackBeforeModelCallbackToTerraform(struct?: CesGuardrailCodeCallbackBeforeModelCallbackOutputReference | CesGuardrailCodeCallbackBeforeModelCallback): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    description: cdktn.stringToTerraform(struct!.description),
-    disabled: cdktn.booleanToTerraform(struct!.disabled),
-    proactive_execution_enabled: cdktn.booleanToTerraform(struct!.proactiveExecutionEnabled),
-    python_code: cdktn.stringToTerraform(struct!.pythonCode),
-  }
+export function cesGuardrailCodeCallbackBeforeModelCallbackToTerraform(struct?: CesGuardrailCodeCallbackAfterAgentCallbackOutputReference | CesGuardrailCodeCallbackBeforeModelCallback): any {
+  return cesGuardrailCodeCallbackAfterAgentCallbackToTerraform(struct);
 }
 
-
-export function cesGuardrailCodeCallbackBeforeModelCallbackToHclTerraform(struct?: CesGuardrailCodeCallbackBeforeModelCallbackOutputReference | CesGuardrailCodeCallbackBeforeModelCallback): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    description: {
-      value: cdktn.stringToHclTerraform(struct!.description),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    disabled: {
-      value: cdktn.booleanToHclTerraform(struct!.disabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    proactive_execution_enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.proactiveExecutionEnabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    python_code: {
-      value: cdktn.stringToHclTerraform(struct!.pythonCode),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CesGuardrailCodeCallbackBeforeModelCallbackOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): CesGuardrailCodeCallbackBeforeModelCallback | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._description !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.description = this._description;
-    }
-    if (this._disabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.disabled = this._disabled;
-    }
-    if (this._proactiveExecutionEnabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.proactiveExecutionEnabled = this._proactiveExecutionEnabled;
-    }
-    if (this._pythonCode !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.pythonCode = this._pythonCode;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CesGuardrailCodeCallbackBeforeModelCallback | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._description = undefined;
-      this._disabled = undefined;
-      this._proactiveExecutionEnabled = undefined;
-      this._pythonCode = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._description = value.description;
-      this._disabled = value.disabled;
-      this._proactiveExecutionEnabled = value.proactiveExecutionEnabled;
-      this._pythonCode = value.pythonCode;
-    }
-  }
-
-  // description - computed: false, optional: true, required: false
-  private _description?: string; 
-  public get description() {
-    return this.getStringAttribute('description');
-  }
-  public set description(value: string) {
-    this._description = value;
-  }
-  public resetDescription() {
-    this._description = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get descriptionInput() {
-    return this._description;
-  }
-
-  // disabled - computed: false, optional: true, required: false
-  private _disabled?: boolean | cdktn.IResolvable; 
-  public get disabled() {
-    return this.getBooleanAttribute('disabled');
-  }
-  public set disabled(value: boolean | cdktn.IResolvable) {
-    this._disabled = value;
-  }
-  public resetDisabled() {
-    this._disabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get disabledInput() {
-    return this._disabled;
-  }
-
-  // proactive_execution_enabled - computed: false, optional: true, required: false
-  private _proactiveExecutionEnabled?: boolean | cdktn.IResolvable; 
-  public get proactiveExecutionEnabled() {
-    return this.getBooleanAttribute('proactive_execution_enabled');
-  }
-  public set proactiveExecutionEnabled(value: boolean | cdktn.IResolvable) {
-    this._proactiveExecutionEnabled = value;
-  }
-  public resetProactiveExecutionEnabled() {
-    this._proactiveExecutionEnabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get proactiveExecutionEnabledInput() {
-    return this._proactiveExecutionEnabled;
-  }
-
-  // python_code - computed: false, optional: false, required: true
-  private _pythonCode?: string; 
-  public get pythonCode() {
-    return this.getStringAttribute('python_code');
-  }
-  public set pythonCode(value: string) {
-    this._pythonCode = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get pythonCodeInput() {
-    return this._pythonCode;
-  }
+export function cesGuardrailCodeCallbackBeforeModelCallbackToHclTerraform(struct?: CesGuardrailCodeCallbackAfterAgentCallbackOutputReference | CesGuardrailCodeCallbackBeforeModelCallback): any {
+  return cesGuardrailCodeCallbackAfterAgentCallbackToHclTerraform(struct);
 }
 export interface CesGuardrailCodeCallback {
   /**
@@ -1485,9 +1023,9 @@ export function cesGuardrailCodeCallbackToTerraform(struct?: CesGuardrailCodeCal
   }
   return {
     after_agent_callback: cesGuardrailCodeCallbackAfterAgentCallbackToTerraform(struct!.afterAgentCallback),
-    after_model_callback: cesGuardrailCodeCallbackAfterModelCallbackToTerraform(struct!.afterModelCallback),
-    before_agent_callback: cesGuardrailCodeCallbackBeforeAgentCallbackToTerraform(struct!.beforeAgentCallback),
-    before_model_callback: cesGuardrailCodeCallbackBeforeModelCallbackToTerraform(struct!.beforeModelCallback),
+    after_model_callback: cesGuardrailCodeCallbackAfterAgentCallbackToTerraform(struct!.afterModelCallback),
+    before_agent_callback: cesGuardrailCodeCallbackAfterAgentCallbackToTerraform(struct!.beforeAgentCallback),
+    before_model_callback: cesGuardrailCodeCallbackAfterAgentCallbackToTerraform(struct!.beforeModelCallback),
   }
 }
 
@@ -1505,22 +1043,22 @@ export function cesGuardrailCodeCallbackToHclTerraform(struct?: CesGuardrailCode
       storageClassType: "CesGuardrailCodeCallbackAfterAgentCallbackList",
     },
     after_model_callback: {
-      value: cesGuardrailCodeCallbackAfterModelCallbackToHclTerraform(struct!.afterModelCallback),
+      value: cesGuardrailCodeCallbackAfterAgentCallbackToHclTerraform(struct!.afterModelCallback),
       isBlock: true,
       type: "list",
-      storageClassType: "CesGuardrailCodeCallbackAfterModelCallbackList",
+      storageClassType: "CesGuardrailCodeCallbackAfterAgentCallbackList",
     },
     before_agent_callback: {
-      value: cesGuardrailCodeCallbackBeforeAgentCallbackToHclTerraform(struct!.beforeAgentCallback),
+      value: cesGuardrailCodeCallbackAfterAgentCallbackToHclTerraform(struct!.beforeAgentCallback),
       isBlock: true,
       type: "list",
-      storageClassType: "CesGuardrailCodeCallbackBeforeAgentCallbackList",
+      storageClassType: "CesGuardrailCodeCallbackAfterAgentCallbackList",
     },
     before_model_callback: {
-      value: cesGuardrailCodeCallbackBeforeModelCallbackToHclTerraform(struct!.beforeModelCallback),
+      value: cesGuardrailCodeCallbackAfterAgentCallbackToHclTerraform(struct!.beforeModelCallback),
       isBlock: true,
       type: "list",
-      storageClassType: "CesGuardrailCodeCallbackBeforeModelCallbackList",
+      storageClassType: "CesGuardrailCodeCallbackAfterAgentCallbackList",
     },
   };
 
@@ -1595,7 +1133,7 @@ export class CesGuardrailCodeCallbackOutputReference extends cdktn.ComplexObject
   }
 
   // after_model_callback - computed: false, optional: true, required: false
-  private _afterModelCallback = new CesGuardrailCodeCallbackAfterModelCallbackOutputReference(this, "after_model_callback");
+  private _afterModelCallback = new CesGuardrailCodeCallbackAfterAgentCallbackOutputReference(this, "after_model_callback");
   public get afterModelCallback() {
     return this._afterModelCallback;
   }
@@ -1606,12 +1144,12 @@ export class CesGuardrailCodeCallbackOutputReference extends cdktn.ComplexObject
     this._afterModelCallback.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get afterModelCallbackInput() {
+  public get afterModelCallbackInput(): CesGuardrailCodeCallbackAfterModelCallback | undefined {
     return this._afterModelCallback.internalValue;
   }
 
   // before_agent_callback - computed: false, optional: true, required: false
-  private _beforeAgentCallback = new CesGuardrailCodeCallbackBeforeAgentCallbackOutputReference(this, "before_agent_callback");
+  private _beforeAgentCallback = new CesGuardrailCodeCallbackAfterAgentCallbackOutputReference(this, "before_agent_callback");
   public get beforeAgentCallback() {
     return this._beforeAgentCallback;
   }
@@ -1622,12 +1160,12 @@ export class CesGuardrailCodeCallbackOutputReference extends cdktn.ComplexObject
     this._beforeAgentCallback.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get beforeAgentCallbackInput() {
+  public get beforeAgentCallbackInput(): CesGuardrailCodeCallbackBeforeAgentCallback | undefined {
     return this._beforeAgentCallback.internalValue;
   }
 
   // before_model_callback - computed: false, optional: true, required: false
-  private _beforeModelCallback = new CesGuardrailCodeCallbackBeforeModelCallbackOutputReference(this, "before_model_callback");
+  private _beforeModelCallback = new CesGuardrailCodeCallbackAfterAgentCallbackOutputReference(this, "before_model_callback");
   public get beforeModelCallback() {
     return this._beforeModelCallback;
   }
@@ -1638,7 +1176,7 @@ export class CesGuardrailCodeCallbackOutputReference extends cdktn.ComplexObject
     this._beforeModelCallback.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get beforeModelCallbackInput() {
+  public get beforeModelCallbackInput(): CesGuardrailCodeCallbackBeforeModelCallback | undefined {
     return this._beforeModelCallback.internalValue;
   }
 }
@@ -2321,140 +1859,12 @@ export interface CesGuardrailLlmPromptSecurityCustomPolicyModelSettings {
   readonly thinkingLevel?: string;
 }
 
-export function cesGuardrailLlmPromptSecurityCustomPolicyModelSettingsToTerraform(struct?: CesGuardrailLlmPromptSecurityCustomPolicyModelSettingsOutputReference | CesGuardrailLlmPromptSecurityCustomPolicyModelSettings): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    model: cdktn.stringToTerraform(struct!.model),
-    temperature: cdktn.numberToTerraform(struct!.temperature),
-    thinking_level: cdktn.stringToTerraform(struct!.thinkingLevel),
-  }
+export function cesGuardrailLlmPromptSecurityCustomPolicyModelSettingsToTerraform(struct?: CesGuardrailLlmPolicyModelSettingsOutputReference | CesGuardrailLlmPromptSecurityCustomPolicyModelSettings): any {
+  return cesGuardrailLlmPolicyModelSettingsToTerraform(struct);
 }
 
-
-export function cesGuardrailLlmPromptSecurityCustomPolicyModelSettingsToHclTerraform(struct?: CesGuardrailLlmPromptSecurityCustomPolicyModelSettingsOutputReference | CesGuardrailLlmPromptSecurityCustomPolicyModelSettings): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    model: {
-      value: cdktn.stringToHclTerraform(struct!.model),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    temperature: {
-      value: cdktn.numberToHclTerraform(struct!.temperature),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    thinking_level: {
-      value: cdktn.stringToHclTerraform(struct!.thinkingLevel),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CesGuardrailLlmPromptSecurityCustomPolicyModelSettingsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): CesGuardrailLlmPromptSecurityCustomPolicyModelSettings | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._model !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.model = this._model;
-    }
-    if (this._temperature !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.temperature = this._temperature;
-    }
-    if (this._thinkingLevel !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.thinkingLevel = this._thinkingLevel;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CesGuardrailLlmPromptSecurityCustomPolicyModelSettings | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._model = undefined;
-      this._temperature = undefined;
-      this._thinkingLevel = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._model = value.model;
-      this._temperature = value.temperature;
-      this._thinkingLevel = value.thinkingLevel;
-    }
-  }
-
-  // model - computed: false, optional: true, required: false
-  private _model?: string; 
-  public get model() {
-    return this.getStringAttribute('model');
-  }
-  public set model(value: string) {
-    this._model = value;
-  }
-  public resetModel() {
-    this._model = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get modelInput() {
-    return this._model;
-  }
-
-  // temperature - computed: false, optional: true, required: false
-  private _temperature?: number; 
-  public get temperature() {
-    return this.getNumberAttribute('temperature');
-  }
-  public set temperature(value: number) {
-    this._temperature = value;
-  }
-  public resetTemperature() {
-    this._temperature = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get temperatureInput() {
-    return this._temperature;
-  }
-
-  // thinking_level - computed: false, optional: true, required: false
-  private _thinkingLevel?: string; 
-  public get thinkingLevel() {
-    return this.getStringAttribute('thinking_level');
-  }
-  public set thinkingLevel(value: string) {
-    this._thinkingLevel = value;
-  }
-  public resetThinkingLevel() {
-    this._thinkingLevel = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get thinkingLevelInput() {
-    return this._thinkingLevel;
-  }
+export function cesGuardrailLlmPromptSecurityCustomPolicyModelSettingsToHclTerraform(struct?: CesGuardrailLlmPolicyModelSettingsOutputReference | CesGuardrailLlmPromptSecurityCustomPolicyModelSettings): any {
+  return cesGuardrailLlmPolicyModelSettingsToHclTerraform(struct);
 }
 export interface CesGuardrailLlmPromptSecurityCustomPolicy {
   /**
@@ -2507,221 +1917,12 @@ export interface CesGuardrailLlmPromptSecurityCustomPolicy {
   readonly modelSettings?: CesGuardrailLlmPromptSecurityCustomPolicyModelSettings;
 }
 
-export function cesGuardrailLlmPromptSecurityCustomPolicyToTerraform(struct?: CesGuardrailLlmPromptSecurityCustomPolicyOutputReference | CesGuardrailLlmPromptSecurityCustomPolicy): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    allow_short_utterance: cdktn.booleanToTerraform(struct!.allowShortUtterance),
-    fail_open: cdktn.booleanToTerraform(struct!.failOpen),
-    max_conversation_messages: cdktn.numberToTerraform(struct!.maxConversationMessages),
-    policy_scope: cdktn.stringToTerraform(struct!.policyScope),
-    prompt: cdktn.stringToTerraform(struct!.prompt),
-    model_settings: cesGuardrailLlmPromptSecurityCustomPolicyModelSettingsToTerraform(struct!.modelSettings),
-  }
+export function cesGuardrailLlmPromptSecurityCustomPolicyToTerraform(struct?: CesGuardrailLlmPolicyOutputReference | CesGuardrailLlmPromptSecurityCustomPolicy): any {
+  return cesGuardrailLlmPolicyToTerraform(struct);
 }
 
-
-export function cesGuardrailLlmPromptSecurityCustomPolicyToHclTerraform(struct?: CesGuardrailLlmPromptSecurityCustomPolicyOutputReference | CesGuardrailLlmPromptSecurityCustomPolicy): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    allow_short_utterance: {
-      value: cdktn.booleanToHclTerraform(struct!.allowShortUtterance),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    fail_open: {
-      value: cdktn.booleanToHclTerraform(struct!.failOpen),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    max_conversation_messages: {
-      value: cdktn.numberToHclTerraform(struct!.maxConversationMessages),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    policy_scope: {
-      value: cdktn.stringToHclTerraform(struct!.policyScope),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    prompt: {
-      value: cdktn.stringToHclTerraform(struct!.prompt),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    model_settings: {
-      value: cesGuardrailLlmPromptSecurityCustomPolicyModelSettingsToHclTerraform(struct!.modelSettings),
-      isBlock: true,
-      type: "list",
-      storageClassType: "CesGuardrailLlmPromptSecurityCustomPolicyModelSettingsList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CesGuardrailLlmPromptSecurityCustomPolicyOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): CesGuardrailLlmPromptSecurityCustomPolicy | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._allowShortUtterance !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.allowShortUtterance = this._allowShortUtterance;
-    }
-    if (this._failOpen !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.failOpen = this._failOpen;
-    }
-    if (this._maxConversationMessages !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.maxConversationMessages = this._maxConversationMessages;
-    }
-    if (this._policyScope !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.policyScope = this._policyScope;
-    }
-    if (this._prompt !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.prompt = this._prompt;
-    }
-    if (this._modelSettings?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.modelSettings = this._modelSettings?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CesGuardrailLlmPromptSecurityCustomPolicy | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._allowShortUtterance = undefined;
-      this._failOpen = undefined;
-      this._maxConversationMessages = undefined;
-      this._policyScope = undefined;
-      this._prompt = undefined;
-      this._modelSettings.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._allowShortUtterance = value.allowShortUtterance;
-      this._failOpen = value.failOpen;
-      this._maxConversationMessages = value.maxConversationMessages;
-      this._policyScope = value.policyScope;
-      this._prompt = value.prompt;
-      this._modelSettings.internalValue = value.modelSettings;
-    }
-  }
-
-  // allow_short_utterance - computed: false, optional: true, required: false
-  private _allowShortUtterance?: boolean | cdktn.IResolvable; 
-  public get allowShortUtterance() {
-    return this.getBooleanAttribute('allow_short_utterance');
-  }
-  public set allowShortUtterance(value: boolean | cdktn.IResolvable) {
-    this._allowShortUtterance = value;
-  }
-  public resetAllowShortUtterance() {
-    this._allowShortUtterance = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get allowShortUtteranceInput() {
-    return this._allowShortUtterance;
-  }
-
-  // fail_open - computed: false, optional: true, required: false
-  private _failOpen?: boolean | cdktn.IResolvable; 
-  public get failOpen() {
-    return this.getBooleanAttribute('fail_open');
-  }
-  public set failOpen(value: boolean | cdktn.IResolvable) {
-    this._failOpen = value;
-  }
-  public resetFailOpen() {
-    this._failOpen = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get failOpenInput() {
-    return this._failOpen;
-  }
-
-  // max_conversation_messages - computed: false, optional: true, required: false
-  private _maxConversationMessages?: number; 
-  public get maxConversationMessages() {
-    return this.getNumberAttribute('max_conversation_messages');
-  }
-  public set maxConversationMessages(value: number) {
-    this._maxConversationMessages = value;
-  }
-  public resetMaxConversationMessages() {
-    this._maxConversationMessages = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get maxConversationMessagesInput() {
-    return this._maxConversationMessages;
-  }
-
-  // policy_scope - computed: false, optional: false, required: true
-  private _policyScope?: string; 
-  public get policyScope() {
-    return this.getStringAttribute('policy_scope');
-  }
-  public set policyScope(value: string) {
-    this._policyScope = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get policyScopeInput() {
-    return this._policyScope;
-  }
-
-  // prompt - computed: false, optional: false, required: true
-  private _prompt?: string; 
-  public get prompt() {
-    return this.getStringAttribute('prompt');
-  }
-  public set prompt(value: string) {
-    this._prompt = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get promptInput() {
-    return this._prompt;
-  }
-
-  // model_settings - computed: false, optional: true, required: false
-  private _modelSettings = new CesGuardrailLlmPromptSecurityCustomPolicyModelSettingsOutputReference(this, "model_settings");
-  public get modelSettings() {
-    return this._modelSettings;
-  }
-  public putModelSettings(value: CesGuardrailLlmPromptSecurityCustomPolicyModelSettings) {
-    this._modelSettings.internalValue = value;
-  }
-  public resetModelSettings() {
-    this._modelSettings.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get modelSettingsInput() {
-    return this._modelSettings.internalValue;
-  }
+export function cesGuardrailLlmPromptSecurityCustomPolicyToHclTerraform(struct?: CesGuardrailLlmPolicyOutputReference | CesGuardrailLlmPromptSecurityCustomPolicy): any {
+  return cesGuardrailLlmPolicyToHclTerraform(struct);
 }
 export interface CesGuardrailLlmPromptSecurityDefaultSettings {
 }
@@ -2809,7 +2010,7 @@ export function cesGuardrailLlmPromptSecurityToTerraform(struct?: CesGuardrailLl
   }
   return {
     fail_open: cdktn.booleanToTerraform(struct!.failOpen),
-    custom_policy: cesGuardrailLlmPromptSecurityCustomPolicyToTerraform(struct!.customPolicy),
+    custom_policy: cesGuardrailLlmPolicyToTerraform(struct!.customPolicy),
     default_settings: cesGuardrailLlmPromptSecurityDefaultSettingsToTerraform(struct!.defaultSettings),
   }
 }
@@ -2828,10 +2029,10 @@ export function cesGuardrailLlmPromptSecurityToHclTerraform(struct?: CesGuardrai
       storageClassType: "boolean",
     },
     custom_policy: {
-      value: cesGuardrailLlmPromptSecurityCustomPolicyToHclTerraform(struct!.customPolicy),
+      value: cesGuardrailLlmPolicyToHclTerraform(struct!.customPolicy),
       isBlock: true,
       type: "list",
-      storageClassType: "CesGuardrailLlmPromptSecurityCustomPolicyList",
+      storageClassType: "CesGuardrailLlmPolicyList",
     },
     default_settings: {
       value: cesGuardrailLlmPromptSecurityDefaultSettingsToHclTerraform(struct!.defaultSettings),
@@ -2906,7 +2107,7 @@ export class CesGuardrailLlmPromptSecurityOutputReference extends cdktn.ComplexO
   }
 
   // custom_policy - computed: false, optional: true, required: false
-  private _customPolicy = new CesGuardrailLlmPromptSecurityCustomPolicyOutputReference(this, "custom_policy");
+  private _customPolicy = new CesGuardrailLlmPolicyOutputReference(this, "custom_policy");
   public get customPolicy() {
     return this._customPolicy;
   }
@@ -2917,7 +2118,7 @@ export class CesGuardrailLlmPromptSecurityOutputReference extends cdktn.ComplexO
     this._customPolicy.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get customPolicyInput() {
+  public get customPolicyInput(): CesGuardrailLlmPromptSecurityCustomPolicy | undefined {
     return this._customPolicy.internalValue;
   }
 

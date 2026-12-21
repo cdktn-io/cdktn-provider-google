@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleSecretManagerRegionalSecrets.DataGoogleSecretManagerRegionalSecrets.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglesecretmanagerregionalsecrets"
+import "github.com/cdktn-io/cdktn-provider-google-go/secretmanagerregional/v23/datagooglesecretmanagerregionalsecrets"
 
 datagooglesecretmanagerregionalsecrets.NewDataGoogleSecretManagerRegionalSecrets(scope Construct, id *string, config DataGoogleSecretManagerRegionalSecretsConfig) DataGoogleSecretManagerRegionalSecrets
 ```
@@ -354,7 +354,7 @@ func ResetProject()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.dataGoogleSecretManagerRegionalSecrets.DataGoogleSecretManagerRegionalSecrets.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglesecretmanagerregionalsecrets"
+import "github.com/cdktn-io/cdktn-provider-google-go/secretmanagerregional/v23/datagooglesecretmanagerregionalsecrets"
 
 datagooglesecretmanagerregionalsecrets.DataGoogleSecretManagerRegionalSecrets_IsConstruct(x interface{}) *bool
 ```
@@ -386,7 +386,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.dataGoogleSecretManagerRegionalSecrets.DataGoogleSecretManagerRegionalSecrets.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglesecretmanagerregionalsecrets"
+import "github.com/cdktn-io/cdktn-provider-google-go/secretmanagerregional/v23/datagooglesecretmanagerregionalsecrets"
 
 datagooglesecretmanagerregionalsecrets.DataGoogleSecretManagerRegionalSecrets_IsTerraformElement(x interface{}) *bool
 ```
@@ -400,7 +400,7 @@ datagooglesecretmanagerregionalsecrets.DataGoogleSecretManagerRegionalSecrets_Is
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-google.dataGoogleSecretManagerRegionalSecrets.DataGoogleSecretManagerRegionalSecrets.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglesecretmanagerregionalsecrets"
+import "github.com/cdktn-io/cdktn-provider-google-go/secretmanagerregional/v23/datagooglesecretmanagerregionalsecrets"
 
 datagooglesecretmanagerregionalsecrets.DataGoogleSecretManagerRegionalSecrets_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -414,7 +414,7 @@ datagooglesecretmanagerregionalsecrets.DataGoogleSecretManagerRegionalSecrets_Is
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.dataGoogleSecretManagerRegionalSecrets.DataGoogleSecretManagerRegionalSecrets.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglesecretmanagerregionalsecrets"
+import "github.com/cdktn-io/cdktn-provider-google-go/secretmanagerregional/v23/datagooglesecretmanagerregionalsecrets"
 
 datagooglesecretmanagerregionalsecrets.DataGoogleSecretManagerRegionalSecrets_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -720,7 +720,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dataGoogleSecretManagerRegionalSecrets.DataGoogleSecretManagerRegionalSecretsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglesecretmanagerregionalsecrets"
+import "github.com/cdktn-io/cdktn-provider-google-go/secretmanagerregional/v23/datagooglesecretmanagerregionalsecrets"
 
 &datagooglesecretmanagerregionalsecrets.DataGoogleSecretManagerRegionalSecretsConfig {
 	Connection: interface{},
@@ -883,7 +883,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dataGoogleSecretManagerRegionalSecrets.DataGoogleSecretManagerRegionalSecretsSecrets.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglesecretmanagerregionalsecrets"
+import "github.com/cdktn-io/cdktn-provider-google-go/secretmanagerregional/v23/datagooglesecretmanagerregionalsecrets"
 
 &datagooglesecretmanagerregionalsecrets.DataGoogleSecretManagerRegionalSecretsSecrets {
 
@@ -896,7 +896,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglesecret
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dataGoogleSecretManagerRegionalSecrets.DataGoogleSecretManagerRegionalSecretsSecretsCustomerManagedEncryption.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglesecretmanagerregionalsecrets"
+import "github.com/cdktn-io/cdktn-provider-google-go/secretmanagerregional/v23/datagooglesecretmanagerregionalsecrets"
 
 &datagooglesecretmanagerregionalsecrets.DataGoogleSecretManagerRegionalSecretsSecretsCustomerManagedEncryption {
 
@@ -909,7 +909,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglesecret
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dataGoogleSecretManagerRegionalSecrets.DataGoogleSecretManagerRegionalSecretsSecretsPolicyMember.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglesecretmanagerregionalsecrets"
+import "github.com/cdktn-io/cdktn-provider-google-go/secretmanagerregional/v23/datagooglesecretmanagerregionalsecrets"
 
 &datagooglesecretmanagerregionalsecrets.DataGoogleSecretManagerRegionalSecretsSecretsPolicyMember {
 
@@ -922,7 +922,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglesecret
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dataGoogleSecretManagerRegionalSecrets.DataGoogleSecretManagerRegionalSecretsSecretsRotation.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglesecretmanagerregionalsecrets"
+import "github.com/cdktn-io/cdktn-provider-google-go/secretmanagerregional/v23/datagooglesecretmanagerregionalsecrets"
 
 &datagooglesecretmanagerregionalsecrets.DataGoogleSecretManagerRegionalSecretsSecretsRotation {
 
@@ -935,7 +935,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglesecret
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dataGoogleSecretManagerRegionalSecrets.DataGoogleSecretManagerRegionalSecretsSecretsTopics.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglesecretmanagerregionalsecrets"
+import "github.com/cdktn-io/cdktn-provider-google-go/secretmanagerregional/v23/datagooglesecretmanagerregionalsecrets"
 
 &datagooglesecretmanagerregionalsecrets.DataGoogleSecretManagerRegionalSecretsSecretsTopics {
 
@@ -950,7 +950,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglesecret
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleSecretManagerRegionalSecrets.DataGoogleSecretManagerRegionalSecretsSecretsCustomerManagedEncryptionList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglesecretmanagerregionalsecrets"
+import "github.com/cdktn-io/cdktn-provider-google-go/secretmanagerregional/v23/datagooglesecretmanagerregionalsecrets"
 
 datagooglesecretmanagerregionalsecrets.NewDataGoogleSecretManagerRegionalSecretsSecretsCustomerManagedEncryptionList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataGoogleSecretManagerRegionalSecretsSecretsCustomerManagedEncryptionList
 ```
@@ -1099,7 +1099,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleSecretManagerRegionalSecrets.DataGoogleSecretManagerRegionalSecretsSecretsCustomerManagedEncryptionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglesecretmanagerregionalsecrets"
+import "github.com/cdktn-io/cdktn-provider-google-go/secretmanagerregional/v23/datagooglesecretmanagerregionalsecrets"
 
 datagooglesecretmanagerregionalsecrets.NewDataGoogleSecretManagerRegionalSecretsSecretsCustomerManagedEncryptionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataGoogleSecretManagerRegionalSecretsSecretsCustomerManagedEncryptionOutputReference
 ```
@@ -1377,7 +1377,7 @@ func InternalValue() DataGoogleSecretManagerRegionalSecretsSecretsCustomerManage
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleSecretManagerRegionalSecrets.DataGoogleSecretManagerRegionalSecretsSecretsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglesecretmanagerregionalsecrets"
+import "github.com/cdktn-io/cdktn-provider-google-go/secretmanagerregional/v23/datagooglesecretmanagerregionalsecrets"
 
 datagooglesecretmanagerregionalsecrets.NewDataGoogleSecretManagerRegionalSecretsSecretsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataGoogleSecretManagerRegionalSecretsSecretsList
 ```
@@ -1526,7 +1526,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleSecretManagerRegionalSecrets.DataGoogleSecretManagerRegionalSecretsSecretsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglesecretmanagerregionalsecrets"
+import "github.com/cdktn-io/cdktn-provider-google-go/secretmanagerregional/v23/datagooglesecretmanagerregionalsecrets"
 
 datagooglesecretmanagerregionalsecrets.NewDataGoogleSecretManagerRegionalSecretsSecretsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataGoogleSecretManagerRegionalSecretsSecretsOutputReference
 ```
@@ -2035,7 +2035,7 @@ func InternalValue() DataGoogleSecretManagerRegionalSecretsSecrets
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleSecretManagerRegionalSecrets.DataGoogleSecretManagerRegionalSecretsSecretsPolicyMemberList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglesecretmanagerregionalsecrets"
+import "github.com/cdktn-io/cdktn-provider-google-go/secretmanagerregional/v23/datagooglesecretmanagerregionalsecrets"
 
 datagooglesecretmanagerregionalsecrets.NewDataGoogleSecretManagerRegionalSecretsSecretsPolicyMemberList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataGoogleSecretManagerRegionalSecretsSecretsPolicyMemberList
 ```
@@ -2184,7 +2184,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleSecretManagerRegionalSecrets.DataGoogleSecretManagerRegionalSecretsSecretsPolicyMemberOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglesecretmanagerregionalsecrets"
+import "github.com/cdktn-io/cdktn-provider-google-go/secretmanagerregional/v23/datagooglesecretmanagerregionalsecrets"
 
 datagooglesecretmanagerregionalsecrets.NewDataGoogleSecretManagerRegionalSecretsSecretsPolicyMemberOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataGoogleSecretManagerRegionalSecretsSecretsPolicyMemberOutputReference
 ```
@@ -2462,7 +2462,7 @@ func InternalValue() DataGoogleSecretManagerRegionalSecretsSecretsPolicyMember
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleSecretManagerRegionalSecrets.DataGoogleSecretManagerRegionalSecretsSecretsRotationList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglesecretmanagerregionalsecrets"
+import "github.com/cdktn-io/cdktn-provider-google-go/secretmanagerregional/v23/datagooglesecretmanagerregionalsecrets"
 
 datagooglesecretmanagerregionalsecrets.NewDataGoogleSecretManagerRegionalSecretsSecretsRotationList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataGoogleSecretManagerRegionalSecretsSecretsRotationList
 ```
@@ -2611,7 +2611,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleSecretManagerRegionalSecrets.DataGoogleSecretManagerRegionalSecretsSecretsRotationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglesecretmanagerregionalsecrets"
+import "github.com/cdktn-io/cdktn-provider-google-go/secretmanagerregional/v23/datagooglesecretmanagerregionalsecrets"
 
 datagooglesecretmanagerregionalsecrets.NewDataGoogleSecretManagerRegionalSecretsSecretsRotationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataGoogleSecretManagerRegionalSecretsSecretsRotationOutputReference
 ```
@@ -2900,7 +2900,7 @@ func InternalValue() DataGoogleSecretManagerRegionalSecretsSecretsRotation
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleSecretManagerRegionalSecrets.DataGoogleSecretManagerRegionalSecretsSecretsTopicsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglesecretmanagerregionalsecrets"
+import "github.com/cdktn-io/cdktn-provider-google-go/secretmanagerregional/v23/datagooglesecretmanagerregionalsecrets"
 
 datagooglesecretmanagerregionalsecrets.NewDataGoogleSecretManagerRegionalSecretsSecretsTopicsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataGoogleSecretManagerRegionalSecretsSecretsTopicsList
 ```
@@ -3049,7 +3049,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleSecretManagerRegionalSecrets.DataGoogleSecretManagerRegionalSecretsSecretsTopicsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglesecretmanagerregionalsecrets"
+import "github.com/cdktn-io/cdktn-provider-google-go/secretmanagerregional/v23/datagooglesecretmanagerregionalsecrets"
 
 datagooglesecretmanagerregionalsecrets.NewDataGoogleSecretManagerRegionalSecretsSecretsTopicsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataGoogleSecretManagerRegionalSecretsSecretsTopicsOutputReference
 ```

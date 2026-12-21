@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.observabilityBucket.ObservabilityBucket.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/observabilitybucket"
+import "github.com/cdktn-io/cdktn-provider-google-go/observability/v23/observabilitybucket"
 
 observabilitybucket.NewObservabilityBucket(scope Construct, id *string, config ObservabilityBucketConfig) ObservabilityBucket
 ```
@@ -503,7 +503,7 @@ func ResetTimeouts()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.observabilityBucket.ObservabilityBucket.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/observabilitybucket"
+import "github.com/cdktn-io/cdktn-provider-google-go/observability/v23/observabilitybucket"
 
 observabilitybucket.ObservabilityBucket_IsConstruct(x interface{}) *bool
 ```
@@ -535,7 +535,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.observabilityBucket.ObservabilityBucket.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/observabilitybucket"
+import "github.com/cdktn-io/cdktn-provider-google-go/observability/v23/observabilitybucket"
 
 observabilitybucket.ObservabilityBucket_IsTerraformElement(x interface{}) *bool
 ```
@@ -549,7 +549,7 @@ observabilitybucket.ObservabilityBucket_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.observabilityBucket.ObservabilityBucket.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/observabilitybucket"
+import "github.com/cdktn-io/cdktn-provider-google-go/observability/v23/observabilitybucket"
 
 observabilitybucket.ObservabilityBucket_IsTerraformResource(x interface{}) *bool
 ```
@@ -563,7 +563,7 @@ observabilitybucket.ObservabilityBucket_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.observabilityBucket.ObservabilityBucket.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/observabilitybucket"
+import "github.com/cdktn-io/cdktn-provider-google-go/observability/v23/observabilitybucket"
 
 observabilitybucket.ObservabilityBucket_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1023,7 +1023,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.observabilityBucket.ObservabilityBucketCmekSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/observabilitybucket"
+import "github.com/cdktn-io/cdktn-provider-google-go/observability/v23/observabilitybucket"
 
 &observabilitybucket.ObservabilityBucketCmekSettings {
 	KmsKey: *string,
@@ -1057,7 +1057,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.observabilityBucket.ObservabilityBucketConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/observabilitybucket"
+import "github.com/cdktn-io/cdktn-provider-google-go/observability/v23/observabilitybucket"
 
 &observabilitybucket.ObservabilityBucketConfig {
 	Connection: interface{},
@@ -1069,12 +1069,12 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/observabilitybuc
 	Provisioners: *[]interface{},
 	BucketId: *string,
 	Location: *string,
-	CmekSettings: github.com/cdktn-io/cdktn-provider-google-go/google/v22.observabilityBucket.ObservabilityBucketCmekSettings,
+	CmekSettings: github.com/cdktn-io/cdktn-provider-google-go/observability/v23.observabilityBucket.ObservabilityBucketCmekSettings,
 	Description: *string,
 	DisplayName: *string,
 	Id: *string,
 	Project: *string,
-	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/google/v22.observabilityBucket.ObservabilityBucketTimeouts,
+	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/observability/v23.observabilityBucket.ObservabilityBucketTimeouts,
 }
 ```
 
@@ -1286,7 +1286,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.observabilityBucket.ObservabilityBucketTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/observabilitybucket"
+import "github.com/cdktn-io/cdktn-provider-google-go/observability/v23/observabilitybucket"
 
 &observabilitybucket.ObservabilityBucketTimeouts {
 	Create: *string,
@@ -1348,7 +1348,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.observabilityBucket.ObservabilityBucketCmekSettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/observabilitybucket"
+import "github.com/cdktn-io/cdktn-provider-google-go/observability/v23/observabilitybucket"
 
 observabilitybucket.NewObservabilityBucketCmekSettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ObservabilityBucketCmekSettingsOutputReference
 ```
@@ -1648,7 +1648,7 @@ func InternalValue() ObservabilityBucketCmekSettings
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.observabilityBucket.ObservabilityBucketTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/observabilitybucket"
+import "github.com/cdktn-io/cdktn-provider-google-go/observability/v23/observabilitybucket"
 
 observabilitybucket.NewObservabilityBucketTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ObservabilityBucketTimeoutsOutputReference
 ```

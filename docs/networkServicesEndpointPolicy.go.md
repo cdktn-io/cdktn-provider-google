@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.networkServicesEndpointPolicy.NetworkServicesEndpointPolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkservicesendpointpolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkservices/v23/networkservicesendpointpolicy"
 
 networkservicesendpointpolicy.NewNetworkServicesEndpointPolicy(scope Construct, id *string, config NetworkServicesEndpointPolicyConfig) NetworkServicesEndpointPolicy
 ```
@@ -544,7 +544,7 @@ func ResetTrafficPortSelector()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.networkServicesEndpointPolicy.NetworkServicesEndpointPolicy.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkservicesendpointpolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkservices/v23/networkservicesendpointpolicy"
 
 networkservicesendpointpolicy.NetworkServicesEndpointPolicy_IsConstruct(x interface{}) *bool
 ```
@@ -576,7 +576,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.networkServicesEndpointPolicy.NetworkServicesEndpointPolicy.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkservicesendpointpolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkservices/v23/networkservicesendpointpolicy"
 
 networkservicesendpointpolicy.NetworkServicesEndpointPolicy_IsTerraformElement(x interface{}) *bool
 ```
@@ -590,7 +590,7 @@ networkservicesendpointpolicy.NetworkServicesEndpointPolicy_IsTerraformElement(x
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.networkServicesEndpointPolicy.NetworkServicesEndpointPolicy.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkservicesendpointpolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkservices/v23/networkservicesendpointpolicy"
 
 networkservicesendpointpolicy.NetworkServicesEndpointPolicy_IsTerraformResource(x interface{}) *bool
 ```
@@ -604,7 +604,7 @@ networkservicesendpointpolicy.NetworkServicesEndpointPolicy_IsTerraformResource(
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.networkServicesEndpointPolicy.NetworkServicesEndpointPolicy.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkservicesendpointpolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkservices/v23/networkservicesendpointpolicy"
 
 networkservicesendpointpolicy.NetworkServicesEndpointPolicy_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1163,7 +1163,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.networkServicesEndpointPolicy.NetworkServicesEndpointPolicyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkservicesendpointpolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkservices/v23/networkservicesendpointpolicy"
 
 &networkservicesendpointpolicy.NetworkServicesEndpointPolicyConfig {
 	Connection: interface{},
@@ -1173,7 +1173,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkservicese
 	Lifecycle: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle,
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
-	EndpointMatcher: github.com/cdktn-io/cdktn-provider-google-go/google/v22.networkServicesEndpointPolicy.NetworkServicesEndpointPolicyEndpointMatcher,
+	EndpointMatcher: github.com/cdktn-io/cdktn-provider-google-go/networkservices/v23.networkServicesEndpointPolicy.NetworkServicesEndpointPolicyEndpointMatcher,
 	Name: *string,
 	Type: *string,
 	AuthorizationPolicy: *string,
@@ -1184,8 +1184,8 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkservicese
 	Labels: *map[string]*string,
 	Project: *string,
 	ServerTlsPolicy: *string,
-	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/google/v22.networkServicesEndpointPolicy.NetworkServicesEndpointPolicyTimeouts,
-	TrafficPortSelector: github.com/cdktn-io/cdktn-provider-google-go/google/v22.networkServicesEndpointPolicy.NetworkServicesEndpointPolicyTrafficPortSelector,
+	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/networkservices/v23.networkServicesEndpointPolicy.NetworkServicesEndpointPolicyTimeouts,
+	TrafficPortSelector: github.com/cdktn-io/cdktn-provider-google-go/networkservices/v23.networkServicesEndpointPolicy.NetworkServicesEndpointPolicyTrafficPortSelector,
 }
 ```
 
@@ -1486,10 +1486,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.networkServicesEndpointPolicy.NetworkServicesEndpointPolicyEndpointMatcher.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkservicesendpointpolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkservices/v23/networkservicesendpointpolicy"
 
 &networkservicesendpointpolicy.NetworkServicesEndpointPolicyEndpointMatcher {
-	MetadataLabelMatcher: github.com/cdktn-io/cdktn-provider-google-go/google/v22.networkServicesEndpointPolicy.NetworkServicesEndpointPolicyEndpointMatcherMetadataLabelMatcher,
+	MetadataLabelMatcher: github.com/cdktn-io/cdktn-provider-google-go/networkservices/v23.networkServicesEndpointPolicy.NetworkServicesEndpointPolicyEndpointMatcherMetadataLabelMatcher,
 }
 ```
 
@@ -1520,7 +1520,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.networkServicesEndpointPolicy.NetworkServicesEndpointPolicyEndpointMatcherMetadataLabelMatcher.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkservicesendpointpolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkservices/v23/networkservicesendpointpolicy"
 
 &networkservicesendpointpolicy.NetworkServicesEndpointPolicyEndpointMatcherMetadataLabelMatcher {
 	MetadataLabelMatchCriteria: *string,
@@ -1570,7 +1570,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.networkServicesEndpointPolicy.NetworkServicesEndpointPolicyEndpointMatcherMetadataLabelMatcherMetadataLabels.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkservicesendpointpolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkservices/v23/networkservicesendpointpolicy"
 
 &networkservicesendpointpolicy.NetworkServicesEndpointPolicyEndpointMatcherMetadataLabelMatcherMetadataLabels {
 	LabelName: *string,
@@ -1620,7 +1620,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.networkServicesEndpointPolicy.NetworkServicesEndpointPolicyTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkservicesendpointpolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkservices/v23/networkservicesendpointpolicy"
 
 &networkservicesendpointpolicy.NetworkServicesEndpointPolicyTimeouts {
 	Create: *string,
@@ -1680,7 +1680,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.networkServicesEndpointPolicy.NetworkServicesEndpointPolicyTrafficPortSelector.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkservicesendpointpolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkservices/v23/networkservicesendpointpolicy"
 
 &networkservicesendpointpolicy.NetworkServicesEndpointPolicyTrafficPortSelector {
 	Ports: *[]*string,
@@ -1718,7 +1718,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.networkServicesEndpointPolicy.NetworkServicesEndpointPolicyEndpointMatcherMetadataLabelMatcherMetadataLabelsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkservicesendpointpolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkservices/v23/networkservicesendpointpolicy"
 
 networkservicesendpointpolicy.NewNetworkServicesEndpointPolicyEndpointMatcherMetadataLabelMatcherMetadataLabelsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) NetworkServicesEndpointPolicyEndpointMatcherMetadataLabelMatcherMetadataLabelsList
 ```
@@ -1878,7 +1878,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.networkServicesEndpointPolicy.NetworkServicesEndpointPolicyEndpointMatcherMetadataLabelMatcherMetadataLabelsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkservicesendpointpolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkservices/v23/networkservicesendpointpolicy"
 
 networkservicesendpointpolicy.NewNetworkServicesEndpointPolicyEndpointMatcherMetadataLabelMatcherMetadataLabelsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) NetworkServicesEndpointPolicyEndpointMatcherMetadataLabelMatcherMetadataLabelsOutputReference
 ```
@@ -2189,7 +2189,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.networkServicesEndpointPolicy.NetworkServicesEndpointPolicyEndpointMatcherMetadataLabelMatcherOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkservicesendpointpolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkservices/v23/networkservicesendpointpolicy"
 
 networkservicesendpointpolicy.NewNetworkServicesEndpointPolicyEndpointMatcherMetadataLabelMatcherOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) NetworkServicesEndpointPolicyEndpointMatcherMetadataLabelMatcherOutputReference
 ```
@@ -2502,7 +2502,7 @@ func InternalValue() NetworkServicesEndpointPolicyEndpointMatcherMetadataLabelMa
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.networkServicesEndpointPolicy.NetworkServicesEndpointPolicyEndpointMatcherOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkservicesendpointpolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkservices/v23/networkservicesendpointpolicy"
 
 networkservicesendpointpolicy.NewNetworkServicesEndpointPolicyEndpointMatcherOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) NetworkServicesEndpointPolicyEndpointMatcherOutputReference
 ```
@@ -2786,7 +2786,7 @@ func InternalValue() NetworkServicesEndpointPolicyEndpointMatcher
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.networkServicesEndpointPolicy.NetworkServicesEndpointPolicyTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkservicesendpointpolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkservices/v23/networkservicesendpointpolicy"
 
 networkservicesendpointpolicy.NewNetworkServicesEndpointPolicyTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) NetworkServicesEndpointPolicyTimeoutsOutputReference
 ```
@@ -3122,7 +3122,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.networkServicesEndpointPolicy.NetworkServicesEndpointPolicyTrafficPortSelectorOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/networkservicesendpointpolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/networkservices/v23/networkservicesendpointpolicy"
 
 networkservicesendpointpolicy.NewNetworkServicesEndpointPolicyTrafficPortSelectorOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) NetworkServicesEndpointPolicyTrafficPortSelectorOutputReference
 ```

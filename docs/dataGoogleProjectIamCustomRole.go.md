@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleProjectIamCustomRole.DataGoogleProjectIamCustomRole.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleprojectiamcustomrole"
+import "github.com/cdktn-io/cdktn-provider-google-go/resourcemanager/v23/datagoogleprojectiamcustomrole"
 
 datagoogleprojectiamcustomrole.NewDataGoogleProjectIamCustomRole(scope Construct, id *string, config DataGoogleProjectIamCustomRoleConfig) DataGoogleProjectIamCustomRole
 ```
@@ -347,7 +347,7 @@ func ResetProject()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.dataGoogleProjectIamCustomRole.DataGoogleProjectIamCustomRole.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleprojectiamcustomrole"
+import "github.com/cdktn-io/cdktn-provider-google-go/resourcemanager/v23/datagoogleprojectiamcustomrole"
 
 datagoogleprojectiamcustomrole.DataGoogleProjectIamCustomRole_IsConstruct(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.dataGoogleProjectIamCustomRole.DataGoogleProjectIamCustomRole.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleprojectiamcustomrole"
+import "github.com/cdktn-io/cdktn-provider-google-go/resourcemanager/v23/datagoogleprojectiamcustomrole"
 
 datagoogleprojectiamcustomrole.DataGoogleProjectIamCustomRole_IsTerraformElement(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ datagoogleprojectiamcustomrole.DataGoogleProjectIamCustomRole_IsTerraformElement
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-google.dataGoogleProjectIamCustomRole.DataGoogleProjectIamCustomRole.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleprojectiamcustomrole"
+import "github.com/cdktn-io/cdktn-provider-google-go/resourcemanager/v23/datagoogleprojectiamcustomrole"
 
 datagoogleprojectiamcustomrole.DataGoogleProjectIamCustomRole_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -407,7 +407,7 @@ datagoogleprojectiamcustomrole.DataGoogleProjectIamCustomRole_IsTerraformDataSou
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.dataGoogleProjectIamCustomRole.DataGoogleProjectIamCustomRole.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleprojectiamcustomrole"
+import "github.com/cdktn-io/cdktn-provider-google-go/resourcemanager/v23/datagoogleprojectiamcustomrole"
 
 datagoogleprojectiamcustomrole.DataGoogleProjectIamCustomRole_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -757,7 +757,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dataGoogleProjectIamCustomRole.DataGoogleProjectIamCustomRoleConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleprojectiamcustomrole"
+import "github.com/cdktn-io/cdktn-provider-google-go/resourcemanager/v23/datagoogleprojectiamcustomrole"
 
 &datagoogleprojectiamcustomrole.DataGoogleProjectIamCustomRoleConfig {
 	Connection: interface{},

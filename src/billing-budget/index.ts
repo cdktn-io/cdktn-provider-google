@@ -777,131 +777,12 @@ export interface BillingBudgetBudgetFilterCustomPeriodStartDate {
   readonly year: number;
 }
 
-export function billingBudgetBudgetFilterCustomPeriodStartDateToTerraform(struct?: BillingBudgetBudgetFilterCustomPeriodStartDateOutputReference | BillingBudgetBudgetFilterCustomPeriodStartDate): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    day: cdktn.numberToTerraform(struct!.day),
-    month: cdktn.numberToTerraform(struct!.month),
-    year: cdktn.numberToTerraform(struct!.year),
-  }
+export function billingBudgetBudgetFilterCustomPeriodStartDateToTerraform(struct?: BillingBudgetBudgetFilterCustomPeriodEndDateOutputReference | BillingBudgetBudgetFilterCustomPeriodStartDate): any {
+  return billingBudgetBudgetFilterCustomPeriodEndDateToTerraform(struct);
 }
 
-
-export function billingBudgetBudgetFilterCustomPeriodStartDateToHclTerraform(struct?: BillingBudgetBudgetFilterCustomPeriodStartDateOutputReference | BillingBudgetBudgetFilterCustomPeriodStartDate): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    day: {
-      value: cdktn.numberToHclTerraform(struct!.day),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    month: {
-      value: cdktn.numberToHclTerraform(struct!.month),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    year: {
-      value: cdktn.numberToHclTerraform(struct!.year),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BillingBudgetBudgetFilterCustomPeriodStartDateOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): BillingBudgetBudgetFilterCustomPeriodStartDate | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._day !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.day = this._day;
-    }
-    if (this._month !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.month = this._month;
-    }
-    if (this._year !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.year = this._year;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BillingBudgetBudgetFilterCustomPeriodStartDate | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._day = undefined;
-      this._month = undefined;
-      this._year = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._day = value.day;
-      this._month = value.month;
-      this._year = value.year;
-    }
-  }
-
-  // day - computed: false, optional: false, required: true
-  private _day?: number; 
-  public get day() {
-    return this.getNumberAttribute('day');
-  }
-  public set day(value: number) {
-    this._day = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get dayInput() {
-    return this._day;
-  }
-
-  // month - computed: false, optional: false, required: true
-  private _month?: number; 
-  public get month() {
-    return this.getNumberAttribute('month');
-  }
-  public set month(value: number) {
-    this._month = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get monthInput() {
-    return this._month;
-  }
-
-  // year - computed: false, optional: false, required: true
-  private _year?: number; 
-  public get year() {
-    return this.getNumberAttribute('year');
-  }
-  public set year(value: number) {
-    this._year = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get yearInput() {
-    return this._year;
-  }
+export function billingBudgetBudgetFilterCustomPeriodStartDateToHclTerraform(struct?: BillingBudgetBudgetFilterCustomPeriodEndDateOutputReference | BillingBudgetBudgetFilterCustomPeriodStartDate): any {
+  return billingBudgetBudgetFilterCustomPeriodEndDateToHclTerraform(struct);
 }
 export interface BillingBudgetBudgetFilterCustomPeriod {
   /**
@@ -925,7 +806,7 @@ export function billingBudgetBudgetFilterCustomPeriodToTerraform(struct?: Billin
   }
   return {
     end_date: billingBudgetBudgetFilterCustomPeriodEndDateToTerraform(struct!.endDate),
-    start_date: billingBudgetBudgetFilterCustomPeriodStartDateToTerraform(struct!.startDate),
+    start_date: billingBudgetBudgetFilterCustomPeriodEndDateToTerraform(struct!.startDate),
   }
 }
 
@@ -943,10 +824,10 @@ export function billingBudgetBudgetFilterCustomPeriodToHclTerraform(struct?: Bil
       storageClassType: "BillingBudgetBudgetFilterCustomPeriodEndDateList",
     },
     start_date: {
-      value: billingBudgetBudgetFilterCustomPeriodStartDateToHclTerraform(struct!.startDate),
+      value: billingBudgetBudgetFilterCustomPeriodEndDateToHclTerraform(struct!.startDate),
       isBlock: true,
       type: "list",
-      storageClassType: "BillingBudgetBudgetFilterCustomPeriodStartDateList",
+      storageClassType: "BillingBudgetBudgetFilterCustomPeriodEndDateList",
     },
   };
 
@@ -1009,7 +890,7 @@ export class BillingBudgetBudgetFilterCustomPeriodOutputReference extends cdktn.
   }
 
   // start_date - computed: false, optional: false, required: true
-  private _startDate = new BillingBudgetBudgetFilterCustomPeriodStartDateOutputReference(this, "start_date");
+  private _startDate = new BillingBudgetBudgetFilterCustomPeriodEndDateOutputReference(this, "start_date");
   public get startDate() {
     return this._startDate;
   }
@@ -1017,7 +898,7 @@ export class BillingBudgetBudgetFilterCustomPeriodOutputReference extends cdktn.
     this._startDate.internalValue = value;
   }
   // Temporarily expose input value. Use with caution.
-  public get startDateInput() {
+  public get startDateInput(): BillingBudgetBudgetFilterCustomPeriodStartDate | undefined {
     return this._startDate.internalValue;
   }
 }

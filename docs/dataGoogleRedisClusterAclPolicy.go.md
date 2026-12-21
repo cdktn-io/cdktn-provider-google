@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleRedisClusterAclPolicy.DataGoogleRedisClusterAclPolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleredisclusteraclpolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/redis/v23/datagoogleredisclusteraclpolicy"
 
 datagoogleredisclusteraclpolicy.NewDataGoogleRedisClusterAclPolicy(scope Construct, id *string, config DataGoogleRedisClusterAclPolicyConfig) DataGoogleRedisClusterAclPolicy
 ```
@@ -354,7 +354,7 @@ func ResetProject()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.dataGoogleRedisClusterAclPolicy.DataGoogleRedisClusterAclPolicy.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleredisclusteraclpolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/redis/v23/datagoogleredisclusteraclpolicy"
 
 datagoogleredisclusteraclpolicy.DataGoogleRedisClusterAclPolicy_IsConstruct(x interface{}) *bool
 ```
@@ -386,7 +386,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.dataGoogleRedisClusterAclPolicy.DataGoogleRedisClusterAclPolicy.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleredisclusteraclpolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/redis/v23/datagoogleredisclusteraclpolicy"
 
 datagoogleredisclusteraclpolicy.DataGoogleRedisClusterAclPolicy_IsTerraformElement(x interface{}) *bool
 ```
@@ -400,7 +400,7 @@ datagoogleredisclusteraclpolicy.DataGoogleRedisClusterAclPolicy_IsTerraformEleme
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-google.dataGoogleRedisClusterAclPolicy.DataGoogleRedisClusterAclPolicy.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleredisclusteraclpolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/redis/v23/datagoogleredisclusteraclpolicy"
 
 datagoogleredisclusteraclpolicy.DataGoogleRedisClusterAclPolicy_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -414,7 +414,7 @@ datagoogleredisclusteraclpolicy.DataGoogleRedisClusterAclPolicy_IsTerraformDataS
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.dataGoogleRedisClusterAclPolicy.DataGoogleRedisClusterAclPolicy.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleredisclusteraclpolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/redis/v23/datagoogleredisclusteraclpolicy"
 
 datagoogleredisclusteraclpolicy.DataGoogleRedisClusterAclPolicy_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -764,7 +764,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dataGoogleRedisClusterAclPolicy.DataGoogleRedisClusterAclPolicyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleredisclusteraclpolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/redis/v23/datagoogleredisclusteraclpolicy"
 
 &datagoogleredisclusteraclpolicy.DataGoogleRedisClusterAclPolicyConfig {
 	Connection: interface{},
@@ -935,7 +935,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dataGoogleRedisClusterAclPolicy.DataGoogleRedisClusterAclPolicyRules.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleredisclusteraclpolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/redis/v23/datagoogleredisclusteraclpolicy"
 
 &datagoogleredisclusteraclpolicy.DataGoogleRedisClusterAclPolicyRules {
 
@@ -950,7 +950,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleredisc
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleRedisClusterAclPolicy.DataGoogleRedisClusterAclPolicyRulesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleredisclusteraclpolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/redis/v23/datagoogleredisclusteraclpolicy"
 
 datagoogleredisclusteraclpolicy.NewDataGoogleRedisClusterAclPolicyRulesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataGoogleRedisClusterAclPolicyRulesList
 ```
@@ -1099,7 +1099,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleRedisClusterAclPolicy.DataGoogleRedisClusterAclPolicyRulesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleredisclusteraclpolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/redis/v23/datagoogleredisclusteraclpolicy"
 
 datagoogleredisclusteraclpolicy.NewDataGoogleRedisClusterAclPolicyRulesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataGoogleRedisClusterAclPolicyRulesOutputReference
 ```

@@ -1750,110 +1750,11 @@ export interface PrivatecaCaPoolIssuancePolicyBaselineValuesKeyUsageUnknownExten
 }
 
 export function privatecaCaPoolIssuancePolicyBaselineValuesKeyUsageUnknownExtendedKeyUsagesToTerraform(struct?: PrivatecaCaPoolIssuancePolicyBaselineValuesKeyUsageUnknownExtendedKeyUsages | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    object_id_path: cdktn.listMapper(cdktn.numberToTerraform, false)(struct!.objectIdPath),
-  }
+  return privatecaCaPoolIssuancePolicyBaselineValuesPolicyIdsToTerraform(struct);
 }
-
 
 export function privatecaCaPoolIssuancePolicyBaselineValuesKeyUsageUnknownExtendedKeyUsagesToHclTerraform(struct?: PrivatecaCaPoolIssuancePolicyBaselineValuesKeyUsageUnknownExtendedKeyUsages | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    object_id_path: {
-      value: cdktn.listMapperHcl(cdktn.numberToHclTerraform, false)(struct!.objectIdPath),
-      isBlock: false,
-      type: "list",
-      storageClassType: "numberList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class PrivatecaCaPoolIssuancePolicyBaselineValuesKeyUsageUnknownExtendedKeyUsagesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): PrivatecaCaPoolIssuancePolicyBaselineValuesKeyUsageUnknownExtendedKeyUsages | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._objectIdPath !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.objectIdPath = this._objectIdPath;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: PrivatecaCaPoolIssuancePolicyBaselineValuesKeyUsageUnknownExtendedKeyUsages | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._objectIdPath = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._objectIdPath = value.objectIdPath;
-    }
-  }
-
-  // object_id_path - computed: false, optional: false, required: true
-  private _objectIdPath?: number[]; 
-  public get objectIdPath() {
-    return this.getNumberListAttribute('object_id_path');
-  }
-  public set objectIdPath(value: number[]) {
-    this._objectIdPath = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get objectIdPathInput() {
-    return this._objectIdPath;
-  }
-}
-
-export class PrivatecaCaPoolIssuancePolicyBaselineValuesKeyUsageUnknownExtendedKeyUsagesList extends cdktn.ComplexList {
-  public internalValue? : PrivatecaCaPoolIssuancePolicyBaselineValuesKeyUsageUnknownExtendedKeyUsages[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): PrivatecaCaPoolIssuancePolicyBaselineValuesKeyUsageUnknownExtendedKeyUsagesOutputReference {
-    return new PrivatecaCaPoolIssuancePolicyBaselineValuesKeyUsageUnknownExtendedKeyUsagesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return privatecaCaPoolIssuancePolicyBaselineValuesPolicyIdsToHclTerraform(struct);
 }
 export interface PrivatecaCaPoolIssuancePolicyBaselineValuesKeyUsage {
   /**
@@ -1884,7 +1785,7 @@ export function privatecaCaPoolIssuancePolicyBaselineValuesKeyUsageToTerraform(s
   return {
     base_key_usage: privatecaCaPoolIssuancePolicyBaselineValuesKeyUsageBaseKeyUsageToTerraform(struct!.baseKeyUsage),
     extended_key_usage: privatecaCaPoolIssuancePolicyBaselineValuesKeyUsageExtendedKeyUsageToTerraform(struct!.extendedKeyUsage),
-    unknown_extended_key_usages: cdktn.listMapper(privatecaCaPoolIssuancePolicyBaselineValuesKeyUsageUnknownExtendedKeyUsagesToTerraform, true)(struct!.unknownExtendedKeyUsages),
+    unknown_extended_key_usages: cdktn.listMapper(privatecaCaPoolIssuancePolicyBaselineValuesPolicyIdsToTerraform, true)(struct!.unknownExtendedKeyUsages),
   }
 }
 
@@ -1908,10 +1809,10 @@ export function privatecaCaPoolIssuancePolicyBaselineValuesKeyUsageToHclTerrafor
       storageClassType: "PrivatecaCaPoolIssuancePolicyBaselineValuesKeyUsageExtendedKeyUsageList",
     },
     unknown_extended_key_usages: {
-      value: cdktn.listMapperHcl(privatecaCaPoolIssuancePolicyBaselineValuesKeyUsageUnknownExtendedKeyUsagesToHclTerraform, true)(struct!.unknownExtendedKeyUsages),
+      value: cdktn.listMapperHcl(privatecaCaPoolIssuancePolicyBaselineValuesPolicyIdsToHclTerraform, true)(struct!.unknownExtendedKeyUsages),
       isBlock: true,
       type: "list",
-      storageClassType: "PrivatecaCaPoolIssuancePolicyBaselineValuesKeyUsageUnknownExtendedKeyUsagesList",
+      storageClassType: "PrivatecaCaPoolIssuancePolicyBaselineValuesPolicyIdsList",
     },
   };
 
@@ -1990,7 +1891,7 @@ export class PrivatecaCaPoolIssuancePolicyBaselineValuesKeyUsageOutputReference 
   }
 
   // unknown_extended_key_usages - computed: false, optional: true, required: false
-  private _unknownExtendedKeyUsages = new PrivatecaCaPoolIssuancePolicyBaselineValuesKeyUsageUnknownExtendedKeyUsagesList(this, "unknown_extended_key_usages", false);
+  private _unknownExtendedKeyUsages = new PrivatecaCaPoolIssuancePolicyBaselineValuesPolicyIdsList(this, "unknown_extended_key_usages", false);
   public get unknownExtendedKeyUsages() {
     return this._unknownExtendedKeyUsages;
   }
@@ -2001,7 +1902,7 @@ export class PrivatecaCaPoolIssuancePolicyBaselineValuesKeyUsageOutputReference 
     this._unknownExtendedKeyUsages.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get unknownExtendedKeyUsagesInput() {
+  public get unknownExtendedKeyUsagesInput(): PrivatecaCaPoolIssuancePolicyBaselineValuesKeyUsageUnknownExtendedKeyUsages[] | cdktn.IResolvable | undefined {
     return this._unknownExtendedKeyUsages.internalValue;
   }
 }
@@ -3113,110 +3014,11 @@ export interface PrivatecaCaPoolIssuancePolicyPassthroughExtensionsAdditionalExt
 }
 
 export function privatecaCaPoolIssuancePolicyPassthroughExtensionsAdditionalExtensionsToTerraform(struct?: PrivatecaCaPoolIssuancePolicyPassthroughExtensionsAdditionalExtensions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    object_id_path: cdktn.listMapper(cdktn.numberToTerraform, false)(struct!.objectIdPath),
-  }
+  return privatecaCaPoolIssuancePolicyBaselineValuesPolicyIdsToTerraform(struct);
 }
-
 
 export function privatecaCaPoolIssuancePolicyPassthroughExtensionsAdditionalExtensionsToHclTerraform(struct?: PrivatecaCaPoolIssuancePolicyPassthroughExtensionsAdditionalExtensions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    object_id_path: {
-      value: cdktn.listMapperHcl(cdktn.numberToHclTerraform, false)(struct!.objectIdPath),
-      isBlock: false,
-      type: "list",
-      storageClassType: "numberList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class PrivatecaCaPoolIssuancePolicyPassthroughExtensionsAdditionalExtensionsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): PrivatecaCaPoolIssuancePolicyPassthroughExtensionsAdditionalExtensions | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._objectIdPath !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.objectIdPath = this._objectIdPath;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: PrivatecaCaPoolIssuancePolicyPassthroughExtensionsAdditionalExtensions | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._objectIdPath = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._objectIdPath = value.objectIdPath;
-    }
-  }
-
-  // object_id_path - computed: false, optional: false, required: true
-  private _objectIdPath?: number[]; 
-  public get objectIdPath() {
-    return this.getNumberListAttribute('object_id_path');
-  }
-  public set objectIdPath(value: number[]) {
-    this._objectIdPath = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get objectIdPathInput() {
-    return this._objectIdPath;
-  }
-}
-
-export class PrivatecaCaPoolIssuancePolicyPassthroughExtensionsAdditionalExtensionsList extends cdktn.ComplexList {
-  public internalValue? : PrivatecaCaPoolIssuancePolicyPassthroughExtensionsAdditionalExtensions[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): PrivatecaCaPoolIssuancePolicyPassthroughExtensionsAdditionalExtensionsOutputReference {
-    return new PrivatecaCaPoolIssuancePolicyPassthroughExtensionsAdditionalExtensionsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return privatecaCaPoolIssuancePolicyBaselineValuesPolicyIdsToHclTerraform(struct);
 }
 export interface PrivatecaCaPoolIssuancePolicyPassthroughExtensions {
   /**
@@ -3241,7 +3043,7 @@ export function privatecaCaPoolIssuancePolicyPassthroughExtensionsToTerraform(st
   }
   return {
     known_extensions: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.knownExtensions),
-    additional_extensions: cdktn.listMapper(privatecaCaPoolIssuancePolicyPassthroughExtensionsAdditionalExtensionsToTerraform, true)(struct!.additionalExtensions),
+    additional_extensions: cdktn.listMapper(privatecaCaPoolIssuancePolicyBaselineValuesPolicyIdsToTerraform, true)(struct!.additionalExtensions),
   }
 }
 
@@ -3259,10 +3061,10 @@ export function privatecaCaPoolIssuancePolicyPassthroughExtensionsToHclTerraform
       storageClassType: "stringList",
     },
     additional_extensions: {
-      value: cdktn.listMapperHcl(privatecaCaPoolIssuancePolicyPassthroughExtensionsAdditionalExtensionsToHclTerraform, true)(struct!.additionalExtensions),
+      value: cdktn.listMapperHcl(privatecaCaPoolIssuancePolicyBaselineValuesPolicyIdsToHclTerraform, true)(struct!.additionalExtensions),
       isBlock: true,
       type: "list",
-      storageClassType: "PrivatecaCaPoolIssuancePolicyPassthroughExtensionsAdditionalExtensionsList",
+      storageClassType: "PrivatecaCaPoolIssuancePolicyBaselineValuesPolicyIdsList",
     },
   };
 
@@ -3325,7 +3127,7 @@ export class PrivatecaCaPoolIssuancePolicyPassthroughExtensionsOutputReference e
   }
 
   // additional_extensions - computed: false, optional: true, required: false
-  private _additionalExtensions = new PrivatecaCaPoolIssuancePolicyPassthroughExtensionsAdditionalExtensionsList(this, "additional_extensions", false);
+  private _additionalExtensions = new PrivatecaCaPoolIssuancePolicyBaselineValuesPolicyIdsList(this, "additional_extensions", false);
   public get additionalExtensions() {
     return this._additionalExtensions;
   }
@@ -3336,7 +3138,7 @@ export class PrivatecaCaPoolIssuancePolicyPassthroughExtensionsOutputReference e
     this._additionalExtensions.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get additionalExtensionsInput() {
+  public get additionalExtensionsInput(): PrivatecaCaPoolIssuancePolicyPassthroughExtensionsAdditionalExtensions[] | cdktn.IResolvable | undefined {
     return this._additionalExtensions.internalValue;
   }
 }

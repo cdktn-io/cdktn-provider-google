@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppRootAgentAssociation.CesAppRootAgentAssociation.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cesapprootagentassociation"
+import "github.com/cdktn-io/cdktn-provider-google-go/ces/v23/cesapprootagentassociation"
 
 cesapprootagentassociation.NewCesAppRootAgentAssociation(scope Construct, id *string, config CesAppRootAgentAssociationConfig) CesAppRootAgentAssociation
 ```
@@ -476,7 +476,7 @@ func ResetTimeouts()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.cesAppRootAgentAssociation.CesAppRootAgentAssociation.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cesapprootagentassociation"
+import "github.com/cdktn-io/cdktn-provider-google-go/ces/v23/cesapprootagentassociation"
 
 cesapprootagentassociation.CesAppRootAgentAssociation_IsConstruct(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.cesAppRootAgentAssociation.CesAppRootAgentAssociation.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cesapprootagentassociation"
+import "github.com/cdktn-io/cdktn-provider-google-go/ces/v23/cesapprootagentassociation"
 
 cesapprootagentassociation.CesAppRootAgentAssociation_IsTerraformElement(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ cesapprootagentassociation.CesAppRootAgentAssociation_IsTerraformElement(x inter
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.cesAppRootAgentAssociation.CesAppRootAgentAssociation.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cesapprootagentassociation"
+import "github.com/cdktn-io/cdktn-provider-google-go/ces/v23/cesapprootagentassociation"
 
 cesapprootagentassociation.CesAppRootAgentAssociation_IsTerraformResource(x interface{}) *bool
 ```
@@ -536,7 +536,7 @@ cesapprootagentassociation.CesAppRootAgentAssociation_IsTerraformResource(x inte
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.cesAppRootAgentAssociation.CesAppRootAgentAssociation.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cesapprootagentassociation"
+import "github.com/cdktn-io/cdktn-provider-google-go/ces/v23/cesapprootagentassociation"
 
 cesapprootagentassociation.CesAppRootAgentAssociation_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -919,7 +919,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.cesAppRootAgentAssociation.CesAppRootAgentAssociationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cesapprootagentassociation"
+import "github.com/cdktn-io/cdktn-provider-google-go/ces/v23/cesapprootagentassociation"
 
 &cesapprootagentassociation.CesAppRootAgentAssociationConfig {
 	Connection: interface{},
@@ -935,7 +935,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cesapprootagenta
 	DeletionPolicy: *string,
 	Id: *string,
 	Project: *string,
-	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/google/v22.cesAppRootAgentAssociation.CesAppRootAgentAssociationTimeouts,
+	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/ces/v23.cesAppRootAgentAssociation.CesAppRootAgentAssociationTimeouts,
 }
 ```
 
@@ -1139,7 +1139,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.cesAppRootAgentAssociation.CesAppRootAgentAssociationTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cesapprootagentassociation"
+import "github.com/cdktn-io/cdktn-provider-google-go/ces/v23/cesapprootagentassociation"
 
 &cesapprootagentassociation.CesAppRootAgentAssociationTimeouts {
 	Create: *string,
@@ -1201,7 +1201,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppRootAgentAssociation.CesAppRootAgentAssociationTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/cesapprootagentassociation"
+import "github.com/cdktn-io/cdktn-provider-google-go/ces/v23/cesapprootagentassociation"
 
 cesapprootagentassociation.NewCesAppRootAgentAssociationTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CesAppRootAgentAssociationTimeoutsOutputReference
 ```

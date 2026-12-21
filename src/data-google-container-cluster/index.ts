@@ -13,16 +13,15 @@ DataGoogleContainerClusterBinaryAuthorizationList,
 DataGoogleContainerClusterClusterAutoscalingList, 
 DataGoogleContainerClusterConfidentialNodesList, 
 DataGoogleContainerClusterControlPlaneEndpointsConfigList, 
-DataGoogleContainerClusterCostManagementConfigList, 
+DataGoogleContainerClusterNodeConfigGvnicList, 
 DataGoogleContainerClusterDatabaseEncryptionList, 
 DataGoogleContainerClusterDefaultSnatStatusList, 
 DataGoogleContainerClusterDnsConfigList, 
 DataGoogleContainerClusterEnableK8SBetaApisList, 
 DataGoogleContainerClusterEnterpriseConfigList, 
 DataGoogleContainerClusterFleetList, 
-DataGoogleContainerClusterGatewayApiConfigList, 
+DataGoogleContainerClusterReleaseChannelList, 
 DataGoogleContainerClusterGkeAutoUpgradeConfigList, 
-DataGoogleContainerClusterIdentityServiceConfigList, 
 DataGoogleContainerClusterIpAllocationPolicyList, 
 DataGoogleContainerClusterLoggingConfigList, 
 DataGoogleContainerClusterMaintenancePolicyList, 
@@ -42,16 +41,11 @@ DataGoogleContainerClusterNotificationConfigList,
 DataGoogleContainerClusterPodAutoscalingList, 
 DataGoogleContainerClusterPrivateClusterConfigList, 
 DataGoogleContainerClusterRbacBindingConfigList, 
-DataGoogleContainerClusterReleaseChannelList, 
 DataGoogleContainerClusterResourceUsageExportConfigList, 
 DataGoogleContainerClusterRollbackSafeUpgradeList, 
-DataGoogleContainerClusterScheduleUpgradeConfigList, 
-DataGoogleContainerClusterSecretManagerConfigList, 
 DataGoogleContainerClusterSecretSyncConfigList, 
 DataGoogleContainerClusterSecurityPostureConfigList, 
-DataGoogleContainerClusterServiceExternalIpsConfigList, 
 DataGoogleContainerClusterUserManagedKeysConfigList, 
-DataGoogleContainerClusterVerticalPodAutoscalingList, 
 DataGoogleContainerClusterWorkloadIdentityConfigList} from './index-structs/index';
 export * from './index-structs/index';
 import { Construct } from 'constructs';
@@ -216,7 +210,7 @@ export class DataGoogleContainerCluster extends cdktn.TerraformDataSource {
   }
 
   // cost_management_config - computed: true, optional: false, required: false
-  private _costManagementConfig = new DataGoogleContainerClusterCostManagementConfigList(this, "cost_management_config", false);
+  private _costManagementConfig = new DataGoogleContainerClusterNodeConfigGvnicList(this, "cost_management_config", false);
   public get costManagementConfig() {
     return this._costManagementConfig;
   }
@@ -364,7 +358,7 @@ export class DataGoogleContainerCluster extends cdktn.TerraformDataSource {
   }
 
   // gateway_api_config - computed: true, optional: false, required: false
-  private _gatewayApiConfig = new DataGoogleContainerClusterGatewayApiConfigList(this, "gateway_api_config", false);
+  private _gatewayApiConfig = new DataGoogleContainerClusterReleaseChannelList(this, "gateway_api_config", false);
   public get gatewayApiConfig() {
     return this._gatewayApiConfig;
   }
@@ -392,7 +386,7 @@ export class DataGoogleContainerCluster extends cdktn.TerraformDataSource {
   }
 
   // identity_service_config - computed: true, optional: false, required: false
-  private _identityServiceConfig = new DataGoogleContainerClusterIdentityServiceConfigList(this, "identity_service_config", false);
+  private _identityServiceConfig = new DataGoogleContainerClusterNodeConfigGvnicList(this, "identity_service_config", false);
   public get identityServiceConfig() {
     return this._identityServiceConfig;
   }
@@ -656,13 +650,13 @@ export class DataGoogleContainerCluster extends cdktn.TerraformDataSource {
   }
 
   // schedule_upgrade_config - computed: true, optional: false, required: false
-  private _scheduleUpgradeConfig = new DataGoogleContainerClusterScheduleUpgradeConfigList(this, "schedule_upgrade_config", false);
+  private _scheduleUpgradeConfig = new DataGoogleContainerClusterNodeConfigGvnicList(this, "schedule_upgrade_config", false);
   public get scheduleUpgradeConfig() {
     return this._scheduleUpgradeConfig;
   }
 
   // secret_manager_config - computed: true, optional: false, required: false
-  private _secretManagerConfig = new DataGoogleContainerClusterSecretManagerConfigList(this, "secret_manager_config", false);
+  private _secretManagerConfig = new DataGoogleContainerClusterSecretSyncConfigList(this, "secret_manager_config", false);
   public get secretManagerConfig() {
     return this._secretManagerConfig;
   }
@@ -685,7 +679,7 @@ export class DataGoogleContainerCluster extends cdktn.TerraformDataSource {
   }
 
   // service_external_ips_config - computed: true, optional: false, required: false
-  private _serviceExternalIpsConfig = new DataGoogleContainerClusterServiceExternalIpsConfigList(this, "service_external_ips_config", false);
+  private _serviceExternalIpsConfig = new DataGoogleContainerClusterNodeConfigGvnicList(this, "service_external_ips_config", false);
   public get serviceExternalIpsConfig() {
     return this._serviceExternalIpsConfig;
   }
@@ -734,7 +728,7 @@ export class DataGoogleContainerCluster extends cdktn.TerraformDataSource {
   }
 
   // vertical_pod_autoscaling - computed: true, optional: false, required: false
-  private _verticalPodAutoscaling = new DataGoogleContainerClusterVerticalPodAutoscalingList(this, "vertical_pod_autoscaling", false);
+  private _verticalPodAutoscaling = new DataGoogleContainerClusterNodeConfigGvnicList(this, "vertical_pod_autoscaling", false);
   public get verticalPodAutoscaling() {
     return this._verticalPodAutoscaling;
   }

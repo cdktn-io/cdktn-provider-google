@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.computeSubnetwork.ComputeSubnetwork.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computesubnetwork"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computesubnetwork"
 
 computesubnetwork.NewComputeSubnetwork(scope Construct, id *string, config ComputeSubnetworkConfig) ComputeSubnetwork
 ```
@@ -648,7 +648,7 @@ func ResetTimeouts()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.computeSubnetwork.ComputeSubnetwork.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computesubnetwork"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computesubnetwork"
 
 computesubnetwork.ComputeSubnetwork_IsConstruct(x interface{}) *bool
 ```
@@ -680,7 +680,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.computeSubnetwork.ComputeSubnetwork.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computesubnetwork"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computesubnetwork"
 
 computesubnetwork.ComputeSubnetwork_IsTerraformElement(x interface{}) *bool
 ```
@@ -694,7 +694,7 @@ computesubnetwork.ComputeSubnetwork_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.computeSubnetwork.ComputeSubnetwork.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computesubnetwork"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computesubnetwork"
 
 computesubnetwork.ComputeSubnetwork_IsTerraformResource(x interface{}) *bool
 ```
@@ -708,7 +708,7 @@ computesubnetwork.ComputeSubnetwork_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.computeSubnetwork.ComputeSubnetwork.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computesubnetwork"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computesubnetwork"
 
 computesubnetwork.ComputeSubnetwork_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1575,7 +1575,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.computeSubnetwork.ComputeSubnetworkConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computesubnetwork"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computesubnetwork"
 
 &computesubnetwork.ComputeSubnetworkConfig {
 	Connection: interface{},
@@ -1596,8 +1596,8 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computesubnetwor
 	IpCidrRange: *string,
 	IpCollection: *string,
 	Ipv6AccessType: *string,
-	LogConfig: github.com/cdktn-io/cdktn-provider-google-go/google/v22.computeSubnetwork.ComputeSubnetworkLogConfig,
-	Params: github.com/cdktn-io/cdktn-provider-google-go/google/v22.computeSubnetwork.ComputeSubnetworkParams,
+	LogConfig: github.com/cdktn-io/cdktn-provider-google-go/compute/v23.computeSubnetwork.ComputeSubnetworkLogConfig,
+	Params: github.com/cdktn-io/cdktn-provider-google-go/compute/v23.computeSubnetwork.ComputeSubnetworkParams,
 	PrivateIpGoogleAccess: interface{},
 	PrivateIpv6GoogleAccess: *string,
 	Project: *string,
@@ -1609,7 +1609,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computesubnetwor
 	SecondaryIpRange: interface{},
 	SendSecondaryIpRangeIfEmpty: interface{},
 	StackType: *string,
-	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/google/v22.computeSubnetwork.ComputeSubnetworkTimeouts,
+	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/compute/v23.computeSubnetwork.ComputeSubnetworkTimeouts,
 }
 ```
 
@@ -2147,7 +2147,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.computeSubnetwork.ComputeSubnetworkLogConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computesubnetwork"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computesubnetwork"
 
 &computesubnetwork.ComputeSubnetworkLogConfig {
 	AggregationInterval: *string,
@@ -2263,7 +2263,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.computeSubnetwork.ComputeSubnetworkParams.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computesubnetwork"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computesubnetwork"
 
 &computesubnetwork.ComputeSubnetworkParams {
 	ResourceManagerTags: *map[string]*string,
@@ -2304,7 +2304,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.computeSubnetwork.ComputeSubnetworkSecondaryIpRange.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computesubnetwork"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computesubnetwork"
 
 &computesubnetwork.ComputeSubnetworkSecondaryIpRange {
 	RangeName: *string,
@@ -2379,7 +2379,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.computeSubnetwork.ComputeSubnetworkTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computesubnetwork"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computesubnetwork"
 
 &computesubnetwork.ComputeSubnetworkTimeouts {
 	Create: *string,
@@ -2441,7 +2441,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.computeSubnetwork.ComputeSubnetworkLogConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computesubnetwork"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computesubnetwork"
 
 computesubnetwork.NewComputeSubnetworkLogConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ComputeSubnetworkLogConfigOutputReference
 ```
@@ -2835,7 +2835,7 @@ func InternalValue() ComputeSubnetworkLogConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.computeSubnetwork.ComputeSubnetworkParamsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computesubnetwork"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computesubnetwork"
 
 computesubnetwork.NewComputeSubnetworkParamsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ComputeSubnetworkParamsOutputReference
 ```
@@ -3113,7 +3113,7 @@ func InternalValue() ComputeSubnetworkParams
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.computeSubnetwork.ComputeSubnetworkSecondaryIpRangeList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computesubnetwork"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computesubnetwork"
 
 computesubnetwork.NewComputeSubnetworkSecondaryIpRangeList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) ComputeSubnetworkSecondaryIpRangeList
 ```
@@ -3273,7 +3273,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.computeSubnetwork.ComputeSubnetworkSecondaryIpRangeOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computesubnetwork"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computesubnetwork"
 
 computesubnetwork.NewComputeSubnetworkSecondaryIpRangeOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) ComputeSubnetworkSecondaryIpRangeOutputReference
 ```
@@ -3620,7 +3620,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.computeSubnetwork.ComputeSubnetworkTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computesubnetwork"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computesubnetwork"
 
 computesubnetwork.NewComputeSubnetworkTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ComputeSubnetworkTimeoutsOutputReference
 ```

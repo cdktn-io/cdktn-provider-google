@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.resourceManagerCapabilityConfig.ResourceManagerCapabilityConfigA.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/resourcemanagercapabilityconfig"
+import "github.com/cdktn-io/cdktn-provider-google-go/resourcemanagerv3/v23/resourcemanagercapabilityconfig"
 
 resourcemanagercapabilityconfig.NewResourceManagerCapabilityConfigA(scope Construct, id *string, config ResourceManagerCapabilityConfigAConfig) ResourceManagerCapabilityConfigA
 ```
@@ -490,7 +490,7 @@ func ResetTimeouts()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.resourceManagerCapabilityConfig.ResourceManagerCapabilityConfigA.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/resourcemanagercapabilityconfig"
+import "github.com/cdktn-io/cdktn-provider-google-go/resourcemanagerv3/v23/resourcemanagercapabilityconfig"
 
 resourcemanagercapabilityconfig.ResourceManagerCapabilityConfigA_IsConstruct(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.resourceManagerCapabilityConfig.ResourceManagerCapabilityConfigA.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/resourcemanagercapabilityconfig"
+import "github.com/cdktn-io/cdktn-provider-google-go/resourcemanagerv3/v23/resourcemanagercapabilityconfig"
 
 resourcemanagercapabilityconfig.ResourceManagerCapabilityConfigA_IsTerraformElement(x interface{}) *bool
 ```
@@ -536,7 +536,7 @@ resourcemanagercapabilityconfig.ResourceManagerCapabilityConfigA_IsTerraformElem
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.resourceManagerCapabilityConfig.ResourceManagerCapabilityConfigA.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/resourcemanagercapabilityconfig"
+import "github.com/cdktn-io/cdktn-provider-google-go/resourcemanagerv3/v23/resourcemanagercapabilityconfig"
 
 resourcemanagercapabilityconfig.ResourceManagerCapabilityConfigA_IsTerraformResource(x interface{}) *bool
 ```
@@ -550,7 +550,7 @@ resourcemanagercapabilityconfig.ResourceManagerCapabilityConfigA_IsTerraformReso
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.resourceManagerCapabilityConfig.ResourceManagerCapabilityConfigA.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/resourcemanagercapabilityconfig"
+import "github.com/cdktn-io/cdktn-provider-google-go/resourcemanagerv3/v23/resourcemanagercapabilityconfig"
 
 resourcemanagercapabilityconfig.ResourceManagerCapabilityConfigA_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1032,7 +1032,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.resourceManagerCapabilityConfig.ResourceManagerCapabilityConfigAConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/resourcemanagercapabilityconfig"
+import "github.com/cdktn-io/cdktn-provider-google-go/resourcemanagerv3/v23/resourcemanagercapabilityconfig"
 
 &resourcemanagercapabilityconfig.ResourceManagerCapabilityConfigAConfig {
 	Connection: interface{},
@@ -1050,7 +1050,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/resourcemanagerc
 	DisplayName: *string,
 	Id: *string,
 	ManagementProject: *string,
-	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/google/v22.resourceManagerCapabilityConfig.ResourceManagerCapabilityConfigTimeouts,
+	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/resourcemanagerv3/v23.resourceManagerCapabilityConfig.ResourceManagerCapabilityConfigTimeouts,
 }
 ```
 
@@ -1293,7 +1293,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.resourceManagerCapabilityConfig.ResourceManagerCapabilityConfigTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/resourcemanagercapabilityconfig"
+import "github.com/cdktn-io/cdktn-provider-google-go/resourcemanagerv3/v23/resourcemanagercapabilityconfig"
 
 &resourcemanagercapabilityconfig.ResourceManagerCapabilityConfigTimeouts {
 	Create: *string,
@@ -1355,7 +1355,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.resourceManagerCapabilityConfig.ResourceManagerCapabilityConfigTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/resourcemanagercapabilityconfig"
+import "github.com/cdktn-io/cdktn-provider-google-go/resourcemanagerv3/v23/resourcemanagercapabilityconfig"
 
 resourcemanagercapabilityconfig.NewResourceManagerCapabilityConfigTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ResourceManagerCapabilityConfigTimeoutsOutputReference
 ```

@@ -190,87 +190,12 @@ export interface VmwareengineNetworkPolicyInternetAccess {
   readonly enabled?: boolean | cdktn.IResolvable;
 }
 
-export function vmwareengineNetworkPolicyInternetAccessToTerraform(struct?: VmwareengineNetworkPolicyInternetAccessOutputReference | VmwareengineNetworkPolicyInternetAccess): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-  }
+export function vmwareengineNetworkPolicyInternetAccessToTerraform(struct?: VmwareengineNetworkPolicyExternalIpOutputReference | VmwareengineNetworkPolicyInternetAccess): any {
+  return vmwareengineNetworkPolicyExternalIpToTerraform(struct);
 }
 
-
-export function vmwareengineNetworkPolicyInternetAccessToHclTerraform(struct?: VmwareengineNetworkPolicyInternetAccessOutputReference | VmwareengineNetworkPolicyInternetAccess): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class VmwareengineNetworkPolicyInternetAccessOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): VmwareengineNetworkPolicyInternetAccess | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: VmwareengineNetworkPolicyInternetAccess | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._enabled = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._enabled = value.enabled;
-    }
-  }
-
-  // enabled - computed: false, optional: true, required: false
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  public resetEnabled() {
-    this._enabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
-
-  // state - computed: true, optional: false, required: false
-  public get state() {
-    return this.getStringAttribute('state');
-  }
+export function vmwareengineNetworkPolicyInternetAccessToHclTerraform(struct?: VmwareengineNetworkPolicyExternalIpOutputReference | VmwareengineNetworkPolicyInternetAccess): any {
+  return vmwareengineNetworkPolicyExternalIpToHclTerraform(struct);
 }
 export interface VmwareengineNetworkPolicyTimeouts {
   /**
@@ -654,7 +579,7 @@ export class VmwareengineNetworkPolicy extends cdktn.TerraformResource {
   }
 
   // internet_access - computed: false, optional: true, required: false
-  private _internetAccess = new VmwareengineNetworkPolicyInternetAccessOutputReference(this, "internet_access");
+  private _internetAccess = new VmwareengineNetworkPolicyExternalIpOutputReference(this, "internet_access");
   public get internetAccess() {
     return this._internetAccess;
   }
@@ -665,7 +590,7 @@ export class VmwareengineNetworkPolicy extends cdktn.TerraformResource {
     this._internetAccess.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get internetAccessInput() {
+  public get internetAccessInput(): VmwareengineNetworkPolicyInternetAccess | undefined {
     return this._internetAccess.internalValue;
   }
 
@@ -700,7 +625,7 @@ export class VmwareengineNetworkPolicy extends cdktn.TerraformResource {
       project: cdktn.stringToTerraform(this._project),
       vmware_engine_network: cdktn.stringToTerraform(this._vmwareEngineNetwork),
       external_ip: vmwareengineNetworkPolicyExternalIpToTerraform(this._externalIp.internalValue),
-      internet_access: vmwareengineNetworkPolicyInternetAccessToTerraform(this._internetAccess.internalValue),
+      internet_access: vmwareengineNetworkPolicyExternalIpToTerraform(this._internetAccess.internalValue),
       timeouts: vmwareengineNetworkPolicyTimeoutsToTerraform(this._timeouts.internalValue),
     };
   }
@@ -762,10 +687,10 @@ export class VmwareengineNetworkPolicy extends cdktn.TerraformResource {
         storageClassType: "VmwareengineNetworkPolicyExternalIpList",
       },
       internet_access: {
-        value: vmwareengineNetworkPolicyInternetAccessToHclTerraform(this._internetAccess.internalValue),
+        value: vmwareengineNetworkPolicyExternalIpToHclTerraform(this._internetAccess.internalValue),
         isBlock: true,
         type: "list",
-        storageClassType: "VmwareengineNetworkPolicyInternetAccessList",
+        storageClassType: "VmwareengineNetworkPolicyExternalIpList",
       },
       timeouts: {
         value: vmwareengineNetworkPolicyTimeoutsToHclTerraform(this._timeouts.internalValue),

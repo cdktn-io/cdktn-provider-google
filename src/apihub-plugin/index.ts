@@ -542,165 +542,11 @@ export interface ApihubPluginConfigTemplateAdditionalConfigTemplateMultiSelectOp
 }
 
 export function apihubPluginConfigTemplateAdditionalConfigTemplateMultiSelectOptionsToTerraform(struct?: ApihubPluginConfigTemplateAdditionalConfigTemplateMultiSelectOptions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    description: cdktn.stringToTerraform(struct!.description),
-    display_name: cdktn.stringToTerraform(struct!.displayName),
-    id: cdktn.stringToTerraform(struct!.id),
-  }
+  return apihubPluginConfigTemplateAdditionalConfigTemplateEnumOptionsToTerraform(struct);
 }
-
 
 export function apihubPluginConfigTemplateAdditionalConfigTemplateMultiSelectOptionsToHclTerraform(struct?: ApihubPluginConfigTemplateAdditionalConfigTemplateMultiSelectOptions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    description: {
-      value: cdktn.stringToHclTerraform(struct!.description),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    display_name: {
-      value: cdktn.stringToHclTerraform(struct!.displayName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    id: {
-      value: cdktn.stringToHclTerraform(struct!.id),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ApihubPluginConfigTemplateAdditionalConfigTemplateMultiSelectOptionsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): ApihubPluginConfigTemplateAdditionalConfigTemplateMultiSelectOptions | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._description !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.description = this._description;
-    }
-    if (this._displayName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.displayName = this._displayName;
-    }
-    if (this._id !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.id = this._id;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ApihubPluginConfigTemplateAdditionalConfigTemplateMultiSelectOptions | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._description = undefined;
-      this._displayName = undefined;
-      this._id = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._description = value.description;
-      this._displayName = value.displayName;
-      this._id = value.id;
-    }
-  }
-
-  // description - computed: false, optional: true, required: false
-  private _description?: string; 
-  public get description() {
-    return this.getStringAttribute('description');
-  }
-  public set description(value: string) {
-    this._description = value;
-  }
-  public resetDescription() {
-    this._description = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get descriptionInput() {
-    return this._description;
-  }
-
-  // display_name - computed: false, optional: false, required: true
-  private _displayName?: string; 
-  public get displayName() {
-    return this.getStringAttribute('display_name');
-  }
-  public set displayName(value: string) {
-    this._displayName = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get displayNameInput() {
-    return this._displayName;
-  }
-
-  // id - computed: false, optional: false, required: true
-  private _id?: string; 
-  public get id() {
-    return this.getStringAttribute('id');
-  }
-  public set id(value: string) {
-    this._id = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get idInput() {
-    return this._id;
-  }
-}
-
-export class ApihubPluginConfigTemplateAdditionalConfigTemplateMultiSelectOptionsList extends cdktn.ComplexList {
-  public internalValue? : ApihubPluginConfigTemplateAdditionalConfigTemplateMultiSelectOptions[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): ApihubPluginConfigTemplateAdditionalConfigTemplateMultiSelectOptionsOutputReference {
-    return new ApihubPluginConfigTemplateAdditionalConfigTemplateMultiSelectOptionsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return apihubPluginConfigTemplateAdditionalConfigTemplateEnumOptionsToHclTerraform(struct);
 }
 export interface ApihubPluginConfigTemplateAdditionalConfigTemplate {
   /**
@@ -774,7 +620,7 @@ export function apihubPluginConfigTemplateAdditionalConfigTemplateToTerraform(st
     validation_regex: cdktn.stringToTerraform(struct!.validationRegex),
     value_type: cdktn.stringToTerraform(struct!.valueType),
     enum_options: cdktn.listMapper(apihubPluginConfigTemplateAdditionalConfigTemplateEnumOptionsToTerraform, true)(struct!.enumOptions),
-    multi_select_options: cdktn.listMapper(apihubPluginConfigTemplateAdditionalConfigTemplateMultiSelectOptionsToTerraform, true)(struct!.multiSelectOptions),
+    multi_select_options: cdktn.listMapper(apihubPluginConfigTemplateAdditionalConfigTemplateEnumOptionsToTerraform, true)(struct!.multiSelectOptions),
   }
 }
 
@@ -822,10 +668,10 @@ export function apihubPluginConfigTemplateAdditionalConfigTemplateToHclTerraform
       storageClassType: "ApihubPluginConfigTemplateAdditionalConfigTemplateEnumOptionsList",
     },
     multi_select_options: {
-      value: cdktn.listMapperHcl(apihubPluginConfigTemplateAdditionalConfigTemplateMultiSelectOptionsToHclTerraform, true)(struct!.multiSelectOptions),
+      value: cdktn.listMapperHcl(apihubPluginConfigTemplateAdditionalConfigTemplateEnumOptionsToHclTerraform, true)(struct!.multiSelectOptions),
       isBlock: true,
       type: "list",
-      storageClassType: "ApihubPluginConfigTemplateAdditionalConfigTemplateMultiSelectOptionsList",
+      storageClassType: "ApihubPluginConfigTemplateAdditionalConfigTemplateEnumOptionsList",
     },
   };
 
@@ -1004,7 +850,7 @@ export class ApihubPluginConfigTemplateAdditionalConfigTemplateOutputReference e
   }
 
   // multi_select_options - computed: false, optional: true, required: false
-  private _multiSelectOptions = new ApihubPluginConfigTemplateAdditionalConfigTemplateMultiSelectOptionsList(this, "multi_select_options", false);
+  private _multiSelectOptions = new ApihubPluginConfigTemplateAdditionalConfigTemplateEnumOptionsList(this, "multi_select_options", false);
   public get multiSelectOptions() {
     return this._multiSelectOptions;
   }
@@ -1015,7 +861,7 @@ export class ApihubPluginConfigTemplateAdditionalConfigTemplateOutputReference e
     this._multiSelectOptions.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get multiSelectOptionsInput() {
+  public get multiSelectOptionsInput(): ApihubPluginConfigTemplateAdditionalConfigTemplateMultiSelectOptions[] | cdktn.IResolvable | undefined {
     return this._multiSelectOptions.internalValue;
   }
 }

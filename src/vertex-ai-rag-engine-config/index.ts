@@ -106,100 +106,22 @@ export class VertexAiRagEngineConfigRagManagedDbConfigBasicOutputReference exten
 export interface VertexAiRagEngineConfigRagManagedDbConfigScaled {
 }
 
-export function vertexAiRagEngineConfigRagManagedDbConfigScaledToTerraform(struct?: VertexAiRagEngineConfigRagManagedDbConfigScaledOutputReference | VertexAiRagEngineConfigRagManagedDbConfigScaled): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+export function vertexAiRagEngineConfigRagManagedDbConfigScaledToTerraform(struct?: VertexAiRagEngineConfigRagManagedDbConfigBasicOutputReference | VertexAiRagEngineConfigRagManagedDbConfigScaled): any {
+  return vertexAiRagEngineConfigRagManagedDbConfigBasicToTerraform(struct);
 }
 
-
-export function vertexAiRagEngineConfigRagManagedDbConfigScaledToHclTerraform(struct?: VertexAiRagEngineConfigRagManagedDbConfigScaledOutputReference | VertexAiRagEngineConfigRagManagedDbConfigScaled): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class VertexAiRagEngineConfigRagManagedDbConfigScaledOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): VertexAiRagEngineConfigRagManagedDbConfigScaled | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: VertexAiRagEngineConfigRagManagedDbConfigScaled | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
+export function vertexAiRagEngineConfigRagManagedDbConfigScaledToHclTerraform(struct?: VertexAiRagEngineConfigRagManagedDbConfigBasicOutputReference | VertexAiRagEngineConfigRagManagedDbConfigScaled): any {
+  return vertexAiRagEngineConfigRagManagedDbConfigBasicToHclTerraform(struct);
 }
 export interface VertexAiRagEngineConfigRagManagedDbConfigUnprovisioned {
 }
 
-export function vertexAiRagEngineConfigRagManagedDbConfigUnprovisionedToTerraform(struct?: VertexAiRagEngineConfigRagManagedDbConfigUnprovisionedOutputReference | VertexAiRagEngineConfigRagManagedDbConfigUnprovisioned): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+export function vertexAiRagEngineConfigRagManagedDbConfigUnprovisionedToTerraform(struct?: VertexAiRagEngineConfigRagManagedDbConfigBasicOutputReference | VertexAiRagEngineConfigRagManagedDbConfigUnprovisioned): any {
+  return vertexAiRagEngineConfigRagManagedDbConfigBasicToTerraform(struct);
 }
 
-
-export function vertexAiRagEngineConfigRagManagedDbConfigUnprovisionedToHclTerraform(struct?: VertexAiRagEngineConfigRagManagedDbConfigUnprovisionedOutputReference | VertexAiRagEngineConfigRagManagedDbConfigUnprovisioned): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class VertexAiRagEngineConfigRagManagedDbConfigUnprovisionedOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): VertexAiRagEngineConfigRagManagedDbConfigUnprovisioned | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: VertexAiRagEngineConfigRagManagedDbConfigUnprovisioned | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
+export function vertexAiRagEngineConfigRagManagedDbConfigUnprovisionedToHclTerraform(struct?: VertexAiRagEngineConfigRagManagedDbConfigBasicOutputReference | VertexAiRagEngineConfigRagManagedDbConfigUnprovisioned): any {
+  return vertexAiRagEngineConfigRagManagedDbConfigBasicToHclTerraform(struct);
 }
 export interface VertexAiRagEngineConfigRagManagedDbConfig {
   /**
@@ -229,8 +151,8 @@ export function vertexAiRagEngineConfigRagManagedDbConfigToTerraform(struct?: Ve
   }
   return {
     basic: vertexAiRagEngineConfigRagManagedDbConfigBasicToTerraform(struct!.basic),
-    scaled: vertexAiRagEngineConfigRagManagedDbConfigScaledToTerraform(struct!.scaled),
-    unprovisioned: vertexAiRagEngineConfigRagManagedDbConfigUnprovisionedToTerraform(struct!.unprovisioned),
+    scaled: vertexAiRagEngineConfigRagManagedDbConfigBasicToTerraform(struct!.scaled),
+    unprovisioned: vertexAiRagEngineConfigRagManagedDbConfigBasicToTerraform(struct!.unprovisioned),
   }
 }
 
@@ -248,16 +170,16 @@ export function vertexAiRagEngineConfigRagManagedDbConfigToHclTerraform(struct?:
       storageClassType: "VertexAiRagEngineConfigRagManagedDbConfigBasicList",
     },
     scaled: {
-      value: vertexAiRagEngineConfigRagManagedDbConfigScaledToHclTerraform(struct!.scaled),
+      value: vertexAiRagEngineConfigRagManagedDbConfigBasicToHclTerraform(struct!.scaled),
       isBlock: true,
       type: "list",
-      storageClassType: "VertexAiRagEngineConfigRagManagedDbConfigScaledList",
+      storageClassType: "VertexAiRagEngineConfigRagManagedDbConfigBasicList",
     },
     unprovisioned: {
-      value: vertexAiRagEngineConfigRagManagedDbConfigUnprovisionedToHclTerraform(struct!.unprovisioned),
+      value: vertexAiRagEngineConfigRagManagedDbConfigBasicToHclTerraform(struct!.unprovisioned),
       isBlock: true,
       type: "list",
-      storageClassType: "VertexAiRagEngineConfigRagManagedDbConfigUnprovisionedList",
+      storageClassType: "VertexAiRagEngineConfigRagManagedDbConfigBasicList",
     },
   };
 
@@ -326,7 +248,7 @@ export class VertexAiRagEngineConfigRagManagedDbConfigOutputReference extends cd
   }
 
   // scaled - computed: false, optional: true, required: false
-  private _scaled = new VertexAiRagEngineConfigRagManagedDbConfigScaledOutputReference(this, "scaled");
+  private _scaled = new VertexAiRagEngineConfigRagManagedDbConfigBasicOutputReference(this, "scaled");
   public get scaled() {
     return this._scaled;
   }
@@ -337,12 +259,12 @@ export class VertexAiRagEngineConfigRagManagedDbConfigOutputReference extends cd
     this._scaled.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get scaledInput() {
+  public get scaledInput(): VertexAiRagEngineConfigRagManagedDbConfigScaled | undefined {
     return this._scaled.internalValue;
   }
 
   // unprovisioned - computed: false, optional: true, required: false
-  private _unprovisioned = new VertexAiRagEngineConfigRagManagedDbConfigUnprovisionedOutputReference(this, "unprovisioned");
+  private _unprovisioned = new VertexAiRagEngineConfigRagManagedDbConfigBasicOutputReference(this, "unprovisioned");
   public get unprovisioned() {
     return this._unprovisioned;
   }
@@ -353,7 +275,7 @@ export class VertexAiRagEngineConfigRagManagedDbConfigOutputReference extends cd
     this._unprovisioned.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get unprovisionedInput() {
+  public get unprovisionedInput(): VertexAiRagEngineConfigRagManagedDbConfigUnprovisioned | undefined {
     return this._unprovisioned.internalValue;
   }
 }

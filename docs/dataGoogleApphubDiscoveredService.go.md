@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleApphubDiscoveredService.DataGoogleApphubDiscoveredService.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleapphubdiscoveredservice"
+import "github.com/cdktn-io/cdktn-provider-google-go/apphub/v23/datagoogleapphubdiscoveredservice"
 
 datagoogleapphubdiscoveredservice.NewDataGoogleApphubDiscoveredService(scope Construct, id *string, config DataGoogleApphubDiscoveredServiceConfig) DataGoogleApphubDiscoveredService
 ```
@@ -347,7 +347,7 @@ func ResetProject()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.dataGoogleApphubDiscoveredService.DataGoogleApphubDiscoveredService.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleapphubdiscoveredservice"
+import "github.com/cdktn-io/cdktn-provider-google-go/apphub/v23/datagoogleapphubdiscoveredservice"
 
 datagoogleapphubdiscoveredservice.DataGoogleApphubDiscoveredService_IsConstruct(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.dataGoogleApphubDiscoveredService.DataGoogleApphubDiscoveredService.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleapphubdiscoveredservice"
+import "github.com/cdktn-io/cdktn-provider-google-go/apphub/v23/datagoogleapphubdiscoveredservice"
 
 datagoogleapphubdiscoveredservice.DataGoogleApphubDiscoveredService_IsTerraformElement(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ datagoogleapphubdiscoveredservice.DataGoogleApphubDiscoveredService_IsTerraformE
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-google.dataGoogleApphubDiscoveredService.DataGoogleApphubDiscoveredService.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleapphubdiscoveredservice"
+import "github.com/cdktn-io/cdktn-provider-google-go/apphub/v23/datagoogleapphubdiscoveredservice"
 
 datagoogleapphubdiscoveredservice.DataGoogleApphubDiscoveredService_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -407,7 +407,7 @@ datagoogleapphubdiscoveredservice.DataGoogleApphubDiscoveredService_IsTerraformD
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.dataGoogleApphubDiscoveredService.DataGoogleApphubDiscoveredService.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleapphubdiscoveredservice"
+import "github.com/cdktn-io/cdktn-provider-google-go/apphub/v23/datagoogleapphubdiscoveredservice"
 
 datagoogleapphubdiscoveredservice.DataGoogleApphubDiscoveredService_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -735,7 +735,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dataGoogleApphubDiscoveredService.DataGoogleApphubDiscoveredServiceConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleapphubdiscoveredservice"
+import "github.com/cdktn-io/cdktn-provider-google-go/apphub/v23/datagoogleapphubdiscoveredservice"
 
 &datagoogleapphubdiscoveredservice.DataGoogleApphubDiscoveredServiceConfig {
 	Connection: interface{},
@@ -896,7 +896,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dataGoogleApphubDiscoveredService.DataGoogleApphubDiscoveredServiceServiceProperties.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleapphubdiscoveredservice"
+import "github.com/cdktn-io/cdktn-provider-google-go/apphub/v23/datagoogleapphubdiscoveredservice"
 
 &datagoogleapphubdiscoveredservice.DataGoogleApphubDiscoveredServiceServiceProperties {
 
@@ -909,7 +909,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleapphub
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dataGoogleApphubDiscoveredService.DataGoogleApphubDiscoveredServiceServiceReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleapphubdiscoveredservice"
+import "github.com/cdktn-io/cdktn-provider-google-go/apphub/v23/datagoogleapphubdiscoveredservice"
 
 &datagoogleapphubdiscoveredservice.DataGoogleApphubDiscoveredServiceServiceReference {
 
@@ -924,7 +924,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleapphub
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleApphubDiscoveredService.DataGoogleApphubDiscoveredServiceServicePropertiesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleapphubdiscoveredservice"
+import "github.com/cdktn-io/cdktn-provider-google-go/apphub/v23/datagoogleapphubdiscoveredservice"
 
 datagoogleapphubdiscoveredservice.NewDataGoogleApphubDiscoveredServiceServicePropertiesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataGoogleApphubDiscoveredServiceServicePropertiesList
 ```
@@ -1073,7 +1073,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleApphubDiscoveredService.DataGoogleApphubDiscoveredServiceServicePropertiesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleapphubdiscoveredservice"
+import "github.com/cdktn-io/cdktn-provider-google-go/apphub/v23/datagoogleapphubdiscoveredservice"
 
 datagoogleapphubdiscoveredservice.NewDataGoogleApphubDiscoveredServiceServicePropertiesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataGoogleApphubDiscoveredServiceServicePropertiesOutputReference
 ```
@@ -1373,7 +1373,7 @@ func InternalValue() DataGoogleApphubDiscoveredServiceServiceProperties
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleApphubDiscoveredService.DataGoogleApphubDiscoveredServiceServiceReferenceList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleapphubdiscoveredservice"
+import "github.com/cdktn-io/cdktn-provider-google-go/apphub/v23/datagoogleapphubdiscoveredservice"
 
 datagoogleapphubdiscoveredservice.NewDataGoogleApphubDiscoveredServiceServiceReferenceList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataGoogleApphubDiscoveredServiceServiceReferenceList
 ```
@@ -1522,7 +1522,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleApphubDiscoveredService.DataGoogleApphubDiscoveredServiceServiceReferenceOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleapphubdiscoveredservice"
+import "github.com/cdktn-io/cdktn-provider-google-go/apphub/v23/datagoogleapphubdiscoveredservice"
 
 datagoogleapphubdiscoveredservice.NewDataGoogleApphubDiscoveredServiceServiceReferenceOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataGoogleApphubDiscoveredServiceServiceReferenceOutputReference
 ```

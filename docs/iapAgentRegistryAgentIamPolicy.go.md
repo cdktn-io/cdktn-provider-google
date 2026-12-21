@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.iapAgentRegistryAgentIamPolicy.IapAgentRegistryAgentIamPolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/iapagentregistryagentiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/iap/v23/iapagentregistryagentiampolicy"
 
 iapagentregistryagentiampolicy.NewIapAgentRegistryAgentIamPolicy(scope Construct, id *string, config IapAgentRegistryAgentIamPolicyConfig) IapAgentRegistryAgentIamPolicy
 ```
@@ -456,7 +456,7 @@ func ResetProject()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.iapAgentRegistryAgentIamPolicy.IapAgentRegistryAgentIamPolicy.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/iapagentregistryagentiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/iap/v23/iapagentregistryagentiampolicy"
 
 iapagentregistryagentiampolicy.IapAgentRegistryAgentIamPolicy_IsConstruct(x interface{}) *bool
 ```
@@ -488,7 +488,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.iapAgentRegistryAgentIamPolicy.IapAgentRegistryAgentIamPolicy.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/iapagentregistryagentiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/iap/v23/iapagentregistryagentiampolicy"
 
 iapagentregistryagentiampolicy.IapAgentRegistryAgentIamPolicy_IsTerraformElement(x interface{}) *bool
 ```
@@ -502,7 +502,7 @@ iapagentregistryagentiampolicy.IapAgentRegistryAgentIamPolicy_IsTerraformElement
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.iapAgentRegistryAgentIamPolicy.IapAgentRegistryAgentIamPolicy.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/iapagentregistryagentiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/iap/v23/iapagentregistryagentiampolicy"
 
 iapagentregistryagentiampolicy.IapAgentRegistryAgentIamPolicy_IsTerraformResource(x interface{}) *bool
 ```
@@ -516,7 +516,7 @@ iapagentregistryagentiampolicy.IapAgentRegistryAgentIamPolicy_IsTerraformResourc
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.iapAgentRegistryAgentIamPolicy.IapAgentRegistryAgentIamPolicy.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/iapagentregistryagentiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/iap/v23/iapagentregistryagentiampolicy"
 
 iapagentregistryagentiampolicy.IapAgentRegistryAgentIamPolicy_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -866,7 +866,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.iapAgentRegistryAgentIamPolicy.IapAgentRegistryAgentIamPolicyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/iapagentregistryagentiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/iap/v23/iapagentregistryagentiampolicy"
 
 &iapagentregistryagentiampolicy.IapAgentRegistryAgentIamPolicyConfig {
 	Connection: interface{},

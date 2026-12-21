@@ -540,111 +540,12 @@ export interface DataplexTaskNotebookInfrastructureSpecBatch {
   readonly maxExecutorsCount?: number;
 }
 
-export function dataplexTaskNotebookInfrastructureSpecBatchToTerraform(struct?: DataplexTaskNotebookInfrastructureSpecBatchOutputReference | DataplexTaskNotebookInfrastructureSpecBatch): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    executors_count: cdktn.numberToTerraform(struct!.executorsCount),
-    max_executors_count: cdktn.numberToTerraform(struct!.maxExecutorsCount),
-  }
+export function dataplexTaskNotebookInfrastructureSpecBatchToTerraform(struct?: DataplexTaskSparkInfrastructureSpecBatchOutputReference | DataplexTaskNotebookInfrastructureSpecBatch): any {
+  return dataplexTaskSparkInfrastructureSpecBatchToTerraform(struct);
 }
 
-
-export function dataplexTaskNotebookInfrastructureSpecBatchToHclTerraform(struct?: DataplexTaskNotebookInfrastructureSpecBatchOutputReference | DataplexTaskNotebookInfrastructureSpecBatch): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    executors_count: {
-      value: cdktn.numberToHclTerraform(struct!.executorsCount),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    max_executors_count: {
-      value: cdktn.numberToHclTerraform(struct!.maxExecutorsCount),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DataplexTaskNotebookInfrastructureSpecBatchOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DataplexTaskNotebookInfrastructureSpecBatch | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._executorsCount !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.executorsCount = this._executorsCount;
-    }
-    if (this._maxExecutorsCount !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.maxExecutorsCount = this._maxExecutorsCount;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataplexTaskNotebookInfrastructureSpecBatch | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._executorsCount = undefined;
-      this._maxExecutorsCount = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._executorsCount = value.executorsCount;
-      this._maxExecutorsCount = value.maxExecutorsCount;
-    }
-  }
-
-  // executors_count - computed: false, optional: true, required: false
-  private _executorsCount?: number; 
-  public get executorsCount() {
-    return this.getNumberAttribute('executors_count');
-  }
-  public set executorsCount(value: number) {
-    this._executorsCount = value;
-  }
-  public resetExecutorsCount() {
-    this._executorsCount = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get executorsCountInput() {
-    return this._executorsCount;
-  }
-
-  // max_executors_count - computed: false, optional: true, required: false
-  private _maxExecutorsCount?: number; 
-  public get maxExecutorsCount() {
-    return this.getNumberAttribute('max_executors_count');
-  }
-  public set maxExecutorsCount(value: number) {
-    this._maxExecutorsCount = value;
-  }
-  public resetMaxExecutorsCount() {
-    this._maxExecutorsCount = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get maxExecutorsCountInput() {
-    return this._maxExecutorsCount;
-  }
+export function dataplexTaskNotebookInfrastructureSpecBatchToHclTerraform(struct?: DataplexTaskSparkInfrastructureSpecBatchOutputReference | DataplexTaskNotebookInfrastructureSpecBatch): any {
+  return dataplexTaskSparkInfrastructureSpecBatchToHclTerraform(struct);
 }
 export interface DataplexTaskNotebookInfrastructureSpecContainerImage {
   /**
@@ -673,169 +574,12 @@ export interface DataplexTaskNotebookInfrastructureSpecContainerImage {
   readonly pythonPackages?: string[];
 }
 
-export function dataplexTaskNotebookInfrastructureSpecContainerImageToTerraform(struct?: DataplexTaskNotebookInfrastructureSpecContainerImageOutputReference | DataplexTaskNotebookInfrastructureSpecContainerImage): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    image: cdktn.stringToTerraform(struct!.image),
-    java_jars: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.javaJars),
-    properties: cdktn.hashMapper(cdktn.stringToTerraform)(struct!.properties),
-    python_packages: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.pythonPackages),
-  }
+export function dataplexTaskNotebookInfrastructureSpecContainerImageToTerraform(struct?: DataplexTaskSparkInfrastructureSpecContainerImageOutputReference | DataplexTaskNotebookInfrastructureSpecContainerImage): any {
+  return dataplexTaskSparkInfrastructureSpecContainerImageToTerraform(struct);
 }
 
-
-export function dataplexTaskNotebookInfrastructureSpecContainerImageToHclTerraform(struct?: DataplexTaskNotebookInfrastructureSpecContainerImageOutputReference | DataplexTaskNotebookInfrastructureSpecContainerImage): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    image: {
-      value: cdktn.stringToHclTerraform(struct!.image),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    java_jars: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.javaJars),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    properties: {
-      value: cdktn.hashMapperHcl(cdktn.stringToHclTerraform)(struct!.properties),
-      isBlock: false,
-      type: "map",
-      storageClassType: "stringMap",
-    },
-    python_packages: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.pythonPackages),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DataplexTaskNotebookInfrastructureSpecContainerImageOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DataplexTaskNotebookInfrastructureSpecContainerImage | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._image !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.image = this._image;
-    }
-    if (this._javaJars !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.javaJars = this._javaJars;
-    }
-    if (this._properties !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.properties = this._properties;
-    }
-    if (this._pythonPackages !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.pythonPackages = this._pythonPackages;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataplexTaskNotebookInfrastructureSpecContainerImage | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._image = undefined;
-      this._javaJars = undefined;
-      this._properties = undefined;
-      this._pythonPackages = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._image = value.image;
-      this._javaJars = value.javaJars;
-      this._properties = value.properties;
-      this._pythonPackages = value.pythonPackages;
-    }
-  }
-
-  // image - computed: false, optional: true, required: false
-  private _image?: string; 
-  public get image() {
-    return this.getStringAttribute('image');
-  }
-  public set image(value: string) {
-    this._image = value;
-  }
-  public resetImage() {
-    this._image = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get imageInput() {
-    return this._image;
-  }
-
-  // java_jars - computed: false, optional: true, required: false
-  private _javaJars?: string[]; 
-  public get javaJars() {
-    return this.getListAttribute('java_jars');
-  }
-  public set javaJars(value: string[]) {
-    this._javaJars = value;
-  }
-  public resetJavaJars() {
-    this._javaJars = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get javaJarsInput() {
-    return this._javaJars;
-  }
-
-  // properties - computed: false, optional: true, required: false
-  private _properties?: { [key: string]: string }; 
-  public get properties() {
-    return this.getStringMapAttribute('properties');
-  }
-  public set properties(value: { [key: string]: string }) {
-    this._properties = value;
-  }
-  public resetProperties() {
-    this._properties = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get propertiesInput() {
-    return this._properties;
-  }
-
-  // python_packages - computed: false, optional: true, required: false
-  private _pythonPackages?: string[]; 
-  public get pythonPackages() {
-    return this.getListAttribute('python_packages');
-  }
-  public set pythonPackages(value: string[]) {
-    this._pythonPackages = value;
-  }
-  public resetPythonPackages() {
-    this._pythonPackages = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get pythonPackagesInput() {
-    return this._pythonPackages;
-  }
+export function dataplexTaskNotebookInfrastructureSpecContainerImageToHclTerraform(struct?: DataplexTaskSparkInfrastructureSpecContainerImageOutputReference | DataplexTaskNotebookInfrastructureSpecContainerImage): any {
+  return dataplexTaskSparkInfrastructureSpecContainerImageToHclTerraform(struct);
 }
 export interface DataplexTaskNotebookInfrastructureSpecVpcNetwork {
   /**
@@ -858,140 +602,12 @@ export interface DataplexTaskNotebookInfrastructureSpecVpcNetwork {
   readonly subNetwork?: string;
 }
 
-export function dataplexTaskNotebookInfrastructureSpecVpcNetworkToTerraform(struct?: DataplexTaskNotebookInfrastructureSpecVpcNetworkOutputReference | DataplexTaskNotebookInfrastructureSpecVpcNetwork): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    network: cdktn.stringToTerraform(struct!.network),
-    network_tags: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.networkTags),
-    sub_network: cdktn.stringToTerraform(struct!.subNetwork),
-  }
+export function dataplexTaskNotebookInfrastructureSpecVpcNetworkToTerraform(struct?: DataplexTaskSparkInfrastructureSpecVpcNetworkOutputReference | DataplexTaskNotebookInfrastructureSpecVpcNetwork): any {
+  return dataplexTaskSparkInfrastructureSpecVpcNetworkToTerraform(struct);
 }
 
-
-export function dataplexTaskNotebookInfrastructureSpecVpcNetworkToHclTerraform(struct?: DataplexTaskNotebookInfrastructureSpecVpcNetworkOutputReference | DataplexTaskNotebookInfrastructureSpecVpcNetwork): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    network: {
-      value: cdktn.stringToHclTerraform(struct!.network),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    network_tags: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.networkTags),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    sub_network: {
-      value: cdktn.stringToHclTerraform(struct!.subNetwork),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DataplexTaskNotebookInfrastructureSpecVpcNetworkOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DataplexTaskNotebookInfrastructureSpecVpcNetwork | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._network !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.network = this._network;
-    }
-    if (this._networkTags !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.networkTags = this._networkTags;
-    }
-    if (this._subNetwork !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.subNetwork = this._subNetwork;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataplexTaskNotebookInfrastructureSpecVpcNetwork | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._network = undefined;
-      this._networkTags = undefined;
-      this._subNetwork = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._network = value.network;
-      this._networkTags = value.networkTags;
-      this._subNetwork = value.subNetwork;
-    }
-  }
-
-  // network - computed: false, optional: true, required: false
-  private _network?: string; 
-  public get network() {
-    return this.getStringAttribute('network');
-  }
-  public set network(value: string) {
-    this._network = value;
-  }
-  public resetNetwork() {
-    this._network = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get networkInput() {
-    return this._network;
-  }
-
-  // network_tags - computed: false, optional: true, required: false
-  private _networkTags?: string[]; 
-  public get networkTags() {
-    return this.getListAttribute('network_tags');
-  }
-  public set networkTags(value: string[]) {
-    this._networkTags = value;
-  }
-  public resetNetworkTags() {
-    this._networkTags = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get networkTagsInput() {
-    return this._networkTags;
-  }
-
-  // sub_network - computed: false, optional: true, required: false
-  private _subNetwork?: string; 
-  public get subNetwork() {
-    return this.getStringAttribute('sub_network');
-  }
-  public set subNetwork(value: string) {
-    this._subNetwork = value;
-  }
-  public resetSubNetwork() {
-    this._subNetwork = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get subNetworkInput() {
-    return this._subNetwork;
-  }
+export function dataplexTaskNotebookInfrastructureSpecVpcNetworkToHclTerraform(struct?: DataplexTaskSparkInfrastructureSpecVpcNetworkOutputReference | DataplexTaskNotebookInfrastructureSpecVpcNetwork): any {
+  return dataplexTaskSparkInfrastructureSpecVpcNetworkToHclTerraform(struct);
 }
 export interface DataplexTaskNotebookInfrastructureSpec {
   /**
@@ -1014,140 +630,12 @@ export interface DataplexTaskNotebookInfrastructureSpec {
   readonly vpcNetwork?: DataplexTaskNotebookInfrastructureSpecVpcNetwork;
 }
 
-export function dataplexTaskNotebookInfrastructureSpecToTerraform(struct?: DataplexTaskNotebookInfrastructureSpecOutputReference | DataplexTaskNotebookInfrastructureSpec): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    batch: dataplexTaskNotebookInfrastructureSpecBatchToTerraform(struct!.batch),
-    container_image: dataplexTaskNotebookInfrastructureSpecContainerImageToTerraform(struct!.containerImage),
-    vpc_network: dataplexTaskNotebookInfrastructureSpecVpcNetworkToTerraform(struct!.vpcNetwork),
-  }
+export function dataplexTaskNotebookInfrastructureSpecToTerraform(struct?: DataplexTaskSparkInfrastructureSpecOutputReference | DataplexTaskNotebookInfrastructureSpec): any {
+  return dataplexTaskSparkInfrastructureSpecToTerraform(struct);
 }
 
-
-export function dataplexTaskNotebookInfrastructureSpecToHclTerraform(struct?: DataplexTaskNotebookInfrastructureSpecOutputReference | DataplexTaskNotebookInfrastructureSpec): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    batch: {
-      value: dataplexTaskNotebookInfrastructureSpecBatchToHclTerraform(struct!.batch),
-      isBlock: true,
-      type: "list",
-      storageClassType: "DataplexTaskNotebookInfrastructureSpecBatchList",
-    },
-    container_image: {
-      value: dataplexTaskNotebookInfrastructureSpecContainerImageToHclTerraform(struct!.containerImage),
-      isBlock: true,
-      type: "list",
-      storageClassType: "DataplexTaskNotebookInfrastructureSpecContainerImageList",
-    },
-    vpc_network: {
-      value: dataplexTaskNotebookInfrastructureSpecVpcNetworkToHclTerraform(struct!.vpcNetwork),
-      isBlock: true,
-      type: "list",
-      storageClassType: "DataplexTaskNotebookInfrastructureSpecVpcNetworkList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DataplexTaskNotebookInfrastructureSpecOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DataplexTaskNotebookInfrastructureSpec | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._batch?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.batch = this._batch?.internalValue;
-    }
-    if (this._containerImage?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.containerImage = this._containerImage?.internalValue;
-    }
-    if (this._vpcNetwork?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.vpcNetwork = this._vpcNetwork?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataplexTaskNotebookInfrastructureSpec | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._batch.internalValue = undefined;
-      this._containerImage.internalValue = undefined;
-      this._vpcNetwork.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._batch.internalValue = value.batch;
-      this._containerImage.internalValue = value.containerImage;
-      this._vpcNetwork.internalValue = value.vpcNetwork;
-    }
-  }
-
-  // batch - computed: false, optional: true, required: false
-  private _batch = new DataplexTaskNotebookInfrastructureSpecBatchOutputReference(this, "batch");
-  public get batch() {
-    return this._batch;
-  }
-  public putBatch(value: DataplexTaskNotebookInfrastructureSpecBatch) {
-    this._batch.internalValue = value;
-  }
-  public resetBatch() {
-    this._batch.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get batchInput() {
-    return this._batch.internalValue;
-  }
-
-  // container_image - computed: false, optional: true, required: false
-  private _containerImage = new DataplexTaskNotebookInfrastructureSpecContainerImageOutputReference(this, "container_image");
-  public get containerImage() {
-    return this._containerImage;
-  }
-  public putContainerImage(value: DataplexTaskNotebookInfrastructureSpecContainerImage) {
-    this._containerImage.internalValue = value;
-  }
-  public resetContainerImage() {
-    this._containerImage.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get containerImageInput() {
-    return this._containerImage.internalValue;
-  }
-
-  // vpc_network - computed: false, optional: true, required: false
-  private _vpcNetwork = new DataplexTaskNotebookInfrastructureSpecVpcNetworkOutputReference(this, "vpc_network");
-  public get vpcNetwork() {
-    return this._vpcNetwork;
-  }
-  public putVpcNetwork(value: DataplexTaskNotebookInfrastructureSpecVpcNetwork) {
-    this._vpcNetwork.internalValue = value;
-  }
-  public resetVpcNetwork() {
-    this._vpcNetwork.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get vpcNetworkInput() {
-    return this._vpcNetwork.internalValue;
-  }
+export function dataplexTaskNotebookInfrastructureSpecToHclTerraform(struct?: DataplexTaskSparkInfrastructureSpecOutputReference | DataplexTaskNotebookInfrastructureSpec): any {
+  return dataplexTaskSparkInfrastructureSpecToHclTerraform(struct);
 }
 export interface DataplexTaskNotebook {
   /**
@@ -1185,7 +673,7 @@ export function dataplexTaskNotebookToTerraform(struct?: DataplexTaskNotebookOut
     archive_uris: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.archiveUris),
     file_uris: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.fileUris),
     notebook: cdktn.stringToTerraform(struct!.notebook),
-    infrastructure_spec: dataplexTaskNotebookInfrastructureSpecToTerraform(struct!.infrastructureSpec),
+    infrastructure_spec: dataplexTaskSparkInfrastructureSpecToTerraform(struct!.infrastructureSpec),
   }
 }
 
@@ -1215,10 +703,10 @@ export function dataplexTaskNotebookToHclTerraform(struct?: DataplexTaskNotebook
       storageClassType: "string",
     },
     infrastructure_spec: {
-      value: dataplexTaskNotebookInfrastructureSpecToHclTerraform(struct!.infrastructureSpec),
+      value: dataplexTaskSparkInfrastructureSpecToHclTerraform(struct!.infrastructureSpec),
       isBlock: true,
       type: "list",
-      storageClassType: "DataplexTaskNotebookInfrastructureSpecList",
+      storageClassType: "DataplexTaskSparkInfrastructureSpecList",
     },
   };
 
@@ -1322,7 +810,7 @@ export class DataplexTaskNotebookOutputReference extends cdktn.ComplexObject {
   }
 
   // infrastructure_spec - computed: false, optional: true, required: false
-  private _infrastructureSpec = new DataplexTaskNotebookInfrastructureSpecOutputReference(this, "infrastructure_spec");
+  private _infrastructureSpec = new DataplexTaskSparkInfrastructureSpecOutputReference(this, "infrastructure_spec");
   public get infrastructureSpec() {
     return this._infrastructureSpec;
   }
@@ -1333,7 +821,7 @@ export class DataplexTaskNotebookOutputReference extends cdktn.ComplexObject {
     this._infrastructureSpec.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get infrastructureSpecInput() {
+  public get infrastructureSpecInput(): DataplexTaskNotebookInfrastructureSpec | undefined {
     return this._infrastructureSpec.internalValue;
   }
 }

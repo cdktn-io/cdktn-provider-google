@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleKmsSecret.DataGoogleKmsSecret.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglekmssecret"
+import "github.com/cdktn-io/cdktn-provider-google-go/kms/v23/datagooglekmssecret"
 
 datagooglekmssecret.NewDataGoogleKmsSecret(scope Construct, id *string, config DataGoogleKmsSecretConfig) DataGoogleKmsSecret
 ```
@@ -347,7 +347,7 @@ func ResetId()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.dataGoogleKmsSecret.DataGoogleKmsSecret.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglekmssecret"
+import "github.com/cdktn-io/cdktn-provider-google-go/kms/v23/datagooglekmssecret"
 
 datagooglekmssecret.DataGoogleKmsSecret_IsConstruct(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.dataGoogleKmsSecret.DataGoogleKmsSecret.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglekmssecret"
+import "github.com/cdktn-io/cdktn-provider-google-go/kms/v23/datagooglekmssecret"
 
 datagooglekmssecret.DataGoogleKmsSecret_IsTerraformElement(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ datagooglekmssecret.DataGoogleKmsSecret_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-google.dataGoogleKmsSecret.DataGoogleKmsSecret.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglekmssecret"
+import "github.com/cdktn-io/cdktn-provider-google-go/kms/v23/datagooglekmssecret"
 
 datagooglekmssecret.DataGoogleKmsSecret_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -407,7 +407,7 @@ datagooglekmssecret.DataGoogleKmsSecret_IsTerraformDataSource(x interface{}) *bo
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.dataGoogleKmsSecret.DataGoogleKmsSecret.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglekmssecret"
+import "github.com/cdktn-io/cdktn-provider-google-go/kms/v23/datagooglekmssecret"
 
 datagooglekmssecret.DataGoogleKmsSecret_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -713,7 +713,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dataGoogleKmsSecret.DataGoogleKmsSecretConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglekmssecret"
+import "github.com/cdktn-io/cdktn-provider-google-go/kms/v23/datagooglekmssecret"
 
 &datagooglekmssecret.DataGoogleKmsSecretConfig {
 	Connection: interface{},

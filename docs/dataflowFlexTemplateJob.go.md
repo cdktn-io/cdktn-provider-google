@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataflowFlexTemplateJob.DataflowFlexTemplateJob.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataflowflextemplatejob"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataflow/v23/dataflowflextemplatejob"
 
 dataflowflextemplatejob.NewDataflowFlexTemplateJob(scope Construct, id *string, config DataflowFlexTemplateJobConfig) DataflowFlexTemplateJob
 ```
@@ -617,7 +617,7 @@ func ResetTransformNameMapping()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.dataflowFlexTemplateJob.DataflowFlexTemplateJob.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataflowflextemplatejob"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataflow/v23/dataflowflextemplatejob"
 
 dataflowflextemplatejob.DataflowFlexTemplateJob_IsConstruct(x interface{}) *bool
 ```
@@ -649,7 +649,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.dataflowFlexTemplateJob.DataflowFlexTemplateJob.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataflowflextemplatejob"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataflow/v23/dataflowflextemplatejob"
 
 dataflowflextemplatejob.DataflowFlexTemplateJob_IsTerraformElement(x interface{}) *bool
 ```
@@ -663,7 +663,7 @@ dataflowflextemplatejob.DataflowFlexTemplateJob_IsTerraformElement(x interface{}
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.dataflowFlexTemplateJob.DataflowFlexTemplateJob.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataflowflextemplatejob"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataflow/v23/dataflowflextemplatejob"
 
 dataflowflextemplatejob.DataflowFlexTemplateJob_IsTerraformResource(x interface{}) *bool
 ```
@@ -677,7 +677,7 @@ dataflowflextemplatejob.DataflowFlexTemplateJob_IsTerraformResource(x interface{
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.dataflowFlexTemplateJob.DataflowFlexTemplateJob.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataflowflextemplatejob"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataflow/v23/dataflowflextemplatejob"
 
 dataflowflextemplatejob.DataflowFlexTemplateJob_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1577,7 +1577,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dataflowFlexTemplateJob.DataflowFlexTemplateJobConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/dataflowflextemplatejob"
+import "github.com/cdktn-io/cdktn-provider-google-go/dataflow/v23/dataflowflextemplatejob"
 
 &dataflowflextemplatejob.DataflowFlexTemplateJobConfig {
 	Connection: interface{},

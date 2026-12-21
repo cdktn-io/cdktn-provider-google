@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCertificateManagerDnsAuthorization.DataGoogleCertificateManagerDnsAuthorization.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglecertificatemanagerdnsauthorization"
+import "github.com/cdktn-io/cdktn-provider-google-go/certificatemanager/v23/datagooglecertificatemanagerdnsauthorization"
 
 datagooglecertificatemanagerdnsauthorization.NewDataGoogleCertificateManagerDnsAuthorization(scope Construct, id *string, config DataGoogleCertificateManagerDnsAuthorizationConfig) DataGoogleCertificateManagerDnsAuthorization
 ```
@@ -354,7 +354,7 @@ func ResetProject()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.dataGoogleCertificateManagerDnsAuthorization.DataGoogleCertificateManagerDnsAuthorization.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglecertificatemanagerdnsauthorization"
+import "github.com/cdktn-io/cdktn-provider-google-go/certificatemanager/v23/datagooglecertificatemanagerdnsauthorization"
 
 datagooglecertificatemanagerdnsauthorization.DataGoogleCertificateManagerDnsAuthorization_IsConstruct(x interface{}) *bool
 ```
@@ -386,7 +386,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.dataGoogleCertificateManagerDnsAuthorization.DataGoogleCertificateManagerDnsAuthorization.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglecertificatemanagerdnsauthorization"
+import "github.com/cdktn-io/cdktn-provider-google-go/certificatemanager/v23/datagooglecertificatemanagerdnsauthorization"
 
 datagooglecertificatemanagerdnsauthorization.DataGoogleCertificateManagerDnsAuthorization_IsTerraformElement(x interface{}) *bool
 ```
@@ -400,7 +400,7 @@ datagooglecertificatemanagerdnsauthorization.DataGoogleCertificateManagerDnsAuth
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-google.dataGoogleCertificateManagerDnsAuthorization.DataGoogleCertificateManagerDnsAuthorization.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglecertificatemanagerdnsauthorization"
+import "github.com/cdktn-io/cdktn-provider-google-go/certificatemanager/v23/datagooglecertificatemanagerdnsauthorization"
 
 datagooglecertificatemanagerdnsauthorization.DataGoogleCertificateManagerDnsAuthorization_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -414,7 +414,7 @@ datagooglecertificatemanagerdnsauthorization.DataGoogleCertificateManagerDnsAuth
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.dataGoogleCertificateManagerDnsAuthorization.DataGoogleCertificateManagerDnsAuthorization.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglecertificatemanagerdnsauthorization"
+import "github.com/cdktn-io/cdktn-provider-google-go/certificatemanager/v23/datagooglecertificatemanagerdnsauthorization"
 
 datagooglecertificatemanagerdnsauthorization.DataGoogleCertificateManagerDnsAuthorization_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -808,7 +808,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dataGoogleCertificateManagerDnsAuthorization.DataGoogleCertificateManagerDnsAuthorizationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglecertificatemanagerdnsauthorization"
+import "github.com/cdktn-io/cdktn-provider-google-go/certificatemanager/v23/datagooglecertificatemanagerdnsauthorization"
 
 &datagooglecertificatemanagerdnsauthorization.DataGoogleCertificateManagerDnsAuthorizationConfig {
 	Connection: interface{},
@@ -997,7 +997,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dataGoogleCertificateManagerDnsAuthorization.DataGoogleCertificateManagerDnsAuthorizationDnsResourceRecord.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglecertificatemanagerdnsauthorization"
+import "github.com/cdktn-io/cdktn-provider-google-go/certificatemanager/v23/datagooglecertificatemanagerdnsauthorization"
 
 &datagooglecertificatemanagerdnsauthorization.DataGoogleCertificateManagerDnsAuthorizationDnsResourceRecord {
 
@@ -1012,7 +1012,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglecertif
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCertificateManagerDnsAuthorization.DataGoogleCertificateManagerDnsAuthorizationDnsResourceRecordList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglecertificatemanagerdnsauthorization"
+import "github.com/cdktn-io/cdktn-provider-google-go/certificatemanager/v23/datagooglecertificatemanagerdnsauthorization"
 
 datagooglecertificatemanagerdnsauthorization.NewDataGoogleCertificateManagerDnsAuthorizationDnsResourceRecordList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataGoogleCertificateManagerDnsAuthorizationDnsResourceRecordList
 ```
@@ -1161,7 +1161,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCertificateManagerDnsAuthorization.DataGoogleCertificateManagerDnsAuthorizationDnsResourceRecordOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagooglecertificatemanagerdnsauthorization"
+import "github.com/cdktn-io/cdktn-provider-google-go/certificatemanager/v23/datagooglecertificatemanagerdnsauthorization"
 
 datagooglecertificatemanagerdnsauthorization.NewDataGoogleCertificateManagerDnsAuthorizationDnsResourceRecordOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataGoogleCertificateManagerDnsAuthorizationDnsResourceRecordOutputReference
 ```

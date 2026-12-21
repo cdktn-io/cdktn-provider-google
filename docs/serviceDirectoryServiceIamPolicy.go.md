@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.serviceDirectoryServiceIamPolicy.ServiceDirectoryServiceIamPolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/servicedirectoryserviceiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/servicedirectory/v23/servicedirectoryserviceiampolicy"
 
 servicedirectoryserviceiampolicy.NewServiceDirectoryServiceIamPolicy(scope Construct, id *string, config ServiceDirectoryServiceIamPolicyConfig) ServiceDirectoryServiceIamPolicy
 ```
@@ -442,7 +442,7 @@ func ResetId()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.serviceDirectoryServiceIamPolicy.ServiceDirectoryServiceIamPolicy.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/servicedirectoryserviceiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/servicedirectory/v23/servicedirectoryserviceiampolicy"
 
 servicedirectoryserviceiampolicy.ServiceDirectoryServiceIamPolicy_IsConstruct(x interface{}) *bool
 ```
@@ -474,7 +474,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.serviceDirectoryServiceIamPolicy.ServiceDirectoryServiceIamPolicy.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/servicedirectoryserviceiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/servicedirectory/v23/servicedirectoryserviceiampolicy"
 
 servicedirectoryserviceiampolicy.ServiceDirectoryServiceIamPolicy_IsTerraformElement(x interface{}) *bool
 ```
@@ -488,7 +488,7 @@ servicedirectoryserviceiampolicy.ServiceDirectoryServiceIamPolicy_IsTerraformEle
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.serviceDirectoryServiceIamPolicy.ServiceDirectoryServiceIamPolicy.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/servicedirectoryserviceiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/servicedirectory/v23/servicedirectoryserviceiampolicy"
 
 servicedirectoryserviceiampolicy.ServiceDirectoryServiceIamPolicy_IsTerraformResource(x interface{}) *bool
 ```
@@ -502,7 +502,7 @@ servicedirectoryserviceiampolicy.ServiceDirectoryServiceIamPolicy_IsTerraformRes
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.serviceDirectoryServiceIamPolicy.ServiceDirectoryServiceIamPolicy.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/servicedirectoryserviceiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/servicedirectory/v23/servicedirectoryserviceiampolicy"
 
 servicedirectoryserviceiampolicy.ServiceDirectoryServiceIamPolicy_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -808,7 +808,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.serviceDirectoryServiceIamPolicy.ServiceDirectoryServiceIamPolicyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/servicedirectoryserviceiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/servicedirectory/v23/servicedirectoryserviceiampolicy"
 
 &servicedirectoryserviceiampolicy.ServiceDirectoryServiceIamPolicyConfig {
 	Connection: interface{},

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.discoveryEngineSearchEngineIamPolicy.DiscoveryEngineSearchEngineIamPolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/discoveryenginesearchengineiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/discoveryengine/v23/discoveryenginesearchengineiampolicy"
 
 discoveryenginesearchengineiampolicy.NewDiscoveryEngineSearchEngineIamPolicy(scope Construct, id *string, config DiscoveryEngineSearchEngineIamPolicyConfig) DiscoveryEngineSearchEngineIamPolicy
 ```
@@ -456,7 +456,7 @@ func ResetProject()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.discoveryEngineSearchEngineIamPolicy.DiscoveryEngineSearchEngineIamPolicy.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/discoveryenginesearchengineiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/discoveryengine/v23/discoveryenginesearchengineiampolicy"
 
 discoveryenginesearchengineiampolicy.DiscoveryEngineSearchEngineIamPolicy_IsConstruct(x interface{}) *bool
 ```
@@ -488,7 +488,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.discoveryEngineSearchEngineIamPolicy.DiscoveryEngineSearchEngineIamPolicy.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/discoveryenginesearchengineiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/discoveryengine/v23/discoveryenginesearchengineiampolicy"
 
 discoveryenginesearchengineiampolicy.DiscoveryEngineSearchEngineIamPolicy_IsTerraformElement(x interface{}) *bool
 ```
@@ -502,7 +502,7 @@ discoveryenginesearchengineiampolicy.DiscoveryEngineSearchEngineIamPolicy_IsTerr
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.discoveryEngineSearchEngineIamPolicy.DiscoveryEngineSearchEngineIamPolicy.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/discoveryenginesearchengineiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/discoveryengine/v23/discoveryenginesearchengineiampolicy"
 
 discoveryenginesearchengineiampolicy.DiscoveryEngineSearchEngineIamPolicy_IsTerraformResource(x interface{}) *bool
 ```
@@ -516,7 +516,7 @@ discoveryenginesearchengineiampolicy.DiscoveryEngineSearchEngineIamPolicy_IsTerr
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.discoveryEngineSearchEngineIamPolicy.DiscoveryEngineSearchEngineIamPolicy.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/discoveryenginesearchengineiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/discoveryengine/v23/discoveryenginesearchengineiampolicy"
 
 discoveryenginesearchengineiampolicy.DiscoveryEngineSearchEngineIamPolicy_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -888,7 +888,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.discoveryEngineSearchEngineIamPolicy.DiscoveryEngineSearchEngineIamPolicyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/discoveryenginesearchengineiampolicy"
+import "github.com/cdktn-io/cdktn-provider-google-go/discoveryengine/v23/discoveryenginesearchengineiampolicy"
 
 &discoveryenginesearchengineiampolicy.DiscoveryEngineSearchEngineIamPolicyConfig {
 	Connection: interface{},

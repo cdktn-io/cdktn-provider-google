@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleObservabilityFolderSettings.DataGoogleObservabilityFolderSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleobservabilityfoldersettings"
+import "github.com/cdktn-io/cdktn-provider-google-go/observability/v23/datagoogleobservabilityfoldersettings"
 
 datagoogleobservabilityfoldersettings.NewDataGoogleObservabilityFolderSettings(scope Construct, id *string, config DataGoogleObservabilityFolderSettingsConfig) DataGoogleObservabilityFolderSettings
 ```
@@ -340,7 +340,7 @@ func ResetId()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.dataGoogleObservabilityFolderSettings.DataGoogleObservabilityFolderSettings.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleobservabilityfoldersettings"
+import "github.com/cdktn-io/cdktn-provider-google-go/observability/v23/datagoogleobservabilityfoldersettings"
 
 datagoogleobservabilityfoldersettings.DataGoogleObservabilityFolderSettings_IsConstruct(x interface{}) *bool
 ```
@@ -372,7 +372,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.dataGoogleObservabilityFolderSettings.DataGoogleObservabilityFolderSettings.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleobservabilityfoldersettings"
+import "github.com/cdktn-io/cdktn-provider-google-go/observability/v23/datagoogleobservabilityfoldersettings"
 
 datagoogleobservabilityfoldersettings.DataGoogleObservabilityFolderSettings_IsTerraformElement(x interface{}) *bool
 ```
@@ -386,7 +386,7 @@ datagoogleobservabilityfoldersettings.DataGoogleObservabilityFolderSettings_IsTe
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-google.dataGoogleObservabilityFolderSettings.DataGoogleObservabilityFolderSettings.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleobservabilityfoldersettings"
+import "github.com/cdktn-io/cdktn-provider-google-go/observability/v23/datagoogleobservabilityfoldersettings"
 
 datagoogleobservabilityfoldersettings.DataGoogleObservabilityFolderSettings_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -400,7 +400,7 @@ datagoogleobservabilityfoldersettings.DataGoogleObservabilityFolderSettings_IsTe
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.dataGoogleObservabilityFolderSettings.DataGoogleObservabilityFolderSettings.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleobservabilityfoldersettings"
+import "github.com/cdktn-io/cdktn-provider-google-go/observability/v23/datagoogleobservabilityfoldersettings"
 
 datagoogleobservabilityfoldersettings.DataGoogleObservabilityFolderSettings_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -717,7 +717,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.dataGoogleObservabilityFolderSettings.DataGoogleObservabilityFolderSettingsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/datagoogleobservabilityfoldersettings"
+import "github.com/cdktn-io/cdktn-provider-google-go/observability/v23/datagoogleobservabilityfoldersettings"
 
 &datagoogleobservabilityfoldersettings.DataGoogleObservabilityFolderSettingsConfig {
 	Connection: interface{},

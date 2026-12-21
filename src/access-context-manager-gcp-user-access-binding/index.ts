@@ -294,198 +294,12 @@ export interface AccessContextManagerGcpUserAccessBindingScopedAccessSettingsAct
   readonly useOidcMaxAge?: boolean | cdktn.IResolvable;
 }
 
-export function accessContextManagerGcpUserAccessBindingScopedAccessSettingsActiveSettingsSessionSettingsToTerraform(struct?: AccessContextManagerGcpUserAccessBindingScopedAccessSettingsActiveSettingsSessionSettingsOutputReference | AccessContextManagerGcpUserAccessBindingScopedAccessSettingsActiveSettingsSessionSettings): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    max_inactivity: cdktn.stringToTerraform(struct!.maxInactivity),
-    session_length: cdktn.stringToTerraform(struct!.sessionLength),
-    session_length_enabled: cdktn.booleanToTerraform(struct!.sessionLengthEnabled),
-    session_reauth_method: cdktn.stringToTerraform(struct!.sessionReauthMethod),
-    use_oidc_max_age: cdktn.booleanToTerraform(struct!.useOidcMaxAge),
-  }
+export function accessContextManagerGcpUserAccessBindingScopedAccessSettingsActiveSettingsSessionSettingsToTerraform(struct?: AccessContextManagerGcpUserAccessBindingSessionSettingsOutputReference | AccessContextManagerGcpUserAccessBindingScopedAccessSettingsActiveSettingsSessionSettings): any {
+  return accessContextManagerGcpUserAccessBindingSessionSettingsToTerraform(struct);
 }
 
-
-export function accessContextManagerGcpUserAccessBindingScopedAccessSettingsActiveSettingsSessionSettingsToHclTerraform(struct?: AccessContextManagerGcpUserAccessBindingScopedAccessSettingsActiveSettingsSessionSettingsOutputReference | AccessContextManagerGcpUserAccessBindingScopedAccessSettingsActiveSettingsSessionSettings): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    max_inactivity: {
-      value: cdktn.stringToHclTerraform(struct!.maxInactivity),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    session_length: {
-      value: cdktn.stringToHclTerraform(struct!.sessionLength),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    session_length_enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.sessionLengthEnabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    session_reauth_method: {
-      value: cdktn.stringToHclTerraform(struct!.sessionReauthMethod),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    use_oidc_max_age: {
-      value: cdktn.booleanToHclTerraform(struct!.useOidcMaxAge),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AccessContextManagerGcpUserAccessBindingScopedAccessSettingsActiveSettingsSessionSettingsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): AccessContextManagerGcpUserAccessBindingScopedAccessSettingsActiveSettingsSessionSettings | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._maxInactivity !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.maxInactivity = this._maxInactivity;
-    }
-    if (this._sessionLength !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sessionLength = this._sessionLength;
-    }
-    if (this._sessionLengthEnabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sessionLengthEnabled = this._sessionLengthEnabled;
-    }
-    if (this._sessionReauthMethod !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sessionReauthMethod = this._sessionReauthMethod;
-    }
-    if (this._useOidcMaxAge !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.useOidcMaxAge = this._useOidcMaxAge;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AccessContextManagerGcpUserAccessBindingScopedAccessSettingsActiveSettingsSessionSettings | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._maxInactivity = undefined;
-      this._sessionLength = undefined;
-      this._sessionLengthEnabled = undefined;
-      this._sessionReauthMethod = undefined;
-      this._useOidcMaxAge = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._maxInactivity = value.maxInactivity;
-      this._sessionLength = value.sessionLength;
-      this._sessionLengthEnabled = value.sessionLengthEnabled;
-      this._sessionReauthMethod = value.sessionReauthMethod;
-      this._useOidcMaxAge = value.useOidcMaxAge;
-    }
-  }
-
-  // max_inactivity - computed: false, optional: true, required: false
-  private _maxInactivity?: string; 
-  public get maxInactivity() {
-    return this.getStringAttribute('max_inactivity');
-  }
-  public set maxInactivity(value: string) {
-    this._maxInactivity = value;
-  }
-  public resetMaxInactivity() {
-    this._maxInactivity = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get maxInactivityInput() {
-    return this._maxInactivity;
-  }
-
-  // session_length - computed: false, optional: true, required: false
-  private _sessionLength?: string; 
-  public get sessionLength() {
-    return this.getStringAttribute('session_length');
-  }
-  public set sessionLength(value: string) {
-    this._sessionLength = value;
-  }
-  public resetSessionLength() {
-    this._sessionLength = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sessionLengthInput() {
-    return this._sessionLength;
-  }
-
-  // session_length_enabled - computed: false, optional: true, required: false
-  private _sessionLengthEnabled?: boolean | cdktn.IResolvable; 
-  public get sessionLengthEnabled() {
-    return this.getBooleanAttribute('session_length_enabled');
-  }
-  public set sessionLengthEnabled(value: boolean | cdktn.IResolvable) {
-    this._sessionLengthEnabled = value;
-  }
-  public resetSessionLengthEnabled() {
-    this._sessionLengthEnabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sessionLengthEnabledInput() {
-    return this._sessionLengthEnabled;
-  }
-
-  // session_reauth_method - computed: false, optional: true, required: false
-  private _sessionReauthMethod?: string; 
-  public get sessionReauthMethod() {
-    return this.getStringAttribute('session_reauth_method');
-  }
-  public set sessionReauthMethod(value: string) {
-    this._sessionReauthMethod = value;
-  }
-  public resetSessionReauthMethod() {
-    this._sessionReauthMethod = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sessionReauthMethodInput() {
-    return this._sessionReauthMethod;
-  }
-
-  // use_oidc_max_age - computed: false, optional: true, required: false
-  private _useOidcMaxAge?: boolean | cdktn.IResolvable; 
-  public get useOidcMaxAge() {
-    return this.getBooleanAttribute('use_oidc_max_age');
-  }
-  public set useOidcMaxAge(value: boolean | cdktn.IResolvable) {
-    this._useOidcMaxAge = value;
-  }
-  public resetUseOidcMaxAge() {
-    this._useOidcMaxAge = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get useOidcMaxAgeInput() {
-    return this._useOidcMaxAge;
-  }
+export function accessContextManagerGcpUserAccessBindingScopedAccessSettingsActiveSettingsSessionSettingsToHclTerraform(struct?: AccessContextManagerGcpUserAccessBindingSessionSettingsOutputReference | AccessContextManagerGcpUserAccessBindingScopedAccessSettingsActiveSettingsSessionSettings): any {
+  return accessContextManagerGcpUserAccessBindingSessionSettingsToHclTerraform(struct);
 }
 export interface AccessContextManagerGcpUserAccessBindingScopedAccessSettingsActiveSettings {
   /**
@@ -509,7 +323,7 @@ export function accessContextManagerGcpUserAccessBindingScopedAccessSettingsActi
   }
   return {
     access_levels: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.accessLevels),
-    session_settings: accessContextManagerGcpUserAccessBindingScopedAccessSettingsActiveSettingsSessionSettingsToTerraform(struct!.sessionSettings),
+    session_settings: accessContextManagerGcpUserAccessBindingSessionSettingsToTerraform(struct!.sessionSettings),
   }
 }
 
@@ -527,10 +341,10 @@ export function accessContextManagerGcpUserAccessBindingScopedAccessSettingsActi
       storageClassType: "stringList",
     },
     session_settings: {
-      value: accessContextManagerGcpUserAccessBindingScopedAccessSettingsActiveSettingsSessionSettingsToHclTerraform(struct!.sessionSettings),
+      value: accessContextManagerGcpUserAccessBindingSessionSettingsToHclTerraform(struct!.sessionSettings),
       isBlock: true,
       type: "list",
-      storageClassType: "AccessContextManagerGcpUserAccessBindingScopedAccessSettingsActiveSettingsSessionSettingsList",
+      storageClassType: "AccessContextManagerGcpUserAccessBindingSessionSettingsList",
     },
   };
 
@@ -593,7 +407,7 @@ export class AccessContextManagerGcpUserAccessBindingScopedAccessSettingsActiveS
   }
 
   // session_settings - computed: false, optional: true, required: false
-  private _sessionSettings = new AccessContextManagerGcpUserAccessBindingScopedAccessSettingsActiveSettingsSessionSettingsOutputReference(this, "session_settings");
+  private _sessionSettings = new AccessContextManagerGcpUserAccessBindingSessionSettingsOutputReference(this, "session_settings");
   public get sessionSettings() {
     return this._sessionSettings;
   }
@@ -604,7 +418,7 @@ export class AccessContextManagerGcpUserAccessBindingScopedAccessSettingsActiveS
     this._sessionSettings.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get sessionSettingsInput() {
+  public get sessionSettingsInput(): AccessContextManagerGcpUserAccessBindingScopedAccessSettingsActiveSettingsSessionSettings | undefined {
     return this._sessionSettings.internalValue;
   }
 }

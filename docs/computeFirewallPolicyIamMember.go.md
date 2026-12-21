@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.computeFirewallPolicyIamMember.ComputeFirewallPolicyIamMember.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computefirewallpolicyiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computefirewallpolicyiammember"
 
 computefirewallpolicyiammember.NewComputeFirewallPolicyIamMember(scope Construct, id *string, config ComputeFirewallPolicyIamMemberConfig) ComputeFirewallPolicyIamMember
 ```
@@ -462,7 +462,7 @@ func ResetId()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.computeFirewallPolicyIamMember.ComputeFirewallPolicyIamMember.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computefirewallpolicyiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computefirewallpolicyiammember"
 
 computefirewallpolicyiammember.ComputeFirewallPolicyIamMember_IsConstruct(x interface{}) *bool
 ```
@@ -494,7 +494,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.computeFirewallPolicyIamMember.ComputeFirewallPolicyIamMember.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computefirewallpolicyiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computefirewallpolicyiammember"
 
 computefirewallpolicyiammember.ComputeFirewallPolicyIamMember_IsTerraformElement(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ computefirewallpolicyiammember.ComputeFirewallPolicyIamMember_IsTerraformElement
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.computeFirewallPolicyIamMember.ComputeFirewallPolicyIamMember.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computefirewallpolicyiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computefirewallpolicyiammember"
 
 computefirewallpolicyiammember.ComputeFirewallPolicyIamMember_IsTerraformResource(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ computefirewallpolicyiammember.ComputeFirewallPolicyIamMember_IsTerraformResourc
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.computeFirewallPolicyIamMember.ComputeFirewallPolicyIamMember.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computefirewallpolicyiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computefirewallpolicyiammember"
 
 computefirewallpolicyiammember.ComputeFirewallPolicyIamMember_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -872,7 +872,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.computeFirewallPolicyIamMember.ComputeFirewallPolicyIamMemberCondition.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computefirewallpolicyiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computefirewallpolicyiammember"
 
 &computefirewallpolicyiammember.ComputeFirewallPolicyIamMemberCondition {
 	Expression: *string,
@@ -932,7 +932,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.computeFirewallPolicyIamMember.ComputeFirewallPolicyIamMemberConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computefirewallpolicyiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computefirewallpolicyiammember"
 
 &computefirewallpolicyiammember.ComputeFirewallPolicyIamMemberConfig {
 	Connection: interface{},
@@ -945,7 +945,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computefirewallp
 	Member: *string,
 	Name: *string,
 	Role: *string,
-	Condition: github.com/cdktn-io/cdktn-provider-google-go/google/v22.computeFirewallPolicyIamMember.ComputeFirewallPolicyIamMemberCondition,
+	Condition: github.com/cdktn-io/cdktn-provider-google-go/compute/v23.computeFirewallPolicyIamMember.ComputeFirewallPolicyIamMemberCondition,
 	Id: *string,
 }
 ```
@@ -1111,7 +1111,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.computeFirewallPolicyIamMember.ComputeFirewallPolicyIamMemberConditionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/computefirewallpolicyiammember"
+import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computefirewallpolicyiammember"
 
 computefirewallpolicyiammember.NewComputeFirewallPolicyIamMemberConditionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ComputeFirewallPolicyIamMemberConditionOutputReference
 ```

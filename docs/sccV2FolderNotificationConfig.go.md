@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.1
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.sccV2FolderNotificationConfig.SccV2FolderNotificationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/sccv2foldernotificationconfig"
+import "github.com/cdktn-io/cdktn-provider-google-go/securitycenterv2/v23/sccv2foldernotificationconfig"
 
 sccv2foldernotificationconfig.NewSccV2FolderNotificationConfig(scope Construct, id *string, config SccV2FolderNotificationConfigConfig) SccV2FolderNotificationConfig
 ```
@@ -503,7 +503,7 @@ func ResetTimeouts()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google.sccV2FolderNotificationConfig.SccV2FolderNotificationConfig.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/sccv2foldernotificationconfig"
+import "github.com/cdktn-io/cdktn-provider-google-go/securitycenterv2/v23/sccv2foldernotificationconfig"
 
 sccv2foldernotificationconfig.SccV2FolderNotificationConfig_IsConstruct(x interface{}) *bool
 ```
@@ -535,7 +535,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google.sccV2FolderNotificationConfig.SccV2FolderNotificationConfig.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/sccv2foldernotificationconfig"
+import "github.com/cdktn-io/cdktn-provider-google-go/securitycenterv2/v23/sccv2foldernotificationconfig"
 
 sccv2foldernotificationconfig.SccV2FolderNotificationConfig_IsTerraformElement(x interface{}) *bool
 ```
@@ -549,7 +549,7 @@ sccv2foldernotificationconfig.SccV2FolderNotificationConfig_IsTerraformElement(x
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google.sccV2FolderNotificationConfig.SccV2FolderNotificationConfig.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/sccv2foldernotificationconfig"
+import "github.com/cdktn-io/cdktn-provider-google-go/securitycenterv2/v23/sccv2foldernotificationconfig"
 
 sccv2foldernotificationconfig.SccV2FolderNotificationConfig_IsTerraformResource(x interface{}) *bool
 ```
@@ -563,7 +563,7 @@ sccv2foldernotificationconfig.SccV2FolderNotificationConfig_IsTerraformResource(
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google.sccV2FolderNotificationConfig.SccV2FolderNotificationConfig.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/sccv2foldernotificationconfig"
+import "github.com/cdktn-io/cdktn-provider-google-go/securitycenterv2/v23/sccv2foldernotificationconfig"
 
 sccv2foldernotificationconfig.SccV2FolderNotificationConfig_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1034,7 +1034,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.sccV2FolderNotificationConfig.SccV2FolderNotificationConfigConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/sccv2foldernotificationconfig"
+import "github.com/cdktn-io/cdktn-provider-google-go/securitycenterv2/v23/sccv2foldernotificationconfig"
 
 &sccv2foldernotificationconfig.SccV2FolderNotificationConfigConfig {
 	Connection: interface{},
@@ -1047,13 +1047,13 @@ import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/sccv2foldernotif
 	ConfigId: *string,
 	Folder: *string,
 	PubsubTopic: *string,
-	StreamingConfig: github.com/cdktn-io/cdktn-provider-google-go/google/v22.sccV2FolderNotificationConfig.SccV2FolderNotificationConfigStreamingConfig,
+	StreamingConfig: github.com/cdktn-io/cdktn-provider-google-go/securitycenterv2/v23.sccV2FolderNotificationConfig.SccV2FolderNotificationConfigStreamingConfig,
 	DeletionNotificationsEnabled: interface{},
 	DeletionPolicy: *string,
 	Description: *string,
 	Id: *string,
 	Location: *string,
-	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/google/v22.sccV2FolderNotificationConfig.SccV2FolderNotificationConfigTimeouts,
+	Timeouts: github.com/cdktn-io/cdktn-provider-google-go/securitycenterv2/v23.sccV2FolderNotificationConfig.SccV2FolderNotificationConfigTimeouts,
 }
 ```
 
@@ -1304,7 +1304,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.sccV2FolderNotificationConfig.SccV2FolderNotificationConfigStreamingConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/sccv2foldernotificationconfig"
+import "github.com/cdktn-io/cdktn-provider-google-go/securitycenterv2/v23/sccv2foldernotificationconfig"
 
 &sccv2foldernotificationconfig.SccV2FolderNotificationConfigStreamingConfig {
 	Filter: *string,
@@ -1363,7 +1363,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google.sccV2FolderNotificationConfig.SccV2FolderNotificationConfigTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/sccv2foldernotificationconfig"
+import "github.com/cdktn-io/cdktn-provider-google-go/securitycenterv2/v23/sccv2foldernotificationconfig"
 
 &sccv2foldernotificationconfig.SccV2FolderNotificationConfigTimeouts {
 	Create: *string,
@@ -1425,7 +1425,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.sccV2FolderNotificationConfig.SccV2FolderNotificationConfigStreamingConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/sccv2foldernotificationconfig"
+import "github.com/cdktn-io/cdktn-provider-google-go/securitycenterv2/v23/sccv2foldernotificationconfig"
 
 sccv2foldernotificationconfig.NewSccV2FolderNotificationConfigStreamingConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SccV2FolderNotificationConfigStreamingConfigOutputReference
 ```
@@ -1696,7 +1696,7 @@ func InternalValue() SccV2FolderNotificationConfigStreamingConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.sccV2FolderNotificationConfig.SccV2FolderNotificationConfigTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-google-go/google/v22/sccv2foldernotificationconfig"
+import "github.com/cdktn-io/cdktn-provider-google-go/securitycenterv2/v23/sccv2foldernotificationconfig"
 
 sccv2foldernotificationconfig.NewSccV2FolderNotificationConfigTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SccV2FolderNotificationConfigTimeoutsOutputReference
 ```

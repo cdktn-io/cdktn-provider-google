@@ -353,111 +353,12 @@ export interface ApihubAddonConfigGatewayPluginAddonConfigGatewayPluginConfigsAp
   readonly environments?: string[];
 }
 
-export function apihubAddonConfigGatewayPluginAddonConfigGatewayPluginConfigsApigeeOpdkConfigEnvironmentFilterToTerraform(struct?: ApihubAddonConfigGatewayPluginAddonConfigGatewayPluginConfigsApigeeOpdkConfigEnvironmentFilterOutputReference | ApihubAddonConfigGatewayPluginAddonConfigGatewayPluginConfigsApigeeOpdkConfigEnvironmentFilter): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    all_environments: cdktn.booleanToTerraform(struct!.allEnvironments),
-    environments: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.environments),
-  }
+export function apihubAddonConfigGatewayPluginAddonConfigGatewayPluginConfigsApigeeOpdkConfigEnvironmentFilterToTerraform(struct?: ApihubAddonConfigGatewayPluginAddonConfigGatewayPluginConfigsApigeeEdgeConfigEnvironmentFilterOutputReference | ApihubAddonConfigGatewayPluginAddonConfigGatewayPluginConfigsApigeeOpdkConfigEnvironmentFilter): any {
+  return apihubAddonConfigGatewayPluginAddonConfigGatewayPluginConfigsApigeeEdgeConfigEnvironmentFilterToTerraform(struct);
 }
 
-
-export function apihubAddonConfigGatewayPluginAddonConfigGatewayPluginConfigsApigeeOpdkConfigEnvironmentFilterToHclTerraform(struct?: ApihubAddonConfigGatewayPluginAddonConfigGatewayPluginConfigsApigeeOpdkConfigEnvironmentFilterOutputReference | ApihubAddonConfigGatewayPluginAddonConfigGatewayPluginConfigsApigeeOpdkConfigEnvironmentFilter): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    all_environments: {
-      value: cdktn.booleanToHclTerraform(struct!.allEnvironments),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    environments: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.environments),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ApihubAddonConfigGatewayPluginAddonConfigGatewayPluginConfigsApigeeOpdkConfigEnvironmentFilterOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ApihubAddonConfigGatewayPluginAddonConfigGatewayPluginConfigsApigeeOpdkConfigEnvironmentFilter | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._allEnvironments !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.allEnvironments = this._allEnvironments;
-    }
-    if (this._environments !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.environments = this._environments;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ApihubAddonConfigGatewayPluginAddonConfigGatewayPluginConfigsApigeeOpdkConfigEnvironmentFilter | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._allEnvironments = undefined;
-      this._environments = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._allEnvironments = value.allEnvironments;
-      this._environments = value.environments;
-    }
-  }
-
-  // all_environments - computed: false, optional: true, required: false
-  private _allEnvironments?: boolean | cdktn.IResolvable; 
-  public get allEnvironments() {
-    return this.getBooleanAttribute('all_environments');
-  }
-  public set allEnvironments(value: boolean | cdktn.IResolvable) {
-    this._allEnvironments = value;
-  }
-  public resetAllEnvironments() {
-    this._allEnvironments = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get allEnvironmentsInput() {
-    return this._allEnvironments;
-  }
-
-  // environments - computed: false, optional: true, required: false
-  private _environments?: string[]; 
-  public get environments() {
-    return this.getListAttribute('environments');
-  }
-  public set environments(value: string[]) {
-    this._environments = value;
-  }
-  public resetEnvironments() {
-    this._environments = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get environmentsInput() {
-    return this._environments;
-  }
+export function apihubAddonConfigGatewayPluginAddonConfigGatewayPluginConfigsApigeeOpdkConfigEnvironmentFilterToHclTerraform(struct?: ApihubAddonConfigGatewayPluginAddonConfigGatewayPluginConfigsApigeeEdgeConfigEnvironmentFilterOutputReference | ApihubAddonConfigGatewayPluginAddonConfigGatewayPluginConfigsApigeeOpdkConfigEnvironmentFilter): any {
+  return apihubAddonConfigGatewayPluginAddonConfigGatewayPluginConfigsApigeeEdgeConfigEnvironmentFilterToHclTerraform(struct);
 }
 export interface ApihubAddonConfigGatewayPluginAddonConfigGatewayPluginConfigsApigeeOpdkConfig {
   /**
@@ -468,82 +369,12 @@ export interface ApihubAddonConfigGatewayPluginAddonConfigGatewayPluginConfigsAp
   readonly environmentFilter?: ApihubAddonConfigGatewayPluginAddonConfigGatewayPluginConfigsApigeeOpdkConfigEnvironmentFilter;
 }
 
-export function apihubAddonConfigGatewayPluginAddonConfigGatewayPluginConfigsApigeeOpdkConfigToTerraform(struct?: ApihubAddonConfigGatewayPluginAddonConfigGatewayPluginConfigsApigeeOpdkConfigOutputReference | ApihubAddonConfigGatewayPluginAddonConfigGatewayPluginConfigsApigeeOpdkConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    environment_filter: apihubAddonConfigGatewayPluginAddonConfigGatewayPluginConfigsApigeeOpdkConfigEnvironmentFilterToTerraform(struct!.environmentFilter),
-  }
+export function apihubAddonConfigGatewayPluginAddonConfigGatewayPluginConfigsApigeeOpdkConfigToTerraform(struct?: ApihubAddonConfigGatewayPluginAddonConfigGatewayPluginConfigsApigeeEdgeConfigOutputReference | ApihubAddonConfigGatewayPluginAddonConfigGatewayPluginConfigsApigeeOpdkConfig): any {
+  return apihubAddonConfigGatewayPluginAddonConfigGatewayPluginConfigsApigeeEdgeConfigToTerraform(struct);
 }
 
-
-export function apihubAddonConfigGatewayPluginAddonConfigGatewayPluginConfigsApigeeOpdkConfigToHclTerraform(struct?: ApihubAddonConfigGatewayPluginAddonConfigGatewayPluginConfigsApigeeOpdkConfigOutputReference | ApihubAddonConfigGatewayPluginAddonConfigGatewayPluginConfigsApigeeOpdkConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    environment_filter: {
-      value: apihubAddonConfigGatewayPluginAddonConfigGatewayPluginConfigsApigeeOpdkConfigEnvironmentFilterToHclTerraform(struct!.environmentFilter),
-      isBlock: true,
-      type: "list",
-      storageClassType: "ApihubAddonConfigGatewayPluginAddonConfigGatewayPluginConfigsApigeeOpdkConfigEnvironmentFilterList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ApihubAddonConfigGatewayPluginAddonConfigGatewayPluginConfigsApigeeOpdkConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ApihubAddonConfigGatewayPluginAddonConfigGatewayPluginConfigsApigeeOpdkConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._environmentFilter?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.environmentFilter = this._environmentFilter?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ApihubAddonConfigGatewayPluginAddonConfigGatewayPluginConfigsApigeeOpdkConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._environmentFilter.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._environmentFilter.internalValue = value.environmentFilter;
-    }
-  }
-
-  // environment_filter - computed: false, optional: true, required: false
-  private _environmentFilter = new ApihubAddonConfigGatewayPluginAddonConfigGatewayPluginConfigsApigeeOpdkConfigEnvironmentFilterOutputReference(this, "environment_filter");
-  public get environmentFilter() {
-    return this._environmentFilter;
-  }
-  public putEnvironmentFilter(value: ApihubAddonConfigGatewayPluginAddonConfigGatewayPluginConfigsApigeeOpdkConfigEnvironmentFilter) {
-    this._environmentFilter.internalValue = value;
-  }
-  public resetEnvironmentFilter() {
-    this._environmentFilter.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get environmentFilterInput() {
-    return this._environmentFilter.internalValue;
-  }
+export function apihubAddonConfigGatewayPluginAddonConfigGatewayPluginConfigsApigeeOpdkConfigToHclTerraform(struct?: ApihubAddonConfigGatewayPluginAddonConfigGatewayPluginConfigsApigeeEdgeConfigOutputReference | ApihubAddonConfigGatewayPluginAddonConfigGatewayPluginConfigsApigeeOpdkConfig): any {
+  return apihubAddonConfigGatewayPluginAddonConfigGatewayPluginConfigsApigeeEdgeConfigToHclTerraform(struct);
 }
 export interface ApihubAddonConfigGatewayPluginAddonConfigGatewayPluginConfigsApigeeXHybridConfigEnvironmentFilter {
   /**
@@ -560,111 +391,12 @@ export interface ApihubAddonConfigGatewayPluginAddonConfigGatewayPluginConfigsAp
   readonly environments?: string[];
 }
 
-export function apihubAddonConfigGatewayPluginAddonConfigGatewayPluginConfigsApigeeXHybridConfigEnvironmentFilterToTerraform(struct?: ApihubAddonConfigGatewayPluginAddonConfigGatewayPluginConfigsApigeeXHybridConfigEnvironmentFilterOutputReference | ApihubAddonConfigGatewayPluginAddonConfigGatewayPluginConfigsApigeeXHybridConfigEnvironmentFilter): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    all_environments: cdktn.booleanToTerraform(struct!.allEnvironments),
-    environments: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.environments),
-  }
+export function apihubAddonConfigGatewayPluginAddonConfigGatewayPluginConfigsApigeeXHybridConfigEnvironmentFilterToTerraform(struct?: ApihubAddonConfigGatewayPluginAddonConfigGatewayPluginConfigsApigeeEdgeConfigEnvironmentFilterOutputReference | ApihubAddonConfigGatewayPluginAddonConfigGatewayPluginConfigsApigeeXHybridConfigEnvironmentFilter): any {
+  return apihubAddonConfigGatewayPluginAddonConfigGatewayPluginConfigsApigeeEdgeConfigEnvironmentFilterToTerraform(struct);
 }
 
-
-export function apihubAddonConfigGatewayPluginAddonConfigGatewayPluginConfigsApigeeXHybridConfigEnvironmentFilterToHclTerraform(struct?: ApihubAddonConfigGatewayPluginAddonConfigGatewayPluginConfigsApigeeXHybridConfigEnvironmentFilterOutputReference | ApihubAddonConfigGatewayPluginAddonConfigGatewayPluginConfigsApigeeXHybridConfigEnvironmentFilter): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    all_environments: {
-      value: cdktn.booleanToHclTerraform(struct!.allEnvironments),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    environments: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.environments),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ApihubAddonConfigGatewayPluginAddonConfigGatewayPluginConfigsApigeeXHybridConfigEnvironmentFilterOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ApihubAddonConfigGatewayPluginAddonConfigGatewayPluginConfigsApigeeXHybridConfigEnvironmentFilter | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._allEnvironments !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.allEnvironments = this._allEnvironments;
-    }
-    if (this._environments !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.environments = this._environments;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ApihubAddonConfigGatewayPluginAddonConfigGatewayPluginConfigsApigeeXHybridConfigEnvironmentFilter | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._allEnvironments = undefined;
-      this._environments = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._allEnvironments = value.allEnvironments;
-      this._environments = value.environments;
-    }
-  }
-
-  // all_environments - computed: false, optional: true, required: false
-  private _allEnvironments?: boolean | cdktn.IResolvable; 
-  public get allEnvironments() {
-    return this.getBooleanAttribute('all_environments');
-  }
-  public set allEnvironments(value: boolean | cdktn.IResolvable) {
-    this._allEnvironments = value;
-  }
-  public resetAllEnvironments() {
-    this._allEnvironments = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get allEnvironmentsInput() {
-    return this._allEnvironments;
-  }
-
-  // environments - computed: false, optional: true, required: false
-  private _environments?: string[]; 
-  public get environments() {
-    return this.getListAttribute('environments');
-  }
-  public set environments(value: string[]) {
-    this._environments = value;
-  }
-  public resetEnvironments() {
-    this._environments = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get environmentsInput() {
-    return this._environments;
-  }
+export function apihubAddonConfigGatewayPluginAddonConfigGatewayPluginConfigsApigeeXHybridConfigEnvironmentFilterToHclTerraform(struct?: ApihubAddonConfigGatewayPluginAddonConfigGatewayPluginConfigsApigeeEdgeConfigEnvironmentFilterOutputReference | ApihubAddonConfigGatewayPluginAddonConfigGatewayPluginConfigsApigeeXHybridConfigEnvironmentFilter): any {
+  return apihubAddonConfigGatewayPluginAddonConfigGatewayPluginConfigsApigeeEdgeConfigEnvironmentFilterToHclTerraform(struct);
 }
 export interface ApihubAddonConfigGatewayPluginAddonConfigGatewayPluginConfigsApigeeXHybridConfig {
   /**
@@ -675,82 +407,12 @@ export interface ApihubAddonConfigGatewayPluginAddonConfigGatewayPluginConfigsAp
   readonly environmentFilter?: ApihubAddonConfigGatewayPluginAddonConfigGatewayPluginConfigsApigeeXHybridConfigEnvironmentFilter;
 }
 
-export function apihubAddonConfigGatewayPluginAddonConfigGatewayPluginConfigsApigeeXHybridConfigToTerraform(struct?: ApihubAddonConfigGatewayPluginAddonConfigGatewayPluginConfigsApigeeXHybridConfigOutputReference | ApihubAddonConfigGatewayPluginAddonConfigGatewayPluginConfigsApigeeXHybridConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    environment_filter: apihubAddonConfigGatewayPluginAddonConfigGatewayPluginConfigsApigeeXHybridConfigEnvironmentFilterToTerraform(struct!.environmentFilter),
-  }
+export function apihubAddonConfigGatewayPluginAddonConfigGatewayPluginConfigsApigeeXHybridConfigToTerraform(struct?: ApihubAddonConfigGatewayPluginAddonConfigGatewayPluginConfigsApigeeEdgeConfigOutputReference | ApihubAddonConfigGatewayPluginAddonConfigGatewayPluginConfigsApigeeXHybridConfig): any {
+  return apihubAddonConfigGatewayPluginAddonConfigGatewayPluginConfigsApigeeEdgeConfigToTerraform(struct);
 }
 
-
-export function apihubAddonConfigGatewayPluginAddonConfigGatewayPluginConfigsApigeeXHybridConfigToHclTerraform(struct?: ApihubAddonConfigGatewayPluginAddonConfigGatewayPluginConfigsApigeeXHybridConfigOutputReference | ApihubAddonConfigGatewayPluginAddonConfigGatewayPluginConfigsApigeeXHybridConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    environment_filter: {
-      value: apihubAddonConfigGatewayPluginAddonConfigGatewayPluginConfigsApigeeXHybridConfigEnvironmentFilterToHclTerraform(struct!.environmentFilter),
-      isBlock: true,
-      type: "list",
-      storageClassType: "ApihubAddonConfigGatewayPluginAddonConfigGatewayPluginConfigsApigeeXHybridConfigEnvironmentFilterList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ApihubAddonConfigGatewayPluginAddonConfigGatewayPluginConfigsApigeeXHybridConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ApihubAddonConfigGatewayPluginAddonConfigGatewayPluginConfigsApigeeXHybridConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._environmentFilter?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.environmentFilter = this._environmentFilter?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ApihubAddonConfigGatewayPluginAddonConfigGatewayPluginConfigsApigeeXHybridConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._environmentFilter.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._environmentFilter.internalValue = value.environmentFilter;
-    }
-  }
-
-  // environment_filter - computed: false, optional: true, required: false
-  private _environmentFilter = new ApihubAddonConfigGatewayPluginAddonConfigGatewayPluginConfigsApigeeXHybridConfigEnvironmentFilterOutputReference(this, "environment_filter");
-  public get environmentFilter() {
-    return this._environmentFilter;
-  }
-  public putEnvironmentFilter(value: ApihubAddonConfigGatewayPluginAddonConfigGatewayPluginConfigsApigeeXHybridConfigEnvironmentFilter) {
-    this._environmentFilter.internalValue = value;
-  }
-  public resetEnvironmentFilter() {
-    this._environmentFilter.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get environmentFilterInput() {
-    return this._environmentFilter.internalValue;
-  }
+export function apihubAddonConfigGatewayPluginAddonConfigGatewayPluginConfigsApigeeXHybridConfigToHclTerraform(struct?: ApihubAddonConfigGatewayPluginAddonConfigGatewayPluginConfigsApigeeEdgeConfigOutputReference | ApihubAddonConfigGatewayPluginAddonConfigGatewayPluginConfigsApigeeXHybridConfig): any {
+  return apihubAddonConfigGatewayPluginAddonConfigGatewayPluginConfigsApigeeEdgeConfigToHclTerraform(struct);
 }
 export interface ApihubAddonConfigGatewayPluginAddonConfigGatewayPluginConfigs {
   /**
@@ -788,8 +450,8 @@ export function apihubAddonConfigGatewayPluginAddonConfigGatewayPluginConfigsToT
   return {
     plugin_instance: cdktn.stringToTerraform(struct!.pluginInstance),
     apigee_edge_config: apihubAddonConfigGatewayPluginAddonConfigGatewayPluginConfigsApigeeEdgeConfigToTerraform(struct!.apigeeEdgeConfig),
-    apigee_opdk_config: apihubAddonConfigGatewayPluginAddonConfigGatewayPluginConfigsApigeeOpdkConfigToTerraform(struct!.apigeeOpdkConfig),
-    apigee_x_hybrid_config: apihubAddonConfigGatewayPluginAddonConfigGatewayPluginConfigsApigeeXHybridConfigToTerraform(struct!.apigeeXHybridConfig),
+    apigee_opdk_config: apihubAddonConfigGatewayPluginAddonConfigGatewayPluginConfigsApigeeEdgeConfigToTerraform(struct!.apigeeOpdkConfig),
+    apigee_x_hybrid_config: apihubAddonConfigGatewayPluginAddonConfigGatewayPluginConfigsApigeeEdgeConfigToTerraform(struct!.apigeeXHybridConfig),
   }
 }
 
@@ -813,16 +475,16 @@ export function apihubAddonConfigGatewayPluginAddonConfigGatewayPluginConfigsToH
       storageClassType: "ApihubAddonConfigGatewayPluginAddonConfigGatewayPluginConfigsApigeeEdgeConfigList",
     },
     apigee_opdk_config: {
-      value: apihubAddonConfigGatewayPluginAddonConfigGatewayPluginConfigsApigeeOpdkConfigToHclTerraform(struct!.apigeeOpdkConfig),
+      value: apihubAddonConfigGatewayPluginAddonConfigGatewayPluginConfigsApigeeEdgeConfigToHclTerraform(struct!.apigeeOpdkConfig),
       isBlock: true,
       type: "list",
-      storageClassType: "ApihubAddonConfigGatewayPluginAddonConfigGatewayPluginConfigsApigeeOpdkConfigList",
+      storageClassType: "ApihubAddonConfigGatewayPluginAddonConfigGatewayPluginConfigsApigeeEdgeConfigList",
     },
     apigee_x_hybrid_config: {
-      value: apihubAddonConfigGatewayPluginAddonConfigGatewayPluginConfigsApigeeXHybridConfigToHclTerraform(struct!.apigeeXHybridConfig),
+      value: apihubAddonConfigGatewayPluginAddonConfigGatewayPluginConfigsApigeeEdgeConfigToHclTerraform(struct!.apigeeXHybridConfig),
       isBlock: true,
       type: "list",
-      storageClassType: "ApihubAddonConfigGatewayPluginAddonConfigGatewayPluginConfigsApigeeXHybridConfigList",
+      storageClassType: "ApihubAddonConfigGatewayPluginAddonConfigGatewayPluginConfigsApigeeEdgeConfigList",
     },
   };
 
@@ -922,7 +584,7 @@ export class ApihubAddonConfigGatewayPluginAddonConfigGatewayPluginConfigsOutput
   }
 
   // apigee_opdk_config - computed: false, optional: true, required: false
-  private _apigeeOpdkConfig = new ApihubAddonConfigGatewayPluginAddonConfigGatewayPluginConfigsApigeeOpdkConfigOutputReference(this, "apigee_opdk_config");
+  private _apigeeOpdkConfig = new ApihubAddonConfigGatewayPluginAddonConfigGatewayPluginConfigsApigeeEdgeConfigOutputReference(this, "apigee_opdk_config");
   public get apigeeOpdkConfig() {
     return this._apigeeOpdkConfig;
   }
@@ -933,12 +595,12 @@ export class ApihubAddonConfigGatewayPluginAddonConfigGatewayPluginConfigsOutput
     this._apigeeOpdkConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get apigeeOpdkConfigInput() {
+  public get apigeeOpdkConfigInput(): ApihubAddonConfigGatewayPluginAddonConfigGatewayPluginConfigsApigeeOpdkConfig | undefined {
     return this._apigeeOpdkConfig.internalValue;
   }
 
   // apigee_x_hybrid_config - computed: false, optional: true, required: false
-  private _apigeeXHybridConfig = new ApihubAddonConfigGatewayPluginAddonConfigGatewayPluginConfigsApigeeXHybridConfigOutputReference(this, "apigee_x_hybrid_config");
+  private _apigeeXHybridConfig = new ApihubAddonConfigGatewayPluginAddonConfigGatewayPluginConfigsApigeeEdgeConfigOutputReference(this, "apigee_x_hybrid_config");
   public get apigeeXHybridConfig() {
     return this._apigeeXHybridConfig;
   }
@@ -949,7 +611,7 @@ export class ApihubAddonConfigGatewayPluginAddonConfigGatewayPluginConfigsOutput
     this._apigeeXHybridConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get apigeeXHybridConfigInput() {
+  public get apigeeXHybridConfigInput(): ApihubAddonConfigGatewayPluginAddonConfigGatewayPluginConfigsApigeeXHybridConfig | undefined {
     return this._apigeeXHybridConfig.internalValue;
   }
 }

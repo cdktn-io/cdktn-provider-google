@@ -2476,111 +2476,12 @@ export interface GkeHubFeatureMembershipPolicycontrollerPolicyControllerHubConfi
   readonly memory?: string;
 }
 
-export function gkeHubFeatureMembershipPolicycontrollerPolicyControllerHubConfigDeploymentConfigsContainerResourcesRequestsToTerraform(struct?: GkeHubFeatureMembershipPolicycontrollerPolicyControllerHubConfigDeploymentConfigsContainerResourcesRequestsOutputReference | GkeHubFeatureMembershipPolicycontrollerPolicyControllerHubConfigDeploymentConfigsContainerResourcesRequests): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    cpu: cdktn.stringToTerraform(struct!.cpu),
-    memory: cdktn.stringToTerraform(struct!.memory),
-  }
+export function gkeHubFeatureMembershipPolicycontrollerPolicyControllerHubConfigDeploymentConfigsContainerResourcesRequestsToTerraform(struct?: GkeHubFeatureMembershipPolicycontrollerPolicyControllerHubConfigDeploymentConfigsContainerResourcesLimitsOutputReference | GkeHubFeatureMembershipPolicycontrollerPolicyControllerHubConfigDeploymentConfigsContainerResourcesRequests): any {
+  return gkeHubFeatureMembershipPolicycontrollerPolicyControllerHubConfigDeploymentConfigsContainerResourcesLimitsToTerraform(struct);
 }
 
-
-export function gkeHubFeatureMembershipPolicycontrollerPolicyControllerHubConfigDeploymentConfigsContainerResourcesRequestsToHclTerraform(struct?: GkeHubFeatureMembershipPolicycontrollerPolicyControllerHubConfigDeploymentConfigsContainerResourcesRequestsOutputReference | GkeHubFeatureMembershipPolicycontrollerPolicyControllerHubConfigDeploymentConfigsContainerResourcesRequests): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    cpu: {
-      value: cdktn.stringToHclTerraform(struct!.cpu),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    memory: {
-      value: cdktn.stringToHclTerraform(struct!.memory),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GkeHubFeatureMembershipPolicycontrollerPolicyControllerHubConfigDeploymentConfigsContainerResourcesRequestsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GkeHubFeatureMembershipPolicycontrollerPolicyControllerHubConfigDeploymentConfigsContainerResourcesRequests | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._cpu !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.cpu = this._cpu;
-    }
-    if (this._memory !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.memory = this._memory;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GkeHubFeatureMembershipPolicycontrollerPolicyControllerHubConfigDeploymentConfigsContainerResourcesRequests | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._cpu = undefined;
-      this._memory = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._cpu = value.cpu;
-      this._memory = value.memory;
-    }
-  }
-
-  // cpu - computed: false, optional: true, required: false
-  private _cpu?: string; 
-  public get cpu() {
-    return this.getStringAttribute('cpu');
-  }
-  public set cpu(value: string) {
-    this._cpu = value;
-  }
-  public resetCpu() {
-    this._cpu = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get cpuInput() {
-    return this._cpu;
-  }
-
-  // memory - computed: false, optional: true, required: false
-  private _memory?: string; 
-  public get memory() {
-    return this.getStringAttribute('memory');
-  }
-  public set memory(value: string) {
-    this._memory = value;
-  }
-  public resetMemory() {
-    this._memory = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get memoryInput() {
-    return this._memory;
-  }
+export function gkeHubFeatureMembershipPolicycontrollerPolicyControllerHubConfigDeploymentConfigsContainerResourcesRequestsToHclTerraform(struct?: GkeHubFeatureMembershipPolicycontrollerPolicyControllerHubConfigDeploymentConfigsContainerResourcesLimitsOutputReference | GkeHubFeatureMembershipPolicycontrollerPolicyControllerHubConfigDeploymentConfigsContainerResourcesRequests): any {
+  return gkeHubFeatureMembershipPolicycontrollerPolicyControllerHubConfigDeploymentConfigsContainerResourcesLimitsToHclTerraform(struct);
 }
 export interface GkeHubFeatureMembershipPolicycontrollerPolicyControllerHubConfigDeploymentConfigsContainerResources {
   /**
@@ -2604,7 +2505,7 @@ export function gkeHubFeatureMembershipPolicycontrollerPolicyControllerHubConfig
   }
   return {
     limits: gkeHubFeatureMembershipPolicycontrollerPolicyControllerHubConfigDeploymentConfigsContainerResourcesLimitsToTerraform(struct!.limits),
-    requests: gkeHubFeatureMembershipPolicycontrollerPolicyControllerHubConfigDeploymentConfigsContainerResourcesRequestsToTerraform(struct!.requests),
+    requests: gkeHubFeatureMembershipPolicycontrollerPolicyControllerHubConfigDeploymentConfigsContainerResourcesLimitsToTerraform(struct!.requests),
   }
 }
 
@@ -2622,10 +2523,10 @@ export function gkeHubFeatureMembershipPolicycontrollerPolicyControllerHubConfig
       storageClassType: "GkeHubFeatureMembershipPolicycontrollerPolicyControllerHubConfigDeploymentConfigsContainerResourcesLimitsList",
     },
     requests: {
-      value: gkeHubFeatureMembershipPolicycontrollerPolicyControllerHubConfigDeploymentConfigsContainerResourcesRequestsToHclTerraform(struct!.requests),
+      value: gkeHubFeatureMembershipPolicycontrollerPolicyControllerHubConfigDeploymentConfigsContainerResourcesLimitsToHclTerraform(struct!.requests),
       isBlock: true,
       type: "list",
-      storageClassType: "GkeHubFeatureMembershipPolicycontrollerPolicyControllerHubConfigDeploymentConfigsContainerResourcesRequestsList",
+      storageClassType: "GkeHubFeatureMembershipPolicycontrollerPolicyControllerHubConfigDeploymentConfigsContainerResourcesLimitsList",
     },
   };
 
@@ -2688,7 +2589,7 @@ export class GkeHubFeatureMembershipPolicycontrollerPolicyControllerHubConfigDep
   }
 
   // requests - computed: false, optional: true, required: false
-  private _requests = new GkeHubFeatureMembershipPolicycontrollerPolicyControllerHubConfigDeploymentConfigsContainerResourcesRequestsOutputReference(this, "requests");
+  private _requests = new GkeHubFeatureMembershipPolicycontrollerPolicyControllerHubConfigDeploymentConfigsContainerResourcesLimitsOutputReference(this, "requests");
   public get requests() {
     return this._requests;
   }
@@ -2699,7 +2600,7 @@ export class GkeHubFeatureMembershipPolicycontrollerPolicyControllerHubConfigDep
     this._requests.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get requestsInput() {
+  public get requestsInput(): GkeHubFeatureMembershipPolicycontrollerPolicyControllerHubConfigDeploymentConfigsContainerResourcesRequests | undefined {
     return this._requests.internalValue;
   }
 }
@@ -3190,82 +3091,12 @@ export interface GkeHubFeatureMembershipPolicycontrollerPolicyControllerHubConfi
   readonly backends?: string[];
 }
 
-export function gkeHubFeatureMembershipPolicycontrollerPolicyControllerHubConfigMonitoringToTerraform(struct?: GkeHubFeatureMembershipPolicycontrollerPolicyControllerHubConfigMonitoringOutputReference | GkeHubFeatureMembershipPolicycontrollerPolicyControllerHubConfigMonitoring): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    backends: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.backends),
-  }
+export function gkeHubFeatureMembershipPolicycontrollerPolicyControllerHubConfigMonitoringToTerraform(struct?: GkeHubFeatureMembershipConfigmanagementPolicyControllerMonitoringOutputReference | GkeHubFeatureMembershipPolicycontrollerPolicyControllerHubConfigMonitoring): any {
+  return gkeHubFeatureMembershipConfigmanagementPolicyControllerMonitoringToTerraform(struct);
 }
 
-
-export function gkeHubFeatureMembershipPolicycontrollerPolicyControllerHubConfigMonitoringToHclTerraform(struct?: GkeHubFeatureMembershipPolicycontrollerPolicyControllerHubConfigMonitoringOutputReference | GkeHubFeatureMembershipPolicycontrollerPolicyControllerHubConfigMonitoring): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    backends: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.backends),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GkeHubFeatureMembershipPolicycontrollerPolicyControllerHubConfigMonitoringOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GkeHubFeatureMembershipPolicycontrollerPolicyControllerHubConfigMonitoring | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._backends !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.backends = this._backends;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GkeHubFeatureMembershipPolicycontrollerPolicyControllerHubConfigMonitoring | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._backends = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._backends = value.backends;
-    }
-  }
-
-  // backends - computed: true, optional: true, required: false
-  private _backends?: string[]; 
-  public get backends() {
-    return this.getListAttribute('backends');
-  }
-  public set backends(value: string[]) {
-    this._backends = value;
-  }
-  public resetBackends() {
-    this._backends = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get backendsInput() {
-    return this._backends;
-  }
+export function gkeHubFeatureMembershipPolicycontrollerPolicyControllerHubConfigMonitoringToHclTerraform(struct?: GkeHubFeatureMembershipConfigmanagementPolicyControllerMonitoringOutputReference | GkeHubFeatureMembershipPolicycontrollerPolicyControllerHubConfigMonitoring): any {
+  return gkeHubFeatureMembershipConfigmanagementPolicyControllerMonitoringToHclTerraform(struct);
 }
 export interface GkeHubFeatureMembershipPolicycontrollerPolicyControllerHubConfigPolicyContentBundles {
   /**
@@ -3701,7 +3532,7 @@ export function gkeHubFeatureMembershipPolicycontrollerPolicyControllerHubConfig
     mutation_enabled: cdktn.booleanToTerraform(struct!.mutationEnabled),
     referential_rules_enabled: cdktn.booleanToTerraform(struct!.referentialRulesEnabled),
     deployment_configs: cdktn.listMapper(gkeHubFeatureMembershipPolicycontrollerPolicyControllerHubConfigDeploymentConfigsToTerraform, true)(struct!.deploymentConfigs),
-    monitoring: gkeHubFeatureMembershipPolicycontrollerPolicyControllerHubConfigMonitoringToTerraform(struct!.monitoring),
+    monitoring: gkeHubFeatureMembershipConfigmanagementPolicyControllerMonitoringToTerraform(struct!.monitoring),
     policy_content: gkeHubFeatureMembershipPolicycontrollerPolicyControllerHubConfigPolicyContentToTerraform(struct!.policyContent),
   }
 }
@@ -3762,10 +3593,10 @@ export function gkeHubFeatureMembershipPolicycontrollerPolicyControllerHubConfig
       storageClassType: "GkeHubFeatureMembershipPolicycontrollerPolicyControllerHubConfigDeploymentConfigsList",
     },
     monitoring: {
-      value: gkeHubFeatureMembershipPolicycontrollerPolicyControllerHubConfigMonitoringToHclTerraform(struct!.monitoring),
+      value: gkeHubFeatureMembershipConfigmanagementPolicyControllerMonitoringToHclTerraform(struct!.monitoring),
       isBlock: true,
       type: "list",
-      storageClassType: "GkeHubFeatureMembershipPolicycontrollerPolicyControllerHubConfigMonitoringList",
+      storageClassType: "GkeHubFeatureMembershipConfigmanagementPolicyControllerMonitoringList",
     },
     policy_content: {
       value: gkeHubFeatureMembershipPolicycontrollerPolicyControllerHubConfigPolicyContentToHclTerraform(struct!.policyContent),
@@ -3994,7 +3825,7 @@ export class GkeHubFeatureMembershipPolicycontrollerPolicyControllerHubConfigOut
   }
 
   // monitoring - computed: false, optional: true, required: false
-  private _monitoring = new GkeHubFeatureMembershipPolicycontrollerPolicyControllerHubConfigMonitoringOutputReference(this, "monitoring");
+  private _monitoring = new GkeHubFeatureMembershipConfigmanagementPolicyControllerMonitoringOutputReference(this, "monitoring");
   public get monitoring() {
     return this._monitoring;
   }
@@ -4005,7 +3836,7 @@ export class GkeHubFeatureMembershipPolicycontrollerPolicyControllerHubConfigOut
     this._monitoring.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get monitoringInput() {
+  public get monitoringInput(): GkeHubFeatureMembershipPolicycontrollerPolicyControllerHubConfigMonitoring | undefined {
     return this._monitoring.internalValue;
   }
 
