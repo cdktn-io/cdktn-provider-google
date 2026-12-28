@@ -4,7 +4,9 @@
 
 ### BiglakeIcebergCatalogIamBinding <a name="BiglakeIcebergCatalogIamBinding" id="@cdktn/provider-google.biglakeIcebergCatalogIamBinding.BiglakeIcebergCatalogIamBinding"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/biglake_iceberg_catalog_iam_binding google_biglake_iceberg_catalog_iam_binding}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/biglake_iceberg_catalog_iam_binding | google_biglake_iceberg_catalog_iam_binding}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.biglakeIcebergCatalogIamBinding.BiglakeIcebergCatalogIamBinding.Initializer"></a>
 
@@ -41,12 +43,12 @@ biglakeIcebergCatalogIamBinding.BiglakeIcebergCatalogIamBinding(
 | <code><a href="#@cdktn/provider-google.biglakeIcebergCatalogIamBinding.BiglakeIcebergCatalogIamBinding.Initializer.parameter.lifecycle">lifecycle</a></code> | <code>cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google.biglakeIcebergCatalogIamBinding.BiglakeIcebergCatalogIamBinding.Initializer.parameter.provider">provider</a></code> | <code>cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google.biglakeIcebergCatalogIamBinding.BiglakeIcebergCatalogIamBinding.Initializer.parameter.provisioners">provisioners</a></code> | <code>typing.List[cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-google.biglakeIcebergCatalogIamBinding.BiglakeIcebergCatalogIamBinding.Initializer.parameter.members">members</a></code> | <code>typing.List[str]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/biglake_iceberg_catalog_iam_binding#members BiglakeIcebergCatalogIamBinding#members}. |
-| <code><a href="#@cdktn/provider-google.biglakeIcebergCatalogIamBinding.BiglakeIcebergCatalogIamBinding.Initializer.parameter.name">name</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/biglake_iceberg_catalog_iam_binding#name BiglakeIcebergCatalogIamBinding#name}. |
-| <code><a href="#@cdktn/provider-google.biglakeIcebergCatalogIamBinding.BiglakeIcebergCatalogIamBinding.Initializer.parameter.role">role</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/biglake_iceberg_catalog_iam_binding#role BiglakeIcebergCatalogIamBinding#role}. |
+| <code><a href="#@cdktn/provider-google.biglakeIcebergCatalogIamBinding.BiglakeIcebergCatalogIamBinding.Initializer.parameter.members">members</a></code> | <code>typing.List[str]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/biglake_iceberg_catalog_iam_binding#members \| BiglakeIcebergCatalogIamBinding#members}. |
+| <code><a href="#@cdktn/provider-google.biglakeIcebergCatalogIamBinding.BiglakeIcebergCatalogIamBinding.Initializer.parameter.name">name</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/biglake_iceberg_catalog_iam_binding#name \| BiglakeIcebergCatalogIamBinding#name}. |
+| <code><a href="#@cdktn/provider-google.biglakeIcebergCatalogIamBinding.BiglakeIcebergCatalogIamBinding.Initializer.parameter.role">role</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/biglake_iceberg_catalog_iam_binding#role \| BiglakeIcebergCatalogIamBinding#role}. |
 | <code><a href="#@cdktn/provider-google.biglakeIcebergCatalogIamBinding.BiglakeIcebergCatalogIamBinding.Initializer.parameter.condition">condition</a></code> | <code><a href="#@cdktn/provider-google.biglakeIcebergCatalogIamBinding.BiglakeIcebergCatalogIamBindingCondition">BiglakeIcebergCatalogIamBindingCondition</a></code> | condition block. |
-| <code><a href="#@cdktn/provider-google.biglakeIcebergCatalogIamBinding.BiglakeIcebergCatalogIamBinding.Initializer.parameter.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/biglake_iceberg_catalog_iam_binding#id BiglakeIcebergCatalogIamBinding#id}. |
-| <code><a href="#@cdktn/provider-google.biglakeIcebergCatalogIamBinding.BiglakeIcebergCatalogIamBinding.Initializer.parameter.project">project</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/biglake_iceberg_catalog_iam_binding#project BiglakeIcebergCatalogIamBinding#project}. |
+| <code><a href="#@cdktn/provider-google.biglakeIcebergCatalogIamBinding.BiglakeIcebergCatalogIamBinding.Initializer.parameter.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/biglake_iceberg_catalog_iam_binding#id \| BiglakeIcebergCatalogIamBinding#id}. |
+| <code><a href="#@cdktn/provider-google.biglakeIcebergCatalogIamBinding.BiglakeIcebergCatalogIamBinding.Initializer.parameter.project">project</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/biglake_iceberg_catalog_iam_binding#project \| BiglakeIcebergCatalogIamBinding#project}. |
 
 ---
 
@@ -114,7 +116,7 @@ Must be unique amongst siblings in the same scope
 
 - *Type:* typing.List[str]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/biglake_iceberg_catalog_iam_binding#members BiglakeIcebergCatalogIamBinding#members}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/biglake_iceberg_catalog_iam_binding#members | BiglakeIcebergCatalogIamBinding#members}.
 
 ---
 
@@ -122,7 +124,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/biglake_iceberg_catalog_iam_binding#name BiglakeIcebergCatalogIamBinding#name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/biglake_iceberg_catalog_iam_binding#name | BiglakeIcebergCatalogIamBinding#name}.
 
 ---
 
@@ -130,7 +132,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/biglake_iceberg_catalog_iam_binding#role BiglakeIcebergCatalogIamBinding#role}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/biglake_iceberg_catalog_iam_binding#role | BiglakeIcebergCatalogIamBinding#role}.
 
 ---
 
@@ -140,7 +142,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 condition block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/biglake_iceberg_catalog_iam_binding#condition BiglakeIcebergCatalogIamBinding#condition}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/biglake_iceberg_catalog_iam_binding#condition | BiglakeIcebergCatalogIamBinding#condition}
 
 ---
 
@@ -148,7 +150,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/biglake_iceberg_catalog_iam_binding#id BiglakeIcebergCatalogIamBinding#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/biglake_iceberg_catalog_iam_binding#id | BiglakeIcebergCatalogIamBinding#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -159,7 +161,7 @@ If you experience problems setting this value it might not be settable. Please t
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/biglake_iceberg_catalog_iam_binding#project BiglakeIcebergCatalogIamBinding#project}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/biglake_iceberg_catalog_iam_binding#project | BiglakeIcebergCatalogIamBinding#project}.
 
 ---
 
@@ -599,7 +601,7 @@ def put_condition(
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/biglake_iceberg_catalog_iam_binding#expression BiglakeIcebergCatalogIamBinding#expression}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/biglake_iceberg_catalog_iam_binding#expression | BiglakeIcebergCatalogIamBinding#expression}.
 
 ---
 
@@ -607,7 +609,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/biglake_iceberg_catalog_iam_binding#title BiglakeIcebergCatalogIamBinding#title}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/biglake_iceberg_catalog_iam_binding#title | BiglakeIcebergCatalogIamBinding#title}.
 
 ---
 
@@ -615,7 +617,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/biglake_iceberg_catalog_iam_binding#description BiglakeIcebergCatalogIamBinding#description}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/biglake_iceberg_catalog_iam_binding#description | BiglakeIcebergCatalogIamBinding#description}.
 
 ---
 
@@ -751,7 +753,7 @@ The construct id used in the generated config for the BiglakeIcebergCatalogIamBi
 
 The id of the existing BiglakeIcebergCatalogIamBinding that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/biglake_iceberg_catalog_iam_binding#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/biglake_iceberg_catalog_iam_binding#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1107,9 +1109,9 @@ biglakeIcebergCatalogIamBinding.BiglakeIcebergCatalogIamBindingCondition(
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-google.biglakeIcebergCatalogIamBinding.BiglakeIcebergCatalogIamBindingCondition.property.expression">expression</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/biglake_iceberg_catalog_iam_binding#expression BiglakeIcebergCatalogIamBinding#expression}. |
-| <code><a href="#@cdktn/provider-google.biglakeIcebergCatalogIamBinding.BiglakeIcebergCatalogIamBindingCondition.property.title">title</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/biglake_iceberg_catalog_iam_binding#title BiglakeIcebergCatalogIamBinding#title}. |
-| <code><a href="#@cdktn/provider-google.biglakeIcebergCatalogIamBinding.BiglakeIcebergCatalogIamBindingCondition.property.description">description</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/biglake_iceberg_catalog_iam_binding#description BiglakeIcebergCatalogIamBinding#description}. |
+| <code><a href="#@cdktn/provider-google.biglakeIcebergCatalogIamBinding.BiglakeIcebergCatalogIamBindingCondition.property.expression">expression</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/biglake_iceberg_catalog_iam_binding#expression \| BiglakeIcebergCatalogIamBinding#expression}. |
+| <code><a href="#@cdktn/provider-google.biglakeIcebergCatalogIamBinding.BiglakeIcebergCatalogIamBindingCondition.property.title">title</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/biglake_iceberg_catalog_iam_binding#title \| BiglakeIcebergCatalogIamBinding#title}. |
+| <code><a href="#@cdktn/provider-google.biglakeIcebergCatalogIamBinding.BiglakeIcebergCatalogIamBindingCondition.property.description">description</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/biglake_iceberg_catalog_iam_binding#description \| BiglakeIcebergCatalogIamBinding#description}. |
 
 ---
 
@@ -1121,7 +1123,7 @@ expression: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/biglake_iceberg_catalog_iam_binding#expression BiglakeIcebergCatalogIamBinding#expression}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/biglake_iceberg_catalog_iam_binding#expression | BiglakeIcebergCatalogIamBinding#expression}.
 
 ---
 
@@ -1133,7 +1135,7 @@ title: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/biglake_iceberg_catalog_iam_binding#title BiglakeIcebergCatalogIamBinding#title}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/biglake_iceberg_catalog_iam_binding#title | BiglakeIcebergCatalogIamBinding#title}.
 
 ---
 
@@ -1145,7 +1147,7 @@ description: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/biglake_iceberg_catalog_iam_binding#description BiglakeIcebergCatalogIamBinding#description}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/biglake_iceberg_catalog_iam_binding#description | BiglakeIcebergCatalogIamBinding#description}.
 
 ---
 
@@ -1184,12 +1186,12 @@ biglakeIcebergCatalogIamBinding.BiglakeIcebergCatalogIamBindingConfig(
 | <code><a href="#@cdktn/provider-google.biglakeIcebergCatalogIamBinding.BiglakeIcebergCatalogIamBindingConfig.property.lifecycle">lifecycle</a></code> | <code>cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google.biglakeIcebergCatalogIamBinding.BiglakeIcebergCatalogIamBindingConfig.property.provider">provider</a></code> | <code>cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google.biglakeIcebergCatalogIamBinding.BiglakeIcebergCatalogIamBindingConfig.property.provisioners">provisioners</a></code> | <code>typing.List[cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-google.biglakeIcebergCatalogIamBinding.BiglakeIcebergCatalogIamBindingConfig.property.members">members</a></code> | <code>typing.List[str]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/biglake_iceberg_catalog_iam_binding#members BiglakeIcebergCatalogIamBinding#members}. |
-| <code><a href="#@cdktn/provider-google.biglakeIcebergCatalogIamBinding.BiglakeIcebergCatalogIamBindingConfig.property.name">name</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/biglake_iceberg_catalog_iam_binding#name BiglakeIcebergCatalogIamBinding#name}. |
-| <code><a href="#@cdktn/provider-google.biglakeIcebergCatalogIamBinding.BiglakeIcebergCatalogIamBindingConfig.property.role">role</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/biglake_iceberg_catalog_iam_binding#role BiglakeIcebergCatalogIamBinding#role}. |
+| <code><a href="#@cdktn/provider-google.biglakeIcebergCatalogIamBinding.BiglakeIcebergCatalogIamBindingConfig.property.members">members</a></code> | <code>typing.List[str]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/biglake_iceberg_catalog_iam_binding#members \| BiglakeIcebergCatalogIamBinding#members}. |
+| <code><a href="#@cdktn/provider-google.biglakeIcebergCatalogIamBinding.BiglakeIcebergCatalogIamBindingConfig.property.name">name</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/biglake_iceberg_catalog_iam_binding#name \| BiglakeIcebergCatalogIamBinding#name}. |
+| <code><a href="#@cdktn/provider-google.biglakeIcebergCatalogIamBinding.BiglakeIcebergCatalogIamBindingConfig.property.role">role</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/biglake_iceberg_catalog_iam_binding#role \| BiglakeIcebergCatalogIamBinding#role}. |
 | <code><a href="#@cdktn/provider-google.biglakeIcebergCatalogIamBinding.BiglakeIcebergCatalogIamBindingConfig.property.condition">condition</a></code> | <code><a href="#@cdktn/provider-google.biglakeIcebergCatalogIamBinding.BiglakeIcebergCatalogIamBindingCondition">BiglakeIcebergCatalogIamBindingCondition</a></code> | condition block. |
-| <code><a href="#@cdktn/provider-google.biglakeIcebergCatalogIamBinding.BiglakeIcebergCatalogIamBindingConfig.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/biglake_iceberg_catalog_iam_binding#id BiglakeIcebergCatalogIamBinding#id}. |
-| <code><a href="#@cdktn/provider-google.biglakeIcebergCatalogIamBinding.BiglakeIcebergCatalogIamBindingConfig.property.project">project</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/biglake_iceberg_catalog_iam_binding#project BiglakeIcebergCatalogIamBinding#project}. |
+| <code><a href="#@cdktn/provider-google.biglakeIcebergCatalogIamBinding.BiglakeIcebergCatalogIamBindingConfig.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/biglake_iceberg_catalog_iam_binding#id \| BiglakeIcebergCatalogIamBinding#id}. |
+| <code><a href="#@cdktn/provider-google.biglakeIcebergCatalogIamBinding.BiglakeIcebergCatalogIamBindingConfig.property.project">project</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/biglake_iceberg_catalog_iam_binding#project \| BiglakeIcebergCatalogIamBinding#project}. |
 
 ---
 
@@ -1271,7 +1273,7 @@ members: typing.List[str]
 
 - *Type:* typing.List[str]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/biglake_iceberg_catalog_iam_binding#members BiglakeIcebergCatalogIamBinding#members}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/biglake_iceberg_catalog_iam_binding#members | BiglakeIcebergCatalogIamBinding#members}.
 
 ---
 
@@ -1283,7 +1285,7 @@ name: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/biglake_iceberg_catalog_iam_binding#name BiglakeIcebergCatalogIamBinding#name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/biglake_iceberg_catalog_iam_binding#name | BiglakeIcebergCatalogIamBinding#name}.
 
 ---
 
@@ -1295,7 +1297,7 @@ role: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/biglake_iceberg_catalog_iam_binding#role BiglakeIcebergCatalogIamBinding#role}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/biglake_iceberg_catalog_iam_binding#role | BiglakeIcebergCatalogIamBinding#role}.
 
 ---
 
@@ -1309,7 +1311,7 @@ condition: BiglakeIcebergCatalogIamBindingCondition
 
 condition block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/biglake_iceberg_catalog_iam_binding#condition BiglakeIcebergCatalogIamBinding#condition}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/biglake_iceberg_catalog_iam_binding#condition | BiglakeIcebergCatalogIamBinding#condition}
 
 ---
 
@@ -1321,7 +1323,7 @@ id: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/biglake_iceberg_catalog_iam_binding#id BiglakeIcebergCatalogIamBinding#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/biglake_iceberg_catalog_iam_binding#id | BiglakeIcebergCatalogIamBinding#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1336,13 +1338,15 @@ project: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/biglake_iceberg_catalog_iam_binding#project BiglakeIcebergCatalogIamBinding#project}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/biglake_iceberg_catalog_iam_binding#project | BiglakeIcebergCatalogIamBinding#project}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### BiglakeIcebergCatalogIamBindingConditionOutputReference <a name="BiglakeIcebergCatalogIamBindingConditionOutputReference" id="@cdktn/provider-google.biglakeIcebergCatalogIamBinding.BiglakeIcebergCatalogIamBindingConditionOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.biglakeIcebergCatalogIamBinding.BiglakeIcebergCatalogIamBindingConditionOutputReference.Initializer"></a>
 

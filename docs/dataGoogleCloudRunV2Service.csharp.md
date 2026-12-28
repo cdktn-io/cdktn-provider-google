@@ -4,7 +4,9 @@
 
 ### DataGoogleCloudRunV2Service <a name="DataGoogleCloudRunV2Service" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2Service"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/cloud_run_v2_service google_cloud_run_v2_service}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/cloud_run_v2_service | google_cloud_run_v2_service}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2Service.Initializer"></a>
 
@@ -443,7 +445,7 @@ The construct id used in the generated config for the DataGoogleCloudRunV2Servic
 
 The id of the existing DataGoogleCloudRunV2Service that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/cloud_run_v2_service#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/cloud_run_v2_service#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1239,9 +1241,9 @@ new DataGoogleCloudRunV2ServiceConfig {
 | <code><a href="#@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceConfig.property.provider">Provider</a></code> | <code>Io.Cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceConfig.property.provisioners">Provisioners</a></code> | <code>Io.Cdktn.FileProvisioner\|Io.Cdktn.LocalExecProvisioner\|Io.Cdktn.RemoteExecProvisioner[]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceConfig.property.name">Name</a></code> | <code>string</code> | Name of the Service. |
-| <code><a href="#@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/cloud_run_v2_service#id DataGoogleCloudRunV2Service#id}. |
+| <code><a href="#@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/cloud_run_v2_service#id \| DataGoogleCloudRunV2Service#id}. |
 | <code><a href="#@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceConfig.property.location">Location</a></code> | <code>string</code> | The location of the cloud run service. |
-| <code><a href="#@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceConfig.property.project">Project</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/cloud_run_v2_service#project DataGoogleCloudRunV2Service#project}. |
+| <code><a href="#@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceConfig.property.project">Project</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/cloud_run_v2_service#project \| DataGoogleCloudRunV2Service#project}. |
 
 ---
 
@@ -1325,7 +1327,7 @@ public string Name { get; set; }
 
 Name of the Service.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/cloud_run_v2_service#name DataGoogleCloudRunV2Service#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/cloud_run_v2_service#name | DataGoogleCloudRunV2Service#name}
 
 ---
 
@@ -1337,7 +1339,7 @@ public string Id { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/cloud_run_v2_service#id DataGoogleCloudRunV2Service#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/cloud_run_v2_service#id | DataGoogleCloudRunV2Service#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1354,7 +1356,7 @@ public string Location { get; set; }
 
 The location of the cloud run service.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/cloud_run_v2_service#location DataGoogleCloudRunV2Service#location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/cloud_run_v2_service#location | DataGoogleCloudRunV2Service#location}
 
 ---
 
@@ -1366,7 +1368,7 @@ public string Project { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/cloud_run_v2_service#project DataGoogleCloudRunV2Service#project}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/cloud_run_v2_service#project | DataGoogleCloudRunV2Service#project}.
 
 ---
 
@@ -1933,6 +1935,8 @@ new DataGoogleCloudRunV2ServiceTrafficStatuses {
 
 ### DataGoogleCloudRunV2ServiceBinaryAuthorizationList <a name="DataGoogleCloudRunV2ServiceBinaryAuthorizationList" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceBinaryAuthorizationList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceBinaryAuthorizationList.Initializer"></a>
 
 ```csharp
@@ -2081,6 +2085,8 @@ public string Fqn { get; }
 
 
 ### DataGoogleCloudRunV2ServiceBinaryAuthorizationOutputReference <a name="DataGoogleCloudRunV2ServiceBinaryAuthorizationOutputReference" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceBinaryAuthorizationOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceBinaryAuthorizationOutputReference.Initializer"></a>
 
@@ -2382,6 +2388,8 @@ public DataGoogleCloudRunV2ServiceBinaryAuthorization InternalValue { get; }
 
 ### DataGoogleCloudRunV2ServiceBuildConfigList <a name="DataGoogleCloudRunV2ServiceBuildConfigList" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceBuildConfigList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceBuildConfigList.Initializer"></a>
 
 ```csharp
@@ -2530,6 +2538,8 @@ public string Fqn { get; }
 
 
 ### DataGoogleCloudRunV2ServiceBuildConfigOutputReference <a name="DataGoogleCloudRunV2ServiceBuildConfigOutputReference" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceBuildConfigOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceBuildConfigOutputReference.Initializer"></a>
 
@@ -2897,6 +2907,8 @@ public DataGoogleCloudRunV2ServiceBuildConfig InternalValue { get; }
 
 ### DataGoogleCloudRunV2ServiceConditionsList <a name="DataGoogleCloudRunV2ServiceConditionsList" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceConditionsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceConditionsList.Initializer"></a>
 
 ```csharp
@@ -3045,6 +3057,8 @@ public string Fqn { get; }
 
 
 ### DataGoogleCloudRunV2ServiceConditionsOutputReference <a name="DataGoogleCloudRunV2ServiceConditionsOutputReference" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceConditionsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceConditionsOutputReference.Initializer"></a>
 
@@ -3401,6 +3415,8 @@ public DataGoogleCloudRunV2ServiceConditions InternalValue { get; }
 
 ### DataGoogleCloudRunV2ServiceMultiRegionSettingsList <a name="DataGoogleCloudRunV2ServiceMultiRegionSettingsList" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceMultiRegionSettingsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceMultiRegionSettingsList.Initializer"></a>
 
 ```csharp
@@ -3549,6 +3565,8 @@ public string Fqn { get; }
 
 
 ### DataGoogleCloudRunV2ServiceMultiRegionSettingsOutputReference <a name="DataGoogleCloudRunV2ServiceMultiRegionSettingsOutputReference" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceMultiRegionSettingsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceMultiRegionSettingsOutputReference.Initializer"></a>
 
@@ -3839,6 +3857,8 @@ public DataGoogleCloudRunV2ServiceMultiRegionSettings InternalValue { get; }
 
 ### DataGoogleCloudRunV2ServiceScalingList <a name="DataGoogleCloudRunV2ServiceScalingList" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceScalingList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceScalingList.Initializer"></a>
 
 ```csharp
@@ -3987,6 +4007,8 @@ public string Fqn { get; }
 
 
 ### DataGoogleCloudRunV2ServiceScalingOutputReference <a name="DataGoogleCloudRunV2ServiceScalingOutputReference" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceScalingOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceScalingOutputReference.Initializer"></a>
 
@@ -4299,6 +4321,8 @@ public DataGoogleCloudRunV2ServiceScaling InternalValue { get; }
 
 ### DataGoogleCloudRunV2ServiceTemplateContainersBuildInfoList <a name="DataGoogleCloudRunV2ServiceTemplateContainersBuildInfoList" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateContainersBuildInfoList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateContainersBuildInfoList.Initializer"></a>
 
 ```csharp
@@ -4447,6 +4471,8 @@ public string Fqn { get; }
 
 
 ### DataGoogleCloudRunV2ServiceTemplateContainersBuildInfoOutputReference <a name="DataGoogleCloudRunV2ServiceTemplateContainersBuildInfoOutputReference" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateContainersBuildInfoOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateContainersBuildInfoOutputReference.Initializer"></a>
 
@@ -4737,6 +4763,8 @@ public DataGoogleCloudRunV2ServiceTemplateContainersBuildInfo InternalValue { ge
 
 ### DataGoogleCloudRunV2ServiceTemplateContainersEnvList <a name="DataGoogleCloudRunV2ServiceTemplateContainersEnvList" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateContainersEnvList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateContainersEnvList.Initializer"></a>
 
 ```csharp
@@ -4885,6 +4913,8 @@ public string Fqn { get; }
 
 
 ### DataGoogleCloudRunV2ServiceTemplateContainersEnvOutputReference <a name="DataGoogleCloudRunV2ServiceTemplateContainersEnvOutputReference" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateContainersEnvOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateContainersEnvOutputReference.Initializer"></a>
 
@@ -5186,6 +5216,8 @@ public DataGoogleCloudRunV2ServiceTemplateContainersEnv InternalValue { get; }
 
 ### DataGoogleCloudRunV2ServiceTemplateContainersEnvValueSourceList <a name="DataGoogleCloudRunV2ServiceTemplateContainersEnvValueSourceList" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateContainersEnvValueSourceList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateContainersEnvValueSourceList.Initializer"></a>
 
 ```csharp
@@ -5334,6 +5366,8 @@ public string Fqn { get; }
 
 
 ### DataGoogleCloudRunV2ServiceTemplateContainersEnvValueSourceOutputReference <a name="DataGoogleCloudRunV2ServiceTemplateContainersEnvValueSourceOutputReference" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateContainersEnvValueSourceOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateContainersEnvValueSourceOutputReference.Initializer"></a>
 
@@ -5613,6 +5647,8 @@ public DataGoogleCloudRunV2ServiceTemplateContainersEnvValueSource InternalValue
 
 ### DataGoogleCloudRunV2ServiceTemplateContainersEnvValueSourceSecretKeyRefList <a name="DataGoogleCloudRunV2ServiceTemplateContainersEnvValueSourceSecretKeyRefList" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateContainersEnvValueSourceSecretKeyRefList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateContainersEnvValueSourceSecretKeyRefList.Initializer"></a>
 
 ```csharp
@@ -5761,6 +5797,8 @@ public string Fqn { get; }
 
 
 ### DataGoogleCloudRunV2ServiceTemplateContainersEnvValueSourceSecretKeyRefOutputReference <a name="DataGoogleCloudRunV2ServiceTemplateContainersEnvValueSourceSecretKeyRefOutputReference" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateContainersEnvValueSourceSecretKeyRefOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateContainersEnvValueSourceSecretKeyRefOutputReference.Initializer"></a>
 
@@ -6051,6 +6089,8 @@ public DataGoogleCloudRunV2ServiceTemplateContainersEnvValueSourceSecretKeyRef I
 
 ### DataGoogleCloudRunV2ServiceTemplateContainersList <a name="DataGoogleCloudRunV2ServiceTemplateContainersList" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateContainersList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateContainersList.Initializer"></a>
 
 ```csharp
@@ -6199,6 +6239,8 @@ public string Fqn { get; }
 
 
 ### DataGoogleCloudRunV2ServiceTemplateContainersOutputReference <a name="DataGoogleCloudRunV2ServiceTemplateContainersOutputReference" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateContainersOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateContainersOutputReference.Initializer"></a>
 
@@ -6643,6 +6685,8 @@ public DataGoogleCloudRunV2ServiceTemplateContainers InternalValue { get; }
 
 ### DataGoogleCloudRunV2ServiceTemplateContainersPortsList <a name="DataGoogleCloudRunV2ServiceTemplateContainersPortsList" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateContainersPortsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateContainersPortsList.Initializer"></a>
 
 ```csharp
@@ -6791,6 +6835,8 @@ public string Fqn { get; }
 
 
 ### DataGoogleCloudRunV2ServiceTemplateContainersPortsOutputReference <a name="DataGoogleCloudRunV2ServiceTemplateContainersPortsOutputReference" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateContainersPortsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateContainersPortsOutputReference.Initializer"></a>
 
@@ -7081,6 +7127,8 @@ public DataGoogleCloudRunV2ServiceTemplateContainersPorts InternalValue { get; }
 
 ### DataGoogleCloudRunV2ServiceTemplateContainersReadinessProbeHttpGetList <a name="DataGoogleCloudRunV2ServiceTemplateContainersReadinessProbeHttpGetList" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateContainersReadinessProbeHttpGetList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateContainersReadinessProbeHttpGetList.Initializer"></a>
 
 ```csharp
@@ -7229,6 +7277,8 @@ public string Fqn { get; }
 
 
 ### DataGoogleCloudRunV2ServiceTemplateContainersReadinessProbeHttpGetOutputReference <a name="DataGoogleCloudRunV2ServiceTemplateContainersReadinessProbeHttpGetOutputReference" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateContainersReadinessProbeHttpGetOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateContainersReadinessProbeHttpGetOutputReference.Initializer"></a>
 
@@ -7519,6 +7569,8 @@ public DataGoogleCloudRunV2ServiceTemplateContainersReadinessProbeHttpGet Intern
 
 ### DataGoogleCloudRunV2ServiceTemplateContainersReadinessProbeList <a name="DataGoogleCloudRunV2ServiceTemplateContainersReadinessProbeList" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateContainersReadinessProbeList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateContainersReadinessProbeList.Initializer"></a>
 
 ```csharp
@@ -7667,6 +7719,8 @@ public string Fqn { get; }
 
 
 ### DataGoogleCloudRunV2ServiceTemplateContainersReadinessProbeOutputReference <a name="DataGoogleCloudRunV2ServiceTemplateContainersReadinessProbeOutputReference" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateContainersReadinessProbeOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateContainersReadinessProbeOutputReference.Initializer"></a>
 
@@ -8001,6 +8055,8 @@ public DataGoogleCloudRunV2ServiceTemplateContainersReadinessProbe InternalValue
 
 ### DataGoogleCloudRunV2ServiceTemplateContainersResourcesList <a name="DataGoogleCloudRunV2ServiceTemplateContainersResourcesList" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateContainersResourcesList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateContainersResourcesList.Initializer"></a>
 
 ```csharp
@@ -8149,6 +8205,8 @@ public string Fqn { get; }
 
 
 ### DataGoogleCloudRunV2ServiceTemplateContainersResourcesOutputReference <a name="DataGoogleCloudRunV2ServiceTemplateContainersResourcesOutputReference" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateContainersResourcesOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateContainersResourcesOutputReference.Initializer"></a>
 
@@ -8450,6 +8508,8 @@ public DataGoogleCloudRunV2ServiceTemplateContainersResources InternalValue { ge
 
 ### DataGoogleCloudRunV2ServiceTemplateContainersStartupProbeGrpcList <a name="DataGoogleCloudRunV2ServiceTemplateContainersStartupProbeGrpcList" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateContainersStartupProbeGrpcList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateContainersStartupProbeGrpcList.Initializer"></a>
 
 ```csharp
@@ -8598,6 +8658,8 @@ public string Fqn { get; }
 
 
 ### DataGoogleCloudRunV2ServiceTemplateContainersStartupProbeGrpcOutputReference <a name="DataGoogleCloudRunV2ServiceTemplateContainersStartupProbeGrpcOutputReference" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateContainersStartupProbeGrpcOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateContainersStartupProbeGrpcOutputReference.Initializer"></a>
 
@@ -8888,6 +8950,8 @@ public DataGoogleCloudRunV2ServiceTemplateContainersStartupProbeGrpc InternalVal
 
 ### DataGoogleCloudRunV2ServiceTemplateContainersStartupProbeHttpGetHttpHeadersList <a name="DataGoogleCloudRunV2ServiceTemplateContainersStartupProbeHttpGetHttpHeadersList" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateContainersStartupProbeHttpGetHttpHeadersList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateContainersStartupProbeHttpGetHttpHeadersList.Initializer"></a>
 
 ```csharp
@@ -9036,6 +9100,8 @@ public string Fqn { get; }
 
 
 ### DataGoogleCloudRunV2ServiceTemplateContainersStartupProbeHttpGetHttpHeadersOutputReference <a name="DataGoogleCloudRunV2ServiceTemplateContainersStartupProbeHttpGetHttpHeadersOutputReference" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateContainersStartupProbeHttpGetHttpHeadersOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateContainersStartupProbeHttpGetHttpHeadersOutputReference.Initializer"></a>
 
@@ -9326,6 +9392,8 @@ public DataGoogleCloudRunV2ServiceTemplateContainersStartupProbeHttpGetHttpHeade
 
 ### DataGoogleCloudRunV2ServiceTemplateContainersStartupProbeHttpGetList <a name="DataGoogleCloudRunV2ServiceTemplateContainersStartupProbeHttpGetList" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateContainersStartupProbeHttpGetList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateContainersStartupProbeHttpGetList.Initializer"></a>
 
 ```csharp
@@ -9474,6 +9542,8 @@ public string Fqn { get; }
 
 
 ### DataGoogleCloudRunV2ServiceTemplateContainersStartupProbeHttpGetOutputReference <a name="DataGoogleCloudRunV2ServiceTemplateContainersStartupProbeHttpGetOutputReference" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateContainersStartupProbeHttpGetOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateContainersStartupProbeHttpGetOutputReference.Initializer"></a>
 
@@ -9775,6 +9845,8 @@ public DataGoogleCloudRunV2ServiceTemplateContainersStartupProbeHttpGet Internal
 
 ### DataGoogleCloudRunV2ServiceTemplateContainersStartupProbeList <a name="DataGoogleCloudRunV2ServiceTemplateContainersStartupProbeList" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateContainersStartupProbeList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateContainersStartupProbeList.Initializer"></a>
 
 ```csharp
@@ -9923,6 +9995,8 @@ public string Fqn { get; }
 
 
 ### DataGoogleCloudRunV2ServiceTemplateContainersStartupProbeOutputReference <a name="DataGoogleCloudRunV2ServiceTemplateContainersStartupProbeOutputReference" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateContainersStartupProbeOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateContainersStartupProbeOutputReference.Initializer"></a>
 
@@ -10268,6 +10342,8 @@ public DataGoogleCloudRunV2ServiceTemplateContainersStartupProbe InternalValue {
 
 ### DataGoogleCloudRunV2ServiceTemplateContainersStartupProbeTcpSocketList <a name="DataGoogleCloudRunV2ServiceTemplateContainersStartupProbeTcpSocketList" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateContainersStartupProbeTcpSocketList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateContainersStartupProbeTcpSocketList.Initializer"></a>
 
 ```csharp
@@ -10416,6 +10492,8 @@ public string Fqn { get; }
 
 
 ### DataGoogleCloudRunV2ServiceTemplateContainersStartupProbeTcpSocketOutputReference <a name="DataGoogleCloudRunV2ServiceTemplateContainersStartupProbeTcpSocketOutputReference" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateContainersStartupProbeTcpSocketOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateContainersStartupProbeTcpSocketOutputReference.Initializer"></a>
 
@@ -10695,6 +10773,8 @@ public DataGoogleCloudRunV2ServiceTemplateContainersStartupProbeTcpSocket Intern
 
 ### DataGoogleCloudRunV2ServiceTemplateContainersVolumeMountsList <a name="DataGoogleCloudRunV2ServiceTemplateContainersVolumeMountsList" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateContainersVolumeMountsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateContainersVolumeMountsList.Initializer"></a>
 
 ```csharp
@@ -10843,6 +10923,8 @@ public string Fqn { get; }
 
 
 ### DataGoogleCloudRunV2ServiceTemplateContainersVolumeMountsOutputReference <a name="DataGoogleCloudRunV2ServiceTemplateContainersVolumeMountsOutputReference" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateContainersVolumeMountsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateContainersVolumeMountsOutputReference.Initializer"></a>
 
@@ -11144,6 +11226,8 @@ public DataGoogleCloudRunV2ServiceTemplateContainersVolumeMounts InternalValue {
 
 ### DataGoogleCloudRunV2ServiceTemplateList <a name="DataGoogleCloudRunV2ServiceTemplateList" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateList.Initializer"></a>
 
 ```csharp
@@ -11293,6 +11377,8 @@ public string Fqn { get; }
 
 ### DataGoogleCloudRunV2ServiceTemplateNodeSelectorList <a name="DataGoogleCloudRunV2ServiceTemplateNodeSelectorList" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateNodeSelectorList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateNodeSelectorList.Initializer"></a>
 
 ```csharp
@@ -11441,6 +11527,8 @@ public string Fqn { get; }
 
 
 ### DataGoogleCloudRunV2ServiceTemplateNodeSelectorOutputReference <a name="DataGoogleCloudRunV2ServiceTemplateNodeSelectorOutputReference" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateNodeSelectorOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateNodeSelectorOutputReference.Initializer"></a>
 
@@ -11719,6 +11807,8 @@ public DataGoogleCloudRunV2ServiceTemplateNodeSelector InternalValue { get; }
 
 
 ### DataGoogleCloudRunV2ServiceTemplateOutputReference <a name="DataGoogleCloudRunV2ServiceTemplateOutputReference" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateOutputReference.Initializer"></a>
 
@@ -12185,6 +12275,8 @@ public DataGoogleCloudRunV2ServiceTemplate InternalValue { get; }
 
 ### DataGoogleCloudRunV2ServiceTemplateSandboxesList <a name="DataGoogleCloudRunV2ServiceTemplateSandboxesList" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateSandboxesList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateSandboxesList.Initializer"></a>
 
 ```csharp
@@ -12333,6 +12425,8 @@ public string Fqn { get; }
 
 
 ### DataGoogleCloudRunV2ServiceTemplateSandboxesOutputReference <a name="DataGoogleCloudRunV2ServiceTemplateSandboxesOutputReference" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateSandboxesOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateSandboxesOutputReference.Initializer"></a>
 
@@ -12612,6 +12706,8 @@ public DataGoogleCloudRunV2ServiceTemplateSandboxes InternalValue { get; }
 
 ### DataGoogleCloudRunV2ServiceTemplateSandboxesTemplatesEnvList <a name="DataGoogleCloudRunV2ServiceTemplateSandboxesTemplatesEnvList" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateSandboxesTemplatesEnvList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateSandboxesTemplatesEnvList.Initializer"></a>
 
 ```csharp
@@ -12760,6 +12856,8 @@ public string Fqn { get; }
 
 
 ### DataGoogleCloudRunV2ServiceTemplateSandboxesTemplatesEnvOutputReference <a name="DataGoogleCloudRunV2ServiceTemplateSandboxesTemplatesEnvOutputReference" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateSandboxesTemplatesEnvOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateSandboxesTemplatesEnvOutputReference.Initializer"></a>
 
@@ -13050,6 +13148,8 @@ public DataGoogleCloudRunV2ServiceTemplateSandboxesTemplatesEnv InternalValue { 
 
 ### DataGoogleCloudRunV2ServiceTemplateSandboxesTemplatesList <a name="DataGoogleCloudRunV2ServiceTemplateSandboxesTemplatesList" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateSandboxesTemplatesList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateSandboxesTemplatesList.Initializer"></a>
 
 ```csharp
@@ -13198,6 +13298,8 @@ public string Fqn { get; }
 
 
 ### DataGoogleCloudRunV2ServiceTemplateSandboxesTemplatesOutputReference <a name="DataGoogleCloudRunV2ServiceTemplateSandboxesTemplatesOutputReference" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateSandboxesTemplatesOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateSandboxesTemplatesOutputReference.Initializer"></a>
 
@@ -13543,6 +13645,8 @@ public DataGoogleCloudRunV2ServiceTemplateSandboxesTemplates InternalValue { get
 
 ### DataGoogleCloudRunV2ServiceTemplateScalingList <a name="DataGoogleCloudRunV2ServiceTemplateScalingList" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateScalingList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateScalingList.Initializer"></a>
 
 ```csharp
@@ -13691,6 +13795,8 @@ public string Fqn { get; }
 
 
 ### DataGoogleCloudRunV2ServiceTemplateScalingOutputReference <a name="DataGoogleCloudRunV2ServiceTemplateScalingOutputReference" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateScalingOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateScalingOutputReference.Initializer"></a>
 
@@ -14003,6 +14109,8 @@ public DataGoogleCloudRunV2ServiceTemplateScaling InternalValue { get; }
 
 ### DataGoogleCloudRunV2ServiceTemplateVolumesCloudSqlInstanceList <a name="DataGoogleCloudRunV2ServiceTemplateVolumesCloudSqlInstanceList" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateVolumesCloudSqlInstanceList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateVolumesCloudSqlInstanceList.Initializer"></a>
 
 ```csharp
@@ -14151,6 +14259,8 @@ public string Fqn { get; }
 
 
 ### DataGoogleCloudRunV2ServiceTemplateVolumesCloudSqlInstanceOutputReference <a name="DataGoogleCloudRunV2ServiceTemplateVolumesCloudSqlInstanceOutputReference" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateVolumesCloudSqlInstanceOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateVolumesCloudSqlInstanceOutputReference.Initializer"></a>
 
@@ -14430,6 +14540,8 @@ public DataGoogleCloudRunV2ServiceTemplateVolumesCloudSqlInstance InternalValue 
 
 ### DataGoogleCloudRunV2ServiceTemplateVolumesEmptyDirList <a name="DataGoogleCloudRunV2ServiceTemplateVolumesEmptyDirList" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateVolumesEmptyDirList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateVolumesEmptyDirList.Initializer"></a>
 
 ```csharp
@@ -14578,6 +14690,8 @@ public string Fqn { get; }
 
 
 ### DataGoogleCloudRunV2ServiceTemplateVolumesEmptyDirOutputReference <a name="DataGoogleCloudRunV2ServiceTemplateVolumesEmptyDirOutputReference" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateVolumesEmptyDirOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateVolumesEmptyDirOutputReference.Initializer"></a>
 
@@ -14868,6 +14982,8 @@ public DataGoogleCloudRunV2ServiceTemplateVolumesEmptyDir InternalValue { get; }
 
 ### DataGoogleCloudRunV2ServiceTemplateVolumesGcsList <a name="DataGoogleCloudRunV2ServiceTemplateVolumesGcsList" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateVolumesGcsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateVolumesGcsList.Initializer"></a>
 
 ```csharp
@@ -15016,6 +15132,8 @@ public string Fqn { get; }
 
 
 ### DataGoogleCloudRunV2ServiceTemplateVolumesGcsOutputReference <a name="DataGoogleCloudRunV2ServiceTemplateVolumesGcsOutputReference" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateVolumesGcsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateVolumesGcsOutputReference.Initializer"></a>
 
@@ -15317,6 +15435,8 @@ public DataGoogleCloudRunV2ServiceTemplateVolumesGcs InternalValue { get; }
 
 ### DataGoogleCloudRunV2ServiceTemplateVolumesList <a name="DataGoogleCloudRunV2ServiceTemplateVolumesList" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateVolumesList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateVolumesList.Initializer"></a>
 
 ```csharp
@@ -15466,6 +15586,8 @@ public string Fqn { get; }
 
 ### DataGoogleCloudRunV2ServiceTemplateVolumesNfsList <a name="DataGoogleCloudRunV2ServiceTemplateVolumesNfsList" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateVolumesNfsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateVolumesNfsList.Initializer"></a>
 
 ```csharp
@@ -15614,6 +15736,8 @@ public string Fqn { get; }
 
 
 ### DataGoogleCloudRunV2ServiceTemplateVolumesNfsOutputReference <a name="DataGoogleCloudRunV2ServiceTemplateVolumesNfsOutputReference" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateVolumesNfsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateVolumesNfsOutputReference.Initializer"></a>
 
@@ -15914,6 +16038,8 @@ public DataGoogleCloudRunV2ServiceTemplateVolumesNfs InternalValue { get; }
 
 
 ### DataGoogleCloudRunV2ServiceTemplateVolumesOutputReference <a name="DataGoogleCloudRunV2ServiceTemplateVolumesOutputReference" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateVolumesOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateVolumesOutputReference.Initializer"></a>
 
@@ -16248,6 +16374,8 @@ public DataGoogleCloudRunV2ServiceTemplateVolumes InternalValue { get; }
 
 ### DataGoogleCloudRunV2ServiceTemplateVolumesSecretItemsList <a name="DataGoogleCloudRunV2ServiceTemplateVolumesSecretItemsList" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateVolumesSecretItemsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateVolumesSecretItemsList.Initializer"></a>
 
 ```csharp
@@ -16396,6 +16524,8 @@ public string Fqn { get; }
 
 
 ### DataGoogleCloudRunV2ServiceTemplateVolumesSecretItemsOutputReference <a name="DataGoogleCloudRunV2ServiceTemplateVolumesSecretItemsOutputReference" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateVolumesSecretItemsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateVolumesSecretItemsOutputReference.Initializer"></a>
 
@@ -16697,6 +16827,8 @@ public DataGoogleCloudRunV2ServiceTemplateVolumesSecretItems InternalValue { get
 
 ### DataGoogleCloudRunV2ServiceTemplateVolumesSecretList <a name="DataGoogleCloudRunV2ServiceTemplateVolumesSecretList" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateVolumesSecretList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateVolumesSecretList.Initializer"></a>
 
 ```csharp
@@ -16845,6 +16977,8 @@ public string Fqn { get; }
 
 
 ### DataGoogleCloudRunV2ServiceTemplateVolumesSecretOutputReference <a name="DataGoogleCloudRunV2ServiceTemplateVolumesSecretOutputReference" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateVolumesSecretOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateVolumesSecretOutputReference.Initializer"></a>
 
@@ -17146,6 +17280,8 @@ public DataGoogleCloudRunV2ServiceTemplateVolumesSecret InternalValue { get; }
 
 ### DataGoogleCloudRunV2ServiceTemplateVpcAccessList <a name="DataGoogleCloudRunV2ServiceTemplateVpcAccessList" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateVpcAccessList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateVpcAccessList.Initializer"></a>
 
 ```csharp
@@ -17295,6 +17431,8 @@ public string Fqn { get; }
 
 ### DataGoogleCloudRunV2ServiceTemplateVpcAccessNetworkInterfacesList <a name="DataGoogleCloudRunV2ServiceTemplateVpcAccessNetworkInterfacesList" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateVpcAccessNetworkInterfacesList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateVpcAccessNetworkInterfacesList.Initializer"></a>
 
 ```csharp
@@ -17443,6 +17581,8 @@ public string Fqn { get; }
 
 
 ### DataGoogleCloudRunV2ServiceTemplateVpcAccessNetworkInterfacesOutputReference <a name="DataGoogleCloudRunV2ServiceTemplateVpcAccessNetworkInterfacesOutputReference" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateVpcAccessNetworkInterfacesOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateVpcAccessNetworkInterfacesOutputReference.Initializer"></a>
 
@@ -17744,6 +17884,8 @@ public DataGoogleCloudRunV2ServiceTemplateVpcAccessNetworkInterfaces InternalVal
 
 ### DataGoogleCloudRunV2ServiceTemplateVpcAccessOutputReference <a name="DataGoogleCloudRunV2ServiceTemplateVpcAccessOutputReference" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateVpcAccessOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateVpcAccessOutputReference.Initializer"></a>
 
 ```csharp
@@ -18044,6 +18186,8 @@ public DataGoogleCloudRunV2ServiceTemplateVpcAccess InternalValue { get; }
 
 ### DataGoogleCloudRunV2ServiceTemplateWorkloadIdentityConfigList <a name="DataGoogleCloudRunV2ServiceTemplateWorkloadIdentityConfigList" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateWorkloadIdentityConfigList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateWorkloadIdentityConfigList.Initializer"></a>
 
 ```csharp
@@ -18192,6 +18336,8 @@ public string Fqn { get; }
 
 
 ### DataGoogleCloudRunV2ServiceTemplateWorkloadIdentityConfigOutputReference <a name="DataGoogleCloudRunV2ServiceTemplateWorkloadIdentityConfigOutputReference" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateWorkloadIdentityConfigOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTemplateWorkloadIdentityConfigOutputReference.Initializer"></a>
 
@@ -18493,6 +18639,8 @@ public DataGoogleCloudRunV2ServiceTemplateWorkloadIdentityConfig InternalValue {
 
 ### DataGoogleCloudRunV2ServiceTrafficList <a name="DataGoogleCloudRunV2ServiceTrafficList" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTrafficList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTrafficList.Initializer"></a>
 
 ```csharp
@@ -18641,6 +18789,8 @@ public string Fqn { get; }
 
 
 ### DataGoogleCloudRunV2ServiceTrafficOutputReference <a name="DataGoogleCloudRunV2ServiceTrafficOutputReference" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTrafficOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTrafficOutputReference.Initializer"></a>
 
@@ -18953,6 +19103,8 @@ public DataGoogleCloudRunV2ServiceTraffic InternalValue { get; }
 
 ### DataGoogleCloudRunV2ServiceTrafficStatusesList <a name="DataGoogleCloudRunV2ServiceTrafficStatusesList" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTrafficStatusesList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTrafficStatusesList.Initializer"></a>
 
 ```csharp
@@ -19101,6 +19253,8 @@ public string Fqn { get; }
 
 
 ### DataGoogleCloudRunV2ServiceTrafficStatusesOutputReference <a name="DataGoogleCloudRunV2ServiceTrafficStatusesOutputReference" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTrafficStatusesOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Service.DataGoogleCloudRunV2ServiceTrafficStatusesOutputReference.Initializer"></a>
 

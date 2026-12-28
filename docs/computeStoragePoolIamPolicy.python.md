@@ -4,7 +4,9 @@
 
 ### ComputeStoragePoolIamPolicy <a name="ComputeStoragePoolIamPolicy" id="@cdktn/provider-google.computeStoragePoolIamPolicy.ComputeStoragePoolIamPolicy"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_storage_pool_iam_policy google_compute_storage_pool_iam_policy}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_storage_pool_iam_policy | google_compute_storage_pool_iam_policy}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.computeStoragePoolIamPolicy.ComputeStoragePoolIamPolicy.Initializer"></a>
 
@@ -40,11 +42,11 @@ computeStoragePoolIamPolicy.ComputeStoragePoolIamPolicy(
 | <code><a href="#@cdktn/provider-google.computeStoragePoolIamPolicy.ComputeStoragePoolIamPolicy.Initializer.parameter.lifecycle">lifecycle</a></code> | <code>cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google.computeStoragePoolIamPolicy.ComputeStoragePoolIamPolicy.Initializer.parameter.provider">provider</a></code> | <code>cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google.computeStoragePoolIamPolicy.ComputeStoragePoolIamPolicy.Initializer.parameter.provisioners">provisioners</a></code> | <code>typing.List[cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-google.computeStoragePoolIamPolicy.ComputeStoragePoolIamPolicy.Initializer.parameter.name">name</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_storage_pool_iam_policy#name ComputeStoragePoolIamPolicy#name}. |
-| <code><a href="#@cdktn/provider-google.computeStoragePoolIamPolicy.ComputeStoragePoolIamPolicy.Initializer.parameter.policyData">policy_data</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_storage_pool_iam_policy#policy_data ComputeStoragePoolIamPolicy#policy_data}. |
-| <code><a href="#@cdktn/provider-google.computeStoragePoolIamPolicy.ComputeStoragePoolIamPolicy.Initializer.parameter.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_storage_pool_iam_policy#id ComputeStoragePoolIamPolicy#id}. |
-| <code><a href="#@cdktn/provider-google.computeStoragePoolIamPolicy.ComputeStoragePoolIamPolicy.Initializer.parameter.project">project</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_storage_pool_iam_policy#project ComputeStoragePoolIamPolicy#project}. |
-| <code><a href="#@cdktn/provider-google.computeStoragePoolIamPolicy.ComputeStoragePoolIamPolicy.Initializer.parameter.zone">zone</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_storage_pool_iam_policy#zone ComputeStoragePoolIamPolicy#zone}. |
+| <code><a href="#@cdktn/provider-google.computeStoragePoolIamPolicy.ComputeStoragePoolIamPolicy.Initializer.parameter.name">name</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_storage_pool_iam_policy#name \| ComputeStoragePoolIamPolicy#name}. |
+| <code><a href="#@cdktn/provider-google.computeStoragePoolIamPolicy.ComputeStoragePoolIamPolicy.Initializer.parameter.policyData">policy_data</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_storage_pool_iam_policy#policy_data \| ComputeStoragePoolIamPolicy#policy_data}. |
+| <code><a href="#@cdktn/provider-google.computeStoragePoolIamPolicy.ComputeStoragePoolIamPolicy.Initializer.parameter.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_storage_pool_iam_policy#id \| ComputeStoragePoolIamPolicy#id}. |
+| <code><a href="#@cdktn/provider-google.computeStoragePoolIamPolicy.ComputeStoragePoolIamPolicy.Initializer.parameter.project">project</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_storage_pool_iam_policy#project \| ComputeStoragePoolIamPolicy#project}. |
+| <code><a href="#@cdktn/provider-google.computeStoragePoolIamPolicy.ComputeStoragePoolIamPolicy.Initializer.parameter.zone">zone</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_storage_pool_iam_policy#zone \| ComputeStoragePoolIamPolicy#zone}. |
 
 ---
 
@@ -112,7 +114,7 @@ Must be unique amongst siblings in the same scope
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_storage_pool_iam_policy#name ComputeStoragePoolIamPolicy#name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_storage_pool_iam_policy#name | ComputeStoragePoolIamPolicy#name}.
 
 ---
 
@@ -120,7 +122,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_storage_pool_iam_policy#policy_data ComputeStoragePoolIamPolicy#policy_data}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_storage_pool_iam_policy#policy_data | ComputeStoragePoolIamPolicy#policy_data}.
 
 ---
 
@@ -128,7 +130,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_storage_pool_iam_policy#id ComputeStoragePoolIamPolicy#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_storage_pool_iam_policy#id | ComputeStoragePoolIamPolicy#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -139,7 +141,7 @@ If you experience problems setting this value it might not be settable. Please t
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_storage_pool_iam_policy#project ComputeStoragePoolIamPolicy#project}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_storage_pool_iam_policy#project | ComputeStoragePoolIamPolicy#project}.
 
 ---
 
@@ -147,7 +149,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_storage_pool_iam_policy#zone ComputeStoragePoolIamPolicy#zone}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_storage_pool_iam_policy#zone | ComputeStoragePoolIamPolicy#zone}.
 
 ---
 
@@ -704,7 +706,7 @@ The construct id used in the generated config for the ComputeStoragePoolIamPolic
 
 The id of the existing ComputeStoragePoolIamPolicy that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_storage_pool_iam_policy#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_storage_pool_iam_policy#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1054,11 +1056,11 @@ computeStoragePoolIamPolicy.ComputeStoragePoolIamPolicyConfig(
 | <code><a href="#@cdktn/provider-google.computeStoragePoolIamPolicy.ComputeStoragePoolIamPolicyConfig.property.lifecycle">lifecycle</a></code> | <code>cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google.computeStoragePoolIamPolicy.ComputeStoragePoolIamPolicyConfig.property.provider">provider</a></code> | <code>cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google.computeStoragePoolIamPolicy.ComputeStoragePoolIamPolicyConfig.property.provisioners">provisioners</a></code> | <code>typing.List[cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-google.computeStoragePoolIamPolicy.ComputeStoragePoolIamPolicyConfig.property.name">name</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_storage_pool_iam_policy#name ComputeStoragePoolIamPolicy#name}. |
-| <code><a href="#@cdktn/provider-google.computeStoragePoolIamPolicy.ComputeStoragePoolIamPolicyConfig.property.policyData">policy_data</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_storage_pool_iam_policy#policy_data ComputeStoragePoolIamPolicy#policy_data}. |
-| <code><a href="#@cdktn/provider-google.computeStoragePoolIamPolicy.ComputeStoragePoolIamPolicyConfig.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_storage_pool_iam_policy#id ComputeStoragePoolIamPolicy#id}. |
-| <code><a href="#@cdktn/provider-google.computeStoragePoolIamPolicy.ComputeStoragePoolIamPolicyConfig.property.project">project</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_storage_pool_iam_policy#project ComputeStoragePoolIamPolicy#project}. |
-| <code><a href="#@cdktn/provider-google.computeStoragePoolIamPolicy.ComputeStoragePoolIamPolicyConfig.property.zone">zone</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_storage_pool_iam_policy#zone ComputeStoragePoolIamPolicy#zone}. |
+| <code><a href="#@cdktn/provider-google.computeStoragePoolIamPolicy.ComputeStoragePoolIamPolicyConfig.property.name">name</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_storage_pool_iam_policy#name \| ComputeStoragePoolIamPolicy#name}. |
+| <code><a href="#@cdktn/provider-google.computeStoragePoolIamPolicy.ComputeStoragePoolIamPolicyConfig.property.policyData">policy_data</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_storage_pool_iam_policy#policy_data \| ComputeStoragePoolIamPolicy#policy_data}. |
+| <code><a href="#@cdktn/provider-google.computeStoragePoolIamPolicy.ComputeStoragePoolIamPolicyConfig.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_storage_pool_iam_policy#id \| ComputeStoragePoolIamPolicy#id}. |
+| <code><a href="#@cdktn/provider-google.computeStoragePoolIamPolicy.ComputeStoragePoolIamPolicyConfig.property.project">project</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_storage_pool_iam_policy#project \| ComputeStoragePoolIamPolicy#project}. |
+| <code><a href="#@cdktn/provider-google.computeStoragePoolIamPolicy.ComputeStoragePoolIamPolicyConfig.property.zone">zone</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_storage_pool_iam_policy#zone \| ComputeStoragePoolIamPolicy#zone}. |
 
 ---
 
@@ -1140,7 +1142,7 @@ name: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_storage_pool_iam_policy#name ComputeStoragePoolIamPolicy#name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_storage_pool_iam_policy#name | ComputeStoragePoolIamPolicy#name}.
 
 ---
 
@@ -1152,7 +1154,7 @@ policy_data: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_storage_pool_iam_policy#policy_data ComputeStoragePoolIamPolicy#policy_data}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_storage_pool_iam_policy#policy_data | ComputeStoragePoolIamPolicy#policy_data}.
 
 ---
 
@@ -1164,7 +1166,7 @@ id: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_storage_pool_iam_policy#id ComputeStoragePoolIamPolicy#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_storage_pool_iam_policy#id | ComputeStoragePoolIamPolicy#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1179,7 +1181,7 @@ project: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_storage_pool_iam_policy#project ComputeStoragePoolIamPolicy#project}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_storage_pool_iam_policy#project | ComputeStoragePoolIamPolicy#project}.
 
 ---
 
@@ -1191,7 +1193,7 @@ zone: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_storage_pool_iam_policy#zone ComputeStoragePoolIamPolicy#zone}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_storage_pool_iam_policy#zone | ComputeStoragePoolIamPolicy#zone}.
 
 ---
 

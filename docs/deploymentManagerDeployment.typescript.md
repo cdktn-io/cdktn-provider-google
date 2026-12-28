@@ -4,7 +4,9 @@
 
 ### DeploymentManagerDeployment <a name="DeploymentManagerDeployment" id="@cdktn/provider-google.deploymentManagerDeployment.DeploymentManagerDeployment"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/deployment_manager_deployment google_deployment_manager_deployment}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/deployment_manager_deployment | google_deployment_manager_deployment}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.deploymentManagerDeployment.DeploymentManagerDeployment.Initializer"></a>
 
@@ -626,7 +628,7 @@ The construct id used in the generated config for the DeploymentManagerDeploymen
 
 The id of the existing DeploymentManagerDeployment that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/deployment_manager_deployment#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/deployment_manager_deployment#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1123,10 +1125,10 @@ const deploymentManagerDeploymentConfig: deploymentManagerDeployment.DeploymentM
 | <code><a href="#@cdktn/provider-google.deploymentManagerDeployment.DeploymentManagerDeploymentConfig.property.deletePolicy">deletePolicy</a></code> | <code>string</code> | Set the policy to use for deleting new resources on update/delete. |
 | <code><a href="#@cdktn/provider-google.deploymentManagerDeployment.DeploymentManagerDeploymentConfig.property.deletionPolicy">deletionPolicy</a></code> | <code>string</code> | Whether Terraform will be prevented from destroying the instance. |
 | <code><a href="#@cdktn/provider-google.deploymentManagerDeployment.DeploymentManagerDeploymentConfig.property.description">description</a></code> | <code>string</code> | Optional user-provided description of deployment. |
-| <code><a href="#@cdktn/provider-google.deploymentManagerDeployment.DeploymentManagerDeploymentConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/deployment_manager_deployment#id DeploymentManagerDeployment#id}. |
+| <code><a href="#@cdktn/provider-google.deploymentManagerDeployment.DeploymentManagerDeploymentConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/deployment_manager_deployment#id \| DeploymentManagerDeployment#id}. |
 | <code><a href="#@cdktn/provider-google.deploymentManagerDeployment.DeploymentManagerDeploymentConfig.property.labels">labels</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-google.deploymentManagerDeployment.DeploymentManagerDeploymentLabels">DeploymentManagerDeploymentLabels</a>[]</code> | labels block. |
 | <code><a href="#@cdktn/provider-google.deploymentManagerDeployment.DeploymentManagerDeploymentConfig.property.preview">preview</a></code> | <code>boolean \| cdktn.IResolvable</code> | If set to true, a deployment is created with "shell" resources that are not actually instantiated. |
-| <code><a href="#@cdktn/provider-google.deploymentManagerDeployment.DeploymentManagerDeploymentConfig.property.project">project</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/deployment_manager_deployment#project DeploymentManagerDeployment#project}. |
+| <code><a href="#@cdktn/provider-google.deploymentManagerDeployment.DeploymentManagerDeploymentConfig.property.project">project</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/deployment_manager_deployment#project \| DeploymentManagerDeployment#project}. |
 | <code><a href="#@cdktn/provider-google.deploymentManagerDeployment.DeploymentManagerDeploymentConfig.property.timeouts">timeouts</a></code> | <code><a href="#@cdktn/provider-google.deploymentManagerDeployment.DeploymentManagerDeploymentTimeouts">DeploymentManagerDeploymentTimeouts</a></code> | timeouts block. |
 
 ---
@@ -1211,7 +1213,7 @@ public readonly name: string;
 
 Unique name for the deployment.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/deployment_manager_deployment#name DeploymentManagerDeployment#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/deployment_manager_deployment#name | DeploymentManagerDeployment#name}
 
 ---
 
@@ -1225,7 +1227,7 @@ public readonly target: DeploymentManagerDeploymentTarget;
 
 target block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/deployment_manager_deployment#target DeploymentManagerDeployment#target}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/deployment_manager_deployment#target | DeploymentManagerDeployment#target}
 
 ---
 
@@ -1245,7 +1247,7 @@ create and update. Valid values are 'CREATE_OR_ACQUIRE' (default) or
 the deployment will fail. Note that updating this field does not
 actually affect the deployment, just how it is updated. Default value: "CREATE_OR_ACQUIRE" Possible values: ["ACQUIRE", "CREATE_OR_ACQUIRE"]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/deployment_manager_deployment#create_policy DeploymentManagerDeployment#create_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/deployment_manager_deployment#create_policy | DeploymentManagerDeployment#create_policy}
 
 ---
 
@@ -1265,7 +1267,7 @@ resource is deleted after removal from Deployment Manager. If
 and is not actually deleted. Note that updating this field does not
 actually change the deployment, just how it is updated. Default value: "DELETE" Possible values: ["ABANDON", "DELETE"]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/deployment_manager_deployment#delete_policy DeploymentManagerDeployment#delete_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/deployment_manager_deployment#delete_policy | DeploymentManagerDeployment#delete_policy}
 
 ---
 
@@ -1287,7 +1289,7 @@ management without updating or deleting the resource in the API.
 When set to "DELETE", deleting the resource is allowed.
 
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/deployment_manager_deployment#deletion_policy DeploymentManagerDeployment#deletion_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/deployment_manager_deployment#deletion_policy | DeploymentManagerDeployment#deletion_policy}
 
 ---
 
@@ -1301,7 +1303,7 @@ public readonly description: string;
 
 Optional user-provided description of deployment.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/deployment_manager_deployment#description DeploymentManagerDeployment#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/deployment_manager_deployment#description | DeploymentManagerDeployment#description}
 
 ---
 
@@ -1313,7 +1315,7 @@ public readonly id: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/deployment_manager_deployment#id DeploymentManagerDeployment#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/deployment_manager_deployment#id | DeploymentManagerDeployment#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1330,7 +1332,7 @@ public readonly labels: IResolvable | DeploymentManagerDeploymentLabels[];
 
 labels block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/deployment_manager_deployment#labels DeploymentManagerDeployment#labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/deployment_manager_deployment#labels | DeploymentManagerDeployment#labels}
 
 ---
 
@@ -1352,7 +1354,7 @@ of a deployment in preview (unless updating to preview=false). Thus,
 Terraform will force-recreate deployments if either preview is updated
 to true or if other fields are updated while preview is true.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/deployment_manager_deployment#preview DeploymentManagerDeployment#preview}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/deployment_manager_deployment#preview | DeploymentManagerDeployment#preview}
 
 ---
 
@@ -1364,7 +1366,7 @@ public readonly project: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/deployment_manager_deployment#project DeploymentManagerDeployment#project}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/deployment_manager_deployment#project | DeploymentManagerDeployment#project}.
 
 ---
 
@@ -1378,7 +1380,7 @@ public readonly timeouts: DeploymentManagerDeploymentTimeouts;
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/deployment_manager_deployment#timeouts DeploymentManagerDeployment#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/deployment_manager_deployment#timeouts | DeploymentManagerDeployment#timeouts}
 
 ---
 
@@ -1411,7 +1413,7 @@ public readonly key: string;
 
 Key for label.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/deployment_manager_deployment#key DeploymentManagerDeployment#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/deployment_manager_deployment#key | DeploymentManagerDeployment#key}
 
 ---
 
@@ -1425,7 +1427,7 @@ public readonly value: string;
 
 Value of label.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/deployment_manager_deployment#value DeploymentManagerDeployment#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/deployment_manager_deployment#value | DeploymentManagerDeployment#value}
 
 ---
 
@@ -1458,7 +1460,7 @@ public readonly config: DeploymentManagerDeploymentTargetConfig;
 
 config block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/deployment_manager_deployment#config DeploymentManagerDeployment#config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/deployment_manager_deployment#config | DeploymentManagerDeployment#config}
 
 ---
 
@@ -1472,7 +1474,7 @@ public readonly imports: IResolvable | DeploymentManagerDeploymentTargetImports[
 
 imports block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/deployment_manager_deployment#imports DeploymentManagerDeployment#imports}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/deployment_manager_deployment#imports | DeploymentManagerDeployment#imports}
 
 ---
 
@@ -1504,7 +1506,7 @@ public readonly content: string;
 
 The full YAML contents of your configuration file.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/deployment_manager_deployment#content DeploymentManagerDeployment#content}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/deployment_manager_deployment#content | DeploymentManagerDeployment#content}
 
 ---
 
@@ -1537,7 +1539,7 @@ public readonly content: string;
 
 The full contents of the template that you want to import.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/deployment_manager_deployment#content DeploymentManagerDeployment#content}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/deployment_manager_deployment#content | DeploymentManagerDeployment#content}
 
 ---
 
@@ -1551,7 +1553,7 @@ public readonly name: string;
 
 The name of the template to import, as declared in the YAML configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/deployment_manager_deployment#name DeploymentManagerDeployment#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/deployment_manager_deployment#name | DeploymentManagerDeployment#name}
 
 ---
 
@@ -1569,9 +1571,9 @@ const deploymentManagerDeploymentTimeouts: deploymentManagerDeployment.Deploymen
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-google.deploymentManagerDeployment.DeploymentManagerDeploymentTimeouts.property.create">create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/deployment_manager_deployment#create DeploymentManagerDeployment#create}. |
-| <code><a href="#@cdktn/provider-google.deploymentManagerDeployment.DeploymentManagerDeploymentTimeouts.property.delete">delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/deployment_manager_deployment#delete DeploymentManagerDeployment#delete}. |
-| <code><a href="#@cdktn/provider-google.deploymentManagerDeployment.DeploymentManagerDeploymentTimeouts.property.update">update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/deployment_manager_deployment#update DeploymentManagerDeployment#update}. |
+| <code><a href="#@cdktn/provider-google.deploymentManagerDeployment.DeploymentManagerDeploymentTimeouts.property.create">create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/deployment_manager_deployment#create \| DeploymentManagerDeployment#create}. |
+| <code><a href="#@cdktn/provider-google.deploymentManagerDeployment.DeploymentManagerDeploymentTimeouts.property.delete">delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/deployment_manager_deployment#delete \| DeploymentManagerDeployment#delete}. |
+| <code><a href="#@cdktn/provider-google.deploymentManagerDeployment.DeploymentManagerDeploymentTimeouts.property.update">update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/deployment_manager_deployment#update \| DeploymentManagerDeployment#update}. |
 
 ---
 
@@ -1583,7 +1585,7 @@ public readonly create: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/deployment_manager_deployment#create DeploymentManagerDeployment#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/deployment_manager_deployment#create | DeploymentManagerDeployment#create}.
 
 ---
 
@@ -1595,7 +1597,7 @@ public readonly delete: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/deployment_manager_deployment#delete DeploymentManagerDeployment#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/deployment_manager_deployment#delete | DeploymentManagerDeployment#delete}.
 
 ---
 
@@ -1607,13 +1609,15 @@ public readonly update: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/deployment_manager_deployment#update DeploymentManagerDeployment#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/deployment_manager_deployment#update | DeploymentManagerDeployment#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DeploymentManagerDeploymentLabelsList <a name="DeploymentManagerDeploymentLabelsList" id="@cdktn/provider-google.deploymentManagerDeployment.DeploymentManagerDeploymentLabelsList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.deploymentManagerDeployment.DeploymentManagerDeploymentLabelsList.Initializer"></a>
 
@@ -1774,6 +1778,8 @@ public readonly internalValue: IResolvable | DeploymentManagerDeploymentLabels[]
 
 
 ### DeploymentManagerDeploymentLabelsOutputReference <a name="DeploymentManagerDeploymentLabelsOutputReference" id="@cdktn/provider-google.deploymentManagerDeployment.DeploymentManagerDeploymentLabelsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.deploymentManagerDeployment.DeploymentManagerDeploymentLabelsOutputReference.Initializer"></a>
 
@@ -2100,6 +2106,8 @@ public readonly internalValue: IResolvable | DeploymentManagerDeploymentLabels;
 
 ### DeploymentManagerDeploymentTargetConfigOutputReference <a name="DeploymentManagerDeploymentTargetConfigOutputReference" id="@cdktn/provider-google.deploymentManagerDeployment.DeploymentManagerDeploymentTargetConfigOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.deploymentManagerDeployment.DeploymentManagerDeploymentTargetConfigOutputReference.Initializer"></a>
 
 ```typescript
@@ -2371,6 +2379,8 @@ public readonly internalValue: DeploymentManagerDeploymentTargetConfig;
 
 ### DeploymentManagerDeploymentTargetImportsList <a name="DeploymentManagerDeploymentTargetImportsList" id="@cdktn/provider-google.deploymentManagerDeployment.DeploymentManagerDeploymentTargetImportsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.deploymentManagerDeployment.DeploymentManagerDeploymentTargetImportsList.Initializer"></a>
 
 ```typescript
@@ -2530,6 +2540,8 @@ public readonly internalValue: IResolvable | DeploymentManagerDeploymentTargetIm
 
 
 ### DeploymentManagerDeploymentTargetImportsOutputReference <a name="DeploymentManagerDeploymentTargetImportsOutputReference" id="@cdktn/provider-google.deploymentManagerDeployment.DeploymentManagerDeploymentTargetImportsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.deploymentManagerDeployment.DeploymentManagerDeploymentTargetImportsOutputReference.Initializer"></a>
 
@@ -2856,6 +2868,8 @@ public readonly internalValue: IResolvable | DeploymentManagerDeploymentTargetIm
 
 ### DeploymentManagerDeploymentTargetOutputReference <a name="DeploymentManagerDeploymentTargetOutputReference" id="@cdktn/provider-google.deploymentManagerDeployment.DeploymentManagerDeploymentTargetOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.deploymentManagerDeployment.DeploymentManagerDeploymentTargetOutputReference.Initializer"></a>
 
 ```typescript
@@ -3181,6 +3195,8 @@ public readonly internalValue: DeploymentManagerDeploymentTarget;
 
 
 ### DeploymentManagerDeploymentTimeoutsOutputReference <a name="DeploymentManagerDeploymentTimeoutsOutputReference" id="@cdktn/provider-google.deploymentManagerDeployment.DeploymentManagerDeploymentTimeoutsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.deploymentManagerDeployment.DeploymentManagerDeploymentTimeoutsOutputReference.Initializer"></a>
 

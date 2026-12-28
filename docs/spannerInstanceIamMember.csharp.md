@@ -4,7 +4,9 @@
 
 ### SpannerInstanceIamMember <a name="SpannerInstanceIamMember" id="@cdktn/provider-google.spannerInstanceIamMember.SpannerInstanceIamMember"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/spanner_instance_iam_member google_spanner_instance_iam_member}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/spanner_instance_iam_member | google_spanner_instance_iam_member}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.spannerInstanceIamMember.SpannerInstanceIamMember.Initializer"></a>
 
@@ -558,7 +560,7 @@ The construct id used in the generated config for the SpannerInstanceIamMember t
 
 The id of the existing SpannerInstanceIamMember that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/spanner_instance_iam_member#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/spanner_instance_iam_member#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -914,9 +916,9 @@ new SpannerInstanceIamMemberCondition {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-google.spannerInstanceIamMember.SpannerInstanceIamMemberCondition.property.expression">Expression</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/spanner_instance_iam_member#expression SpannerInstanceIamMember#expression}. |
-| <code><a href="#@cdktn/provider-google.spannerInstanceIamMember.SpannerInstanceIamMemberCondition.property.title">Title</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/spanner_instance_iam_member#title SpannerInstanceIamMember#title}. |
-| <code><a href="#@cdktn/provider-google.spannerInstanceIamMember.SpannerInstanceIamMemberCondition.property.description">Description</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/spanner_instance_iam_member#description SpannerInstanceIamMember#description}. |
+| <code><a href="#@cdktn/provider-google.spannerInstanceIamMember.SpannerInstanceIamMemberCondition.property.expression">Expression</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/spanner_instance_iam_member#expression \| SpannerInstanceIamMember#expression}. |
+| <code><a href="#@cdktn/provider-google.spannerInstanceIamMember.SpannerInstanceIamMemberCondition.property.title">Title</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/spanner_instance_iam_member#title \| SpannerInstanceIamMember#title}. |
+| <code><a href="#@cdktn/provider-google.spannerInstanceIamMember.SpannerInstanceIamMemberCondition.property.description">Description</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/spanner_instance_iam_member#description \| SpannerInstanceIamMember#description}. |
 
 ---
 
@@ -928,7 +930,7 @@ public string Expression { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/spanner_instance_iam_member#expression SpannerInstanceIamMember#expression}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/spanner_instance_iam_member#expression | SpannerInstanceIamMember#expression}.
 
 ---
 
@@ -940,7 +942,7 @@ public string Title { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/spanner_instance_iam_member#title SpannerInstanceIamMember#title}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/spanner_instance_iam_member#title | SpannerInstanceIamMember#title}.
 
 ---
 
@@ -952,7 +954,7 @@ public string Description { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/spanner_instance_iam_member#description SpannerInstanceIamMember#description}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/spanner_instance_iam_member#description | SpannerInstanceIamMember#description}.
 
 ---
 
@@ -991,12 +993,12 @@ new SpannerInstanceIamMemberConfig {
 | <code><a href="#@cdktn/provider-google.spannerInstanceIamMember.SpannerInstanceIamMemberConfig.property.lifecycle">Lifecycle</a></code> | <code>Io.Cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google.spannerInstanceIamMember.SpannerInstanceIamMemberConfig.property.provider">Provider</a></code> | <code>Io.Cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google.spannerInstanceIamMember.SpannerInstanceIamMemberConfig.property.provisioners">Provisioners</a></code> | <code>Io.Cdktn.FileProvisioner\|Io.Cdktn.LocalExecProvisioner\|Io.Cdktn.RemoteExecProvisioner[]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-google.spannerInstanceIamMember.SpannerInstanceIamMemberConfig.property.instance">Instance</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/spanner_instance_iam_member#instance SpannerInstanceIamMember#instance}. |
-| <code><a href="#@cdktn/provider-google.spannerInstanceIamMember.SpannerInstanceIamMemberConfig.property.member">Member</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/spanner_instance_iam_member#member SpannerInstanceIamMember#member}. |
-| <code><a href="#@cdktn/provider-google.spannerInstanceIamMember.SpannerInstanceIamMemberConfig.property.role">Role</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/spanner_instance_iam_member#role SpannerInstanceIamMember#role}. |
+| <code><a href="#@cdktn/provider-google.spannerInstanceIamMember.SpannerInstanceIamMemberConfig.property.instance">Instance</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/spanner_instance_iam_member#instance \| SpannerInstanceIamMember#instance}. |
+| <code><a href="#@cdktn/provider-google.spannerInstanceIamMember.SpannerInstanceIamMemberConfig.property.member">Member</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/spanner_instance_iam_member#member \| SpannerInstanceIamMember#member}. |
+| <code><a href="#@cdktn/provider-google.spannerInstanceIamMember.SpannerInstanceIamMemberConfig.property.role">Role</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/spanner_instance_iam_member#role \| SpannerInstanceIamMember#role}. |
 | <code><a href="#@cdktn/provider-google.spannerInstanceIamMember.SpannerInstanceIamMemberConfig.property.condition">Condition</a></code> | <code><a href="#@cdktn/provider-google.spannerInstanceIamMember.SpannerInstanceIamMemberCondition">SpannerInstanceIamMemberCondition</a></code> | condition block. |
-| <code><a href="#@cdktn/provider-google.spannerInstanceIamMember.SpannerInstanceIamMemberConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/spanner_instance_iam_member#id SpannerInstanceIamMember#id}. |
-| <code><a href="#@cdktn/provider-google.spannerInstanceIamMember.SpannerInstanceIamMemberConfig.property.project">Project</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/spanner_instance_iam_member#project SpannerInstanceIamMember#project}. |
+| <code><a href="#@cdktn/provider-google.spannerInstanceIamMember.SpannerInstanceIamMemberConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/spanner_instance_iam_member#id \| SpannerInstanceIamMember#id}. |
+| <code><a href="#@cdktn/provider-google.spannerInstanceIamMember.SpannerInstanceIamMemberConfig.property.project">Project</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/spanner_instance_iam_member#project \| SpannerInstanceIamMember#project}. |
 
 ---
 
@@ -1078,7 +1080,7 @@ public string Instance { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/spanner_instance_iam_member#instance SpannerInstanceIamMember#instance}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/spanner_instance_iam_member#instance | SpannerInstanceIamMember#instance}.
 
 ---
 
@@ -1090,7 +1092,7 @@ public string Member { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/spanner_instance_iam_member#member SpannerInstanceIamMember#member}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/spanner_instance_iam_member#member | SpannerInstanceIamMember#member}.
 
 ---
 
@@ -1102,7 +1104,7 @@ public string Role { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/spanner_instance_iam_member#role SpannerInstanceIamMember#role}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/spanner_instance_iam_member#role | SpannerInstanceIamMember#role}.
 
 ---
 
@@ -1116,7 +1118,7 @@ public SpannerInstanceIamMemberCondition Condition { get; set; }
 
 condition block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/spanner_instance_iam_member#condition SpannerInstanceIamMember#condition}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/spanner_instance_iam_member#condition | SpannerInstanceIamMember#condition}
 
 ---
 
@@ -1128,7 +1130,7 @@ public string Id { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/spanner_instance_iam_member#id SpannerInstanceIamMember#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/spanner_instance_iam_member#id | SpannerInstanceIamMember#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1143,13 +1145,15 @@ public string Project { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/spanner_instance_iam_member#project SpannerInstanceIamMember#project}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/spanner_instance_iam_member#project | SpannerInstanceIamMember#project}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### SpannerInstanceIamMemberConditionOutputReference <a name="SpannerInstanceIamMemberConditionOutputReference" id="@cdktn/provider-google.spannerInstanceIamMember.SpannerInstanceIamMemberConditionOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.spannerInstanceIamMember.SpannerInstanceIamMemberConditionOutputReference.Initializer"></a>
 

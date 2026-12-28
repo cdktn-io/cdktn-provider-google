@@ -4,7 +4,9 @@
 
 ### DataGoogleDesignCenterSpaceIamPolicy <a name="DataGoogleDesignCenterSpaceIamPolicy" id="@cdktn/provider-google.dataGoogleDesignCenterSpaceIamPolicy.DataGoogleDesignCenterSpaceIamPolicy"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/design_center_space_iam_policy google_design_center_space_iam_policy}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/design_center_space_iam_policy | google_design_center_space_iam_policy}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleDesignCenterSpaceIamPolicy.DataGoogleDesignCenterSpaceIamPolicy.Initializer"></a>
 
@@ -37,10 +39,10 @@ DataGoogleDesignCenterSpaceIamPolicy.Builder.create(Construct scope, java.lang.S
 | <code><a href="#@cdktn/provider-google.dataGoogleDesignCenterSpaceIamPolicy.DataGoogleDesignCenterSpaceIamPolicy.Initializer.parameter.lifecycle">lifecycle</a></code> | <code>io.cdktn.cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google.dataGoogleDesignCenterSpaceIamPolicy.DataGoogleDesignCenterSpaceIamPolicy.Initializer.parameter.provider">provider</a></code> | <code>io.cdktn.cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google.dataGoogleDesignCenterSpaceIamPolicy.DataGoogleDesignCenterSpaceIamPolicy.Initializer.parameter.provisioners">provisioners</a></code> | <code>java.util.List<io.cdktn.cdktn.FileProvisioner\|io.cdktn.cdktn.LocalExecProvisioner\|io.cdktn.cdktn.RemoteExecProvisioner></code> | *No description.* |
-| <code><a href="#@cdktn/provider-google.dataGoogleDesignCenterSpaceIamPolicy.DataGoogleDesignCenterSpaceIamPolicy.Initializer.parameter.spaceId">spaceId</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/design_center_space_iam_policy#space_id DataGoogleDesignCenterSpaceIamPolicy#space_id}. |
-| <code><a href="#@cdktn/provider-google.dataGoogleDesignCenterSpaceIamPolicy.DataGoogleDesignCenterSpaceIamPolicy.Initializer.parameter.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/design_center_space_iam_policy#id DataGoogleDesignCenterSpaceIamPolicy#id}. |
-| <code><a href="#@cdktn/provider-google.dataGoogleDesignCenterSpaceIamPolicy.DataGoogleDesignCenterSpaceIamPolicy.Initializer.parameter.location">location</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/design_center_space_iam_policy#location DataGoogleDesignCenterSpaceIamPolicy#location}. |
-| <code><a href="#@cdktn/provider-google.dataGoogleDesignCenterSpaceIamPolicy.DataGoogleDesignCenterSpaceIamPolicy.Initializer.parameter.project">project</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/design_center_space_iam_policy#project DataGoogleDesignCenterSpaceIamPolicy#project}. |
+| <code><a href="#@cdktn/provider-google.dataGoogleDesignCenterSpaceIamPolicy.DataGoogleDesignCenterSpaceIamPolicy.Initializer.parameter.spaceId">spaceId</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/design_center_space_iam_policy#space_id \| DataGoogleDesignCenterSpaceIamPolicy#space_id}. |
+| <code><a href="#@cdktn/provider-google.dataGoogleDesignCenterSpaceIamPolicy.DataGoogleDesignCenterSpaceIamPolicy.Initializer.parameter.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/design_center_space_iam_policy#id \| DataGoogleDesignCenterSpaceIamPolicy#id}. |
+| <code><a href="#@cdktn/provider-google.dataGoogleDesignCenterSpaceIamPolicy.DataGoogleDesignCenterSpaceIamPolicy.Initializer.parameter.location">location</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/design_center_space_iam_policy#location \| DataGoogleDesignCenterSpaceIamPolicy#location}. |
+| <code><a href="#@cdktn/provider-google.dataGoogleDesignCenterSpaceIamPolicy.DataGoogleDesignCenterSpaceIamPolicy.Initializer.parameter.project">project</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/design_center_space_iam_policy#project \| DataGoogleDesignCenterSpaceIamPolicy#project}. |
 
 ---
 
@@ -108,7 +110,7 @@ Must be unique amongst siblings in the same scope
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/design_center_space_iam_policy#space_id DataGoogleDesignCenterSpaceIamPolicy#space_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/design_center_space_iam_policy#space_id | DataGoogleDesignCenterSpaceIamPolicy#space_id}.
 
 ---
 
@@ -116,7 +118,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/design_center_space_iam_policy#id DataGoogleDesignCenterSpaceIamPolicy#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/design_center_space_iam_policy#id | DataGoogleDesignCenterSpaceIamPolicy#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -127,7 +129,7 @@ If you experience problems setting this value it might not be settable. Please t
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/design_center_space_iam_policy#location DataGoogleDesignCenterSpaceIamPolicy#location}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/design_center_space_iam_policy#location | DataGoogleDesignCenterSpaceIamPolicy#location}.
 
 ---
 
@@ -135,7 +137,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/design_center_space_iam_policy#project DataGoogleDesignCenterSpaceIamPolicy#project}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/design_center_space_iam_policy#project | DataGoogleDesignCenterSpaceIamPolicy#project}.
 
 ---
 
@@ -536,7 +538,7 @@ The construct id used in the generated config for the DataGoogleDesignCenterSpac
 
 The id of the existing DataGoogleDesignCenterSpaceIamPolicy that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/design_center_space_iam_policy#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/design_center_space_iam_policy#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -852,10 +854,10 @@ DataGoogleDesignCenterSpaceIamPolicyConfig.builder()
 | <code><a href="#@cdktn/provider-google.dataGoogleDesignCenterSpaceIamPolicy.DataGoogleDesignCenterSpaceIamPolicyConfig.property.lifecycle">lifecycle</a></code> | <code>io.cdktn.cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google.dataGoogleDesignCenterSpaceIamPolicy.DataGoogleDesignCenterSpaceIamPolicyConfig.property.provider">provider</a></code> | <code>io.cdktn.cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google.dataGoogleDesignCenterSpaceIamPolicy.DataGoogleDesignCenterSpaceIamPolicyConfig.property.provisioners">provisioners</a></code> | <code>java.util.List<io.cdktn.cdktn.FileProvisioner\|io.cdktn.cdktn.LocalExecProvisioner\|io.cdktn.cdktn.RemoteExecProvisioner></code> | *No description.* |
-| <code><a href="#@cdktn/provider-google.dataGoogleDesignCenterSpaceIamPolicy.DataGoogleDesignCenterSpaceIamPolicyConfig.property.spaceId">spaceId</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/design_center_space_iam_policy#space_id DataGoogleDesignCenterSpaceIamPolicy#space_id}. |
-| <code><a href="#@cdktn/provider-google.dataGoogleDesignCenterSpaceIamPolicy.DataGoogleDesignCenterSpaceIamPolicyConfig.property.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/design_center_space_iam_policy#id DataGoogleDesignCenterSpaceIamPolicy#id}. |
-| <code><a href="#@cdktn/provider-google.dataGoogleDesignCenterSpaceIamPolicy.DataGoogleDesignCenterSpaceIamPolicyConfig.property.location">location</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/design_center_space_iam_policy#location DataGoogleDesignCenterSpaceIamPolicy#location}. |
-| <code><a href="#@cdktn/provider-google.dataGoogleDesignCenterSpaceIamPolicy.DataGoogleDesignCenterSpaceIamPolicyConfig.property.project">project</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/design_center_space_iam_policy#project DataGoogleDesignCenterSpaceIamPolicy#project}. |
+| <code><a href="#@cdktn/provider-google.dataGoogleDesignCenterSpaceIamPolicy.DataGoogleDesignCenterSpaceIamPolicyConfig.property.spaceId">spaceId</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/design_center_space_iam_policy#space_id \| DataGoogleDesignCenterSpaceIamPolicy#space_id}. |
+| <code><a href="#@cdktn/provider-google.dataGoogleDesignCenterSpaceIamPolicy.DataGoogleDesignCenterSpaceIamPolicyConfig.property.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/design_center_space_iam_policy#id \| DataGoogleDesignCenterSpaceIamPolicy#id}. |
+| <code><a href="#@cdktn/provider-google.dataGoogleDesignCenterSpaceIamPolicy.DataGoogleDesignCenterSpaceIamPolicyConfig.property.location">location</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/design_center_space_iam_policy#location \| DataGoogleDesignCenterSpaceIamPolicy#location}. |
+| <code><a href="#@cdktn/provider-google.dataGoogleDesignCenterSpaceIamPolicy.DataGoogleDesignCenterSpaceIamPolicyConfig.property.project">project</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/design_center_space_iam_policy#project \| DataGoogleDesignCenterSpaceIamPolicy#project}. |
 
 ---
 
@@ -937,7 +939,7 @@ public java.lang.String getSpaceId();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/design_center_space_iam_policy#space_id DataGoogleDesignCenterSpaceIamPolicy#space_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/design_center_space_iam_policy#space_id | DataGoogleDesignCenterSpaceIamPolicy#space_id}.
 
 ---
 
@@ -949,7 +951,7 @@ public java.lang.String getId();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/design_center_space_iam_policy#id DataGoogleDesignCenterSpaceIamPolicy#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/design_center_space_iam_policy#id | DataGoogleDesignCenterSpaceIamPolicy#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -964,7 +966,7 @@ public java.lang.String getLocation();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/design_center_space_iam_policy#location DataGoogleDesignCenterSpaceIamPolicy#location}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/design_center_space_iam_policy#location | DataGoogleDesignCenterSpaceIamPolicy#location}.
 
 ---
 
@@ -976,7 +978,7 @@ public java.lang.String getProject();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/design_center_space_iam_policy#project DataGoogleDesignCenterSpaceIamPolicy#project}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/design_center_space_iam_policy#project | DataGoogleDesignCenterSpaceIamPolicy#project}.
 
 ---
 

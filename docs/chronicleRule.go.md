@@ -4,7 +4,9 @@
 
 ### ChronicleRule <a name="ChronicleRule" id="@cdktn/provider-google.chronicleRule.ChronicleRule"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_rule google_chronicle_rule}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_rule | google_chronicle_rule}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.chronicleRule.ChronicleRule.Initializer"></a>
 
@@ -593,7 +595,7 @@ The construct id used in the generated config for the ChronicleRule to import.
 
 The id of the existing ChronicleRule that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_rule#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_rule#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1242,8 +1244,8 @@ import "github.com/cdktn-io/cdktn-provider-google-go/chronicle/v23/chroniclerule
 | <code><a href="#@cdktn/provider-google.chronicleRule.ChronicleRuleConfig.property.location">Location</a></code> | <code>*string</code> | The location of the resource. |
 | <code><a href="#@cdktn/provider-google.chronicleRule.ChronicleRuleConfig.property.deletionPolicy">DeletionPolicy</a></code> | <code>*string</code> | This field uses a custom implementation please refer to documentation under /hashicorp/terraform-provider-google-beta/website/docs/r/chronicle_rule.html.markdown for specifics. |
 | <code><a href="#@cdktn/provider-google.chronicleRule.ChronicleRuleConfig.property.etag">Etag</a></code> | <code>*string</code> | The etag for this rule. |
-| <code><a href="#@cdktn/provider-google.chronicleRule.ChronicleRuleConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_rule#id ChronicleRule#id}. |
-| <code><a href="#@cdktn/provider-google.chronicleRule.ChronicleRuleConfig.property.project">Project</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_rule#project ChronicleRule#project}. |
+| <code><a href="#@cdktn/provider-google.chronicleRule.ChronicleRuleConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_rule#id \| ChronicleRule#id}. |
+| <code><a href="#@cdktn/provider-google.chronicleRule.ChronicleRuleConfig.property.project">Project</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_rule#project \| ChronicleRule#project}. |
 | <code><a href="#@cdktn/provider-google.chronicleRule.ChronicleRuleConfig.property.ruleId">RuleId</a></code> | <code>*string</code> | Rule Id is the ID of the Rule. |
 | <code><a href="#@cdktn/provider-google.chronicleRule.ChronicleRuleConfig.property.scope">Scope</a></code> | <code>*string</code> | Resource name of the DataAccessScope bound to this rule. |
 | <code><a href="#@cdktn/provider-google.chronicleRule.ChronicleRuleConfig.property.text">Text</a></code> | <code>*string</code> | The YARA-L content of the rule. Populated in FULL view. |
@@ -1331,7 +1333,7 @@ Instance *string
 
 The unique identifier for the Chronicle instance, which is the same as the customer ID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_rule#instance ChronicleRule#instance}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_rule#instance | ChronicleRule#instance}
 
 ---
 
@@ -1347,7 +1349,7 @@ The location of the resource.
 
 This is the geographical region where the Chronicle instance resides, such as "us" or "europe-west2".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_rule#location ChronicleRule#location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_rule#location | ChronicleRule#location}
 
 ---
 
@@ -1361,7 +1363,7 @@ DeletionPolicy *string
 
 This field uses a custom implementation please refer to documentation under /hashicorp/terraform-provider-google-beta/website/docs/r/chronicle_rule.html.markdown for specifics.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_rule#deletion_policy ChronicleRule#deletion_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_rule#deletion_policy | ChronicleRule#deletion_policy}
 
 ---
 
@@ -1380,7 +1382,7 @@ matches the server-computed value, and will fail with an ABORTED error
 otherwise.
 Populated in BASIC view and FULL view.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_rule#etag ChronicleRule#etag}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_rule#etag | ChronicleRule#etag}
 
 ---
 
@@ -1392,7 +1394,7 @@ Id *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_rule#id ChronicleRule#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_rule#id | ChronicleRule#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1407,7 +1409,7 @@ Project *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_rule#project ChronicleRule#project}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_rule#project | ChronicleRule#project}.
 
 ---
 
@@ -1421,7 +1423,7 @@ RuleId *string
 
 Rule Id is the ID of the Rule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_rule#rule_id ChronicleRule#rule_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_rule#rule_id | ChronicleRule#rule_id}
 
 ---
 
@@ -1442,7 +1444,7 @@ both the user's and the rule's scopes.
 The scope should be in the format:
 "projects/{project}/locations/{location}/instances/{instance}/dataAccessScopes/{scope}".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_rule#scope ChronicleRule#scope}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_rule#scope | ChronicleRule#scope}
 
 ---
 
@@ -1456,7 +1458,7 @@ Text *string
 
 The YARA-L content of the rule. Populated in FULL view.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_rule#text ChronicleRule#text}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_rule#text | ChronicleRule#text}
 
 ---
 
@@ -1470,7 +1472,7 @@ Timeouts ChronicleRuleTimeouts
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_rule#timeouts ChronicleRule#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_rule#timeouts | ChronicleRule#timeouts}
 
 ---
 
@@ -1505,9 +1507,9 @@ import "github.com/cdktn-io/cdktn-provider-google-go/chronicle/v23/chroniclerule
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-google.chronicleRule.ChronicleRuleTimeouts.property.create">Create</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_rule#create ChronicleRule#create}. |
-| <code><a href="#@cdktn/provider-google.chronicleRule.ChronicleRuleTimeouts.property.delete">Delete</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_rule#delete ChronicleRule#delete}. |
-| <code><a href="#@cdktn/provider-google.chronicleRule.ChronicleRuleTimeouts.property.update">Update</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_rule#update ChronicleRule#update}. |
+| <code><a href="#@cdktn/provider-google.chronicleRule.ChronicleRuleTimeouts.property.create">Create</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_rule#create \| ChronicleRule#create}. |
+| <code><a href="#@cdktn/provider-google.chronicleRule.ChronicleRuleTimeouts.property.delete">Delete</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_rule#delete \| ChronicleRule#delete}. |
+| <code><a href="#@cdktn/provider-google.chronicleRule.ChronicleRuleTimeouts.property.update">Update</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_rule#update \| ChronicleRule#update}. |
 
 ---
 
@@ -1519,7 +1521,7 @@ Create *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_rule#create ChronicleRule#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_rule#create | ChronicleRule#create}.
 
 ---
 
@@ -1531,7 +1533,7 @@ Delete *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_rule#delete ChronicleRule#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_rule#delete | ChronicleRule#delete}.
 
 ---
 
@@ -1543,13 +1545,15 @@ Update *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_rule#update ChronicleRule#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_rule#update | ChronicleRule#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### ChronicleRuleCompilationDiagnosticsList <a name="ChronicleRuleCompilationDiagnosticsList" id="@cdktn/provider-google.chronicleRule.ChronicleRuleCompilationDiagnosticsList"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.chronicleRule.ChronicleRuleCompilationDiagnosticsList.Initializer"></a>
 
@@ -1699,6 +1703,8 @@ func Fqn() *string
 
 
 ### ChronicleRuleCompilationDiagnosticsOutputReference <a name="ChronicleRuleCompilationDiagnosticsOutputReference" id="@cdktn/provider-google.chronicleRule.ChronicleRuleCompilationDiagnosticsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.chronicleRule.ChronicleRuleCompilationDiagnosticsOutputReference.Initializer"></a>
 
@@ -2011,6 +2017,8 @@ func InternalValue() ChronicleRuleCompilationDiagnostics
 
 ### ChronicleRuleCompilationDiagnosticsPositionList <a name="ChronicleRuleCompilationDiagnosticsPositionList" id="@cdktn/provider-google.chronicleRule.ChronicleRuleCompilationDiagnosticsPositionList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.chronicleRule.ChronicleRuleCompilationDiagnosticsPositionList.Initializer"></a>
 
 ```go
@@ -2159,6 +2167,8 @@ func Fqn() *string
 
 
 ### ChronicleRuleCompilationDiagnosticsPositionOutputReference <a name="ChronicleRuleCompilationDiagnosticsPositionOutputReference" id="@cdktn/provider-google.chronicleRule.ChronicleRuleCompilationDiagnosticsPositionOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.chronicleRule.ChronicleRuleCompilationDiagnosticsPositionOutputReference.Initializer"></a>
 
@@ -2471,6 +2481,8 @@ func InternalValue() ChronicleRuleCompilationDiagnosticsPosition
 
 ### ChronicleRuleSeverityList <a name="ChronicleRuleSeverityList" id="@cdktn/provider-google.chronicleRule.ChronicleRuleSeverityList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.chronicleRule.ChronicleRuleSeverityList.Initializer"></a>
 
 ```go
@@ -2619,6 +2631,8 @@ func Fqn() *string
 
 
 ### ChronicleRuleSeverityOutputReference <a name="ChronicleRuleSeverityOutputReference" id="@cdktn/provider-google.chronicleRule.ChronicleRuleSeverityOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.chronicleRule.ChronicleRuleSeverityOutputReference.Initializer"></a>
 
@@ -2897,6 +2911,8 @@ func InternalValue() ChronicleRuleSeverity
 
 
 ### ChronicleRuleTimeoutsOutputReference <a name="ChronicleRuleTimeoutsOutputReference" id="@cdktn/provider-google.chronicleRule.ChronicleRuleTimeoutsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.chronicleRule.ChronicleRuleTimeoutsOutputReference.Initializer"></a>
 

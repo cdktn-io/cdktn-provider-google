@@ -4,7 +4,9 @@
 
 ### ContainerAnalysisNoteIamMember <a name="ContainerAnalysisNoteIamMember" id="@cdktn/provider-google.containerAnalysisNoteIamMember.ContainerAnalysisNoteIamMember"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/container_analysis_note_iam_member google_container_analysis_note_iam_member}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/container_analysis_note_iam_member | google_container_analysis_note_iam_member}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.containerAnalysisNoteIamMember.ContainerAnalysisNoteIamMember.Initializer"></a>
 
@@ -558,7 +560,7 @@ The construct id used in the generated config for the ContainerAnalysisNoteIamMe
 
 The id of the existing ContainerAnalysisNoteIamMember that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/container_analysis_note_iam_member#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/container_analysis_note_iam_member#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -914,9 +916,9 @@ new ContainerAnalysisNoteIamMemberCondition {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-google.containerAnalysisNoteIamMember.ContainerAnalysisNoteIamMemberCondition.property.expression">Expression</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/container_analysis_note_iam_member#expression ContainerAnalysisNoteIamMember#expression}. |
-| <code><a href="#@cdktn/provider-google.containerAnalysisNoteIamMember.ContainerAnalysisNoteIamMemberCondition.property.title">Title</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/container_analysis_note_iam_member#title ContainerAnalysisNoteIamMember#title}. |
-| <code><a href="#@cdktn/provider-google.containerAnalysisNoteIamMember.ContainerAnalysisNoteIamMemberCondition.property.description">Description</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/container_analysis_note_iam_member#description ContainerAnalysisNoteIamMember#description}. |
+| <code><a href="#@cdktn/provider-google.containerAnalysisNoteIamMember.ContainerAnalysisNoteIamMemberCondition.property.expression">Expression</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/container_analysis_note_iam_member#expression \| ContainerAnalysisNoteIamMember#expression}. |
+| <code><a href="#@cdktn/provider-google.containerAnalysisNoteIamMember.ContainerAnalysisNoteIamMemberCondition.property.title">Title</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/container_analysis_note_iam_member#title \| ContainerAnalysisNoteIamMember#title}. |
+| <code><a href="#@cdktn/provider-google.containerAnalysisNoteIamMember.ContainerAnalysisNoteIamMemberCondition.property.description">Description</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/container_analysis_note_iam_member#description \| ContainerAnalysisNoteIamMember#description}. |
 
 ---
 
@@ -928,7 +930,7 @@ public string Expression { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/container_analysis_note_iam_member#expression ContainerAnalysisNoteIamMember#expression}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/container_analysis_note_iam_member#expression | ContainerAnalysisNoteIamMember#expression}.
 
 ---
 
@@ -940,7 +942,7 @@ public string Title { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/container_analysis_note_iam_member#title ContainerAnalysisNoteIamMember#title}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/container_analysis_note_iam_member#title | ContainerAnalysisNoteIamMember#title}.
 
 ---
 
@@ -952,7 +954,7 @@ public string Description { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/container_analysis_note_iam_member#description ContainerAnalysisNoteIamMember#description}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/container_analysis_note_iam_member#description | ContainerAnalysisNoteIamMember#description}.
 
 ---
 
@@ -991,12 +993,12 @@ new ContainerAnalysisNoteIamMemberConfig {
 | <code><a href="#@cdktn/provider-google.containerAnalysisNoteIamMember.ContainerAnalysisNoteIamMemberConfig.property.lifecycle">Lifecycle</a></code> | <code>Io.Cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google.containerAnalysisNoteIamMember.ContainerAnalysisNoteIamMemberConfig.property.provider">Provider</a></code> | <code>Io.Cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google.containerAnalysisNoteIamMember.ContainerAnalysisNoteIamMemberConfig.property.provisioners">Provisioners</a></code> | <code>Io.Cdktn.FileProvisioner\|Io.Cdktn.LocalExecProvisioner\|Io.Cdktn.RemoteExecProvisioner[]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-google.containerAnalysisNoteIamMember.ContainerAnalysisNoteIamMemberConfig.property.member">Member</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/container_analysis_note_iam_member#member ContainerAnalysisNoteIamMember#member}. |
-| <code><a href="#@cdktn/provider-google.containerAnalysisNoteIamMember.ContainerAnalysisNoteIamMemberConfig.property.note">Note</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/container_analysis_note_iam_member#note ContainerAnalysisNoteIamMember#note}. |
-| <code><a href="#@cdktn/provider-google.containerAnalysisNoteIamMember.ContainerAnalysisNoteIamMemberConfig.property.role">Role</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/container_analysis_note_iam_member#role ContainerAnalysisNoteIamMember#role}. |
+| <code><a href="#@cdktn/provider-google.containerAnalysisNoteIamMember.ContainerAnalysisNoteIamMemberConfig.property.member">Member</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/container_analysis_note_iam_member#member \| ContainerAnalysisNoteIamMember#member}. |
+| <code><a href="#@cdktn/provider-google.containerAnalysisNoteIamMember.ContainerAnalysisNoteIamMemberConfig.property.note">Note</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/container_analysis_note_iam_member#note \| ContainerAnalysisNoteIamMember#note}. |
+| <code><a href="#@cdktn/provider-google.containerAnalysisNoteIamMember.ContainerAnalysisNoteIamMemberConfig.property.role">Role</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/container_analysis_note_iam_member#role \| ContainerAnalysisNoteIamMember#role}. |
 | <code><a href="#@cdktn/provider-google.containerAnalysisNoteIamMember.ContainerAnalysisNoteIamMemberConfig.property.condition">Condition</a></code> | <code><a href="#@cdktn/provider-google.containerAnalysisNoteIamMember.ContainerAnalysisNoteIamMemberCondition">ContainerAnalysisNoteIamMemberCondition</a></code> | condition block. |
-| <code><a href="#@cdktn/provider-google.containerAnalysisNoteIamMember.ContainerAnalysisNoteIamMemberConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/container_analysis_note_iam_member#id ContainerAnalysisNoteIamMember#id}. |
-| <code><a href="#@cdktn/provider-google.containerAnalysisNoteIamMember.ContainerAnalysisNoteIamMemberConfig.property.project">Project</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/container_analysis_note_iam_member#project ContainerAnalysisNoteIamMember#project}. |
+| <code><a href="#@cdktn/provider-google.containerAnalysisNoteIamMember.ContainerAnalysisNoteIamMemberConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/container_analysis_note_iam_member#id \| ContainerAnalysisNoteIamMember#id}. |
+| <code><a href="#@cdktn/provider-google.containerAnalysisNoteIamMember.ContainerAnalysisNoteIamMemberConfig.property.project">Project</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/container_analysis_note_iam_member#project \| ContainerAnalysisNoteIamMember#project}. |
 
 ---
 
@@ -1078,7 +1080,7 @@ public string Member { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/container_analysis_note_iam_member#member ContainerAnalysisNoteIamMember#member}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/container_analysis_note_iam_member#member | ContainerAnalysisNoteIamMember#member}.
 
 ---
 
@@ -1090,7 +1092,7 @@ public string Note { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/container_analysis_note_iam_member#note ContainerAnalysisNoteIamMember#note}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/container_analysis_note_iam_member#note | ContainerAnalysisNoteIamMember#note}.
 
 ---
 
@@ -1102,7 +1104,7 @@ public string Role { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/container_analysis_note_iam_member#role ContainerAnalysisNoteIamMember#role}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/container_analysis_note_iam_member#role | ContainerAnalysisNoteIamMember#role}.
 
 ---
 
@@ -1116,7 +1118,7 @@ public ContainerAnalysisNoteIamMemberCondition Condition { get; set; }
 
 condition block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/container_analysis_note_iam_member#condition ContainerAnalysisNoteIamMember#condition}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/container_analysis_note_iam_member#condition | ContainerAnalysisNoteIamMember#condition}
 
 ---
 
@@ -1128,7 +1130,7 @@ public string Id { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/container_analysis_note_iam_member#id ContainerAnalysisNoteIamMember#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/container_analysis_note_iam_member#id | ContainerAnalysisNoteIamMember#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1143,13 +1145,15 @@ public string Project { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/container_analysis_note_iam_member#project ContainerAnalysisNoteIamMember#project}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/container_analysis_note_iam_member#project | ContainerAnalysisNoteIamMember#project}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### ContainerAnalysisNoteIamMemberConditionOutputReference <a name="ContainerAnalysisNoteIamMemberConditionOutputReference" id="@cdktn/provider-google.containerAnalysisNoteIamMember.ContainerAnalysisNoteIamMemberConditionOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.containerAnalysisNoteIamMember.ContainerAnalysisNoteIamMemberConditionOutputReference.Initializer"></a>
 

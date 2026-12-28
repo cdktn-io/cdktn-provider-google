@@ -4,7 +4,9 @@
 
 ### GeminiReleaseChannelSetting <a name="GeminiReleaseChannelSetting" id="@cdktn/provider-google.geminiReleaseChannelSetting.GeminiReleaseChannelSetting"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/gemini_release_channel_setting google_gemini_release_channel_setting}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/gemini_release_channel_setting | google_gemini_release_channel_setting}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.geminiReleaseChannelSetting.GeminiReleaseChannelSetting.Initializer"></a>
 
@@ -579,7 +581,7 @@ The construct id used in the generated config for the GeminiReleaseChannelSettin
 
 The id of the existing GeminiReleaseChannelSetting that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/gemini_release_channel_setting#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/gemini_release_channel_setting#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1029,9 +1031,9 @@ const geminiReleaseChannelSettingConfig: geminiReleaseChannelSetting.GeminiRelea
 | <code><a href="#@cdktn/provider-google.geminiReleaseChannelSetting.GeminiReleaseChannelSettingConfig.property.location">location</a></code> | <code>string</code> | Resource ID segment making up resource 'name'. It identifies the resource within its parent collection as described in https://google.aip.dev/122. |
 | <code><a href="#@cdktn/provider-google.geminiReleaseChannelSetting.GeminiReleaseChannelSettingConfig.property.releaseChannelSettingId">releaseChannelSettingId</a></code> | <code>string</code> | Id of the Release Channel Setting. |
 | <code><a href="#@cdktn/provider-google.geminiReleaseChannelSetting.GeminiReleaseChannelSettingConfig.property.deletionPolicy">deletionPolicy</a></code> | <code>string</code> | Whether Terraform will be prevented from destroying the instance. |
-| <code><a href="#@cdktn/provider-google.geminiReleaseChannelSetting.GeminiReleaseChannelSettingConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/gemini_release_channel_setting#id GeminiReleaseChannelSetting#id}. |
+| <code><a href="#@cdktn/provider-google.geminiReleaseChannelSetting.GeminiReleaseChannelSettingConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/gemini_release_channel_setting#id \| GeminiReleaseChannelSetting#id}. |
 | <code><a href="#@cdktn/provider-google.geminiReleaseChannelSetting.GeminiReleaseChannelSettingConfig.property.labels">labels</a></code> | <code>{[ key: string ]: string}</code> | Labels as key value pairs. |
-| <code><a href="#@cdktn/provider-google.geminiReleaseChannelSetting.GeminiReleaseChannelSettingConfig.property.project">project</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/gemini_release_channel_setting#project GeminiReleaseChannelSetting#project}. |
+| <code><a href="#@cdktn/provider-google.geminiReleaseChannelSetting.GeminiReleaseChannelSettingConfig.property.project">project</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/gemini_release_channel_setting#project \| GeminiReleaseChannelSetting#project}. |
 | <code><a href="#@cdktn/provider-google.geminiReleaseChannelSetting.GeminiReleaseChannelSettingConfig.property.releaseChannel">releaseChannel</a></code> | <code>string</code> | Release channel to be used. Possible values: STABLE EXPERIMENTAL. |
 | <code><a href="#@cdktn/provider-google.geminiReleaseChannelSetting.GeminiReleaseChannelSettingConfig.property.timeouts">timeouts</a></code> | <code><a href="#@cdktn/provider-google.geminiReleaseChannelSetting.GeminiReleaseChannelSettingTimeouts">GeminiReleaseChannelSettingTimeouts</a></code> | timeouts block. |
 
@@ -1117,7 +1119,7 @@ public readonly location: string;
 
 Resource ID segment making up resource 'name'. It identifies the resource within its parent collection as described in https://google.aip.dev/122.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/gemini_release_channel_setting#location GeminiReleaseChannelSetting#location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/gemini_release_channel_setting#location | GeminiReleaseChannelSetting#location}
 
 ---
 
@@ -1131,7 +1133,7 @@ public readonly releaseChannelSettingId: string;
 
 Id of the Release Channel Setting.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/gemini_release_channel_setting#release_channel_setting_id GeminiReleaseChannelSetting#release_channel_setting_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/gemini_release_channel_setting#release_channel_setting_id | GeminiReleaseChannelSetting#release_channel_setting_id}
 
 ---
 
@@ -1153,7 +1155,7 @@ management without updating or deleting the resource in the API.
 When set to "DELETE", deleting the resource is allowed.
 
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/gemini_release_channel_setting#deletion_policy GeminiReleaseChannelSetting#deletion_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/gemini_release_channel_setting#deletion_policy | GeminiReleaseChannelSetting#deletion_policy}
 
 ---
 
@@ -1165,7 +1167,7 @@ public readonly id: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/gemini_release_channel_setting#id GeminiReleaseChannelSetting#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/gemini_release_channel_setting#id | GeminiReleaseChannelSetting#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1185,7 +1187,7 @@ Labels as key value pairs.
 **Note**: This field is non-authoritative, and will only manage the labels present in your configuration.
 Please refer to the field 'effective_labels' for all of the labels present on the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/gemini_release_channel_setting#labels GeminiReleaseChannelSetting#labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/gemini_release_channel_setting#labels | GeminiReleaseChannelSetting#labels}
 
 ---
 
@@ -1197,7 +1199,7 @@ public readonly project: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/gemini_release_channel_setting#project GeminiReleaseChannelSetting#project}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/gemini_release_channel_setting#project | GeminiReleaseChannelSetting#project}.
 
 ---
 
@@ -1211,7 +1213,7 @@ public readonly releaseChannel: string;
 
 Release channel to be used. Possible values: STABLE EXPERIMENTAL.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/gemini_release_channel_setting#release_channel GeminiReleaseChannelSetting#release_channel}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/gemini_release_channel_setting#release_channel | GeminiReleaseChannelSetting#release_channel}
 
 ---
 
@@ -1225,7 +1227,7 @@ public readonly timeouts: GeminiReleaseChannelSettingTimeouts;
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/gemini_release_channel_setting#timeouts GeminiReleaseChannelSetting#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/gemini_release_channel_setting#timeouts | GeminiReleaseChannelSetting#timeouts}
 
 ---
 
@@ -1243,9 +1245,9 @@ const geminiReleaseChannelSettingTimeouts: geminiReleaseChannelSetting.GeminiRel
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-google.geminiReleaseChannelSetting.GeminiReleaseChannelSettingTimeouts.property.create">create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/gemini_release_channel_setting#create GeminiReleaseChannelSetting#create}. |
-| <code><a href="#@cdktn/provider-google.geminiReleaseChannelSetting.GeminiReleaseChannelSettingTimeouts.property.delete">delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/gemini_release_channel_setting#delete GeminiReleaseChannelSetting#delete}. |
-| <code><a href="#@cdktn/provider-google.geminiReleaseChannelSetting.GeminiReleaseChannelSettingTimeouts.property.update">update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/gemini_release_channel_setting#update GeminiReleaseChannelSetting#update}. |
+| <code><a href="#@cdktn/provider-google.geminiReleaseChannelSetting.GeminiReleaseChannelSettingTimeouts.property.create">create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/gemini_release_channel_setting#create \| GeminiReleaseChannelSetting#create}. |
+| <code><a href="#@cdktn/provider-google.geminiReleaseChannelSetting.GeminiReleaseChannelSettingTimeouts.property.delete">delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/gemini_release_channel_setting#delete \| GeminiReleaseChannelSetting#delete}. |
+| <code><a href="#@cdktn/provider-google.geminiReleaseChannelSetting.GeminiReleaseChannelSettingTimeouts.property.update">update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/gemini_release_channel_setting#update \| GeminiReleaseChannelSetting#update}. |
 
 ---
 
@@ -1257,7 +1259,7 @@ public readonly create: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/gemini_release_channel_setting#create GeminiReleaseChannelSetting#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/gemini_release_channel_setting#create | GeminiReleaseChannelSetting#create}.
 
 ---
 
@@ -1269,7 +1271,7 @@ public readonly delete: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/gemini_release_channel_setting#delete GeminiReleaseChannelSetting#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/gemini_release_channel_setting#delete | GeminiReleaseChannelSetting#delete}.
 
 ---
 
@@ -1281,13 +1283,15 @@ public readonly update: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/gemini_release_channel_setting#update GeminiReleaseChannelSetting#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/gemini_release_channel_setting#update | GeminiReleaseChannelSetting#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### GeminiReleaseChannelSettingTimeoutsOutputReference <a name="GeminiReleaseChannelSettingTimeoutsOutputReference" id="@cdktn/provider-google.geminiReleaseChannelSetting.GeminiReleaseChannelSettingTimeoutsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.geminiReleaseChannelSetting.GeminiReleaseChannelSettingTimeoutsOutputReference.Initializer"></a>
 

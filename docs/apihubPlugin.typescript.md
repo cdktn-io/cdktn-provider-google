@@ -4,7 +4,9 @@
 
 ### ApihubPlugin <a name="ApihubPlugin" id="@cdktn/provider-google.apihubPlugin.ApihubPlugin"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apihub_plugin google_apihub_plugin}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apihub_plugin | google_apihub_plugin}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.apihubPlugin.ApihubPlugin.Initializer"></a>
 
@@ -659,7 +661,7 @@ The construct id used in the generated config for the ApihubPlugin to import.
 
 The id of the existing ApihubPlugin that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apihub_plugin#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apihub_plugin#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1226,7 +1228,7 @@ public readonly description: string;
 
 The description of the operation performed by the action.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apihub_plugin#description ApihubPlugin#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apihub_plugin#description | ApihubPlugin#description}
 
 ---
 
@@ -1240,7 +1242,7 @@ public readonly displayName: string;
 
 The display name of the action.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apihub_plugin#display_name ApihubPlugin#display_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apihub_plugin#display_name | ApihubPlugin#display_name}
 
 ---
 
@@ -1254,7 +1256,7 @@ public readonly id: string;
 
 The id of the action.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apihub_plugin#id ApihubPlugin#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apihub_plugin#id | ApihubPlugin#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1271,7 +1273,7 @@ public readonly triggerMode: string;
 
 The trigger mode supported by the action. Possible values: TRIGGER_MODE_UNSPECIFIED API_HUB_ON_DEMAND_TRIGGER API_HUB_SCHEDULE_TRIGGER NON_API_HUB_MANAGED.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apihub_plugin#trigger_mode ApihubPlugin#trigger_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apihub_plugin#trigger_mode | ApihubPlugin#trigger_mode}
 
 ---
 
@@ -1305,9 +1307,9 @@ const apihubPluginConfig: apihubPlugin.ApihubPluginConfig = { ... }
 | <code><a href="#@cdktn/provider-google.apihubPlugin.ApihubPluginConfig.property.description">description</a></code> | <code>string</code> | The plugin description. Max length is 2000 characters (Unicode code points). |
 | <code><a href="#@cdktn/provider-google.apihubPlugin.ApihubPluginConfig.property.documentation">documentation</a></code> | <code><a href="#@cdktn/provider-google.apihubPlugin.ApihubPluginDocumentation">ApihubPluginDocumentation</a></code> | documentation block. |
 | <code><a href="#@cdktn/provider-google.apihubPlugin.ApihubPluginConfig.property.hostingService">hostingService</a></code> | <code><a href="#@cdktn/provider-google.apihubPlugin.ApihubPluginHostingService">ApihubPluginHostingService</a></code> | hosting_service block. |
-| <code><a href="#@cdktn/provider-google.apihubPlugin.ApihubPluginConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apihub_plugin#id ApihubPlugin#id}. |
+| <code><a href="#@cdktn/provider-google.apihubPlugin.ApihubPluginConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apihub_plugin#id \| ApihubPlugin#id}. |
 | <code><a href="#@cdktn/provider-google.apihubPlugin.ApihubPluginConfig.property.pluginCategory">pluginCategory</a></code> | <code>string</code> | Possible values: PLUGIN_CATEGORY_UNSPECIFIED API_GATEWAY API_PRODUCER. |
-| <code><a href="#@cdktn/provider-google.apihubPlugin.ApihubPluginConfig.property.project">project</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apihub_plugin#project ApihubPlugin#project}. |
+| <code><a href="#@cdktn/provider-google.apihubPlugin.ApihubPluginConfig.property.project">project</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apihub_plugin#project \| ApihubPlugin#project}. |
 | <code><a href="#@cdktn/provider-google.apihubPlugin.ApihubPluginConfig.property.timeouts">timeouts</a></code> | <code><a href="#@cdktn/provider-google.apihubPlugin.ApihubPluginTimeouts">ApihubPluginTimeouts</a></code> | timeouts block. |
 
 ---
@@ -1392,7 +1394,7 @@ public readonly displayName: string;
 
 The display name of the plugin. Max length is 50 characters (Unicode code points).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apihub_plugin#display_name ApihubPlugin#display_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apihub_plugin#display_name | ApihubPlugin#display_name}
 
 ---
 
@@ -1406,7 +1408,7 @@ public readonly location: string;
 
 Resource ID segment making up resource 'name'. It identifies the resource within its parent collection as described in https://google.aip.dev/122.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apihub_plugin#location ApihubPlugin#location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apihub_plugin#location | ApihubPlugin#location}
 
 ---
 
@@ -1433,7 +1435,7 @@ of format
 its length is limited to 1000 characters and valid characters are
 /a-z[0-9]-_/.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apihub_plugin#plugin_id ApihubPlugin#plugin_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apihub_plugin#plugin_id | ApihubPlugin#plugin_id}
 
 ---
 
@@ -1447,7 +1449,7 @@ public readonly actionsConfig: IResolvable | ApihubPluginActionsConfig[];
 
 actions_config block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apihub_plugin#actions_config ApihubPlugin#actions_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apihub_plugin#actions_config | ApihubPlugin#actions_config}
 
 ---
 
@@ -1461,7 +1463,7 @@ public readonly configTemplate: ApihubPluginConfigTemplate;
 
 config_template block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apihub_plugin#config_template ApihubPlugin#config_template}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apihub_plugin#config_template | ApihubPlugin#config_template}
 
 ---
 
@@ -1483,7 +1485,7 @@ management without updating or deleting the resource in the API.
 When set to "DELETE", deleting the resource is allowed.
 
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apihub_plugin#deletion_policy ApihubPlugin#deletion_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apihub_plugin#deletion_policy | ApihubPlugin#deletion_policy}
 
 ---
 
@@ -1497,7 +1499,7 @@ public readonly description: string;
 
 The plugin description. Max length is 2000 characters (Unicode code points).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apihub_plugin#description ApihubPlugin#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apihub_plugin#description | ApihubPlugin#description}
 
 ---
 
@@ -1511,7 +1513,7 @@ public readonly documentation: ApihubPluginDocumentation;
 
 documentation block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apihub_plugin#documentation ApihubPlugin#documentation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apihub_plugin#documentation | ApihubPlugin#documentation}
 
 ---
 
@@ -1525,7 +1527,7 @@ public readonly hostingService: ApihubPluginHostingService;
 
 hosting_service block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apihub_plugin#hosting_service ApihubPlugin#hosting_service}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apihub_plugin#hosting_service | ApihubPlugin#hosting_service}
 
 ---
 
@@ -1537,7 +1539,7 @@ public readonly id: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apihub_plugin#id ApihubPlugin#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apihub_plugin#id | ApihubPlugin#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1554,7 +1556,7 @@ public readonly pluginCategory: string;
 
 Possible values: PLUGIN_CATEGORY_UNSPECIFIED API_GATEWAY API_PRODUCER.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apihub_plugin#plugin_category ApihubPlugin#plugin_category}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apihub_plugin#plugin_category | ApihubPlugin#plugin_category}
 
 ---
 
@@ -1566,7 +1568,7 @@ public readonly project: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apihub_plugin#project ApihubPlugin#project}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apihub_plugin#project | ApihubPlugin#project}.
 
 ---
 
@@ -1580,7 +1582,7 @@ public readonly timeouts: ApihubPluginTimeouts;
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apihub_plugin#timeouts ApihubPlugin#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apihub_plugin#timeouts | ApihubPlugin#timeouts}
 
 ---
 
@@ -1613,7 +1615,7 @@ public readonly additionalConfigTemplate: IResolvable | ApihubPluginConfigTempla
 
 additional_config_template block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apihub_plugin#additional_config_template ApihubPlugin#additional_config_template}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apihub_plugin#additional_config_template | ApihubPlugin#additional_config_template}
 
 ---
 
@@ -1627,7 +1629,7 @@ public readonly authConfigTemplate: ApihubPluginConfigTemplateAuthConfigTemplate
 
 auth_config_template block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apihub_plugin#auth_config_template ApihubPlugin#auth_config_template}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apihub_plugin#auth_config_template | ApihubPlugin#auth_config_template}
 
 ---
 
@@ -1665,7 +1667,7 @@ public readonly id: string;
 
 ID of the config variable. Must be unique within the configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apihub_plugin#id ApihubPlugin#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apihub_plugin#id | ApihubPlugin#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1682,7 +1684,7 @@ public readonly valueType: string;
 
 Type of the parameter: string, int, bool etc. Possible values: VALUE_TYPE_UNSPECIFIED STRING INT BOOL SECRET ENUM MULTI_SELECT MULTI_STRING MULTI_INT.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apihub_plugin#value_type ApihubPlugin#value_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apihub_plugin#value_type | ApihubPlugin#value_type}
 
 ---
 
@@ -1696,7 +1698,7 @@ public readonly description: string;
 
 Description.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apihub_plugin#description ApihubPlugin#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apihub_plugin#description | ApihubPlugin#description}
 
 ---
 
@@ -1710,7 +1712,7 @@ public readonly enumOptions: IResolvable | ApihubPluginConfigTemplateAdditionalC
 
 enum_options block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apihub_plugin#enum_options ApihubPlugin#enum_options}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apihub_plugin#enum_options | ApihubPlugin#enum_options}
 
 ---
 
@@ -1724,7 +1726,7 @@ public readonly multiSelectOptions: IResolvable | ApihubPluginConfigTemplateAddi
 
 multi_select_options block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apihub_plugin#multi_select_options ApihubPlugin#multi_select_options}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apihub_plugin#multi_select_options | ApihubPlugin#multi_select_options}
 
 ---
 
@@ -1738,7 +1740,7 @@ public readonly required: boolean | IResolvable;
 
 Flag represents that this 'ConfigVariable' must be provided for a PluginInstance.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apihub_plugin#required ApihubPlugin#required}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apihub_plugin#required | ApihubPlugin#required}
 
 ---
 
@@ -1752,7 +1754,7 @@ public readonly validationRegex: string;
 
 Regular expression in RE2 syntax used for validating the 'value' of a 'ConfigVariable'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apihub_plugin#validation_regex ApihubPlugin#validation_regex}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apihub_plugin#validation_regex | ApihubPlugin#validation_regex}
 
 ---
 
@@ -1786,7 +1788,7 @@ public readonly displayName: string;
 
 Display name of the option.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apihub_plugin#display_name ApihubPlugin#display_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apihub_plugin#display_name | ApihubPlugin#display_name}
 
 ---
 
@@ -1800,7 +1802,7 @@ public readonly id: string;
 
 Id of the option.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apihub_plugin#id ApihubPlugin#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apihub_plugin#id | ApihubPlugin#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1817,7 +1819,7 @@ public readonly description: string;
 
 Description of the option.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apihub_plugin#description ApihubPlugin#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apihub_plugin#description | ApihubPlugin#description}
 
 ---
 
@@ -1851,7 +1853,7 @@ public readonly displayName: string;
 
 Display name of the option.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apihub_plugin#display_name ApihubPlugin#display_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apihub_plugin#display_name | ApihubPlugin#display_name}
 
 ---
 
@@ -1865,7 +1867,7 @@ public readonly id: string;
 
 Id of the option.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apihub_plugin#id ApihubPlugin#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apihub_plugin#id | ApihubPlugin#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1882,7 +1884,7 @@ public readonly description: string;
 
 Description of the option.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apihub_plugin#description ApihubPlugin#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apihub_plugin#description | ApihubPlugin#description}
 
 ---
 
@@ -1915,7 +1917,7 @@ public readonly supportedAuthTypes: string[];
 
 The list of authentication types supported by the plugin.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apihub_plugin#supported_auth_types ApihubPlugin#supported_auth_types}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apihub_plugin#supported_auth_types | ApihubPlugin#supported_auth_types}
 
 ---
 
@@ -1929,7 +1931,7 @@ public readonly serviceAccount: ApihubPluginConfigTemplateAuthConfigTemplateServ
 
 service_account block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apihub_plugin#service_account ApihubPlugin#service_account}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apihub_plugin#service_account | ApihubPlugin#service_account}
 
 ---
 
@@ -1964,7 +1966,7 @@ The service account to be used for authenticating request.
 The 'iam.serviceAccounts.getAccessToken' permission should be granted on
 this service account to the impersonator service account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apihub_plugin#service_account ApihubPlugin#service_account}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apihub_plugin#service_account | ApihubPlugin#service_account}
 
 ---
 
@@ -1996,7 +1998,7 @@ public readonly externalUri: string;
 
 The uri of the externally hosted documentation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apihub_plugin#external_uri ApihubPlugin#external_uri}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apihub_plugin#external_uri | ApihubPlugin#external_uri}
 
 ---
 
@@ -2031,7 +2033,7 @@ The URI of the service implemented by the plugin developer, used to invoke the p
 This information is only required for
 user defined plugins.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apihub_plugin#service_uri ApihubPlugin#service_uri}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apihub_plugin#service_uri | ApihubPlugin#service_uri}
 
 ---
 
@@ -2049,8 +2051,8 @@ const apihubPluginTimeouts: apihubPlugin.ApihubPluginTimeouts = { ... }
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-google.apihubPlugin.ApihubPluginTimeouts.property.create">create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apihub_plugin#create ApihubPlugin#create}. |
-| <code><a href="#@cdktn/provider-google.apihubPlugin.ApihubPluginTimeouts.property.delete">delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apihub_plugin#delete ApihubPlugin#delete}. |
+| <code><a href="#@cdktn/provider-google.apihubPlugin.ApihubPluginTimeouts.property.create">create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apihub_plugin#create \| ApihubPlugin#create}. |
+| <code><a href="#@cdktn/provider-google.apihubPlugin.ApihubPluginTimeouts.property.delete">delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apihub_plugin#delete \| ApihubPlugin#delete}. |
 
 ---
 
@@ -2062,7 +2064,7 @@ public readonly create: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apihub_plugin#create ApihubPlugin#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apihub_plugin#create | ApihubPlugin#create}.
 
 ---
 
@@ -2074,13 +2076,15 @@ public readonly delete: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apihub_plugin#delete ApihubPlugin#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apihub_plugin#delete | ApihubPlugin#delete}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### ApihubPluginActionsConfigList <a name="ApihubPluginActionsConfigList" id="@cdktn/provider-google.apihubPlugin.ApihubPluginActionsConfigList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.apihubPlugin.ApihubPluginActionsConfigList.Initializer"></a>
 
@@ -2241,6 +2245,8 @@ public readonly internalValue: IResolvable | ApihubPluginActionsConfig[];
 
 
 ### ApihubPluginActionsConfigOutputReference <a name="ApihubPluginActionsConfigOutputReference" id="@cdktn/provider-google.apihubPlugin.ApihubPluginActionsConfigOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.apihubPlugin.ApihubPluginActionsConfigOutputReference.Initializer"></a>
 
@@ -2597,6 +2603,8 @@ public readonly internalValue: IResolvable | ApihubPluginActionsConfig;
 
 ### ApihubPluginConfigTemplateAdditionalConfigTemplateEnumOptionsList <a name="ApihubPluginConfigTemplateAdditionalConfigTemplateEnumOptionsList" id="@cdktn/provider-google.apihubPlugin.ApihubPluginConfigTemplateAdditionalConfigTemplateEnumOptionsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.apihubPlugin.ApihubPluginConfigTemplateAdditionalConfigTemplateEnumOptionsList.Initializer"></a>
 
 ```typescript
@@ -2756,6 +2764,8 @@ public readonly internalValue: IResolvable | ApihubPluginConfigTemplateAdditiona
 
 
 ### ApihubPluginConfigTemplateAdditionalConfigTemplateEnumOptionsOutputReference <a name="ApihubPluginConfigTemplateAdditionalConfigTemplateEnumOptionsOutputReference" id="@cdktn/provider-google.apihubPlugin.ApihubPluginConfigTemplateAdditionalConfigTemplateEnumOptionsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.apihubPlugin.ApihubPluginConfigTemplateAdditionalConfigTemplateEnumOptionsOutputReference.Initializer"></a>
 
@@ -3097,6 +3107,8 @@ public readonly internalValue: IResolvable | ApihubPluginConfigTemplateAdditiona
 
 ### ApihubPluginConfigTemplateAdditionalConfigTemplateList <a name="ApihubPluginConfigTemplateAdditionalConfigTemplateList" id="@cdktn/provider-google.apihubPlugin.ApihubPluginConfigTemplateAdditionalConfigTemplateList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.apihubPlugin.ApihubPluginConfigTemplateAdditionalConfigTemplateList.Initializer"></a>
 
 ```typescript
@@ -3256,6 +3268,8 @@ public readonly internalValue: IResolvable | ApihubPluginConfigTemplateAdditiona
 
 
 ### ApihubPluginConfigTemplateAdditionalConfigTemplateOutputReference <a name="ApihubPluginConfigTemplateAdditionalConfigTemplateOutputReference" id="@cdktn/provider-google.apihubPlugin.ApihubPluginConfigTemplateAdditionalConfigTemplateOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.apihubPlugin.ApihubPluginConfigTemplateAdditionalConfigTemplateOutputReference.Initializer"></a>
 
@@ -3739,6 +3753,8 @@ public readonly internalValue: IResolvable | ApihubPluginConfigTemplateAdditiona
 
 ### ApihubPluginConfigTemplateAuthConfigTemplateOutputReference <a name="ApihubPluginConfigTemplateAuthConfigTemplateOutputReference" id="@cdktn/provider-google.apihubPlugin.ApihubPluginConfigTemplateAuthConfigTemplateOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.apihubPlugin.ApihubPluginConfigTemplateAuthConfigTemplateOutputReference.Initializer"></a>
 
 ```typescript
@@ -4052,6 +4068,8 @@ public readonly internalValue: ApihubPluginConfigTemplateAuthConfigTemplate;
 
 ### ApihubPluginConfigTemplateAuthConfigTemplateServiceAccountOutputReference <a name="ApihubPluginConfigTemplateAuthConfigTemplateServiceAccountOutputReference" id="@cdktn/provider-google.apihubPlugin.ApihubPluginConfigTemplateAuthConfigTemplateServiceAccountOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.apihubPlugin.ApihubPluginConfigTemplateAuthConfigTemplateServiceAccountOutputReference.Initializer"></a>
 
 ```typescript
@@ -4322,6 +4340,8 @@ public readonly internalValue: ApihubPluginConfigTemplateAuthConfigTemplateServi
 
 
 ### ApihubPluginConfigTemplateOutputReference <a name="ApihubPluginConfigTemplateOutputReference" id="@cdktn/provider-google.apihubPlugin.ApihubPluginConfigTemplateOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.apihubPlugin.ApihubPluginConfigTemplateOutputReference.Initializer"></a>
 
@@ -4656,6 +4676,8 @@ public readonly internalValue: ApihubPluginConfigTemplate;
 
 ### ApihubPluginDocumentationOutputReference <a name="ApihubPluginDocumentationOutputReference" id="@cdktn/provider-google.apihubPlugin.ApihubPluginDocumentationOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.apihubPlugin.ApihubPluginDocumentationOutputReference.Initializer"></a>
 
 ```typescript
@@ -4934,6 +4956,8 @@ public readonly internalValue: ApihubPluginDocumentation;
 
 ### ApihubPluginHostingServiceOutputReference <a name="ApihubPluginHostingServiceOutputReference" id="@cdktn/provider-google.apihubPlugin.ApihubPluginHostingServiceOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.apihubPlugin.ApihubPluginHostingServiceOutputReference.Initializer"></a>
 
 ```typescript
@@ -5211,6 +5235,8 @@ public readonly internalValue: ApihubPluginHostingService;
 
 
 ### ApihubPluginTimeoutsOutputReference <a name="ApihubPluginTimeoutsOutputReference" id="@cdktn/provider-google.apihubPlugin.ApihubPluginTimeoutsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.apihubPlugin.ApihubPluginTimeoutsOutputReference.Initializer"></a>
 

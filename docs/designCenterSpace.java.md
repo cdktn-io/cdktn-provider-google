@@ -4,7 +4,9 @@
 
 ### DesignCenterSpace <a name="DesignCenterSpace" id="@cdktn/provider-google.designCenterSpace.DesignCenterSpace"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/design_center_space google_design_center_space}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/design_center_space | google_design_center_space}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.designCenterSpace.DesignCenterSpace.Initializer"></a>
 
@@ -51,8 +53,8 @@ DesignCenterSpace.Builder.create(Construct scope, java.lang.String id)
 | <code><a href="#@cdktn/provider-google.designCenterSpace.DesignCenterSpace.Initializer.parameter.displayName">displayName</a></code> | <code>java.lang.String</code> | Display name for the space. |
 | <code><a href="#@cdktn/provider-google.designCenterSpace.DesignCenterSpace.Initializer.parameter.enableGcpSharedTemplates">enableGcpSharedTemplates</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Flag to enable Google opinionated shared templates. |
 | <code><a href="#@cdktn/provider-google.designCenterSpace.DesignCenterSpace.Initializer.parameter.gcsBucket">gcsBucket</a></code> | <code>java.lang.String</code> | An existing Google Cloud Storage bucket that you want to use instead of creating a new bucket during Application Design Center setup. |
-| <code><a href="#@cdktn/provider-google.designCenterSpace.DesignCenterSpace.Initializer.parameter.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/design_center_space#id DesignCenterSpace#id}. |
-| <code><a href="#@cdktn/provider-google.designCenterSpace.DesignCenterSpace.Initializer.parameter.project">project</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/design_center_space#project DesignCenterSpace#project}. |
+| <code><a href="#@cdktn/provider-google.designCenterSpace.DesignCenterSpace.Initializer.parameter.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/design_center_space#id \| DesignCenterSpace#id}. |
+| <code><a href="#@cdktn/provider-google.designCenterSpace.DesignCenterSpace.Initializer.parameter.project">project</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/design_center_space#project \| DesignCenterSpace#project}. |
 | <code><a href="#@cdktn/provider-google.designCenterSpace.DesignCenterSpace.Initializer.parameter.tags">tags</a></code> | <code>java.util.Map<java.lang.String, java.lang.String></code> | Input only. |
 | <code><a href="#@cdktn/provider-google.designCenterSpace.DesignCenterSpace.Initializer.parameter.timeouts">timeouts</a></code> | <code><a href="#@cdktn/provider-google.designCenterSpace.DesignCenterSpaceTimeouts">DesignCenterSpaceTimeouts</a></code> | timeouts block. |
 
@@ -124,7 +126,7 @@ Must be unique amongst siblings in the same scope
 
 The location of the space.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/design_center_space#location DesignCenterSpace#location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/design_center_space#location | DesignCenterSpace#location}
 
 ---
 
@@ -134,7 +136,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The ID of the space.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/design_center_space#space_id DesignCenterSpace#space_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/design_center_space#space_id | DesignCenterSpace#space_id}
 
 ---
 
@@ -151,7 +153,7 @@ When set to "ABANDON", the command will remove the resource from Terraform
 management without updating or deleting the resource in the API.
 When set to "DELETE", deleting the resource is allowed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/design_center_space#deletion_policy DesignCenterSpace#deletion_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/design_center_space#deletion_policy | DesignCenterSpace#deletion_policy}
 
 ---
 
@@ -161,7 +163,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Description for the space.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/design_center_space#description DesignCenterSpace#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/design_center_space#description | DesignCenterSpace#description}
 
 ---
 
@@ -171,7 +173,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Display name for the space.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/design_center_space#display_name DesignCenterSpace#display_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/design_center_space#display_name | DesignCenterSpace#display_name}
 
 ---
 
@@ -181,7 +183,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Flag to enable Google opinionated shared templates.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/design_center_space#enable_gcp_shared_templates DesignCenterSpace#enable_gcp_shared_templates}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/design_center_space#enable_gcp_shared_templates | DesignCenterSpace#enable_gcp_shared_templates}
 
 ---
 
@@ -195,7 +197,7 @@ If not
 provided, a default bucket is created during setup. The bucket must exist
 in the same project as the space. Format: {bucket_name}
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/design_center_space#gcs_bucket DesignCenterSpace#gcs_bucket}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/design_center_space#gcs_bucket | DesignCenterSpace#gcs_bucket}
 
 ---
 
@@ -203,7 +205,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/design_center_space#id DesignCenterSpace#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/design_center_space#id | DesignCenterSpace#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -214,7 +216,7 @@ If you experience problems setting this value it might not be settable. Please t
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/design_center_space#project DesignCenterSpace#project}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/design_center_space#project | DesignCenterSpace#project}.
 
 ---
 
@@ -229,7 +231,7 @@ map of namespaced tag keys to tag value short names, for example
 '{"123/environment" = "production"}'. For more information, see
 https://cloud.google.com/resource-manager/docs/tags/tags-overview.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/design_center_space#tags DesignCenterSpace#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/design_center_space#tags | DesignCenterSpace#tags}
 
 ---
 
@@ -239,7 +241,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/design_center_space#timeouts DesignCenterSpace#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/design_center_space#timeouts | DesignCenterSpace#timeouts}
 
 ---
 
@@ -799,7 +801,7 @@ The construct id used in the generated config for the DesignCenterSpace to impor
 
 The id of the existing DesignCenterSpace that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/design_center_space#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/design_center_space#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1316,8 +1318,8 @@ DesignCenterSpaceConfig.builder()
 | <code><a href="#@cdktn/provider-google.designCenterSpace.DesignCenterSpaceConfig.property.displayName">displayName</a></code> | <code>java.lang.String</code> | Display name for the space. |
 | <code><a href="#@cdktn/provider-google.designCenterSpace.DesignCenterSpaceConfig.property.enableGcpSharedTemplates">enableGcpSharedTemplates</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Flag to enable Google opinionated shared templates. |
 | <code><a href="#@cdktn/provider-google.designCenterSpace.DesignCenterSpaceConfig.property.gcsBucket">gcsBucket</a></code> | <code>java.lang.String</code> | An existing Google Cloud Storage bucket that you want to use instead of creating a new bucket during Application Design Center setup. |
-| <code><a href="#@cdktn/provider-google.designCenterSpace.DesignCenterSpaceConfig.property.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/design_center_space#id DesignCenterSpace#id}. |
-| <code><a href="#@cdktn/provider-google.designCenterSpace.DesignCenterSpaceConfig.property.project">project</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/design_center_space#project DesignCenterSpace#project}. |
+| <code><a href="#@cdktn/provider-google.designCenterSpace.DesignCenterSpaceConfig.property.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/design_center_space#id \| DesignCenterSpace#id}. |
+| <code><a href="#@cdktn/provider-google.designCenterSpace.DesignCenterSpaceConfig.property.project">project</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/design_center_space#project \| DesignCenterSpace#project}. |
 | <code><a href="#@cdktn/provider-google.designCenterSpace.DesignCenterSpaceConfig.property.tags">tags</a></code> | <code>java.util.Map<java.lang.String, java.lang.String></code> | Input only. |
 | <code><a href="#@cdktn/provider-google.designCenterSpace.DesignCenterSpaceConfig.property.timeouts">timeouts</a></code> | <code><a href="#@cdktn/provider-google.designCenterSpace.DesignCenterSpaceTimeouts">DesignCenterSpaceTimeouts</a></code> | timeouts block. |
 
@@ -1403,7 +1405,7 @@ public java.lang.String getLocation();
 
 The location of the space.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/design_center_space#location DesignCenterSpace#location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/design_center_space#location | DesignCenterSpace#location}
 
 ---
 
@@ -1417,7 +1419,7 @@ public java.lang.String getSpaceId();
 
 The ID of the space.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/design_center_space#space_id DesignCenterSpace#space_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/design_center_space#space_id | DesignCenterSpace#space_id}
 
 ---
 
@@ -1438,7 +1440,7 @@ When set to "ABANDON", the command will remove the resource from Terraform
 management without updating or deleting the resource in the API.
 When set to "DELETE", deleting the resource is allowed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/design_center_space#deletion_policy DesignCenterSpace#deletion_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/design_center_space#deletion_policy | DesignCenterSpace#deletion_policy}
 
 ---
 
@@ -1452,7 +1454,7 @@ public java.lang.String getDescription();
 
 Description for the space.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/design_center_space#description DesignCenterSpace#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/design_center_space#description | DesignCenterSpace#description}
 
 ---
 
@@ -1466,7 +1468,7 @@ public java.lang.String getDisplayName();
 
 Display name for the space.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/design_center_space#display_name DesignCenterSpace#display_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/design_center_space#display_name | DesignCenterSpace#display_name}
 
 ---
 
@@ -1480,7 +1482,7 @@ public java.lang.Boolean|IResolvable getEnableGcpSharedTemplates();
 
 Flag to enable Google opinionated shared templates.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/design_center_space#enable_gcp_shared_templates DesignCenterSpace#enable_gcp_shared_templates}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/design_center_space#enable_gcp_shared_templates | DesignCenterSpace#enable_gcp_shared_templates}
 
 ---
 
@@ -1498,7 +1500,7 @@ If not
 provided, a default bucket is created during setup. The bucket must exist
 in the same project as the space. Format: {bucket_name}
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/design_center_space#gcs_bucket DesignCenterSpace#gcs_bucket}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/design_center_space#gcs_bucket | DesignCenterSpace#gcs_bucket}
 
 ---
 
@@ -1510,7 +1512,7 @@ public java.lang.String getId();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/design_center_space#id DesignCenterSpace#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/design_center_space#id | DesignCenterSpace#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1525,7 +1527,7 @@ public java.lang.String getProject();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/design_center_space#project DesignCenterSpace#project}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/design_center_space#project | DesignCenterSpace#project}.
 
 ---
 
@@ -1544,7 +1546,7 @@ map of namespaced tag keys to tag value short names, for example
 '{"123/environment" = "production"}'. For more information, see
 https://cloud.google.com/resource-manager/docs/tags/tags-overview.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/design_center_space#tags DesignCenterSpace#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/design_center_space#tags | DesignCenterSpace#tags}
 
 ---
 
@@ -1558,7 +1560,7 @@ public DesignCenterSpaceTimeouts getTimeouts();
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/design_center_space#timeouts DesignCenterSpace#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/design_center_space#timeouts | DesignCenterSpace#timeouts}
 
 ---
 
@@ -1580,9 +1582,9 @@ DesignCenterSpaceTimeouts.builder()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-google.designCenterSpace.DesignCenterSpaceTimeouts.property.create">create</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/design_center_space#create DesignCenterSpace#create}. |
-| <code><a href="#@cdktn/provider-google.designCenterSpace.DesignCenterSpaceTimeouts.property.delete">delete</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/design_center_space#delete DesignCenterSpace#delete}. |
-| <code><a href="#@cdktn/provider-google.designCenterSpace.DesignCenterSpaceTimeouts.property.update">update</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/design_center_space#update DesignCenterSpace#update}. |
+| <code><a href="#@cdktn/provider-google.designCenterSpace.DesignCenterSpaceTimeouts.property.create">create</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/design_center_space#create \| DesignCenterSpace#create}. |
+| <code><a href="#@cdktn/provider-google.designCenterSpace.DesignCenterSpaceTimeouts.property.delete">delete</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/design_center_space#delete \| DesignCenterSpace#delete}. |
+| <code><a href="#@cdktn/provider-google.designCenterSpace.DesignCenterSpaceTimeouts.property.update">update</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/design_center_space#update \| DesignCenterSpace#update}. |
 
 ---
 
@@ -1594,7 +1596,7 @@ public java.lang.String getCreate();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/design_center_space#create DesignCenterSpace#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/design_center_space#create | DesignCenterSpace#create}.
 
 ---
 
@@ -1606,7 +1608,7 @@ public java.lang.String getDelete();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/design_center_space#delete DesignCenterSpace#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/design_center_space#delete | DesignCenterSpace#delete}.
 
 ---
 
@@ -1618,13 +1620,15 @@ public java.lang.String getUpdate();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/design_center_space#update DesignCenterSpace#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/design_center_space#update | DesignCenterSpace#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DesignCenterSpaceTimeoutsOutputReference <a name="DesignCenterSpaceTimeoutsOutputReference" id="@cdktn/provider-google.designCenterSpace.DesignCenterSpaceTimeoutsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.designCenterSpace.DesignCenterSpaceTimeoutsOutputReference.Initializer"></a>
 

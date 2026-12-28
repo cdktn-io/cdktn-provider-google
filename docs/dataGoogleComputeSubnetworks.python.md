@@ -4,7 +4,9 @@
 
 ### DataGoogleComputeSubnetworks <a name="DataGoogleComputeSubnetworks" id="@cdktn/provider-google.dataGoogleComputeSubnetworks.DataGoogleComputeSubnetworks"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/compute_subnetworks google_compute_subnetworks}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/compute_subnetworks | google_compute_subnetworks}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleComputeSubnetworks.DataGoogleComputeSubnetworks.Initializer"></a>
 
@@ -39,10 +41,10 @@ dataGoogleComputeSubnetworks.DataGoogleComputeSubnetworks(
 | <code><a href="#@cdktn/provider-google.dataGoogleComputeSubnetworks.DataGoogleComputeSubnetworks.Initializer.parameter.lifecycle">lifecycle</a></code> | <code>cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google.dataGoogleComputeSubnetworks.DataGoogleComputeSubnetworks.Initializer.parameter.provider">provider</a></code> | <code>cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google.dataGoogleComputeSubnetworks.DataGoogleComputeSubnetworks.Initializer.parameter.provisioners">provisioners</a></code> | <code>typing.List[cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-google.dataGoogleComputeSubnetworks.DataGoogleComputeSubnetworks.Initializer.parameter.filter">filter</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/compute_subnetworks#filter DataGoogleComputeSubnetworks#filter}. |
-| <code><a href="#@cdktn/provider-google.dataGoogleComputeSubnetworks.DataGoogleComputeSubnetworks.Initializer.parameter.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/compute_subnetworks#id DataGoogleComputeSubnetworks#id}. |
-| <code><a href="#@cdktn/provider-google.dataGoogleComputeSubnetworks.DataGoogleComputeSubnetworks.Initializer.parameter.project">project</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/compute_subnetworks#project DataGoogleComputeSubnetworks#project}. |
-| <code><a href="#@cdktn/provider-google.dataGoogleComputeSubnetworks.DataGoogleComputeSubnetworks.Initializer.parameter.region">region</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/compute_subnetworks#region DataGoogleComputeSubnetworks#region}. |
+| <code><a href="#@cdktn/provider-google.dataGoogleComputeSubnetworks.DataGoogleComputeSubnetworks.Initializer.parameter.filter">filter</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/compute_subnetworks#filter \| DataGoogleComputeSubnetworks#filter}. |
+| <code><a href="#@cdktn/provider-google.dataGoogleComputeSubnetworks.DataGoogleComputeSubnetworks.Initializer.parameter.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/compute_subnetworks#id \| DataGoogleComputeSubnetworks#id}. |
+| <code><a href="#@cdktn/provider-google.dataGoogleComputeSubnetworks.DataGoogleComputeSubnetworks.Initializer.parameter.project">project</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/compute_subnetworks#project \| DataGoogleComputeSubnetworks#project}. |
+| <code><a href="#@cdktn/provider-google.dataGoogleComputeSubnetworks.DataGoogleComputeSubnetworks.Initializer.parameter.region">region</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/compute_subnetworks#region \| DataGoogleComputeSubnetworks#region}. |
 
 ---
 
@@ -110,7 +112,7 @@ Must be unique amongst siblings in the same scope
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/compute_subnetworks#filter DataGoogleComputeSubnetworks#filter}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/compute_subnetworks#filter | DataGoogleComputeSubnetworks#filter}.
 
 ---
 
@@ -118,7 +120,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/compute_subnetworks#id DataGoogleComputeSubnetworks#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/compute_subnetworks#id | DataGoogleComputeSubnetworks#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -129,7 +131,7 @@ If you experience problems setting this value it might not be settable. Please t
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/compute_subnetworks#project DataGoogleComputeSubnetworks#project}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/compute_subnetworks#project | DataGoogleComputeSubnetworks#project}.
 
 ---
 
@@ -137,7 +139,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/compute_subnetworks#region DataGoogleComputeSubnetworks#region}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/compute_subnetworks#region | DataGoogleComputeSubnetworks#region}.
 
 ---
 
@@ -587,7 +589,7 @@ The construct id used in the generated config for the DataGoogleComputeSubnetwor
 
 The id of the existing DataGoogleComputeSubnetworks that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/compute_subnetworks#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/compute_subnetworks#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -892,10 +894,10 @@ dataGoogleComputeSubnetworks.DataGoogleComputeSubnetworksConfig(
 | <code><a href="#@cdktn/provider-google.dataGoogleComputeSubnetworks.DataGoogleComputeSubnetworksConfig.property.lifecycle">lifecycle</a></code> | <code>cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google.dataGoogleComputeSubnetworks.DataGoogleComputeSubnetworksConfig.property.provider">provider</a></code> | <code>cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google.dataGoogleComputeSubnetworks.DataGoogleComputeSubnetworksConfig.property.provisioners">provisioners</a></code> | <code>typing.List[cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-google.dataGoogleComputeSubnetworks.DataGoogleComputeSubnetworksConfig.property.filter">filter</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/compute_subnetworks#filter DataGoogleComputeSubnetworks#filter}. |
-| <code><a href="#@cdktn/provider-google.dataGoogleComputeSubnetworks.DataGoogleComputeSubnetworksConfig.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/compute_subnetworks#id DataGoogleComputeSubnetworks#id}. |
-| <code><a href="#@cdktn/provider-google.dataGoogleComputeSubnetworks.DataGoogleComputeSubnetworksConfig.property.project">project</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/compute_subnetworks#project DataGoogleComputeSubnetworks#project}. |
-| <code><a href="#@cdktn/provider-google.dataGoogleComputeSubnetworks.DataGoogleComputeSubnetworksConfig.property.region">region</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/compute_subnetworks#region DataGoogleComputeSubnetworks#region}. |
+| <code><a href="#@cdktn/provider-google.dataGoogleComputeSubnetworks.DataGoogleComputeSubnetworksConfig.property.filter">filter</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/compute_subnetworks#filter \| DataGoogleComputeSubnetworks#filter}. |
+| <code><a href="#@cdktn/provider-google.dataGoogleComputeSubnetworks.DataGoogleComputeSubnetworksConfig.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/compute_subnetworks#id \| DataGoogleComputeSubnetworks#id}. |
+| <code><a href="#@cdktn/provider-google.dataGoogleComputeSubnetworks.DataGoogleComputeSubnetworksConfig.property.project">project</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/compute_subnetworks#project \| DataGoogleComputeSubnetworks#project}. |
+| <code><a href="#@cdktn/provider-google.dataGoogleComputeSubnetworks.DataGoogleComputeSubnetworksConfig.property.region">region</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/compute_subnetworks#region \| DataGoogleComputeSubnetworks#region}. |
 
 ---
 
@@ -977,7 +979,7 @@ filter: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/compute_subnetworks#filter DataGoogleComputeSubnetworks#filter}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/compute_subnetworks#filter | DataGoogleComputeSubnetworks#filter}.
 
 ---
 
@@ -989,7 +991,7 @@ id: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/compute_subnetworks#id DataGoogleComputeSubnetworks#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/compute_subnetworks#id | DataGoogleComputeSubnetworks#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1004,7 +1006,7 @@ project: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/compute_subnetworks#project DataGoogleComputeSubnetworks#project}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/compute_subnetworks#project | DataGoogleComputeSubnetworks#project}.
 
 ---
 
@@ -1016,7 +1018,7 @@ region: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/compute_subnetworks#region DataGoogleComputeSubnetworks#region}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/compute_subnetworks#region | DataGoogleComputeSubnetworks#region}.
 
 ---
 
@@ -1034,6 +1036,8 @@ dataGoogleComputeSubnetworks.DataGoogleComputeSubnetworksSubnetworks()
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataGoogleComputeSubnetworksSubnetworksList <a name="DataGoogleComputeSubnetworksSubnetworksList" id="@cdktn/provider-google.dataGoogleComputeSubnetworks.DataGoogleComputeSubnetworksSubnetworksList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleComputeSubnetworks.DataGoogleComputeSubnetworksSubnetworksList.Initializer"></a>
 
@@ -1193,6 +1197,8 @@ fqn: str
 
 
 ### DataGoogleComputeSubnetworksSubnetworksOutputReference <a name="DataGoogleComputeSubnetworksSubnetworksOutputReference" id="@cdktn/provider-google.dataGoogleComputeSubnetworks.DataGoogleComputeSubnetworksSubnetworksOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleComputeSubnetworks.DataGoogleComputeSubnetworksSubnetworksOutputReference.Initializer"></a>
 

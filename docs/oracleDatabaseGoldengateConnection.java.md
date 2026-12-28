@@ -4,7 +4,9 @@
 
 ### OracleDatabaseGoldengateConnection <a name="OracleDatabaseGoldengateConnection" id="@cdktn/provider-google.oracleDatabaseGoldengateConnection.OracleDatabaseGoldengateConnection"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection google_oracle_database_goldengate_connection}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection | google_oracle_database_goldengate_connection}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.oracleDatabaseGoldengateConnection.OracleDatabaseGoldengateConnection.Initializer"></a>
 
@@ -51,11 +53,11 @@ OracleDatabaseGoldengateConnection.Builder.create(Construct scope, java.lang.Str
 | <code><a href="#@cdktn/provider-google.oracleDatabaseGoldengateConnection.OracleDatabaseGoldengateConnection.Initializer.parameter.deletionPolicy">deletionPolicy</a></code> | <code>java.lang.String</code> | Whether Terraform will be prevented from destroying the instance. |
 | <code><a href="#@cdktn/provider-google.oracleDatabaseGoldengateConnection.OracleDatabaseGoldengateConnection.Initializer.parameter.deletionProtection">deletionProtection</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Whether or not to allow Terraform to destroy the instance. |
 | <code><a href="#@cdktn/provider-google.oracleDatabaseGoldengateConnection.OracleDatabaseGoldengateConnection.Initializer.parameter.gcpOracleZone">gcpOracleZone</a></code> | <code>java.lang.String</code> | The GCP Oracle zone where Oracle GoldengateConnection is hosted. |
-| <code><a href="#@cdktn/provider-google.oracleDatabaseGoldengateConnection.OracleDatabaseGoldengateConnection.Initializer.parameter.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#id OracleDatabaseGoldengateConnection#id}. |
+| <code><a href="#@cdktn/provider-google.oracleDatabaseGoldengateConnection.OracleDatabaseGoldengateConnection.Initializer.parameter.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#id \| OracleDatabaseGoldengateConnection#id}. |
 | <code><a href="#@cdktn/provider-google.oracleDatabaseGoldengateConnection.OracleDatabaseGoldengateConnection.Initializer.parameter.labels">labels</a></code> | <code>java.util.Map<java.lang.String, java.lang.String></code> | The labels or tags associated with the GoldengateConnection. |
 | <code><a href="#@cdktn/provider-google.oracleDatabaseGoldengateConnection.OracleDatabaseGoldengateConnection.Initializer.parameter.odbNetwork">odbNetwork</a></code> | <code>java.lang.String</code> | The name of the OdbNetwork associated with the GoldengateConnection. |
 | <code><a href="#@cdktn/provider-google.oracleDatabaseGoldengateConnection.OracleDatabaseGoldengateConnection.Initializer.parameter.odbSubnet">odbSubnet</a></code> | <code>java.lang.String</code> | The name of the OdbSubnet associated with the GoldengateConnection for IP allocation. Format: projects/{project}/locations/{location}/odbNetworks/{odb_network}/odbSubnets/{odb_subnet}. |
-| <code><a href="#@cdktn/provider-google.oracleDatabaseGoldengateConnection.OracleDatabaseGoldengateConnection.Initializer.parameter.project">project</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#project OracleDatabaseGoldengateConnection#project}. |
+| <code><a href="#@cdktn/provider-google.oracleDatabaseGoldengateConnection.OracleDatabaseGoldengateConnection.Initializer.parameter.project">project</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#project \| OracleDatabaseGoldengateConnection#project}. |
 | <code><a href="#@cdktn/provider-google.oracleDatabaseGoldengateConnection.OracleDatabaseGoldengateConnection.Initializer.parameter.timeouts">timeouts</a></code> | <code><a href="#@cdktn/provider-google.oracleDatabaseGoldengateConnection.OracleDatabaseGoldengateConnectionTimeouts">OracleDatabaseGoldengateConnectionTimeouts</a></code> | timeouts block. |
 
 ---
@@ -131,7 +133,7 @@ restricted to (^[a-z](%5Ba-z0-9-%5D%7B0,61%7D%5Ba-z0-9%5D)?$) and must be a maxi
 63 characters in length. The value must start with a letter and end with a
 letter or a number.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#goldengate_connection_id OracleDatabaseGoldengateConnection#goldengate_connection_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#goldengate_connection_id | OracleDatabaseGoldengateConnection#goldengate_connection_id}
 
 ---
 
@@ -141,7 +143,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Resource ID segment making up resource 'name'. It identifies the resource within its parent collection as described in https://google.aip.dev/122.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#location OracleDatabaseGoldengateConnection#location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#location | OracleDatabaseGoldengateConnection#location}
 
 ---
 
@@ -151,7 +153,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 properties block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#properties OracleDatabaseGoldengateConnection#properties}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#properties | OracleDatabaseGoldengateConnection#properties}
 
 ---
 
@@ -168,7 +170,7 @@ When set to "ABANDON", the command will remove the resource from Terraform
 management without updating or deleting the resource in the API.
 When set to "DELETE", deleting the resource is allowed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#deletion_policy OracleDatabaseGoldengateConnection#deletion_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#deletion_policy | OracleDatabaseGoldengateConnection#deletion_policy}
 
 ---
 
@@ -180,7 +182,7 @@ Whether or not to allow Terraform to destroy the instance.
 
 Unless this field is set to false in Terraform state, a terraform destroy or terraform apply that would delete the instance will fail.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#deletion_protection OracleDatabaseGoldengateConnection#deletion_protection}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#deletion_protection | OracleDatabaseGoldengateConnection#deletion_protection}
 
 ---
 
@@ -193,7 +195,7 @@ The GCP Oracle zone where Oracle GoldengateConnection is hosted.
 Example: us-east4-b-r2.
 If not specified, the system will pick a zone based on availability.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#gcp_oracle_zone OracleDatabaseGoldengateConnection#gcp_oracle_zone}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#gcp_oracle_zone | OracleDatabaseGoldengateConnection#gcp_oracle_zone}
 
 ---
 
@@ -201,7 +203,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#id OracleDatabaseGoldengateConnection#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#id | OracleDatabaseGoldengateConnection#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -217,7 +219,7 @@ The labels or tags associated with the GoldengateConnection.
 **Note**: This field is non-authoritative, and will only manage the labels present in your configuration.
 Please refer to the field 'effective_labels' for all of the labels present on the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#labels OracleDatabaseGoldengateConnection#labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#labels | OracleDatabaseGoldengateConnection#labels}
 
 ---
 
@@ -232,7 +234,7 @@ projects/{project}/locations/{location}/odbNetworks/{odb_network}.
 It is optional but if specified, this should match the parent ODBNetwork
 of the OdbSubnet.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#odb_network OracleDatabaseGoldengateConnection#odb_network}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#odb_network | OracleDatabaseGoldengateConnection#odb_network}
 
 ---
 
@@ -242,7 +244,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The name of the OdbSubnet associated with the GoldengateConnection for IP allocation. Format: projects/{project}/locations/{location}/odbNetworks/{odb_network}/odbSubnets/{odb_subnet}.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#odb_subnet OracleDatabaseGoldengateConnection#odb_subnet}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#odb_subnet | OracleDatabaseGoldengateConnection#odb_subnet}
 
 ---
 
@@ -250,7 +252,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#project OracleDatabaseGoldengateConnection#project}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#project | OracleDatabaseGoldengateConnection#project}.
 
 ---
 
@@ -260,7 +262,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#timeouts OracleDatabaseGoldengateConnection#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#timeouts | OracleDatabaseGoldengateConnection#timeouts}
 
 ---
 
@@ -833,7 +835,7 @@ The construct id used in the generated config for the OracleDatabaseGoldengateCo
 
 The id of the existing OracleDatabaseGoldengateConnection that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1405,11 +1407,11 @@ OracleDatabaseGoldengateConnectionConfig.builder()
 | <code><a href="#@cdktn/provider-google.oracleDatabaseGoldengateConnection.OracleDatabaseGoldengateConnectionConfig.property.deletionPolicy">deletionPolicy</a></code> | <code>java.lang.String</code> | Whether Terraform will be prevented from destroying the instance. |
 | <code><a href="#@cdktn/provider-google.oracleDatabaseGoldengateConnection.OracleDatabaseGoldengateConnectionConfig.property.deletionProtection">deletionProtection</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Whether or not to allow Terraform to destroy the instance. |
 | <code><a href="#@cdktn/provider-google.oracleDatabaseGoldengateConnection.OracleDatabaseGoldengateConnectionConfig.property.gcpOracleZone">gcpOracleZone</a></code> | <code>java.lang.String</code> | The GCP Oracle zone where Oracle GoldengateConnection is hosted. |
-| <code><a href="#@cdktn/provider-google.oracleDatabaseGoldengateConnection.OracleDatabaseGoldengateConnectionConfig.property.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#id OracleDatabaseGoldengateConnection#id}. |
+| <code><a href="#@cdktn/provider-google.oracleDatabaseGoldengateConnection.OracleDatabaseGoldengateConnectionConfig.property.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#id \| OracleDatabaseGoldengateConnection#id}. |
 | <code><a href="#@cdktn/provider-google.oracleDatabaseGoldengateConnection.OracleDatabaseGoldengateConnectionConfig.property.labels">labels</a></code> | <code>java.util.Map<java.lang.String, java.lang.String></code> | The labels or tags associated with the GoldengateConnection. |
 | <code><a href="#@cdktn/provider-google.oracleDatabaseGoldengateConnection.OracleDatabaseGoldengateConnectionConfig.property.odbNetwork">odbNetwork</a></code> | <code>java.lang.String</code> | The name of the OdbNetwork associated with the GoldengateConnection. |
 | <code><a href="#@cdktn/provider-google.oracleDatabaseGoldengateConnection.OracleDatabaseGoldengateConnectionConfig.property.odbSubnet">odbSubnet</a></code> | <code>java.lang.String</code> | The name of the OdbSubnet associated with the GoldengateConnection for IP allocation. Format: projects/{project}/locations/{location}/odbNetworks/{odb_network}/odbSubnets/{odb_subnet}. |
-| <code><a href="#@cdktn/provider-google.oracleDatabaseGoldengateConnection.OracleDatabaseGoldengateConnectionConfig.property.project">project</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#project OracleDatabaseGoldengateConnection#project}. |
+| <code><a href="#@cdktn/provider-google.oracleDatabaseGoldengateConnection.OracleDatabaseGoldengateConnectionConfig.property.project">project</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#project \| OracleDatabaseGoldengateConnection#project}. |
 | <code><a href="#@cdktn/provider-google.oracleDatabaseGoldengateConnection.OracleDatabaseGoldengateConnectionConfig.property.timeouts">timeouts</a></code> | <code><a href="#@cdktn/provider-google.oracleDatabaseGoldengateConnection.OracleDatabaseGoldengateConnectionTimeouts">OracleDatabaseGoldengateConnectionTimeouts</a></code> | timeouts block. |
 
 ---
@@ -1499,7 +1501,7 @@ restricted to (^[a-z](%5Ba-z0-9-%5D%7B0,61%7D%5Ba-z0-9%5D)?$) and must be a maxi
 63 characters in length. The value must start with a letter and end with a
 letter or a number.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#goldengate_connection_id OracleDatabaseGoldengateConnection#goldengate_connection_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#goldengate_connection_id | OracleDatabaseGoldengateConnection#goldengate_connection_id}
 
 ---
 
@@ -1513,7 +1515,7 @@ public java.lang.String getLocation();
 
 Resource ID segment making up resource 'name'. It identifies the resource within its parent collection as described in https://google.aip.dev/122.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#location OracleDatabaseGoldengateConnection#location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#location | OracleDatabaseGoldengateConnection#location}
 
 ---
 
@@ -1527,7 +1529,7 @@ public OracleDatabaseGoldengateConnectionProperties getProperties();
 
 properties block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#properties OracleDatabaseGoldengateConnection#properties}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#properties | OracleDatabaseGoldengateConnection#properties}
 
 ---
 
@@ -1548,7 +1550,7 @@ When set to "ABANDON", the command will remove the resource from Terraform
 management without updating or deleting the resource in the API.
 When set to "DELETE", deleting the resource is allowed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#deletion_policy OracleDatabaseGoldengateConnection#deletion_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#deletion_policy | OracleDatabaseGoldengateConnection#deletion_policy}
 
 ---
 
@@ -1564,7 +1566,7 @@ Whether or not to allow Terraform to destroy the instance.
 
 Unless this field is set to false in Terraform state, a terraform destroy or terraform apply that would delete the instance will fail.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#deletion_protection OracleDatabaseGoldengateConnection#deletion_protection}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#deletion_protection | OracleDatabaseGoldengateConnection#deletion_protection}
 
 ---
 
@@ -1581,7 +1583,7 @@ The GCP Oracle zone where Oracle GoldengateConnection is hosted.
 Example: us-east4-b-r2.
 If not specified, the system will pick a zone based on availability.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#gcp_oracle_zone OracleDatabaseGoldengateConnection#gcp_oracle_zone}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#gcp_oracle_zone | OracleDatabaseGoldengateConnection#gcp_oracle_zone}
 
 ---
 
@@ -1593,7 +1595,7 @@ public java.lang.String getId();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#id OracleDatabaseGoldengateConnection#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#id | OracleDatabaseGoldengateConnection#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1613,7 +1615,7 @@ The labels or tags associated with the GoldengateConnection.
 **Note**: This field is non-authoritative, and will only manage the labels present in your configuration.
 Please refer to the field 'effective_labels' for all of the labels present on the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#labels OracleDatabaseGoldengateConnection#labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#labels | OracleDatabaseGoldengateConnection#labels}
 
 ---
 
@@ -1632,7 +1634,7 @@ projects/{project}/locations/{location}/odbNetworks/{odb_network}.
 It is optional but if specified, this should match the parent ODBNetwork
 of the OdbSubnet.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#odb_network OracleDatabaseGoldengateConnection#odb_network}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#odb_network | OracleDatabaseGoldengateConnection#odb_network}
 
 ---
 
@@ -1646,7 +1648,7 @@ public java.lang.String getOdbSubnet();
 
 The name of the OdbSubnet associated with the GoldengateConnection for IP allocation. Format: projects/{project}/locations/{location}/odbNetworks/{odb_network}/odbSubnets/{odb_subnet}.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#odb_subnet OracleDatabaseGoldengateConnection#odb_subnet}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#odb_subnet | OracleDatabaseGoldengateConnection#odb_subnet}
 
 ---
 
@@ -1658,7 +1660,7 @@ public java.lang.String getProject();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#project OracleDatabaseGoldengateConnection#project}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#project | OracleDatabaseGoldengateConnection#project}.
 
 ---
 
@@ -1672,7 +1674,7 @@ public OracleDatabaseGoldengateConnectionTimeouts getTimeouts();
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#timeouts OracleDatabaseGoldengateConnection#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#timeouts | OracleDatabaseGoldengateConnection#timeouts}
 
 ---
 
@@ -1770,7 +1772,7 @@ public java.lang.String getConnectionType();
 
 The connection type. Possible values: GOLDENGATE KAFKA KAFKA_SCHEMA_REGISTRY MYSQL JAVA_MESSAGE_SERVICE MICROSOFT_SQLSERVER OCI_OBJECT_STORAGE ORACLE AZURE_DATA_LAKE_STORAGE POSTGRESQL AZURE_SYNAPSE_ANALYTICS SNOWFLAKE AMAZON_S3 HDFS ORACLE_AI_DATA_PLATFORM ORACLE_NOSQL MONGODB AMAZON_KINESIS AMAZON_REDSHIFT DB2 REDIS ELASTICSEARCH GENERIC GOOGLE_CLOUD_STORAGE GOOGLE_BIGQUERY DATABRICKS GOOGLE_PUBSUB MICROSOFT_FABRIC ICEBERG.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#connection_type OracleDatabaseGoldengateConnection#connection_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#connection_type | OracleDatabaseGoldengateConnection#connection_type}
 
 ---
 
@@ -1784,7 +1786,7 @@ public java.lang.String getDisplayName();
 
 An object's Display Name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#display_name OracleDatabaseGoldengateConnection#display_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#display_name | OracleDatabaseGoldengateConnection#display_name}
 
 ---
 
@@ -1798,7 +1800,7 @@ public OracleDatabaseGoldengateConnectionPropertiesAmazonKinesisConnectionProper
 
 amazon_kinesis_connection_properties block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#amazon_kinesis_connection_properties OracleDatabaseGoldengateConnection#amazon_kinesis_connection_properties}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#amazon_kinesis_connection_properties | OracleDatabaseGoldengateConnection#amazon_kinesis_connection_properties}
 
 ---
 
@@ -1812,7 +1814,7 @@ public OracleDatabaseGoldengateConnectionPropertiesAmazonRedshiftConnectionPrope
 
 amazon_redshift_connection_properties block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#amazon_redshift_connection_properties OracleDatabaseGoldengateConnection#amazon_redshift_connection_properties}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#amazon_redshift_connection_properties | OracleDatabaseGoldengateConnection#amazon_redshift_connection_properties}
 
 ---
 
@@ -1826,7 +1828,7 @@ public OracleDatabaseGoldengateConnectionPropertiesAmazonS3ConnectionProperties 
 
 amazon_s3_connection_properties block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#amazon_s3_connection_properties OracleDatabaseGoldengateConnection#amazon_s3_connection_properties}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#amazon_s3_connection_properties | OracleDatabaseGoldengateConnection#amazon_s3_connection_properties}
 
 ---
 
@@ -1840,7 +1842,7 @@ public OracleDatabaseGoldengateConnectionPropertiesAzureDataLakeStorageConnectio
 
 azure_data_lake_storage_connection_properties block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#azure_data_lake_storage_connection_properties OracleDatabaseGoldengateConnection#azure_data_lake_storage_connection_properties}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#azure_data_lake_storage_connection_properties | OracleDatabaseGoldengateConnection#azure_data_lake_storage_connection_properties}
 
 ---
 
@@ -1854,7 +1856,7 @@ public OracleDatabaseGoldengateConnectionPropertiesAzureSynapseAnalyticsConnecti
 
 azure_synapse_analytics_connection_properties block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#azure_synapse_analytics_connection_properties OracleDatabaseGoldengateConnection#azure_synapse_analytics_connection_properties}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#azure_synapse_analytics_connection_properties | OracleDatabaseGoldengateConnection#azure_synapse_analytics_connection_properties}
 
 ---
 
@@ -1868,7 +1870,7 @@ public OracleDatabaseGoldengateConnectionPropertiesDatabricksConnectionPropertie
 
 databricks_connection_properties block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#databricks_connection_properties OracleDatabaseGoldengateConnection#databricks_connection_properties}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#databricks_connection_properties | OracleDatabaseGoldengateConnection#databricks_connection_properties}
 
 ---
 
@@ -1882,7 +1884,7 @@ public OracleDatabaseGoldengateConnectionPropertiesDb2ConnectionProperties getDb
 
 db2_connection_properties block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#db2_connection_properties OracleDatabaseGoldengateConnection#db2_connection_properties}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#db2_connection_properties | OracleDatabaseGoldengateConnection#db2_connection_properties}
 
 ---
 
@@ -1896,7 +1898,7 @@ public java.lang.String getDescription();
 
 Metadata about this specific object.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#description OracleDatabaseGoldengateConnection#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#description | OracleDatabaseGoldengateConnection#description}
 
 ---
 
@@ -1910,7 +1912,7 @@ public OracleDatabaseGoldengateConnectionPropertiesElasticsearchConnectionProper
 
 elasticsearch_connection_properties block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#elasticsearch_connection_properties OracleDatabaseGoldengateConnection#elasticsearch_connection_properties}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#elasticsearch_connection_properties | OracleDatabaseGoldengateConnection#elasticsearch_connection_properties}
 
 ---
 
@@ -1924,7 +1926,7 @@ public OracleDatabaseGoldengateConnectionPropertiesGenericConnectionProperties g
 
 generic_connection_properties block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#generic_connection_properties OracleDatabaseGoldengateConnection#generic_connection_properties}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#generic_connection_properties | OracleDatabaseGoldengateConnection#generic_connection_properties}
 
 ---
 
@@ -1938,7 +1940,7 @@ public OracleDatabaseGoldengateConnectionPropertiesGoldengateConnectionPropertie
 
 goldengate_connection_properties block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#goldengate_connection_properties OracleDatabaseGoldengateConnection#goldengate_connection_properties}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#goldengate_connection_properties | OracleDatabaseGoldengateConnection#goldengate_connection_properties}
 
 ---
 
@@ -1952,7 +1954,7 @@ public OracleDatabaseGoldengateConnectionPropertiesGoogleBigQueryConnectionPrope
 
 google_big_query_connection_properties block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#google_big_query_connection_properties OracleDatabaseGoldengateConnection#google_big_query_connection_properties}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#google_big_query_connection_properties | OracleDatabaseGoldengateConnection#google_big_query_connection_properties}
 
 ---
 
@@ -1966,7 +1968,7 @@ public OracleDatabaseGoldengateConnectionPropertiesGoogleCloudStorageConnectionP
 
 google_cloud_storage_connection_properties block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#google_cloud_storage_connection_properties OracleDatabaseGoldengateConnection#google_cloud_storage_connection_properties}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#google_cloud_storage_connection_properties | OracleDatabaseGoldengateConnection#google_cloud_storage_connection_properties}
 
 ---
 
@@ -1980,7 +1982,7 @@ public OracleDatabaseGoldengateConnectionPropertiesGooglePubsubConnectionPropert
 
 google_pubsub_connection_properties block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#google_pubsub_connection_properties OracleDatabaseGoldengateConnection#google_pubsub_connection_properties}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#google_pubsub_connection_properties | OracleDatabaseGoldengateConnection#google_pubsub_connection_properties}
 
 ---
 
@@ -1994,7 +1996,7 @@ public OracleDatabaseGoldengateConnectionPropertiesHdfsConnectionProperties getH
 
 hdfs_connection_properties block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#hdfs_connection_properties OracleDatabaseGoldengateConnection#hdfs_connection_properties}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#hdfs_connection_properties | OracleDatabaseGoldengateConnection#hdfs_connection_properties}
 
 ---
 
@@ -2008,7 +2010,7 @@ public OracleDatabaseGoldengateConnectionPropertiesIcebergConnectionProperties g
 
 iceberg_connection_properties block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#iceberg_connection_properties OracleDatabaseGoldengateConnection#iceberg_connection_properties}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#iceberg_connection_properties | OracleDatabaseGoldengateConnection#iceberg_connection_properties}
 
 ---
 
@@ -2022,7 +2024,7 @@ public OracleDatabaseGoldengateConnectionPropertiesJavaMessageServiceConnectionP
 
 java_message_service_connection_properties block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#java_message_service_connection_properties OracleDatabaseGoldengateConnection#java_message_service_connection_properties}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#java_message_service_connection_properties | OracleDatabaseGoldengateConnection#java_message_service_connection_properties}
 
 ---
 
@@ -2036,7 +2038,7 @@ public OracleDatabaseGoldengateConnectionPropertiesKafkaConnectionProperties get
 
 kafka_connection_properties block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#kafka_connection_properties OracleDatabaseGoldengateConnection#kafka_connection_properties}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#kafka_connection_properties | OracleDatabaseGoldengateConnection#kafka_connection_properties}
 
 ---
 
@@ -2050,7 +2052,7 @@ public OracleDatabaseGoldengateConnectionPropertiesKafkaSchemaRegistryConnection
 
 kafka_schema_registry_connection_properties block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#kafka_schema_registry_connection_properties OracleDatabaseGoldengateConnection#kafka_schema_registry_connection_properties}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#kafka_schema_registry_connection_properties | OracleDatabaseGoldengateConnection#kafka_schema_registry_connection_properties}
 
 ---
 
@@ -2064,7 +2066,7 @@ public OracleDatabaseGoldengateConnectionPropertiesMicrosoftFabricConnectionProp
 
 microsoft_fabric_connection_properties block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#microsoft_fabric_connection_properties OracleDatabaseGoldengateConnection#microsoft_fabric_connection_properties}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#microsoft_fabric_connection_properties | OracleDatabaseGoldengateConnection#microsoft_fabric_connection_properties}
 
 ---
 
@@ -2078,7 +2080,7 @@ public OracleDatabaseGoldengateConnectionPropertiesMicrosoftSqlserverConnectionP
 
 microsoft_sqlserver_connection_properties block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#microsoft_sqlserver_connection_properties OracleDatabaseGoldengateConnection#microsoft_sqlserver_connection_properties}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#microsoft_sqlserver_connection_properties | OracleDatabaseGoldengateConnection#microsoft_sqlserver_connection_properties}
 
 ---
 
@@ -2092,7 +2094,7 @@ public OracleDatabaseGoldengateConnectionPropertiesMongodbConnectionProperties g
 
 mongodb_connection_properties block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#mongodb_connection_properties OracleDatabaseGoldengateConnection#mongodb_connection_properties}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#mongodb_connection_properties | OracleDatabaseGoldengateConnection#mongodb_connection_properties}
 
 ---
 
@@ -2106,7 +2108,7 @@ public OracleDatabaseGoldengateConnectionPropertiesMysqlConnectionProperties get
 
 mysql_connection_properties block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#mysql_connection_properties OracleDatabaseGoldengateConnection#mysql_connection_properties}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#mysql_connection_properties | OracleDatabaseGoldengateConnection#mysql_connection_properties}
 
 ---
 
@@ -2120,7 +2122,7 @@ public OracleDatabaseGoldengateConnectionPropertiesOciObjectStorageConnectionPro
 
 oci_object_storage_connection_properties block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#oci_object_storage_connection_properties OracleDatabaseGoldengateConnection#oci_object_storage_connection_properties}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#oci_object_storage_connection_properties | OracleDatabaseGoldengateConnection#oci_object_storage_connection_properties}
 
 ---
 
@@ -2134,7 +2136,7 @@ public OracleDatabaseGoldengateConnectionPropertiesOracleAiDataPlatformConnectio
 
 oracle_ai_data_platform_connection_properties block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#oracle_ai_data_platform_connection_properties OracleDatabaseGoldengateConnection#oracle_ai_data_platform_connection_properties}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#oracle_ai_data_platform_connection_properties | OracleDatabaseGoldengateConnection#oracle_ai_data_platform_connection_properties}
 
 ---
 
@@ -2148,7 +2150,7 @@ public OracleDatabaseGoldengateConnectionPropertiesOracleConnectionProperties ge
 
 oracle_connection_properties block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#oracle_connection_properties OracleDatabaseGoldengateConnection#oracle_connection_properties}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#oracle_connection_properties | OracleDatabaseGoldengateConnection#oracle_connection_properties}
 
 ---
 
@@ -2162,7 +2164,7 @@ public OracleDatabaseGoldengateConnectionPropertiesOracleNosqlConnectionProperti
 
 oracle_nosql_connection_properties block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#oracle_nosql_connection_properties OracleDatabaseGoldengateConnection#oracle_nosql_connection_properties}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#oracle_nosql_connection_properties | OracleDatabaseGoldengateConnection#oracle_nosql_connection_properties}
 
 ---
 
@@ -2176,7 +2178,7 @@ public OracleDatabaseGoldengateConnectionPropertiesPostgresqlConnectionPropertie
 
 postgresql_connection_properties block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#postgresql_connection_properties OracleDatabaseGoldengateConnection#postgresql_connection_properties}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#postgresql_connection_properties | OracleDatabaseGoldengateConnection#postgresql_connection_properties}
 
 ---
 
@@ -2190,7 +2192,7 @@ public OracleDatabaseGoldengateConnectionPropertiesRedisConnectionProperties get
 
 redis_connection_properties block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#redis_connection_properties OracleDatabaseGoldengateConnection#redis_connection_properties}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#redis_connection_properties | OracleDatabaseGoldengateConnection#redis_connection_properties}
 
 ---
 
@@ -2204,7 +2206,7 @@ public java.lang.String getRoutingMethod();
 
 The routing method for the GoldengateConnection. Possible values: SHARED_DEPLOYMENT_ENDPOINT DEDICATED_ENDPOINT.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#routing_method OracleDatabaseGoldengateConnection#routing_method}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#routing_method | OracleDatabaseGoldengateConnection#routing_method}
 
 ---
 
@@ -2218,7 +2220,7 @@ public OracleDatabaseGoldengateConnectionPropertiesSnowflakeConnectionProperties
 
 snowflake_connection_properties block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#snowflake_connection_properties OracleDatabaseGoldengateConnection#snowflake_connection_properties}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#snowflake_connection_properties | OracleDatabaseGoldengateConnection#snowflake_connection_properties}
 
 ---
 
@@ -2260,7 +2262,7 @@ public java.lang.String getAccessKeyId();
 
 Access key ID to access the Amazon Kinesis.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#access_key_id OracleDatabaseGoldengateConnection#access_key_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#access_key_id | OracleDatabaseGoldengateConnection#access_key_id}
 
 ---
 
@@ -2274,7 +2276,7 @@ public java.lang.String getAwsRegion();
 
 The name of the AWS region. If not provided, Goldengate will default to 'us-west-1'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#aws_region OracleDatabaseGoldengateConnection#aws_region}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#aws_region | OracleDatabaseGoldengateConnection#aws_region}
 
 ---
 
@@ -2288,7 +2290,7 @@ public java.lang.String getEndpoint();
 
 The endpoint URL of the Amazon Kinesis service. e.g.: 'https://kinesis.us-east-1.amazonaws.com' If not provided, Goldengate will default to 'https://kinesis..amazonaws.com'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#endpoint OracleDatabaseGoldengateConnection#endpoint}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#endpoint | OracleDatabaseGoldengateConnection#endpoint}
 
 ---
 
@@ -2302,7 +2304,7 @@ public java.lang.String getSecretAccessKeySecret();
 
 Secret access key to access the Amazon Kinesis.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#secret_access_key_secret OracleDatabaseGoldengateConnection#secret_access_key_secret}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#secret_access_key_secret | OracleDatabaseGoldengateConnection#secret_access_key_secret}
 
 ---
 
@@ -2316,7 +2318,7 @@ public java.lang.String getTechnologyType();
 
 The technology type of AmazonKinesisConnection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#technology_type OracleDatabaseGoldengateConnection#technology_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#technology_type | OracleDatabaseGoldengateConnection#technology_type}
 
 ---
 
@@ -2358,7 +2360,7 @@ public java.lang.String getConnectionUrl();
 
 Connection URL. e.g.: 'jdbc:redshift://aws-redshift-instance.aaaaaaaaaaaa.us-east-2.redshift.amazonaws.com:5439/mydb'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#connection_url OracleDatabaseGoldengateConnection#connection_url}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#connection_url | OracleDatabaseGoldengateConnection#connection_url}
 
 ---
 
@@ -2372,7 +2374,7 @@ public java.lang.String getPassword();
 
 Input only. The password Oracle Goldengate uses for Amazon Redshift connection in plain text.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#password OracleDatabaseGoldengateConnection#password}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#password | OracleDatabaseGoldengateConnection#password}
 
 ---
 
@@ -2390,7 +2392,7 @@ The resource name of a secret version in Secret Manager which contains
 the password Oracle Goldengate uses for Amazon Redshift connection.
 Format: projects/{project}/secrets/{secret}/versions/{version}.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#password_secret_version OracleDatabaseGoldengateConnection#password_secret_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#password_secret_version | OracleDatabaseGoldengateConnection#password_secret_version}
 
 ---
 
@@ -2404,7 +2406,7 @@ public java.lang.String getTechnologyType();
 
 The technology type of AmazonRedshiftConnection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#technology_type OracleDatabaseGoldengateConnection#technology_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#technology_type | OracleDatabaseGoldengateConnection#technology_type}
 
 ---
 
@@ -2418,7 +2420,7 @@ public java.lang.String getUsername();
 
 The username Oracle Goldengate uses to connect the associated system of the given technology.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#username OracleDatabaseGoldengateConnection#username}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#username | OracleDatabaseGoldengateConnection#username}
 
 ---
 
@@ -2460,7 +2462,7 @@ public java.lang.String getAccessKeyId();
 
 Access key ID to access the Amazon S3 bucket.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#access_key_id OracleDatabaseGoldengateConnection#access_key_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#access_key_id | OracleDatabaseGoldengateConnection#access_key_id}
 
 ---
 
@@ -2474,7 +2476,7 @@ public java.lang.String getEndpoint();
 
 The Amazon Endpoint for S3.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#endpoint OracleDatabaseGoldengateConnection#endpoint}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#endpoint | OracleDatabaseGoldengateConnection#endpoint}
 
 ---
 
@@ -2488,7 +2490,7 @@ public java.lang.String getRegion();
 
 The name of the AWS region where the bucket is created.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#region OracleDatabaseGoldengateConnection#region}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#region | OracleDatabaseGoldengateConnection#region}
 
 ---
 
@@ -2502,7 +2504,7 @@ public java.lang.String getSecretAccessKeySecret();
 
 Secret access key to access the Amazon S3 bucket.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#secret_access_key_secret OracleDatabaseGoldengateConnection#secret_access_key_secret}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#secret_access_key_secret | OracleDatabaseGoldengateConnection#secret_access_key_secret}
 
 ---
 
@@ -2516,7 +2518,7 @@ public java.lang.String getTechnologyType();
 
 The technology type of AmazonS3Connection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#technology_type OracleDatabaseGoldengateConnection#technology_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#technology_type | OracleDatabaseGoldengateConnection#technology_type}
 
 ---
 
@@ -2568,7 +2570,7 @@ public java.lang.String getAccount();
 
 Sets the Azure storage account name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#account OracleDatabaseGoldengateConnection#account}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#account | OracleDatabaseGoldengateConnection#account}
 
 ---
 
@@ -2582,7 +2584,7 @@ public java.lang.String getAccountKeySecret();
 
 Azure storage account key. This property is required when 'authentication_type' is set to 'SHARED_KEY'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#account_key_secret OracleDatabaseGoldengateConnection#account_key_secret}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#account_key_secret | OracleDatabaseGoldengateConnection#account_key_secret}
 
 ---
 
@@ -2596,7 +2598,7 @@ public java.lang.String getAuthenticationType();
 
 Authentication mechanism to access Azure Data Lake Storage. Possible values: SHARED_KEY SHARED_ACCESS_SIGNATURE AZURE_ACTIVE_DIRECTORY.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#authentication_type OracleDatabaseGoldengateConnection#authentication_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#authentication_type | OracleDatabaseGoldengateConnection#authentication_type}
 
 ---
 
@@ -2610,7 +2612,7 @@ public java.lang.String getAzureAuthorityHost();
 
 The endpoint used for authentication with Microsoft Entra ID (formerly Azure Active Directory). Default value: https://login.microsoftonline.com.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#azure_authority_host OracleDatabaseGoldengateConnection#azure_authority_host}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#azure_authority_host | OracleDatabaseGoldengateConnection#azure_authority_host}
 
 ---
 
@@ -2624,7 +2626,7 @@ public java.lang.String getAzureTenantId();
 
 Azure tenant ID of the application. This property is required when 'authentication_type' is set to 'AZURE_ACTIVE_DIRECTORY'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#azure_tenant_id OracleDatabaseGoldengateConnection#azure_tenant_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#azure_tenant_id | OracleDatabaseGoldengateConnection#azure_tenant_id}
 
 ---
 
@@ -2638,7 +2640,7 @@ public java.lang.String getClientId();
 
 Azure client ID of the application. This property is required when 'authentication_type' is set to 'AZURE_ACTIVE_DIRECTORY'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#client_id OracleDatabaseGoldengateConnection#client_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#client_id | OracleDatabaseGoldengateConnection#client_id}
 
 ---
 
@@ -2652,7 +2654,7 @@ public java.lang.String getClientSecret();
 
 Azure client secret (aka application password) for authentication.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#client_secret OracleDatabaseGoldengateConnection#client_secret}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#client_secret | OracleDatabaseGoldengateConnection#client_secret}
 
 ---
 
@@ -2666,7 +2668,7 @@ public java.lang.String getEndpoint();
 
 Azure Storage service endpoint. e.g: https://test.blob.core.windows.net.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#endpoint OracleDatabaseGoldengateConnection#endpoint}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#endpoint | OracleDatabaseGoldengateConnection#endpoint}
 
 ---
 
@@ -2680,7 +2682,7 @@ public java.lang.String getSasTokenSecret();
 
 Credential that uses a shared access signature (SAS) to authenticate to an Azure Service.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#sas_token_secret OracleDatabaseGoldengateConnection#sas_token_secret}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#sas_token_secret | OracleDatabaseGoldengateConnection#sas_token_secret}
 
 ---
 
@@ -2694,7 +2696,7 @@ public java.lang.String getTechnologyType();
 
 The technology type of AzureDataLakeStorageConnection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#technology_type OracleDatabaseGoldengateConnection#technology_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#technology_type | OracleDatabaseGoldengateConnection#technology_type}
 
 ---
 
@@ -2736,7 +2738,7 @@ public java.lang.String getConnectionString();
 
 JDBC connection string. e.g.: 'jdbc:sqlserver://.sql.azuresynapse.net:1433;database=;encrypt=true;trustServerCertificate=false;hostNameInCertificate=*.sql.azuresynapse.net;loginTimeout=300;'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#connection_string OracleDatabaseGoldengateConnection#connection_string}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#connection_string | OracleDatabaseGoldengateConnection#connection_string}
 
 ---
 
@@ -2750,7 +2752,7 @@ public java.lang.String getPassword();
 
 Input only. The password Oracle Goldengate uses for Azure Synapse Analytics connection in plain text.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#password OracleDatabaseGoldengateConnection#password}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#password | OracleDatabaseGoldengateConnection#password}
 
 ---
 
@@ -2769,7 +2771,7 @@ the password Oracle Goldengate uses for Azure Synapse Analytics
 connection.
 Format: projects/{project}/secrets/{secret}/versions/{version}.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#password_secret_version OracleDatabaseGoldengateConnection#password_secret_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#password_secret_version | OracleDatabaseGoldengateConnection#password_secret_version}
 
 ---
 
@@ -2783,7 +2785,7 @@ public java.lang.String getTechnologyType();
 
 The technology type of AzureSynapseAnalyticsConnection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#technology_type OracleDatabaseGoldengateConnection#technology_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#technology_type | OracleDatabaseGoldengateConnection#technology_type}
 
 ---
 
@@ -2797,7 +2799,7 @@ public java.lang.String getUsername();
 
 The username Oracle Goldengate uses to connect the associated system of the given technology.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#username OracleDatabaseGoldengateConnection#username}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#username | OracleDatabaseGoldengateConnection#username}
 
 ---
 
@@ -2845,7 +2847,7 @@ public java.lang.String getAuthenticationType();
 
 Authentication type for Databricks. Possible values: PERSONAL_ACCESS_TOKEN OAUTH_M2M.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#authentication_type OracleDatabaseGoldengateConnection#authentication_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#authentication_type | OracleDatabaseGoldengateConnection#authentication_type}
 
 ---
 
@@ -2859,7 +2861,7 @@ public java.lang.String getClientId();
 
 OAuth client id, only applicable for authentication_type == OAUTH_M2M.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#client_id OracleDatabaseGoldengateConnection#client_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#client_id | OracleDatabaseGoldengateConnection#client_id}
 
 ---
 
@@ -2873,7 +2875,7 @@ public java.lang.String getClientSecret();
 
 OAuth client secret, only applicable for authentication_type == OAUTH_M2M.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#client_secret OracleDatabaseGoldengateConnection#client_secret}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#client_secret | OracleDatabaseGoldengateConnection#client_secret}
 
 ---
 
@@ -2887,7 +2889,7 @@ public java.lang.String getConnectionUrl();
 
 Connection URL. e.g.: 'jdbc:databricks://adb-33934.4.azuredatabricks.net:443/default;transportMode=http;ssl=1;httpPath=sql/protocolv1/o/3393########44/0##3-7-hlrb'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#connection_url OracleDatabaseGoldengateConnection#connection_url}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#connection_url | OracleDatabaseGoldengateConnection#connection_url}
 
 ---
 
@@ -2901,7 +2903,7 @@ public java.lang.String getPassword();
 
 Input only. The password used to connect to Databricks in plain text.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#password OracleDatabaseGoldengateConnection#password}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#password | OracleDatabaseGoldengateConnection#password}
 
 ---
 
@@ -2919,7 +2921,7 @@ The resource name of a secret version in Secret Manager which contains
 the password used to connect to Databricks.
 Format: projects/{project}/secrets/{secret}/versions/{version}.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#password_secret_version OracleDatabaseGoldengateConnection#password_secret_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#password_secret_version | OracleDatabaseGoldengateConnection#password_secret_version}
 
 ---
 
@@ -2933,7 +2935,7 @@ public java.lang.String getStorageCredential();
 
 External storage credential name to access files on object storage such as ADLS Gen2, S3 or Cloud Storage.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#storage_credential OracleDatabaseGoldengateConnection#storage_credential}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#storage_credential | OracleDatabaseGoldengateConnection#storage_credential}
 
 ---
 
@@ -2947,7 +2949,7 @@ public java.lang.String getTechnologyType();
 
 The technology type of DatabricksConnection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#technology_type OracleDatabaseGoldengateConnection#technology_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#technology_type | OracleDatabaseGoldengateConnection#technology_type}
 
 ---
 
@@ -3003,7 +3005,7 @@ public IResolvable|java.util.List<OracleDatabaseGoldengateConnectionPropertiesDb
 
 additional_attributes block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#additional_attributes OracleDatabaseGoldengateConnection#additional_attributes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#additional_attributes | OracleDatabaseGoldengateConnection#additional_attributes}
 
 ---
 
@@ -3017,7 +3019,7 @@ public java.lang.String getDatabase();
 
 The name of the database.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#database OracleDatabaseGoldengateConnection#database}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#database | OracleDatabaseGoldengateConnection#database}
 
 ---
 
@@ -3031,7 +3033,7 @@ public java.lang.String getHost();
 
 The name or address of a host.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#host OracleDatabaseGoldengateConnection#host}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#host | OracleDatabaseGoldengateConnection#host}
 
 ---
 
@@ -3045,7 +3047,7 @@ public java.lang.String getPassword();
 
 Input only. The password Oracle Goldengate uses for Db2 connection in plain text.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#password OracleDatabaseGoldengateConnection#password}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#password | OracleDatabaseGoldengateConnection#password}
 
 ---
 
@@ -3063,7 +3065,7 @@ The resource name of a secret version in Secret Manager which contains
 the password Oracle Goldengate uses for Db2 connection.
 Format: projects/{project}/secrets/{secret}/versions/{version}.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#password_secret_version OracleDatabaseGoldengateConnection#password_secret_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#password_secret_version | OracleDatabaseGoldengateConnection#password_secret_version}
 
 ---
 
@@ -3077,7 +3079,7 @@ public java.lang.Number getPort();
 
 The port of an endpoint usually specified for a connection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#port OracleDatabaseGoldengateConnection#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#port | OracleDatabaseGoldengateConnection#port}
 
 ---
 
@@ -3091,7 +3093,7 @@ public java.lang.String getSecurityProtocol();
 
 Security protocol for the DB2 database. Possible values: PLAIN TLS.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#security_protocol OracleDatabaseGoldengateConnection#security_protocol}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#security_protocol | OracleDatabaseGoldengateConnection#security_protocol}
 
 ---
 
@@ -3105,7 +3107,7 @@ public java.lang.String getSslClientKeystashFile();
 
 The keystash file which contains the encrypted password to the key database file. Not supported for IBM Db2 for i.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#ssl_client_keystash_file OracleDatabaseGoldengateConnection#ssl_client_keystash_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#ssl_client_keystash_file | OracleDatabaseGoldengateConnection#ssl_client_keystash_file}
 
 ---
 
@@ -3121,7 +3123,7 @@ The keystore file created at the client containing the server certificate / CA r
 
 Not supported for IBM Db2 for i.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#ssl_client_keystoredb_file OracleDatabaseGoldengateConnection#ssl_client_keystoredb_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#ssl_client_keystoredb_file | OracleDatabaseGoldengateConnection#ssl_client_keystoredb_file}
 
 ---
 
@@ -3135,7 +3137,7 @@ public java.lang.String getSslServerCertificateFile();
 
 The file which contains the self-signed server certificate / Certificate Authority (CA) certificate.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#ssl_server_certificate_file OracleDatabaseGoldengateConnection#ssl_server_certificate_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#ssl_server_certificate_file | OracleDatabaseGoldengateConnection#ssl_server_certificate_file}
 
 ---
 
@@ -3149,7 +3151,7 @@ public java.lang.String getTechnologyType();
 
 The technology type of Db2Connection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#technology_type OracleDatabaseGoldengateConnection#technology_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#technology_type | OracleDatabaseGoldengateConnection#technology_type}
 
 ---
 
@@ -3163,7 +3165,7 @@ public java.lang.String getUsername();
 
 The username Oracle Goldengate uses to connect to the DB2 database.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#username OracleDatabaseGoldengateConnection#username}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#username | OracleDatabaseGoldengateConnection#username}
 
 ---
 
@@ -3199,7 +3201,7 @@ public java.lang.String getKey();
 
 The name of the property entry.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#key OracleDatabaseGoldengateConnection#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#key | OracleDatabaseGoldengateConnection#key}
 
 ---
 
@@ -3213,7 +3215,7 @@ public java.lang.String getValue();
 
 The value of the property entry.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#value OracleDatabaseGoldengateConnection#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#value | OracleDatabaseGoldengateConnection#value}
 
 ---
 
@@ -3261,7 +3263,7 @@ public java.lang.String getAuthenticationType();
 
 Authentication type for Elasticsearch. Possible values: NONE BASIC.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#authentication_type OracleDatabaseGoldengateConnection#authentication_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#authentication_type | OracleDatabaseGoldengateConnection#authentication_type}
 
 ---
 
@@ -3275,7 +3277,7 @@ public java.lang.String getFingerprint();
 
 Fingerprint required by TLS security protocol. Eg.: '6152b2dfbff200f973c5074a5b91d06ab3b472c07c09a1ea57bb7fd406cdce9c'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#fingerprint OracleDatabaseGoldengateConnection#fingerprint}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#fingerprint | OracleDatabaseGoldengateConnection#fingerprint}
 
 ---
 
@@ -3289,7 +3291,7 @@ public java.lang.String getPassword();
 
 Input only. The password Oracle Goldengate uses for Elastic Search connection in plain text.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#password OracleDatabaseGoldengateConnection#password}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#password | OracleDatabaseGoldengateConnection#password}
 
 ---
 
@@ -3307,7 +3309,7 @@ The resource name of a secret version in Secret Manager which contains
 the password Oracle Goldengate uses for Elastic Search connection.
 Format: projects/{project}/secrets/{secret}/versions/{version}.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#password_secret_version OracleDatabaseGoldengateConnection#password_secret_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#password_secret_version | OracleDatabaseGoldengateConnection#password_secret_version}
 
 ---
 
@@ -3321,7 +3323,7 @@ public java.lang.String getSecurityProtocol();
 
 Security protocol for Elasticsearch. Possible values: PLAIN TLS.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#security_protocol OracleDatabaseGoldengateConnection#security_protocol}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#security_protocol | OracleDatabaseGoldengateConnection#security_protocol}
 
 ---
 
@@ -3339,7 +3341,7 @@ If port is not specified, it
 defaults to 9200. Example:
 "server1.example.com:4000,server2.example.com:4000"
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#servers OracleDatabaseGoldengateConnection#servers}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#servers | OracleDatabaseGoldengateConnection#servers}
 
 ---
 
@@ -3353,7 +3355,7 @@ public java.lang.String getTechnologyType();
 
 The technology type of ElasticsearchConnection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#technology_type OracleDatabaseGoldengateConnection#technology_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#technology_type | OracleDatabaseGoldengateConnection#technology_type}
 
 ---
 
@@ -3367,7 +3369,7 @@ public java.lang.String getUsername();
 
 The username Oracle Goldengate uses to connect the associated system of the given technology.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#username OracleDatabaseGoldengateConnection#username}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#username | OracleDatabaseGoldengateConnection#username}
 
 ---
 
@@ -3403,7 +3405,7 @@ public java.lang.String getHost();
 
 The host of the GenericConnection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#host OracleDatabaseGoldengateConnection#host}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#host | OracleDatabaseGoldengateConnection#host}
 
 ---
 
@@ -3417,7 +3419,7 @@ public java.lang.String getTechnologyType();
 
 The technology type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#technology_type OracleDatabaseGoldengateConnection#technology_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#technology_type | OracleDatabaseGoldengateConnection#technology_type}
 
 ---
 
@@ -3463,7 +3465,7 @@ public java.lang.String getGoldengateDeploymentId();
 
 The name of the GoldengateDeployment associated with the GoldengateConnection. Format: projects/{project}/locations/{location}/goldengateDeployments/{goldengate_deployment}.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#goldengate_deployment_id OracleDatabaseGoldengateConnection#goldengate_deployment_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#goldengate_deployment_id | OracleDatabaseGoldengateConnection#goldengate_deployment_id}
 
 ---
 
@@ -3477,7 +3479,7 @@ public java.lang.String getHost();
 
 The host of the GoldengateConnection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#host OracleDatabaseGoldengateConnection#host}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#host | OracleDatabaseGoldengateConnection#host}
 
 ---
 
@@ -3491,7 +3493,7 @@ public java.lang.String getPassword();
 
 Input only. The password used to connect to the Oracle Goldengate in plain text.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#password OracleDatabaseGoldengateConnection#password}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#password | OracleDatabaseGoldengateConnection#password}
 
 ---
 
@@ -3509,7 +3511,7 @@ The resource name of a secret version in Secret Manager which contains
 the password used to connect to the Oracle Goldengate.
 Format: projects/{project}/secrets/{secret}/versions/{version}.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#password_secret_version OracleDatabaseGoldengateConnection#password_secret_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#password_secret_version | OracleDatabaseGoldengateConnection#password_secret_version}
 
 ---
 
@@ -3523,7 +3525,7 @@ public java.lang.Number getPort();
 
 The port of the GoldengateConnection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#port OracleDatabaseGoldengateConnection#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#port | OracleDatabaseGoldengateConnection#port}
 
 ---
 
@@ -3537,7 +3539,7 @@ public java.lang.String getTechnologyType();
 
 The technology type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#technology_type OracleDatabaseGoldengateConnection#technology_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#technology_type | OracleDatabaseGoldengateConnection#technology_type}
 
 ---
 
@@ -3551,7 +3553,7 @@ public java.lang.String getUsername();
 
 The username credential.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#username OracleDatabaseGoldengateConnection#username}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#username | OracleDatabaseGoldengateConnection#username}
 
 ---
 
@@ -3587,7 +3589,7 @@ public java.lang.String getServiceAccountKeyFile();
 
 The service account key file Cloud Storage containing the credentials required to use Google BigQuery.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#service_account_key_file OracleDatabaseGoldengateConnection#service_account_key_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#service_account_key_file | OracleDatabaseGoldengateConnection#service_account_key_file}
 
 ---
 
@@ -3601,7 +3603,7 @@ public java.lang.String getTechnologyType();
 
 The technology type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#technology_type OracleDatabaseGoldengateConnection#technology_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#technology_type | OracleDatabaseGoldengateConnection#technology_type}
 
 ---
 
@@ -3637,7 +3639,7 @@ public java.lang.String getServiceAccountKeyFile();
 
 The service account key Cloud Storage file containing the credentials required to use Google Cloud Storage.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#service_account_key_file OracleDatabaseGoldengateConnection#service_account_key_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#service_account_key_file | OracleDatabaseGoldengateConnection#service_account_key_file}
 
 ---
 
@@ -3651,7 +3653,7 @@ public java.lang.String getTechnologyType();
 
 The technology type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#technology_type OracleDatabaseGoldengateConnection#technology_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#technology_type | OracleDatabaseGoldengateConnection#technology_type}
 
 ---
 
@@ -3687,7 +3689,7 @@ public java.lang.String getServiceAccountKeyFile();
 
 The content of the service account key file containing the credentials required to use Google Pub/Sub.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#service_account_key_file OracleDatabaseGoldengateConnection#service_account_key_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#service_account_key_file | OracleDatabaseGoldengateConnection#service_account_key_file}
 
 ---
 
@@ -3701,7 +3703,7 @@ public java.lang.String getTechnologyType();
 
 The technology type of GooglePubsubConnection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#technology_type OracleDatabaseGoldengateConnection#technology_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#technology_type | OracleDatabaseGoldengateConnection#technology_type}
 
 ---
 
@@ -3737,7 +3739,7 @@ public java.lang.String getCoreSiteXml();
 
 The content of the Hadoop Distributed File System configuration file (core-site.xml).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#core_site_xml OracleDatabaseGoldengateConnection#core_site_xml}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#core_site_xml | OracleDatabaseGoldengateConnection#core_site_xml}
 
 ---
 
@@ -3751,7 +3753,7 @@ public java.lang.String getTechnologyType();
 
 The technology type of HdfsConnection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#technology_type OracleDatabaseGoldengateConnection#technology_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#technology_type | OracleDatabaseGoldengateConnection#technology_type}
 
 ---
 
@@ -3789,7 +3791,7 @@ public OracleDatabaseGoldengateConnectionPropertiesIcebergConnectionPropertiesCa
 
 catalog block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#catalog OracleDatabaseGoldengateConnection#catalog}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#catalog | OracleDatabaseGoldengateConnection#catalog}
 
 ---
 
@@ -3803,7 +3805,7 @@ public OracleDatabaseGoldengateConnectionPropertiesIcebergConnectionPropertiesSt
 
 storage block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#storage OracleDatabaseGoldengateConnection#storage}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#storage | OracleDatabaseGoldengateConnection#storage}
 
 ---
 
@@ -3817,7 +3819,7 @@ public java.lang.String getTechnologyType();
 
 The technology type of Iceberg connection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#technology_type OracleDatabaseGoldengateConnection#technology_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#technology_type | OracleDatabaseGoldengateConnection#technology_type}
 
 ---
 
@@ -3859,7 +3861,7 @@ public java.lang.String getCatalogType();
 
 The type of Iceberg catalog. Possible values: GLUE HADOOP NESSIE POLARIS REST.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#catalog_type OracleDatabaseGoldengateConnection#catalog_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#catalog_type | OracleDatabaseGoldengateConnection#catalog_type}
 
 ---
 
@@ -3873,7 +3875,7 @@ public OracleDatabaseGoldengateConnectionPropertiesIcebergConnectionPropertiesCa
 
 glue_iceberg_catalog block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#glue_iceberg_catalog OracleDatabaseGoldengateConnection#glue_iceberg_catalog}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#glue_iceberg_catalog | OracleDatabaseGoldengateConnection#glue_iceberg_catalog}
 
 ---
 
@@ -3887,7 +3889,7 @@ public OracleDatabaseGoldengateConnectionPropertiesIcebergConnectionPropertiesCa
 
 nessie_iceberg_catalog block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#nessie_iceberg_catalog OracleDatabaseGoldengateConnection#nessie_iceberg_catalog}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#nessie_iceberg_catalog | OracleDatabaseGoldengateConnection#nessie_iceberg_catalog}
 
 ---
 
@@ -3901,7 +3903,7 @@ public OracleDatabaseGoldengateConnectionPropertiesIcebergConnectionPropertiesCa
 
 polaris_iceberg_catalog block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#polaris_iceberg_catalog OracleDatabaseGoldengateConnection#polaris_iceberg_catalog}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#polaris_iceberg_catalog | OracleDatabaseGoldengateConnection#polaris_iceberg_catalog}
 
 ---
 
@@ -3915,7 +3917,7 @@ public OracleDatabaseGoldengateConnectionPropertiesIcebergConnectionPropertiesCa
 
 rest_iceberg_catalog block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#rest_iceberg_catalog OracleDatabaseGoldengateConnection#rest_iceberg_catalog}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#rest_iceberg_catalog | OracleDatabaseGoldengateConnection#rest_iceberg_catalog}
 
 ---
 
@@ -3949,7 +3951,7 @@ public java.lang.String getGlueId();
 
 The catalog ID of Glue.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#glue_id OracleDatabaseGoldengateConnection#glue_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#glue_id | OracleDatabaseGoldengateConnection#glue_id}
 
 ---
 
@@ -3985,7 +3987,7 @@ public java.lang.String getBranch();
 
 The Nessie branch.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#branch OracleDatabaseGoldengateConnection#branch}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#branch | OracleDatabaseGoldengateConnection#branch}
 
 ---
 
@@ -3999,7 +4001,7 @@ public java.lang.String getUri();
 
 The Nessie uri.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#uri OracleDatabaseGoldengateConnection#uri}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#uri | OracleDatabaseGoldengateConnection#uri}
 
 ---
 
@@ -4041,7 +4043,7 @@ public java.lang.String getClientId();
 
 The Polaris client ID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#client_id OracleDatabaseGoldengateConnection#client_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#client_id | OracleDatabaseGoldengateConnection#client_id}
 
 ---
 
@@ -4055,7 +4057,7 @@ public java.lang.String getPolarisCatalog();
 
 The catalog name within Polaris.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#polaris_catalog OracleDatabaseGoldengateConnection#polaris_catalog}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#polaris_catalog | OracleDatabaseGoldengateConnection#polaris_catalog}
 
 ---
 
@@ -4069,7 +4071,7 @@ public java.lang.String getPrincipalRole();
 
 The Polaris principal role.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#principal_role OracleDatabaseGoldengateConnection#principal_role}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#principal_role | OracleDatabaseGoldengateConnection#principal_role}
 
 ---
 
@@ -4083,7 +4085,7 @@ public java.lang.String getUri();
 
 The Polaris uri.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#uri OracleDatabaseGoldengateConnection#uri}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#uri | OracleDatabaseGoldengateConnection#uri}
 
 ---
 
@@ -4097,7 +4099,7 @@ public java.lang.String getClientSecret();
 
 The Polaris client secret.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#client_secret OracleDatabaseGoldengateConnection#client_secret}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#client_secret | OracleDatabaseGoldengateConnection#client_secret}
 
 ---
 
@@ -4133,7 +4135,7 @@ public java.lang.String getUri();
 
 The REST uri.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#uri OracleDatabaseGoldengateConnection#uri}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#uri | OracleDatabaseGoldengateConnection#uri}
 
 ---
 
@@ -4147,7 +4149,7 @@ public java.lang.String getProperties();
 
 The content of the configuration file containing additional properties for the REST catalog.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#properties OracleDatabaseGoldengateConnection#properties}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#properties | OracleDatabaseGoldengateConnection#properties}
 
 ---
 
@@ -4187,7 +4189,7 @@ public java.lang.String getStorageType();
 
 The type of Iceberg storage. Possible values: AMAZON_S3 GOOGLE_CLOUD_STORAGE AZURE_DATA_LAKE_STORAGE.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#storage_type OracleDatabaseGoldengateConnection#storage_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#storage_type | OracleDatabaseGoldengateConnection#storage_type}
 
 ---
 
@@ -4201,7 +4203,7 @@ public OracleDatabaseGoldengateConnectionPropertiesIcebergConnectionPropertiesSt
 
 amazon_s3_iceberg_storage block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#amazon_s3_iceberg_storage OracleDatabaseGoldengateConnection#amazon_s3_iceberg_storage}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#amazon_s3_iceberg_storage | OracleDatabaseGoldengateConnection#amazon_s3_iceberg_storage}
 
 ---
 
@@ -4215,7 +4217,7 @@ public OracleDatabaseGoldengateConnectionPropertiesIcebergConnectionPropertiesSt
 
 azure_data_lake_storage_iceberg_storage block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#azure_data_lake_storage_iceberg_storage OracleDatabaseGoldengateConnection#azure_data_lake_storage_iceberg_storage}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#azure_data_lake_storage_iceberg_storage | OracleDatabaseGoldengateConnection#azure_data_lake_storage_iceberg_storage}
 
 ---
 
@@ -4229,7 +4231,7 @@ public OracleDatabaseGoldengateConnectionPropertiesIcebergConnectionPropertiesSt
 
 google_cloud_storage_iceberg_storage block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#google_cloud_storage_iceberg_storage OracleDatabaseGoldengateConnection#google_cloud_storage_iceberg_storage}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#google_cloud_storage_iceberg_storage | OracleDatabaseGoldengateConnection#google_cloud_storage_iceberg_storage}
 
 ---
 
@@ -4273,7 +4275,7 @@ public java.lang.String getAccessKeyId();
 
 The access key ID of Amazon S3.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#access_key_id OracleDatabaseGoldengateConnection#access_key_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#access_key_id | OracleDatabaseGoldengateConnection#access_key_id}
 
 ---
 
@@ -4287,7 +4289,7 @@ public java.lang.String getBucket();
 
 The bucket of Amazon S3.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#bucket OracleDatabaseGoldengateConnection#bucket}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#bucket | OracleDatabaseGoldengateConnection#bucket}
 
 ---
 
@@ -4301,7 +4303,7 @@ public java.lang.String getRegion();
 
 The region of Amazon S3.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#region OracleDatabaseGoldengateConnection#region}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#region | OracleDatabaseGoldengateConnection#region}
 
 ---
 
@@ -4315,7 +4317,7 @@ public java.lang.String getSchemeType();
 
 The scheme type of Amazon S3. Possible values: S3 S3A.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#scheme_type OracleDatabaseGoldengateConnection#scheme_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#scheme_type | OracleDatabaseGoldengateConnection#scheme_type}
 
 ---
 
@@ -4329,7 +4331,7 @@ public java.lang.String getEndpoint();
 
 The endpoint of Amazon S3.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#endpoint OracleDatabaseGoldengateConnection#endpoint}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#endpoint | OracleDatabaseGoldengateConnection#endpoint}
 
 ---
 
@@ -4343,7 +4345,7 @@ public java.lang.String getSecretAccessKeySecret();
 
 The secret access key of Amazon S3.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#secret_access_key_secret OracleDatabaseGoldengateConnection#secret_access_key_secret}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#secret_access_key_secret | OracleDatabaseGoldengateConnection#secret_access_key_secret}
 
 ---
 
@@ -4383,7 +4385,7 @@ public java.lang.String getAzureAccount();
 
 The account of Azure Data Lake Storage.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#azure_account OracleDatabaseGoldengateConnection#azure_account}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#azure_account | OracleDatabaseGoldengateConnection#azure_account}
 
 ---
 
@@ -4397,7 +4399,7 @@ public java.lang.String getContainer();
 
 The container of Azure Data Lake Storage.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#container OracleDatabaseGoldengateConnection#container}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#container | OracleDatabaseGoldengateConnection#container}
 
 ---
 
@@ -4411,7 +4413,7 @@ public java.lang.String getAccountKeySecret();
 
 The account key of Azure Data Lake Storage.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#account_key_secret OracleDatabaseGoldengateConnection#account_key_secret}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#account_key_secret | OracleDatabaseGoldengateConnection#account_key_secret}
 
 ---
 
@@ -4425,7 +4427,7 @@ public java.lang.String getEndpoint();
 
 The endpoint of Azure Data Lake Storage.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#endpoint OracleDatabaseGoldengateConnection#endpoint}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#endpoint | OracleDatabaseGoldengateConnection#endpoint}
 
 ---
 
@@ -4463,7 +4465,7 @@ public java.lang.String getBucket();
 
 The bucket of Google Cloud Storage.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#bucket OracleDatabaseGoldengateConnection#bucket}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#bucket | OracleDatabaseGoldengateConnection#bucket}
 
 ---
 
@@ -4477,7 +4479,7 @@ public java.lang.String getProjectId();
 
 The project ID of Google Cloud Storage.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#project_id OracleDatabaseGoldengateConnection#project_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#project_id | OracleDatabaseGoldengateConnection#project_id}
 
 ---
 
@@ -4491,7 +4493,7 @@ public java.lang.String getServiceAccountKeyFile();
 
 The service account key file of Google Cloud Storage.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#service_account_key_file OracleDatabaseGoldengateConnection#service_account_key_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#service_account_key_file | OracleDatabaseGoldengateConnection#service_account_key_file}
 
 ---
 
@@ -4567,7 +4569,7 @@ public java.lang.String getAuthenticationType();
 
 Authentication type for Java Message Service. Possible values: NONE BASIC.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#authentication_type OracleDatabaseGoldengateConnection#authentication_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#authentication_type | OracleDatabaseGoldengateConnection#authentication_type}
 
 ---
 
@@ -4581,7 +4583,7 @@ public java.lang.String getConnectionFactory();
 
 The Java class implementing javax.jms.ConnectionFactory interface supplied by the JMS provider.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#connection_factory OracleDatabaseGoldengateConnection#connection_factory}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#connection_factory | OracleDatabaseGoldengateConnection#connection_factory}
 
 ---
 
@@ -4595,7 +4597,7 @@ public java.lang.String getConnectionUrl();
 
 Connection URL of the Java Message Service, specifying the protocol, host, and port. e.g.: 'mq://myjms.host.domain:7676'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#connection_url OracleDatabaseGoldengateConnection#connection_url}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#connection_url | OracleDatabaseGoldengateConnection#connection_url}
 
 ---
 
@@ -4609,7 +4611,7 @@ public java.lang.String getJndiConnectionFactory();
 
 The Connection Factory can be looked up using this name. e.g.: 'ConnectionFactory'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#jndi_connection_factory OracleDatabaseGoldengateConnection#jndi_connection_factory}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#jndi_connection_factory | OracleDatabaseGoldengateConnection#jndi_connection_factory}
 
 ---
 
@@ -4623,7 +4625,7 @@ public java.lang.String getJndiInitialContextFactory();
 
 The implementation of javax.naming.spi.InitialContextFactory interface used to obtain initial naming context.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#jndi_initial_context_factory OracleDatabaseGoldengateConnection#jndi_initial_context_factory}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#jndi_initial_context_factory | OracleDatabaseGoldengateConnection#jndi_initial_context_factory}
 
 ---
 
@@ -4637,7 +4639,7 @@ public java.lang.String getJndiProviderUrl();
 
 The URL that Java Message Service will use to contact the JNDI provider. e.g.: 'tcp://myjms.host.domain:61616?jms.prefetchPolicy.all=1000'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#jndi_provider_url OracleDatabaseGoldengateConnection#jndi_provider_url}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#jndi_provider_url | OracleDatabaseGoldengateConnection#jndi_provider_url}
 
 ---
 
@@ -4651,7 +4653,7 @@ public java.lang.String getJndiSecurityCredentialsSecret();
 
 The password associated to the principal.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#jndi_security_credentials_secret OracleDatabaseGoldengateConnection#jndi_security_credentials_secret}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#jndi_security_credentials_secret | OracleDatabaseGoldengateConnection#jndi_security_credentials_secret}
 
 ---
 
@@ -4665,7 +4667,7 @@ public java.lang.String getJndiSecurityPrincipal();
 
 Specifies the identity of the principal (user) to be authenticated.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#jndi_security_principal OracleDatabaseGoldengateConnection#jndi_security_principal}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#jndi_security_principal | OracleDatabaseGoldengateConnection#jndi_security_principal}
 
 ---
 
@@ -4679,7 +4681,7 @@ public java.lang.String getKeyStoreFile();
 
 The content of the KeyStore file.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#key_store_file OracleDatabaseGoldengateConnection#key_store_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#key_store_file | OracleDatabaseGoldengateConnection#key_store_file}
 
 ---
 
@@ -4693,7 +4695,7 @@ public java.lang.String getKeyStorePassword();
 
 Input only. The KeyStore password in plain text.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#key_store_password OracleDatabaseGoldengateConnection#key_store_password}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#key_store_password | OracleDatabaseGoldengateConnection#key_store_password}
 
 ---
 
@@ -4707,7 +4709,7 @@ public java.lang.String getKeyStorePasswordSecretVersion();
 
 Input only. The resource name of a secret version in Secret Manager which contains the KeyStore password. Format: projects/{project}/secrets/{secret}/versions/{version}.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#key_store_password_secret_version OracleDatabaseGoldengateConnection#key_store_password_secret_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#key_store_password_secret_version | OracleDatabaseGoldengateConnection#key_store_password_secret_version}
 
 ---
 
@@ -4721,7 +4723,7 @@ public java.lang.String getPassword();
 
 Input only. The password Oracle Goldengate uses to connect the Java Message Service in plain text.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#password OracleDatabaseGoldengateConnection#password}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#password | OracleDatabaseGoldengateConnection#password}
 
 ---
 
@@ -4740,7 +4742,7 @@ the password Oracle Goldengate uses to connect the associated Java
 Message Service.
 Format: projects/{project}/secrets/{secret}/versions/{version}.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#password_secret_version OracleDatabaseGoldengateConnection#password_secret_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#password_secret_version | OracleDatabaseGoldengateConnection#password_secret_version}
 
 ---
 
@@ -4754,7 +4756,7 @@ public java.lang.String getSecurityProtocol();
 
 Security protocol for Java Message Service. Possible values: PLAIN TLS MTLS.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#security_protocol OracleDatabaseGoldengateConnection#security_protocol}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#security_protocol | OracleDatabaseGoldengateConnection#security_protocol}
 
 ---
 
@@ -4768,7 +4770,7 @@ public java.lang.String getSslKeyPassword();
 
 Input only. The password for the cert inside of the KeyStore in plain text.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#ssl_key_password OracleDatabaseGoldengateConnection#ssl_key_password}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#ssl_key_password | OracleDatabaseGoldengateConnection#ssl_key_password}
 
 ---
 
@@ -4786,7 +4788,7 @@ The resource name of a secret version in Secret Manager which contains
 the password for the cert inside of the KeyStore.
 Format: projects/{project}/secrets/{secret}/versions/{version}.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#ssl_key_password_secret_version OracleDatabaseGoldengateConnection#ssl_key_password_secret_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#ssl_key_password_secret_version | OracleDatabaseGoldengateConnection#ssl_key_password_secret_version}
 
 ---
 
@@ -4800,7 +4802,7 @@ public java.lang.String getTechnologyType();
 
 The technology type of JavaMessageServiceConnection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#technology_type OracleDatabaseGoldengateConnection#technology_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#technology_type | OracleDatabaseGoldengateConnection#technology_type}
 
 ---
 
@@ -4814,7 +4816,7 @@ public java.lang.String getTrustStoreFile();
 
 The content of the TrustStore file.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#trust_store_file OracleDatabaseGoldengateConnection#trust_store_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#trust_store_file | OracleDatabaseGoldengateConnection#trust_store_file}
 
 ---
 
@@ -4828,7 +4830,7 @@ public java.lang.String getTrustStorePassword();
 
 Input only. The TrustStore password in plain text.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#trust_store_password OracleDatabaseGoldengateConnection#trust_store_password}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#trust_store_password | OracleDatabaseGoldengateConnection#trust_store_password}
 
 ---
 
@@ -4842,7 +4844,7 @@ public java.lang.String getTrustStorePasswordSecretVersion();
 
 Input only. The resource name of a secret version in Secret Manager which contains the TrustStore password. Format: projects/{project}/secrets/{secret}/versions/{version}.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#trust_store_password_secret_version OracleDatabaseGoldengateConnection#trust_store_password_secret_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#trust_store_password_secret_version | OracleDatabaseGoldengateConnection#trust_store_password_secret_version}
 
 ---
 
@@ -4856,7 +4858,7 @@ public java.lang.Boolean|IResolvable getUseJndi();
 
 If set to true, Java Naming and Directory Interface (JNDI) properties should be provided.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#use_jndi OracleDatabaseGoldengateConnection#use_jndi}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#use_jndi | OracleDatabaseGoldengateConnection#use_jndi}
 
 ---
 
@@ -4870,7 +4872,7 @@ public java.lang.String getUsername();
 
 The username Oracle Goldengate uses to connect to the Java Message Service.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#username OracleDatabaseGoldengateConnection#username}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#username | OracleDatabaseGoldengateConnection#username}
 
 ---
 
@@ -4940,7 +4942,7 @@ public IResolvable|java.util.List<OracleDatabaseGoldengateConnectionPropertiesKa
 
 bootstrap_servers block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#bootstrap_servers OracleDatabaseGoldengateConnection#bootstrap_servers}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#bootstrap_servers | OracleDatabaseGoldengateConnection#bootstrap_servers}
 
 ---
 
@@ -4954,7 +4956,7 @@ public java.lang.String getClusterId();
 
 The OCID of the Kafka cluster being referenced from OCI Streaming with Apache Kafka.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#cluster_id OracleDatabaseGoldengateConnection#cluster_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#cluster_id | OracleDatabaseGoldengateConnection#cluster_id}
 
 ---
 
@@ -4968,7 +4970,7 @@ public java.lang.String getConsumerPropertiesFile();
 
 The content of the consumer.properties file.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#consumer_properties_file OracleDatabaseGoldengateConnection#consumer_properties_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#consumer_properties_file | OracleDatabaseGoldengateConnection#consumer_properties_file}
 
 ---
 
@@ -4982,7 +4984,7 @@ public java.lang.String getKeyStoreFile();
 
 The content of the KeyStore file.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#key_store_file OracleDatabaseGoldengateConnection#key_store_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#key_store_file | OracleDatabaseGoldengateConnection#key_store_file}
 
 ---
 
@@ -4996,7 +4998,7 @@ public java.lang.String getKeyStorePassword();
 
 Input only. The KeyStore password in plain text.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#key_store_password OracleDatabaseGoldengateConnection#key_store_password}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#key_store_password | OracleDatabaseGoldengateConnection#key_store_password}
 
 ---
 
@@ -5010,7 +5012,7 @@ public java.lang.String getKeyStorePasswordSecretVersion();
 
 Input only. The resource name of a secret version in Secret Manager which contains the KeyStore password. Format: projects/{project}/secrets/{secret}/versions/{version}.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#key_store_password_secret_version OracleDatabaseGoldengateConnection#key_store_password_secret_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#key_store_password_secret_version | OracleDatabaseGoldengateConnection#key_store_password_secret_version}
 
 ---
 
@@ -5024,7 +5026,7 @@ public java.lang.String getPassword();
 
 Input only. The password for Kafka basic/SASL auth in plain text.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#password OracleDatabaseGoldengateConnection#password}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#password | OracleDatabaseGoldengateConnection#password}
 
 ---
 
@@ -5042,7 +5044,7 @@ The resource name of a secret version in Secret Manager which contains
 the password for Kafka basic/SASL auth.
 Format: projects/{project}/secrets/{secret}/versions/{version}.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#password_secret_version OracleDatabaseGoldengateConnection#password_secret_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#password_secret_version | OracleDatabaseGoldengateConnection#password_secret_version}
 
 ---
 
@@ -5056,7 +5058,7 @@ public java.lang.String getProducerPropertiesFile();
 
 The content of the producer.properties file.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#producer_properties_file OracleDatabaseGoldengateConnection#producer_properties_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#producer_properties_file | OracleDatabaseGoldengateConnection#producer_properties_file}
 
 ---
 
@@ -5070,7 +5072,7 @@ public java.lang.String getSecurityProtocol();
 
 Security Type for Kafka. Possible values: SSL SASL_SSL PLAINTEXT SASL_PLAINTEXT.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#security_protocol OracleDatabaseGoldengateConnection#security_protocol}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#security_protocol | OracleDatabaseGoldengateConnection#security_protocol}
 
 ---
 
@@ -5084,7 +5086,7 @@ public java.lang.String getSslKeyPassword();
 
 Input only. The password for the cert inside of the KeyStore in plain text.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#ssl_key_password OracleDatabaseGoldengateConnection#ssl_key_password}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#ssl_key_password | OracleDatabaseGoldengateConnection#ssl_key_password}
 
 ---
 
@@ -5102,7 +5104,7 @@ The resource name of a secret version in Secret Manager which contains
 the password for the cert inside of the KeyStore.
 Format: projects/{project}/secrets/{secret}/versions/{version}.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#ssl_key_password_secret_version OracleDatabaseGoldengateConnection#ssl_key_password_secret_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#ssl_key_password_secret_version | OracleDatabaseGoldengateConnection#ssl_key_password_secret_version}
 
 ---
 
@@ -5116,7 +5118,7 @@ public java.lang.String getStreamPoolId();
 
 The OCID of the stream pool being referenced.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#stream_pool_id OracleDatabaseGoldengateConnection#stream_pool_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#stream_pool_id | OracleDatabaseGoldengateConnection#stream_pool_id}
 
 ---
 
@@ -5130,7 +5132,7 @@ public java.lang.String getTechnologyType();
 
 The technology type of KafkaConnection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#technology_type OracleDatabaseGoldengateConnection#technology_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#technology_type | OracleDatabaseGoldengateConnection#technology_type}
 
 ---
 
@@ -5144,7 +5146,7 @@ public java.lang.String getTrustStoreFile();
 
 The content of the TrustStore file.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#trust_store_file OracleDatabaseGoldengateConnection#trust_store_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#trust_store_file | OracleDatabaseGoldengateConnection#trust_store_file}
 
 ---
 
@@ -5158,7 +5160,7 @@ public java.lang.String getTrustStorePassword();
 
 Input only. The TrustStore password in plain text.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#trust_store_password OracleDatabaseGoldengateConnection#trust_store_password}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#trust_store_password | OracleDatabaseGoldengateConnection#trust_store_password}
 
 ---
 
@@ -5172,7 +5174,7 @@ public java.lang.String getTrustStorePasswordSecretVersion();
 
 Input only. The resource name of a secret version in Secret Manager which contains the TrustStore password. Format: projects/{project}/secrets/{secret}/versions/{version}.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#trust_store_password_secret_version OracleDatabaseGoldengateConnection#trust_store_password_secret_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#trust_store_password_secret_version | OracleDatabaseGoldengateConnection#trust_store_password_secret_version}
 
 ---
 
@@ -5186,7 +5188,7 @@ public java.lang.Boolean|IResolvable getUseResourcePrincipal();
 
 Specifies that the user intends to authenticate to the instance using a resource principal. Applicable only for OCI Streaming connections.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#use_resource_principal OracleDatabaseGoldengateConnection#use_resource_principal}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#use_resource_principal | OracleDatabaseGoldengateConnection#use_resource_principal}
 
 ---
 
@@ -5200,7 +5202,7 @@ public java.lang.String getUsername();
 
 The username Oracle Goldengate uses to connect the associated system of the given technology.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#username OracleDatabaseGoldengateConnection#username}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#username | OracleDatabaseGoldengateConnection#username}
 
 ---
 
@@ -5238,7 +5240,7 @@ public java.lang.String getHost();
 
 The name or address of a host.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#host OracleDatabaseGoldengateConnection#host}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#host | OracleDatabaseGoldengateConnection#host}
 
 ---
 
@@ -5252,7 +5254,7 @@ public java.lang.Number getPort();
 
 The port of an endpoint usually specified for a connection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#port OracleDatabaseGoldengateConnection#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#port | OracleDatabaseGoldengateConnection#port}
 
 ---
 
@@ -5266,7 +5268,7 @@ public java.lang.String getPrivateIpAddress();
 
 The private IP address of the connection's endpoint in the customer's VCN, typically a database endpoint or a big data endpoint (e.g. Kafka bootstrap server). In case the privateIp is provided, the subnetId must also be provided. In case the privateIp (and the subnetId) is not provided it is assumed the datasource is publicly accessible. In case the connection is accessible only privately, the lack of privateIp will result in not being able to access the connection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#private_ip_address OracleDatabaseGoldengateConnection#private_ip_address}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#private_ip_address | OracleDatabaseGoldengateConnection#private_ip_address}
 
 ---
 
@@ -5326,7 +5328,7 @@ public java.lang.String getAuthenticationType();
 
 Used authentication mechanism to access Schema Registry. Possible values: NONE BASIC MUTUAL.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#authentication_type OracleDatabaseGoldengateConnection#authentication_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#authentication_type | OracleDatabaseGoldengateConnection#authentication_type}
 
 ---
 
@@ -5340,7 +5342,7 @@ public java.lang.String getKeyStoreFile();
 
 The content of the KeyStore file.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#key_store_file OracleDatabaseGoldengateConnection#key_store_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#key_store_file | OracleDatabaseGoldengateConnection#key_store_file}
 
 ---
 
@@ -5354,7 +5356,7 @@ public java.lang.String getKeyStorePassword();
 
 Input only. The KeyStore password in plain text.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#key_store_password OracleDatabaseGoldengateConnection#key_store_password}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#key_store_password | OracleDatabaseGoldengateConnection#key_store_password}
 
 ---
 
@@ -5368,7 +5370,7 @@ public java.lang.String getKeyStorePasswordSecretVersion();
 
 Input only. The resource name of a secret version in Secret Manager which contains the KeyStore password. Format: projects/{project}/secrets/{secret}/versions/{version}.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#key_store_password_secret_version OracleDatabaseGoldengateConnection#key_store_password_secret_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#key_store_password_secret_version | OracleDatabaseGoldengateConnection#key_store_password_secret_version}
 
 ---
 
@@ -5382,7 +5384,7 @@ public java.lang.String getPassword();
 
 Input only. The password to access Schema Registry in plain text.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#password OracleDatabaseGoldengateConnection#password}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#password | OracleDatabaseGoldengateConnection#password}
 
 ---
 
@@ -5400,7 +5402,7 @@ The resource name of a secret version in Secret Manager which contains
 the password to access Schema Registry using basic authentication.
 Format: projects/{project}/secrets/{secret}/versions/{version}.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#password_secret_version OracleDatabaseGoldengateConnection#password_secret_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#password_secret_version | OracleDatabaseGoldengateConnection#password_secret_version}
 
 ---
 
@@ -5414,7 +5416,7 @@ public java.lang.String getSslKeyPassword();
 
 Input only. The password for the cert inside the KeyStore in plain text.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#ssl_key_password OracleDatabaseGoldengateConnection#ssl_key_password}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#ssl_key_password | OracleDatabaseGoldengateConnection#ssl_key_password}
 
 ---
 
@@ -5432,7 +5434,7 @@ The resource name of a secret version in Secret Manager which contains
 the password for the cert inside the KeyStore.
 Format: projects/{project}/secrets/{secret}/versions/{version}.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#ssl_key_password_secret_version OracleDatabaseGoldengateConnection#ssl_key_password_secret_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#ssl_key_password_secret_version | OracleDatabaseGoldengateConnection#ssl_key_password_secret_version}
 
 ---
 
@@ -5446,7 +5448,7 @@ public java.lang.String getTechnologyType();
 
 The technology type of KafkaSchemaRegistryConnection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#technology_type OracleDatabaseGoldengateConnection#technology_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#technology_type | OracleDatabaseGoldengateConnection#technology_type}
 
 ---
 
@@ -5460,7 +5462,7 @@ public java.lang.String getTrustStoreFile();
 
 The content of the TrustStore file.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#trust_store_file OracleDatabaseGoldengateConnection#trust_store_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#trust_store_file | OracleDatabaseGoldengateConnection#trust_store_file}
 
 ---
 
@@ -5474,7 +5476,7 @@ public java.lang.String getTrustStorePassword();
 
 Input only. The TrustStore password in plain text.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#trust_store_password OracleDatabaseGoldengateConnection#trust_store_password}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#trust_store_password | OracleDatabaseGoldengateConnection#trust_store_password}
 
 ---
 
@@ -5488,7 +5490,7 @@ public java.lang.String getTrustStorePasswordSecretVersion();
 
 Input only. The resource name of a secret version in Secret Manager which contains the TrustStore password. Format: projects/{project}/secrets/{secret}/versions/{version}.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#trust_store_password_secret_version OracleDatabaseGoldengateConnection#trust_store_password_secret_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#trust_store_password_secret_version | OracleDatabaseGoldengateConnection#trust_store_password_secret_version}
 
 ---
 
@@ -5502,7 +5504,7 @@ public java.lang.String getUrl();
 
 Kafka Schema Registry URL. e.g.: 'https://server1.us.oracle.com:8081'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#url OracleDatabaseGoldengateConnection#url}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#url | OracleDatabaseGoldengateConnection#url}
 
 ---
 
@@ -5516,7 +5518,7 @@ public java.lang.String getUsername();
 
 The username to access Schema Registry using basic authentication. This value is injected into 'schema.registry.basic.auth.user.info=user:password' configuration property.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#username OracleDatabaseGoldengateConnection#username}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#username | OracleDatabaseGoldengateConnection#username}
 
 ---
 
@@ -5558,7 +5560,7 @@ public java.lang.String getClientId();
 
 Azure client ID of the application.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#client_id OracleDatabaseGoldengateConnection#client_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#client_id | OracleDatabaseGoldengateConnection#client_id}
 
 ---
 
@@ -5572,7 +5574,7 @@ public java.lang.String getClientSecret();
 
 Client secret associated with the client id.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#client_secret OracleDatabaseGoldengateConnection#client_secret}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#client_secret | OracleDatabaseGoldengateConnection#client_secret}
 
 ---
 
@@ -5586,7 +5588,7 @@ public java.lang.String getEndpoint();
 
 Optional Microsoft Fabric service endpoint. Default value: https://onelake.dfs.fabric.microsoft.com.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#endpoint OracleDatabaseGoldengateConnection#endpoint}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#endpoint | OracleDatabaseGoldengateConnection#endpoint}
 
 ---
 
@@ -5600,7 +5602,7 @@ public java.lang.String getTechnologyType();
 
 The technology type of MicrosoftFabricConnection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#technology_type OracleDatabaseGoldengateConnection#technology_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#technology_type | OracleDatabaseGoldengateConnection#technology_type}
 
 ---
 
@@ -5614,7 +5616,7 @@ public java.lang.String getTenantId();
 
 Azure tenant ID of the application.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#tenant_id OracleDatabaseGoldengateConnection#tenant_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#tenant_id | OracleDatabaseGoldengateConnection#tenant_id}
 
 ---
 
@@ -5668,7 +5670,7 @@ public IResolvable|java.util.List<OracleDatabaseGoldengateConnectionPropertiesMi
 
 additional_attributes block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#additional_attributes OracleDatabaseGoldengateConnection#additional_attributes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#additional_attributes | OracleDatabaseGoldengateConnection#additional_attributes}
 
 ---
 
@@ -5682,7 +5684,7 @@ public java.lang.String getDatabase();
 
 The name of the database.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#database OracleDatabaseGoldengateConnection#database}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#database | OracleDatabaseGoldengateConnection#database}
 
 ---
 
@@ -5696,7 +5698,7 @@ public java.lang.String getHost();
 
 The name or address of a host.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#host OracleDatabaseGoldengateConnection#host}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#host | OracleDatabaseGoldengateConnection#host}
 
 ---
 
@@ -5710,7 +5712,7 @@ public java.lang.String getPassword();
 
 Input only. The password Oracle Goldengate uses for Microsoft SQL Server connection in plain text.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#password OracleDatabaseGoldengateConnection#password}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#password | OracleDatabaseGoldengateConnection#password}
 
 ---
 
@@ -5729,7 +5731,7 @@ the password Oracle Goldengate uses for Microsoft SQL Server
 connection.
 Format: projects/{project}/secrets/{secret}/versions/{version}.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#password_secret_version OracleDatabaseGoldengateConnection#password_secret_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#password_secret_version | OracleDatabaseGoldengateConnection#password_secret_version}
 
 ---
 
@@ -5743,7 +5745,7 @@ public java.lang.Number getPort();
 
 The port of an endpoint usually specified for a connection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#port OracleDatabaseGoldengateConnection#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#port | OracleDatabaseGoldengateConnection#port}
 
 ---
 
@@ -5757,7 +5759,7 @@ public java.lang.String getSecurityProtocol();
 
 Security Type for Microsoft SQL Server. Possible values: PLAIN TLS.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#security_protocol OracleDatabaseGoldengateConnection#security_protocol}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#security_protocol | OracleDatabaseGoldengateConnection#security_protocol}
 
 ---
 
@@ -5771,7 +5773,7 @@ public java.lang.Boolean|IResolvable getServerCertificateValidationRequired();
 
 If set to true, the driver validates the certificate that is sent by the database server.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#server_certificate_validation_required OracleDatabaseGoldengateConnection#server_certificate_validation_required}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#server_certificate_validation_required | OracleDatabaseGoldengateConnection#server_certificate_validation_required}
 
 ---
 
@@ -5785,7 +5787,7 @@ public java.lang.String getSslCaFile();
 
 Database Certificate - The content of a .pem or .crt file containing the server public key (for 1-way SSL).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#ssl_ca_file OracleDatabaseGoldengateConnection#ssl_ca_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#ssl_ca_file | OracleDatabaseGoldengateConnection#ssl_ca_file}
 
 ---
 
@@ -5799,7 +5801,7 @@ public java.lang.String getTechnologyType();
 
 The technology type of MicrosoftSqlserverConnection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#technology_type OracleDatabaseGoldengateConnection#technology_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#technology_type | OracleDatabaseGoldengateConnection#technology_type}
 
 ---
 
@@ -5813,7 +5815,7 @@ public java.lang.String getUsername();
 
 The username Oracle Goldengate uses to connect to the Microsoft SQL Server.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#username OracleDatabaseGoldengateConnection#username}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#username | OracleDatabaseGoldengateConnection#username}
 
 ---
 
@@ -5849,7 +5851,7 @@ public java.lang.String getKey();
 
 The name of the property entry.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#key OracleDatabaseGoldengateConnection#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#key | OracleDatabaseGoldengateConnection#key}
 
 ---
 
@@ -5863,7 +5865,7 @@ public java.lang.String getValue();
 
 The value of the property entry.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#value OracleDatabaseGoldengateConnection#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#value | OracleDatabaseGoldengateConnection#value}
 
 ---
 
@@ -5917,7 +5919,7 @@ public java.lang.String getConnectionString();
 
 MongoDB connection string. e.g.: 'mongodb://mongodb0.example.com:27017/recordsrecords'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#connection_string OracleDatabaseGoldengateConnection#connection_string}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#connection_string | OracleDatabaseGoldengateConnection#connection_string}
 
 ---
 
@@ -5931,7 +5933,7 @@ public java.lang.String getDatabaseId();
 
 The OCID of the Oracle Autonomous Json Database.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#database_id OracleDatabaseGoldengateConnection#database_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#database_id | OracleDatabaseGoldengateConnection#database_id}
 
 ---
 
@@ -5945,7 +5947,7 @@ public java.lang.String getPassword();
 
 Input only. The password Oracle Goldengate uses to connect the Mongodb connection in plain text.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#password OracleDatabaseGoldengateConnection#password}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#password | OracleDatabaseGoldengateConnection#password}
 
 ---
 
@@ -5963,7 +5965,7 @@ The resource name of a secret version in Secret Manager which contains
 the password Oracle Goldengate uses to connect the Mongodb connection.
 Format: projects/{project}/secrets/{secret}/versions/{version}.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#password_secret_version OracleDatabaseGoldengateConnection#password_secret_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#password_secret_version | OracleDatabaseGoldengateConnection#password_secret_version}
 
 ---
 
@@ -5977,7 +5979,7 @@ public java.lang.String getSecurityProtocol();
 
 Security Type for MongoDB. Possible values: PLAIN TLS MTLS.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#security_protocol OracleDatabaseGoldengateConnection#security_protocol}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#security_protocol | OracleDatabaseGoldengateConnection#security_protocol}
 
 ---
 
@@ -5991,7 +5993,7 @@ public java.lang.String getTechnologyType();
 
 The technology type of MongodbConnection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#technology_type OracleDatabaseGoldengateConnection#technology_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#technology_type | OracleDatabaseGoldengateConnection#technology_type}
 
 ---
 
@@ -6005,7 +6007,7 @@ public java.lang.String getTlsCaFile();
 
 Database Certificate - The content of a .pem file, containing the server public key (for 1 and 2-way SSL).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#tls_ca_file OracleDatabaseGoldengateConnection#tls_ca_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#tls_ca_file | OracleDatabaseGoldengateConnection#tls_ca_file}
 
 ---
 
@@ -6019,7 +6021,7 @@ public java.lang.String getTlsCertificateKeyFile();
 
 Client Certificate - The content of a .pem file, containing the client public key (for 2-way SSL).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#tls_certificate_key_file OracleDatabaseGoldengateConnection#tls_certificate_key_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#tls_certificate_key_file | OracleDatabaseGoldengateConnection#tls_certificate_key_file}
 
 ---
 
@@ -6033,7 +6035,7 @@ public java.lang.String getTlsCertificateKeyFilePassword();
 
 Input only. The Client Certificate key file password in plain text.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#tls_certificate_key_file_password OracleDatabaseGoldengateConnection#tls_certificate_key_file_password}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#tls_certificate_key_file_password | OracleDatabaseGoldengateConnection#tls_certificate_key_file_password}
 
 ---
 
@@ -6051,7 +6053,7 @@ The resource name of a secret version in Secret Manager which contains
 the Client Certificate key file password in Secret Manager.
 Format: projects/{project}/secrets/{secret}/versions/{version}.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#tls_certificate_key_file_password_secret_version OracleDatabaseGoldengateConnection#tls_certificate_key_file_password_secret_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#tls_certificate_key_file_password_secret_version | OracleDatabaseGoldengateConnection#tls_certificate_key_file_password_secret_version}
 
 ---
 
@@ -6065,7 +6067,7 @@ public java.lang.String getUsername();
 
 The username Oracle Goldengate uses to connect to the database.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#username OracleDatabaseGoldengateConnection#username}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#username | OracleDatabaseGoldengateConnection#username}
 
 ---
 
@@ -6127,7 +6129,7 @@ public IResolvable|java.util.List<OracleDatabaseGoldengateConnectionPropertiesMy
 
 additional_attributes block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#additional_attributes OracleDatabaseGoldengateConnection#additional_attributes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#additional_attributes | OracleDatabaseGoldengateConnection#additional_attributes}
 
 ---
 
@@ -6141,7 +6143,7 @@ public java.lang.String getDatabase();
 
 The name of the database.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#database OracleDatabaseGoldengateConnection#database}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#database | OracleDatabaseGoldengateConnection#database}
 
 ---
 
@@ -6155,7 +6157,7 @@ public java.lang.String getDbSystemId();
 
 The OCID of the database system being referenced.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#db_system_id OracleDatabaseGoldengateConnection#db_system_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#db_system_id | OracleDatabaseGoldengateConnection#db_system_id}
 
 ---
 
@@ -6169,7 +6171,7 @@ public java.lang.String getHost();
 
 The name or address of a host.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#host OracleDatabaseGoldengateConnection#host}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#host | OracleDatabaseGoldengateConnection#host}
 
 ---
 
@@ -6183,7 +6185,7 @@ public java.lang.String getPassword();
 
 Input only. The password Oracle Goldengate uses to connect to MySQL in plain text.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#password OracleDatabaseGoldengateConnection#password}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#password | OracleDatabaseGoldengateConnection#password}
 
 ---
 
@@ -6201,7 +6203,7 @@ The resource name of a secret version in Secret Manager which contains
 the password Oracle Goldengate uses to connect to MySQL.
 Format: projects/{project}/secrets/{secret}/versions/{version}.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#password_secret_version OracleDatabaseGoldengateConnection#password_secret_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#password_secret_version | OracleDatabaseGoldengateConnection#password_secret_version}
 
 ---
 
@@ -6215,7 +6217,7 @@ public java.lang.Number getPort();
 
 The port of an endpoint usually specified for a connection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#port OracleDatabaseGoldengateConnection#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#port | OracleDatabaseGoldengateConnection#port}
 
 ---
 
@@ -6229,7 +6231,7 @@ public java.lang.String getSecurityProtocol();
 
 Security Type for MySQL. Possible values: PLAIN TLS MTLS.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#security_protocol OracleDatabaseGoldengateConnection#security_protocol}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#security_protocol | OracleDatabaseGoldengateConnection#security_protocol}
 
 ---
 
@@ -6243,7 +6245,7 @@ public java.lang.String getSslCaFile();
 
 Database Certificate - The content of a .pem or .crt file containing the server public key (for 1 and 2-way SSL).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#ssl_ca_file OracleDatabaseGoldengateConnection#ssl_ca_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#ssl_ca_file | OracleDatabaseGoldengateConnection#ssl_ca_file}
 
 ---
 
@@ -6257,7 +6259,7 @@ public java.lang.String getSslCertFile();
 
 Client Certificate - The content of a .pem or .crt file containing the client public key (for 2-way SSL).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#ssl_cert_file OracleDatabaseGoldengateConnection#ssl_cert_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#ssl_cert_file | OracleDatabaseGoldengateConnection#ssl_cert_file}
 
 ---
 
@@ -6271,7 +6273,7 @@ public java.lang.String getSslCrlFile();
 
 The list of certificates revoked by the trusted certificate authorities (Trusted CA).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#ssl_crl_file OracleDatabaseGoldengateConnection#ssl_crl_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#ssl_crl_file | OracleDatabaseGoldengateConnection#ssl_crl_file}
 
 ---
 
@@ -6285,7 +6287,7 @@ public java.lang.String getSslKeyFile();
 
 Client Key - The content of a .pem or .crt file containing the client private key (for 2-way SSL).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#ssl_key_file OracleDatabaseGoldengateConnection#ssl_key_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#ssl_key_file | OracleDatabaseGoldengateConnection#ssl_key_file}
 
 ---
 
@@ -6299,7 +6301,7 @@ public java.lang.String getSslMode();
 
 SSL modes for MySQL. Possible values: DISABLED PREFERRED REQUIRED VERIFY_CA VERIFY_IDENTITY.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#ssl_mode OracleDatabaseGoldengateConnection#ssl_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#ssl_mode | OracleDatabaseGoldengateConnection#ssl_mode}
 
 ---
 
@@ -6313,7 +6315,7 @@ public java.lang.String getTechnologyType();
 
 The technology type of MysqlConnection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#technology_type OracleDatabaseGoldengateConnection#technology_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#technology_type | OracleDatabaseGoldengateConnection#technology_type}
 
 ---
 
@@ -6327,7 +6329,7 @@ public java.lang.String getUsername();
 
 The username Oracle Goldengate uses to connect the associated system of the given technology.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#username OracleDatabaseGoldengateConnection#username}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#username | OracleDatabaseGoldengateConnection#username}
 
 ---
 
@@ -6363,7 +6365,7 @@ public java.lang.String getKey();
 
 The name of the property entry.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#key OracleDatabaseGoldengateConnection#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#key | OracleDatabaseGoldengateConnection#key}
 
 ---
 
@@ -6377,7 +6379,7 @@ public java.lang.String getValue();
 
 The value of the property entry.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#value OracleDatabaseGoldengateConnection#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#value | OracleDatabaseGoldengateConnection#value}
 
 ---
 
@@ -6425,7 +6427,7 @@ public java.lang.String getPrivateKeyFile();
 
 The content of the private key file (PEM file) corresponding to the API key of the fingerprint.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#private_key_file OracleDatabaseGoldengateConnection#private_key_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#private_key_file | OracleDatabaseGoldengateConnection#private_key_file}
 
 ---
 
@@ -6439,7 +6441,7 @@ public java.lang.String getPrivateKeyPassphraseSecret();
 
 The passphrase of the private key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#private_key_passphrase_secret OracleDatabaseGoldengateConnection#private_key_passphrase_secret}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#private_key_passphrase_secret | OracleDatabaseGoldengateConnection#private_key_passphrase_secret}
 
 ---
 
@@ -6453,7 +6455,7 @@ public java.lang.String getPublicKeyFingerprint();
 
 The fingerprint of the API Key of the user specified by the userId.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#public_key_fingerprint OracleDatabaseGoldengateConnection#public_key_fingerprint}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#public_key_fingerprint | OracleDatabaseGoldengateConnection#public_key_fingerprint}
 
 ---
 
@@ -6470,7 +6472,7 @@ The name of the region of OCI Object Storage.
 e.g.: us-ashburn-1
 If the region is not provided, backend will default to the default region.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#region OracleDatabaseGoldengateConnection#region}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#region | OracleDatabaseGoldengateConnection#region}
 
 ---
 
@@ -6484,7 +6486,7 @@ public java.lang.String getTechnologyType();
 
 The technology type of OciObjectStorageConnection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#technology_type OracleDatabaseGoldengateConnection#technology_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#technology_type | OracleDatabaseGoldengateConnection#technology_type}
 
 ---
 
@@ -6498,7 +6500,7 @@ public java.lang.String getTenancyId();
 
 The OCID of the related OCI tenancy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#tenancy_id OracleDatabaseGoldengateConnection#tenancy_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#tenancy_id | OracleDatabaseGoldengateConnection#tenancy_id}
 
 ---
 
@@ -6512,7 +6514,7 @@ public java.lang.Boolean|IResolvable getUseResourcePrincipal();
 
 Specifies that the user intends to authenticate to the instance using a resource principal.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#use_resource_principal OracleDatabaseGoldengateConnection#use_resource_principal}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#use_resource_principal | OracleDatabaseGoldengateConnection#use_resource_principal}
 
 ---
 
@@ -6528,7 +6530,7 @@ The OCID of the OCI user who will access the Object Storage.
 
 The user must have write access to the bucket they want to connect to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#user_id OracleDatabaseGoldengateConnection#user_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#user_id | OracleDatabaseGoldengateConnection#user_id}
 
 ---
 
@@ -6578,7 +6580,7 @@ public java.lang.String getConnectionUrl();
 
 Connection URL. It must start with 'jdbc:spark://'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#connection_url OracleDatabaseGoldengateConnection#connection_url}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#connection_url | OracleDatabaseGoldengateConnection#connection_url}
 
 ---
 
@@ -6592,7 +6594,7 @@ public java.lang.String getPrivateKeyFile();
 
 The content of the private key file (PEM file) corresponding to the API key of the fingerprint.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#private_key_file OracleDatabaseGoldengateConnection#private_key_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#private_key_file | OracleDatabaseGoldengateConnection#private_key_file}
 
 ---
 
@@ -6606,7 +6608,7 @@ public java.lang.String getPrivateKeyPassphraseSecret();
 
 The passphrase of the private key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#private_key_passphrase_secret OracleDatabaseGoldengateConnection#private_key_passphrase_secret}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#private_key_passphrase_secret | OracleDatabaseGoldengateConnection#private_key_passphrase_secret}
 
 ---
 
@@ -6620,7 +6622,7 @@ public java.lang.String getPublicKeyFingerprint();
 
 The fingerprint of the API Key of the user specified by the user_id.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#public_key_fingerprint OracleDatabaseGoldengateConnection#public_key_fingerprint}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#public_key_fingerprint | OracleDatabaseGoldengateConnection#public_key_fingerprint}
 
 ---
 
@@ -6634,7 +6636,7 @@ public java.lang.String getRegion();
 
 The name of the region. e.g.: us-ashburn-1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#region OracleDatabaseGoldengateConnection#region}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#region | OracleDatabaseGoldengateConnection#region}
 
 ---
 
@@ -6648,7 +6650,7 @@ public java.lang.String getTechnologyType();
 
 The technology type of OracleAiDataPlatformConnection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#technology_type OracleDatabaseGoldengateConnection#technology_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#technology_type | OracleDatabaseGoldengateConnection#technology_type}
 
 ---
 
@@ -6662,7 +6664,7 @@ public java.lang.String getTenancyId();
 
 The OCID of the related OCI tenancy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#tenancy_id OracleDatabaseGoldengateConnection#tenancy_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#tenancy_id | OracleDatabaseGoldengateConnection#tenancy_id}
 
 ---
 
@@ -6676,7 +6678,7 @@ public java.lang.Boolean|IResolvable getUseResourcePrincipal();
 
 Specifies that the user intends to authenticate to the instance using a resource principal.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#use_resource_principal OracleDatabaseGoldengateConnection#use_resource_principal}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#use_resource_principal | OracleDatabaseGoldengateConnection#use_resource_principal}
 
 ---
 
@@ -6690,7 +6692,7 @@ public java.lang.String getUserId();
 
 The OCID of the OCI user who will access.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#user_id OracleDatabaseGoldengateConnection#user_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#user_id | OracleDatabaseGoldengateConnection#user_id}
 
 ---
 
@@ -6740,7 +6742,7 @@ public java.lang.String getAuthenticationMode();
 
 Authentication mode. Possible values: TLS MTLS.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#authentication_mode OracleDatabaseGoldengateConnection#authentication_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#authentication_mode | OracleDatabaseGoldengateConnection#authentication_mode}
 
 ---
 
@@ -6754,7 +6756,7 @@ public java.lang.String getConnectionString();
 
 Connect descriptor or Easy Connect Naming method used to connect to a database.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#connection_string OracleDatabaseGoldengateConnection#connection_string}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#connection_string | OracleDatabaseGoldengateConnection#connection_string}
 
 ---
 
@@ -6768,7 +6770,7 @@ public java.lang.String getGcpOracleDatabaseId();
 
 Database instance id of database in Oracle Database @ Google Cloud. If gcp_oracle_database_id is provided, connection_string must be empty.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#gcp_oracle_database_id OracleDatabaseGoldengateConnection#gcp_oracle_database_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#gcp_oracle_database_id | OracleDatabaseGoldengateConnection#gcp_oracle_database_id}
 
 ---
 
@@ -6782,7 +6784,7 @@ public java.lang.String getPassword();
 
 Input only. The password Oracle Goldengate uses in plain text.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#password OracleDatabaseGoldengateConnection#password}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#password | OracleDatabaseGoldengateConnection#password}
 
 ---
 
@@ -6796,7 +6798,7 @@ public java.lang.String getPasswordSecretVersion();
 
 Input only. The resource name of a secret version in Secret Manager which contains the password Oracle Goldengate uses. Format: projects/{project}/secrets/{secret}/versions/{version}.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#password_secret_version OracleDatabaseGoldengateConnection#password_secret_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#password_secret_version | OracleDatabaseGoldengateConnection#password_secret_version}
 
 ---
 
@@ -6810,7 +6812,7 @@ public java.lang.String getSessionMode();
 
 The mode of the database connection session to be established by the data client. Possible values: DIRECT REDIRECT.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#session_mode OracleDatabaseGoldengateConnection#session_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#session_mode | OracleDatabaseGoldengateConnection#session_mode}
 
 ---
 
@@ -6824,7 +6826,7 @@ public java.lang.String getTechnologyType();
 
 The technology type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#technology_type OracleDatabaseGoldengateConnection#technology_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#technology_type | OracleDatabaseGoldengateConnection#technology_type}
 
 ---
 
@@ -6838,7 +6840,7 @@ public java.lang.String getUsername();
 
 The username Oracle Goldengate uses to connect.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#username OracleDatabaseGoldengateConnection#username}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#username | OracleDatabaseGoldengateConnection#username}
 
 ---
 
@@ -6852,7 +6854,7 @@ public java.lang.String getWalletFile();
 
 The wallet contents Oracle Goldengate uses to make connections to a database.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#wallet_file OracleDatabaseGoldengateConnection#wallet_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#wallet_file | OracleDatabaseGoldengateConnection#wallet_file}
 
 ---
 
@@ -6900,7 +6902,7 @@ public java.lang.String getPrivateKeyFile();
 
 The content of the private key file (PEM file) corresponding to the API key of the fingerprint.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#private_key_file OracleDatabaseGoldengateConnection#private_key_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#private_key_file | OracleDatabaseGoldengateConnection#private_key_file}
 
 ---
 
@@ -6914,7 +6916,7 @@ public java.lang.String getPrivateKeyPassphraseSecret();
 
 The passphrase of the private key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#private_key_passphrase_secret OracleDatabaseGoldengateConnection#private_key_passphrase_secret}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#private_key_passphrase_secret | OracleDatabaseGoldengateConnection#private_key_passphrase_secret}
 
 ---
 
@@ -6928,7 +6930,7 @@ public java.lang.String getPublicKeyFingerprint();
 
 The fingerprint of the API Key of the user specified by the userId.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#public_key_fingerprint OracleDatabaseGoldengateConnection#public_key_fingerprint}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#public_key_fingerprint | OracleDatabaseGoldengateConnection#public_key_fingerprint}
 
 ---
 
@@ -6942,7 +6944,7 @@ public java.lang.String getRegion();
 
 The name of the region. e.g.: us-ashburn-1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#region OracleDatabaseGoldengateConnection#region}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#region | OracleDatabaseGoldengateConnection#region}
 
 ---
 
@@ -6956,7 +6958,7 @@ public java.lang.String getTechnologyType();
 
 The technology type of OracleNosqlConnection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#technology_type OracleDatabaseGoldengateConnection#technology_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#technology_type | OracleDatabaseGoldengateConnection#technology_type}
 
 ---
 
@@ -6970,7 +6972,7 @@ public java.lang.String getTenancyId();
 
 The OCID of the OCI tenancy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#tenancy_id OracleDatabaseGoldengateConnection#tenancy_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#tenancy_id | OracleDatabaseGoldengateConnection#tenancy_id}
 
 ---
 
@@ -6984,7 +6986,7 @@ public java.lang.Boolean|IResolvable getUseResourcePrincipal();
 
 Specifies that the user intends to authenticate to the instance using a resource principal.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#use_resource_principal OracleDatabaseGoldengateConnection#use_resource_principal}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#use_resource_principal | OracleDatabaseGoldengateConnection#use_resource_principal}
 
 ---
 
@@ -6998,7 +7000,7 @@ public java.lang.String getUserId();
 
 The OCID of the OCI user who will access the Oracle NoSQL database.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#user_id OracleDatabaseGoldengateConnection#user_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#user_id | OracleDatabaseGoldengateConnection#user_id}
 
 ---
 
@@ -7060,7 +7062,7 @@ public IResolvable|java.util.List<OracleDatabaseGoldengateConnectionPropertiesPo
 
 additional_attributes block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#additional_attributes OracleDatabaseGoldengateConnection#additional_attributes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#additional_attributes | OracleDatabaseGoldengateConnection#additional_attributes}
 
 ---
 
@@ -7074,7 +7076,7 @@ public java.lang.String getDatabase();
 
 The name of the database.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#database OracleDatabaseGoldengateConnection#database}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#database | OracleDatabaseGoldengateConnection#database}
 
 ---
 
@@ -7088,7 +7090,7 @@ public java.lang.String getDbSystemId();
 
 The OCID of the database system being referenced.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#db_system_id OracleDatabaseGoldengateConnection#db_system_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#db_system_id | OracleDatabaseGoldengateConnection#db_system_id}
 
 ---
 
@@ -7102,7 +7104,7 @@ public java.lang.String getHost();
 
 The name or address of a host.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#host OracleDatabaseGoldengateConnection#host}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#host | OracleDatabaseGoldengateConnection#host}
 
 ---
 
@@ -7116,7 +7118,7 @@ public java.lang.String getPassword();
 
 Input only. The password Oracle Goldengate uses for PostgreSQL connection in plain text.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#password OracleDatabaseGoldengateConnection#password}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#password | OracleDatabaseGoldengateConnection#password}
 
 ---
 
@@ -7134,7 +7136,7 @@ The resource name of a secret version in Secret Manager which contains
 the password Oracle Goldengate uses for PostgreSQL connection.
 Format: projects/{project}/secrets/{secret}/versions/{version}.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#password_secret_version OracleDatabaseGoldengateConnection#password_secret_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#password_secret_version | OracleDatabaseGoldengateConnection#password_secret_version}
 
 ---
 
@@ -7148,7 +7150,7 @@ public java.lang.Number getPort();
 
 The port of an endpoint usually specified for a connection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#port OracleDatabaseGoldengateConnection#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#port | OracleDatabaseGoldengateConnection#port}
 
 ---
 
@@ -7162,7 +7164,7 @@ public java.lang.String getSecurityProtocol();
 
 Security protocol for PostgreSQL. Possible values: PLAIN TLS MTLS.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#security_protocol OracleDatabaseGoldengateConnection#security_protocol}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#security_protocol | OracleDatabaseGoldengateConnection#security_protocol}
 
 ---
 
@@ -7176,7 +7178,7 @@ public java.lang.String getSslCaFile();
 
 The certificate of the trusted certificate authorities (Trusted CA) for PostgreSQL.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#ssl_ca_file OracleDatabaseGoldengateConnection#ssl_ca_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#ssl_ca_file | OracleDatabaseGoldengateConnection#ssl_ca_file}
 
 ---
 
@@ -7190,7 +7192,7 @@ public java.lang.String getSslCertFile();
 
 The certificate of the PostgreSQL server.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#ssl_cert_file OracleDatabaseGoldengateConnection#ssl_cert_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#ssl_cert_file | OracleDatabaseGoldengateConnection#ssl_cert_file}
 
 ---
 
@@ -7204,7 +7206,7 @@ public java.lang.String getSslCrlFile();
 
 The list of certificates revoked by the trusted certificate authorities (Trusted CA).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#ssl_crl_file OracleDatabaseGoldengateConnection#ssl_crl_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#ssl_crl_file | OracleDatabaseGoldengateConnection#ssl_crl_file}
 
 ---
 
@@ -7218,7 +7220,7 @@ public java.lang.String getSslKeyFile();
 
 The private key of the PostgreSQL server.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#ssl_key_file OracleDatabaseGoldengateConnection#ssl_key_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#ssl_key_file | OracleDatabaseGoldengateConnection#ssl_key_file}
 
 ---
 
@@ -7232,7 +7234,7 @@ public java.lang.String getSslMode();
 
 SSL modes for PostgreSQL. Possible values: PREFER REQUIRE VERIFY_CA VERIFY_FULL.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#ssl_mode OracleDatabaseGoldengateConnection#ssl_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#ssl_mode | OracleDatabaseGoldengateConnection#ssl_mode}
 
 ---
 
@@ -7246,7 +7248,7 @@ public java.lang.String getTechnologyType();
 
 The technology type of PostgresqlConnection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#technology_type OracleDatabaseGoldengateConnection#technology_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#technology_type | OracleDatabaseGoldengateConnection#technology_type}
 
 ---
 
@@ -7260,7 +7262,7 @@ public java.lang.String getUsername();
 
 The username Oracle Goldengate uses to connect the associated system of the given technology.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#username OracleDatabaseGoldengateConnection#username}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#username | OracleDatabaseGoldengateConnection#username}
 
 ---
 
@@ -7296,7 +7298,7 @@ public java.lang.String getKey();
 
 The name of the property entry.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#key OracleDatabaseGoldengateConnection#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#key | OracleDatabaseGoldengateConnection#key}
 
 ---
 
@@ -7310,7 +7312,7 @@ public java.lang.String getValue();
 
 The value of the property entry.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#value OracleDatabaseGoldengateConnection#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#value | OracleDatabaseGoldengateConnection#value}
 
 ---
 
@@ -7370,7 +7372,7 @@ public java.lang.String getAuthenticationType();
 
 Authentication type for Redis. Possible values: NONE BASIC.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#authentication_type OracleDatabaseGoldengateConnection#authentication_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#authentication_type | OracleDatabaseGoldengateConnection#authentication_type}
 
 ---
 
@@ -7384,7 +7386,7 @@ public java.lang.String getKeyStoreFile();
 
 The content of the KeyStore file.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#key_store_file OracleDatabaseGoldengateConnection#key_store_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#key_store_file | OracleDatabaseGoldengateConnection#key_store_file}
 
 ---
 
@@ -7398,7 +7400,7 @@ public java.lang.String getKeyStorePassword();
 
 Input only. The KeyStore password in plain text.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#key_store_password OracleDatabaseGoldengateConnection#key_store_password}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#key_store_password | OracleDatabaseGoldengateConnection#key_store_password}
 
 ---
 
@@ -7412,7 +7414,7 @@ public java.lang.String getKeyStorePasswordSecretVersion();
 
 Input only. The resource name of a secret version in Secret Manager which contains the KeyStore password. Format: projects/{project}/secrets/{secret}/versions/{version}.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#key_store_password_secret_version OracleDatabaseGoldengateConnection#key_store_password_secret_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#key_store_password_secret_version | OracleDatabaseGoldengateConnection#key_store_password_secret_version}
 
 ---
 
@@ -7426,7 +7428,7 @@ public java.lang.String getPassword();
 
 Input only. The password Oracle Goldengate uses for Redis connection in plain text.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#password OracleDatabaseGoldengateConnection#password}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#password | OracleDatabaseGoldengateConnection#password}
 
 ---
 
@@ -7444,7 +7446,7 @@ The resource name of a secret version in Secret Manager which contains
 the password Oracle Goldengate uses for Redis connection.
 Format: projects/{project}/secrets/{secret}/versions/{version}.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#password_secret_version OracleDatabaseGoldengateConnection#password_secret_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#password_secret_version | OracleDatabaseGoldengateConnection#password_secret_version}
 
 ---
 
@@ -7458,7 +7460,7 @@ public java.lang.String getRedisClusterId();
 
 The OCID of the Redis cluster.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#redis_cluster_id OracleDatabaseGoldengateConnection#redis_cluster_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#redis_cluster_id | OracleDatabaseGoldengateConnection#redis_cluster_id}
 
 ---
 
@@ -7472,7 +7474,7 @@ public java.lang.String getSecurityProtocol();
 
 Security protocol for Redis. Possible values: PLAIN TLS MTLS.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#security_protocol OracleDatabaseGoldengateConnection#security_protocol}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#security_protocol | OracleDatabaseGoldengateConnection#security_protocol}
 
 ---
 
@@ -7489,7 +7491,7 @@ Comma separated list of Redis server addresses, specified as host:port entries, 
 If port is not specified, it defaults
 to 6379. Example: "server1.example.com:6379,server2.example.com:6379"
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#servers OracleDatabaseGoldengateConnection#servers}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#servers | OracleDatabaseGoldengateConnection#servers}
 
 ---
 
@@ -7503,7 +7505,7 @@ public java.lang.String getTechnologyType();
 
 The technology type of RedisConnection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#technology_type OracleDatabaseGoldengateConnection#technology_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#technology_type | OracleDatabaseGoldengateConnection#technology_type}
 
 ---
 
@@ -7517,7 +7519,7 @@ public java.lang.String getTrustStoreFile();
 
 The content of the TrustStore file.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#trust_store_file OracleDatabaseGoldengateConnection#trust_store_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#trust_store_file | OracleDatabaseGoldengateConnection#trust_store_file}
 
 ---
 
@@ -7531,7 +7533,7 @@ public java.lang.String getTrustStorePassword();
 
 Input only. The TrustStore password in plain text.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#trust_store_password OracleDatabaseGoldengateConnection#trust_store_password}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#trust_store_password | OracleDatabaseGoldengateConnection#trust_store_password}
 
 ---
 
@@ -7545,7 +7547,7 @@ public java.lang.String getTrustStorePasswordSecretVersion();
 
 Input only. The resource name of a secret version in Secret Manager which contains the TrustStore password. Format: projects/{project}/secrets/{secret}/versions/{version}.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#trust_store_password_secret_version OracleDatabaseGoldengateConnection#trust_store_password_secret_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#trust_store_password_secret_version | OracleDatabaseGoldengateConnection#trust_store_password_secret_version}
 
 ---
 
@@ -7559,7 +7561,7 @@ public java.lang.String getUsername();
 
 The username Oracle Goldengate uses to connect the associated system of the given technology.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#username OracleDatabaseGoldengateConnection#username}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#username | OracleDatabaseGoldengateConnection#username}
 
 ---
 
@@ -7607,7 +7609,7 @@ public java.lang.String getAuthenticationType();
 
 Used authentication mechanism to access Snowflake. Possible values: BASIC KEY_PAIR.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#authentication_type OracleDatabaseGoldengateConnection#authentication_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#authentication_type | OracleDatabaseGoldengateConnection#authentication_type}
 
 ---
 
@@ -7621,7 +7623,7 @@ public java.lang.String getConnectionUrl();
 
 JDBC connection URL. e.g.: 'jdbc:snowflake://.snowflakecomputing.com/?warehouse=&db='.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#connection_url OracleDatabaseGoldengateConnection#connection_url}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#connection_url | OracleDatabaseGoldengateConnection#connection_url}
 
 ---
 
@@ -7635,7 +7637,7 @@ public java.lang.String getPassword();
 
 Input only. The password Oracle Goldengate uses to connect to Snowflake platform in plain text.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#password OracleDatabaseGoldengateConnection#password}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#password | OracleDatabaseGoldengateConnection#password}
 
 ---
 
@@ -7653,7 +7655,7 @@ The resource name of a secret version in Secret Manager which contains
 the password Oracle Goldengate uses to connect to Snowflake platform.
 Format: projects/{project}/secrets/{secret}/versions/{version}.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#password_secret_version OracleDatabaseGoldengateConnection#password_secret_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#password_secret_version | OracleDatabaseGoldengateConnection#password_secret_version}
 
 ---
 
@@ -7667,7 +7669,7 @@ public java.lang.String getPrivateKeyFile();
 
 The content of private key file in PEM format.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#private_key_file OracleDatabaseGoldengateConnection#private_key_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#private_key_file | OracleDatabaseGoldengateConnection#private_key_file}
 
 ---
 
@@ -7681,7 +7683,7 @@ public java.lang.String getPrivateKeyPassphraseSecret();
 
 Password if the private key file is encrypted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#private_key_passphrase_secret OracleDatabaseGoldengateConnection#private_key_passphrase_secret}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#private_key_passphrase_secret | OracleDatabaseGoldengateConnection#private_key_passphrase_secret}
 
 ---
 
@@ -7695,7 +7697,7 @@ public java.lang.String getTechnologyType();
 
 The technology type of SnowflakeConnection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#technology_type OracleDatabaseGoldengateConnection#technology_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#technology_type | OracleDatabaseGoldengateConnection#technology_type}
 
 ---
 
@@ -7709,7 +7711,7 @@ public java.lang.String getUsername();
 
 The username Oracle Goldengate uses to connect to Snowflake.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#username OracleDatabaseGoldengateConnection#username}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#username | OracleDatabaseGoldengateConnection#username}
 
 ---
 
@@ -7731,9 +7733,9 @@ OracleDatabaseGoldengateConnectionTimeouts.builder()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-google.oracleDatabaseGoldengateConnection.OracleDatabaseGoldengateConnectionTimeouts.property.create">create</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#create OracleDatabaseGoldengateConnection#create}. |
-| <code><a href="#@cdktn/provider-google.oracleDatabaseGoldengateConnection.OracleDatabaseGoldengateConnectionTimeouts.property.delete">delete</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#delete OracleDatabaseGoldengateConnection#delete}. |
-| <code><a href="#@cdktn/provider-google.oracleDatabaseGoldengateConnection.OracleDatabaseGoldengateConnectionTimeouts.property.update">update</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#update OracleDatabaseGoldengateConnection#update}. |
+| <code><a href="#@cdktn/provider-google.oracleDatabaseGoldengateConnection.OracleDatabaseGoldengateConnectionTimeouts.property.create">create</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#create \| OracleDatabaseGoldengateConnection#create}. |
+| <code><a href="#@cdktn/provider-google.oracleDatabaseGoldengateConnection.OracleDatabaseGoldengateConnectionTimeouts.property.delete">delete</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#delete \| OracleDatabaseGoldengateConnection#delete}. |
+| <code><a href="#@cdktn/provider-google.oracleDatabaseGoldengateConnection.OracleDatabaseGoldengateConnectionTimeouts.property.update">update</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#update \| OracleDatabaseGoldengateConnection#update}. |
 
 ---
 
@@ -7745,7 +7747,7 @@ public java.lang.String getCreate();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#create OracleDatabaseGoldengateConnection#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#create | OracleDatabaseGoldengateConnection#create}.
 
 ---
 
@@ -7757,7 +7759,7 @@ public java.lang.String getDelete();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#delete OracleDatabaseGoldengateConnection#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#delete | OracleDatabaseGoldengateConnection#delete}.
 
 ---
 
@@ -7769,13 +7771,15 @@ public java.lang.String getUpdate();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#update OracleDatabaseGoldengateConnection#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_goldengate_connection#update | OracleDatabaseGoldengateConnection#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### OracleDatabaseGoldengateConnectionPropertiesAmazonKinesisConnectionPropertiesOutputReference <a name="OracleDatabaseGoldengateConnectionPropertiesAmazonKinesisConnectionPropertiesOutputReference" id="@cdktn/provider-google.oracleDatabaseGoldengateConnection.OracleDatabaseGoldengateConnectionPropertiesAmazonKinesisConnectionPropertiesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.oracleDatabaseGoldengateConnection.OracleDatabaseGoldengateConnectionPropertiesAmazonKinesisConnectionPropertiesOutputReference.Initializer"></a>
 
@@ -8171,6 +8175,8 @@ public OracleDatabaseGoldengateConnectionPropertiesAmazonKinesisConnectionProper
 
 ### OracleDatabaseGoldengateConnectionPropertiesAmazonRedshiftConnectionPropertiesOutputReference <a name="OracleDatabaseGoldengateConnectionPropertiesAmazonRedshiftConnectionPropertiesOutputReference" id="@cdktn/provider-google.oracleDatabaseGoldengateConnection.OracleDatabaseGoldengateConnectionPropertiesAmazonRedshiftConnectionPropertiesOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.oracleDatabaseGoldengateConnection.OracleDatabaseGoldengateConnectionPropertiesAmazonRedshiftConnectionPropertiesOutputReference.Initializer"></a>
 
 ```java
@@ -8565,6 +8571,8 @@ public OracleDatabaseGoldengateConnectionPropertiesAmazonRedshiftConnectionPrope
 
 ### OracleDatabaseGoldengateConnectionPropertiesAmazonS3ConnectionPropertiesOutputReference <a name="OracleDatabaseGoldengateConnectionPropertiesAmazonS3ConnectionPropertiesOutputReference" id="@cdktn/provider-google.oracleDatabaseGoldengateConnection.OracleDatabaseGoldengateConnectionPropertiesAmazonS3ConnectionPropertiesOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.oracleDatabaseGoldengateConnection.OracleDatabaseGoldengateConnectionPropertiesAmazonS3ConnectionPropertiesOutputReference.Initializer"></a>
 
 ```java
@@ -8958,6 +8966,8 @@ public OracleDatabaseGoldengateConnectionPropertiesAmazonS3ConnectionProperties 
 
 
 ### OracleDatabaseGoldengateConnectionPropertiesAzureDataLakeStorageConnectionPropertiesOutputReference <a name="OracleDatabaseGoldengateConnectionPropertiesAzureDataLakeStorageConnectionPropertiesOutputReference" id="@cdktn/provider-google.oracleDatabaseGoldengateConnection.OracleDatabaseGoldengateConnectionPropertiesAzureDataLakeStorageConnectionPropertiesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.oracleDatabaseGoldengateConnection.OracleDatabaseGoldengateConnectionPropertiesAzureDataLakeStorageConnectionPropertiesOutputReference.Initializer"></a>
 
@@ -9498,6 +9508,8 @@ public OracleDatabaseGoldengateConnectionPropertiesAzureDataLakeStorageConnectio
 
 ### OracleDatabaseGoldengateConnectionPropertiesAzureSynapseAnalyticsConnectionPropertiesOutputReference <a name="OracleDatabaseGoldengateConnectionPropertiesAzureSynapseAnalyticsConnectionPropertiesOutputReference" id="@cdktn/provider-google.oracleDatabaseGoldengateConnection.OracleDatabaseGoldengateConnectionPropertiesAzureSynapseAnalyticsConnectionPropertiesOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.oracleDatabaseGoldengateConnection.OracleDatabaseGoldengateConnectionPropertiesAzureSynapseAnalyticsConnectionPropertiesOutputReference.Initializer"></a>
 
 ```java
@@ -9891,6 +9903,8 @@ public OracleDatabaseGoldengateConnectionPropertiesAzureSynapseAnalyticsConnecti
 
 
 ### OracleDatabaseGoldengateConnectionPropertiesDatabricksConnectionPropertiesOutputReference <a name="OracleDatabaseGoldengateConnectionPropertiesDatabricksConnectionPropertiesOutputReference" id="@cdktn/provider-google.oracleDatabaseGoldengateConnection.OracleDatabaseGoldengateConnectionPropertiesDatabricksConnectionPropertiesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.oracleDatabaseGoldengateConnection.OracleDatabaseGoldengateConnectionPropertiesDatabricksConnectionPropertiesOutputReference.Initializer"></a>
 
@@ -10373,6 +10387,8 @@ public OracleDatabaseGoldengateConnectionPropertiesDatabricksConnectionPropertie
 
 ### OracleDatabaseGoldengateConnectionPropertiesDb2ConnectionPropertiesAdditionalAttributesList <a name="OracleDatabaseGoldengateConnectionPropertiesDb2ConnectionPropertiesAdditionalAttributesList" id="@cdktn/provider-google.oracleDatabaseGoldengateConnection.OracleDatabaseGoldengateConnectionPropertiesDb2ConnectionPropertiesAdditionalAttributesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.oracleDatabaseGoldengateConnection.OracleDatabaseGoldengateConnectionPropertiesDb2ConnectionPropertiesAdditionalAttributesList.Initializer"></a>
 
 ```java
@@ -10532,6 +10548,8 @@ public IResolvable|java.util.List<OracleDatabaseGoldengateConnectionPropertiesDb
 
 
 ### OracleDatabaseGoldengateConnectionPropertiesDb2ConnectionPropertiesAdditionalAttributesOutputReference <a name="OracleDatabaseGoldengateConnectionPropertiesDb2ConnectionPropertiesAdditionalAttributesOutputReference" id="@cdktn/provider-google.oracleDatabaseGoldengateConnection.OracleDatabaseGoldengateConnectionPropertiesDb2ConnectionPropertiesAdditionalAttributesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.oracleDatabaseGoldengateConnection.OracleDatabaseGoldengateConnectionPropertiesDb2ConnectionPropertiesAdditionalAttributesOutputReference.Initializer"></a>
 
@@ -10843,6 +10861,8 @@ public IResolvable|OracleDatabaseGoldengateConnectionPropertiesDb2ConnectionProp
 
 
 ### OracleDatabaseGoldengateConnectionPropertiesDb2ConnectionPropertiesOutputReference <a name="OracleDatabaseGoldengateConnectionPropertiesDb2ConnectionPropertiesOutputReference" id="@cdktn/provider-google.oracleDatabaseGoldengateConnection.OracleDatabaseGoldengateConnectionPropertiesDb2ConnectionPropertiesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.oracleDatabaseGoldengateConnection.OracleDatabaseGoldengateConnectionPropertiesDb2ConnectionPropertiesOutputReference.Initializer"></a>
 
@@ -11454,6 +11474,8 @@ public OracleDatabaseGoldengateConnectionPropertiesDb2ConnectionProperties getIn
 
 ### OracleDatabaseGoldengateConnectionPropertiesElasticsearchConnectionPropertiesOutputReference <a name="OracleDatabaseGoldengateConnectionPropertiesElasticsearchConnectionPropertiesOutputReference" id="@cdktn/provider-google.oracleDatabaseGoldengateConnection.OracleDatabaseGoldengateConnectionPropertiesElasticsearchConnectionPropertiesOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.oracleDatabaseGoldengateConnection.OracleDatabaseGoldengateConnectionPropertiesElasticsearchConnectionPropertiesOutputReference.Initializer"></a>
 
 ```java
@@ -11935,6 +11957,8 @@ public OracleDatabaseGoldengateConnectionPropertiesElasticsearchConnectionProper
 
 ### OracleDatabaseGoldengateConnectionPropertiesGenericConnectionPropertiesOutputReference <a name="OracleDatabaseGoldengateConnectionPropertiesGenericConnectionPropertiesOutputReference" id="@cdktn/provider-google.oracleDatabaseGoldengateConnection.OracleDatabaseGoldengateConnectionPropertiesGenericConnectionPropertiesOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.oracleDatabaseGoldengateConnection.OracleDatabaseGoldengateConnectionPropertiesGenericConnectionPropertiesOutputReference.Initializer"></a>
 
 ```java
@@ -12241,6 +12265,8 @@ public OracleDatabaseGoldengateConnectionPropertiesGenericConnectionProperties g
 
 
 ### OracleDatabaseGoldengateConnectionPropertiesGoldengateConnectionPropertiesOutputReference <a name="OracleDatabaseGoldengateConnectionPropertiesGoldengateConnectionPropertiesOutputReference" id="@cdktn/provider-google.oracleDatabaseGoldengateConnection.OracleDatabaseGoldengateConnectionPropertiesGoldengateConnectionPropertiesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.oracleDatabaseGoldengateConnection.OracleDatabaseGoldengateConnectionPropertiesGoldengateConnectionPropertiesOutputReference.Initializer"></a>
 
@@ -12694,6 +12720,8 @@ public OracleDatabaseGoldengateConnectionPropertiesGoldengateConnectionPropertie
 
 ### OracleDatabaseGoldengateConnectionPropertiesGooglePubsubConnectionPropertiesOutputReference <a name="OracleDatabaseGoldengateConnectionPropertiesGooglePubsubConnectionPropertiesOutputReference" id="@cdktn/provider-google.oracleDatabaseGoldengateConnection.OracleDatabaseGoldengateConnectionPropertiesGooglePubsubConnectionPropertiesOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.oracleDatabaseGoldengateConnection.OracleDatabaseGoldengateConnectionPropertiesGooglePubsubConnectionPropertiesOutputReference.Initializer"></a>
 
 ```java
@@ -13000,6 +13028,8 @@ public OracleDatabaseGoldengateConnectionPropertiesGooglePubsubConnectionPropert
 
 
 ### OracleDatabaseGoldengateConnectionPropertiesHdfsConnectionPropertiesOutputReference <a name="OracleDatabaseGoldengateConnectionPropertiesHdfsConnectionPropertiesOutputReference" id="@cdktn/provider-google.oracleDatabaseGoldengateConnection.OracleDatabaseGoldengateConnectionPropertiesHdfsConnectionPropertiesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.oracleDatabaseGoldengateConnection.OracleDatabaseGoldengateConnectionPropertiesHdfsConnectionPropertiesOutputReference.Initializer"></a>
 
@@ -13308,6 +13338,8 @@ public OracleDatabaseGoldengateConnectionPropertiesHdfsConnectionProperties getI
 
 ### OracleDatabaseGoldengateConnectionPropertiesIcebergConnectionPropertiesCatalogGlueIcebergCatalogOutputReference <a name="OracleDatabaseGoldengateConnectionPropertiesIcebergConnectionPropertiesCatalogGlueIcebergCatalogOutputReference" id="@cdktn/provider-google.oracleDatabaseGoldengateConnection.OracleDatabaseGoldengateConnectionPropertiesIcebergConnectionPropertiesCatalogGlueIcebergCatalogOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.oracleDatabaseGoldengateConnection.OracleDatabaseGoldengateConnectionPropertiesIcebergConnectionPropertiesCatalogGlueIcebergCatalogOutputReference.Initializer"></a>
 
 ```java
@@ -13578,6 +13610,8 @@ public OracleDatabaseGoldengateConnectionPropertiesIcebergConnectionPropertiesCa
 
 
 ### OracleDatabaseGoldengateConnectionPropertiesIcebergConnectionPropertiesCatalogNessieIcebergCatalogOutputReference <a name="OracleDatabaseGoldengateConnectionPropertiesIcebergConnectionPropertiesCatalogNessieIcebergCatalogOutputReference" id="@cdktn/provider-google.oracleDatabaseGoldengateConnection.OracleDatabaseGoldengateConnectionPropertiesIcebergConnectionPropertiesCatalogNessieIcebergCatalogOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.oracleDatabaseGoldengateConnection.OracleDatabaseGoldengateConnectionPropertiesIcebergConnectionPropertiesCatalogNessieIcebergCatalogOutputReference.Initializer"></a>
 
@@ -13871,6 +13905,8 @@ public OracleDatabaseGoldengateConnectionPropertiesIcebergConnectionPropertiesCa
 
 
 ### OracleDatabaseGoldengateConnectionPropertiesIcebergConnectionPropertiesCatalogOutputReference <a name="OracleDatabaseGoldengateConnectionPropertiesIcebergConnectionPropertiesCatalogOutputReference" id="@cdktn/provider-google.oracleDatabaseGoldengateConnection.OracleDatabaseGoldengateConnectionPropertiesIcebergConnectionPropertiesCatalogOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.oracleDatabaseGoldengateConnection.OracleDatabaseGoldengateConnectionPropertiesIcebergConnectionPropertiesCatalogOutputReference.Initializer"></a>
 
@@ -14311,6 +14347,8 @@ public OracleDatabaseGoldengateConnectionPropertiesIcebergConnectionPropertiesCa
 
 ### OracleDatabaseGoldengateConnectionPropertiesIcebergConnectionPropertiesCatalogPolarisIcebergCatalogOutputReference <a name="OracleDatabaseGoldengateConnectionPropertiesIcebergConnectionPropertiesCatalogPolarisIcebergCatalogOutputReference" id="@cdktn/provider-google.oracleDatabaseGoldengateConnection.OracleDatabaseGoldengateConnectionPropertiesIcebergConnectionPropertiesCatalogPolarisIcebergCatalogOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.oracleDatabaseGoldengateConnection.OracleDatabaseGoldengateConnectionPropertiesIcebergConnectionPropertiesCatalogPolarisIcebergCatalogOutputReference.Initializer"></a>
 
 ```java
@@ -14677,6 +14715,8 @@ public OracleDatabaseGoldengateConnectionPropertiesIcebergConnectionPropertiesCa
 
 ### OracleDatabaseGoldengateConnectionPropertiesIcebergConnectionPropertiesCatalogRestIcebergCatalogOutputReference <a name="OracleDatabaseGoldengateConnectionPropertiesIcebergConnectionPropertiesCatalogRestIcebergCatalogOutputReference" id="@cdktn/provider-google.oracleDatabaseGoldengateConnection.OracleDatabaseGoldengateConnectionPropertiesIcebergConnectionPropertiesCatalogRestIcebergCatalogOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.oracleDatabaseGoldengateConnection.OracleDatabaseGoldengateConnectionPropertiesIcebergConnectionPropertiesCatalogRestIcebergCatalogOutputReference.Initializer"></a>
 
 ```java
@@ -14976,6 +15016,8 @@ public OracleDatabaseGoldengateConnectionPropertiesIcebergConnectionPropertiesCa
 
 
 ### OracleDatabaseGoldengateConnectionPropertiesIcebergConnectionPropertiesOutputReference <a name="OracleDatabaseGoldengateConnectionPropertiesIcebergConnectionPropertiesOutputReference" id="@cdktn/provider-google.oracleDatabaseGoldengateConnection.OracleDatabaseGoldengateConnectionPropertiesIcebergConnectionPropertiesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.oracleDatabaseGoldengateConnection.OracleDatabaseGoldengateConnectionPropertiesIcebergConnectionPropertiesOutputReference.Initializer"></a>
 
@@ -15317,6 +15359,8 @@ public OracleDatabaseGoldengateConnectionPropertiesIcebergConnectionProperties g
 
 
 ### OracleDatabaseGoldengateConnectionPropertiesIcebergConnectionPropertiesStorageAmazonS3IcebergStorageOutputReference <a name="OracleDatabaseGoldengateConnectionPropertiesIcebergConnectionPropertiesStorageAmazonS3IcebergStorageOutputReference" id="@cdktn/provider-google.oracleDatabaseGoldengateConnection.OracleDatabaseGoldengateConnectionPropertiesIcebergConnectionPropertiesStorageAmazonS3IcebergStorageOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.oracleDatabaseGoldengateConnection.OracleDatabaseGoldengateConnectionPropertiesIcebergConnectionPropertiesStorageAmazonS3IcebergStorageOutputReference.Initializer"></a>
 
@@ -15713,6 +15757,8 @@ public OracleDatabaseGoldengateConnectionPropertiesIcebergConnectionPropertiesSt
 
 ### OracleDatabaseGoldengateConnectionPropertiesIcebergConnectionPropertiesStorageAzureDataLakeStorageIcebergStorageOutputReference <a name="OracleDatabaseGoldengateConnectionPropertiesIcebergConnectionPropertiesStorageAzureDataLakeStorageIcebergStorageOutputReference" id="@cdktn/provider-google.oracleDatabaseGoldengateConnection.OracleDatabaseGoldengateConnectionPropertiesIcebergConnectionPropertiesStorageAzureDataLakeStorageIcebergStorageOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.oracleDatabaseGoldengateConnection.OracleDatabaseGoldengateConnectionPropertiesIcebergConnectionPropertiesStorageAzureDataLakeStorageIcebergStorageOutputReference.Initializer"></a>
 
 ```java
@@ -16064,6 +16110,8 @@ public OracleDatabaseGoldengateConnectionPropertiesIcebergConnectionPropertiesSt
 
 ### OracleDatabaseGoldengateConnectionPropertiesIcebergConnectionPropertiesStorageGoogleCloudStorageIcebergStorageOutputReference <a name="OracleDatabaseGoldengateConnectionPropertiesIcebergConnectionPropertiesStorageGoogleCloudStorageIcebergStorageOutputReference" id="@cdktn/provider-google.oracleDatabaseGoldengateConnection.OracleDatabaseGoldengateConnectionPropertiesIcebergConnectionPropertiesStorageGoogleCloudStorageIcebergStorageOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.oracleDatabaseGoldengateConnection.OracleDatabaseGoldengateConnectionPropertiesIcebergConnectionPropertiesStorageGoogleCloudStorageIcebergStorageOutputReference.Initializer"></a>
 
 ```java
@@ -16385,6 +16433,8 @@ public OracleDatabaseGoldengateConnectionPropertiesIcebergConnectionPropertiesSt
 
 
 ### OracleDatabaseGoldengateConnectionPropertiesIcebergConnectionPropertiesStorageOutputReference <a name="OracleDatabaseGoldengateConnectionPropertiesIcebergConnectionPropertiesStorageOutputReference" id="@cdktn/provider-google.oracleDatabaseGoldengateConnection.OracleDatabaseGoldengateConnectionPropertiesIcebergConnectionPropertiesStorageOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.oracleDatabaseGoldengateConnection.OracleDatabaseGoldengateConnectionPropertiesIcebergConnectionPropertiesStorageOutputReference.Initializer"></a>
 
@@ -16782,6 +16832,8 @@ public OracleDatabaseGoldengateConnectionPropertiesIcebergConnectionPropertiesSt
 
 
 ### OracleDatabaseGoldengateConnectionPropertiesJavaMessageServiceConnectionPropertiesOutputReference <a name="OracleDatabaseGoldengateConnectionPropertiesJavaMessageServiceConnectionPropertiesOutputReference" id="@cdktn/provider-google.oracleDatabaseGoldengateConnection.OracleDatabaseGoldengateConnectionPropertiesJavaMessageServiceConnectionPropertiesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.oracleDatabaseGoldengateConnection.OracleDatabaseGoldengateConnectionPropertiesJavaMessageServiceConnectionPropertiesOutputReference.Initializer"></a>
 
@@ -17670,6 +17722,8 @@ public OracleDatabaseGoldengateConnectionPropertiesJavaMessageServiceConnectionP
 
 ### OracleDatabaseGoldengateConnectionPropertiesKafkaConnectionPropertiesBootstrapServersList <a name="OracleDatabaseGoldengateConnectionPropertiesKafkaConnectionPropertiesBootstrapServersList" id="@cdktn/provider-google.oracleDatabaseGoldengateConnection.OracleDatabaseGoldengateConnectionPropertiesKafkaConnectionPropertiesBootstrapServersList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.oracleDatabaseGoldengateConnection.OracleDatabaseGoldengateConnectionPropertiesKafkaConnectionPropertiesBootstrapServersList.Initializer"></a>
 
 ```java
@@ -17829,6 +17883,8 @@ public IResolvable|java.util.List<OracleDatabaseGoldengateConnectionPropertiesKa
 
 
 ### OracleDatabaseGoldengateConnectionPropertiesKafkaConnectionPropertiesBootstrapServersOutputReference <a name="OracleDatabaseGoldengateConnectionPropertiesKafkaConnectionPropertiesBootstrapServersOutputReference" id="@cdktn/provider-google.oracleDatabaseGoldengateConnection.OracleDatabaseGoldengateConnectionPropertiesKafkaConnectionPropertiesBootstrapServersOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.oracleDatabaseGoldengateConnection.OracleDatabaseGoldengateConnectionPropertiesKafkaConnectionPropertiesBootstrapServersOutputReference.Initializer"></a>
 
@@ -18176,6 +18232,8 @@ public IResolvable|OracleDatabaseGoldengateConnectionPropertiesKafkaConnectionPr
 
 
 ### OracleDatabaseGoldengateConnectionPropertiesKafkaConnectionPropertiesOutputReference <a name="OracleDatabaseGoldengateConnectionPropertiesKafkaConnectionPropertiesOutputReference" id="@cdktn/provider-google.oracleDatabaseGoldengateConnection.OracleDatabaseGoldengateConnectionPropertiesKafkaConnectionPropertiesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.oracleDatabaseGoldengateConnection.OracleDatabaseGoldengateConnectionPropertiesKafkaConnectionPropertiesOutputReference.Initializer"></a>
 
@@ -18990,6 +19048,8 @@ public OracleDatabaseGoldengateConnectionPropertiesKafkaConnectionProperties get
 
 ### OracleDatabaseGoldengateConnectionPropertiesKafkaSchemaRegistryConnectionPropertiesOutputReference <a name="OracleDatabaseGoldengateConnectionPropertiesKafkaSchemaRegistryConnectionPropertiesOutputReference" id="@cdktn/provider-google.oracleDatabaseGoldengateConnection.OracleDatabaseGoldengateConnectionPropertiesKafkaSchemaRegistryConnectionPropertiesOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.oracleDatabaseGoldengateConnection.OracleDatabaseGoldengateConnectionPropertiesKafkaSchemaRegistryConnectionPropertiesOutputReference.Initializer"></a>
 
 ```java
@@ -19645,6 +19705,8 @@ public OracleDatabaseGoldengateConnectionPropertiesKafkaSchemaRegistryConnection
 
 ### OracleDatabaseGoldengateConnectionPropertiesMicrosoftFabricConnectionPropertiesOutputReference <a name="OracleDatabaseGoldengateConnectionPropertiesMicrosoftFabricConnectionPropertiesOutputReference" id="@cdktn/provider-google.oracleDatabaseGoldengateConnection.OracleDatabaseGoldengateConnectionPropertiesMicrosoftFabricConnectionPropertiesOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.oracleDatabaseGoldengateConnection.OracleDatabaseGoldengateConnectionPropertiesMicrosoftFabricConnectionPropertiesOutputReference.Initializer"></a>
 
 ```java
@@ -20038,6 +20100,8 @@ public OracleDatabaseGoldengateConnectionPropertiesMicrosoftFabricConnectionProp
 
 
 ### OracleDatabaseGoldengateConnectionPropertiesMicrosoftSqlserverConnectionPropertiesOutputReference <a name="OracleDatabaseGoldengateConnectionPropertiesMicrosoftSqlserverConnectionPropertiesOutputReference" id="@cdktn/provider-google.oracleDatabaseGoldengateConnection.OracleDatabaseGoldengateConnectionPropertiesMicrosoftSqlserverConnectionPropertiesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.oracleDatabaseGoldengateConnection.OracleDatabaseGoldengateConnectionPropertiesMicrosoftSqlserverConnectionPropertiesOutputReference.Initializer"></a>
 
@@ -20620,6 +20684,8 @@ public OracleDatabaseGoldengateConnectionPropertiesMicrosoftSqlserverConnectionP
 
 ### OracleDatabaseGoldengateConnectionPropertiesMongodbConnectionPropertiesOutputReference <a name="OracleDatabaseGoldengateConnectionPropertiesMongodbConnectionPropertiesOutputReference" id="@cdktn/provider-google.oracleDatabaseGoldengateConnection.OracleDatabaseGoldengateConnectionPropertiesMongodbConnectionPropertiesOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.oracleDatabaseGoldengateConnection.OracleDatabaseGoldengateConnectionPropertiesMongodbConnectionPropertiesOutputReference.Initializer"></a>
 
 ```java
@@ -21187,6 +21253,8 @@ public OracleDatabaseGoldengateConnectionPropertiesMongodbConnectionProperties g
 
 
 ### OracleDatabaseGoldengateConnectionPropertiesMysqlConnectionPropertiesOutputReference <a name="OracleDatabaseGoldengateConnectionPropertiesMysqlConnectionPropertiesOutputReference" id="@cdktn/provider-google.oracleDatabaseGoldengateConnection.OracleDatabaseGoldengateConnectionPropertiesMysqlConnectionPropertiesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.oracleDatabaseGoldengateConnection.OracleDatabaseGoldengateConnectionPropertiesMysqlConnectionPropertiesOutputReference.Initializer"></a>
 
@@ -21885,6 +21953,8 @@ public OracleDatabaseGoldengateConnectionPropertiesMysqlConnectionProperties get
 
 ### OracleDatabaseGoldengateConnectionPropertiesOracleAiDataPlatformConnectionPropertiesOutputReference <a name="OracleDatabaseGoldengateConnectionPropertiesOracleAiDataPlatformConnectionPropertiesOutputReference" id="@cdktn/provider-google.oracleDatabaseGoldengateConnection.OracleDatabaseGoldengateConnectionPropertiesOracleAiDataPlatformConnectionPropertiesOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.oracleDatabaseGoldengateConnection.OracleDatabaseGoldengateConnectionPropertiesOracleAiDataPlatformConnectionPropertiesOutputReference.Initializer"></a>
 
 ```java
@@ -22394,6 +22464,8 @@ public OracleDatabaseGoldengateConnectionPropertiesOracleAiDataPlatformConnectio
 
 
 ### OracleDatabaseGoldengateConnectionPropertiesOracleConnectionPropertiesOutputReference <a name="OracleDatabaseGoldengateConnectionPropertiesOracleConnectionPropertiesOutputReference" id="@cdktn/provider-google.oracleDatabaseGoldengateConnection.OracleDatabaseGoldengateConnectionPropertiesOracleConnectionPropertiesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.oracleDatabaseGoldengateConnection.OracleDatabaseGoldengateConnectionPropertiesOracleConnectionPropertiesOutputReference.Initializer"></a>
 
@@ -22905,6 +22977,8 @@ public OracleDatabaseGoldengateConnectionPropertiesOracleConnectionProperties ge
 
 ### OracleDatabaseGoldengateConnectionPropertiesOracleNosqlConnectionPropertiesOutputReference <a name="OracleDatabaseGoldengateConnectionPropertiesOracleNosqlConnectionPropertiesOutputReference" id="@cdktn/provider-google.oracleDatabaseGoldengateConnection.OracleDatabaseGoldengateConnectionPropertiesOracleNosqlConnectionPropertiesOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.oracleDatabaseGoldengateConnection.OracleDatabaseGoldengateConnectionPropertiesOracleNosqlConnectionPropertiesOutputReference.Initializer"></a>
 
 ```java
@@ -23385,6 +23459,8 @@ public OracleDatabaseGoldengateConnectionPropertiesOracleNosqlConnectionProperti
 
 
 ### OracleDatabaseGoldengateConnectionPropertiesOutputReference <a name="OracleDatabaseGoldengateConnectionPropertiesOutputReference" id="@cdktn/provider-google.oracleDatabaseGoldengateConnection.OracleDatabaseGoldengateConnectionPropertiesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.oracleDatabaseGoldengateConnection.OracleDatabaseGoldengateConnectionPropertiesOutputReference.Initializer"></a>
 
@@ -25010,6 +25086,8 @@ public OracleDatabaseGoldengateConnectionProperties getInternalValue();
 
 ### OracleDatabaseGoldengateConnectionPropertiesRedisConnectionPropertiesOutputReference <a name="OracleDatabaseGoldengateConnectionPropertiesRedisConnectionPropertiesOutputReference" id="@cdktn/provider-google.oracleDatabaseGoldengateConnection.OracleDatabaseGoldengateConnectionPropertiesRedisConnectionPropertiesOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.oracleDatabaseGoldengateConnection.OracleDatabaseGoldengateConnectionPropertiesRedisConnectionPropertiesOutputReference.Initializer"></a>
 
 ```java
@@ -25665,6 +25743,8 @@ public OracleDatabaseGoldengateConnectionPropertiesRedisConnectionProperties get
 
 ### OracleDatabaseGoldengateConnectionPropertiesSnowflakeConnectionPropertiesOutputReference <a name="OracleDatabaseGoldengateConnectionPropertiesSnowflakeConnectionPropertiesOutputReference" id="@cdktn/provider-google.oracleDatabaseGoldengateConnection.OracleDatabaseGoldengateConnectionPropertiesSnowflakeConnectionPropertiesOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.oracleDatabaseGoldengateConnection.OracleDatabaseGoldengateConnectionPropertiesSnowflakeConnectionPropertiesOutputReference.Initializer"></a>
 
 ```java
@@ -26145,6 +26225,8 @@ public OracleDatabaseGoldengateConnectionPropertiesSnowflakeConnectionProperties
 
 
 ### OracleDatabaseGoldengateConnectionTimeoutsOutputReference <a name="OracleDatabaseGoldengateConnectionTimeoutsOutputReference" id="@cdktn/provider-google.oracleDatabaseGoldengateConnection.OracleDatabaseGoldengateConnectionTimeoutsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.oracleDatabaseGoldengateConnection.OracleDatabaseGoldengateConnectionTimeoutsOutputReference.Initializer"></a>
 

@@ -4,7 +4,9 @@
 
 ### KmsEkmConnectionIamMember <a name="KmsEkmConnectionIamMember" id="@cdktn/provider-google.kmsEkmConnectionIamMember.KmsEkmConnectionIamMember"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_ekm_connection_iam_member google_kms_ekm_connection_iam_member}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_ekm_connection_iam_member | google_kms_ekm_connection_iam_member}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.kmsEkmConnectionIamMember.KmsEkmConnectionIamMember.Initializer"></a>
 
@@ -565,7 +567,7 @@ The construct id used in the generated config for the KmsEkmConnectionIamMember 
 
 The id of the existing KmsEkmConnectionIamMember that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_ekm_connection_iam_member#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_ekm_connection_iam_member#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -939,9 +941,9 @@ const kmsEkmConnectionIamMemberCondition: kmsEkmConnectionIamMember.KmsEkmConnec
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-google.kmsEkmConnectionIamMember.KmsEkmConnectionIamMemberCondition.property.expression">expression</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_ekm_connection_iam_member#expression KmsEkmConnectionIamMember#expression}. |
-| <code><a href="#@cdktn/provider-google.kmsEkmConnectionIamMember.KmsEkmConnectionIamMemberCondition.property.title">title</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_ekm_connection_iam_member#title KmsEkmConnectionIamMember#title}. |
-| <code><a href="#@cdktn/provider-google.kmsEkmConnectionIamMember.KmsEkmConnectionIamMemberCondition.property.description">description</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_ekm_connection_iam_member#description KmsEkmConnectionIamMember#description}. |
+| <code><a href="#@cdktn/provider-google.kmsEkmConnectionIamMember.KmsEkmConnectionIamMemberCondition.property.expression">expression</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_ekm_connection_iam_member#expression \| KmsEkmConnectionIamMember#expression}. |
+| <code><a href="#@cdktn/provider-google.kmsEkmConnectionIamMember.KmsEkmConnectionIamMemberCondition.property.title">title</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_ekm_connection_iam_member#title \| KmsEkmConnectionIamMember#title}. |
+| <code><a href="#@cdktn/provider-google.kmsEkmConnectionIamMember.KmsEkmConnectionIamMemberCondition.property.description">description</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_ekm_connection_iam_member#description \| KmsEkmConnectionIamMember#description}. |
 
 ---
 
@@ -953,7 +955,7 @@ public readonly expression: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_ekm_connection_iam_member#expression KmsEkmConnectionIamMember#expression}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_ekm_connection_iam_member#expression | KmsEkmConnectionIamMember#expression}.
 
 ---
 
@@ -965,7 +967,7 @@ public readonly title: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_ekm_connection_iam_member#title KmsEkmConnectionIamMember#title}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_ekm_connection_iam_member#title | KmsEkmConnectionIamMember#title}.
 
 ---
 
@@ -977,7 +979,7 @@ public readonly description: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_ekm_connection_iam_member#description KmsEkmConnectionIamMember#description}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_ekm_connection_iam_member#description | KmsEkmConnectionIamMember#description}.
 
 ---
 
@@ -1002,13 +1004,13 @@ const kmsEkmConnectionIamMemberConfig: kmsEkmConnectionIamMember.KmsEkmConnectio
 | <code><a href="#@cdktn/provider-google.kmsEkmConnectionIamMember.KmsEkmConnectionIamMemberConfig.property.lifecycle">lifecycle</a></code> | <code>cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google.kmsEkmConnectionIamMember.KmsEkmConnectionIamMemberConfig.property.provider">provider</a></code> | <code>cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google.kmsEkmConnectionIamMember.KmsEkmConnectionIamMemberConfig.property.provisioners">provisioners</a></code> | <code>cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner[]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-google.kmsEkmConnectionIamMember.KmsEkmConnectionIamMemberConfig.property.member">member</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_ekm_connection_iam_member#member KmsEkmConnectionIamMember#member}. |
-| <code><a href="#@cdktn/provider-google.kmsEkmConnectionIamMember.KmsEkmConnectionIamMemberConfig.property.name">name</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_ekm_connection_iam_member#name KmsEkmConnectionIamMember#name}. |
-| <code><a href="#@cdktn/provider-google.kmsEkmConnectionIamMember.KmsEkmConnectionIamMemberConfig.property.role">role</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_ekm_connection_iam_member#role KmsEkmConnectionIamMember#role}. |
+| <code><a href="#@cdktn/provider-google.kmsEkmConnectionIamMember.KmsEkmConnectionIamMemberConfig.property.member">member</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_ekm_connection_iam_member#member \| KmsEkmConnectionIamMember#member}. |
+| <code><a href="#@cdktn/provider-google.kmsEkmConnectionIamMember.KmsEkmConnectionIamMemberConfig.property.name">name</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_ekm_connection_iam_member#name \| KmsEkmConnectionIamMember#name}. |
+| <code><a href="#@cdktn/provider-google.kmsEkmConnectionIamMember.KmsEkmConnectionIamMemberConfig.property.role">role</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_ekm_connection_iam_member#role \| KmsEkmConnectionIamMember#role}. |
 | <code><a href="#@cdktn/provider-google.kmsEkmConnectionIamMember.KmsEkmConnectionIamMemberConfig.property.condition">condition</a></code> | <code><a href="#@cdktn/provider-google.kmsEkmConnectionIamMember.KmsEkmConnectionIamMemberCondition">KmsEkmConnectionIamMemberCondition</a></code> | condition block. |
-| <code><a href="#@cdktn/provider-google.kmsEkmConnectionIamMember.KmsEkmConnectionIamMemberConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_ekm_connection_iam_member#id KmsEkmConnectionIamMember#id}. |
-| <code><a href="#@cdktn/provider-google.kmsEkmConnectionIamMember.KmsEkmConnectionIamMemberConfig.property.location">location</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_ekm_connection_iam_member#location KmsEkmConnectionIamMember#location}. |
-| <code><a href="#@cdktn/provider-google.kmsEkmConnectionIamMember.KmsEkmConnectionIamMemberConfig.property.project">project</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_ekm_connection_iam_member#project KmsEkmConnectionIamMember#project}. |
+| <code><a href="#@cdktn/provider-google.kmsEkmConnectionIamMember.KmsEkmConnectionIamMemberConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_ekm_connection_iam_member#id \| KmsEkmConnectionIamMember#id}. |
+| <code><a href="#@cdktn/provider-google.kmsEkmConnectionIamMember.KmsEkmConnectionIamMemberConfig.property.location">location</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_ekm_connection_iam_member#location \| KmsEkmConnectionIamMember#location}. |
+| <code><a href="#@cdktn/provider-google.kmsEkmConnectionIamMember.KmsEkmConnectionIamMemberConfig.property.project">project</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_ekm_connection_iam_member#project \| KmsEkmConnectionIamMember#project}. |
 
 ---
 
@@ -1090,7 +1092,7 @@ public readonly member: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_ekm_connection_iam_member#member KmsEkmConnectionIamMember#member}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_ekm_connection_iam_member#member | KmsEkmConnectionIamMember#member}.
 
 ---
 
@@ -1102,7 +1104,7 @@ public readonly name: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_ekm_connection_iam_member#name KmsEkmConnectionIamMember#name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_ekm_connection_iam_member#name | KmsEkmConnectionIamMember#name}.
 
 ---
 
@@ -1114,7 +1116,7 @@ public readonly role: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_ekm_connection_iam_member#role KmsEkmConnectionIamMember#role}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_ekm_connection_iam_member#role | KmsEkmConnectionIamMember#role}.
 
 ---
 
@@ -1128,7 +1130,7 @@ public readonly condition: KmsEkmConnectionIamMemberCondition;
 
 condition block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_ekm_connection_iam_member#condition KmsEkmConnectionIamMember#condition}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_ekm_connection_iam_member#condition | KmsEkmConnectionIamMember#condition}
 
 ---
 
@@ -1140,7 +1142,7 @@ public readonly id: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_ekm_connection_iam_member#id KmsEkmConnectionIamMember#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_ekm_connection_iam_member#id | KmsEkmConnectionIamMember#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1155,7 +1157,7 @@ public readonly location: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_ekm_connection_iam_member#location KmsEkmConnectionIamMember#location}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_ekm_connection_iam_member#location | KmsEkmConnectionIamMember#location}.
 
 ---
 
@@ -1167,13 +1169,15 @@ public readonly project: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_ekm_connection_iam_member#project KmsEkmConnectionIamMember#project}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_ekm_connection_iam_member#project | KmsEkmConnectionIamMember#project}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### KmsEkmConnectionIamMemberConditionOutputReference <a name="KmsEkmConnectionIamMemberConditionOutputReference" id="@cdktn/provider-google.kmsEkmConnectionIamMember.KmsEkmConnectionIamMemberConditionOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.kmsEkmConnectionIamMember.KmsEkmConnectionIamMemberConditionOutputReference.Initializer"></a>
 

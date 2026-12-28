@@ -4,7 +4,9 @@
 
 ### DialogflowCompanionAgent <a name="DialogflowCompanionAgent" id="@cdktn/provider-google.dialogflowCompanionAgent.DialogflowCompanionAgent"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dialogflow_companion_agent google_dialogflow_companion_agent}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dialogflow_companion_agent | google_dialogflow_companion_agent}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dialogflowCompanionAgent.DialogflowCompanionAgent.Initializer"></a>
 
@@ -639,7 +641,7 @@ The construct id used in the generated config for the DialogflowCompanionAgent t
 
 The id of the existing DialogflowCompanionAgent that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dialogflow_companion_agent#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dialogflow_companion_agent#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1147,7 +1149,7 @@ CesTool *string
 
 The resource name of the CES tool. Format: 'projects/{project}/locations/{location}/apps/{app}/tools/{tool}'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dialogflow_companion_agent#ces_tool DialogflowCompanionAgent#ces_tool}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dialogflow_companion_agent#ces_tool | DialogflowCompanionAgent#ces_tool}
 
 ---
 
@@ -1161,7 +1163,7 @@ ConfirmationRequirement *string
 
 Indicates whether the tool requires human confirmation. Possible values: ["REQUIRED", "NOT_REQUIRED"].
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dialogflow_companion_agent#confirmation_requirement DialogflowCompanionAgent#confirmation_requirement}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dialogflow_companion_agent#confirmation_requirement | DialogflowCompanionAgent#confirmation_requirement}
 
 ---
 
@@ -1175,7 +1177,7 @@ ParameterOverrides interface{}
 
 parameter_overrides block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dialogflow_companion_agent#parameter_overrides DialogflowCompanionAgent#parameter_overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dialogflow_companion_agent#parameter_overrides | DialogflowCompanionAgent#parameter_overrides}
 
 ---
 
@@ -1192,7 +1194,7 @@ Indicates whether the tool is enabled in proactive mode.
 All tools are enabled in proactive mode by default. To disable a tool in proactive mode, set this field to 'false'.
 NOTE: At least one of 'proactive_enabled' or 'reactive_enabled' should be 'true' else the tool will be ignored.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dialogflow_companion_agent#proactive_enabled DialogflowCompanionAgent#proactive_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dialogflow_companion_agent#proactive_enabled | DialogflowCompanionAgent#proactive_enabled}
 
 ---
 
@@ -1209,7 +1211,7 @@ Indicates whether the tool is enabled in reactive mode.
 All tools are disabled in reactive mode by default. To enable a tool in reactive mode, set this field to 'true'.
 NOTE: At least one of 'reactive_enabled' or 'proactive_enabled' should be 'true' else the tool will be ignored. CompanionAgent config will throw an error if any unsupported tool is enabled in reactive mode.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dialogflow_companion_agent#reactive_enabled DialogflowCompanionAgent#reactive_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dialogflow_companion_agent#reactive_enabled | DialogflowCompanionAgent#reactive_enabled}
 
 ---
 
@@ -1247,7 +1249,7 @@ ContextReferenceKey *string
 
 The key of the context reference in ingested context references.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dialogflow_companion_agent#context_reference_key DialogflowCompanionAgent#context_reference_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dialogflow_companion_agent#context_reference_key | DialogflowCompanionAgent#context_reference_key}
 
 ---
 
@@ -1261,7 +1263,7 @@ ParameterName *string
 
 The name of the tool input parameter to override, as defined in the tool's input schema. For example, 'user_email'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dialogflow_companion_agent#parameter_name DialogflowCompanionAgent#parameter_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dialogflow_companion_agent#parameter_name | DialogflowCompanionAgent#parameter_name}
 
 ---
 
@@ -1275,7 +1277,7 @@ FieldPath *string
 
 The path into the JSON object of the latest content ingested under 'context_reference_key' (e.g. 'email' or 'user.email'). If omitted, the entire content under 'context_reference_key' is used. If the path cannot be resolved when the tool is called, the value predicted by the model is used (or omitted if the model did not predict it).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dialogflow_companion_agent#field_path DialogflowCompanionAgent#field_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dialogflow_companion_agent#field_path | DialogflowCompanionAgent#field_path}
 
 ---
 
@@ -1325,8 +1327,8 @@ import "github.com/cdktn-io/cdktn-provider-google-go/dialogflow/v23/dialogflowco
 | <code><a href="#@cdktn/provider-google.dialogflowCompanionAgent.DialogflowCompanionAgentConfig.property.deletionPolicy">DeletionPolicy</a></code> | <code>*string</code> | Whether Terraform will be prevented from destroying the instance. |
 | <code><a href="#@cdktn/provider-google.dialogflowCompanionAgent.DialogflowCompanionAgentConfig.property.description">Description</a></code> | <code>*string</code> | Description for the companion agent. |
 | <code><a href="#@cdktn/provider-google.dialogflowCompanionAgent.DialogflowCompanionAgentConfig.property.displayName">DisplayName</a></code> | <code>*string</code> | Display name for the companion agent. |
-| <code><a href="#@cdktn/provider-google.dialogflowCompanionAgent.DialogflowCompanionAgentConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dialogflow_companion_agent#id DialogflowCompanionAgent#id}. |
-| <code><a href="#@cdktn/provider-google.dialogflowCompanionAgent.DialogflowCompanionAgentConfig.property.project">Project</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dialogflow_companion_agent#project DialogflowCompanionAgent#project}. |
+| <code><a href="#@cdktn/provider-google.dialogflowCompanionAgent.DialogflowCompanionAgentConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dialogflow_companion_agent#id \| DialogflowCompanionAgent#id}. |
+| <code><a href="#@cdktn/provider-google.dialogflowCompanionAgent.DialogflowCompanionAgentConfig.property.project">Project</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dialogflow_companion_agent#project \| DialogflowCompanionAgent#project}. |
 | <code><a href="#@cdktn/provider-google.dialogflowCompanionAgent.DialogflowCompanionAgentConfig.property.skillConfigs">SkillConfigs</a></code> | <code>interface{}</code> | skill_configs block. |
 | <code><a href="#@cdktn/provider-google.dialogflowCompanionAgent.DialogflowCompanionAgentConfig.property.timeouts">Timeouts</a></code> | <code><a href="#@cdktn/provider-google.dialogflowCompanionAgent.DialogflowCompanionAgentTimeouts">DialogflowCompanionAgentTimeouts</a></code> | timeouts block. |
 | <code><a href="#@cdktn/provider-google.dialogflowCompanionAgent.DialogflowCompanionAgentConfig.property.toolsetTools">ToolsetTools</a></code> | <code>interface{}</code> | toolset_tools block. |
@@ -1413,7 +1415,7 @@ CompanionAgentId *string
 
 The ID to use for the companion agent, which will become the final component of the companion agent's resource name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dialogflow_companion_agent#companion_agent_id DialogflowCompanionAgent#companion_agent_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dialogflow_companion_agent#companion_agent_id | DialogflowCompanionAgent#companion_agent_id}
 
 ---
 
@@ -1427,7 +1429,7 @@ Location *string
 
 The location of the companion agent.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dialogflow_companion_agent#location DialogflowCompanionAgent#location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dialogflow_companion_agent#location | DialogflowCompanionAgent#location}
 
 ---
 
@@ -1441,7 +1443,7 @@ CesToolSpecs interface{}
 
 ces_tool_specs block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dialogflow_companion_agent#ces_tool_specs DialogflowCompanionAgent#ces_tool_specs}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dialogflow_companion_agent#ces_tool_specs | DialogflowCompanionAgent#ces_tool_specs}
 
 ---
 
@@ -1462,7 +1464,7 @@ When set to "ABANDON", the command will remove the resource from Terraform
 management without updating or deleting the resource in the API.
 When set to "DELETE", deleting the resource is allowed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dialogflow_companion_agent#deletion_policy DialogflowCompanionAgent#deletion_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dialogflow_companion_agent#deletion_policy | DialogflowCompanionAgent#deletion_policy}
 
 ---
 
@@ -1476,7 +1478,7 @@ Description *string
 
 Description for the companion agent.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dialogflow_companion_agent#description DialogflowCompanionAgent#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dialogflow_companion_agent#description | DialogflowCompanionAgent#description}
 
 ---
 
@@ -1490,7 +1492,7 @@ DisplayName *string
 
 Display name for the companion agent.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dialogflow_companion_agent#display_name DialogflowCompanionAgent#display_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dialogflow_companion_agent#display_name | DialogflowCompanionAgent#display_name}
 
 ---
 
@@ -1502,7 +1504,7 @@ Id *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dialogflow_companion_agent#id DialogflowCompanionAgent#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dialogflow_companion_agent#id | DialogflowCompanionAgent#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1517,7 +1519,7 @@ Project *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dialogflow_companion_agent#project DialogflowCompanionAgent#project}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dialogflow_companion_agent#project | DialogflowCompanionAgent#project}.
 
 ---
 
@@ -1531,7 +1533,7 @@ SkillConfigs interface{}
 
 skill_configs block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dialogflow_companion_agent#skill_configs DialogflowCompanionAgent#skill_configs}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dialogflow_companion_agent#skill_configs | DialogflowCompanionAgent#skill_configs}
 
 ---
 
@@ -1545,7 +1547,7 @@ Timeouts DialogflowCompanionAgentTimeouts
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dialogflow_companion_agent#timeouts DialogflowCompanionAgent#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dialogflow_companion_agent#timeouts | DialogflowCompanionAgent#timeouts}
 
 ---
 
@@ -1559,7 +1561,7 @@ ToolsetTools interface{}
 
 toolset_tools block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dialogflow_companion_agent#toolset_tools DialogflowCompanionAgent#toolset_tools}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dialogflow_companion_agent#toolset_tools | DialogflowCompanionAgent#toolset_tools}
 
 ---
 
@@ -1595,7 +1597,7 @@ GuidanceSkillConfig DialogflowCompanionAgentSkillConfigsGuidanceSkillConfig
 
 guidance_skill_config block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dialogflow_companion_agent#guidance_skill_config DialogflowCompanionAgent#guidance_skill_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dialogflow_companion_agent#guidance_skill_config | DialogflowCompanionAgent#guidance_skill_config}
 
 ---
 
@@ -1609,7 +1611,7 @@ SkillTriggeringEvent *string
 
 The event that should trigger the skill. Possible values: ["END_OF_UTTERANCE", "CUSTOMER_MESSAGE", "AGENT_MESSAGE"].
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dialogflow_companion_agent#skill_triggering_event DialogflowCompanionAgent#skill_triggering_event}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dialogflow_companion_agent#skill_triggering_event | DialogflowCompanionAgent#skill_triggering_event}
 
 ---
 
@@ -1645,7 +1647,7 @@ GuidanceInstructions interface{}
 
 guidance_instructions block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dialogflow_companion_agent#guidance_instructions DialogflowCompanionAgent#guidance_instructions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dialogflow_companion_agent#guidance_instructions | DialogflowCompanionAgent#guidance_instructions}
 
 ---
 
@@ -1659,7 +1661,7 @@ OverarchingGuidance *string
 
 This is specific additional guidance that can be configured by the user.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dialogflow_companion_agent#overarching_guidance DialogflowCompanionAgent#overarching_guidance}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dialogflow_companion_agent#overarching_guidance | DialogflowCompanionAgent#overarching_guidance}
 
 ---
 
@@ -1703,7 +1705,7 @@ Actions interface{}
 
 actions block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dialogflow_companion_agent#actions DialogflowCompanionAgent#actions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dialogflow_companion_agent#actions | DialogflowCompanionAgent#actions}
 
 ---
 
@@ -1717,7 +1719,7 @@ Condition *string
 
 The condition of the instruction.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dialogflow_companion_agent#condition DialogflowCompanionAgent#condition}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dialogflow_companion_agent#condition | DialogflowCompanionAgent#condition}
 
 ---
 
@@ -1731,7 +1733,7 @@ DisableSuggestedReply interface{}
 
 Whether to disable suggested reply generation for this instruction.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dialogflow_companion_agent#disable_suggested_reply DialogflowCompanionAgent#disable_suggested_reply}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dialogflow_companion_agent#disable_suggested_reply | DialogflowCompanionAgent#disable_suggested_reply}
 
 ---
 
@@ -1745,7 +1747,7 @@ DisplayDetails *string
 
 The detailed description of this instruction.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dialogflow_companion_agent#display_details DialogflowCompanionAgent#display_details}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dialogflow_companion_agent#display_details | DialogflowCompanionAgent#display_details}
 
 ---
 
@@ -1759,7 +1761,7 @@ DisplayName *string
 
 Display name for the instruction.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dialogflow_companion_agent#display_name DialogflowCompanionAgent#display_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dialogflow_companion_agent#display_name | DialogflowCompanionAgent#display_name}
 
 ---
 
@@ -1773,7 +1775,7 @@ TriggerEvent *string
 
 Event that triggers the guidance instruction. Possible values: ["END_OF_UTTERANCE", "CUSTOMER_MESSAGE", "AGENT_MESSAGE"].
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dialogflow_companion_agent#trigger_event DialogflowCompanionAgent#trigger_event}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dialogflow_companion_agent#trigger_event | DialogflowCompanionAgent#trigger_event}
 
 ---
 
@@ -1807,7 +1809,7 @@ Description *string
 
 Description of action item.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dialogflow_companion_agent#description DialogflowCompanionAgent#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dialogflow_companion_agent#description | DialogflowCompanionAgent#description}
 
 ---
 
@@ -1829,9 +1831,9 @@ import "github.com/cdktn-io/cdktn-provider-google-go/dialogflow/v23/dialogflowco
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-google.dialogflowCompanionAgent.DialogflowCompanionAgentTimeouts.property.create">Create</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dialogflow_companion_agent#create DialogflowCompanionAgent#create}. |
-| <code><a href="#@cdktn/provider-google.dialogflowCompanionAgent.DialogflowCompanionAgentTimeouts.property.delete">Delete</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dialogflow_companion_agent#delete DialogflowCompanionAgent#delete}. |
-| <code><a href="#@cdktn/provider-google.dialogflowCompanionAgent.DialogflowCompanionAgentTimeouts.property.update">Update</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dialogflow_companion_agent#update DialogflowCompanionAgent#update}. |
+| <code><a href="#@cdktn/provider-google.dialogflowCompanionAgent.DialogflowCompanionAgentTimeouts.property.create">Create</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dialogflow_companion_agent#create \| DialogflowCompanionAgent#create}. |
+| <code><a href="#@cdktn/provider-google.dialogflowCompanionAgent.DialogflowCompanionAgentTimeouts.property.delete">Delete</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dialogflow_companion_agent#delete \| DialogflowCompanionAgent#delete}. |
+| <code><a href="#@cdktn/provider-google.dialogflowCompanionAgent.DialogflowCompanionAgentTimeouts.property.update">Update</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dialogflow_companion_agent#update \| DialogflowCompanionAgent#update}. |
 
 ---
 
@@ -1843,7 +1845,7 @@ Create *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dialogflow_companion_agent#create DialogflowCompanionAgent#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dialogflow_companion_agent#create | DialogflowCompanionAgent#create}.
 
 ---
 
@@ -1855,7 +1857,7 @@ Delete *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dialogflow_companion_agent#delete DialogflowCompanionAgent#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dialogflow_companion_agent#delete | DialogflowCompanionAgent#delete}.
 
 ---
 
@@ -1867,7 +1869,7 @@ Update *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dialogflow_companion_agent#update DialogflowCompanionAgent#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dialogflow_companion_agent#update | DialogflowCompanionAgent#update}.
 
 ---
 
@@ -1911,7 +1913,7 @@ Toolset *string
 
 The name of the toolset to retrieve the schema for. Format: 'projects/{project}/locations/{location}/apps/{app}/toolsets/{toolset}'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dialogflow_companion_agent#toolset DialogflowCompanionAgent#toolset}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dialogflow_companion_agent#toolset | DialogflowCompanionAgent#toolset}
 
 ---
 
@@ -1925,7 +1927,7 @@ ConfirmationRequirement *string
 
 Indicates whether the tool requires human confirmation. Possible values: ["REQUIRED", "NOT_REQUIRED"].
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dialogflow_companion_agent#confirmation_requirement DialogflowCompanionAgent#confirmation_requirement}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dialogflow_companion_agent#confirmation_requirement | DialogflowCompanionAgent#confirmation_requirement}
 
 ---
 
@@ -1939,7 +1941,7 @@ OperationId *string
 
 The 'operationId' field of the OpenAPI endpoint. The 'operationId' must be present in the toolset's definition.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dialogflow_companion_agent#operation_id DialogflowCompanionAgent#operation_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dialogflow_companion_agent#operation_id | DialogflowCompanionAgent#operation_id}
 
 ---
 
@@ -1953,7 +1955,7 @@ ParameterOverrides interface{}
 
 parameter_overrides block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dialogflow_companion_agent#parameter_overrides DialogflowCompanionAgent#parameter_overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dialogflow_companion_agent#parameter_overrides | DialogflowCompanionAgent#parameter_overrides}
 
 ---
 
@@ -1969,7 +1971,7 @@ Indicates whether the toolset tool is enabled in proactive mode.
 
 NOTE: At least one of 'proactive_enabled' or 'reactive_enabled' should be 'true' else the toolset tool will be ignored.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dialogflow_companion_agent#proactive_enabled DialogflowCompanionAgent#proactive_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dialogflow_companion_agent#proactive_enabled | DialogflowCompanionAgent#proactive_enabled}
 
 ---
 
@@ -1985,7 +1987,7 @@ Indicates whether the toolset tool is enabled in reactive mode.
 
 NOTE: At least one of 'reactive_enabled' or 'proactive_enabled' should be 'true' else the toolset tool will be ignored.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dialogflow_companion_agent#reactive_enabled DialogflowCompanionAgent#reactive_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dialogflow_companion_agent#reactive_enabled | DialogflowCompanionAgent#reactive_enabled}
 
 ---
 
@@ -2023,7 +2025,7 @@ ContextReferenceKey *string
 
 The key of the context reference in ingested context references.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dialogflow_companion_agent#context_reference_key DialogflowCompanionAgent#context_reference_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dialogflow_companion_agent#context_reference_key | DialogflowCompanionAgent#context_reference_key}
 
 ---
 
@@ -2037,7 +2039,7 @@ ParameterName *string
 
 The name of the tool input parameter to override, as defined in the tool's input schema. For example, 'user_email'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dialogflow_companion_agent#parameter_name DialogflowCompanionAgent#parameter_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dialogflow_companion_agent#parameter_name | DialogflowCompanionAgent#parameter_name}
 
 ---
 
@@ -2051,13 +2053,15 @@ FieldPath *string
 
 The path into the JSON object of the latest content ingested under 'context_reference_key' (e.g. 'email' or 'user.email'). If omitted, the entire content under 'context_reference_key' is used. If the path cannot be resolved when the tool is called, the value predicted by the model is used (or omitted if the model did not predict it).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dialogflow_companion_agent#field_path DialogflowCompanionAgent#field_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dialogflow_companion_agent#field_path | DialogflowCompanionAgent#field_path}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DialogflowCompanionAgentCesToolSpecsList <a name="DialogflowCompanionAgentCesToolSpecsList" id="@cdktn/provider-google.dialogflowCompanionAgent.DialogflowCompanionAgentCesToolSpecsList"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dialogflowCompanionAgent.DialogflowCompanionAgentCesToolSpecsList.Initializer"></a>
 
@@ -2218,6 +2222,8 @@ func InternalValue() interface{}
 
 
 ### DialogflowCompanionAgentCesToolSpecsOutputReference <a name="DialogflowCompanionAgentCesToolSpecsOutputReference" id="@cdktn/provider-google.dialogflowCompanionAgent.DialogflowCompanionAgentCesToolSpecsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dialogflowCompanionAgent.DialogflowCompanionAgentCesToolSpecsOutputReference.Initializer"></a>
 
@@ -2644,6 +2650,8 @@ func InternalValue() interface{}
 
 ### DialogflowCompanionAgentCesToolSpecsParameterOverridesList <a name="DialogflowCompanionAgentCesToolSpecsParameterOverridesList" id="@cdktn/provider-google.dialogflowCompanionAgent.DialogflowCompanionAgentCesToolSpecsParameterOverridesList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dialogflowCompanionAgent.DialogflowCompanionAgentCesToolSpecsParameterOverridesList.Initializer"></a>
 
 ```go
@@ -2803,6 +2811,8 @@ func InternalValue() interface{}
 
 
 ### DialogflowCompanionAgentCesToolSpecsParameterOverridesOutputReference <a name="DialogflowCompanionAgentCesToolSpecsParameterOverridesOutputReference" id="@cdktn/provider-google.dialogflowCompanionAgent.DialogflowCompanionAgentCesToolSpecsParameterOverridesOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dialogflowCompanionAgent.DialogflowCompanionAgentCesToolSpecsParameterOverridesOutputReference.Initializer"></a>
 
@@ -3144,6 +3154,8 @@ func InternalValue() interface{}
 
 ### DialogflowCompanionAgentSkillConfigsGuidanceSkillConfigGuidanceInstructionsActionsList <a name="DialogflowCompanionAgentSkillConfigsGuidanceSkillConfigGuidanceInstructionsActionsList" id="@cdktn/provider-google.dialogflowCompanionAgent.DialogflowCompanionAgentSkillConfigsGuidanceSkillConfigGuidanceInstructionsActionsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dialogflowCompanionAgent.DialogflowCompanionAgentSkillConfigsGuidanceSkillConfigGuidanceInstructionsActionsList.Initializer"></a>
 
 ```go
@@ -3303,6 +3315,8 @@ func InternalValue() interface{}
 
 
 ### DialogflowCompanionAgentSkillConfigsGuidanceSkillConfigGuidanceInstructionsActionsOutputReference <a name="DialogflowCompanionAgentSkillConfigsGuidanceSkillConfigGuidanceInstructionsActionsOutputReference" id="@cdktn/provider-google.dialogflowCompanionAgent.DialogflowCompanionAgentSkillConfigsGuidanceSkillConfigGuidanceInstructionsActionsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dialogflowCompanionAgent.DialogflowCompanionAgentSkillConfigsGuidanceSkillConfigGuidanceInstructionsActionsOutputReference.Initializer"></a>
 
@@ -3593,6 +3607,8 @@ func InternalValue() interface{}
 
 ### DialogflowCompanionAgentSkillConfigsGuidanceSkillConfigGuidanceInstructionsList <a name="DialogflowCompanionAgentSkillConfigsGuidanceSkillConfigGuidanceInstructionsList" id="@cdktn/provider-google.dialogflowCompanionAgent.DialogflowCompanionAgentSkillConfigsGuidanceSkillConfigGuidanceInstructionsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dialogflowCompanionAgent.DialogflowCompanionAgentSkillConfigsGuidanceSkillConfigGuidanceInstructionsList.Initializer"></a>
 
 ```go
@@ -3752,6 +3768,8 @@ func InternalValue() interface{}
 
 
 ### DialogflowCompanionAgentSkillConfigsGuidanceSkillConfigGuidanceInstructionsOutputReference <a name="DialogflowCompanionAgentSkillConfigsGuidanceSkillConfigGuidanceInstructionsOutputReference" id="@cdktn/provider-google.dialogflowCompanionAgent.DialogflowCompanionAgentSkillConfigsGuidanceSkillConfigGuidanceInstructionsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dialogflowCompanionAgent.DialogflowCompanionAgentSkillConfigsGuidanceSkillConfigGuidanceInstructionsOutputReference.Initializer"></a>
 
@@ -4207,6 +4225,8 @@ func InternalValue() interface{}
 
 ### DialogflowCompanionAgentSkillConfigsGuidanceSkillConfigOutputReference <a name="DialogflowCompanionAgentSkillConfigsGuidanceSkillConfigOutputReference" id="@cdktn/provider-google.dialogflowCompanionAgent.DialogflowCompanionAgentSkillConfigsGuidanceSkillConfigOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dialogflowCompanionAgent.DialogflowCompanionAgentSkillConfigsGuidanceSkillConfigOutputReference.Initializer"></a>
 
 ```go
@@ -4527,6 +4547,8 @@ func InternalValue() DialogflowCompanionAgentSkillConfigsGuidanceSkillConfig
 
 ### DialogflowCompanionAgentSkillConfigsList <a name="DialogflowCompanionAgentSkillConfigsList" id="@cdktn/provider-google.dialogflowCompanionAgent.DialogflowCompanionAgentSkillConfigsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dialogflowCompanionAgent.DialogflowCompanionAgentSkillConfigsList.Initializer"></a>
 
 ```go
@@ -4686,6 +4708,8 @@ func InternalValue() interface{}
 
 
 ### DialogflowCompanionAgentSkillConfigsOutputReference <a name="DialogflowCompanionAgentSkillConfigsOutputReference" id="@cdktn/provider-google.dialogflowCompanionAgent.DialogflowCompanionAgentSkillConfigsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dialogflowCompanionAgent.DialogflowCompanionAgentSkillConfigsOutputReference.Initializer"></a>
 
@@ -5025,6 +5049,8 @@ func InternalValue() interface{}
 
 ### DialogflowCompanionAgentTimeoutsOutputReference <a name="DialogflowCompanionAgentTimeoutsOutputReference" id="@cdktn/provider-google.dialogflowCompanionAgent.DialogflowCompanionAgentTimeoutsOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dialogflowCompanionAgent.DialogflowCompanionAgentTimeoutsOutputReference.Initializer"></a>
 
 ```go
@@ -5361,6 +5387,8 @@ func InternalValue() interface{}
 
 ### DialogflowCompanionAgentToolsetToolsList <a name="DialogflowCompanionAgentToolsetToolsList" id="@cdktn/provider-google.dialogflowCompanionAgent.DialogflowCompanionAgentToolsetToolsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dialogflowCompanionAgent.DialogflowCompanionAgentToolsetToolsList.Initializer"></a>
 
 ```go
@@ -5520,6 +5548,8 @@ func InternalValue() interface{}
 
 
 ### DialogflowCompanionAgentToolsetToolsOutputReference <a name="DialogflowCompanionAgentToolsetToolsOutputReference" id="@cdktn/provider-google.dialogflowCompanionAgent.DialogflowCompanionAgentToolsetToolsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dialogflowCompanionAgent.DialogflowCompanionAgentToolsetToolsOutputReference.Initializer"></a>
 

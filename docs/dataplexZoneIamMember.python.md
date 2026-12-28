@@ -4,7 +4,9 @@
 
 ### DataplexZoneIamMember <a name="DataplexZoneIamMember" id="@cdktn/provider-google.dataplexZoneIamMember.DataplexZoneIamMember"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_zone_iam_member google_dataplex_zone_iam_member}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_zone_iam_member | google_dataplex_zone_iam_member}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataplexZoneIamMember.DataplexZoneIamMember.Initializer"></a>
 
@@ -43,14 +45,14 @@ dataplexZoneIamMember.DataplexZoneIamMember(
 | <code><a href="#@cdktn/provider-google.dataplexZoneIamMember.DataplexZoneIamMember.Initializer.parameter.lifecycle">lifecycle</a></code> | <code>cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google.dataplexZoneIamMember.DataplexZoneIamMember.Initializer.parameter.provider">provider</a></code> | <code>cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google.dataplexZoneIamMember.DataplexZoneIamMember.Initializer.parameter.provisioners">provisioners</a></code> | <code>typing.List[cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-google.dataplexZoneIamMember.DataplexZoneIamMember.Initializer.parameter.dataplexZone">dataplex_zone</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_zone_iam_member#dataplex_zone DataplexZoneIamMember#dataplex_zone}. |
-| <code><a href="#@cdktn/provider-google.dataplexZoneIamMember.DataplexZoneIamMember.Initializer.parameter.lake">lake</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_zone_iam_member#lake DataplexZoneIamMember#lake}. |
-| <code><a href="#@cdktn/provider-google.dataplexZoneIamMember.DataplexZoneIamMember.Initializer.parameter.member">member</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_zone_iam_member#member DataplexZoneIamMember#member}. |
-| <code><a href="#@cdktn/provider-google.dataplexZoneIamMember.DataplexZoneIamMember.Initializer.parameter.role">role</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_zone_iam_member#role DataplexZoneIamMember#role}. |
+| <code><a href="#@cdktn/provider-google.dataplexZoneIamMember.DataplexZoneIamMember.Initializer.parameter.dataplexZone">dataplex_zone</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_zone_iam_member#dataplex_zone \| DataplexZoneIamMember#dataplex_zone}. |
+| <code><a href="#@cdktn/provider-google.dataplexZoneIamMember.DataplexZoneIamMember.Initializer.parameter.lake">lake</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_zone_iam_member#lake \| DataplexZoneIamMember#lake}. |
+| <code><a href="#@cdktn/provider-google.dataplexZoneIamMember.DataplexZoneIamMember.Initializer.parameter.member">member</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_zone_iam_member#member \| DataplexZoneIamMember#member}. |
+| <code><a href="#@cdktn/provider-google.dataplexZoneIamMember.DataplexZoneIamMember.Initializer.parameter.role">role</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_zone_iam_member#role \| DataplexZoneIamMember#role}. |
 | <code><a href="#@cdktn/provider-google.dataplexZoneIamMember.DataplexZoneIamMember.Initializer.parameter.condition">condition</a></code> | <code><a href="#@cdktn/provider-google.dataplexZoneIamMember.DataplexZoneIamMemberCondition">DataplexZoneIamMemberCondition</a></code> | condition block. |
-| <code><a href="#@cdktn/provider-google.dataplexZoneIamMember.DataplexZoneIamMember.Initializer.parameter.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_zone_iam_member#id DataplexZoneIamMember#id}. |
-| <code><a href="#@cdktn/provider-google.dataplexZoneIamMember.DataplexZoneIamMember.Initializer.parameter.location">location</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_zone_iam_member#location DataplexZoneIamMember#location}. |
-| <code><a href="#@cdktn/provider-google.dataplexZoneIamMember.DataplexZoneIamMember.Initializer.parameter.project">project</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_zone_iam_member#project DataplexZoneIamMember#project}. |
+| <code><a href="#@cdktn/provider-google.dataplexZoneIamMember.DataplexZoneIamMember.Initializer.parameter.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_zone_iam_member#id \| DataplexZoneIamMember#id}. |
+| <code><a href="#@cdktn/provider-google.dataplexZoneIamMember.DataplexZoneIamMember.Initializer.parameter.location">location</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_zone_iam_member#location \| DataplexZoneIamMember#location}. |
+| <code><a href="#@cdktn/provider-google.dataplexZoneIamMember.DataplexZoneIamMember.Initializer.parameter.project">project</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_zone_iam_member#project \| DataplexZoneIamMember#project}. |
 
 ---
 
@@ -118,7 +120,7 @@ Must be unique amongst siblings in the same scope
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_zone_iam_member#dataplex_zone DataplexZoneIamMember#dataplex_zone}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_zone_iam_member#dataplex_zone | DataplexZoneIamMember#dataplex_zone}.
 
 ---
 
@@ -126,7 +128,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_zone_iam_member#lake DataplexZoneIamMember#lake}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_zone_iam_member#lake | DataplexZoneIamMember#lake}.
 
 ---
 
@@ -134,7 +136,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_zone_iam_member#member DataplexZoneIamMember#member}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_zone_iam_member#member | DataplexZoneIamMember#member}.
 
 ---
 
@@ -142,7 +144,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_zone_iam_member#role DataplexZoneIamMember#role}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_zone_iam_member#role | DataplexZoneIamMember#role}.
 
 ---
 
@@ -152,7 +154,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 condition block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_zone_iam_member#condition DataplexZoneIamMember#condition}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_zone_iam_member#condition | DataplexZoneIamMember#condition}
 
 ---
 
@@ -160,7 +162,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_zone_iam_member#id DataplexZoneIamMember#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_zone_iam_member#id | DataplexZoneIamMember#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -171,7 +173,7 @@ If you experience problems setting this value it might not be settable. Please t
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_zone_iam_member#location DataplexZoneIamMember#location}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_zone_iam_member#location | DataplexZoneIamMember#location}.
 
 ---
 
@@ -179,7 +181,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_zone_iam_member#project DataplexZoneIamMember#project}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_zone_iam_member#project | DataplexZoneIamMember#project}.
 
 ---
 
@@ -620,7 +622,7 @@ def put_condition(
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_zone_iam_member#expression DataplexZoneIamMember#expression}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_zone_iam_member#expression | DataplexZoneIamMember#expression}.
 
 ---
 
@@ -628,7 +630,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_zone_iam_member#title DataplexZoneIamMember#title}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_zone_iam_member#title | DataplexZoneIamMember#title}.
 
 ---
 
@@ -636,7 +638,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_zone_iam_member#description DataplexZoneIamMember#description}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_zone_iam_member#description | DataplexZoneIamMember#description}.
 
 ---
 
@@ -778,7 +780,7 @@ The construct id used in the generated config for the DataplexZoneIamMember to i
 
 The id of the existing DataplexZoneIamMember that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_zone_iam_member#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_zone_iam_member#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1178,9 +1180,9 @@ dataplexZoneIamMember.DataplexZoneIamMemberCondition(
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-google.dataplexZoneIamMember.DataplexZoneIamMemberCondition.property.expression">expression</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_zone_iam_member#expression DataplexZoneIamMember#expression}. |
-| <code><a href="#@cdktn/provider-google.dataplexZoneIamMember.DataplexZoneIamMemberCondition.property.title">title</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_zone_iam_member#title DataplexZoneIamMember#title}. |
-| <code><a href="#@cdktn/provider-google.dataplexZoneIamMember.DataplexZoneIamMemberCondition.property.description">description</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_zone_iam_member#description DataplexZoneIamMember#description}. |
+| <code><a href="#@cdktn/provider-google.dataplexZoneIamMember.DataplexZoneIamMemberCondition.property.expression">expression</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_zone_iam_member#expression \| DataplexZoneIamMember#expression}. |
+| <code><a href="#@cdktn/provider-google.dataplexZoneIamMember.DataplexZoneIamMemberCondition.property.title">title</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_zone_iam_member#title \| DataplexZoneIamMember#title}. |
+| <code><a href="#@cdktn/provider-google.dataplexZoneIamMember.DataplexZoneIamMemberCondition.property.description">description</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_zone_iam_member#description \| DataplexZoneIamMember#description}. |
 
 ---
 
@@ -1192,7 +1194,7 @@ expression: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_zone_iam_member#expression DataplexZoneIamMember#expression}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_zone_iam_member#expression | DataplexZoneIamMember#expression}.
 
 ---
 
@@ -1204,7 +1206,7 @@ title: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_zone_iam_member#title DataplexZoneIamMember#title}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_zone_iam_member#title | DataplexZoneIamMember#title}.
 
 ---
 
@@ -1216,7 +1218,7 @@ description: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_zone_iam_member#description DataplexZoneIamMember#description}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_zone_iam_member#description | DataplexZoneIamMember#description}.
 
 ---
 
@@ -1257,14 +1259,14 @@ dataplexZoneIamMember.DataplexZoneIamMemberConfig(
 | <code><a href="#@cdktn/provider-google.dataplexZoneIamMember.DataplexZoneIamMemberConfig.property.lifecycle">lifecycle</a></code> | <code>cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google.dataplexZoneIamMember.DataplexZoneIamMemberConfig.property.provider">provider</a></code> | <code>cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google.dataplexZoneIamMember.DataplexZoneIamMemberConfig.property.provisioners">provisioners</a></code> | <code>typing.List[cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-google.dataplexZoneIamMember.DataplexZoneIamMemberConfig.property.dataplexZone">dataplex_zone</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_zone_iam_member#dataplex_zone DataplexZoneIamMember#dataplex_zone}. |
-| <code><a href="#@cdktn/provider-google.dataplexZoneIamMember.DataplexZoneIamMemberConfig.property.lake">lake</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_zone_iam_member#lake DataplexZoneIamMember#lake}. |
-| <code><a href="#@cdktn/provider-google.dataplexZoneIamMember.DataplexZoneIamMemberConfig.property.member">member</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_zone_iam_member#member DataplexZoneIamMember#member}. |
-| <code><a href="#@cdktn/provider-google.dataplexZoneIamMember.DataplexZoneIamMemberConfig.property.role">role</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_zone_iam_member#role DataplexZoneIamMember#role}. |
+| <code><a href="#@cdktn/provider-google.dataplexZoneIamMember.DataplexZoneIamMemberConfig.property.dataplexZone">dataplex_zone</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_zone_iam_member#dataplex_zone \| DataplexZoneIamMember#dataplex_zone}. |
+| <code><a href="#@cdktn/provider-google.dataplexZoneIamMember.DataplexZoneIamMemberConfig.property.lake">lake</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_zone_iam_member#lake \| DataplexZoneIamMember#lake}. |
+| <code><a href="#@cdktn/provider-google.dataplexZoneIamMember.DataplexZoneIamMemberConfig.property.member">member</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_zone_iam_member#member \| DataplexZoneIamMember#member}. |
+| <code><a href="#@cdktn/provider-google.dataplexZoneIamMember.DataplexZoneIamMemberConfig.property.role">role</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_zone_iam_member#role \| DataplexZoneIamMember#role}. |
 | <code><a href="#@cdktn/provider-google.dataplexZoneIamMember.DataplexZoneIamMemberConfig.property.condition">condition</a></code> | <code><a href="#@cdktn/provider-google.dataplexZoneIamMember.DataplexZoneIamMemberCondition">DataplexZoneIamMemberCondition</a></code> | condition block. |
-| <code><a href="#@cdktn/provider-google.dataplexZoneIamMember.DataplexZoneIamMemberConfig.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_zone_iam_member#id DataplexZoneIamMember#id}. |
-| <code><a href="#@cdktn/provider-google.dataplexZoneIamMember.DataplexZoneIamMemberConfig.property.location">location</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_zone_iam_member#location DataplexZoneIamMember#location}. |
-| <code><a href="#@cdktn/provider-google.dataplexZoneIamMember.DataplexZoneIamMemberConfig.property.project">project</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_zone_iam_member#project DataplexZoneIamMember#project}. |
+| <code><a href="#@cdktn/provider-google.dataplexZoneIamMember.DataplexZoneIamMemberConfig.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_zone_iam_member#id \| DataplexZoneIamMember#id}. |
+| <code><a href="#@cdktn/provider-google.dataplexZoneIamMember.DataplexZoneIamMemberConfig.property.location">location</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_zone_iam_member#location \| DataplexZoneIamMember#location}. |
+| <code><a href="#@cdktn/provider-google.dataplexZoneIamMember.DataplexZoneIamMemberConfig.property.project">project</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_zone_iam_member#project \| DataplexZoneIamMember#project}. |
 
 ---
 
@@ -1346,7 +1348,7 @@ dataplex_zone: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_zone_iam_member#dataplex_zone DataplexZoneIamMember#dataplex_zone}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_zone_iam_member#dataplex_zone | DataplexZoneIamMember#dataplex_zone}.
 
 ---
 
@@ -1358,7 +1360,7 @@ lake: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_zone_iam_member#lake DataplexZoneIamMember#lake}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_zone_iam_member#lake | DataplexZoneIamMember#lake}.
 
 ---
 
@@ -1370,7 +1372,7 @@ member: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_zone_iam_member#member DataplexZoneIamMember#member}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_zone_iam_member#member | DataplexZoneIamMember#member}.
 
 ---
 
@@ -1382,7 +1384,7 @@ role: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_zone_iam_member#role DataplexZoneIamMember#role}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_zone_iam_member#role | DataplexZoneIamMember#role}.
 
 ---
 
@@ -1396,7 +1398,7 @@ condition: DataplexZoneIamMemberCondition
 
 condition block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_zone_iam_member#condition DataplexZoneIamMember#condition}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_zone_iam_member#condition | DataplexZoneIamMember#condition}
 
 ---
 
@@ -1408,7 +1410,7 @@ id: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_zone_iam_member#id DataplexZoneIamMember#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_zone_iam_member#id | DataplexZoneIamMember#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1423,7 +1425,7 @@ location: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_zone_iam_member#location DataplexZoneIamMember#location}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_zone_iam_member#location | DataplexZoneIamMember#location}.
 
 ---
 
@@ -1435,13 +1437,15 @@ project: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_zone_iam_member#project DataplexZoneIamMember#project}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_zone_iam_member#project | DataplexZoneIamMember#project}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataplexZoneIamMemberConditionOutputReference <a name="DataplexZoneIamMemberConditionOutputReference" id="@cdktn/provider-google.dataplexZoneIamMember.DataplexZoneIamMemberConditionOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataplexZoneIamMember.DataplexZoneIamMemberConditionOutputReference.Initializer"></a>
 

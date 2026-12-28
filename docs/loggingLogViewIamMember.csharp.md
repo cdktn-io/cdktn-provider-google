@@ -4,7 +4,9 @@
 
 ### LoggingLogViewIamMember <a name="LoggingLogViewIamMember" id="@cdktn/provider-google.loggingLogViewIamMember.LoggingLogViewIamMember"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_log_view_iam_member google_logging_log_view_iam_member}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_log_view_iam_member | google_logging_log_view_iam_member}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.loggingLogViewIamMember.LoggingLogViewIamMember.Initializer"></a>
 
@@ -558,7 +560,7 @@ The construct id used in the generated config for the LoggingLogViewIamMember to
 
 The id of the existing LoggingLogViewIamMember that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_log_view_iam_member#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_log_view_iam_member#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -958,9 +960,9 @@ new LoggingLogViewIamMemberCondition {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-google.loggingLogViewIamMember.LoggingLogViewIamMemberCondition.property.expression">Expression</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_log_view_iam_member#expression LoggingLogViewIamMember#expression}. |
-| <code><a href="#@cdktn/provider-google.loggingLogViewIamMember.LoggingLogViewIamMemberCondition.property.title">Title</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_log_view_iam_member#title LoggingLogViewIamMember#title}. |
-| <code><a href="#@cdktn/provider-google.loggingLogViewIamMember.LoggingLogViewIamMemberCondition.property.description">Description</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_log_view_iam_member#description LoggingLogViewIamMember#description}. |
+| <code><a href="#@cdktn/provider-google.loggingLogViewIamMember.LoggingLogViewIamMemberCondition.property.expression">Expression</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_log_view_iam_member#expression \| LoggingLogViewIamMember#expression}. |
+| <code><a href="#@cdktn/provider-google.loggingLogViewIamMember.LoggingLogViewIamMemberCondition.property.title">Title</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_log_view_iam_member#title \| LoggingLogViewIamMember#title}. |
+| <code><a href="#@cdktn/provider-google.loggingLogViewIamMember.LoggingLogViewIamMemberCondition.property.description">Description</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_log_view_iam_member#description \| LoggingLogViewIamMember#description}. |
 
 ---
 
@@ -972,7 +974,7 @@ public string Expression { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_log_view_iam_member#expression LoggingLogViewIamMember#expression}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_log_view_iam_member#expression | LoggingLogViewIamMember#expression}.
 
 ---
 
@@ -984,7 +986,7 @@ public string Title { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_log_view_iam_member#title LoggingLogViewIamMember#title}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_log_view_iam_member#title | LoggingLogViewIamMember#title}.
 
 ---
 
@@ -996,7 +998,7 @@ public string Description { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_log_view_iam_member#description LoggingLogViewIamMember#description}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_log_view_iam_member#description | LoggingLogViewIamMember#description}.
 
 ---
 
@@ -1037,14 +1039,14 @@ new LoggingLogViewIamMemberConfig {
 | <code><a href="#@cdktn/provider-google.loggingLogViewIamMember.LoggingLogViewIamMemberConfig.property.lifecycle">Lifecycle</a></code> | <code>Io.Cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google.loggingLogViewIamMember.LoggingLogViewIamMemberConfig.property.provider">Provider</a></code> | <code>Io.Cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google.loggingLogViewIamMember.LoggingLogViewIamMemberConfig.property.provisioners">Provisioners</a></code> | <code>Io.Cdktn.FileProvisioner\|Io.Cdktn.LocalExecProvisioner\|Io.Cdktn.RemoteExecProvisioner[]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-google.loggingLogViewIamMember.LoggingLogViewIamMemberConfig.property.bucket">Bucket</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_log_view_iam_member#bucket LoggingLogViewIamMember#bucket}. |
-| <code><a href="#@cdktn/provider-google.loggingLogViewIamMember.LoggingLogViewIamMemberConfig.property.member">Member</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_log_view_iam_member#member LoggingLogViewIamMember#member}. |
-| <code><a href="#@cdktn/provider-google.loggingLogViewIamMember.LoggingLogViewIamMemberConfig.property.name">Name</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_log_view_iam_member#name LoggingLogViewIamMember#name}. |
-| <code><a href="#@cdktn/provider-google.loggingLogViewIamMember.LoggingLogViewIamMemberConfig.property.parent">Parent</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_log_view_iam_member#parent LoggingLogViewIamMember#parent}. |
-| <code><a href="#@cdktn/provider-google.loggingLogViewIamMember.LoggingLogViewIamMemberConfig.property.role">Role</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_log_view_iam_member#role LoggingLogViewIamMember#role}. |
+| <code><a href="#@cdktn/provider-google.loggingLogViewIamMember.LoggingLogViewIamMemberConfig.property.bucket">Bucket</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_log_view_iam_member#bucket \| LoggingLogViewIamMember#bucket}. |
+| <code><a href="#@cdktn/provider-google.loggingLogViewIamMember.LoggingLogViewIamMemberConfig.property.member">Member</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_log_view_iam_member#member \| LoggingLogViewIamMember#member}. |
+| <code><a href="#@cdktn/provider-google.loggingLogViewIamMember.LoggingLogViewIamMemberConfig.property.name">Name</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_log_view_iam_member#name \| LoggingLogViewIamMember#name}. |
+| <code><a href="#@cdktn/provider-google.loggingLogViewIamMember.LoggingLogViewIamMemberConfig.property.parent">Parent</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_log_view_iam_member#parent \| LoggingLogViewIamMember#parent}. |
+| <code><a href="#@cdktn/provider-google.loggingLogViewIamMember.LoggingLogViewIamMemberConfig.property.role">Role</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_log_view_iam_member#role \| LoggingLogViewIamMember#role}. |
 | <code><a href="#@cdktn/provider-google.loggingLogViewIamMember.LoggingLogViewIamMemberConfig.property.condition">Condition</a></code> | <code><a href="#@cdktn/provider-google.loggingLogViewIamMember.LoggingLogViewIamMemberCondition">LoggingLogViewIamMemberCondition</a></code> | condition block. |
-| <code><a href="#@cdktn/provider-google.loggingLogViewIamMember.LoggingLogViewIamMemberConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_log_view_iam_member#id LoggingLogViewIamMember#id}. |
-| <code><a href="#@cdktn/provider-google.loggingLogViewIamMember.LoggingLogViewIamMemberConfig.property.location">Location</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_log_view_iam_member#location LoggingLogViewIamMember#location}. |
+| <code><a href="#@cdktn/provider-google.loggingLogViewIamMember.LoggingLogViewIamMemberConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_log_view_iam_member#id \| LoggingLogViewIamMember#id}. |
+| <code><a href="#@cdktn/provider-google.loggingLogViewIamMember.LoggingLogViewIamMemberConfig.property.location">Location</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_log_view_iam_member#location \| LoggingLogViewIamMember#location}. |
 
 ---
 
@@ -1126,7 +1128,7 @@ public string Bucket { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_log_view_iam_member#bucket LoggingLogViewIamMember#bucket}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_log_view_iam_member#bucket | LoggingLogViewIamMember#bucket}.
 
 ---
 
@@ -1138,7 +1140,7 @@ public string Member { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_log_view_iam_member#member LoggingLogViewIamMember#member}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_log_view_iam_member#member | LoggingLogViewIamMember#member}.
 
 ---
 
@@ -1150,7 +1152,7 @@ public string Name { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_log_view_iam_member#name LoggingLogViewIamMember#name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_log_view_iam_member#name | LoggingLogViewIamMember#name}.
 
 ---
 
@@ -1162,7 +1164,7 @@ public string Parent { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_log_view_iam_member#parent LoggingLogViewIamMember#parent}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_log_view_iam_member#parent | LoggingLogViewIamMember#parent}.
 
 ---
 
@@ -1174,7 +1176,7 @@ public string Role { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_log_view_iam_member#role LoggingLogViewIamMember#role}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_log_view_iam_member#role | LoggingLogViewIamMember#role}.
 
 ---
 
@@ -1188,7 +1190,7 @@ public LoggingLogViewIamMemberCondition Condition { get; set; }
 
 condition block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_log_view_iam_member#condition LoggingLogViewIamMember#condition}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_log_view_iam_member#condition | LoggingLogViewIamMember#condition}
 
 ---
 
@@ -1200,7 +1202,7 @@ public string Id { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_log_view_iam_member#id LoggingLogViewIamMember#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_log_view_iam_member#id | LoggingLogViewIamMember#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1215,13 +1217,15 @@ public string Location { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_log_view_iam_member#location LoggingLogViewIamMember#location}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_log_view_iam_member#location | LoggingLogViewIamMember#location}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### LoggingLogViewIamMemberConditionOutputReference <a name="LoggingLogViewIamMemberConditionOutputReference" id="@cdktn/provider-google.loggingLogViewIamMember.LoggingLogViewIamMemberConditionOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.loggingLogViewIamMember.LoggingLogViewIamMemberConditionOutputReference.Initializer"></a>
 

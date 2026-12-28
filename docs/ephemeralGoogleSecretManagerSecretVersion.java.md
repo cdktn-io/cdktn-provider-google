@@ -4,7 +4,9 @@
 
 ### EphemeralGoogleSecretManagerSecretVersion <a name="EphemeralGoogleSecretManagerSecretVersion" id="@cdktn/provider-google.ephemeralGoogleSecretManagerSecretVersion.EphemeralGoogleSecretManagerSecretVersion"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/ephemeral-resources/secret_manager_secret_version google_secret_manager_secret_version}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformEphemeralResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/ephemeral-resources/secret_manager_secret_version | google_secret_manager_secret_version}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.ephemeralGoogleSecretManagerSecretVersion.EphemeralGoogleSecretManagerSecretVersion.Initializer"></a>
 
@@ -94,7 +96,7 @@ Must be unique amongst siblings in the same scope
 
 The secret to get the secret version for.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/ephemeral-resources/secret_manager_secret_version#secret EphemeralGoogleSecretManagerSecretVersion#secret}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/ephemeral-resources/secret_manager_secret_version#secret | EphemeralGoogleSecretManagerSecretVersion#secret}
 
 ---
 
@@ -104,7 +106,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 If true, the secret data returned will not get base64 decoded. Defaults to false.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/ephemeral-resources/secret_manager_secret_version#is_secret_data_base64 EphemeralGoogleSecretManagerSecretVersion#is_secret_data_base64}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/ephemeral-resources/secret_manager_secret_version#is_secret_data_base64 | EphemeralGoogleSecretManagerSecretVersion#is_secret_data_base64}
 
 ---
 
@@ -114,7 +116,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The project to get the secret version for. If it is not provided, the provider project is used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/ephemeral-resources/secret_manager_secret_version#project EphemeralGoogleSecretManagerSecretVersion#project}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/ephemeral-resources/secret_manager_secret_version#project | EphemeralGoogleSecretManagerSecretVersion#project}
 
 ---
 
@@ -124,7 +126,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The version of the secret to get. If it is not provided, the latest version is retrieved.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/ephemeral-resources/secret_manager_secret_version#version EphemeralGoogleSecretManagerSecretVersion#version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/ephemeral-resources/secret_manager_secret_version#version | EphemeralGoogleSecretManagerSecretVersion#version}
 
 ---
 
@@ -870,7 +872,7 @@ public java.lang.String getSecret();
 
 The secret to get the secret version for.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/ephemeral-resources/secret_manager_secret_version#secret EphemeralGoogleSecretManagerSecretVersion#secret}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/ephemeral-resources/secret_manager_secret_version#secret | EphemeralGoogleSecretManagerSecretVersion#secret}
 
 ---
 
@@ -884,7 +886,7 @@ public java.lang.Boolean|IResolvable getIsSecretDataBase64();
 
 If true, the secret data returned will not get base64 decoded. Defaults to false.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/ephemeral-resources/secret_manager_secret_version#is_secret_data_base64 EphemeralGoogleSecretManagerSecretVersion#is_secret_data_base64}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/ephemeral-resources/secret_manager_secret_version#is_secret_data_base64 | EphemeralGoogleSecretManagerSecretVersion#is_secret_data_base64}
 
 ---
 
@@ -898,7 +900,7 @@ public java.lang.String getProject();
 
 The project to get the secret version for. If it is not provided, the provider project is used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/ephemeral-resources/secret_manager_secret_version#project EphemeralGoogleSecretManagerSecretVersion#project}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/ephemeral-resources/secret_manager_secret_version#project | EphemeralGoogleSecretManagerSecretVersion#project}
 
 ---
 
@@ -912,7 +914,7 @@ public java.lang.String getVersion();
 
 The version of the secret to get. If it is not provided, the latest version is retrieved.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/ephemeral-resources/secret_manager_secret_version#version EphemeralGoogleSecretManagerSecretVersion#version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/ephemeral-resources/secret_manager_secret_version#version | EphemeralGoogleSecretManagerSecretVersion#version}
 
 ---
 

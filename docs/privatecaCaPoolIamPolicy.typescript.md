@@ -4,7 +4,9 @@
 
 ### PrivatecaCaPoolIamPolicy <a name="PrivatecaCaPoolIamPolicy" id="@cdktn/provider-google.privatecaCaPoolIamPolicy.PrivatecaCaPoolIamPolicy"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/privateca_ca_pool_iam_policy google_privateca_ca_pool_iam_policy}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/privateca_ca_pool_iam_policy | google_privateca_ca_pool_iam_policy}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.privatecaCaPoolIamPolicy.PrivatecaCaPoolIamPolicy.Initializer"></a>
 
@@ -545,7 +547,7 @@ The construct id used in the generated config for the PrivatecaCaPoolIamPolicy t
 
 The id of the existing PrivatecaCaPoolIamPolicy that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/privateca_ca_pool_iam_policy#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/privateca_ca_pool_iam_policy#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -882,11 +884,11 @@ const privatecaCaPoolIamPolicyConfig: privatecaCaPoolIamPolicy.PrivatecaCaPoolIa
 | <code><a href="#@cdktn/provider-google.privatecaCaPoolIamPolicy.PrivatecaCaPoolIamPolicyConfig.property.lifecycle">lifecycle</a></code> | <code>cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google.privatecaCaPoolIamPolicy.PrivatecaCaPoolIamPolicyConfig.property.provider">provider</a></code> | <code>cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google.privatecaCaPoolIamPolicy.PrivatecaCaPoolIamPolicyConfig.property.provisioners">provisioners</a></code> | <code>cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner[]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-google.privatecaCaPoolIamPolicy.PrivatecaCaPoolIamPolicyConfig.property.caPool">caPool</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/privateca_ca_pool_iam_policy#ca_pool PrivatecaCaPoolIamPolicy#ca_pool}. |
-| <code><a href="#@cdktn/provider-google.privatecaCaPoolIamPolicy.PrivatecaCaPoolIamPolicyConfig.property.policyData">policyData</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/privateca_ca_pool_iam_policy#policy_data PrivatecaCaPoolIamPolicy#policy_data}. |
-| <code><a href="#@cdktn/provider-google.privatecaCaPoolIamPolicy.PrivatecaCaPoolIamPolicyConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/privateca_ca_pool_iam_policy#id PrivatecaCaPoolIamPolicy#id}. |
-| <code><a href="#@cdktn/provider-google.privatecaCaPoolIamPolicy.PrivatecaCaPoolIamPolicyConfig.property.location">location</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/privateca_ca_pool_iam_policy#location PrivatecaCaPoolIamPolicy#location}. |
-| <code><a href="#@cdktn/provider-google.privatecaCaPoolIamPolicy.PrivatecaCaPoolIamPolicyConfig.property.project">project</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/privateca_ca_pool_iam_policy#project PrivatecaCaPoolIamPolicy#project}. |
+| <code><a href="#@cdktn/provider-google.privatecaCaPoolIamPolicy.PrivatecaCaPoolIamPolicyConfig.property.caPool">caPool</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/privateca_ca_pool_iam_policy#ca_pool \| PrivatecaCaPoolIamPolicy#ca_pool}. |
+| <code><a href="#@cdktn/provider-google.privatecaCaPoolIamPolicy.PrivatecaCaPoolIamPolicyConfig.property.policyData">policyData</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/privateca_ca_pool_iam_policy#policy_data \| PrivatecaCaPoolIamPolicy#policy_data}. |
+| <code><a href="#@cdktn/provider-google.privatecaCaPoolIamPolicy.PrivatecaCaPoolIamPolicyConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/privateca_ca_pool_iam_policy#id \| PrivatecaCaPoolIamPolicy#id}. |
+| <code><a href="#@cdktn/provider-google.privatecaCaPoolIamPolicy.PrivatecaCaPoolIamPolicyConfig.property.location">location</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/privateca_ca_pool_iam_policy#location \| PrivatecaCaPoolIamPolicy#location}. |
+| <code><a href="#@cdktn/provider-google.privatecaCaPoolIamPolicy.PrivatecaCaPoolIamPolicyConfig.property.project">project</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/privateca_ca_pool_iam_policy#project \| PrivatecaCaPoolIamPolicy#project}. |
 
 ---
 
@@ -968,7 +970,7 @@ public readonly caPool: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/privateca_ca_pool_iam_policy#ca_pool PrivatecaCaPoolIamPolicy#ca_pool}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/privateca_ca_pool_iam_policy#ca_pool | PrivatecaCaPoolIamPolicy#ca_pool}.
 
 ---
 
@@ -980,7 +982,7 @@ public readonly policyData: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/privateca_ca_pool_iam_policy#policy_data PrivatecaCaPoolIamPolicy#policy_data}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/privateca_ca_pool_iam_policy#policy_data | PrivatecaCaPoolIamPolicy#policy_data}.
 
 ---
 
@@ -992,7 +994,7 @@ public readonly id: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/privateca_ca_pool_iam_policy#id PrivatecaCaPoolIamPolicy#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/privateca_ca_pool_iam_policy#id | PrivatecaCaPoolIamPolicy#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1007,7 +1009,7 @@ public readonly location: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/privateca_ca_pool_iam_policy#location PrivatecaCaPoolIamPolicy#location}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/privateca_ca_pool_iam_policy#location | PrivatecaCaPoolIamPolicy#location}.
 
 ---
 
@@ -1019,7 +1021,7 @@ public readonly project: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/privateca_ca_pool_iam_policy#project PrivatecaCaPoolIamPolicy#project}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/privateca_ca_pool_iam_policy#project | PrivatecaCaPoolIamPolicy#project}.
 
 ---
 

@@ -4,7 +4,9 @@
 
 ### GeminiGibqObservabilitySettingBinding <a name="GeminiGibqObservabilitySettingBinding" id="@cdktn/provider-google.geminiGibqObservabilitySettingBinding.GeminiGibqObservabilitySettingBinding"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/gemini_gibq_observability_setting_binding google_gemini_gibq_observability_setting_binding}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/gemini_gibq_observability_setting_binding | google_gemini_gibq_observability_setting_binding}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.geminiGibqObservabilitySettingBinding.GeminiGibqObservabilitySettingBinding.Initializer"></a>
 
@@ -49,11 +51,11 @@ geminiGibqObservabilitySettingBinding.GeminiGibqObservabilitySettingBinding(
 | <code><a href="#@cdktn/provider-google.geminiGibqObservabilitySettingBinding.GeminiGibqObservabilitySettingBinding.Initializer.parameter.settingBindingId">setting_binding_id</a></code> | <code>str</code> | Id of the setting binding. |
 | <code><a href="#@cdktn/provider-google.geminiGibqObservabilitySettingBinding.GeminiGibqObservabilitySettingBinding.Initializer.parameter.target">target</a></code> | <code>str</code> | Target of the binding. |
 | <code><a href="#@cdktn/provider-google.geminiGibqObservabilitySettingBinding.GeminiGibqObservabilitySettingBinding.Initializer.parameter.deletionPolicy">deletion_policy</a></code> | <code>str</code> | Whether Terraform will be prevented from destroying the instance. |
-| <code><a href="#@cdktn/provider-google.geminiGibqObservabilitySettingBinding.GeminiGibqObservabilitySettingBinding.Initializer.parameter.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/gemini_gibq_observability_setting_binding#id GeminiGibqObservabilitySettingBinding#id}. |
+| <code><a href="#@cdktn/provider-google.geminiGibqObservabilitySettingBinding.GeminiGibqObservabilitySettingBinding.Initializer.parameter.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/gemini_gibq_observability_setting_binding#id \| GeminiGibqObservabilitySettingBinding#id}. |
 | <code><a href="#@cdktn/provider-google.geminiGibqObservabilitySettingBinding.GeminiGibqObservabilitySettingBinding.Initializer.parameter.labels">labels</a></code> | <code>typing.Mapping[str]</code> | Labels as key value pairs. |
 | <code><a href="#@cdktn/provider-google.geminiGibqObservabilitySettingBinding.GeminiGibqObservabilitySettingBinding.Initializer.parameter.location">location</a></code> | <code>str</code> | Resource ID segment making up resource 'name'. It identifies the resource within its parent collection as described in https://google.aip.dev/122. |
 | <code><a href="#@cdktn/provider-google.geminiGibqObservabilitySettingBinding.GeminiGibqObservabilitySettingBinding.Initializer.parameter.product">product</a></code> | <code>str</code> | Product type of the setting binding. Values include GEMINI_IN_BIGQUERY, GEMINI_CLOUD_ASSIST, etc. See [product reference](https://cloud.google.com/gemini/docs/api/reference/rest/v1/projects.locations.gibqObservabilitySettings.settingBindings) for a complete list. |
-| <code><a href="#@cdktn/provider-google.geminiGibqObservabilitySettingBinding.GeminiGibqObservabilitySettingBinding.Initializer.parameter.project">project</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/gemini_gibq_observability_setting_binding#project GeminiGibqObservabilitySettingBinding#project}. |
+| <code><a href="#@cdktn/provider-google.geminiGibqObservabilitySettingBinding.GeminiGibqObservabilitySettingBinding.Initializer.parameter.project">project</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/gemini_gibq_observability_setting_binding#project \| GeminiGibqObservabilitySettingBinding#project}. |
 | <code><a href="#@cdktn/provider-google.geminiGibqObservabilitySettingBinding.GeminiGibqObservabilitySettingBinding.Initializer.parameter.timeouts">timeouts</a></code> | <code><a href="#@cdktn/provider-google.geminiGibqObservabilitySettingBinding.GeminiGibqObservabilitySettingBindingTimeouts">GeminiGibqObservabilitySettingBindingTimeouts</a></code> | timeouts block. |
 
 ---
@@ -124,7 +126,7 @@ Must be unique amongst siblings in the same scope
 
 Resource ID segment making up resource 'name'. It identifies the resource within its parent collection as described in https://google.aip.dev/122.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/gemini_gibq_observability_setting_binding#gibq_observability_setting_id GeminiGibqObservabilitySettingBinding#gibq_observability_setting_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/gemini_gibq_observability_setting_binding#gibq_observability_setting_id | GeminiGibqObservabilitySettingBinding#gibq_observability_setting_id}
 
 ---
 
@@ -134,7 +136,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Id of the setting binding.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/gemini_gibq_observability_setting_binding#setting_binding_id GeminiGibqObservabilitySettingBinding#setting_binding_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/gemini_gibq_observability_setting_binding#setting_binding_id | GeminiGibqObservabilitySettingBinding#setting_binding_id}
 
 ---
 
@@ -144,7 +146,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Target of the binding.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/gemini_gibq_observability_setting_binding#target GeminiGibqObservabilitySettingBinding#target}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/gemini_gibq_observability_setting_binding#target | GeminiGibqObservabilitySettingBinding#target}
 
 ---
 
@@ -161,7 +163,7 @@ When set to "ABANDON", the command will remove the resource from Terraform
 management without updating or deleting the resource in the API.
 When set to "DELETE", deleting the resource is allowed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/gemini_gibq_observability_setting_binding#deletion_policy GeminiGibqObservabilitySettingBinding#deletion_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/gemini_gibq_observability_setting_binding#deletion_policy | GeminiGibqObservabilitySettingBinding#deletion_policy}
 
 ---
 
@@ -169,7 +171,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/gemini_gibq_observability_setting_binding#id GeminiGibqObservabilitySettingBinding#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/gemini_gibq_observability_setting_binding#id | GeminiGibqObservabilitySettingBinding#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -185,7 +187,7 @@ Labels as key value pairs.
 **Note**: This field is non-authoritative, and will only manage the labels present in your configuration.
 Please refer to the field 'effective_labels' for all of the labels present on the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/gemini_gibq_observability_setting_binding#labels GeminiGibqObservabilitySettingBinding#labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/gemini_gibq_observability_setting_binding#labels | GeminiGibqObservabilitySettingBinding#labels}
 
 ---
 
@@ -195,7 +197,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Resource ID segment making up resource 'name'. It identifies the resource within its parent collection as described in https://google.aip.dev/122.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/gemini_gibq_observability_setting_binding#location GeminiGibqObservabilitySettingBinding#location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/gemini_gibq_observability_setting_binding#location | GeminiGibqObservabilitySettingBinding#location}
 
 ---
 
@@ -205,7 +207,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Product type of the setting binding. Values include GEMINI_IN_BIGQUERY, GEMINI_CLOUD_ASSIST, etc. See [product reference](https://cloud.google.com/gemini/docs/api/reference/rest/v1/projects.locations.gibqObservabilitySettings.settingBindings) for a complete list.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/gemini_gibq_observability_setting_binding#product GeminiGibqObservabilitySettingBinding#product}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/gemini_gibq_observability_setting_binding#product | GeminiGibqObservabilitySettingBinding#product}
 
 ---
 
@@ -213,7 +215,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/gemini_gibq_observability_setting_binding#project GeminiGibqObservabilitySettingBinding#project}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/gemini_gibq_observability_setting_binding#project | GeminiGibqObservabilitySettingBinding#project}.
 
 ---
 
@@ -223,7 +225,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/gemini_gibq_observability_setting_binding#timeouts GeminiGibqObservabilitySettingBinding#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/gemini_gibq_observability_setting_binding#timeouts | GeminiGibqObservabilitySettingBinding#timeouts}
 
 ---
 
@@ -667,7 +669,7 @@ def put_timeouts(
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/gemini_gibq_observability_setting_binding#create GeminiGibqObservabilitySettingBinding#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/gemini_gibq_observability_setting_binding#create | GeminiGibqObservabilitySettingBinding#create}.
 
 ---
 
@@ -675,7 +677,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/gemini_gibq_observability_setting_binding#delete GeminiGibqObservabilitySettingBinding#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/gemini_gibq_observability_setting_binding#delete | GeminiGibqObservabilitySettingBinding#delete}.
 
 ---
 
@@ -683,7 +685,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/gemini_gibq_observability_setting_binding#update GeminiGibqObservabilitySettingBinding#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/gemini_gibq_observability_setting_binding#update | GeminiGibqObservabilitySettingBinding#update}.
 
 ---
 
@@ -843,7 +845,7 @@ The construct id used in the generated config for the GeminiGibqObservabilitySet
 
 The id of the existing GeminiGibqObservabilitySettingBinding that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/gemini_gibq_observability_setting_binding#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/gemini_gibq_observability_setting_binding#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1356,11 +1358,11 @@ geminiGibqObservabilitySettingBinding.GeminiGibqObservabilitySettingBindingConfi
 | <code><a href="#@cdktn/provider-google.geminiGibqObservabilitySettingBinding.GeminiGibqObservabilitySettingBindingConfig.property.settingBindingId">setting_binding_id</a></code> | <code>str</code> | Id of the setting binding. |
 | <code><a href="#@cdktn/provider-google.geminiGibqObservabilitySettingBinding.GeminiGibqObservabilitySettingBindingConfig.property.target">target</a></code> | <code>str</code> | Target of the binding. |
 | <code><a href="#@cdktn/provider-google.geminiGibqObservabilitySettingBinding.GeminiGibqObservabilitySettingBindingConfig.property.deletionPolicy">deletion_policy</a></code> | <code>str</code> | Whether Terraform will be prevented from destroying the instance. |
-| <code><a href="#@cdktn/provider-google.geminiGibqObservabilitySettingBinding.GeminiGibqObservabilitySettingBindingConfig.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/gemini_gibq_observability_setting_binding#id GeminiGibqObservabilitySettingBinding#id}. |
+| <code><a href="#@cdktn/provider-google.geminiGibqObservabilitySettingBinding.GeminiGibqObservabilitySettingBindingConfig.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/gemini_gibq_observability_setting_binding#id \| GeminiGibqObservabilitySettingBinding#id}. |
 | <code><a href="#@cdktn/provider-google.geminiGibqObservabilitySettingBinding.GeminiGibqObservabilitySettingBindingConfig.property.labels">labels</a></code> | <code>typing.Mapping[str]</code> | Labels as key value pairs. |
 | <code><a href="#@cdktn/provider-google.geminiGibqObservabilitySettingBinding.GeminiGibqObservabilitySettingBindingConfig.property.location">location</a></code> | <code>str</code> | Resource ID segment making up resource 'name'. It identifies the resource within its parent collection as described in https://google.aip.dev/122. |
 | <code><a href="#@cdktn/provider-google.geminiGibqObservabilitySettingBinding.GeminiGibqObservabilitySettingBindingConfig.property.product">product</a></code> | <code>str</code> | Product type of the setting binding. Values include GEMINI_IN_BIGQUERY, GEMINI_CLOUD_ASSIST, etc. See [product reference](https://cloud.google.com/gemini/docs/api/reference/rest/v1/projects.locations.gibqObservabilitySettings.settingBindings) for a complete list. |
-| <code><a href="#@cdktn/provider-google.geminiGibqObservabilitySettingBinding.GeminiGibqObservabilitySettingBindingConfig.property.project">project</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/gemini_gibq_observability_setting_binding#project GeminiGibqObservabilitySettingBinding#project}. |
+| <code><a href="#@cdktn/provider-google.geminiGibqObservabilitySettingBinding.GeminiGibqObservabilitySettingBindingConfig.property.project">project</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/gemini_gibq_observability_setting_binding#project \| GeminiGibqObservabilitySettingBinding#project}. |
 | <code><a href="#@cdktn/provider-google.geminiGibqObservabilitySettingBinding.GeminiGibqObservabilitySettingBindingConfig.property.timeouts">timeouts</a></code> | <code><a href="#@cdktn/provider-google.geminiGibqObservabilitySettingBinding.GeminiGibqObservabilitySettingBindingTimeouts">GeminiGibqObservabilitySettingBindingTimeouts</a></code> | timeouts block. |
 
 ---
@@ -1445,7 +1447,7 @@ gibq_observability_setting_id: str
 
 Resource ID segment making up resource 'name'. It identifies the resource within its parent collection as described in https://google.aip.dev/122.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/gemini_gibq_observability_setting_binding#gibq_observability_setting_id GeminiGibqObservabilitySettingBinding#gibq_observability_setting_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/gemini_gibq_observability_setting_binding#gibq_observability_setting_id | GeminiGibqObservabilitySettingBinding#gibq_observability_setting_id}
 
 ---
 
@@ -1459,7 +1461,7 @@ setting_binding_id: str
 
 Id of the setting binding.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/gemini_gibq_observability_setting_binding#setting_binding_id GeminiGibqObservabilitySettingBinding#setting_binding_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/gemini_gibq_observability_setting_binding#setting_binding_id | GeminiGibqObservabilitySettingBinding#setting_binding_id}
 
 ---
 
@@ -1473,7 +1475,7 @@ target: str
 
 Target of the binding.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/gemini_gibq_observability_setting_binding#target GeminiGibqObservabilitySettingBinding#target}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/gemini_gibq_observability_setting_binding#target | GeminiGibqObservabilitySettingBinding#target}
 
 ---
 
@@ -1494,7 +1496,7 @@ When set to "ABANDON", the command will remove the resource from Terraform
 management without updating or deleting the resource in the API.
 When set to "DELETE", deleting the resource is allowed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/gemini_gibq_observability_setting_binding#deletion_policy GeminiGibqObservabilitySettingBinding#deletion_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/gemini_gibq_observability_setting_binding#deletion_policy | GeminiGibqObservabilitySettingBinding#deletion_policy}
 
 ---
 
@@ -1506,7 +1508,7 @@ id: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/gemini_gibq_observability_setting_binding#id GeminiGibqObservabilitySettingBinding#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/gemini_gibq_observability_setting_binding#id | GeminiGibqObservabilitySettingBinding#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1526,7 +1528,7 @@ Labels as key value pairs.
 **Note**: This field is non-authoritative, and will only manage the labels present in your configuration.
 Please refer to the field 'effective_labels' for all of the labels present on the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/gemini_gibq_observability_setting_binding#labels GeminiGibqObservabilitySettingBinding#labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/gemini_gibq_observability_setting_binding#labels | GeminiGibqObservabilitySettingBinding#labels}
 
 ---
 
@@ -1540,7 +1542,7 @@ location: str
 
 Resource ID segment making up resource 'name'. It identifies the resource within its parent collection as described in https://google.aip.dev/122.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/gemini_gibq_observability_setting_binding#location GeminiGibqObservabilitySettingBinding#location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/gemini_gibq_observability_setting_binding#location | GeminiGibqObservabilitySettingBinding#location}
 
 ---
 
@@ -1554,7 +1556,7 @@ product: str
 
 Product type of the setting binding. Values include GEMINI_IN_BIGQUERY, GEMINI_CLOUD_ASSIST, etc. See [product reference](https://cloud.google.com/gemini/docs/api/reference/rest/v1/projects.locations.gibqObservabilitySettings.settingBindings) for a complete list.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/gemini_gibq_observability_setting_binding#product GeminiGibqObservabilitySettingBinding#product}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/gemini_gibq_observability_setting_binding#product | GeminiGibqObservabilitySettingBinding#product}
 
 ---
 
@@ -1566,7 +1568,7 @@ project: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/gemini_gibq_observability_setting_binding#project GeminiGibqObservabilitySettingBinding#project}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/gemini_gibq_observability_setting_binding#project | GeminiGibqObservabilitySettingBinding#project}.
 
 ---
 
@@ -1580,7 +1582,7 @@ timeouts: GeminiGibqObservabilitySettingBindingTimeouts
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/gemini_gibq_observability_setting_binding#timeouts GeminiGibqObservabilitySettingBinding#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/gemini_gibq_observability_setting_binding#timeouts | GeminiGibqObservabilitySettingBinding#timeouts}
 
 ---
 
@@ -1602,9 +1604,9 @@ geminiGibqObservabilitySettingBinding.GeminiGibqObservabilitySettingBindingTimeo
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-google.geminiGibqObservabilitySettingBinding.GeminiGibqObservabilitySettingBindingTimeouts.property.create">create</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/gemini_gibq_observability_setting_binding#create GeminiGibqObservabilitySettingBinding#create}. |
-| <code><a href="#@cdktn/provider-google.geminiGibqObservabilitySettingBinding.GeminiGibqObservabilitySettingBindingTimeouts.property.delete">delete</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/gemini_gibq_observability_setting_binding#delete GeminiGibqObservabilitySettingBinding#delete}. |
-| <code><a href="#@cdktn/provider-google.geminiGibqObservabilitySettingBinding.GeminiGibqObservabilitySettingBindingTimeouts.property.update">update</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/gemini_gibq_observability_setting_binding#update GeminiGibqObservabilitySettingBinding#update}. |
+| <code><a href="#@cdktn/provider-google.geminiGibqObservabilitySettingBinding.GeminiGibqObservabilitySettingBindingTimeouts.property.create">create</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/gemini_gibq_observability_setting_binding#create \| GeminiGibqObservabilitySettingBinding#create}. |
+| <code><a href="#@cdktn/provider-google.geminiGibqObservabilitySettingBinding.GeminiGibqObservabilitySettingBindingTimeouts.property.delete">delete</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/gemini_gibq_observability_setting_binding#delete \| GeminiGibqObservabilitySettingBinding#delete}. |
+| <code><a href="#@cdktn/provider-google.geminiGibqObservabilitySettingBinding.GeminiGibqObservabilitySettingBindingTimeouts.property.update">update</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/gemini_gibq_observability_setting_binding#update \| GeminiGibqObservabilitySettingBinding#update}. |
 
 ---
 
@@ -1616,7 +1618,7 @@ create: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/gemini_gibq_observability_setting_binding#create GeminiGibqObservabilitySettingBinding#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/gemini_gibq_observability_setting_binding#create | GeminiGibqObservabilitySettingBinding#create}.
 
 ---
 
@@ -1628,7 +1630,7 @@ delete: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/gemini_gibq_observability_setting_binding#delete GeminiGibqObservabilitySettingBinding#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/gemini_gibq_observability_setting_binding#delete | GeminiGibqObservabilitySettingBinding#delete}.
 
 ---
 
@@ -1640,13 +1642,15 @@ update: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/gemini_gibq_observability_setting_binding#update GeminiGibqObservabilitySettingBinding#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/gemini_gibq_observability_setting_binding#update | GeminiGibqObservabilitySettingBinding#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### GeminiGibqObservabilitySettingBindingTimeoutsOutputReference <a name="GeminiGibqObservabilitySettingBindingTimeoutsOutputReference" id="@cdktn/provider-google.geminiGibqObservabilitySettingBinding.GeminiGibqObservabilitySettingBindingTimeoutsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.geminiGibqObservabilitySettingBinding.GeminiGibqObservabilitySettingBindingTimeoutsOutputReference.Initializer"></a>
 

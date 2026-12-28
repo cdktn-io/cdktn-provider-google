@@ -4,7 +4,9 @@
 
 ### EphemeralGoogleServiceAccountAccessToken <a name="EphemeralGoogleServiceAccountAccessToken" id="@cdktn/provider-google.ephemeralGoogleServiceAccountAccessToken.EphemeralGoogleServiceAccountAccessToken"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/ephemeral-resources/service_account_access_token google_service_account_access_token}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformEphemeralResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/ephemeral-resources/service_account_access_token | google_service_account_access_token}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.ephemeralGoogleServiceAccountAccessToken.EphemeralGoogleServiceAccountAccessToken.Initializer"></a>
 
@@ -96,7 +98,7 @@ Must be unique amongst siblings in the same scope
 
 The scopes the new credential should have (e.g. `['cloud-platform']`).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/ephemeral-resources/service_account_access_token#scopes EphemeralGoogleServiceAccountAccessToken#scopes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/ephemeral-resources/service_account_access_token#scopes | EphemeralGoogleServiceAccountAccessToken#scopes}
 
 ---
 
@@ -106,7 +108,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The service account to impersonate (e.g. `service_B@your-project-id.iam.gserviceaccount.com`).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/ephemeral-resources/service_account_access_token#target_service_account EphemeralGoogleServiceAccountAccessToken#target_service_account}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/ephemeral-resources/service_account_access_token#target_service_account | EphemeralGoogleServiceAccountAccessToken#target_service_account}
 
 ---
 
@@ -116,7 +118,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Delegate chain of approvals needed to perform full impersonation. Specify the fully qualified service account name.  (e.g. `['projects/-/serviceAccounts/delegate-svc-account@project-id.iam.gserviceaccount.com']`).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/ephemeral-resources/service_account_access_token#delegates EphemeralGoogleServiceAccountAccessToken#delegates}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/ephemeral-resources/service_account_access_token#delegates | EphemeralGoogleServiceAccountAccessToken#delegates}
 
 ---
 
@@ -126,7 +128,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Lifetime of the impersonated token (defaults to its max: `3600s`).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/ephemeral-resources/service_account_access_token#lifetime EphemeralGoogleServiceAccountAccessToken#lifetime}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/ephemeral-resources/service_account_access_token#lifetime | EphemeralGoogleServiceAccountAccessToken#lifetime}
 
 ---
 
@@ -856,7 +858,7 @@ scopes: typing.List[str]
 
 The scopes the new credential should have (e.g. `['cloud-platform']`).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/ephemeral-resources/service_account_access_token#scopes EphemeralGoogleServiceAccountAccessToken#scopes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/ephemeral-resources/service_account_access_token#scopes | EphemeralGoogleServiceAccountAccessToken#scopes}
 
 ---
 
@@ -870,7 +872,7 @@ target_service_account: str
 
 The service account to impersonate (e.g. `service_B@your-project-id.iam.gserviceaccount.com`).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/ephemeral-resources/service_account_access_token#target_service_account EphemeralGoogleServiceAccountAccessToken#target_service_account}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/ephemeral-resources/service_account_access_token#target_service_account | EphemeralGoogleServiceAccountAccessToken#target_service_account}
 
 ---
 
@@ -884,7 +886,7 @@ delegates: typing.List[str]
 
 Delegate chain of approvals needed to perform full impersonation. Specify the fully qualified service account name.  (e.g. `['projects/-/serviceAccounts/delegate-svc-account@project-id.iam.gserviceaccount.com']`).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/ephemeral-resources/service_account_access_token#delegates EphemeralGoogleServiceAccountAccessToken#delegates}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/ephemeral-resources/service_account_access_token#delegates | EphemeralGoogleServiceAccountAccessToken#delegates}
 
 ---
 
@@ -898,7 +900,7 @@ lifetime: str
 
 Lifetime of the impersonated token (defaults to its max: `3600s`).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/ephemeral-resources/service_account_access_token#lifetime EphemeralGoogleServiceAccountAccessToken#lifetime}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/ephemeral-resources/service_account_access_token#lifetime | EphemeralGoogleServiceAccountAccessToken#lifetime}
 
 ---
 

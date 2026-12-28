@@ -4,7 +4,9 @@
 
 ### CesAppVersion <a name="CesAppVersion" id="@cdktn/provider-google.cesAppVersion.CesAppVersion"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/ces_app_version google_ces_app_version}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/ces_app_version | google_ces_app_version}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersion.Initializer"></a>
 
@@ -50,8 +52,8 @@ cesAppVersion.CesAppVersion(
 | <code><a href="#@cdktn/provider-google.cesAppVersion.CesAppVersion.Initializer.parameter.deletionPolicy">deletion_policy</a></code> | <code>str</code> | Whether Terraform will be prevented from destroying the instance. |
 | <code><a href="#@cdktn/provider-google.cesAppVersion.CesAppVersion.Initializer.parameter.description">description</a></code> | <code>str</code> | The description of the app version. |
 | <code><a href="#@cdktn/provider-google.cesAppVersion.CesAppVersion.Initializer.parameter.displayName">display_name</a></code> | <code>str</code> | The display name of the app version. |
-| <code><a href="#@cdktn/provider-google.cesAppVersion.CesAppVersion.Initializer.parameter.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/ces_app_version#id CesAppVersion#id}. |
-| <code><a href="#@cdktn/provider-google.cesAppVersion.CesAppVersion.Initializer.parameter.project">project</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/ces_app_version#project CesAppVersion#project}. |
+| <code><a href="#@cdktn/provider-google.cesAppVersion.CesAppVersion.Initializer.parameter.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/ces_app_version#id \| CesAppVersion#id}. |
+| <code><a href="#@cdktn/provider-google.cesAppVersion.CesAppVersion.Initializer.parameter.project">project</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/ces_app_version#project \| CesAppVersion#project}. |
 | <code><a href="#@cdktn/provider-google.cesAppVersion.CesAppVersion.Initializer.parameter.timeouts">timeouts</a></code> | <code><a href="#@cdktn/provider-google.cesAppVersion.CesAppVersionTimeouts">CesAppVersionTimeouts</a></code> | timeouts block. |
 
 ---
@@ -122,7 +124,7 @@ Must be unique amongst siblings in the same scope
 
 Resource ID segment making up resource 'name'. It identifies the resource within its parent collection as described in https://google.aip.dev/122.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/ces_app_version#app CesAppVersion#app}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/ces_app_version#app | CesAppVersion#app}
 
 ---
 
@@ -135,7 +137,7 @@ The ID to use for the app version, which will become the final component of the 
 If not provided, a unique ID will be
 automatically assigned for the app version.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/ces_app_version#app_version_id CesAppVersion#app_version_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/ces_app_version#app_version_id | CesAppVersion#app_version_id}
 
 ---
 
@@ -145,7 +147,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Resource ID segment making up resource 'name'. It identifies the resource within its parent collection as described in https://google.aip.dev/122.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/ces_app_version#location CesAppVersion#location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/ces_app_version#location | CesAppVersion#location}
 
 ---
 
@@ -162,7 +164,7 @@ When set to "ABANDON", the command will remove the resource from Terraform
 management without updating or deleting the resource in the API.
 When set to "DELETE", deleting the resource is allowed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/ces_app_version#deletion_policy CesAppVersion#deletion_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/ces_app_version#deletion_policy | CesAppVersion#deletion_policy}
 
 ---
 
@@ -172,7 +174,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The description of the app version.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/ces_app_version#description CesAppVersion#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/ces_app_version#description | CesAppVersion#description}
 
 ---
 
@@ -182,7 +184,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The display name of the app version.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/ces_app_version#display_name CesAppVersion#display_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/ces_app_version#display_name | CesAppVersion#display_name}
 
 ---
 
@@ -190,7 +192,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/ces_app_version#id CesAppVersion#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/ces_app_version#id | CesAppVersion#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -201,7 +203,7 @@ If you experience problems setting this value it might not be settable. Please t
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/ces_app_version#project CesAppVersion#project}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/ces_app_version#project | CesAppVersion#project}.
 
 ---
 
@@ -211,7 +213,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/ces_app_version#timeouts CesAppVersion#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/ces_app_version#timeouts | CesAppVersion#timeouts}
 
 ---
 
@@ -653,7 +655,7 @@ def put_timeouts(
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/ces_app_version#create CesAppVersion#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/ces_app_version#create | CesAppVersion#create}.
 
 ---
 
@@ -661,7 +663,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/ces_app_version#delete CesAppVersion#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/ces_app_version#delete | CesAppVersion#delete}.
 
 ---
 
@@ -815,7 +817,7 @@ The construct id used in the generated config for the CesAppVersion to import.
 
 The id of the existing CesAppVersion that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/ces_app_version#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/ces_app_version#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1307,8 +1309,8 @@ cesAppVersion.CesAppVersionConfig(
 | <code><a href="#@cdktn/provider-google.cesAppVersion.CesAppVersionConfig.property.deletionPolicy">deletion_policy</a></code> | <code>str</code> | Whether Terraform will be prevented from destroying the instance. |
 | <code><a href="#@cdktn/provider-google.cesAppVersion.CesAppVersionConfig.property.description">description</a></code> | <code>str</code> | The description of the app version. |
 | <code><a href="#@cdktn/provider-google.cesAppVersion.CesAppVersionConfig.property.displayName">display_name</a></code> | <code>str</code> | The display name of the app version. |
-| <code><a href="#@cdktn/provider-google.cesAppVersion.CesAppVersionConfig.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/ces_app_version#id CesAppVersion#id}. |
-| <code><a href="#@cdktn/provider-google.cesAppVersion.CesAppVersionConfig.property.project">project</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/ces_app_version#project CesAppVersion#project}. |
+| <code><a href="#@cdktn/provider-google.cesAppVersion.CesAppVersionConfig.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/ces_app_version#id \| CesAppVersion#id}. |
+| <code><a href="#@cdktn/provider-google.cesAppVersion.CesAppVersionConfig.property.project">project</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/ces_app_version#project \| CesAppVersion#project}. |
 | <code><a href="#@cdktn/provider-google.cesAppVersion.CesAppVersionConfig.property.timeouts">timeouts</a></code> | <code><a href="#@cdktn/provider-google.cesAppVersion.CesAppVersionTimeouts">CesAppVersionTimeouts</a></code> | timeouts block. |
 
 ---
@@ -1393,7 +1395,7 @@ app: str
 
 Resource ID segment making up resource 'name'. It identifies the resource within its parent collection as described in https://google.aip.dev/122.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/ces_app_version#app CesAppVersion#app}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/ces_app_version#app | CesAppVersion#app}
 
 ---
 
@@ -1410,7 +1412,7 @@ The ID to use for the app version, which will become the final component of the 
 If not provided, a unique ID will be
 automatically assigned for the app version.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/ces_app_version#app_version_id CesAppVersion#app_version_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/ces_app_version#app_version_id | CesAppVersion#app_version_id}
 
 ---
 
@@ -1424,7 +1426,7 @@ location: str
 
 Resource ID segment making up resource 'name'. It identifies the resource within its parent collection as described in https://google.aip.dev/122.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/ces_app_version#location CesAppVersion#location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/ces_app_version#location | CesAppVersion#location}
 
 ---
 
@@ -1445,7 +1447,7 @@ When set to "ABANDON", the command will remove the resource from Terraform
 management without updating or deleting the resource in the API.
 When set to "DELETE", deleting the resource is allowed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/ces_app_version#deletion_policy CesAppVersion#deletion_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/ces_app_version#deletion_policy | CesAppVersion#deletion_policy}
 
 ---
 
@@ -1459,7 +1461,7 @@ description: str
 
 The description of the app version.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/ces_app_version#description CesAppVersion#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/ces_app_version#description | CesAppVersion#description}
 
 ---
 
@@ -1473,7 +1475,7 @@ display_name: str
 
 The display name of the app version.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/ces_app_version#display_name CesAppVersion#display_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/ces_app_version#display_name | CesAppVersion#display_name}
 
 ---
 
@@ -1485,7 +1487,7 @@ id: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/ces_app_version#id CesAppVersion#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/ces_app_version#id | CesAppVersion#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1500,7 +1502,7 @@ project: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/ces_app_version#project CesAppVersion#project}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/ces_app_version#project | CesAppVersion#project}.
 
 ---
 
@@ -1514,7 +1516,7 @@ timeouts: CesAppVersionTimeouts
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/ces_app_version#timeouts CesAppVersion#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/ces_app_version#timeouts | CesAppVersion#timeouts}
 
 ---
 
@@ -2888,8 +2890,8 @@ cesAppVersion.CesAppVersionTimeouts(
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-google.cesAppVersion.CesAppVersionTimeouts.property.create">create</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/ces_app_version#create CesAppVersion#create}. |
-| <code><a href="#@cdktn/provider-google.cesAppVersion.CesAppVersionTimeouts.property.delete">delete</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/ces_app_version#delete CesAppVersion#delete}. |
+| <code><a href="#@cdktn/provider-google.cesAppVersion.CesAppVersionTimeouts.property.create">create</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/ces_app_version#create \| CesAppVersion#create}. |
+| <code><a href="#@cdktn/provider-google.cesAppVersion.CesAppVersionTimeouts.property.delete">delete</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/ces_app_version#delete \| CesAppVersion#delete}. |
 
 ---
 
@@ -2901,7 +2903,7 @@ create: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/ces_app_version#create CesAppVersion#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/ces_app_version#create | CesAppVersion#create}.
 
 ---
 
@@ -2913,13 +2915,15 @@ delete: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/ces_app_version#delete CesAppVersion#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/ces_app_version#delete | CesAppVersion#delete}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### CesAppVersionSnapshotAgentsAfterToolCallbacksList <a name="CesAppVersionSnapshotAgentsAfterToolCallbacksList" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAgentsAfterToolCallbacksList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAgentsAfterToolCallbacksList.Initializer"></a>
 
@@ -3079,6 +3083,8 @@ fqn: str
 
 
 ### CesAppVersionSnapshotAgentsAfterToolCallbacksOutputReference <a name="CesAppVersionSnapshotAgentsAfterToolCallbacksOutputReference" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAgentsAfterToolCallbacksOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAgentsAfterToolCallbacksOutputReference.Initializer"></a>
 
@@ -3418,6 +3424,8 @@ internal_value: CesAppVersionSnapshotAgentsAfterToolCallbacks
 
 ### CesAppVersionSnapshotAgentsList <a name="CesAppVersionSnapshotAgentsList" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAgentsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAgentsList.Initializer"></a>
 
 ```python
@@ -3577,6 +3585,8 @@ fqn: str
 
 ### CesAppVersionSnapshotAgentsLlmAgentList <a name="CesAppVersionSnapshotAgentsLlmAgentList" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAgentsLlmAgentList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAgentsLlmAgentList.Initializer"></a>
 
 ```python
@@ -3735,6 +3745,8 @@ fqn: str
 
 
 ### CesAppVersionSnapshotAgentsLlmAgentOutputReference <a name="CesAppVersionSnapshotAgentsLlmAgentOutputReference" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAgentsLlmAgentOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAgentsLlmAgentOutputReference.Initializer"></a>
 
@@ -4029,6 +4041,8 @@ internal_value: CesAppVersionSnapshotAgentsLlmAgent
 
 
 ### CesAppVersionSnapshotAgentsOutputReference <a name="CesAppVersionSnapshotAgentsOutputReference" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAgentsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAgentsOutputReference.Initializer"></a>
 
@@ -4566,6 +4580,8 @@ internal_value: CesAppVersionSnapshotAgents
 
 ### CesAppVersionSnapshotAgentsRemoteDialogflowAgentList <a name="CesAppVersionSnapshotAgentsRemoteDialogflowAgentList" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAgentsRemoteDialogflowAgentList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAgentsRemoteDialogflowAgentList.Initializer"></a>
 
 ```python
@@ -4724,6 +4740,8 @@ fqn: str
 
 
 ### CesAppVersionSnapshotAgentsRemoteDialogflowAgentOutputReference <a name="CesAppVersionSnapshotAgentsRemoteDialogflowAgentOutputReference" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAgentsRemoteDialogflowAgentOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAgentsRemoteDialogflowAgentOutputReference.Initializer"></a>
 
@@ -5085,6 +5103,8 @@ internal_value: CesAppVersionSnapshotAgentsRemoteDialogflowAgent
 
 ### CesAppVersionSnapshotAgentsToolsetsList <a name="CesAppVersionSnapshotAgentsToolsetsList" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAgentsToolsetsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAgentsToolsetsList.Initializer"></a>
 
 ```python
@@ -5243,6 +5263,8 @@ fqn: str
 
 
 ### CesAppVersionSnapshotAgentsToolsetsOutputReference <a name="CesAppVersionSnapshotAgentsToolsetsOutputReference" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAgentsToolsetsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAgentsToolsetsOutputReference.Initializer"></a>
 
@@ -5560,6 +5582,8 @@ internal_value: CesAppVersionSnapshotAgentsToolsets
 
 ### CesAppVersionSnapshotAgentsTransferRulesDeterministicTransferExpressionConditionList <a name="CesAppVersionSnapshotAgentsTransferRulesDeterministicTransferExpressionConditionList" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAgentsTransferRulesDeterministicTransferExpressionConditionList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAgentsTransferRulesDeterministicTransferExpressionConditionList.Initializer"></a>
 
 ```python
@@ -5718,6 +5742,8 @@ fqn: str
 
 
 ### CesAppVersionSnapshotAgentsTransferRulesDeterministicTransferExpressionConditionOutputReference <a name="CesAppVersionSnapshotAgentsTransferRulesDeterministicTransferExpressionConditionOutputReference" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAgentsTransferRulesDeterministicTransferExpressionConditionOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAgentsTransferRulesDeterministicTransferExpressionConditionOutputReference.Initializer"></a>
 
@@ -6024,6 +6050,8 @@ internal_value: CesAppVersionSnapshotAgentsTransferRulesDeterministicTransferExp
 
 ### CesAppVersionSnapshotAgentsTransferRulesDeterministicTransferList <a name="CesAppVersionSnapshotAgentsTransferRulesDeterministicTransferList" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAgentsTransferRulesDeterministicTransferList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAgentsTransferRulesDeterministicTransferList.Initializer"></a>
 
 ```python
@@ -6182,6 +6210,8 @@ fqn: str
 
 
 ### CesAppVersionSnapshotAgentsTransferRulesDeterministicTransferOutputReference <a name="CesAppVersionSnapshotAgentsTransferRulesDeterministicTransferOutputReference" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAgentsTransferRulesDeterministicTransferOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAgentsTransferRulesDeterministicTransferOutputReference.Initializer"></a>
 
@@ -6499,6 +6529,8 @@ internal_value: CesAppVersionSnapshotAgentsTransferRulesDeterministicTransfer
 
 ### CesAppVersionSnapshotAgentsTransferRulesDeterministicTransferPythonCodeConditionList <a name="CesAppVersionSnapshotAgentsTransferRulesDeterministicTransferPythonCodeConditionList" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAgentsTransferRulesDeterministicTransferPythonCodeConditionList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAgentsTransferRulesDeterministicTransferPythonCodeConditionList.Initializer"></a>
 
 ```python
@@ -6657,6 +6689,8 @@ fqn: str
 
 
 ### CesAppVersionSnapshotAgentsTransferRulesDeterministicTransferPythonCodeConditionOutputReference <a name="CesAppVersionSnapshotAgentsTransferRulesDeterministicTransferPythonCodeConditionOutputReference" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAgentsTransferRulesDeterministicTransferPythonCodeConditionOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAgentsTransferRulesDeterministicTransferPythonCodeConditionOutputReference.Initializer"></a>
 
@@ -6963,6 +6997,8 @@ internal_value: CesAppVersionSnapshotAgentsTransferRulesDeterministicTransferPyt
 
 ### CesAppVersionSnapshotAgentsTransferRulesDisablePlannerTransferList <a name="CesAppVersionSnapshotAgentsTransferRulesDisablePlannerTransferList" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAgentsTransferRulesDisablePlannerTransferList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAgentsTransferRulesDisablePlannerTransferList.Initializer"></a>
 
 ```python
@@ -7121,6 +7157,8 @@ fqn: str
 
 
 ### CesAppVersionSnapshotAgentsTransferRulesDisablePlannerTransferOutputReference <a name="CesAppVersionSnapshotAgentsTransferRulesDisablePlannerTransferOutputReference" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAgentsTransferRulesDisablePlannerTransferOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAgentsTransferRulesDisablePlannerTransferOutputReference.Initializer"></a>
 
@@ -7427,6 +7465,8 @@ internal_value: CesAppVersionSnapshotAgentsTransferRulesDisablePlannerTransfer
 
 ### CesAppVersionSnapshotAgentsTransferRulesList <a name="CesAppVersionSnapshotAgentsTransferRulesList" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAgentsTransferRulesList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAgentsTransferRulesList.Initializer"></a>
 
 ```python
@@ -7585,6 +7625,8 @@ fqn: str
 
 
 ### CesAppVersionSnapshotAgentsTransferRulesOutputReference <a name="CesAppVersionSnapshotAgentsTransferRulesOutputReference" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAgentsTransferRulesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAgentsTransferRulesOutputReference.Initializer"></a>
 
@@ -7924,6 +7966,8 @@ internal_value: CesAppVersionSnapshotAgentsTransferRules
 
 ### CesAppVersionSnapshotAppAudioProcessingConfigAmbientSoundConfigList <a name="CesAppVersionSnapshotAppAudioProcessingConfigAmbientSoundConfigList" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppAudioProcessingConfigAmbientSoundConfigList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppAudioProcessingConfigAmbientSoundConfigList.Initializer"></a>
 
 ```python
@@ -8082,6 +8126,8 @@ fqn: str
 
 
 ### CesAppVersionSnapshotAppAudioProcessingConfigAmbientSoundConfigOutputReference <a name="CesAppVersionSnapshotAppAudioProcessingConfigAmbientSoundConfigOutputReference" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppAudioProcessingConfigAmbientSoundConfigOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppAudioProcessingConfigAmbientSoundConfigOutputReference.Initializer"></a>
 
@@ -8410,6 +8456,8 @@ internal_value: CesAppVersionSnapshotAppAudioProcessingConfigAmbientSoundConfig
 
 ### CesAppVersionSnapshotAppAudioProcessingConfigBargeInConfigList <a name="CesAppVersionSnapshotAppAudioProcessingConfigBargeInConfigList" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppAudioProcessingConfigBargeInConfigList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppAudioProcessingConfigBargeInConfigList.Initializer"></a>
 
 ```python
@@ -8568,6 +8616,8 @@ fqn: str
 
 
 ### CesAppVersionSnapshotAppAudioProcessingConfigBargeInConfigOutputReference <a name="CesAppVersionSnapshotAppAudioProcessingConfigBargeInConfigOutputReference" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppAudioProcessingConfigBargeInConfigOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppAudioProcessingConfigBargeInConfigOutputReference.Initializer"></a>
 
@@ -8874,6 +8924,8 @@ internal_value: CesAppVersionSnapshotAppAudioProcessingConfigBargeInConfig
 
 ### CesAppVersionSnapshotAppAudioProcessingConfigList <a name="CesAppVersionSnapshotAppAudioProcessingConfigList" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppAudioProcessingConfigList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppAudioProcessingConfigList.Initializer"></a>
 
 ```python
@@ -9032,6 +9084,8 @@ fqn: str
 
 
 ### CesAppVersionSnapshotAppAudioProcessingConfigOutputReference <a name="CesAppVersionSnapshotAppAudioProcessingConfigOutputReference" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppAudioProcessingConfigOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppAudioProcessingConfigOutputReference.Initializer"></a>
 
@@ -9371,6 +9425,8 @@ internal_value: CesAppVersionSnapshotAppAudioProcessingConfig
 
 ### CesAppVersionSnapshotAppAudioProcessingConfigSynthesizeSpeechConfigsList <a name="CesAppVersionSnapshotAppAudioProcessingConfigSynthesizeSpeechConfigsList" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppAudioProcessingConfigSynthesizeSpeechConfigsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppAudioProcessingConfigSynthesizeSpeechConfigsList.Initializer"></a>
 
 ```python
@@ -9529,6 +9585,8 @@ fqn: str
 
 
 ### CesAppVersionSnapshotAppAudioProcessingConfigSynthesizeSpeechConfigsOutputReference <a name="CesAppVersionSnapshotAppAudioProcessingConfigSynthesizeSpeechConfigsOutputReference" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppAudioProcessingConfigSynthesizeSpeechConfigsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppAudioProcessingConfigSynthesizeSpeechConfigsOutputReference.Initializer"></a>
 
@@ -9857,6 +9915,8 @@ internal_value: CesAppVersionSnapshotAppAudioProcessingConfigSynthesizeSpeechCon
 
 ### CesAppVersionSnapshotAppClientCertificateSettingsList <a name="CesAppVersionSnapshotAppClientCertificateSettingsList" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppClientCertificateSettingsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppClientCertificateSettingsList.Initializer"></a>
 
 ```python
@@ -10015,6 +10075,8 @@ fqn: str
 
 
 ### CesAppVersionSnapshotAppClientCertificateSettingsOutputReference <a name="CesAppVersionSnapshotAppClientCertificateSettingsOutputReference" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppClientCertificateSettingsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppClientCertificateSettingsOutputReference.Initializer"></a>
 
@@ -10343,6 +10405,8 @@ internal_value: CesAppVersionSnapshotAppClientCertificateSettings
 
 ### CesAppVersionSnapshotAppDataStoreSettingsEnginesList <a name="CesAppVersionSnapshotAppDataStoreSettingsEnginesList" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppDataStoreSettingsEnginesList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppDataStoreSettingsEnginesList.Initializer"></a>
 
 ```python
@@ -10501,6 +10565,8 @@ fqn: str
 
 
 ### CesAppVersionSnapshotAppDataStoreSettingsEnginesOutputReference <a name="CesAppVersionSnapshotAppDataStoreSettingsEnginesOutputReference" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppDataStoreSettingsEnginesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppDataStoreSettingsEnginesOutputReference.Initializer"></a>
 
@@ -10818,6 +10884,8 @@ internal_value: CesAppVersionSnapshotAppDataStoreSettingsEngines
 
 ### CesAppVersionSnapshotAppDataStoreSettingsList <a name="CesAppVersionSnapshotAppDataStoreSettingsList" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppDataStoreSettingsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppDataStoreSettingsList.Initializer"></a>
 
 ```python
@@ -10976,6 +11044,8 @@ fqn: str
 
 
 ### CesAppVersionSnapshotAppDataStoreSettingsOutputReference <a name="CesAppVersionSnapshotAppDataStoreSettingsOutputReference" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppDataStoreSettingsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppDataStoreSettingsOutputReference.Initializer"></a>
 
@@ -11282,6 +11352,8 @@ internal_value: CesAppVersionSnapshotAppDataStoreSettings
 
 ### CesAppVersionSnapshotAppDefaultChannelProfileList <a name="CesAppVersionSnapshotAppDefaultChannelProfileList" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppDefaultChannelProfileList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppDefaultChannelProfileList.Initializer"></a>
 
 ```python
@@ -11440,6 +11512,8 @@ fqn: str
 
 
 ### CesAppVersionSnapshotAppDefaultChannelProfileOutputReference <a name="CesAppVersionSnapshotAppDefaultChannelProfileOutputReference" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppDefaultChannelProfileOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppDefaultChannelProfileOutputReference.Initializer"></a>
 
@@ -11812,6 +11886,8 @@ internal_value: CesAppVersionSnapshotAppDefaultChannelProfile
 
 ### CesAppVersionSnapshotAppDefaultChannelProfilePersonaPropertyList <a name="CesAppVersionSnapshotAppDefaultChannelProfilePersonaPropertyList" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppDefaultChannelProfilePersonaPropertyList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppDefaultChannelProfilePersonaPropertyList.Initializer"></a>
 
 ```python
@@ -11970,6 +12046,8 @@ fqn: str
 
 
 ### CesAppVersionSnapshotAppDefaultChannelProfilePersonaPropertyOutputReference <a name="CesAppVersionSnapshotAppDefaultChannelProfilePersonaPropertyOutputReference" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppDefaultChannelProfilePersonaPropertyOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppDefaultChannelProfilePersonaPropertyOutputReference.Initializer"></a>
 
@@ -12276,6 +12354,8 @@ internal_value: CesAppVersionSnapshotAppDefaultChannelProfilePersonaProperty
 
 ### CesAppVersionSnapshotAppDefaultChannelProfileWebWidgetConfigList <a name="CesAppVersionSnapshotAppDefaultChannelProfileWebWidgetConfigList" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppDefaultChannelProfileWebWidgetConfigList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppDefaultChannelProfileWebWidgetConfigList.Initializer"></a>
 
 ```python
@@ -12434,6 +12514,8 @@ fqn: str
 
 
 ### CesAppVersionSnapshotAppDefaultChannelProfileWebWidgetConfigOutputReference <a name="CesAppVersionSnapshotAppDefaultChannelProfileWebWidgetConfigOutputReference" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppDefaultChannelProfileWebWidgetConfigOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppDefaultChannelProfileWebWidgetConfigOutputReference.Initializer"></a>
 
@@ -12762,6 +12844,8 @@ internal_value: CesAppVersionSnapshotAppDefaultChannelProfileWebWidgetConfig
 
 ### CesAppVersionSnapshotAppDefaultChannelProfileWhatsappConfigList <a name="CesAppVersionSnapshotAppDefaultChannelProfileWhatsappConfigList" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppDefaultChannelProfileWhatsappConfigList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppDefaultChannelProfileWhatsappConfigList.Initializer"></a>
 
 ```python
@@ -12920,6 +13004,8 @@ fqn: str
 
 
 ### CesAppVersionSnapshotAppDefaultChannelProfileWhatsappConfigOutputReference <a name="CesAppVersionSnapshotAppDefaultChannelProfileWhatsappConfigOutputReference" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppDefaultChannelProfileWhatsappConfigOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppDefaultChannelProfileWhatsappConfigOutputReference.Initializer"></a>
 
@@ -13281,6 +13367,8 @@ internal_value: CesAppVersionSnapshotAppDefaultChannelProfileWhatsappConfig
 
 ### CesAppVersionSnapshotAppErrorHandlingSettingsEndSessionConfigList <a name="CesAppVersionSnapshotAppErrorHandlingSettingsEndSessionConfigList" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppErrorHandlingSettingsEndSessionConfigList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppErrorHandlingSettingsEndSessionConfigList.Initializer"></a>
 
 ```python
@@ -13439,6 +13527,8 @@ fqn: str
 
 
 ### CesAppVersionSnapshotAppErrorHandlingSettingsEndSessionConfigOutputReference <a name="CesAppVersionSnapshotAppErrorHandlingSettingsEndSessionConfigOutputReference" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppErrorHandlingSettingsEndSessionConfigOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppErrorHandlingSettingsEndSessionConfigOutputReference.Initializer"></a>
 
@@ -13745,6 +13835,8 @@ internal_value: CesAppVersionSnapshotAppErrorHandlingSettingsEndSessionConfig
 
 ### CesAppVersionSnapshotAppErrorHandlingSettingsFallbackResponseConfigList <a name="CesAppVersionSnapshotAppErrorHandlingSettingsFallbackResponseConfigList" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppErrorHandlingSettingsFallbackResponseConfigList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppErrorHandlingSettingsFallbackResponseConfigList.Initializer"></a>
 
 ```python
@@ -13903,6 +13995,8 @@ fqn: str
 
 
 ### CesAppVersionSnapshotAppErrorHandlingSettingsFallbackResponseConfigOutputReference <a name="CesAppVersionSnapshotAppErrorHandlingSettingsFallbackResponseConfigOutputReference" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppErrorHandlingSettingsFallbackResponseConfigOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppErrorHandlingSettingsFallbackResponseConfigOutputReference.Initializer"></a>
 
@@ -14220,6 +14314,8 @@ internal_value: CesAppVersionSnapshotAppErrorHandlingSettingsFallbackResponseCon
 
 ### CesAppVersionSnapshotAppErrorHandlingSettingsList <a name="CesAppVersionSnapshotAppErrorHandlingSettingsList" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppErrorHandlingSettingsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppErrorHandlingSettingsList.Initializer"></a>
 
 ```python
@@ -14378,6 +14474,8 @@ fqn: str
 
 
 ### CesAppVersionSnapshotAppErrorHandlingSettingsOutputReference <a name="CesAppVersionSnapshotAppErrorHandlingSettingsOutputReference" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppErrorHandlingSettingsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppErrorHandlingSettingsOutputReference.Initializer"></a>
 
@@ -14706,6 +14804,8 @@ internal_value: CesAppVersionSnapshotAppErrorHandlingSettings
 
 ### CesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsExpectationLevelMetricsThresholdsList <a name="CesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsExpectationLevelMetricsThresholdsList" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsExpectationLevelMetricsThresholdsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsExpectationLevelMetricsThresholdsList.Initializer"></a>
 
 ```python
@@ -14864,6 +14964,8 @@ fqn: str
 
 
 ### CesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsExpectationLevelMetricsThresholdsOutputReference <a name="CesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsExpectationLevelMetricsThresholdsOutputReference" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsExpectationLevelMetricsThresholdsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsExpectationLevelMetricsThresholdsOutputReference.Initializer"></a>
 
@@ -15170,6 +15272,8 @@ internal_value: CesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluat
 
 ### CesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsList <a name="CesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsList" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsList.Initializer"></a>
 
 ```python
@@ -15328,6 +15432,8 @@ fqn: str
 
 
 ### CesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsOutputReference <a name="CesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsOutputReference" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsOutputReference.Initializer"></a>
 
@@ -15656,6 +15762,8 @@ internal_value: CesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluat
 
 ### CesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsToolMatchingSettingsList <a name="CesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsToolMatchingSettingsList" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsToolMatchingSettingsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsToolMatchingSettingsList.Initializer"></a>
 
 ```python
@@ -15814,6 +15922,8 @@ fqn: str
 
 
 ### CesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsToolMatchingSettingsOutputReference <a name="CesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsToolMatchingSettingsOutputReference" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsToolMatchingSettingsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsToolMatchingSettingsOutputReference.Initializer"></a>
 
@@ -16120,6 +16230,8 @@ internal_value: CesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluat
 
 ### CesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsTurnLevelMetricsThresholdsList <a name="CesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsTurnLevelMetricsThresholdsList" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsTurnLevelMetricsThresholdsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsTurnLevelMetricsThresholdsList.Initializer"></a>
 
 ```python
@@ -16278,6 +16390,8 @@ fqn: str
 
 
 ### CesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsTurnLevelMetricsThresholdsOutputReference <a name="CesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsTurnLevelMetricsThresholdsOutputReference" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsTurnLevelMetricsThresholdsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsTurnLevelMetricsThresholdsOutputReference.Initializer"></a>
 
@@ -16606,6 +16720,8 @@ internal_value: CesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluat
 
 ### CesAppVersionSnapshotAppEvaluationMetricsThresholdsList <a name="CesAppVersionSnapshotAppEvaluationMetricsThresholdsList" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppEvaluationMetricsThresholdsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppEvaluationMetricsThresholdsList.Initializer"></a>
 
 ```python
@@ -16764,6 +16880,8 @@ fqn: str
 
 
 ### CesAppVersionSnapshotAppEvaluationMetricsThresholdsOutputReference <a name="CesAppVersionSnapshotAppEvaluationMetricsThresholdsOutputReference" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppEvaluationMetricsThresholdsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppEvaluationMetricsThresholdsOutputReference.Initializer"></a>
 
@@ -17092,6 +17210,8 @@ internal_value: CesAppVersionSnapshotAppEvaluationMetricsThresholds
 
 ### CesAppVersionSnapshotAppLanguageSettingsList <a name="CesAppVersionSnapshotAppLanguageSettingsList" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppLanguageSettingsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppLanguageSettingsList.Initializer"></a>
 
 ```python
@@ -17250,6 +17370,8 @@ fqn: str
 
 
 ### CesAppVersionSnapshotAppLanguageSettingsOutputReference <a name="CesAppVersionSnapshotAppLanguageSettingsOutputReference" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppLanguageSettingsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppLanguageSettingsOutputReference.Initializer"></a>
 
@@ -17589,6 +17711,8 @@ internal_value: CesAppVersionSnapshotAppLanguageSettings
 
 ### CesAppVersionSnapshotAppList <a name="CesAppVersionSnapshotAppList" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppList.Initializer"></a>
 
 ```python
@@ -17748,6 +17872,8 @@ fqn: str
 
 ### CesAppVersionSnapshotAppLoggingSettingsAudioRecordingConfigList <a name="CesAppVersionSnapshotAppLoggingSettingsAudioRecordingConfigList" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppLoggingSettingsAudioRecordingConfigList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppLoggingSettingsAudioRecordingConfigList.Initializer"></a>
 
 ```python
@@ -17906,6 +18032,8 @@ fqn: str
 
 
 ### CesAppVersionSnapshotAppLoggingSettingsAudioRecordingConfigOutputReference <a name="CesAppVersionSnapshotAppLoggingSettingsAudioRecordingConfigOutputReference" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppLoggingSettingsAudioRecordingConfigOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppLoggingSettingsAudioRecordingConfigOutputReference.Initializer"></a>
 
@@ -18223,6 +18351,8 @@ internal_value: CesAppVersionSnapshotAppLoggingSettingsAudioRecordingConfig
 
 ### CesAppVersionSnapshotAppLoggingSettingsBigqueryExportSettingsList <a name="CesAppVersionSnapshotAppLoggingSettingsBigqueryExportSettingsList" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppLoggingSettingsBigqueryExportSettingsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppLoggingSettingsBigqueryExportSettingsList.Initializer"></a>
 
 ```python
@@ -18381,6 +18511,8 @@ fqn: str
 
 
 ### CesAppVersionSnapshotAppLoggingSettingsBigqueryExportSettingsOutputReference <a name="CesAppVersionSnapshotAppLoggingSettingsBigqueryExportSettingsOutputReference" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppLoggingSettingsBigqueryExportSettingsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppLoggingSettingsBigqueryExportSettingsOutputReference.Initializer"></a>
 
@@ -18709,6 +18841,8 @@ internal_value: CesAppVersionSnapshotAppLoggingSettingsBigqueryExportSettings
 
 ### CesAppVersionSnapshotAppLoggingSettingsCloudLoggingSettingsList <a name="CesAppVersionSnapshotAppLoggingSettingsCloudLoggingSettingsList" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppLoggingSettingsCloudLoggingSettingsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppLoggingSettingsCloudLoggingSettingsList.Initializer"></a>
 
 ```python
@@ -18867,6 +19001,8 @@ fqn: str
 
 
 ### CesAppVersionSnapshotAppLoggingSettingsCloudLoggingSettingsOutputReference <a name="CesAppVersionSnapshotAppLoggingSettingsCloudLoggingSettingsOutputReference" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppLoggingSettingsCloudLoggingSettingsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppLoggingSettingsCloudLoggingSettingsOutputReference.Initializer"></a>
 
@@ -19173,6 +19309,8 @@ internal_value: CesAppVersionSnapshotAppLoggingSettingsCloudLoggingSettings
 
 ### CesAppVersionSnapshotAppLoggingSettingsConversationLoggingSettingsList <a name="CesAppVersionSnapshotAppLoggingSettingsConversationLoggingSettingsList" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppLoggingSettingsConversationLoggingSettingsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppLoggingSettingsConversationLoggingSettingsList.Initializer"></a>
 
 ```python
@@ -19331,6 +19469,8 @@ fqn: str
 
 
 ### CesAppVersionSnapshotAppLoggingSettingsConversationLoggingSettingsOutputReference <a name="CesAppVersionSnapshotAppLoggingSettingsConversationLoggingSettingsOutputReference" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppLoggingSettingsConversationLoggingSettingsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppLoggingSettingsConversationLoggingSettingsOutputReference.Initializer"></a>
 
@@ -19648,6 +19788,8 @@ internal_value: CesAppVersionSnapshotAppLoggingSettingsConversationLoggingSettin
 
 ### CesAppVersionSnapshotAppLoggingSettingsList <a name="CesAppVersionSnapshotAppLoggingSettingsList" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppLoggingSettingsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppLoggingSettingsList.Initializer"></a>
 
 ```python
@@ -19807,6 +19949,8 @@ fqn: str
 
 ### CesAppVersionSnapshotAppLoggingSettingsMetricAnalysisSettingsList <a name="CesAppVersionSnapshotAppLoggingSettingsMetricAnalysisSettingsList" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppLoggingSettingsMetricAnalysisSettingsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppLoggingSettingsMetricAnalysisSettingsList.Initializer"></a>
 
 ```python
@@ -19965,6 +20109,8 @@ fqn: str
 
 
 ### CesAppVersionSnapshotAppLoggingSettingsMetricAnalysisSettingsOutputReference <a name="CesAppVersionSnapshotAppLoggingSettingsMetricAnalysisSettingsOutputReference" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppLoggingSettingsMetricAnalysisSettingsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppLoggingSettingsMetricAnalysisSettingsOutputReference.Initializer"></a>
 
@@ -20270,6 +20416,8 @@ internal_value: CesAppVersionSnapshotAppLoggingSettingsMetricAnalysisSettings
 
 
 ### CesAppVersionSnapshotAppLoggingSettingsOutputReference <a name="CesAppVersionSnapshotAppLoggingSettingsOutputReference" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppLoggingSettingsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppLoggingSettingsOutputReference.Initializer"></a>
 
@@ -20631,6 +20779,8 @@ internal_value: CesAppVersionSnapshotAppLoggingSettings
 
 ### CesAppVersionSnapshotAppLoggingSettingsRedactionConfigList <a name="CesAppVersionSnapshotAppLoggingSettingsRedactionConfigList" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppLoggingSettingsRedactionConfigList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppLoggingSettingsRedactionConfigList.Initializer"></a>
 
 ```python
@@ -20789,6 +20939,8 @@ fqn: str
 
 
 ### CesAppVersionSnapshotAppLoggingSettingsRedactionConfigOutputReference <a name="CesAppVersionSnapshotAppLoggingSettingsRedactionConfigOutputReference" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppLoggingSettingsRedactionConfigOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppLoggingSettingsRedactionConfigOutputReference.Initializer"></a>
 
@@ -21117,6 +21269,8 @@ internal_value: CesAppVersionSnapshotAppLoggingSettingsRedactionConfig
 
 ### CesAppVersionSnapshotAppModelSettingsList <a name="CesAppVersionSnapshotAppModelSettingsList" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppModelSettingsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppModelSettingsList.Initializer"></a>
 
 ```python
@@ -21275,6 +21429,8 @@ fqn: str
 
 
 ### CesAppVersionSnapshotAppModelSettingsOutputReference <a name="CesAppVersionSnapshotAppModelSettingsOutputReference" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppModelSettingsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppModelSettingsOutputReference.Initializer"></a>
 
@@ -21591,6 +21747,8 @@ internal_value: CesAppVersionSnapshotAppModelSettings
 
 
 ### CesAppVersionSnapshotAppOutputReference <a name="CesAppVersionSnapshotAppOutputReference" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppOutputReference.Initializer"></a>
 
@@ -22139,6 +22297,8 @@ internal_value: CesAppVersionSnapshotApp
 
 ### CesAppVersionSnapshotAppTimeZoneSettingsList <a name="CesAppVersionSnapshotAppTimeZoneSettingsList" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppTimeZoneSettingsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppTimeZoneSettingsList.Initializer"></a>
 
 ```python
@@ -22297,6 +22457,8 @@ fqn: str
 
 
 ### CesAppVersionSnapshotAppTimeZoneSettingsOutputReference <a name="CesAppVersionSnapshotAppTimeZoneSettingsOutputReference" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppTimeZoneSettingsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppTimeZoneSettingsOutputReference.Initializer"></a>
 
@@ -22603,6 +22765,8 @@ internal_value: CesAppVersionSnapshotAppTimeZoneSettings
 
 ### CesAppVersionSnapshotAppVariableDeclarationsList <a name="CesAppVersionSnapshotAppVariableDeclarationsList" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppVariableDeclarationsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppVariableDeclarationsList.Initializer"></a>
 
 ```python
@@ -22761,6 +22925,8 @@ fqn: str
 
 
 ### CesAppVersionSnapshotAppVariableDeclarationsOutputReference <a name="CesAppVersionSnapshotAppVariableDeclarationsOutputReference" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppVariableDeclarationsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppVariableDeclarationsOutputReference.Initializer"></a>
 
@@ -23089,6 +23255,8 @@ internal_value: CesAppVersionSnapshotAppVariableDeclarations
 
 ### CesAppVersionSnapshotAppVpcScSettingsList <a name="CesAppVersionSnapshotAppVpcScSettingsList" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppVpcScSettingsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppVpcScSettingsList.Initializer"></a>
 
 ```python
@@ -23247,6 +23415,8 @@ fqn: str
 
 
 ### CesAppVersionSnapshotAppVpcScSettingsOutputReference <a name="CesAppVersionSnapshotAppVpcScSettingsOutputReference" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppVpcScSettingsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotAppVpcScSettingsOutputReference.Initializer"></a>
 
@@ -23553,6 +23723,8 @@ internal_value: CesAppVersionSnapshotAppVpcScSettings
 
 ### CesAppVersionSnapshotExamplesList <a name="CesAppVersionSnapshotExamplesList" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotExamplesList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotExamplesList.Initializer"></a>
 
 ```python
@@ -23712,6 +23884,8 @@ fqn: str
 
 ### CesAppVersionSnapshotExamplesMessagesChunksAgentTransferList <a name="CesAppVersionSnapshotExamplesMessagesChunksAgentTransferList" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotExamplesMessagesChunksAgentTransferList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotExamplesMessagesChunksAgentTransferList.Initializer"></a>
 
 ```python
@@ -23870,6 +24044,8 @@ fqn: str
 
 
 ### CesAppVersionSnapshotExamplesMessagesChunksAgentTransferOutputReference <a name="CesAppVersionSnapshotExamplesMessagesChunksAgentTransferOutputReference" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotExamplesMessagesChunksAgentTransferOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotExamplesMessagesChunksAgentTransferOutputReference.Initializer"></a>
 
@@ -24187,6 +24363,8 @@ internal_value: CesAppVersionSnapshotExamplesMessagesChunksAgentTransfer
 
 ### CesAppVersionSnapshotExamplesMessagesChunksImageList <a name="CesAppVersionSnapshotExamplesMessagesChunksImageList" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotExamplesMessagesChunksImageList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotExamplesMessagesChunksImageList.Initializer"></a>
 
 ```python
@@ -24345,6 +24523,8 @@ fqn: str
 
 
 ### CesAppVersionSnapshotExamplesMessagesChunksImageOutputReference <a name="CesAppVersionSnapshotExamplesMessagesChunksImageOutputReference" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotExamplesMessagesChunksImageOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotExamplesMessagesChunksImageOutputReference.Initializer"></a>
 
@@ -24662,6 +24842,8 @@ internal_value: CesAppVersionSnapshotExamplesMessagesChunksImage
 
 ### CesAppVersionSnapshotExamplesMessagesChunksList <a name="CesAppVersionSnapshotExamplesMessagesChunksList" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotExamplesMessagesChunksList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotExamplesMessagesChunksList.Initializer"></a>
 
 ```python
@@ -24820,6 +25002,8 @@ fqn: str
 
 
 ### CesAppVersionSnapshotExamplesMessagesChunksOutputReference <a name="CesAppVersionSnapshotExamplesMessagesChunksOutputReference" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotExamplesMessagesChunksOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotExamplesMessagesChunksOutputReference.Initializer"></a>
 
@@ -25181,6 +25365,8 @@ internal_value: CesAppVersionSnapshotExamplesMessagesChunks
 
 ### CesAppVersionSnapshotExamplesMessagesChunksToolCallList <a name="CesAppVersionSnapshotExamplesMessagesChunksToolCallList" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotExamplesMessagesChunksToolCallList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotExamplesMessagesChunksToolCallList.Initializer"></a>
 
 ```python
@@ -25339,6 +25525,8 @@ fqn: str
 
 
 ### CesAppVersionSnapshotExamplesMessagesChunksToolCallOutputReference <a name="CesAppVersionSnapshotExamplesMessagesChunksToolCallOutputReference" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotExamplesMessagesChunksToolCallOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotExamplesMessagesChunksToolCallOutputReference.Initializer"></a>
 
@@ -25689,6 +25877,8 @@ internal_value: CesAppVersionSnapshotExamplesMessagesChunksToolCall
 
 ### CesAppVersionSnapshotExamplesMessagesChunksToolCallToolsetToolList <a name="CesAppVersionSnapshotExamplesMessagesChunksToolCallToolsetToolList" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotExamplesMessagesChunksToolCallToolsetToolList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotExamplesMessagesChunksToolCallToolsetToolList.Initializer"></a>
 
 ```python
@@ -25847,6 +26037,8 @@ fqn: str
 
 
 ### CesAppVersionSnapshotExamplesMessagesChunksToolCallToolsetToolOutputReference <a name="CesAppVersionSnapshotExamplesMessagesChunksToolCallToolsetToolOutputReference" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotExamplesMessagesChunksToolCallToolsetToolOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotExamplesMessagesChunksToolCallToolsetToolOutputReference.Initializer"></a>
 
@@ -26164,6 +26356,8 @@ internal_value: CesAppVersionSnapshotExamplesMessagesChunksToolCallToolsetTool
 
 ### CesAppVersionSnapshotExamplesMessagesChunksToolResponseList <a name="CesAppVersionSnapshotExamplesMessagesChunksToolResponseList" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotExamplesMessagesChunksToolResponseList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotExamplesMessagesChunksToolResponseList.Initializer"></a>
 
 ```python
@@ -26322,6 +26516,8 @@ fqn: str
 
 
 ### CesAppVersionSnapshotExamplesMessagesChunksToolResponseOutputReference <a name="CesAppVersionSnapshotExamplesMessagesChunksToolResponseOutputReference" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotExamplesMessagesChunksToolResponseOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotExamplesMessagesChunksToolResponseOutputReference.Initializer"></a>
 
@@ -26672,6 +26868,8 @@ internal_value: CesAppVersionSnapshotExamplesMessagesChunksToolResponse
 
 ### CesAppVersionSnapshotExamplesMessagesList <a name="CesAppVersionSnapshotExamplesMessagesList" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotExamplesMessagesList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotExamplesMessagesList.Initializer"></a>
 
 ```python
@@ -26830,6 +27028,8 @@ fqn: str
 
 
 ### CesAppVersionSnapshotExamplesMessagesOutputReference <a name="CesAppVersionSnapshotExamplesMessagesOutputReference" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotExamplesMessagesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotExamplesMessagesOutputReference.Initializer"></a>
 
@@ -27146,6 +27346,8 @@ internal_value: CesAppVersionSnapshotExamplesMessages
 
 
 ### CesAppVersionSnapshotExamplesOutputReference <a name="CesAppVersionSnapshotExamplesOutputReference" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotExamplesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotExamplesOutputReference.Initializer"></a>
 
@@ -27540,6 +27742,8 @@ internal_value: CesAppVersionSnapshotExamples
 
 ### CesAppVersionSnapshotGuardrailsActionGenerativeAnswerList <a name="CesAppVersionSnapshotGuardrailsActionGenerativeAnswerList" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotGuardrailsActionGenerativeAnswerList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotGuardrailsActionGenerativeAnswerList.Initializer"></a>
 
 ```python
@@ -27698,6 +27902,8 @@ fqn: str
 
 
 ### CesAppVersionSnapshotGuardrailsActionGenerativeAnswerOutputReference <a name="CesAppVersionSnapshotGuardrailsActionGenerativeAnswerOutputReference" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotGuardrailsActionGenerativeAnswerOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotGuardrailsActionGenerativeAnswerOutputReference.Initializer"></a>
 
@@ -28004,6 +28210,8 @@ internal_value: CesAppVersionSnapshotGuardrailsActionGenerativeAnswer
 
 ### CesAppVersionSnapshotGuardrailsActionList <a name="CesAppVersionSnapshotGuardrailsActionList" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotGuardrailsActionList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotGuardrailsActionList.Initializer"></a>
 
 ```python
@@ -28162,6 +28370,8 @@ fqn: str
 
 
 ### CesAppVersionSnapshotGuardrailsActionOutputReference <a name="CesAppVersionSnapshotGuardrailsActionOutputReference" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotGuardrailsActionOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotGuardrailsActionOutputReference.Initializer"></a>
 
@@ -28490,6 +28700,8 @@ internal_value: CesAppVersionSnapshotGuardrailsAction
 
 ### CesAppVersionSnapshotGuardrailsActionRespondImmediatelyList <a name="CesAppVersionSnapshotGuardrailsActionRespondImmediatelyList" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotGuardrailsActionRespondImmediatelyList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotGuardrailsActionRespondImmediatelyList.Initializer"></a>
 
 ```python
@@ -28648,6 +28860,8 @@ fqn: str
 
 
 ### CesAppVersionSnapshotGuardrailsActionRespondImmediatelyOutputReference <a name="CesAppVersionSnapshotGuardrailsActionRespondImmediatelyOutputReference" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotGuardrailsActionRespondImmediatelyOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotGuardrailsActionRespondImmediatelyOutputReference.Initializer"></a>
 
@@ -28954,6 +29168,8 @@ internal_value: CesAppVersionSnapshotGuardrailsActionRespondImmediately
 
 ### CesAppVersionSnapshotGuardrailsActionRespondImmediatelyResponsesList <a name="CesAppVersionSnapshotGuardrailsActionRespondImmediatelyResponsesList" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotGuardrailsActionRespondImmediatelyResponsesList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotGuardrailsActionRespondImmediatelyResponsesList.Initializer"></a>
 
 ```python
@@ -29112,6 +29328,8 @@ fqn: str
 
 
 ### CesAppVersionSnapshotGuardrailsActionRespondImmediatelyResponsesOutputReference <a name="CesAppVersionSnapshotGuardrailsActionRespondImmediatelyResponsesOutputReference" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotGuardrailsActionRespondImmediatelyResponsesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotGuardrailsActionRespondImmediatelyResponsesOutputReference.Initializer"></a>
 
@@ -29429,6 +29647,8 @@ internal_value: CesAppVersionSnapshotGuardrailsActionRespondImmediatelyResponses
 
 ### CesAppVersionSnapshotGuardrailsActionTransferAgentList <a name="CesAppVersionSnapshotGuardrailsActionTransferAgentList" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotGuardrailsActionTransferAgentList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotGuardrailsActionTransferAgentList.Initializer"></a>
 
 ```python
@@ -29587,6 +29807,8 @@ fqn: str
 
 
 ### CesAppVersionSnapshotGuardrailsActionTransferAgentOutputReference <a name="CesAppVersionSnapshotGuardrailsActionTransferAgentOutputReference" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotGuardrailsActionTransferAgentOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotGuardrailsActionTransferAgentOutputReference.Initializer"></a>
 
@@ -29893,6 +30115,8 @@ internal_value: CesAppVersionSnapshotGuardrailsActionTransferAgent
 
 ### CesAppVersionSnapshotGuardrailsCodeCallbackList <a name="CesAppVersionSnapshotGuardrailsCodeCallbackList" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotGuardrailsCodeCallbackList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotGuardrailsCodeCallbackList.Initializer"></a>
 
 ```python
@@ -30051,6 +30275,8 @@ fqn: str
 
 
 ### CesAppVersionSnapshotGuardrailsCodeCallbackOutputReference <a name="CesAppVersionSnapshotGuardrailsCodeCallbackOutputReference" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotGuardrailsCodeCallbackOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotGuardrailsCodeCallbackOutputReference.Initializer"></a>
 
@@ -30390,6 +30616,8 @@ internal_value: CesAppVersionSnapshotGuardrailsCodeCallback
 
 ### CesAppVersionSnapshotGuardrailsContentFilterList <a name="CesAppVersionSnapshotGuardrailsContentFilterList" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotGuardrailsContentFilterList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotGuardrailsContentFilterList.Initializer"></a>
 
 ```python
@@ -30548,6 +30776,8 @@ fqn: str
 
 
 ### CesAppVersionSnapshotGuardrailsContentFilterOutputReference <a name="CesAppVersionSnapshotGuardrailsContentFilterOutputReference" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotGuardrailsContentFilterOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotGuardrailsContentFilterOutputReference.Initializer"></a>
 
@@ -30898,6 +31128,8 @@ internal_value: CesAppVersionSnapshotGuardrailsContentFilter
 
 ### CesAppVersionSnapshotGuardrailsList <a name="CesAppVersionSnapshotGuardrailsList" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotGuardrailsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotGuardrailsList.Initializer"></a>
 
 ```python
@@ -31057,6 +31289,8 @@ fqn: str
 
 ### CesAppVersionSnapshotGuardrailsLlmPolicyList <a name="CesAppVersionSnapshotGuardrailsLlmPolicyList" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotGuardrailsLlmPolicyList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotGuardrailsLlmPolicyList.Initializer"></a>
 
 ```python
@@ -31215,6 +31449,8 @@ fqn: str
 
 
 ### CesAppVersionSnapshotGuardrailsLlmPolicyOutputReference <a name="CesAppVersionSnapshotGuardrailsLlmPolicyOutputReference" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotGuardrailsLlmPolicyOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotGuardrailsLlmPolicyOutputReference.Initializer"></a>
 
@@ -31565,6 +31801,8 @@ internal_value: CesAppVersionSnapshotGuardrailsLlmPolicy
 
 ### CesAppVersionSnapshotGuardrailsLlmPromptSecurityDefaultSettingsList <a name="CesAppVersionSnapshotGuardrailsLlmPromptSecurityDefaultSettingsList" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotGuardrailsLlmPromptSecurityDefaultSettingsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotGuardrailsLlmPromptSecurityDefaultSettingsList.Initializer"></a>
 
 ```python
@@ -31723,6 +31961,8 @@ fqn: str
 
 
 ### CesAppVersionSnapshotGuardrailsLlmPromptSecurityDefaultSettingsOutputReference <a name="CesAppVersionSnapshotGuardrailsLlmPromptSecurityDefaultSettingsOutputReference" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotGuardrailsLlmPromptSecurityDefaultSettingsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotGuardrailsLlmPromptSecurityDefaultSettingsOutputReference.Initializer"></a>
 
@@ -32029,6 +32269,8 @@ internal_value: CesAppVersionSnapshotGuardrailsLlmPromptSecurityDefaultSettings
 
 ### CesAppVersionSnapshotGuardrailsLlmPromptSecurityList <a name="CesAppVersionSnapshotGuardrailsLlmPromptSecurityList" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotGuardrailsLlmPromptSecurityList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotGuardrailsLlmPromptSecurityList.Initializer"></a>
 
 ```python
@@ -32187,6 +32429,8 @@ fqn: str
 
 
 ### CesAppVersionSnapshotGuardrailsLlmPromptSecurityOutputReference <a name="CesAppVersionSnapshotGuardrailsLlmPromptSecurityOutputReference" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotGuardrailsLlmPromptSecurityOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotGuardrailsLlmPromptSecurityOutputReference.Initializer"></a>
 
@@ -32515,6 +32759,8 @@ internal_value: CesAppVersionSnapshotGuardrailsLlmPromptSecurity
 
 ### CesAppVersionSnapshotGuardrailsModelSafetyList <a name="CesAppVersionSnapshotGuardrailsModelSafetyList" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotGuardrailsModelSafetyList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotGuardrailsModelSafetyList.Initializer"></a>
 
 ```python
@@ -32673,6 +32919,8 @@ fqn: str
 
 
 ### CesAppVersionSnapshotGuardrailsModelSafetyOutputReference <a name="CesAppVersionSnapshotGuardrailsModelSafetyOutputReference" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotGuardrailsModelSafetyOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotGuardrailsModelSafetyOutputReference.Initializer"></a>
 
@@ -32979,6 +33227,8 @@ internal_value: CesAppVersionSnapshotGuardrailsModelSafety
 
 ### CesAppVersionSnapshotGuardrailsModelSafetySafetySettingsList <a name="CesAppVersionSnapshotGuardrailsModelSafetySafetySettingsList" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotGuardrailsModelSafetySafetySettingsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotGuardrailsModelSafetySafetySettingsList.Initializer"></a>
 
 ```python
@@ -33137,6 +33387,8 @@ fqn: str
 
 
 ### CesAppVersionSnapshotGuardrailsModelSafetySafetySettingsOutputReference <a name="CesAppVersionSnapshotGuardrailsModelSafetySafetySettingsOutputReference" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotGuardrailsModelSafetySafetySettingsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotGuardrailsModelSafetySafetySettingsOutputReference.Initializer"></a>
 
@@ -33453,6 +33705,8 @@ internal_value: CesAppVersionSnapshotGuardrailsModelSafetySafetySettings
 
 
 ### CesAppVersionSnapshotGuardrailsOutputReference <a name="CesAppVersionSnapshotGuardrailsOutputReference" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotGuardrailsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotGuardrailsOutputReference.Initializer"></a>
 
@@ -33891,6 +34145,8 @@ internal_value: CesAppVersionSnapshotGuardrails
 
 ### CesAppVersionSnapshotList <a name="CesAppVersionSnapshotList" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotList.Initializer"></a>
 
 ```python
@@ -34049,6 +34305,8 @@ fqn: str
 
 
 ### CesAppVersionSnapshotOutputReference <a name="CesAppVersionSnapshotOutputReference" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotOutputReference.Initializer"></a>
 
@@ -34410,6 +34668,8 @@ internal_value: CesAppVersionSnapshot
 
 ### CesAppVersionSnapshotToolsClientFunctionList <a name="CesAppVersionSnapshotToolsClientFunctionList" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsClientFunctionList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsClientFunctionList.Initializer"></a>
 
 ```python
@@ -34568,6 +34828,8 @@ fqn: str
 
 
 ### CesAppVersionSnapshotToolsClientFunctionOutputReference <a name="CesAppVersionSnapshotToolsClientFunctionOutputReference" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsClientFunctionOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsClientFunctionOutputReference.Initializer"></a>
 
@@ -34907,6 +35169,8 @@ internal_value: CesAppVersionSnapshotToolsClientFunction
 
 ### CesAppVersionSnapshotToolsClientFunctionResponseList <a name="CesAppVersionSnapshotToolsClientFunctionResponseList" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsClientFunctionResponseList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsClientFunctionResponseList.Initializer"></a>
 
 ```python
@@ -35065,6 +35329,8 @@ fqn: str
 
 
 ### CesAppVersionSnapshotToolsClientFunctionResponseOutputReference <a name="CesAppVersionSnapshotToolsClientFunctionResponseOutputReference" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsClientFunctionResponseOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsClientFunctionResponseOutputReference.Initializer"></a>
 
@@ -35514,6 +35780,8 @@ internal_value: CesAppVersionSnapshotToolsClientFunctionResponse
 
 ### CesAppVersionSnapshotToolsDataStoreToolBoostSpecsList <a name="CesAppVersionSnapshotToolsDataStoreToolBoostSpecsList" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsDataStoreToolBoostSpecsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsDataStoreToolBoostSpecsList.Initializer"></a>
 
 ```python
@@ -35672,6 +35940,8 @@ fqn: str
 
 
 ### CesAppVersionSnapshotToolsDataStoreToolBoostSpecsOutputReference <a name="CesAppVersionSnapshotToolsDataStoreToolBoostSpecsOutputReference" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsDataStoreToolBoostSpecsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsDataStoreToolBoostSpecsOutputReference.Initializer"></a>
 
@@ -35989,6 +36259,8 @@ internal_value: CesAppVersionSnapshotToolsDataStoreToolBoostSpecs
 
 ### CesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecConditionBoostSpecsBoostControlSpecControlPointsList <a name="CesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecConditionBoostSpecsBoostControlSpecControlPointsList" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecConditionBoostSpecsBoostControlSpecControlPointsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecConditionBoostSpecsBoostControlSpecControlPointsList.Initializer"></a>
 
 ```python
@@ -36147,6 +36419,8 @@ fqn: str
 
 
 ### CesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecConditionBoostSpecsBoostControlSpecControlPointsOutputReference <a name="CesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecConditionBoostSpecsBoostControlSpecControlPointsOutputReference" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecConditionBoostSpecsBoostControlSpecControlPointsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecConditionBoostSpecsBoostControlSpecControlPointsOutputReference.Initializer"></a>
 
@@ -36464,6 +36738,8 @@ internal_value: CesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecConditionBo
 
 ### CesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecConditionBoostSpecsBoostControlSpecList <a name="CesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecConditionBoostSpecsBoostControlSpecList" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecConditionBoostSpecsBoostControlSpecList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecConditionBoostSpecsBoostControlSpecList.Initializer"></a>
 
 ```python
@@ -36622,6 +36898,8 @@ fqn: str
 
 
 ### CesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecConditionBoostSpecsBoostControlSpecOutputReference <a name="CesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecConditionBoostSpecsBoostControlSpecOutputReference" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecConditionBoostSpecsBoostControlSpecOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecConditionBoostSpecsBoostControlSpecOutputReference.Initializer"></a>
 
@@ -36961,6 +37239,8 @@ internal_value: CesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecConditionBo
 
 ### CesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecConditionBoostSpecsList <a name="CesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecConditionBoostSpecsList" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecConditionBoostSpecsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecConditionBoostSpecsList.Initializer"></a>
 
 ```python
@@ -37119,6 +37399,8 @@ fqn: str
 
 
 ### CesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecConditionBoostSpecsOutputReference <a name="CesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecConditionBoostSpecsOutputReference" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecConditionBoostSpecsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecConditionBoostSpecsOutputReference.Initializer"></a>
 
@@ -37447,6 +37729,8 @@ internal_value: CesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecConditionBo
 
 ### CesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecList <a name="CesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecList" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecList.Initializer"></a>
 
 ```python
@@ -37605,6 +37889,8 @@ fqn: str
 
 
 ### CesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecOutputReference <a name="CesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecOutputReference" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecOutputReference.Initializer"></a>
 
@@ -37911,6 +38197,8 @@ internal_value: CesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpec
 
 ### CesAppVersionSnapshotToolsDataStoreToolEngineSourceDataStoreSourcesDataStoreConnectorConfigList <a name="CesAppVersionSnapshotToolsDataStoreToolEngineSourceDataStoreSourcesDataStoreConnectorConfigList" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsDataStoreToolEngineSourceDataStoreSourcesDataStoreConnectorConfigList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsDataStoreToolEngineSourceDataStoreSourcesDataStoreConnectorConfigList.Initializer"></a>
 
 ```python
@@ -38069,6 +38357,8 @@ fqn: str
 
 
 ### CesAppVersionSnapshotToolsDataStoreToolEngineSourceDataStoreSourcesDataStoreConnectorConfigOutputReference <a name="CesAppVersionSnapshotToolsDataStoreToolEngineSourceDataStoreSourcesDataStoreConnectorConfigOutputReference" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsDataStoreToolEngineSourceDataStoreSourcesDataStoreConnectorConfigOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsDataStoreToolEngineSourceDataStoreSourcesDataStoreConnectorConfigOutputReference.Initializer"></a>
 
@@ -38397,6 +38687,8 @@ internal_value: CesAppVersionSnapshotToolsDataStoreToolEngineSourceDataStoreSour
 
 ### CesAppVersionSnapshotToolsDataStoreToolEngineSourceDataStoreSourcesDataStoreList <a name="CesAppVersionSnapshotToolsDataStoreToolEngineSourceDataStoreSourcesDataStoreList" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsDataStoreToolEngineSourceDataStoreSourcesDataStoreList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsDataStoreToolEngineSourceDataStoreSourcesDataStoreList.Initializer"></a>
 
 ```python
@@ -38555,6 +38847,8 @@ fqn: str
 
 
 ### CesAppVersionSnapshotToolsDataStoreToolEngineSourceDataStoreSourcesDataStoreOutputReference <a name="CesAppVersionSnapshotToolsDataStoreToolEngineSourceDataStoreSourcesDataStoreOutputReference" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsDataStoreToolEngineSourceDataStoreSourcesDataStoreOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsDataStoreToolEngineSourceDataStoreSourcesDataStoreOutputReference.Initializer"></a>
 
@@ -38916,6 +39210,8 @@ internal_value: CesAppVersionSnapshotToolsDataStoreToolEngineSourceDataStoreSour
 
 ### CesAppVersionSnapshotToolsDataStoreToolEngineSourceDataStoreSourcesList <a name="CesAppVersionSnapshotToolsDataStoreToolEngineSourceDataStoreSourcesList" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsDataStoreToolEngineSourceDataStoreSourcesList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsDataStoreToolEngineSourceDataStoreSourcesList.Initializer"></a>
 
 ```python
@@ -39074,6 +39370,8 @@ fqn: str
 
 
 ### CesAppVersionSnapshotToolsDataStoreToolEngineSourceDataStoreSourcesOutputReference <a name="CesAppVersionSnapshotToolsDataStoreToolEngineSourceDataStoreSourcesOutputReference" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsDataStoreToolEngineSourceDataStoreSourcesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsDataStoreToolEngineSourceDataStoreSourcesOutputReference.Initializer"></a>
 
@@ -39391,6 +39689,8 @@ internal_value: CesAppVersionSnapshotToolsDataStoreToolEngineSourceDataStoreSour
 
 ### CesAppVersionSnapshotToolsDataStoreToolEngineSourceList <a name="CesAppVersionSnapshotToolsDataStoreToolEngineSourceList" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsDataStoreToolEngineSourceList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsDataStoreToolEngineSourceList.Initializer"></a>
 
 ```python
@@ -39549,6 +39849,8 @@ fqn: str
 
 
 ### CesAppVersionSnapshotToolsDataStoreToolEngineSourceOutputReference <a name="CesAppVersionSnapshotToolsDataStoreToolEngineSourceOutputReference" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsDataStoreToolEngineSourceOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsDataStoreToolEngineSourceOutputReference.Initializer"></a>
 
@@ -39877,6 +40179,8 @@ internal_value: CesAppVersionSnapshotToolsDataStoreToolEngineSource
 
 ### CesAppVersionSnapshotToolsDataStoreToolList <a name="CesAppVersionSnapshotToolsDataStoreToolList" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsDataStoreToolList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsDataStoreToolList.Initializer"></a>
 
 ```python
@@ -40036,6 +40340,8 @@ fqn: str
 
 ### CesAppVersionSnapshotToolsDataStoreToolModalityConfigsGroundingConfigList <a name="CesAppVersionSnapshotToolsDataStoreToolModalityConfigsGroundingConfigList" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsDataStoreToolModalityConfigsGroundingConfigList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsDataStoreToolModalityConfigsGroundingConfigList.Initializer"></a>
 
 ```python
@@ -40194,6 +40500,8 @@ fqn: str
 
 
 ### CesAppVersionSnapshotToolsDataStoreToolModalityConfigsGroundingConfigOutputReference <a name="CesAppVersionSnapshotToolsDataStoreToolModalityConfigsGroundingConfigOutputReference" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsDataStoreToolModalityConfigsGroundingConfigOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsDataStoreToolModalityConfigsGroundingConfigOutputReference.Initializer"></a>
 
@@ -40511,6 +40819,8 @@ internal_value: CesAppVersionSnapshotToolsDataStoreToolModalityConfigsGroundingC
 
 ### CesAppVersionSnapshotToolsDataStoreToolModalityConfigsList <a name="CesAppVersionSnapshotToolsDataStoreToolModalityConfigsList" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsDataStoreToolModalityConfigsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsDataStoreToolModalityConfigsList.Initializer"></a>
 
 ```python
@@ -40669,6 +40979,8 @@ fqn: str
 
 
 ### CesAppVersionSnapshotToolsDataStoreToolModalityConfigsOutputReference <a name="CesAppVersionSnapshotToolsDataStoreToolModalityConfigsOutputReference" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsDataStoreToolModalityConfigsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsDataStoreToolModalityConfigsOutputReference.Initializer"></a>
 
@@ -41008,6 +41320,8 @@ internal_value: CesAppVersionSnapshotToolsDataStoreToolModalityConfigs
 
 ### CesAppVersionSnapshotToolsDataStoreToolModalityConfigsRewriterConfigList <a name="CesAppVersionSnapshotToolsDataStoreToolModalityConfigsRewriterConfigList" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsDataStoreToolModalityConfigsRewriterConfigList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsDataStoreToolModalityConfigsRewriterConfigList.Initializer"></a>
 
 ```python
@@ -41166,6 +41480,8 @@ fqn: str
 
 
 ### CesAppVersionSnapshotToolsDataStoreToolModalityConfigsRewriterConfigOutputReference <a name="CesAppVersionSnapshotToolsDataStoreToolModalityConfigsRewriterConfigOutputReference" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsDataStoreToolModalityConfigsRewriterConfigOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsDataStoreToolModalityConfigsRewriterConfigOutputReference.Initializer"></a>
 
@@ -41493,6 +41809,8 @@ internal_value: CesAppVersionSnapshotToolsDataStoreToolModalityConfigsRewriterCo
 
 
 ### CesAppVersionSnapshotToolsDataStoreToolOutputReference <a name="CesAppVersionSnapshotToolsDataStoreToolOutputReference" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsDataStoreToolOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsDataStoreToolOutputReference.Initializer"></a>
 
@@ -41854,6 +42172,8 @@ internal_value: CesAppVersionSnapshotToolsDataStoreTool
 
 ### CesAppVersionSnapshotToolsetsList <a name="CesAppVersionSnapshotToolsetsList" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsetsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsetsList.Initializer"></a>
 
 ```python
@@ -42013,6 +42333,8 @@ fqn: str
 
 ### CesAppVersionSnapshotToolsetsOpenApiToolsetApiAuthenticationBearerTokenConfigList <a name="CesAppVersionSnapshotToolsetsOpenApiToolsetApiAuthenticationBearerTokenConfigList" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsetsOpenApiToolsetApiAuthenticationBearerTokenConfigList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsetsOpenApiToolsetApiAuthenticationBearerTokenConfigList.Initializer"></a>
 
 ```python
@@ -42171,6 +42493,8 @@ fqn: str
 
 
 ### CesAppVersionSnapshotToolsetsOpenApiToolsetApiAuthenticationBearerTokenConfigOutputReference <a name="CesAppVersionSnapshotToolsetsOpenApiToolsetApiAuthenticationBearerTokenConfigOutputReference" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsetsOpenApiToolsetApiAuthenticationBearerTokenConfigOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsetsOpenApiToolsetApiAuthenticationBearerTokenConfigOutputReference.Initializer"></a>
 
@@ -42477,6 +42801,8 @@ internal_value: CesAppVersionSnapshotToolsetsOpenApiToolsetApiAuthenticationBear
 
 ### CesAppVersionSnapshotToolsetsOpenApiToolsetApiAuthenticationList <a name="CesAppVersionSnapshotToolsetsOpenApiToolsetApiAuthenticationList" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsetsOpenApiToolsetApiAuthenticationList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsetsOpenApiToolsetApiAuthenticationList.Initializer"></a>
 
 ```python
@@ -42635,6 +42961,8 @@ fqn: str
 
 
 ### CesAppVersionSnapshotToolsetsOpenApiToolsetApiAuthenticationOutputReference <a name="CesAppVersionSnapshotToolsetsOpenApiToolsetApiAuthenticationOutputReference" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsetsOpenApiToolsetApiAuthenticationOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsetsOpenApiToolsetApiAuthenticationOutputReference.Initializer"></a>
 
@@ -42985,6 +43313,8 @@ internal_value: CesAppVersionSnapshotToolsetsOpenApiToolsetApiAuthentication
 
 ### CesAppVersionSnapshotToolsetsOpenApiToolsetList <a name="CesAppVersionSnapshotToolsetsOpenApiToolsetList" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsetsOpenApiToolsetList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsetsOpenApiToolsetList.Initializer"></a>
 
 ```python
@@ -43143,6 +43473,8 @@ fqn: str
 
 
 ### CesAppVersionSnapshotToolsetsOpenApiToolsetOutputReference <a name="CesAppVersionSnapshotToolsetsOpenApiToolsetOutputReference" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsetsOpenApiToolsetOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsetsOpenApiToolsetOutputReference.Initializer"></a>
 
@@ -43503,6 +43835,8 @@ internal_value: CesAppVersionSnapshotToolsetsOpenApiToolset
 
 
 ### CesAppVersionSnapshotToolsetsOutputReference <a name="CesAppVersionSnapshotToolsetsOutputReference" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsetsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsetsOutputReference.Initializer"></a>
 
@@ -43886,6 +44220,8 @@ internal_value: CesAppVersionSnapshotToolsets
 
 ### CesAppVersionSnapshotToolsGoogleSearchToolList <a name="CesAppVersionSnapshotToolsGoogleSearchToolList" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsGoogleSearchToolList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsGoogleSearchToolList.Initializer"></a>
 
 ```python
@@ -44044,6 +44380,8 @@ fqn: str
 
 
 ### CesAppVersionSnapshotToolsGoogleSearchToolOutputReference <a name="CesAppVersionSnapshotToolsGoogleSearchToolOutputReference" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsGoogleSearchToolOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsGoogleSearchToolOutputReference.Initializer"></a>
 
@@ -44372,6 +44710,8 @@ internal_value: CesAppVersionSnapshotToolsGoogleSearchTool
 
 ### CesAppVersionSnapshotToolsList <a name="CesAppVersionSnapshotToolsList" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsList.Initializer"></a>
 
 ```python
@@ -44531,6 +44871,8 @@ fqn: str
 
 ### CesAppVersionSnapshotToolsOpenApiToolApiAuthenticationApiKeyConfigList <a name="CesAppVersionSnapshotToolsOpenApiToolApiAuthenticationApiKeyConfigList" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsOpenApiToolApiAuthenticationApiKeyConfigList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsOpenApiToolApiAuthenticationApiKeyConfigList.Initializer"></a>
 
 ```python
@@ -44689,6 +45031,8 @@ fqn: str
 
 
 ### CesAppVersionSnapshotToolsOpenApiToolApiAuthenticationApiKeyConfigOutputReference <a name="CesAppVersionSnapshotToolsOpenApiToolApiAuthenticationApiKeyConfigOutputReference" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsOpenApiToolApiAuthenticationApiKeyConfigOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsOpenApiToolApiAuthenticationApiKeyConfigOutputReference.Initializer"></a>
 
@@ -45017,6 +45361,8 @@ internal_value: CesAppVersionSnapshotToolsOpenApiToolApiAuthenticationApiKeyConf
 
 ### CesAppVersionSnapshotToolsOpenApiToolApiAuthenticationList <a name="CesAppVersionSnapshotToolsOpenApiToolApiAuthenticationList" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsOpenApiToolApiAuthenticationList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsOpenApiToolApiAuthenticationList.Initializer"></a>
 
 ```python
@@ -45176,6 +45522,8 @@ fqn: str
 
 ### CesAppVersionSnapshotToolsOpenApiToolApiAuthenticationOauthConfigList <a name="CesAppVersionSnapshotToolsOpenApiToolApiAuthenticationOauthConfigList" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsOpenApiToolApiAuthenticationOauthConfigList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsOpenApiToolApiAuthenticationOauthConfigList.Initializer"></a>
 
 ```python
@@ -45334,6 +45682,8 @@ fqn: str
 
 
 ### CesAppVersionSnapshotToolsOpenApiToolApiAuthenticationOauthConfigOutputReference <a name="CesAppVersionSnapshotToolsOpenApiToolApiAuthenticationOauthConfigOutputReference" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsOpenApiToolApiAuthenticationOauthConfigOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsOpenApiToolApiAuthenticationOauthConfigOutputReference.Initializer"></a>
 
@@ -45684,6 +46034,8 @@ internal_value: CesAppVersionSnapshotToolsOpenApiToolApiAuthenticationOauthConfi
 
 ### CesAppVersionSnapshotToolsOpenApiToolApiAuthenticationOutputReference <a name="CesAppVersionSnapshotToolsOpenApiToolApiAuthenticationOutputReference" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsOpenApiToolApiAuthenticationOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsOpenApiToolApiAuthenticationOutputReference.Initializer"></a>
 
 ```python
@@ -46022,6 +46374,8 @@ internal_value: CesAppVersionSnapshotToolsOpenApiToolApiAuthentication
 
 ### CesAppVersionSnapshotToolsOpenApiToolApiAuthenticationServiceAccountAuthConfigList <a name="CesAppVersionSnapshotToolsOpenApiToolApiAuthenticationServiceAccountAuthConfigList" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsOpenApiToolApiAuthenticationServiceAccountAuthConfigList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsOpenApiToolApiAuthenticationServiceAccountAuthConfigList.Initializer"></a>
 
 ```python
@@ -46180,6 +46534,8 @@ fqn: str
 
 
 ### CesAppVersionSnapshotToolsOpenApiToolApiAuthenticationServiceAccountAuthConfigOutputReference <a name="CesAppVersionSnapshotToolsOpenApiToolApiAuthenticationServiceAccountAuthConfigOutputReference" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsOpenApiToolApiAuthenticationServiceAccountAuthConfigOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsOpenApiToolApiAuthenticationServiceAccountAuthConfigOutputReference.Initializer"></a>
 
@@ -46486,6 +46842,8 @@ internal_value: CesAppVersionSnapshotToolsOpenApiToolApiAuthenticationServiceAcc
 
 ### CesAppVersionSnapshotToolsOpenApiToolList <a name="CesAppVersionSnapshotToolsOpenApiToolList" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsOpenApiToolList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsOpenApiToolList.Initializer"></a>
 
 ```python
@@ -46644,6 +47002,8 @@ fqn: str
 
 
 ### CesAppVersionSnapshotToolsOpenApiToolOutputReference <a name="CesAppVersionSnapshotToolsOpenApiToolOutputReference" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsOpenApiToolOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsOpenApiToolOutputReference.Initializer"></a>
 
@@ -47027,6 +47387,8 @@ internal_value: CesAppVersionSnapshotToolsOpenApiTool
 
 ### CesAppVersionSnapshotToolsOpenApiToolServiceDirectoryConfigList <a name="CesAppVersionSnapshotToolsOpenApiToolServiceDirectoryConfigList" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsOpenApiToolServiceDirectoryConfigList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsOpenApiToolServiceDirectoryConfigList.Initializer"></a>
 
 ```python
@@ -47185,6 +47547,8 @@ fqn: str
 
 
 ### CesAppVersionSnapshotToolsOpenApiToolServiceDirectoryConfigOutputReference <a name="CesAppVersionSnapshotToolsOpenApiToolServiceDirectoryConfigOutputReference" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsOpenApiToolServiceDirectoryConfigOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsOpenApiToolServiceDirectoryConfigOutputReference.Initializer"></a>
 
@@ -47491,6 +47855,8 @@ internal_value: CesAppVersionSnapshotToolsOpenApiToolServiceDirectoryConfig
 
 ### CesAppVersionSnapshotToolsOpenApiToolTlsConfigCaCertsList <a name="CesAppVersionSnapshotToolsOpenApiToolTlsConfigCaCertsList" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsOpenApiToolTlsConfigCaCertsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsOpenApiToolTlsConfigCaCertsList.Initializer"></a>
 
 ```python
@@ -47649,6 +48015,8 @@ fqn: str
 
 
 ### CesAppVersionSnapshotToolsOpenApiToolTlsConfigCaCertsOutputReference <a name="CesAppVersionSnapshotToolsOpenApiToolTlsConfigCaCertsOutputReference" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsOpenApiToolTlsConfigCaCertsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsOpenApiToolTlsConfigCaCertsOutputReference.Initializer"></a>
 
@@ -47966,6 +48334,8 @@ internal_value: CesAppVersionSnapshotToolsOpenApiToolTlsConfigCaCerts
 
 ### CesAppVersionSnapshotToolsOpenApiToolTlsConfigList <a name="CesAppVersionSnapshotToolsOpenApiToolTlsConfigList" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsOpenApiToolTlsConfigList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsOpenApiToolTlsConfigList.Initializer"></a>
 
 ```python
@@ -48124,6 +48494,8 @@ fqn: str
 
 
 ### CesAppVersionSnapshotToolsOpenApiToolTlsConfigOutputReference <a name="CesAppVersionSnapshotToolsOpenApiToolTlsConfigOutputReference" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsOpenApiToolTlsConfigOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsOpenApiToolTlsConfigOutputReference.Initializer"></a>
 
@@ -48429,6 +48801,8 @@ internal_value: CesAppVersionSnapshotToolsOpenApiToolTlsConfig
 
 
 ### CesAppVersionSnapshotToolsOutputReference <a name="CesAppVersionSnapshotToolsOutputReference" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsOutputReference.Initializer"></a>
 
@@ -48867,6 +49241,8 @@ internal_value: CesAppVersionSnapshotTools
 
 ### CesAppVersionSnapshotToolsPythonFunctionList <a name="CesAppVersionSnapshotToolsPythonFunctionList" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsPythonFunctionList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsPythonFunctionList.Initializer"></a>
 
 ```python
@@ -49025,6 +49401,8 @@ fqn: str
 
 
 ### CesAppVersionSnapshotToolsPythonFunctionOutputReference <a name="CesAppVersionSnapshotToolsPythonFunctionOutputReference" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsPythonFunctionOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsPythonFunctionOutputReference.Initializer"></a>
 
@@ -49353,6 +49731,8 @@ internal_value: CesAppVersionSnapshotToolsPythonFunction
 
 ### CesAppVersionSnapshotToolsSystemToolList <a name="CesAppVersionSnapshotToolsSystemToolList" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsSystemToolList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsSystemToolList.Initializer"></a>
 
 ```python
@@ -49511,6 +49891,8 @@ fqn: str
 
 
 ### CesAppVersionSnapshotToolsSystemToolOutputReference <a name="CesAppVersionSnapshotToolsSystemToolOutputReference" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsSystemToolOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionSnapshotToolsSystemToolOutputReference.Initializer"></a>
 
@@ -49827,6 +50209,8 @@ internal_value: CesAppVersionSnapshotToolsSystemTool
 
 
 ### CesAppVersionTimeoutsOutputReference <a name="CesAppVersionTimeoutsOutputReference" id="@cdktn/provider-google.cesAppVersion.CesAppVersionTimeoutsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.cesAppVersion.CesAppVersionTimeoutsOutputReference.Initializer"></a>
 

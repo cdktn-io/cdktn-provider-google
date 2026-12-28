@@ -4,7 +4,9 @@
 
 ### ChronicleRetrohunt <a name="ChronicleRetrohunt" id="@cdktn/provider-google.chronicleRetrohunt.ChronicleRetrohunt"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_retrohunt google_chronicle_retrohunt}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_retrohunt | google_chronicle_retrohunt}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.chronicleRetrohunt.ChronicleRetrohunt.Initializer"></a>
 
@@ -47,8 +49,8 @@ chronicleRetrohunt.ChronicleRetrohunt(
 | <code><a href="#@cdktn/provider-google.chronicleRetrohunt.ChronicleRetrohunt.Initializer.parameter.location">location</a></code> | <code>str</code> | The location of the resource. |
 | <code><a href="#@cdktn/provider-google.chronicleRetrohunt.ChronicleRetrohunt.Initializer.parameter.processInterval">process_interval</a></code> | <code><a href="#@cdktn/provider-google.chronicleRetrohunt.ChronicleRetrohuntProcessInterval">ChronicleRetrohuntProcessInterval</a></code> | process_interval block. |
 | <code><a href="#@cdktn/provider-google.chronicleRetrohunt.ChronicleRetrohunt.Initializer.parameter.rule">rule</a></code> | <code>str</code> | The Rule ID of the rule. |
-| <code><a href="#@cdktn/provider-google.chronicleRetrohunt.ChronicleRetrohunt.Initializer.parameter.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_retrohunt#id ChronicleRetrohunt#id}. |
-| <code><a href="#@cdktn/provider-google.chronicleRetrohunt.ChronicleRetrohunt.Initializer.parameter.project">project</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_retrohunt#project ChronicleRetrohunt#project}. |
+| <code><a href="#@cdktn/provider-google.chronicleRetrohunt.ChronicleRetrohunt.Initializer.parameter.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_retrohunt#id \| ChronicleRetrohunt#id}. |
+| <code><a href="#@cdktn/provider-google.chronicleRetrohunt.ChronicleRetrohunt.Initializer.parameter.project">project</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_retrohunt#project \| ChronicleRetrohunt#project}. |
 | <code><a href="#@cdktn/provider-google.chronicleRetrohunt.ChronicleRetrohunt.Initializer.parameter.retrohunt">retrohunt</a></code> | <code>str</code> | The retrohunt ID of the Retrohunt. |
 | <code><a href="#@cdktn/provider-google.chronicleRetrohunt.ChronicleRetrohunt.Initializer.parameter.timeouts">timeouts</a></code> | <code><a href="#@cdktn/provider-google.chronicleRetrohunt.ChronicleRetrohuntTimeouts">ChronicleRetrohuntTimeouts</a></code> | timeouts block. |
 
@@ -120,7 +122,7 @@ Must be unique amongst siblings in the same scope
 
 The unique identifier for the Chronicle instance, which is the same as the customer ID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_retrohunt#instance ChronicleRetrohunt#instance}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_retrohunt#instance | ChronicleRetrohunt#instance}
 
 ---
 
@@ -132,7 +134,7 @@ The location of the resource.
 
 This is the geographical region where the Chronicle instance resides, such as "us" or "europe-west2".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_retrohunt#location ChronicleRetrohunt#location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_retrohunt#location | ChronicleRetrohunt#location}
 
 ---
 
@@ -142,7 +144,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 process_interval block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_retrohunt#process_interval ChronicleRetrohunt#process_interval}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_retrohunt#process_interval | ChronicleRetrohunt#process_interval}
 
 ---
 
@@ -152,7 +154,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The Rule ID of the rule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_retrohunt#rule ChronicleRetrohunt#rule}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_retrohunt#rule | ChronicleRetrohunt#rule}
 
 ---
 
@@ -160,7 +162,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_retrohunt#id ChronicleRetrohunt#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_retrohunt#id | ChronicleRetrohunt#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -171,7 +173,7 @@ If you experience problems setting this value it might not be settable. Please t
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_retrohunt#project ChronicleRetrohunt#project}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_retrohunt#project | ChronicleRetrohunt#project}.
 
 ---
 
@@ -183,7 +185,7 @@ The retrohunt ID of the Retrohunt.
 
 A retrohunt is an execution of a Rule over a time range in the past.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_retrohunt#retrohunt ChronicleRetrohunt#retrohunt}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_retrohunt#retrohunt | ChronicleRetrohunt#retrohunt}
 
 ---
 
@@ -193,7 +195,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_retrohunt#timeouts ChronicleRetrohunt#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_retrohunt#timeouts | ChronicleRetrohunt#timeouts}
 
 ---
 
@@ -636,7 +638,7 @@ def put_process_interval(
 
 Exclusive end of the interval.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_retrohunt#end_time ChronicleRetrohunt#end_time}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_retrohunt#end_time | ChronicleRetrohunt#end_time}
 
 ---
 
@@ -646,7 +648,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Inclusive start of the interval.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_retrohunt#start_time ChronicleRetrohunt#start_time}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_retrohunt#start_time | ChronicleRetrohunt#start_time}
 
 ---
 
@@ -663,7 +665,7 @@ def put_timeouts(
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_retrohunt#create ChronicleRetrohunt#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_retrohunt#create | ChronicleRetrohunt#create}.
 
 ---
 
@@ -671,7 +673,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_retrohunt#delete ChronicleRetrohunt#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_retrohunt#delete | ChronicleRetrohunt#delete}.
 
 ---
 
@@ -813,7 +815,7 @@ The construct id used in the generated config for the ChronicleRetrohunt to impo
 
 The id of the existing ChronicleRetrohunt that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_retrohunt#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_retrohunt#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1269,8 +1271,8 @@ chronicleRetrohunt.ChronicleRetrohuntConfig(
 | <code><a href="#@cdktn/provider-google.chronicleRetrohunt.ChronicleRetrohuntConfig.property.location">location</a></code> | <code>str</code> | The location of the resource. |
 | <code><a href="#@cdktn/provider-google.chronicleRetrohunt.ChronicleRetrohuntConfig.property.processInterval">process_interval</a></code> | <code><a href="#@cdktn/provider-google.chronicleRetrohunt.ChronicleRetrohuntProcessInterval">ChronicleRetrohuntProcessInterval</a></code> | process_interval block. |
 | <code><a href="#@cdktn/provider-google.chronicleRetrohunt.ChronicleRetrohuntConfig.property.rule">rule</a></code> | <code>str</code> | The Rule ID of the rule. |
-| <code><a href="#@cdktn/provider-google.chronicleRetrohunt.ChronicleRetrohuntConfig.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_retrohunt#id ChronicleRetrohunt#id}. |
-| <code><a href="#@cdktn/provider-google.chronicleRetrohunt.ChronicleRetrohuntConfig.property.project">project</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_retrohunt#project ChronicleRetrohunt#project}. |
+| <code><a href="#@cdktn/provider-google.chronicleRetrohunt.ChronicleRetrohuntConfig.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_retrohunt#id \| ChronicleRetrohunt#id}. |
+| <code><a href="#@cdktn/provider-google.chronicleRetrohunt.ChronicleRetrohuntConfig.property.project">project</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_retrohunt#project \| ChronicleRetrohunt#project}. |
 | <code><a href="#@cdktn/provider-google.chronicleRetrohunt.ChronicleRetrohuntConfig.property.retrohunt">retrohunt</a></code> | <code>str</code> | The retrohunt ID of the Retrohunt. |
 | <code><a href="#@cdktn/provider-google.chronicleRetrohunt.ChronicleRetrohuntConfig.property.timeouts">timeouts</a></code> | <code><a href="#@cdktn/provider-google.chronicleRetrohunt.ChronicleRetrohuntTimeouts">ChronicleRetrohuntTimeouts</a></code> | timeouts block. |
 
@@ -1356,7 +1358,7 @@ instance: str
 
 The unique identifier for the Chronicle instance, which is the same as the customer ID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_retrohunt#instance ChronicleRetrohunt#instance}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_retrohunt#instance | ChronicleRetrohunt#instance}
 
 ---
 
@@ -1372,7 +1374,7 @@ The location of the resource.
 
 This is the geographical region where the Chronicle instance resides, such as "us" or "europe-west2".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_retrohunt#location ChronicleRetrohunt#location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_retrohunt#location | ChronicleRetrohunt#location}
 
 ---
 
@@ -1386,7 +1388,7 @@ process_interval: ChronicleRetrohuntProcessInterval
 
 process_interval block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_retrohunt#process_interval ChronicleRetrohunt#process_interval}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_retrohunt#process_interval | ChronicleRetrohunt#process_interval}
 
 ---
 
@@ -1400,7 +1402,7 @@ rule: str
 
 The Rule ID of the rule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_retrohunt#rule ChronicleRetrohunt#rule}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_retrohunt#rule | ChronicleRetrohunt#rule}
 
 ---
 
@@ -1412,7 +1414,7 @@ id: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_retrohunt#id ChronicleRetrohunt#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_retrohunt#id | ChronicleRetrohunt#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1427,7 +1429,7 @@ project: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_retrohunt#project ChronicleRetrohunt#project}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_retrohunt#project | ChronicleRetrohunt#project}.
 
 ---
 
@@ -1443,7 +1445,7 @@ The retrohunt ID of the Retrohunt.
 
 A retrohunt is an execution of a Rule over a time range in the past.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_retrohunt#retrohunt ChronicleRetrohunt#retrohunt}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_retrohunt#retrohunt | ChronicleRetrohunt#retrohunt}
 
 ---
 
@@ -1457,7 +1459,7 @@ timeouts: ChronicleRetrohuntTimeouts
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_retrohunt#timeouts ChronicleRetrohunt#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_retrohunt#timeouts | ChronicleRetrohunt#timeouts}
 
 ---
 
@@ -1504,7 +1506,7 @@ end_time: str
 
 Exclusive end of the interval.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_retrohunt#end_time ChronicleRetrohunt#end_time}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_retrohunt#end_time | ChronicleRetrohunt#end_time}
 
 ---
 
@@ -1518,7 +1520,7 @@ start_time: str
 
 Inclusive start of the interval.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_retrohunt#start_time ChronicleRetrohunt#start_time}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_retrohunt#start_time | ChronicleRetrohunt#start_time}
 
 ---
 
@@ -1539,8 +1541,8 @@ chronicleRetrohunt.ChronicleRetrohuntTimeouts(
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-google.chronicleRetrohunt.ChronicleRetrohuntTimeouts.property.create">create</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_retrohunt#create ChronicleRetrohunt#create}. |
-| <code><a href="#@cdktn/provider-google.chronicleRetrohunt.ChronicleRetrohuntTimeouts.property.delete">delete</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_retrohunt#delete ChronicleRetrohunt#delete}. |
+| <code><a href="#@cdktn/provider-google.chronicleRetrohunt.ChronicleRetrohuntTimeouts.property.create">create</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_retrohunt#create \| ChronicleRetrohunt#create}. |
+| <code><a href="#@cdktn/provider-google.chronicleRetrohunt.ChronicleRetrohuntTimeouts.property.delete">delete</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_retrohunt#delete \| ChronicleRetrohunt#delete}. |
 
 ---
 
@@ -1552,7 +1554,7 @@ create: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_retrohunt#create ChronicleRetrohunt#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_retrohunt#create | ChronicleRetrohunt#create}.
 
 ---
 
@@ -1564,13 +1566,15 @@ delete: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_retrohunt#delete ChronicleRetrohunt#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_retrohunt#delete | ChronicleRetrohunt#delete}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### ChronicleRetrohuntExecutionIntervalList <a name="ChronicleRetrohuntExecutionIntervalList" id="@cdktn/provider-google.chronicleRetrohunt.ChronicleRetrohuntExecutionIntervalList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.chronicleRetrohunt.ChronicleRetrohuntExecutionIntervalList.Initializer"></a>
 
@@ -1730,6 +1734,8 @@ fqn: str
 
 
 ### ChronicleRetrohuntExecutionIntervalOutputReference <a name="ChronicleRetrohuntExecutionIntervalOutputReference" id="@cdktn/provider-google.chronicleRetrohunt.ChronicleRetrohuntExecutionIntervalOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.chronicleRetrohunt.ChronicleRetrohuntExecutionIntervalOutputReference.Initializer"></a>
 
@@ -2046,6 +2052,8 @@ internal_value: ChronicleRetrohuntExecutionInterval
 
 
 ### ChronicleRetrohuntProcessIntervalOutputReference <a name="ChronicleRetrohuntProcessIntervalOutputReference" id="@cdktn/provider-google.chronicleRetrohunt.ChronicleRetrohuntProcessIntervalOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.chronicleRetrohunt.ChronicleRetrohuntProcessIntervalOutputReference.Initializer"></a>
 
@@ -2364,6 +2372,8 @@ internal_value: ChronicleRetrohuntProcessInterval
 
 
 ### ChronicleRetrohuntTimeoutsOutputReference <a name="ChronicleRetrohuntTimeoutsOutputReference" id="@cdktn/provider-google.chronicleRetrohunt.ChronicleRetrohuntTimeoutsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.chronicleRetrohunt.ChronicleRetrohuntTimeoutsOutputReference.Initializer"></a>
 

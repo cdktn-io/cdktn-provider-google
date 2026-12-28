@@ -4,7 +4,9 @@
 
 ### KmsKeyRingIamMember <a name="KmsKeyRingIamMember" id="@cdktn/provider-google.kmsKeyRingIamMember.KmsKeyRingIamMember"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_key_ring_iam_member google_kms_key_ring_iam_member}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_key_ring_iam_member | google_kms_key_ring_iam_member}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.kmsKeyRingIamMember.KmsKeyRingIamMember.Initializer"></a>
 
@@ -551,7 +553,7 @@ The construct id used in the generated config for the KmsKeyRingIamMember to imp
 
 The id of the existing KmsKeyRingIamMember that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_key_ring_iam_member#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_key_ring_iam_member#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -885,9 +887,9 @@ new KmsKeyRingIamMemberCondition {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-google.kmsKeyRingIamMember.KmsKeyRingIamMemberCondition.property.expression">Expression</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_key_ring_iam_member#expression KmsKeyRingIamMember#expression}. |
-| <code><a href="#@cdktn/provider-google.kmsKeyRingIamMember.KmsKeyRingIamMemberCondition.property.title">Title</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_key_ring_iam_member#title KmsKeyRingIamMember#title}. |
-| <code><a href="#@cdktn/provider-google.kmsKeyRingIamMember.KmsKeyRingIamMemberCondition.property.description">Description</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_key_ring_iam_member#description KmsKeyRingIamMember#description}. |
+| <code><a href="#@cdktn/provider-google.kmsKeyRingIamMember.KmsKeyRingIamMemberCondition.property.expression">Expression</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_key_ring_iam_member#expression \| KmsKeyRingIamMember#expression}. |
+| <code><a href="#@cdktn/provider-google.kmsKeyRingIamMember.KmsKeyRingIamMemberCondition.property.title">Title</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_key_ring_iam_member#title \| KmsKeyRingIamMember#title}. |
+| <code><a href="#@cdktn/provider-google.kmsKeyRingIamMember.KmsKeyRingIamMemberCondition.property.description">Description</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_key_ring_iam_member#description \| KmsKeyRingIamMember#description}. |
 
 ---
 
@@ -899,7 +901,7 @@ public string Expression { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_key_ring_iam_member#expression KmsKeyRingIamMember#expression}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_key_ring_iam_member#expression | KmsKeyRingIamMember#expression}.
 
 ---
 
@@ -911,7 +913,7 @@ public string Title { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_key_ring_iam_member#title KmsKeyRingIamMember#title}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_key_ring_iam_member#title | KmsKeyRingIamMember#title}.
 
 ---
 
@@ -923,7 +925,7 @@ public string Description { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_key_ring_iam_member#description KmsKeyRingIamMember#description}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_key_ring_iam_member#description | KmsKeyRingIamMember#description}.
 
 ---
 
@@ -961,11 +963,11 @@ new KmsKeyRingIamMemberConfig {
 | <code><a href="#@cdktn/provider-google.kmsKeyRingIamMember.KmsKeyRingIamMemberConfig.property.lifecycle">Lifecycle</a></code> | <code>Io.Cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google.kmsKeyRingIamMember.KmsKeyRingIamMemberConfig.property.provider">Provider</a></code> | <code>Io.Cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google.kmsKeyRingIamMember.KmsKeyRingIamMemberConfig.property.provisioners">Provisioners</a></code> | <code>Io.Cdktn.FileProvisioner\|Io.Cdktn.LocalExecProvisioner\|Io.Cdktn.RemoteExecProvisioner[]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-google.kmsKeyRingIamMember.KmsKeyRingIamMemberConfig.property.keyRingId">KeyRingId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_key_ring_iam_member#key_ring_id KmsKeyRingIamMember#key_ring_id}. |
-| <code><a href="#@cdktn/provider-google.kmsKeyRingIamMember.KmsKeyRingIamMemberConfig.property.member">Member</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_key_ring_iam_member#member KmsKeyRingIamMember#member}. |
-| <code><a href="#@cdktn/provider-google.kmsKeyRingIamMember.KmsKeyRingIamMemberConfig.property.role">Role</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_key_ring_iam_member#role KmsKeyRingIamMember#role}. |
+| <code><a href="#@cdktn/provider-google.kmsKeyRingIamMember.KmsKeyRingIamMemberConfig.property.keyRingId">KeyRingId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_key_ring_iam_member#key_ring_id \| KmsKeyRingIamMember#key_ring_id}. |
+| <code><a href="#@cdktn/provider-google.kmsKeyRingIamMember.KmsKeyRingIamMemberConfig.property.member">Member</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_key_ring_iam_member#member \| KmsKeyRingIamMember#member}. |
+| <code><a href="#@cdktn/provider-google.kmsKeyRingIamMember.KmsKeyRingIamMemberConfig.property.role">Role</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_key_ring_iam_member#role \| KmsKeyRingIamMember#role}. |
 | <code><a href="#@cdktn/provider-google.kmsKeyRingIamMember.KmsKeyRingIamMemberConfig.property.condition">Condition</a></code> | <code><a href="#@cdktn/provider-google.kmsKeyRingIamMember.KmsKeyRingIamMemberCondition">KmsKeyRingIamMemberCondition</a></code> | condition block. |
-| <code><a href="#@cdktn/provider-google.kmsKeyRingIamMember.KmsKeyRingIamMemberConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_key_ring_iam_member#id KmsKeyRingIamMember#id}. |
+| <code><a href="#@cdktn/provider-google.kmsKeyRingIamMember.KmsKeyRingIamMemberConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_key_ring_iam_member#id \| KmsKeyRingIamMember#id}. |
 
 ---
 
@@ -1047,7 +1049,7 @@ public string KeyRingId { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_key_ring_iam_member#key_ring_id KmsKeyRingIamMember#key_ring_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_key_ring_iam_member#key_ring_id | KmsKeyRingIamMember#key_ring_id}.
 
 ---
 
@@ -1059,7 +1061,7 @@ public string Member { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_key_ring_iam_member#member KmsKeyRingIamMember#member}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_key_ring_iam_member#member | KmsKeyRingIamMember#member}.
 
 ---
 
@@ -1071,7 +1073,7 @@ public string Role { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_key_ring_iam_member#role KmsKeyRingIamMember#role}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_key_ring_iam_member#role | KmsKeyRingIamMember#role}.
 
 ---
 
@@ -1085,7 +1087,7 @@ public KmsKeyRingIamMemberCondition Condition { get; set; }
 
 condition block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_key_ring_iam_member#condition KmsKeyRingIamMember#condition}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_key_ring_iam_member#condition | KmsKeyRingIamMember#condition}
 
 ---
 
@@ -1097,7 +1099,7 @@ public string Id { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_key_ring_iam_member#id KmsKeyRingIamMember#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_key_ring_iam_member#id | KmsKeyRingIamMember#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1107,6 +1109,8 @@ If you experience problems setting this value it might not be settable. Please t
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### KmsKeyRingIamMemberConditionOutputReference <a name="KmsKeyRingIamMemberConditionOutputReference" id="@cdktn/provider-google.kmsKeyRingIamMember.KmsKeyRingIamMemberConditionOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.kmsKeyRingIamMember.KmsKeyRingIamMemberConditionOutputReference.Initializer"></a>
 

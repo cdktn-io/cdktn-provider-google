@@ -4,7 +4,9 @@
 
 ### SqlDatabaseInstance <a name="SqlDatabaseInstance" id="@cdktn/provider-google.sqlDatabaseInstance.SqlDatabaseInstance"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance google_sql_database_instance}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance | google_sql_database_instance}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.sqlDatabaseInstance.SqlDatabaseInstance.Initializer"></a>
 
@@ -838,7 +840,7 @@ The construct id used in the generated config for the SqlDatabaseInstance to imp
 
 The id of the existing SqlDatabaseInstance that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1881,7 +1883,7 @@ public readonly deploymentName: string;
 
 A unique identifier for the blue-green deployment within the project and region.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#deployment_name SqlDatabaseInstance#deployment_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#deployment_name | SqlDatabaseInstance#deployment_name}
 
 ---
 
@@ -1895,7 +1897,7 @@ public readonly activeEnvironment: string;
 
 Permissible values: "SOURCE" (default) or "TARGET". Changing to "TARGET" triggers the atomic switchover.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#active_environment SqlDatabaseInstance#active_environment}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#active_environment | SqlDatabaseInstance#active_environment}
 
 ---
 
@@ -1911,7 +1913,7 @@ Defaults to false.
 
 If true, removing the blue_green_deployment block after switchover automatically deletes the former Blue (Source) instance from GCP.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#delete_old_source_on_destroy SqlDatabaseInstance#delete_old_source_on_destroy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#delete_old_source_on_destroy | SqlDatabaseInstance#delete_old_source_on_destroy}
 
 ---
 
@@ -1925,7 +1927,7 @@ public readonly description: string;
 
 User-provided description for the blue-green deployment.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#description SqlDatabaseInstance#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#description | SqlDatabaseInstance#description}
 
 ---
 
@@ -1939,7 +1941,7 @@ public readonly targetDatabaseVersion: string;
 
 The target database version for Major Version Upgrades (e.g., MYSQL_8_4 or POSTGRES_15).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#target_database_version SqlDatabaseInstance#target_database_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#target_database_version | SqlDatabaseInstance#target_database_version}
 
 ---
 
@@ -1988,7 +1990,7 @@ public readonly sourceInstanceName: string;
 
 The name of the instance from which the point in time should be restored.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#source_instance_name SqlDatabaseInstance#source_instance_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#source_instance_name | SqlDatabaseInstance#source_instance_name}
 
 ---
 
@@ -2004,7 +2006,7 @@ The name of the allocated ip range for the private ip CloudSQL instance.
 
 For example: "google-managed-services-default". If set, the cloned instance ip will be created in the allocated range. The range name must comply with [RFC 1035](https://tools.ietf.org/html/rfc1035). Specifically, the name must be 1-63 characters long and match the regular expression [a-z]([-a-z0-9]*[a-z0-9])?.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#allocated_ip_range SqlDatabaseInstance#allocated_ip_range}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#allocated_ip_range | SqlDatabaseInstance#allocated_ip_range}
 
 ---
 
@@ -2020,7 +2022,7 @@ public readonly databaseNames: string[];
 
 Clone all databases if empty.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#database_names SqlDatabaseInstance#database_names}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#database_names | SqlDatabaseInstance#database_names}
 
 ---
 
@@ -2034,7 +2036,7 @@ public readonly pointInTime: string;
 
 The timestamp of the point in time that should be restored.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#point_in_time SqlDatabaseInstance#point_in_time}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#point_in_time | SqlDatabaseInstance#point_in_time}
 
 ---
 
@@ -2050,7 +2052,7 @@ public readonly preferredZone: string;
 
 If no zone is specified, clone to the same zone as the source instance.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#preferred_zone SqlDatabaseInstance#preferred_zone}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#preferred_zone | SqlDatabaseInstance#preferred_zone}
 
 ---
 
@@ -2064,7 +2066,7 @@ public readonly sourceInstanceDeletionTime: string;
 
 The timestamp of when the source instance was deleted for a clone from a deleted instance.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#source_instance_deletion_time SqlDatabaseInstance#source_instance_deletion_time}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#source_instance_deletion_time | SqlDatabaseInstance#source_instance_deletion_time}
 
 ---
 
@@ -2078,7 +2080,7 @@ public readonly sourceProject: string;
 
 The project ID of the source project.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#source_project SqlDatabaseInstance#source_project}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#source_project | SqlDatabaseInstance#source_project}
 
 ---
 
@@ -2111,10 +2113,10 @@ const sqlDatabaseInstanceConfig: sqlDatabaseInstance.SqlDatabaseInstanceConfig =
 | <code><a href="#@cdktn/provider-google.sqlDatabaseInstance.SqlDatabaseInstanceConfig.property.deletionPolicy">deletionPolicy</a></code> | <code>string</code> | Whether Terraform will be prevented from destroying the instance. |
 | <code><a href="#@cdktn/provider-google.sqlDatabaseInstance.SqlDatabaseInstanceConfig.property.deletionProtection">deletionProtection</a></code> | <code>boolean \| cdktn.IResolvable</code> | Used to block Terraform from deleting a SQL Instance. Defaults to true. |
 | <code><a href="#@cdktn/provider-google.sqlDatabaseInstance.SqlDatabaseInstanceConfig.property.encryptionConfidentialMode">encryptionConfidentialMode</a></code> | <code>boolean \| cdktn.IResolvable</code> | Enables Confidential Mode on Hyperdisk storage for enhanced security. Only supported on Zonal C4A PG and MySQL instances. |
-| <code><a href="#@cdktn/provider-google.sqlDatabaseInstance.SqlDatabaseInstanceConfig.property.encryptionKeyName">encryptionKeyName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#encryption_key_name SqlDatabaseInstance#encryption_key_name}. |
+| <code><a href="#@cdktn/provider-google.sqlDatabaseInstance.SqlDatabaseInstanceConfig.property.encryptionKeyName">encryptionKeyName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#encryption_key_name \| SqlDatabaseInstance#encryption_key_name}. |
 | <code><a href="#@cdktn/provider-google.sqlDatabaseInstance.SqlDatabaseInstanceConfig.property.enforceNewSqlNetworkArchitecture">enforceNewSqlNetworkArchitecture</a></code> | <code>boolean \| cdktn.IResolvable</code> | Whether to enforce the new SQL network architecture. |
 | <code><a href="#@cdktn/provider-google.sqlDatabaseInstance.SqlDatabaseInstanceConfig.property.finalBackupDescription">finalBackupDescription</a></code> | <code>string</code> | The description of final backup if instance enable create final backup during instance deletion. |
-| <code><a href="#@cdktn/provider-google.sqlDatabaseInstance.SqlDatabaseInstanceConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#id SqlDatabaseInstance#id}. |
+| <code><a href="#@cdktn/provider-google.sqlDatabaseInstance.SqlDatabaseInstanceConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#id \| SqlDatabaseInstance#id}. |
 | <code><a href="#@cdktn/provider-google.sqlDatabaseInstance.SqlDatabaseInstanceConfig.property.includeReplicasForMajorVersionUpgrade">includeReplicasForMajorVersionUpgrade</a></code> | <code>boolean \| cdktn.IResolvable</code> | When this parameter is set to true, Cloud SQL instances can perform in-place major version upgrades of read replicas along with the primary instance when 'database_version' is updated. |
 | <code><a href="#@cdktn/provider-google.sqlDatabaseInstance.SqlDatabaseInstanceConfig.property.instanceType">instanceType</a></code> | <code>string</code> | The type of the instance. See https://cloud.google.com/sql/docs/mysql/admin-api/rest/v1/instances#SqlInstanceType for supported values. |
 | <code><a href="#@cdktn/provider-google.sqlDatabaseInstance.SqlDatabaseInstanceConfig.property.maintenanceVersion">maintenanceVersion</a></code> | <code>string</code> | Maintenance version. |
@@ -2219,7 +2221,7 @@ The MySQL, PostgreSQL or SQL Server version to use.
 
 Supported values include MYSQL_5_6, MYSQL_5_7, MYSQL_8_0, MYSQL_8_4, POSTGRES_9_6, POSTGRES_10, POSTGRES_11, POSTGRES_12, POSTGRES_13, POSTGRES_14, POSTGRES_15, POSTGRES_16, POSTGRES_17, POSTGRES_18, SQLSERVER_2022_STANDARD, SQLSERVER_2022_ENTERPRISE, SQLSERVER_2022_EXPRESS, SQLSERVER_2022_WEB, SQLSERVER_2025_STANDARD, SQLSERVER_2025_ENTERPRISE, SQLSERVER_2025_EXPRESS, SQLSERVER_2025_WEB. Database Version Policies includes an up-to-date reference of supported versions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#database_version SqlDatabaseInstance#database_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#database_version | SqlDatabaseInstance#database_version}
 
 ---
 
@@ -2233,7 +2235,7 @@ public readonly backupdrBackup: string;
 
 The name of the BackupDR backup to restore from.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#backupdr_backup SqlDatabaseInstance#backupdr_backup}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#backupdr_backup | SqlDatabaseInstance#backupdr_backup}
 
 ---
 
@@ -2247,7 +2249,7 @@ public readonly blueGreenDeployment: SqlDatabaseInstanceBlueGreenDeployment;
 
 blue_green_deployment block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#blue_green_deployment SqlDatabaseInstance#blue_green_deployment}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#blue_green_deployment | SqlDatabaseInstance#blue_green_deployment}
 
 ---
 
@@ -2261,7 +2263,7 @@ public readonly clone: SqlDatabaseInstanceClone;
 
 clone block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#clone SqlDatabaseInstance#clone}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#clone | SqlDatabaseInstance#clone}
 
 ---
 
@@ -2275,7 +2277,7 @@ public readonly databaseCenterIntegration: string;
 
 The Database Center integration control.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#database_center_integration SqlDatabaseInstance#database_center_integration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#database_center_integration | SqlDatabaseInstance#database_center_integration}
 
 ---
 
@@ -2297,7 +2299,7 @@ management without updating or deleting the resource in the API.
 When set to "DELETE", deleting the resource is allowed.
 
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#deletion_policy SqlDatabaseInstance#deletion_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#deletion_policy | SqlDatabaseInstance#deletion_policy}
 
 ---
 
@@ -2311,7 +2313,7 @@ public readonly deletionProtection: boolean | IResolvable;
 
 Used to block Terraform from deleting a SQL Instance. Defaults to true.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#deletion_protection SqlDatabaseInstance#deletion_protection}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#deletion_protection | SqlDatabaseInstance#deletion_protection}
 
 ---
 
@@ -2325,7 +2327,7 @@ public readonly encryptionConfidentialMode: boolean | IResolvable;
 
 Enables Confidential Mode on Hyperdisk storage for enhanced security. Only supported on Zonal C4A PG and MySQL instances.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#encryption_confidential_mode SqlDatabaseInstance#encryption_confidential_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#encryption_confidential_mode | SqlDatabaseInstance#encryption_confidential_mode}
 
 ---
 
@@ -2337,7 +2339,7 @@ public readonly encryptionKeyName: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#encryption_key_name SqlDatabaseInstance#encryption_key_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#encryption_key_name | SqlDatabaseInstance#encryption_key_name}.
 
 ---
 
@@ -2351,7 +2353,7 @@ public readonly enforceNewSqlNetworkArchitecture: boolean | IResolvable;
 
 Whether to enforce the new SQL network architecture.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#enforce_new_sql_network_architecture SqlDatabaseInstance#enforce_new_sql_network_architecture}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#enforce_new_sql_network_architecture | SqlDatabaseInstance#enforce_new_sql_network_architecture}
 
 ---
 
@@ -2365,7 +2367,7 @@ public readonly finalBackupDescription: string;
 
 The description of final backup if instance enable create final backup during instance deletion.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#final_backup_description SqlDatabaseInstance#final_backup_description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#final_backup_description | SqlDatabaseInstance#final_backup_description}
 
 ---
 
@@ -2377,7 +2379,7 @@ public readonly id: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#id SqlDatabaseInstance#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#id | SqlDatabaseInstance#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -2396,7 +2398,7 @@ When this parameter is set to true, Cloud SQL instances can perform in-place maj
 
 This is an input-only field that is not persisted in the API and only takes effect during a major version upgrade.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#include_replicas_for_major_version_upgrade SqlDatabaseInstance#include_replicas_for_major_version_upgrade}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#include_replicas_for_major_version_upgrade | SqlDatabaseInstance#include_replicas_for_major_version_upgrade}
 
 ---
 
@@ -2410,7 +2412,7 @@ public readonly instanceType: string;
 
 The type of the instance. See https://cloud.google.com/sql/docs/mysql/admin-api/rest/v1/instances#SqlInstanceType for supported values.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#instance_type SqlDatabaseInstance#instance_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#instance_type | SqlDatabaseInstance#instance_type}
 
 ---
 
@@ -2424,7 +2426,7 @@ public readonly maintenanceVersion: string;
 
 Maintenance version.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#maintenance_version SqlDatabaseInstance#maintenance_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#maintenance_version | SqlDatabaseInstance#maintenance_version}
 
 ---
 
@@ -2440,7 +2442,7 @@ The name of the instance that will act as the master in the replication setup.
 
 Note, this requires the master to have binary_log_enabled set, as well as existing backups.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#master_instance_name SqlDatabaseInstance#master_instance_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#master_instance_name | SqlDatabaseInstance#master_instance_name}
 
 ---
 
@@ -2456,7 +2458,7 @@ The name of the instance.
 
 If the name is left blank, Terraform will randomly generate one when the instance is first created. This is done because after a name is used, it cannot be reused for up to one week.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#name SqlDatabaseInstance#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#name | SqlDatabaseInstance#name}
 
 ---
 
@@ -2472,7 +2474,7 @@ For a read pool instance, the number of nodes in the read pool.
 
 For read pools with auto scaling enabled, this field is read only.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#node_count SqlDatabaseInstance#node_count}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#node_count | SqlDatabaseInstance#node_count}
 
 ---
 
@@ -2486,7 +2488,7 @@ public readonly pointInTimeRestoreContext: SqlDatabaseInstancePointInTimeRestore
 
 point_in_time_restore_context block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#point_in_time_restore_context SqlDatabaseInstance#point_in_time_restore_context}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#point_in_time_restore_context | SqlDatabaseInstance#point_in_time_restore_context}
 
 ---
 
@@ -2502,7 +2504,7 @@ The ID of the project in which the resource belongs.
 
 If it is not provided, the provider project is used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#project SqlDatabaseInstance#project}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#project | SqlDatabaseInstance#project}
 
 ---
 
@@ -2518,7 +2520,7 @@ The region the instance will sit in.
 
 Note, Cloud SQL is not available in all regions. A valid region must be provided to use this resource. If a region is not provided in the resource definition, the provider region will be used instead, but this will be an apply-time error for instances if the provider region is not supported with Cloud SQL. If you choose not to provide the region argument for this resource, make sure you understand this.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#region SqlDatabaseInstance#region}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#region | SqlDatabaseInstance#region}
 
 ---
 
@@ -2532,7 +2534,7 @@ public readonly replicaConfiguration: SqlDatabaseInstanceReplicaConfiguration;
 
 replica_configuration block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#replica_configuration SqlDatabaseInstance#replica_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#replica_configuration | SqlDatabaseInstance#replica_configuration}
 
 ---
 
@@ -2546,7 +2548,7 @@ public readonly replicaNames: string[];
 
 The replicas of the instance.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#replica_names SqlDatabaseInstance#replica_names}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#replica_names | SqlDatabaseInstance#replica_names}
 
 ---
 
@@ -2560,7 +2562,7 @@ public readonly replicationCluster: SqlDatabaseInstanceReplicationCluster;
 
 replication_cluster block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#replication_cluster SqlDatabaseInstance#replication_cluster}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#replication_cluster | SqlDatabaseInstance#replication_cluster}
 
 ---
 
@@ -2574,7 +2576,7 @@ public readonly restoreBackupContext: SqlDatabaseInstanceRestoreBackupContext;
 
 restore_backup_context block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#restore_backup_context SqlDatabaseInstance#restore_backup_context}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#restore_backup_context | SqlDatabaseInstance#restore_backup_context}
 
 ---
 
@@ -2588,7 +2590,7 @@ public readonly rootPassword: string;
 
 Initial root password. Required for MS SQL Server.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#root_password SqlDatabaseInstance#root_password}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#root_password | SqlDatabaseInstance#root_password}
 
 ---
 
@@ -2605,7 +2607,7 @@ Initial root password.
 Required for MS SQL Server.
 				Note: This property is write-only and will not be read from the API. For more info see [updating write-only arguments](/docs/providers/google/guides/using_write_only_arguments.html#updating-write-only-arguments)
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#root_password_wo SqlDatabaseInstance#root_password_wo}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#root_password_wo | SqlDatabaseInstance#root_password_wo}
 
 ---
 
@@ -2619,7 +2621,7 @@ public readonly rootPasswordWoVersion: string;
 
 Triggers update of root_password_wo write-only. For more info see [updating write-only arguments](/docs/providers/google/guides/using_write_only_arguments.html#updating-write-only-arguments).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#root_password_wo_version SqlDatabaseInstance#root_password_wo_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#root_password_wo_version | SqlDatabaseInstance#root_password_wo_version}
 
 ---
 
@@ -2633,7 +2635,7 @@ public readonly settings: SqlDatabaseInstanceSettings;
 
 settings block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#settings SqlDatabaseInstance#settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#settings | SqlDatabaseInstance#settings}
 
 ---
 
@@ -2649,7 +2651,7 @@ When set to true, Cloud SQL instances can switch storing point-in-time recovery 
 
 This is an input-only field that is not persisted in the API.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#switch_transaction_logs_to_cloud_storage_enabled SqlDatabaseInstance#switch_transaction_logs_to_cloud_storage_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#switch_transaction_logs_to_cloud_storage_enabled | SqlDatabaseInstance#switch_transaction_logs_to_cloud_storage_enabled}
 
 ---
 
@@ -2663,7 +2665,7 @@ public readonly timeouts: SqlDatabaseInstanceTimeouts;
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#timeouts SqlDatabaseInstance#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#timeouts | SqlDatabaseInstance#timeouts}
 
 ---
 
@@ -2722,7 +2724,7 @@ public readonly datasource: string;
 
 The Google Cloud Backup and Disaster Recovery Datasource URI. For example: "projects/my-project/locations/us-central1/datasources/my-datasource".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#datasource SqlDatabaseInstance#datasource}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#datasource | SqlDatabaseInstance#datasource}
 
 ---
 
@@ -2738,7 +2740,7 @@ The name of the allocated IP range for the internal IP Cloud SQL instance.
 
 For example: "google-managed-services-default". If you set this, then Cloud SQL creates the IP address for the cloned instance in the allocated range. This range must comply with [RFC 1035](https://tools.ietf.org/html/rfc1035) standards. Specifically, the name must be 1-63 characters long and match the regular expression [a-z]([-a-z0-9]*[a-z0-9])?.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#allocated_ip_range SqlDatabaseInstance#allocated_ip_range}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#allocated_ip_range | SqlDatabaseInstance#allocated_ip_range}
 
 ---
 
@@ -2752,7 +2754,7 @@ public readonly pointInTime: string;
 
 The date and time to which you want to restore the instance.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#point_in_time SqlDatabaseInstance#point_in_time}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#point_in_time | SqlDatabaseInstance#point_in_time}
 
 ---
 
@@ -2768,7 +2770,7 @@ Point-in-time recovery of an instance to the specified zone.
 
 If no zone is specified, then clone to the same primary zone as the source instance.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#preferred_zone SqlDatabaseInstance#preferred_zone}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#preferred_zone | SqlDatabaseInstance#preferred_zone}
 
 ---
 
@@ -2782,7 +2784,7 @@ public readonly region: string;
 
 The region of the target instance to restore to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#region SqlDatabaseInstance#region}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#region | SqlDatabaseInstance#region}
 
 ---
 
@@ -2796,7 +2798,7 @@ public readonly targetInstance: string;
 
 The name of the target instance to restore to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#target_instance SqlDatabaseInstance#target_instance}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#target_instance | SqlDatabaseInstance#target_instance}
 
 ---
 
@@ -2839,7 +2841,7 @@ public readonly caCertificate: string;
 
 PEM representation of the trusted CA's x509 certificate.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#ca_certificate SqlDatabaseInstance#ca_certificate}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#ca_certificate | SqlDatabaseInstance#ca_certificate}
 
 ---
 
@@ -2855,7 +2857,7 @@ Specifies if a SQL Server replica is a cascadable replica.
 
 A cascadable replica is a SQL Server cross region replica that supports replica(s) under it.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#cascadable_replica SqlDatabaseInstance#cascadable_replica}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#cascadable_replica | SqlDatabaseInstance#cascadable_replica}
 
 ---
 
@@ -2869,7 +2871,7 @@ public readonly clientCertificate: string;
 
 PEM representation of the replica's x509 certificate.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#client_certificate SqlDatabaseInstance#client_certificate}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#client_certificate | SqlDatabaseInstance#client_certificate}
 
 ---
 
@@ -2883,7 +2885,7 @@ public readonly clientKey: string;
 
 PEM representation of the replica's private key. The corresponding public key in encoded in the client_certificate.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#client_key SqlDatabaseInstance#client_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#client_key | SqlDatabaseInstance#client_key}
 
 ---
 
@@ -2897,7 +2899,7 @@ public readonly connectRetryInterval: number;
 
 The number of seconds between connect retries. MySQL's default is 60 seconds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#connect_retry_interval SqlDatabaseInstance#connect_retry_interval}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#connect_retry_interval | SqlDatabaseInstance#connect_retry_interval}
 
 ---
 
@@ -2911,7 +2913,7 @@ public readonly dumpFilePath: string;
 
 Path to a SQL file in Google Cloud Storage from which replica instances are created. Format is gs://bucket/filename.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#dump_file_path SqlDatabaseInstance#dump_file_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#dump_file_path | SqlDatabaseInstance#dump_file_path}
 
 ---
 
@@ -2927,7 +2929,7 @@ Specifies if the replica is the failover target.
 
 If the field is set to true the replica will be designated as a failover replica. If the master instance fails, the replica instance will be promoted as the new master instance. Not supported for Postgres
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#failover_target SqlDatabaseInstance#failover_target}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#failover_target | SqlDatabaseInstance#failover_target}
 
 ---
 
@@ -2941,7 +2943,7 @@ public readonly masterHeartbeatPeriod: number;
 
 Time in ms between replication heartbeats.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#master_heartbeat_period SqlDatabaseInstance#master_heartbeat_period}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#master_heartbeat_period | SqlDatabaseInstance#master_heartbeat_period}
 
 ---
 
@@ -2955,7 +2957,7 @@ public readonly password: string;
 
 Password for the replication connection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#password SqlDatabaseInstance#password}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#password | SqlDatabaseInstance#password}
 
 ---
 
@@ -2969,7 +2971,7 @@ public readonly sslCipher: string;
 
 Permissible ciphers for use in SSL encryption.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#ssl_cipher SqlDatabaseInstance#ssl_cipher}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#ssl_cipher | SqlDatabaseInstance#ssl_cipher}
 
 ---
 
@@ -2983,7 +2985,7 @@ public readonly username: string;
 
 Username for replication connection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#username SqlDatabaseInstance#username}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#username | SqlDatabaseInstance#username}
 
 ---
 
@@ -2997,7 +2999,7 @@ public readonly verifyServerCertificate: boolean | IResolvable;
 
 True if the master's common name value is checked during the SSL handshake.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#verify_server_certificate SqlDatabaseInstance#verify_server_certificate}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#verify_server_certificate | SqlDatabaseInstance#verify_server_certificate}
 
 ---
 
@@ -3032,7 +3034,7 @@ If the instance is a primary instance, then this field identifies the disaster r
 
 The standard format of this field is "your-project:your-instance". You can also set this field to "your-instance", but cloud SQL backend will convert it to the aforementioned standard format.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#failover_dr_replica_name SqlDatabaseInstance#failover_dr_replica_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#failover_dr_replica_name | SqlDatabaseInstance#failover_dr_replica_name}
 
 ---
 
@@ -3048,7 +3050,7 @@ If set, this field indicates this instance has a private service access (PSA) DN
 
 If this instance is the primary, then the DNS endpoint points to this instance. After a switchover or replica failover operation, this DNS endpoint points to the promoted instance. This is a read-only field, returned to the user as information. This field can exist even if a standalone instance doesn't have a DR replica yet or the DR replica is deleted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#psa_write_endpoint SqlDatabaseInstance#psa_write_endpoint}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#psa_write_endpoint | SqlDatabaseInstance#psa_write_endpoint}
 
 ---
 
@@ -3082,7 +3084,7 @@ public readonly backupRunId: number;
 
 The ID of the backup run to restore from.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#backup_run_id SqlDatabaseInstance#backup_run_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#backup_run_id | SqlDatabaseInstance#backup_run_id}
 
 ---
 
@@ -3096,7 +3098,7 @@ public readonly instanceId: string;
 
 The ID of the instance that the backup was taken from.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#instance_id SqlDatabaseInstance#instance_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#instance_id | SqlDatabaseInstance#instance_id}
 
 ---
 
@@ -3110,7 +3112,7 @@ public readonly project: string;
 
 The full project ID of the source instance.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#project SqlDatabaseInstance#project}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#project | SqlDatabaseInstance#project}
 
 ---
 
@@ -3192,7 +3194,7 @@ The machine type to use.
 
 See tiers for more details and supported versions. Postgres supports only shared-core machine types, and custom machine types such as db-custom-2-13312. See the Custom Machine Type Documentation to learn about specifying custom machine types.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#tier SqlDatabaseInstance#tier}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#tier | SqlDatabaseInstance#tier}
 
 ---
 
@@ -3206,7 +3208,7 @@ public readonly activationPolicy: string;
 
 This specifies when the instance should be active. Can be either ALWAYS, NEVER or ON_DEMAND.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#activation_policy SqlDatabaseInstance#activation_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#activation_policy | SqlDatabaseInstance#activation_policy}
 
 ---
 
@@ -3220,7 +3222,7 @@ public readonly activeDirectoryConfig: SqlDatabaseInstanceSettingsActiveDirector
 
 active_directory_config block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#active_directory_config SqlDatabaseInstance#active_directory_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#active_directory_config | SqlDatabaseInstance#active_directory_config}
 
 ---
 
@@ -3234,7 +3236,7 @@ public readonly advancedMachineFeatures: SqlDatabaseInstanceSettingsAdvancedMach
 
 advanced_machine_features block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#advanced_machine_features SqlDatabaseInstance#advanced_machine_features}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#advanced_machine_features | SqlDatabaseInstance#advanced_machine_features}
 
 ---
 
@@ -3248,7 +3250,7 @@ public readonly autoUpgradeEnabled: boolean | IResolvable;
 
 Enables Automatic Version Upgrade feature. Can be used with MySQL only.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#auto_upgrade_enabled SqlDatabaseInstance#auto_upgrade_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#auto_upgrade_enabled | SqlDatabaseInstance#auto_upgrade_enabled}
 
 ---
 
@@ -3270,7 +3272,7 @@ is set to true. Defaults to ZONAL.
 For read pool instances, this field is read-only. The availability type is changed by specifying
 the number of nodes (node_count).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#availability_type SqlDatabaseInstance#availability_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#availability_type | SqlDatabaseInstance#availability_type}
 
 ---
 
@@ -3284,7 +3286,7 @@ public readonly backupConfiguration: SqlDatabaseInstanceSettingsBackupConfigurat
 
 backup_configuration block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#backup_configuration SqlDatabaseInstance#backup_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#backup_configuration | SqlDatabaseInstance#backup_configuration}
 
 ---
 
@@ -3298,7 +3300,7 @@ public readonly collation: string;
 
 The name of server instance collation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#collation SqlDatabaseInstance#collation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#collation | SqlDatabaseInstance#collation}
 
 ---
 
@@ -3312,7 +3314,7 @@ public readonly connectionPoolConfig: IResolvable | SqlDatabaseInstanceSettingsC
 
 connection_pool_config block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#connection_pool_config SqlDatabaseInstance#connection_pool_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#connection_pool_config | SqlDatabaseInstance#connection_pool_config}
 
 ---
 
@@ -3328,7 +3330,7 @@ Enables the enforcement of Cloud SQL Auth Proxy or Cloud SQL connectors for all 
 
 If enabled, all the direct connections are rejected.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#connector_enforcement SqlDatabaseInstance#connector_enforcement}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#connector_enforcement | SqlDatabaseInstance#connector_enforcement}
 
 ---
 
@@ -3342,7 +3344,7 @@ public readonly dataApiAccess: string;
 
 Allows using ExecuteSql API to connect to the instance. Disallowed when unspecified.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#data_api_access SqlDatabaseInstance#data_api_access}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#data_api_access | SqlDatabaseInstance#data_api_access}
 
 ---
 
@@ -3356,7 +3358,7 @@ public readonly databaseFlags: IResolvable | SqlDatabaseInstanceSettingsDatabase
 
 database_flags block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#database_flags SqlDatabaseInstance#database_flags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#database_flags | SqlDatabaseInstance#database_flags}
 
 ---
 
@@ -3370,7 +3372,7 @@ public readonly dataCacheConfig: SqlDatabaseInstanceSettingsDataCacheConfig;
 
 data_cache_config block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#data_cache_config SqlDatabaseInstance#data_cache_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#data_cache_config | SqlDatabaseInstance#data_cache_config}
 
 ---
 
@@ -3386,7 +3388,7 @@ Provisioned number of I/O operations per second for the data disk.
 
 This field is only used for HYPERDISK_BALANCED disk types.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#data_disk_provisioned_iops SqlDatabaseInstance#data_disk_provisioned_iops}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#data_disk_provisioned_iops | SqlDatabaseInstance#data_disk_provisioned_iops}
 
 ---
 
@@ -3402,7 +3404,7 @@ Provisioned throughput measured in MiB per second for the data disk.
 
 This field is only used for HYPERDISK_BALANCED disk types.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#data_disk_provisioned_throughput SqlDatabaseInstance#data_disk_provisioned_throughput}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#data_disk_provisioned_throughput | SqlDatabaseInstance#data_disk_provisioned_throughput}
 
 ---
 
@@ -3416,7 +3418,7 @@ public readonly deletionProtectionEnabled: boolean | IResolvable;
 
 Configuration to protect against accidental instance deletion.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#deletion_protection_enabled SqlDatabaseInstance#deletion_protection_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#deletion_protection_enabled | SqlDatabaseInstance#deletion_protection_enabled}
 
 ---
 
@@ -3430,7 +3432,7 @@ public readonly denyMaintenancePeriod: SqlDatabaseInstanceSettingsDenyMaintenanc
 
 deny_maintenance_period block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#deny_maintenance_period SqlDatabaseInstance#deny_maintenance_period}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#deny_maintenance_period | SqlDatabaseInstance#deny_maintenance_period}
 
 ---
 
@@ -3444,7 +3446,7 @@ public readonly diskAutoresize: boolean | IResolvable;
 
 Enables auto-resizing of the storage size. Defaults to true.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#disk_autoresize SqlDatabaseInstance#disk_autoresize}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#disk_autoresize | SqlDatabaseInstance#disk_autoresize}
 
 ---
 
@@ -3460,7 +3462,7 @@ The maximum size, in GB, to which storage capacity can be automatically increase
 
 The default value is 0, which specifies that there is no limit.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#disk_autoresize_limit SqlDatabaseInstance#disk_autoresize_limit}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#disk_autoresize_limit | SqlDatabaseInstance#disk_autoresize_limit}
 
 ---
 
@@ -3476,7 +3478,7 @@ The size of data disk, in GB.
 
 The size of a running instance can be increased, or reduced when disk_autoresize is disabled (this triggers an in-place storage shrink, which restarts the instance). The minimum value is 10GB for PD_SSD, PD_HDD and 20GB for HYPERDISK_BALANCED.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#disk_size SqlDatabaseInstance#disk_size}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#disk_size | SqlDatabaseInstance#disk_size}
 
 ---
 
@@ -3490,7 +3492,7 @@ public readonly diskType: string;
 
 The type of supported data disk is tier dependent and can be PD_SSD or PD_HDD or HYPERDISK_BALANCED.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#disk_type SqlDatabaseInstance#disk_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#disk_type | SqlDatabaseInstance#disk_type}
 
 ---
 
@@ -3504,7 +3506,7 @@ public readonly edition: string;
 
 The edition of the instance, can be ENTERPRISE or ENTERPRISE_PLUS.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#edition SqlDatabaseInstance#edition}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#edition | SqlDatabaseInstance#edition}
 
 ---
 
@@ -3518,7 +3520,7 @@ public readonly enableDataplexIntegration: boolean | IResolvable;
 
 Enables Dataplex Integration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#enable_dataplex_integration SqlDatabaseInstance#enable_dataplex_integration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#enable_dataplex_integration | SqlDatabaseInstance#enable_dataplex_integration}
 
 ---
 
@@ -3532,7 +3534,7 @@ public readonly enableGoogleMlIntegration: boolean | IResolvable;
 
 Enables Vertex AI Integration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#enable_google_ml_integration SqlDatabaseInstance#enable_google_ml_integration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#enable_google_ml_integration | SqlDatabaseInstance#enable_google_ml_integration}
 
 ---
 
@@ -3546,7 +3548,7 @@ public readonly entraidConfig: SqlDatabaseInstanceSettingsEntraidConfig;
 
 entraid_config block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#entraid_config SqlDatabaseInstance#entraid_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#entraid_config | SqlDatabaseInstance#entraid_config}
 
 ---
 
@@ -3560,7 +3562,7 @@ public readonly finalBackupConfig: SqlDatabaseInstanceSettingsFinalBackupConfig;
 
 final_backup_config block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#final_backup_config SqlDatabaseInstance#final_backup_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#final_backup_config | SqlDatabaseInstance#final_backup_config}
 
 ---
 
@@ -3574,7 +3576,7 @@ public readonly insightsConfig: SqlDatabaseInstanceSettingsInsightsConfig;
 
 insights_config block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#insights_config SqlDatabaseInstance#insights_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#insights_config | SqlDatabaseInstance#insights_config}
 
 ---
 
@@ -3588,7 +3590,7 @@ public readonly ipConfiguration: SqlDatabaseInstanceSettingsIpConfiguration;
 
 ip_configuration block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#ip_configuration SqlDatabaseInstance#ip_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#ip_configuration | SqlDatabaseInstance#ip_configuration}
 
 ---
 
@@ -3602,7 +3604,7 @@ public readonly locationPreference: SqlDatabaseInstanceSettingsLocationPreferenc
 
 location_preference block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#location_preference SqlDatabaseInstance#location_preference}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#location_preference | SqlDatabaseInstance#location_preference}
 
 ---
 
@@ -3616,7 +3618,7 @@ public readonly maintenanceWindow: SqlDatabaseInstanceSettingsMaintenanceWindow;
 
 maintenance_window block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#maintenance_window SqlDatabaseInstance#maintenance_window}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#maintenance_window | SqlDatabaseInstance#maintenance_window}
 
 ---
 
@@ -3630,7 +3632,7 @@ public readonly passwordValidationPolicy: SqlDatabaseInstanceSettingsPasswordVal
 
 password_validation_policy block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#password_validation_policy SqlDatabaseInstance#password_validation_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#password_validation_policy | SqlDatabaseInstance#password_validation_policy}
 
 ---
 
@@ -3644,7 +3646,7 @@ public readonly pricingPlan: string;
 
 Pricing plan for this instance, can only be PER_USE.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#pricing_plan SqlDatabaseInstance#pricing_plan}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#pricing_plan | SqlDatabaseInstance#pricing_plan}
 
 ---
 
@@ -3658,7 +3660,7 @@ public readonly readPoolAutoScaleConfig: SqlDatabaseInstanceSettingsReadPoolAuto
 
 read_pool_auto_scale_config block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#read_pool_auto_scale_config SqlDatabaseInstance#read_pool_auto_scale_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#read_pool_auto_scale_config | SqlDatabaseInstance#read_pool_auto_scale_config}
 
 ---
 
@@ -3674,7 +3676,7 @@ The acceptable replication lag, in seconds, after which a read replica recreates
 
 The lag must persist for at least five minutes before recreation is triggered. This is a replica level field, and must be between 300 seconds (five minutes) and 31536000 seconds (one year).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#replication_lag_max_seconds SqlDatabaseInstance#replication_lag_max_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#replication_lag_max_seconds | SqlDatabaseInstance#replication_lag_max_seconds}
 
 ---
 
@@ -3690,7 +3692,7 @@ When this parameter is set to true, Cloud SQL retains backups of the instance ev
 
 The ON_DEMAND backup will be retained until customer deletes the backup or the project. The AUTOMATED backup will be retained based on the backups retention setting.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#retain_backups_on_delete SqlDatabaseInstance#retain_backups_on_delete}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#retain_backups_on_delete | SqlDatabaseInstance#retain_backups_on_delete}
 
 ---
 
@@ -3704,7 +3706,7 @@ public readonly sqlServerAuditConfig: SqlDatabaseInstanceSettingsSqlServerAuditC
 
 sql_server_audit_config block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#sql_server_audit_config SqlDatabaseInstance#sql_server_audit_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#sql_server_audit_config | SqlDatabaseInstance#sql_server_audit_config}
 
 ---
 
@@ -3718,7 +3720,7 @@ public readonly timeZone: string;
 
 The time_zone to be used by the database engine (supported only for SQL Server), in SQL Server timezone format.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#time_zone SqlDatabaseInstance#time_zone}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#time_zone | SqlDatabaseInstance#time_zone}
 
 ---
 
@@ -3732,7 +3734,7 @@ public readonly userLabels: {[ key: string ]: string};
 
 A set of key/value user label pairs to assign to the instance.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#user_labels SqlDatabaseInstance#user_labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#user_labels | SqlDatabaseInstance#user_labels}
 
 ---
 
@@ -3768,7 +3770,7 @@ public readonly domain: string;
 
 Domain name of the Active Directory for SQL Server (e.g., mydomain.com).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#domain SqlDatabaseInstance#domain}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#domain | SqlDatabaseInstance#domain}
 
 ---
 
@@ -3782,7 +3784,7 @@ public readonly adminCredentialSecretName: string;
 
 The secret manager key storing the administrator credential. (e.g., projects/{project}/secrets/{secret}).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#admin_credential_secret_name SqlDatabaseInstance#admin_credential_secret_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#admin_credential_secret_name | SqlDatabaseInstance#admin_credential_secret_name}
 
 ---
 
@@ -3796,7 +3798,7 @@ public readonly dnsServers: string[];
 
 Domain controller IPv4 addresses used to bootstrap Active Directory.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#dns_servers SqlDatabaseInstance#dns_servers}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#dns_servers | SqlDatabaseInstance#dns_servers}
 
 ---
 
@@ -3810,7 +3812,7 @@ public readonly mode: string;
 
 The mode of the Active Directory configuration. Can be MANAGED_ACTIVE_DIRECTORY or CUSTOMER_MANAGED_ACTIVE_DIRECTORY.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#mode SqlDatabaseInstance#mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#mode | SqlDatabaseInstance#mode}
 
 ---
 
@@ -3824,7 +3826,7 @@ public readonly organizationalUnit: string;
 
 The organizational unit distinguished name. This is the full hierarchical path to the organizational unit.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#organizational_unit SqlDatabaseInstance#organizational_unit}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#organizational_unit | SqlDatabaseInstance#organizational_unit}
 
 ---
 
@@ -3856,7 +3858,7 @@ public readonly threadsPerCore: number;
 
 The number of threads per physical core. Can be 1 or 2.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#threads_per_core SqlDatabaseInstance#threads_per_core}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#threads_per_core | SqlDatabaseInstance#threads_per_core}
 
 ---
 
@@ -3894,7 +3896,7 @@ public readonly backupRetentionSettings: SqlDatabaseInstanceSettingsBackupConfig
 
 backup_retention_settings block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#backup_retention_settings SqlDatabaseInstance#backup_retention_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#backup_retention_settings | SqlDatabaseInstance#backup_retention_settings}
 
 ---
 
@@ -3910,7 +3912,7 @@ True if binary logging is enabled.
 
 If settings.backup_configuration.enabled is false, this must be as well. Can only be used with MySQL.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#binary_log_enabled SqlDatabaseInstance#binary_log_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#binary_log_enabled | SqlDatabaseInstance#binary_log_enabled}
 
 ---
 
@@ -3924,7 +3926,7 @@ public readonly enabled: boolean | IResolvable;
 
 True if backup configuration is enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#enabled SqlDatabaseInstance#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#enabled | SqlDatabaseInstance#enabled}
 
 ---
 
@@ -3938,7 +3940,7 @@ public readonly location: string;
 
 Location of the backup configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#location SqlDatabaseInstance#location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#location | SqlDatabaseInstance#location}
 
 ---
 
@@ -3952,7 +3954,7 @@ public readonly pointInTimeRecoveryEnabled: boolean | IResolvable;
 
 True if Point-in-time recovery is enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#point_in_time_recovery_enabled SqlDatabaseInstance#point_in_time_recovery_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#point_in_time_recovery_enabled | SqlDatabaseInstance#point_in_time_recovery_enabled}
 
 ---
 
@@ -3966,7 +3968,7 @@ public readonly startTime: string;
 
 HH:MM format time indicating when backup configuration starts.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#start_time SqlDatabaseInstance#start_time}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#start_time | SqlDatabaseInstance#start_time}
 
 ---
 
@@ -3982,7 +3984,7 @@ The number of days of transaction logs we retain for point in time restore, from
 
 (For PostgreSQL Enterprise Plus instances, from 1 to 35.)
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#transaction_log_retention_days SqlDatabaseInstance#transaction_log_retention_days}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#transaction_log_retention_days | SqlDatabaseInstance#transaction_log_retention_days}
 
 ---
 
@@ -4015,7 +4017,7 @@ public readonly retainedBackups: number;
 
 Number of backups to retain.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#retained_backups SqlDatabaseInstance#retained_backups}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#retained_backups | SqlDatabaseInstance#retained_backups}
 
 ---
 
@@ -4029,7 +4031,7 @@ public readonly retentionUnit: string;
 
 The unit that 'retainedBackups' represents. Defaults to COUNT.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#retention_unit SqlDatabaseInstance#retention_unit}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#retention_unit | SqlDatabaseInstance#retention_unit}
 
 ---
 
@@ -4062,7 +4064,7 @@ public readonly connectionPoolingEnabled: boolean | IResolvable;
 
 Whether Managed Connection Pool is enabled for this instance.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#connection_pooling_enabled SqlDatabaseInstance#connection_pooling_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#connection_pooling_enabled | SqlDatabaseInstance#connection_pooling_enabled}
 
 ---
 
@@ -4076,7 +4078,7 @@ public readonly flags: IResolvable | SqlDatabaseInstanceSettingsConnectionPoolCo
 
 flags block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#flags SqlDatabaseInstance#flags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#flags | SqlDatabaseInstance#flags}
 
 ---
 
@@ -4109,7 +4111,7 @@ public readonly name: string;
 
 Name of the flag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#name SqlDatabaseInstance#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#name | SqlDatabaseInstance#name}
 
 ---
 
@@ -4123,7 +4125,7 @@ public readonly value: string;
 
 Value of the flag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#value SqlDatabaseInstance#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#value | SqlDatabaseInstance#value}
 
 ---
 
@@ -4156,7 +4158,7 @@ public readonly name: string;
 
 Name of the flag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#name SqlDatabaseInstance#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#name | SqlDatabaseInstance#name}
 
 ---
 
@@ -4170,7 +4172,7 @@ public readonly value: string;
 
 Value of the flag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#value SqlDatabaseInstance#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#value | SqlDatabaseInstance#value}
 
 ---
 
@@ -4202,7 +4204,7 @@ public readonly dataCacheEnabled: boolean | IResolvable;
 
 Whether data cache is enabled for the instance.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#data_cache_enabled SqlDatabaseInstance#data_cache_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#data_cache_enabled | SqlDatabaseInstance#data_cache_enabled}
 
 ---
 
@@ -4238,7 +4240,7 @@ End date before which maintenance will not take place.
 
 The date is in format yyyy-mm-dd i.e., 2020-11-01, or mm-dd, i.e., 11-01
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#end_date SqlDatabaseInstance#end_date}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#end_date | SqlDatabaseInstance#end_date}
 
 ---
 
@@ -4254,7 +4256,7 @@ Start date after which maintenance will not take place.
 
 The date is in format yyyy-mm-dd i.e., 2020-11-01, or mm-dd, i.e., 11-01
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#start_date SqlDatabaseInstance#start_date}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#start_date | SqlDatabaseInstance#start_date}
 
 ---
 
@@ -4270,7 +4272,7 @@ Time in UTC when the "deny maintenance period" starts on start_date and ends on 
 
 The time is in format: HH:mm:SS, i.e., 00:00:00
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#time SqlDatabaseInstance#time}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#time | SqlDatabaseInstance#time}
 
 ---
 
@@ -4303,7 +4305,7 @@ public readonly applicationId: string;
 
 The application ID for the Entra ID configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#application_id SqlDatabaseInstance#application_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#application_id | SqlDatabaseInstance#application_id}
 
 ---
 
@@ -4317,7 +4319,7 @@ public readonly tenantId: string;
 
 The tenant ID for the Entra ID configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#tenant_id SqlDatabaseInstance#tenant_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#tenant_id | SqlDatabaseInstance#tenant_id}
 
 ---
 
@@ -4350,7 +4352,7 @@ public readonly enabled: boolean | IResolvable;
 
 When this parameter is set to true, the final backup is enabled for the instance.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#enabled SqlDatabaseInstance#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#enabled | SqlDatabaseInstance#enabled}
 
 ---
 
@@ -4366,7 +4368,7 @@ The number of days to retain the final backup after the instance deletion.
 
 The valid range is between 1 and 365. For instances managed by BackupDR, the valid range is between 1 day and 99 years. The final backup will be purged at (time_of_instance_deletion + retention_days).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#retention_days SqlDatabaseInstance#retention_days}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#retention_days | SqlDatabaseInstance#retention_days}
 
 ---
 
@@ -4403,7 +4405,7 @@ public readonly enhancedQueryInsightsEnabled: boolean | IResolvable;
 
 True if Enhanced Query Insights feature is enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#enhanced_query_insights_enabled SqlDatabaseInstance#enhanced_query_insights_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#enhanced_query_insights_enabled | SqlDatabaseInstance#enhanced_query_insights_enabled}
 
 ---
 
@@ -4417,7 +4419,7 @@ public readonly queryInsightsEnabled: boolean | IResolvable;
 
 True if Query Insights feature is enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#query_insights_enabled SqlDatabaseInstance#query_insights_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#query_insights_enabled | SqlDatabaseInstance#query_insights_enabled}
 
 ---
 
@@ -4433,7 +4435,7 @@ Number of query execution plans captured by Insights per minute for all queries 
 
 Between 0 and 20. Default to 5. For Enterprise Plus instances, from 0 to 200.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#query_plans_per_minute SqlDatabaseInstance#query_plans_per_minute}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#query_plans_per_minute | SqlDatabaseInstance#query_plans_per_minute}
 
 ---
 
@@ -4449,7 +4451,7 @@ Maximum query length stored in bytes.
 
 Between 256 and 4500. Default to 1024. For Enterprise Plus instances, from 1024 to 100000.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#query_string_length SqlDatabaseInstance#query_string_length}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#query_string_length | SqlDatabaseInstance#query_string_length}
 
 ---
 
@@ -4463,7 +4465,7 @@ public readonly recordApplicationTags: boolean | IResolvable;
 
 True if Query Insights will record application tags from query when enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#record_application_tags SqlDatabaseInstance#record_application_tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#record_application_tags | SqlDatabaseInstance#record_application_tags}
 
 ---
 
@@ -4477,7 +4479,7 @@ public readonly recordClientAddress: boolean | IResolvable;
 
 True if Query Insights will record client address when enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#record_client_address SqlDatabaseInstance#record_client_address}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#record_client_address | SqlDatabaseInstance#record_client_address}
 
 ---
 
@@ -4521,7 +4523,7 @@ The name of the allocated ip range for the private ip CloudSQL instance.
 
 For example: "google-managed-services-default". If set, the instance ip will be created in the allocated range. The range name must comply with RFC 1035. Specifically, the name must be 1-63 characters long and match the regular expression [a-z]([-a-z0-9]*[a-z0-9])?.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#allocated_ip_range SqlDatabaseInstance#allocated_ip_range}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#allocated_ip_range | SqlDatabaseInstance#allocated_ip_range}
 
 ---
 
@@ -4535,7 +4537,7 @@ public readonly authorizedNetworks: IResolvable | SqlDatabaseInstanceSettingsIpC
 
 authorized_networks block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#authorized_networks SqlDatabaseInstance#authorized_networks}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#authorized_networks | SqlDatabaseInstance#authorized_networks}
 
 ---
 
@@ -4549,7 +4551,7 @@ public readonly customSubjectAlternativeNames: string[];
 
 The custom subject alternative names for an instance with "CUSTOMER_MANAGED_CAS_CA" as the "server_ca_mode".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#custom_subject_alternative_names SqlDatabaseInstance#custom_subject_alternative_names}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#custom_subject_alternative_names | SqlDatabaseInstance#custom_subject_alternative_names}
 
 ---
 
@@ -4565,7 +4567,7 @@ Whether Google Cloud services such as BigQuery are allowed to access data in thi
 
 SQLSERVER database type is not supported.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#enable_private_path_for_google_cloud_services SqlDatabaseInstance#enable_private_path_for_google_cloud_services}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#enable_private_path_for_google_cloud_services | SqlDatabaseInstance#enable_private_path_for_google_cloud_services}
 
 ---
 
@@ -4581,7 +4583,7 @@ Whether this Cloud SQL instance should be assigned a public IPV4 address.
 
 At least ipv4_enabled must be enabled or a private_network must be configured.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#ipv4_enabled SqlDatabaseInstance#ipv4_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#ipv4_enabled | SqlDatabaseInstance#ipv4_enabled}
 
 ---
 
@@ -4597,7 +4599,7 @@ The VPC network from which the Cloud SQL instance is accessible for private IP.
 
 For example, projects/myProject/global/networks/default. Specifying a network enables private IP. At least ipv4_enabled must be enabled or a private_network must be configured. This setting can be updated, but it cannot be removed after it is set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#private_network SqlDatabaseInstance#private_network}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#private_network | SqlDatabaseInstance#private_network}
 
 ---
 
@@ -4611,7 +4613,7 @@ public readonly pscConfig: SqlDatabaseInstanceSettingsIpConfigurationPscConfig;
 
 psc_config block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#psc_config SqlDatabaseInstance#psc_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#psc_config | SqlDatabaseInstance#psc_config}
 
 ---
 
@@ -4625,7 +4627,7 @@ public readonly serverCaMode: string;
 
 Specify how the server certificate's Certificate Authority is hosted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#server_ca_mode SqlDatabaseInstance#server_ca_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#server_ca_mode | SqlDatabaseInstance#server_ca_mode}
 
 ---
 
@@ -4639,7 +4641,7 @@ public readonly serverCaPool: string;
 
 The resource name of the server CA pool for an instance with "CUSTOMER_MANAGED_CAS_CA" as the "server_ca_mode".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#server_ca_pool SqlDatabaseInstance#server_ca_pool}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#server_ca_pool | SqlDatabaseInstance#server_ca_pool}
 
 ---
 
@@ -4653,7 +4655,7 @@ public readonly serverCertificateRotationMode: string;
 
 Settings for how the server certificate gets rotated.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#server_certificate_rotation_mode SqlDatabaseInstance#server_certificate_rotation_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#server_certificate_rotation_mode | SqlDatabaseInstance#server_certificate_rotation_mode}
 
 ---
 
@@ -4667,7 +4669,7 @@ public readonly sslMode: string;
 
 Specify how SSL connection should be enforced in DB connections.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#ssl_mode SqlDatabaseInstance#ssl_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#ssl_mode | SqlDatabaseInstance#ssl_mode}
 
 ---
 
@@ -4685,9 +4687,9 @@ const sqlDatabaseInstanceSettingsIpConfigurationAuthorizedNetworks: sqlDatabaseI
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-google.sqlDatabaseInstance.SqlDatabaseInstanceSettingsIpConfigurationAuthorizedNetworks.property.value">value</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#value SqlDatabaseInstance#value}. |
-| <code><a href="#@cdktn/provider-google.sqlDatabaseInstance.SqlDatabaseInstanceSettingsIpConfigurationAuthorizedNetworks.property.expirationTime">expirationTime</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#expiration_time SqlDatabaseInstance#expiration_time}. |
-| <code><a href="#@cdktn/provider-google.sqlDatabaseInstance.SqlDatabaseInstanceSettingsIpConfigurationAuthorizedNetworks.property.name">name</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#name SqlDatabaseInstance#name}. |
+| <code><a href="#@cdktn/provider-google.sqlDatabaseInstance.SqlDatabaseInstanceSettingsIpConfigurationAuthorizedNetworks.property.value">value</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#value \| SqlDatabaseInstance#value}. |
+| <code><a href="#@cdktn/provider-google.sqlDatabaseInstance.SqlDatabaseInstanceSettingsIpConfigurationAuthorizedNetworks.property.expirationTime">expirationTime</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#expiration_time \| SqlDatabaseInstance#expiration_time}. |
+| <code><a href="#@cdktn/provider-google.sqlDatabaseInstance.SqlDatabaseInstanceSettingsIpConfigurationAuthorizedNetworks.property.name">name</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#name \| SqlDatabaseInstance#name}. |
 
 ---
 
@@ -4699,7 +4701,7 @@ public readonly value: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#value SqlDatabaseInstance#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#value | SqlDatabaseInstance#value}.
 
 ---
 
@@ -4711,7 +4713,7 @@ public readonly expirationTime: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#expiration_time SqlDatabaseInstance#expiration_time}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#expiration_time | SqlDatabaseInstance#expiration_time}.
 
 ---
 
@@ -4723,7 +4725,7 @@ public readonly name: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#name SqlDatabaseInstance#name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#name | SqlDatabaseInstance#name}.
 
 ---
 
@@ -4763,7 +4765,7 @@ List of consumer projects that are allow-listed for PSC connections to this inst
 
 This instance can be connected to with PSC from any network in these projects. Each consumer project in this list may be represented by a project number (numeric) or by a project id (alphanumeric).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#allowed_consumer_projects SqlDatabaseInstance#allowed_consumer_projects}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#allowed_consumer_projects | SqlDatabaseInstance#allowed_consumer_projects}
 
 ---
 
@@ -4779,7 +4781,7 @@ Name of network attachment resource used to authorize a producer service to conn
 
 For example: "projects/myProject/regions/myRegion/networkAttachments/myNetworkAttachment". This is required to enable outbound connection on a PSC instance.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#network_attachment_uri SqlDatabaseInstance#network_attachment_uri}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#network_attachment_uri | SqlDatabaseInstance#network_attachment_uri}
 
 ---
 
@@ -4793,7 +4795,7 @@ public readonly pscAutoConnectionPolicyEnabled: boolean | IResolvable;
 
 Whether a service connection policy is created for the auto connections configured for the instance.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#psc_auto_connection_policy_enabled SqlDatabaseInstance#psc_auto_connection_policy_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#psc_auto_connection_policy_enabled | SqlDatabaseInstance#psc_auto_connection_policy_enabled}
 
 ---
 
@@ -4807,7 +4809,7 @@ public readonly pscAutoConnections: IResolvable | SqlDatabaseInstanceSettingsIpC
 
 psc_auto_connections block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#psc_auto_connections SqlDatabaseInstance#psc_auto_connections}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#psc_auto_connections | SqlDatabaseInstance#psc_auto_connections}
 
 ---
 
@@ -4821,7 +4823,7 @@ public readonly pscAutoDnsEnabled: boolean | IResolvable;
 
 Whether PSC auto DNS is enabled for this instance.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#psc_auto_dns_enabled SqlDatabaseInstance#psc_auto_dns_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#psc_auto_dns_enabled | SqlDatabaseInstance#psc_auto_dns_enabled}
 
 ---
 
@@ -4835,7 +4837,7 @@ public readonly pscEnabled: boolean | IResolvable;
 
 Whether PSC connectivity is enabled for this instance.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#psc_enabled SqlDatabaseInstance#psc_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#psc_enabled | SqlDatabaseInstance#psc_enabled}
 
 ---
 
@@ -4849,7 +4851,7 @@ public readonly pscWriteEndpointDnsEnabled: boolean | IResolvable;
 
 Whether PSC write endpoint DNS is enabled for this instance.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#psc_write_endpoint_dns_enabled SqlDatabaseInstance#psc_write_endpoint_dns_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#psc_write_endpoint_dns_enabled | SqlDatabaseInstance#psc_write_endpoint_dns_enabled}
 
 ---
 
@@ -4884,7 +4886,7 @@ The consumer network of this consumer endpoint.
 
 This must be a resource path that includes both the host project and the network name. The consumer host project of this network might be different from the consumer service project.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#consumer_network SqlDatabaseInstance#consumer_network}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#consumer_network | SqlDatabaseInstance#consumer_network}
 
 ---
 
@@ -4898,7 +4900,7 @@ public readonly consumerServiceProjectId: string;
 
 The project ID of consumer service project of this consumer endpoint.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#consumer_service_project_id SqlDatabaseInstance#consumer_service_project_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#consumer_service_project_id | SqlDatabaseInstance#consumer_service_project_id}
 
 ---
 
@@ -4932,7 +4934,7 @@ public readonly followGaeApplication: string;
 
 A Google App Engine application whose zone to remain in. Must be in the same region as this instance.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#follow_gae_application SqlDatabaseInstance#follow_gae_application}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#follow_gae_application | SqlDatabaseInstance#follow_gae_application}
 
 ---
 
@@ -4946,7 +4948,7 @@ public readonly secondaryZone: string;
 
 The preferred Compute Engine zone for the secondary/failover.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#secondary_zone SqlDatabaseInstance#secondary_zone}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#secondary_zone | SqlDatabaseInstance#secondary_zone}
 
 ---
 
@@ -4960,7 +4962,7 @@ public readonly zone: string;
 
 The preferred compute engine zone.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#zone SqlDatabaseInstance#zone}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#zone | SqlDatabaseInstance#zone}
 
 ---
 
@@ -4994,7 +4996,7 @@ public readonly day: number;
 
 Day of week (1-7), starting on Monday.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#day SqlDatabaseInstance#day}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#day | SqlDatabaseInstance#day}
 
 ---
 
@@ -5008,7 +5010,7 @@ public readonly hour: number;
 
 Hour of day (0-23), ignored if day not set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#hour SqlDatabaseInstance#hour}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#hour | SqlDatabaseInstance#hour}
 
 ---
 
@@ -5022,7 +5024,7 @@ public readonly updateTrack: string;
 
 Receive updates after one week (canary) or after two weeks (stable) or after five weeks (week5) of notification.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#update_track SqlDatabaseInstance#update_track}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#update_track | SqlDatabaseInstance#update_track}
 
 ---
 
@@ -5059,7 +5061,7 @@ public readonly enablePasswordPolicy: boolean | IResolvable;
 
 Whether the password policy is enabled or not.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#enable_password_policy SqlDatabaseInstance#enable_password_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#enable_password_policy | SqlDatabaseInstance#enable_password_policy}
 
 ---
 
@@ -5073,7 +5075,7 @@ public readonly complexity: string;
 
 Password complexity.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#complexity SqlDatabaseInstance#complexity}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#complexity | SqlDatabaseInstance#complexity}
 
 ---
 
@@ -5087,7 +5089,7 @@ public readonly disallowUsernameSubstring: boolean | IResolvable;
 
 Disallow username as a part of the password.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#disallow_username_substring SqlDatabaseInstance#disallow_username_substring}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#disallow_username_substring | SqlDatabaseInstance#disallow_username_substring}
 
 ---
 
@@ -5101,7 +5103,7 @@ public readonly minLength: number;
 
 Minimum number of characters allowed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#min_length SqlDatabaseInstance#min_length}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#min_length | SqlDatabaseInstance#min_length}
 
 ---
 
@@ -5115,7 +5117,7 @@ public readonly passwordChangeInterval: string;
 
 Minimum interval after which the password can be changed. This flag is only supported for PostgresSQL.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#password_change_interval SqlDatabaseInstance#password_change_interval}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#password_change_interval | SqlDatabaseInstance#password_change_interval}
 
 ---
 
@@ -5129,7 +5131,7 @@ public readonly reuseInterval: number;
 
 Number of previous passwords that cannot be reused.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#reuse_interval SqlDatabaseInstance#reuse_interval}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#reuse_interval | SqlDatabaseInstance#reuse_interval}
 
 ---
 
@@ -5167,7 +5169,7 @@ public readonly disableScaleIn: boolean | IResolvable;
 
 True if auto scale in is disabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#disable_scale_in SqlDatabaseInstance#disable_scale_in}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#disable_scale_in | SqlDatabaseInstance#disable_scale_in}
 
 ---
 
@@ -5181,7 +5183,7 @@ public readonly enabled: boolean | IResolvable;
 
 True if Read Pool Auto Scale is enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#enabled SqlDatabaseInstance#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#enabled | SqlDatabaseInstance#enabled}
 
 ---
 
@@ -5197,7 +5199,7 @@ Maximum number of nodes in the read pool.
 
 If set to lower than current node count, node count will be updated.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#max_node_count SqlDatabaseInstance#max_node_count}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#max_node_count | SqlDatabaseInstance#max_node_count}
 
 ---
 
@@ -5213,7 +5215,7 @@ Minimum number of nodes in the read pool.
 
 If set to higher than current node count, node count will be updated.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#min_node_count SqlDatabaseInstance#min_node_count}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#min_node_count | SqlDatabaseInstance#min_node_count}
 
 ---
 
@@ -5227,7 +5229,7 @@ public readonly scaleInCooldownSeconds: number;
 
 The cooldown period for scale in operations.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#scale_in_cooldown_seconds SqlDatabaseInstance#scale_in_cooldown_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#scale_in_cooldown_seconds | SqlDatabaseInstance#scale_in_cooldown_seconds}
 
 ---
 
@@ -5241,7 +5243,7 @@ public readonly scaleOutCooldownSeconds: number;
 
 The cooldown period for scale out operations.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#scale_out_cooldown_seconds SqlDatabaseInstance#scale_out_cooldown_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#scale_out_cooldown_seconds | SqlDatabaseInstance#scale_out_cooldown_seconds}
 
 ---
 
@@ -5255,7 +5257,7 @@ public readonly targetMetrics: IResolvable | SqlDatabaseInstanceSettingsReadPool
 
 target_metrics block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#target_metrics SqlDatabaseInstance#target_metrics}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#target_metrics | SqlDatabaseInstance#target_metrics}
 
 ---
 
@@ -5288,7 +5290,7 @@ public readonly metric: string;
 
 Metric name for Read Pool Auto Scale.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#metric SqlDatabaseInstance#metric}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#metric | SqlDatabaseInstance#metric}
 
 ---
 
@@ -5302,7 +5304,7 @@ public readonly targetValue: number;
 
 Target value for Read Pool Auto Scale.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#target_value SqlDatabaseInstance#target_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#target_value | SqlDatabaseInstance#target_value}
 
 ---
 
@@ -5336,7 +5338,7 @@ public readonly bucket: string;
 
 The name of the destination bucket (e.g., gs://mybucket).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#bucket SqlDatabaseInstance#bucket}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#bucket | SqlDatabaseInstance#bucket}
 
 ---
 
@@ -5352,7 +5354,7 @@ How long to keep generated audit files.
 
 A duration in seconds with up to nine fractional digits, terminated by 's'. Example: "3.5s"..
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#retention_interval SqlDatabaseInstance#retention_interval}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#retention_interval | SqlDatabaseInstance#retention_interval}
 
 ---
 
@@ -5368,7 +5370,7 @@ How often to upload generated audit files.
 
 A duration in seconds with up to nine fractional digits, terminated by 's'. Example: "3.5s".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#upload_interval SqlDatabaseInstance#upload_interval}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#upload_interval | SqlDatabaseInstance#upload_interval}
 
 ---
 
@@ -5386,9 +5388,9 @@ const sqlDatabaseInstanceTimeouts: sqlDatabaseInstance.SqlDatabaseInstanceTimeou
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-google.sqlDatabaseInstance.SqlDatabaseInstanceTimeouts.property.create">create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#create SqlDatabaseInstance#create}. |
-| <code><a href="#@cdktn/provider-google.sqlDatabaseInstance.SqlDatabaseInstanceTimeouts.property.delete">delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#delete SqlDatabaseInstance#delete}. |
-| <code><a href="#@cdktn/provider-google.sqlDatabaseInstance.SqlDatabaseInstanceTimeouts.property.update">update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#update SqlDatabaseInstance#update}. |
+| <code><a href="#@cdktn/provider-google.sqlDatabaseInstance.SqlDatabaseInstanceTimeouts.property.create">create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#create \| SqlDatabaseInstance#create}. |
+| <code><a href="#@cdktn/provider-google.sqlDatabaseInstance.SqlDatabaseInstanceTimeouts.property.delete">delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#delete \| SqlDatabaseInstance#delete}. |
+| <code><a href="#@cdktn/provider-google.sqlDatabaseInstance.SqlDatabaseInstanceTimeouts.property.update">update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#update \| SqlDatabaseInstance#update}. |
 
 ---
 
@@ -5400,7 +5402,7 @@ public readonly create: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#create SqlDatabaseInstance#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#create | SqlDatabaseInstance#create}.
 
 ---
 
@@ -5412,7 +5414,7 @@ public readonly delete: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#delete SqlDatabaseInstance#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#delete | SqlDatabaseInstance#delete}.
 
 ---
 
@@ -5424,13 +5426,15 @@ public readonly update: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#update SqlDatabaseInstance#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/sql_database_instance#update | SqlDatabaseInstance#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### SqlDatabaseInstanceBlueGreenDeploymentOutputReference <a name="SqlDatabaseInstanceBlueGreenDeploymentOutputReference" id="@cdktn/provider-google.sqlDatabaseInstance.SqlDatabaseInstanceBlueGreenDeploymentOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.sqlDatabaseInstance.SqlDatabaseInstanceBlueGreenDeploymentOutputReference.Initializer"></a>
 
@@ -5873,6 +5877,8 @@ public readonly internalValue: SqlDatabaseInstanceBlueGreenDeployment;
 
 
 ### SqlDatabaseInstanceCloneOutputReference <a name="SqlDatabaseInstanceCloneOutputReference" id="@cdktn/provider-google.sqlDatabaseInstance.SqlDatabaseInstanceCloneOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.sqlDatabaseInstance.SqlDatabaseInstanceCloneOutputReference.Initializer"></a>
 
@@ -6319,6 +6325,8 @@ public readonly internalValue: SqlDatabaseInstanceClone;
 
 ### SqlDatabaseInstanceDnsNamesList <a name="SqlDatabaseInstanceDnsNamesList" id="@cdktn/provider-google.sqlDatabaseInstance.SqlDatabaseInstanceDnsNamesList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.sqlDatabaseInstance.SqlDatabaseInstanceDnsNamesList.Initializer"></a>
 
 ```typescript
@@ -6467,6 +6475,8 @@ public readonly fqn: string;
 
 
 ### SqlDatabaseInstanceDnsNamesOutputReference <a name="SqlDatabaseInstanceDnsNamesOutputReference" id="@cdktn/provider-google.sqlDatabaseInstance.SqlDatabaseInstanceDnsNamesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.sqlDatabaseInstance.SqlDatabaseInstanceDnsNamesOutputReference.Initializer"></a>
 
@@ -6768,6 +6778,8 @@ public readonly internalValue: SqlDatabaseInstanceDnsNames;
 
 ### SqlDatabaseInstanceIpAddressList <a name="SqlDatabaseInstanceIpAddressList" id="@cdktn/provider-google.sqlDatabaseInstance.SqlDatabaseInstanceIpAddressList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.sqlDatabaseInstance.SqlDatabaseInstanceIpAddressList.Initializer"></a>
 
 ```typescript
@@ -6916,6 +6928,8 @@ public readonly fqn: string;
 
 
 ### SqlDatabaseInstanceIpAddressOutputReference <a name="SqlDatabaseInstanceIpAddressOutputReference" id="@cdktn/provider-google.sqlDatabaseInstance.SqlDatabaseInstanceIpAddressOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.sqlDatabaseInstance.SqlDatabaseInstanceIpAddressOutputReference.Initializer"></a>
 
@@ -7216,6 +7230,8 @@ public readonly internalValue: SqlDatabaseInstanceIpAddress;
 
 
 ### SqlDatabaseInstancePointInTimeRestoreContextOutputReference <a name="SqlDatabaseInstancePointInTimeRestoreContextOutputReference" id="@cdktn/provider-google.sqlDatabaseInstance.SqlDatabaseInstancePointInTimeRestoreContextOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.sqlDatabaseInstance.SqlDatabaseInstancePointInTimeRestoreContextOutputReference.Initializer"></a>
 
@@ -7632,6 +7648,8 @@ public readonly internalValue: SqlDatabaseInstancePointInTimeRestoreContext;
 
 
 ### SqlDatabaseInstanceReplicaConfigurationOutputReference <a name="SqlDatabaseInstanceReplicaConfigurationOutputReference" id="@cdktn/provider-google.sqlDatabaseInstance.SqlDatabaseInstanceReplicaConfigurationOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.sqlDatabaseInstance.SqlDatabaseInstanceReplicaConfigurationOutputReference.Initializer"></a>
 
@@ -8230,6 +8248,8 @@ public readonly internalValue: SqlDatabaseInstanceReplicaConfiguration;
 
 ### SqlDatabaseInstanceReplicationClusterOutputReference <a name="SqlDatabaseInstanceReplicationClusterOutputReference" id="@cdktn/provider-google.sqlDatabaseInstance.SqlDatabaseInstanceReplicationClusterOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.sqlDatabaseInstance.SqlDatabaseInstanceReplicationClusterOutputReference.Initializer"></a>
 
 ```typescript
@@ -8547,6 +8567,8 @@ public readonly internalValue: SqlDatabaseInstanceReplicationCluster;
 
 
 ### SqlDatabaseInstanceRestoreBackupContextOutputReference <a name="SqlDatabaseInstanceRestoreBackupContextOutputReference" id="@cdktn/provider-google.sqlDatabaseInstance.SqlDatabaseInstanceRestoreBackupContextOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.sqlDatabaseInstance.SqlDatabaseInstanceRestoreBackupContextOutputReference.Initializer"></a>
 
@@ -8877,6 +8899,8 @@ public readonly internalValue: SqlDatabaseInstanceRestoreBackupContext;
 
 ### SqlDatabaseInstanceServerCaCertList <a name="SqlDatabaseInstanceServerCaCertList" id="@cdktn/provider-google.sqlDatabaseInstance.SqlDatabaseInstanceServerCaCertList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.sqlDatabaseInstance.SqlDatabaseInstanceServerCaCertList.Initializer"></a>
 
 ```typescript
@@ -9025,6 +9049,8 @@ public readonly fqn: string;
 
 
 ### SqlDatabaseInstanceServerCaCertOutputReference <a name="SqlDatabaseInstanceServerCaCertOutputReference" id="@cdktn/provider-google.sqlDatabaseInstance.SqlDatabaseInstanceServerCaCertOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.sqlDatabaseInstance.SqlDatabaseInstanceServerCaCertOutputReference.Initializer"></a>
 
@@ -9347,6 +9373,8 @@ public readonly internalValue: SqlDatabaseInstanceServerCaCert;
 
 
 ### SqlDatabaseInstanceSettingsActiveDirectoryConfigOutputReference <a name="SqlDatabaseInstanceSettingsActiveDirectoryConfigOutputReference" id="@cdktn/provider-google.sqlDatabaseInstance.SqlDatabaseInstanceSettingsActiveDirectoryConfigOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.sqlDatabaseInstance.SqlDatabaseInstanceSettingsActiveDirectoryConfigOutputReference.Initializer"></a>
 
@@ -9735,6 +9763,8 @@ public readonly internalValue: SqlDatabaseInstanceSettingsActiveDirectoryConfig;
 
 ### SqlDatabaseInstanceSettingsAdvancedMachineFeaturesOutputReference <a name="SqlDatabaseInstanceSettingsAdvancedMachineFeaturesOutputReference" id="@cdktn/provider-google.sqlDatabaseInstance.SqlDatabaseInstanceSettingsAdvancedMachineFeaturesOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.sqlDatabaseInstance.SqlDatabaseInstanceSettingsAdvancedMachineFeaturesOutputReference.Initializer"></a>
 
 ```typescript
@@ -10012,6 +10042,8 @@ public readonly internalValue: SqlDatabaseInstanceSettingsAdvancedMachineFeature
 
 
 ### SqlDatabaseInstanceSettingsBackupConfigurationBackupRetentionSettingsOutputReference <a name="SqlDatabaseInstanceSettingsBackupConfigurationBackupRetentionSettingsOutputReference" id="@cdktn/provider-google.sqlDatabaseInstance.SqlDatabaseInstanceSettingsBackupConfigurationBackupRetentionSettingsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.sqlDatabaseInstance.SqlDatabaseInstanceSettingsBackupConfigurationBackupRetentionSettingsOutputReference.Initializer"></a>
 
@@ -10312,6 +10344,8 @@ public readonly internalValue: SqlDatabaseInstanceSettingsBackupConfigurationBac
 
 
 ### SqlDatabaseInstanceSettingsBackupConfigurationOutputReference <a name="SqlDatabaseInstanceSettingsBackupConfigurationOutputReference" id="@cdktn/provider-google.sqlDatabaseInstance.SqlDatabaseInstanceSettingsBackupConfigurationOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.sqlDatabaseInstance.SqlDatabaseInstanceSettingsBackupConfigurationOutputReference.Initializer"></a>
 
@@ -10789,6 +10823,8 @@ public readonly internalValue: SqlDatabaseInstanceSettingsBackupConfiguration;
 
 ### SqlDatabaseInstanceSettingsConnectionPoolConfigList <a name="SqlDatabaseInstanceSettingsConnectionPoolConfigList" id="@cdktn/provider-google.sqlDatabaseInstance.SqlDatabaseInstanceSettingsConnectionPoolConfigList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.sqlDatabaseInstance.SqlDatabaseInstanceSettingsConnectionPoolConfigList.Initializer"></a>
 
 ```typescript
@@ -10948,6 +10984,8 @@ public readonly internalValue: IResolvable | SqlDatabaseInstanceSettingsConnecti
 
 
 ### SqlDatabaseInstanceSettingsConnectionPoolConfigOutputReference <a name="SqlDatabaseInstanceSettingsConnectionPoolConfigOutputReference" id="@cdktn/provider-google.sqlDatabaseInstance.SqlDatabaseInstanceSettingsConnectionPoolConfigOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.sqlDatabaseInstance.SqlDatabaseInstanceSettingsConnectionPoolConfigOutputReference.Initializer"></a>
 
@@ -11287,6 +11325,8 @@ public readonly internalValue: IResolvable | SqlDatabaseInstanceSettingsConnecti
 
 ### SqlDatabaseInstanceSettingsDatabaseFlagsList <a name="SqlDatabaseInstanceSettingsDatabaseFlagsList" id="@cdktn/provider-google.sqlDatabaseInstance.SqlDatabaseInstanceSettingsDatabaseFlagsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.sqlDatabaseInstance.SqlDatabaseInstanceSettingsDatabaseFlagsList.Initializer"></a>
 
 ```typescript
@@ -11446,6 +11486,8 @@ public readonly internalValue: IResolvable | SqlDatabaseInstanceSettingsDatabase
 
 
 ### SqlDatabaseInstanceSettingsDatabaseFlagsOutputReference <a name="SqlDatabaseInstanceSettingsDatabaseFlagsOutputReference" id="@cdktn/provider-google.sqlDatabaseInstance.SqlDatabaseInstanceSettingsDatabaseFlagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.sqlDatabaseInstance.SqlDatabaseInstanceSettingsDatabaseFlagsOutputReference.Initializer"></a>
 
@@ -11758,6 +11800,8 @@ public readonly internalValue: IResolvable | SqlDatabaseInstanceSettingsDatabase
 
 ### SqlDatabaseInstanceSettingsDataCacheConfigOutputReference <a name="SqlDatabaseInstanceSettingsDataCacheConfigOutputReference" id="@cdktn/provider-google.sqlDatabaseInstance.SqlDatabaseInstanceSettingsDataCacheConfigOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.sqlDatabaseInstance.SqlDatabaseInstanceSettingsDataCacheConfigOutputReference.Initializer"></a>
 
 ```typescript
@@ -12035,6 +12079,8 @@ public readonly internalValue: SqlDatabaseInstanceSettingsDataCacheConfig;
 
 
 ### SqlDatabaseInstanceSettingsDenyMaintenancePeriodOutputReference <a name="SqlDatabaseInstanceSettingsDenyMaintenancePeriodOutputReference" id="@cdktn/provider-google.sqlDatabaseInstance.SqlDatabaseInstanceSettingsDenyMaintenancePeriodOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.sqlDatabaseInstance.SqlDatabaseInstanceSettingsDenyMaintenancePeriodOutputReference.Initializer"></a>
 
@@ -12351,6 +12397,8 @@ public readonly internalValue: SqlDatabaseInstanceSettingsDenyMaintenancePeriod;
 
 ### SqlDatabaseInstanceSettingsEntraidConfigOutputReference <a name="SqlDatabaseInstanceSettingsEntraidConfigOutputReference" id="@cdktn/provider-google.sqlDatabaseInstance.SqlDatabaseInstanceSettingsEntraidConfigOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.sqlDatabaseInstance.SqlDatabaseInstanceSettingsEntraidConfigOutputReference.Initializer"></a>
 
 ```typescript
@@ -12658,6 +12706,8 @@ public readonly internalValue: SqlDatabaseInstanceSettingsEntraidConfig;
 
 ### SqlDatabaseInstanceSettingsFinalBackupConfigOutputReference <a name="SqlDatabaseInstanceSettingsFinalBackupConfigOutputReference" id="@cdktn/provider-google.sqlDatabaseInstance.SqlDatabaseInstanceSettingsFinalBackupConfigOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.sqlDatabaseInstance.SqlDatabaseInstanceSettingsFinalBackupConfigOutputReference.Initializer"></a>
 
 ```typescript
@@ -12964,6 +13014,8 @@ public readonly internalValue: SqlDatabaseInstanceSettingsFinalBackupConfig;
 
 
 ### SqlDatabaseInstanceSettingsInsightsConfigOutputReference <a name="SqlDatabaseInstanceSettingsInsightsConfigOutputReference" id="@cdktn/provider-google.sqlDatabaseInstance.SqlDatabaseInstanceSettingsInsightsConfigOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.sqlDatabaseInstance.SqlDatabaseInstanceSettingsInsightsConfigOutputReference.Initializer"></a>
 
@@ -13388,6 +13440,8 @@ public readonly internalValue: SqlDatabaseInstanceSettingsInsightsConfig;
 
 ### SqlDatabaseInstanceSettingsIpConfigurationAuthorizedNetworksList <a name="SqlDatabaseInstanceSettingsIpConfigurationAuthorizedNetworksList" id="@cdktn/provider-google.sqlDatabaseInstance.SqlDatabaseInstanceSettingsIpConfigurationAuthorizedNetworksList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.sqlDatabaseInstance.SqlDatabaseInstanceSettingsIpConfigurationAuthorizedNetworksList.Initializer"></a>
 
 ```typescript
@@ -13547,6 +13601,8 @@ public readonly internalValue: IResolvable | SqlDatabaseInstanceSettingsIpConfig
 
 
 ### SqlDatabaseInstanceSettingsIpConfigurationAuthorizedNetworksOutputReference <a name="SqlDatabaseInstanceSettingsIpConfigurationAuthorizedNetworksOutputReference" id="@cdktn/provider-google.sqlDatabaseInstance.SqlDatabaseInstanceSettingsIpConfigurationAuthorizedNetworksOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.sqlDatabaseInstance.SqlDatabaseInstanceSettingsIpConfigurationAuthorizedNetworksOutputReference.Initializer"></a>
 
@@ -13894,6 +13950,8 @@ public readonly internalValue: IResolvable | SqlDatabaseInstanceSettingsIpConfig
 
 
 ### SqlDatabaseInstanceSettingsIpConfigurationOutputReference <a name="SqlDatabaseInstanceSettingsIpConfigurationOutputReference" id="@cdktn/provider-google.sqlDatabaseInstance.SqlDatabaseInstanceSettingsIpConfigurationOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.sqlDatabaseInstance.SqlDatabaseInstanceSettingsIpConfigurationOutputReference.Initializer"></a>
 
@@ -14489,6 +14547,8 @@ public readonly internalValue: SqlDatabaseInstanceSettingsIpConfiguration;
 
 ### SqlDatabaseInstanceSettingsIpConfigurationPscConfigOutputReference <a name="SqlDatabaseInstanceSettingsIpConfigurationPscConfigOutputReference" id="@cdktn/provider-google.sqlDatabaseInstance.SqlDatabaseInstanceSettingsIpConfigurationPscConfigOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.sqlDatabaseInstance.SqlDatabaseInstanceSettingsIpConfigurationPscConfigOutputReference.Initializer"></a>
 
 ```typescript
@@ -14954,6 +15014,8 @@ public readonly internalValue: SqlDatabaseInstanceSettingsIpConfigurationPscConf
 
 ### SqlDatabaseInstanceSettingsIpConfigurationPscConfigPscAutoConnectionsList <a name="SqlDatabaseInstanceSettingsIpConfigurationPscConfigPscAutoConnectionsList" id="@cdktn/provider-google.sqlDatabaseInstance.SqlDatabaseInstanceSettingsIpConfigurationPscConfigPscAutoConnectionsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.sqlDatabaseInstance.SqlDatabaseInstanceSettingsIpConfigurationPscConfigPscAutoConnectionsList.Initializer"></a>
 
 ```typescript
@@ -15113,6 +15175,8 @@ public readonly internalValue: IResolvable | SqlDatabaseInstanceSettingsIpConfig
 
 
 ### SqlDatabaseInstanceSettingsIpConfigurationPscConfigPscAutoConnectionsOutputReference <a name="SqlDatabaseInstanceSettingsIpConfigurationPscConfigPscAutoConnectionsOutputReference" id="@cdktn/provider-google.sqlDatabaseInstance.SqlDatabaseInstanceSettingsIpConfigurationPscConfigPscAutoConnectionsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.sqlDatabaseInstance.SqlDatabaseInstanceSettingsIpConfigurationPscConfigPscAutoConnectionsOutputReference.Initializer"></a>
 
@@ -15509,6 +15573,8 @@ public readonly internalValue: IResolvable | SqlDatabaseInstanceSettingsIpConfig
 
 ### SqlDatabaseInstanceSettingsLocationPreferenceOutputReference <a name="SqlDatabaseInstanceSettingsLocationPreferenceOutputReference" id="@cdktn/provider-google.sqlDatabaseInstance.SqlDatabaseInstanceSettingsLocationPreferenceOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.sqlDatabaseInstance.SqlDatabaseInstanceSettingsLocationPreferenceOutputReference.Initializer"></a>
 
 ```typescript
@@ -15845,6 +15911,8 @@ public readonly internalValue: SqlDatabaseInstanceSettingsLocationPreference;
 
 ### SqlDatabaseInstanceSettingsMaintenanceWindowOutputReference <a name="SqlDatabaseInstanceSettingsMaintenanceWindowOutputReference" id="@cdktn/provider-google.sqlDatabaseInstance.SqlDatabaseInstanceSettingsMaintenanceWindowOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.sqlDatabaseInstance.SqlDatabaseInstanceSettingsMaintenanceWindowOutputReference.Initializer"></a>
 
 ```typescript
@@ -16180,6 +16248,8 @@ public readonly internalValue: SqlDatabaseInstanceSettingsMaintenanceWindow;
 
 
 ### SqlDatabaseInstanceSettingsOutputReference <a name="SqlDatabaseInstanceSettingsOutputReference" id="@cdktn/provider-google.sqlDatabaseInstance.SqlDatabaseInstanceSettingsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.sqlDatabaseInstance.SqlDatabaseInstanceSettingsOutputReference.Initializer"></a>
 
@@ -17755,6 +17825,8 @@ public readonly internalValue: SqlDatabaseInstanceSettings;
 
 ### SqlDatabaseInstanceSettingsPasswordValidationPolicyOutputReference <a name="SqlDatabaseInstanceSettingsPasswordValidationPolicyOutputReference" id="@cdktn/provider-google.sqlDatabaseInstance.SqlDatabaseInstanceSettingsPasswordValidationPolicyOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.sqlDatabaseInstance.SqlDatabaseInstanceSettingsPasswordValidationPolicyOutputReference.Initializer"></a>
 
 ```typescript
@@ -18170,6 +18242,8 @@ public readonly internalValue: SqlDatabaseInstanceSettingsPasswordValidationPoli
 
 
 ### SqlDatabaseInstanceSettingsReadPoolAutoScaleConfigOutputReference <a name="SqlDatabaseInstanceSettingsReadPoolAutoScaleConfigOutputReference" id="@cdktn/provider-google.sqlDatabaseInstance.SqlDatabaseInstanceSettingsReadPoolAutoScaleConfigOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.sqlDatabaseInstance.SqlDatabaseInstanceSettingsReadPoolAutoScaleConfigOutputReference.Initializer"></a>
 
@@ -18636,6 +18710,8 @@ public readonly internalValue: SqlDatabaseInstanceSettingsReadPoolAutoScaleConfi
 
 ### SqlDatabaseInstanceSettingsReadPoolAutoScaleConfigTargetMetricsList <a name="SqlDatabaseInstanceSettingsReadPoolAutoScaleConfigTargetMetricsList" id="@cdktn/provider-google.sqlDatabaseInstance.SqlDatabaseInstanceSettingsReadPoolAutoScaleConfigTargetMetricsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.sqlDatabaseInstance.SqlDatabaseInstanceSettingsReadPoolAutoScaleConfigTargetMetricsList.Initializer"></a>
 
 ```typescript
@@ -18795,6 +18871,8 @@ public readonly internalValue: IResolvable | SqlDatabaseInstanceSettingsReadPool
 
 
 ### SqlDatabaseInstanceSettingsReadPoolAutoScaleConfigTargetMetricsOutputReference <a name="SqlDatabaseInstanceSettingsReadPoolAutoScaleConfigTargetMetricsOutputReference" id="@cdktn/provider-google.sqlDatabaseInstance.SqlDatabaseInstanceSettingsReadPoolAutoScaleConfigTargetMetricsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.sqlDatabaseInstance.SqlDatabaseInstanceSettingsReadPoolAutoScaleConfigTargetMetricsOutputReference.Initializer"></a>
 
@@ -19120,6 +19198,8 @@ public readonly internalValue: IResolvable | SqlDatabaseInstanceSettingsReadPool
 
 
 ### SqlDatabaseInstanceSettingsSqlServerAuditConfigOutputReference <a name="SqlDatabaseInstanceSettingsSqlServerAuditConfigOutputReference" id="@cdktn/provider-google.sqlDatabaseInstance.SqlDatabaseInstanceSettingsSqlServerAuditConfigOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.sqlDatabaseInstance.SqlDatabaseInstanceSettingsSqlServerAuditConfigOutputReference.Initializer"></a>
 
@@ -19456,6 +19536,8 @@ public readonly internalValue: SqlDatabaseInstanceSettingsSqlServerAuditConfig;
 
 
 ### SqlDatabaseInstanceTimeoutsOutputReference <a name="SqlDatabaseInstanceTimeoutsOutputReference" id="@cdktn/provider-google.sqlDatabaseInstance.SqlDatabaseInstanceTimeoutsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.sqlDatabaseInstance.SqlDatabaseInstanceTimeoutsOutputReference.Initializer"></a>
 

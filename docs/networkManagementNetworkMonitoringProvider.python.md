@@ -4,7 +4,9 @@
 
 ### NetworkManagementNetworkMonitoringProvider <a name="NetworkManagementNetworkMonitoringProvider" id="@cdktn/provider-google.networkManagementNetworkMonitoringProvider.NetworkManagementNetworkMonitoringProvider"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/network_management_network_monitoring_provider google_network_management_network_monitoring_provider}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/network_management_network_monitoring_provider | google_network_management_network_monitoring_provider}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.networkManagementNetworkMonitoringProvider.NetworkManagementNetworkMonitoringProvider.Initializer"></a>
 
@@ -46,8 +48,8 @@ networkManagementNetworkMonitoringProvider.NetworkManagementNetworkMonitoringPro
 | <code><a href="#@cdktn/provider-google.networkManagementNetworkMonitoringProvider.NetworkManagementNetworkMonitoringProvider.Initializer.parameter.networkMonitoringProviderId">network_monitoring_provider_id</a></code> | <code>str</code> | The ID to use for the Network Monitoring Provider. This will become the last component of the provider's resource name. |
 | <code><a href="#@cdktn/provider-google.networkManagementNetworkMonitoringProvider.NetworkManagementNetworkMonitoringProvider.Initializer.parameter.providerType">provider_type</a></code> | <code>str</code> | The type of the Network Monitoring Provider. Currently only 'EXTERNAL' is supported. |
 | <code><a href="#@cdktn/provider-google.networkManagementNetworkMonitoringProvider.NetworkManagementNetworkMonitoringProvider.Initializer.parameter.deletionPolicy">deletion_policy</a></code> | <code>str</code> | The deletion policy for the Network Monitoring Provider. |
-| <code><a href="#@cdktn/provider-google.networkManagementNetworkMonitoringProvider.NetworkManagementNetworkMonitoringProvider.Initializer.parameter.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/network_management_network_monitoring_provider#id NetworkManagementNetworkMonitoringProvider#id}. |
-| <code><a href="#@cdktn/provider-google.networkManagementNetworkMonitoringProvider.NetworkManagementNetworkMonitoringProvider.Initializer.parameter.project">project</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/network_management_network_monitoring_provider#project NetworkManagementNetworkMonitoringProvider#project}. |
+| <code><a href="#@cdktn/provider-google.networkManagementNetworkMonitoringProvider.NetworkManagementNetworkMonitoringProvider.Initializer.parameter.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/network_management_network_monitoring_provider#id \| NetworkManagementNetworkMonitoringProvider#id}. |
+| <code><a href="#@cdktn/provider-google.networkManagementNetworkMonitoringProvider.NetworkManagementNetworkMonitoringProvider.Initializer.parameter.project">project</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/network_management_network_monitoring_provider#project \| NetworkManagementNetworkMonitoringProvider#project}. |
 | <code><a href="#@cdktn/provider-google.networkManagementNetworkMonitoringProvider.NetworkManagementNetworkMonitoringProvider.Initializer.parameter.timeouts">timeouts</a></code> | <code><a href="#@cdktn/provider-google.networkManagementNetworkMonitoringProvider.NetworkManagementNetworkMonitoringProviderTimeouts">NetworkManagementNetworkMonitoringProviderTimeouts</a></code> | timeouts block. |
 
 ---
@@ -118,7 +120,7 @@ Must be unique amongst siblings in the same scope
 
 The location of the Network Monitoring Provider. Currently only 'global' is supported.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/network_management_network_monitoring_provider#location NetworkManagementNetworkMonitoringProvider#location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/network_management_network_monitoring_provider#location | NetworkManagementNetworkMonitoringProvider#location}
 
 ---
 
@@ -128,7 +130,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The ID to use for the Network Monitoring Provider. This will become the last component of the provider's resource name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/network_management_network_monitoring_provider#network_monitoring_provider_id NetworkManagementNetworkMonitoringProvider#network_monitoring_provider_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/network_management_network_monitoring_provider#network_monitoring_provider_id | NetworkManagementNetworkMonitoringProvider#network_monitoring_provider_id}
 
 ---
 
@@ -138,7 +140,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The type of the Network Monitoring Provider. Currently only 'EXTERNAL' is supported.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/network_management_network_monitoring_provider#provider_type NetworkManagementNetworkMonitoringProvider#provider_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/network_management_network_monitoring_provider#provider_type | NetworkManagementNetworkMonitoringProvider#provider_type}
 
 ---
 
@@ -151,7 +153,7 @@ The deletion policy for the Network Monitoring Provider.
 Setting 'deletion_policy = "FORCE"' forces the deletion of all nested resources
 (MonitoringPoints, NetworkPaths, WebPaths) belonging to this provider on deletion.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/network_management_network_monitoring_provider#deletion_policy NetworkManagementNetworkMonitoringProvider#deletion_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/network_management_network_monitoring_provider#deletion_policy | NetworkManagementNetworkMonitoringProvider#deletion_policy}
 
 ---
 
@@ -159,7 +161,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/network_management_network_monitoring_provider#id NetworkManagementNetworkMonitoringProvider#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/network_management_network_monitoring_provider#id | NetworkManagementNetworkMonitoringProvider#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -170,7 +172,7 @@ If you experience problems setting this value it might not be settable. Please t
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/network_management_network_monitoring_provider#project NetworkManagementNetworkMonitoringProvider#project}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/network_management_network_monitoring_provider#project | NetworkManagementNetworkMonitoringProvider#project}.
 
 ---
 
@@ -180,7 +182,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/network_management_network_monitoring_provider#timeouts NetworkManagementNetworkMonitoringProvider#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/network_management_network_monitoring_provider#timeouts | NetworkManagementNetworkMonitoringProvider#timeouts}
 
 ---
 
@@ -621,7 +623,7 @@ def put_timeouts(
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/network_management_network_monitoring_provider#create NetworkManagementNetworkMonitoringProvider#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/network_management_network_monitoring_provider#create | NetworkManagementNetworkMonitoringProvider#create}.
 
 ---
 
@@ -629,7 +631,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/network_management_network_monitoring_provider#delete NetworkManagementNetworkMonitoringProvider#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/network_management_network_monitoring_provider#delete | NetworkManagementNetworkMonitoringProvider#delete}.
 
 ---
 
@@ -637,7 +639,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/network_management_network_monitoring_provider#update NetworkManagementNetworkMonitoringProvider#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/network_management_network_monitoring_provider#update | NetworkManagementNetworkMonitoringProvider#update}.
 
 ---
 
@@ -779,7 +781,7 @@ The construct id used in the generated config for the NetworkManagementNetworkMo
 
 The id of the existing NetworkManagementNetworkMonitoringProvider that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/network_management_network_monitoring_provider#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/network_management_network_monitoring_provider#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1234,8 +1236,8 @@ networkManagementNetworkMonitoringProvider.NetworkManagementNetworkMonitoringPro
 | <code><a href="#@cdktn/provider-google.networkManagementNetworkMonitoringProvider.NetworkManagementNetworkMonitoringProviderConfig.property.networkMonitoringProviderId">network_monitoring_provider_id</a></code> | <code>str</code> | The ID to use for the Network Monitoring Provider. This will become the last component of the provider's resource name. |
 | <code><a href="#@cdktn/provider-google.networkManagementNetworkMonitoringProvider.NetworkManagementNetworkMonitoringProviderConfig.property.providerType">provider_type</a></code> | <code>str</code> | The type of the Network Monitoring Provider. Currently only 'EXTERNAL' is supported. |
 | <code><a href="#@cdktn/provider-google.networkManagementNetworkMonitoringProvider.NetworkManagementNetworkMonitoringProviderConfig.property.deletionPolicy">deletion_policy</a></code> | <code>str</code> | The deletion policy for the Network Monitoring Provider. |
-| <code><a href="#@cdktn/provider-google.networkManagementNetworkMonitoringProvider.NetworkManagementNetworkMonitoringProviderConfig.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/network_management_network_monitoring_provider#id NetworkManagementNetworkMonitoringProvider#id}. |
-| <code><a href="#@cdktn/provider-google.networkManagementNetworkMonitoringProvider.NetworkManagementNetworkMonitoringProviderConfig.property.project">project</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/network_management_network_monitoring_provider#project NetworkManagementNetworkMonitoringProvider#project}. |
+| <code><a href="#@cdktn/provider-google.networkManagementNetworkMonitoringProvider.NetworkManagementNetworkMonitoringProviderConfig.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/network_management_network_monitoring_provider#id \| NetworkManagementNetworkMonitoringProvider#id}. |
+| <code><a href="#@cdktn/provider-google.networkManagementNetworkMonitoringProvider.NetworkManagementNetworkMonitoringProviderConfig.property.project">project</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/network_management_network_monitoring_provider#project \| NetworkManagementNetworkMonitoringProvider#project}. |
 | <code><a href="#@cdktn/provider-google.networkManagementNetworkMonitoringProvider.NetworkManagementNetworkMonitoringProviderConfig.property.timeouts">timeouts</a></code> | <code><a href="#@cdktn/provider-google.networkManagementNetworkMonitoringProvider.NetworkManagementNetworkMonitoringProviderTimeouts">NetworkManagementNetworkMonitoringProviderTimeouts</a></code> | timeouts block. |
 
 ---
@@ -1320,7 +1322,7 @@ location: str
 
 The location of the Network Monitoring Provider. Currently only 'global' is supported.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/network_management_network_monitoring_provider#location NetworkManagementNetworkMonitoringProvider#location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/network_management_network_monitoring_provider#location | NetworkManagementNetworkMonitoringProvider#location}
 
 ---
 
@@ -1334,7 +1336,7 @@ network_monitoring_provider_id: str
 
 The ID to use for the Network Monitoring Provider. This will become the last component of the provider's resource name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/network_management_network_monitoring_provider#network_monitoring_provider_id NetworkManagementNetworkMonitoringProvider#network_monitoring_provider_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/network_management_network_monitoring_provider#network_monitoring_provider_id | NetworkManagementNetworkMonitoringProvider#network_monitoring_provider_id}
 
 ---
 
@@ -1348,7 +1350,7 @@ provider_type: str
 
 The type of the Network Monitoring Provider. Currently only 'EXTERNAL' is supported.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/network_management_network_monitoring_provider#provider_type NetworkManagementNetworkMonitoringProvider#provider_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/network_management_network_monitoring_provider#provider_type | NetworkManagementNetworkMonitoringProvider#provider_type}
 
 ---
 
@@ -1365,7 +1367,7 @@ The deletion policy for the Network Monitoring Provider.
 Setting 'deletion_policy = "FORCE"' forces the deletion of all nested resources
 (MonitoringPoints, NetworkPaths, WebPaths) belonging to this provider on deletion.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/network_management_network_monitoring_provider#deletion_policy NetworkManagementNetworkMonitoringProvider#deletion_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/network_management_network_monitoring_provider#deletion_policy | NetworkManagementNetworkMonitoringProvider#deletion_policy}
 
 ---
 
@@ -1377,7 +1379,7 @@ id: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/network_management_network_monitoring_provider#id NetworkManagementNetworkMonitoringProvider#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/network_management_network_monitoring_provider#id | NetworkManagementNetworkMonitoringProvider#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1392,7 +1394,7 @@ project: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/network_management_network_monitoring_provider#project NetworkManagementNetworkMonitoringProvider#project}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/network_management_network_monitoring_provider#project | NetworkManagementNetworkMonitoringProvider#project}.
 
 ---
 
@@ -1406,7 +1408,7 @@ timeouts: NetworkManagementNetworkMonitoringProviderTimeouts
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/network_management_network_monitoring_provider#timeouts NetworkManagementNetworkMonitoringProvider#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/network_management_network_monitoring_provider#timeouts | NetworkManagementNetworkMonitoringProvider#timeouts}
 
 ---
 
@@ -1428,9 +1430,9 @@ networkManagementNetworkMonitoringProvider.NetworkManagementNetworkMonitoringPro
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-google.networkManagementNetworkMonitoringProvider.NetworkManagementNetworkMonitoringProviderTimeouts.property.create">create</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/network_management_network_monitoring_provider#create NetworkManagementNetworkMonitoringProvider#create}. |
-| <code><a href="#@cdktn/provider-google.networkManagementNetworkMonitoringProvider.NetworkManagementNetworkMonitoringProviderTimeouts.property.delete">delete</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/network_management_network_monitoring_provider#delete NetworkManagementNetworkMonitoringProvider#delete}. |
-| <code><a href="#@cdktn/provider-google.networkManagementNetworkMonitoringProvider.NetworkManagementNetworkMonitoringProviderTimeouts.property.update">update</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/network_management_network_monitoring_provider#update NetworkManagementNetworkMonitoringProvider#update}. |
+| <code><a href="#@cdktn/provider-google.networkManagementNetworkMonitoringProvider.NetworkManagementNetworkMonitoringProviderTimeouts.property.create">create</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/network_management_network_monitoring_provider#create \| NetworkManagementNetworkMonitoringProvider#create}. |
+| <code><a href="#@cdktn/provider-google.networkManagementNetworkMonitoringProvider.NetworkManagementNetworkMonitoringProviderTimeouts.property.delete">delete</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/network_management_network_monitoring_provider#delete \| NetworkManagementNetworkMonitoringProvider#delete}. |
+| <code><a href="#@cdktn/provider-google.networkManagementNetworkMonitoringProvider.NetworkManagementNetworkMonitoringProviderTimeouts.property.update">update</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/network_management_network_monitoring_provider#update \| NetworkManagementNetworkMonitoringProvider#update}. |
 
 ---
 
@@ -1442,7 +1444,7 @@ create: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/network_management_network_monitoring_provider#create NetworkManagementNetworkMonitoringProvider#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/network_management_network_monitoring_provider#create | NetworkManagementNetworkMonitoringProvider#create}.
 
 ---
 
@@ -1454,7 +1456,7 @@ delete: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/network_management_network_monitoring_provider#delete NetworkManagementNetworkMonitoringProvider#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/network_management_network_monitoring_provider#delete | NetworkManagementNetworkMonitoringProvider#delete}.
 
 ---
 
@@ -1466,13 +1468,15 @@ update: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/network_management_network_monitoring_provider#update NetworkManagementNetworkMonitoringProvider#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/network_management_network_monitoring_provider#update | NetworkManagementNetworkMonitoringProvider#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### NetworkManagementNetworkMonitoringProviderTimeoutsOutputReference <a name="NetworkManagementNetworkMonitoringProviderTimeoutsOutputReference" id="@cdktn/provider-google.networkManagementNetworkMonitoringProvider.NetworkManagementNetworkMonitoringProviderTimeoutsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.networkManagementNetworkMonitoringProvider.NetworkManagementNetworkMonitoringProviderTimeoutsOutputReference.Initializer"></a>
 

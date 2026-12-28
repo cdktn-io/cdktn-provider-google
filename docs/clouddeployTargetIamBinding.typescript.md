@@ -4,7 +4,9 @@
 
 ### ClouddeployTargetIamBinding <a name="ClouddeployTargetIamBinding" id="@cdktn/provider-google.clouddeployTargetIamBinding.ClouddeployTargetIamBinding"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/clouddeploy_target_iam_binding google_clouddeploy_target_iam_binding}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/clouddeploy_target_iam_binding | google_clouddeploy_target_iam_binding}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.clouddeployTargetIamBinding.ClouddeployTargetIamBinding.Initializer"></a>
 
@@ -565,7 +567,7 @@ The construct id used in the generated config for the ClouddeployTargetIamBindin
 
 The id of the existing ClouddeployTargetIamBinding that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/clouddeploy_target_iam_binding#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/clouddeploy_target_iam_binding#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -939,9 +941,9 @@ const clouddeployTargetIamBindingCondition: clouddeployTargetIamBinding.Clouddep
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-google.clouddeployTargetIamBinding.ClouddeployTargetIamBindingCondition.property.expression">expression</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/clouddeploy_target_iam_binding#expression ClouddeployTargetIamBinding#expression}. |
-| <code><a href="#@cdktn/provider-google.clouddeployTargetIamBinding.ClouddeployTargetIamBindingCondition.property.title">title</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/clouddeploy_target_iam_binding#title ClouddeployTargetIamBinding#title}. |
-| <code><a href="#@cdktn/provider-google.clouddeployTargetIamBinding.ClouddeployTargetIamBindingCondition.property.description">description</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/clouddeploy_target_iam_binding#description ClouddeployTargetIamBinding#description}. |
+| <code><a href="#@cdktn/provider-google.clouddeployTargetIamBinding.ClouddeployTargetIamBindingCondition.property.expression">expression</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/clouddeploy_target_iam_binding#expression \| ClouddeployTargetIamBinding#expression}. |
+| <code><a href="#@cdktn/provider-google.clouddeployTargetIamBinding.ClouddeployTargetIamBindingCondition.property.title">title</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/clouddeploy_target_iam_binding#title \| ClouddeployTargetIamBinding#title}. |
+| <code><a href="#@cdktn/provider-google.clouddeployTargetIamBinding.ClouddeployTargetIamBindingCondition.property.description">description</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/clouddeploy_target_iam_binding#description \| ClouddeployTargetIamBinding#description}. |
 
 ---
 
@@ -953,7 +955,7 @@ public readonly expression: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/clouddeploy_target_iam_binding#expression ClouddeployTargetIamBinding#expression}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/clouddeploy_target_iam_binding#expression | ClouddeployTargetIamBinding#expression}.
 
 ---
 
@@ -965,7 +967,7 @@ public readonly title: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/clouddeploy_target_iam_binding#title ClouddeployTargetIamBinding#title}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/clouddeploy_target_iam_binding#title | ClouddeployTargetIamBinding#title}.
 
 ---
 
@@ -977,7 +979,7 @@ public readonly description: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/clouddeploy_target_iam_binding#description ClouddeployTargetIamBinding#description}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/clouddeploy_target_iam_binding#description | ClouddeployTargetIamBinding#description}.
 
 ---
 
@@ -1002,13 +1004,13 @@ const clouddeployTargetIamBindingConfig: clouddeployTargetIamBinding.Clouddeploy
 | <code><a href="#@cdktn/provider-google.clouddeployTargetIamBinding.ClouddeployTargetIamBindingConfig.property.lifecycle">lifecycle</a></code> | <code>cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google.clouddeployTargetIamBinding.ClouddeployTargetIamBindingConfig.property.provider">provider</a></code> | <code>cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google.clouddeployTargetIamBinding.ClouddeployTargetIamBindingConfig.property.provisioners">provisioners</a></code> | <code>cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner[]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-google.clouddeployTargetIamBinding.ClouddeployTargetIamBindingConfig.property.members">members</a></code> | <code>string[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/clouddeploy_target_iam_binding#members ClouddeployTargetIamBinding#members}. |
-| <code><a href="#@cdktn/provider-google.clouddeployTargetIamBinding.ClouddeployTargetIamBindingConfig.property.name">name</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/clouddeploy_target_iam_binding#name ClouddeployTargetIamBinding#name}. |
-| <code><a href="#@cdktn/provider-google.clouddeployTargetIamBinding.ClouddeployTargetIamBindingConfig.property.role">role</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/clouddeploy_target_iam_binding#role ClouddeployTargetIamBinding#role}. |
+| <code><a href="#@cdktn/provider-google.clouddeployTargetIamBinding.ClouddeployTargetIamBindingConfig.property.members">members</a></code> | <code>string[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/clouddeploy_target_iam_binding#members \| ClouddeployTargetIamBinding#members}. |
+| <code><a href="#@cdktn/provider-google.clouddeployTargetIamBinding.ClouddeployTargetIamBindingConfig.property.name">name</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/clouddeploy_target_iam_binding#name \| ClouddeployTargetIamBinding#name}. |
+| <code><a href="#@cdktn/provider-google.clouddeployTargetIamBinding.ClouddeployTargetIamBindingConfig.property.role">role</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/clouddeploy_target_iam_binding#role \| ClouddeployTargetIamBinding#role}. |
 | <code><a href="#@cdktn/provider-google.clouddeployTargetIamBinding.ClouddeployTargetIamBindingConfig.property.condition">condition</a></code> | <code><a href="#@cdktn/provider-google.clouddeployTargetIamBinding.ClouddeployTargetIamBindingCondition">ClouddeployTargetIamBindingCondition</a></code> | condition block. |
-| <code><a href="#@cdktn/provider-google.clouddeployTargetIamBinding.ClouddeployTargetIamBindingConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/clouddeploy_target_iam_binding#id ClouddeployTargetIamBinding#id}. |
-| <code><a href="#@cdktn/provider-google.clouddeployTargetIamBinding.ClouddeployTargetIamBindingConfig.property.location">location</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/clouddeploy_target_iam_binding#location ClouddeployTargetIamBinding#location}. |
-| <code><a href="#@cdktn/provider-google.clouddeployTargetIamBinding.ClouddeployTargetIamBindingConfig.property.project">project</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/clouddeploy_target_iam_binding#project ClouddeployTargetIamBinding#project}. |
+| <code><a href="#@cdktn/provider-google.clouddeployTargetIamBinding.ClouddeployTargetIamBindingConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/clouddeploy_target_iam_binding#id \| ClouddeployTargetIamBinding#id}. |
+| <code><a href="#@cdktn/provider-google.clouddeployTargetIamBinding.ClouddeployTargetIamBindingConfig.property.location">location</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/clouddeploy_target_iam_binding#location \| ClouddeployTargetIamBinding#location}. |
+| <code><a href="#@cdktn/provider-google.clouddeployTargetIamBinding.ClouddeployTargetIamBindingConfig.property.project">project</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/clouddeploy_target_iam_binding#project \| ClouddeployTargetIamBinding#project}. |
 
 ---
 
@@ -1090,7 +1092,7 @@ public readonly members: string[];
 
 - *Type:* string[]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/clouddeploy_target_iam_binding#members ClouddeployTargetIamBinding#members}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/clouddeploy_target_iam_binding#members | ClouddeployTargetIamBinding#members}.
 
 ---
 
@@ -1102,7 +1104,7 @@ public readonly name: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/clouddeploy_target_iam_binding#name ClouddeployTargetIamBinding#name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/clouddeploy_target_iam_binding#name | ClouddeployTargetIamBinding#name}.
 
 ---
 
@@ -1114,7 +1116,7 @@ public readonly role: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/clouddeploy_target_iam_binding#role ClouddeployTargetIamBinding#role}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/clouddeploy_target_iam_binding#role | ClouddeployTargetIamBinding#role}.
 
 ---
 
@@ -1128,7 +1130,7 @@ public readonly condition: ClouddeployTargetIamBindingCondition;
 
 condition block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/clouddeploy_target_iam_binding#condition ClouddeployTargetIamBinding#condition}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/clouddeploy_target_iam_binding#condition | ClouddeployTargetIamBinding#condition}
 
 ---
 
@@ -1140,7 +1142,7 @@ public readonly id: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/clouddeploy_target_iam_binding#id ClouddeployTargetIamBinding#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/clouddeploy_target_iam_binding#id | ClouddeployTargetIamBinding#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1155,7 +1157,7 @@ public readonly location: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/clouddeploy_target_iam_binding#location ClouddeployTargetIamBinding#location}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/clouddeploy_target_iam_binding#location | ClouddeployTargetIamBinding#location}.
 
 ---
 
@@ -1167,13 +1169,15 @@ public readonly project: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/clouddeploy_target_iam_binding#project ClouddeployTargetIamBinding#project}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/clouddeploy_target_iam_binding#project | ClouddeployTargetIamBinding#project}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### ClouddeployTargetIamBindingConditionOutputReference <a name="ClouddeployTargetIamBindingConditionOutputReference" id="@cdktn/provider-google.clouddeployTargetIamBinding.ClouddeployTargetIamBindingConditionOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.clouddeployTargetIamBinding.ClouddeployTargetIamBindingConditionOutputReference.Initializer"></a>
 

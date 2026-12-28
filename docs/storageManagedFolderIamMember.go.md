@@ -4,7 +4,9 @@
 
 ### StorageManagedFolderIamMember <a name="StorageManagedFolderIamMember" id="@cdktn/provider-google.storageManagedFolderIamMember.StorageManagedFolderIamMember"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_managed_folder_iam_member google_storage_managed_folder_iam_member}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_managed_folder_iam_member | google_storage_managed_folder_iam_member}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.storageManagedFolderIamMember.StorageManagedFolderIamMember.Initializer"></a>
 
@@ -551,7 +553,7 @@ The construct id used in the generated config for the StorageManagedFolderIamMem
 
 The id of the existing StorageManagedFolderIamMember that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_managed_folder_iam_member#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_managed_folder_iam_member#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -907,9 +909,9 @@ import "github.com/cdktn-io/cdktn-provider-google-go/storage/v23/storagemanagedf
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-google.storageManagedFolderIamMember.StorageManagedFolderIamMemberCondition.property.expression">Expression</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_managed_folder_iam_member#expression StorageManagedFolderIamMember#expression}. |
-| <code><a href="#@cdktn/provider-google.storageManagedFolderIamMember.StorageManagedFolderIamMemberCondition.property.title">Title</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_managed_folder_iam_member#title StorageManagedFolderIamMember#title}. |
-| <code><a href="#@cdktn/provider-google.storageManagedFolderIamMember.StorageManagedFolderIamMemberCondition.property.description">Description</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_managed_folder_iam_member#description StorageManagedFolderIamMember#description}. |
+| <code><a href="#@cdktn/provider-google.storageManagedFolderIamMember.StorageManagedFolderIamMemberCondition.property.expression">Expression</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_managed_folder_iam_member#expression \| StorageManagedFolderIamMember#expression}. |
+| <code><a href="#@cdktn/provider-google.storageManagedFolderIamMember.StorageManagedFolderIamMemberCondition.property.title">Title</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_managed_folder_iam_member#title \| StorageManagedFolderIamMember#title}. |
+| <code><a href="#@cdktn/provider-google.storageManagedFolderIamMember.StorageManagedFolderIamMemberCondition.property.description">Description</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_managed_folder_iam_member#description \| StorageManagedFolderIamMember#description}. |
 
 ---
 
@@ -921,7 +923,7 @@ Expression *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_managed_folder_iam_member#expression StorageManagedFolderIamMember#expression}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_managed_folder_iam_member#expression | StorageManagedFolderIamMember#expression}.
 
 ---
 
@@ -933,7 +935,7 @@ Title *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_managed_folder_iam_member#title StorageManagedFolderIamMember#title}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_managed_folder_iam_member#title | StorageManagedFolderIamMember#title}.
 
 ---
 
@@ -945,7 +947,7 @@ Description *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_managed_folder_iam_member#description StorageManagedFolderIamMember#description}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_managed_folder_iam_member#description | StorageManagedFolderIamMember#description}.
 
 ---
 
@@ -984,12 +986,12 @@ import "github.com/cdktn-io/cdktn-provider-google-go/storage/v23/storagemanagedf
 | <code><a href="#@cdktn/provider-google.storageManagedFolderIamMember.StorageManagedFolderIamMemberConfig.property.lifecycle">Lifecycle</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google.storageManagedFolderIamMember.StorageManagedFolderIamMemberConfig.property.provider">Provider</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google.storageManagedFolderIamMember.StorageManagedFolderIamMemberConfig.property.provisioners">Provisioners</a></code> | <code>*[]interface{}</code> | *No description.* |
-| <code><a href="#@cdktn/provider-google.storageManagedFolderIamMember.StorageManagedFolderIamMemberConfig.property.bucket">Bucket</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_managed_folder_iam_member#bucket StorageManagedFolderIamMember#bucket}. |
-| <code><a href="#@cdktn/provider-google.storageManagedFolderIamMember.StorageManagedFolderIamMemberConfig.property.managedFolder">ManagedFolder</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_managed_folder_iam_member#managed_folder StorageManagedFolderIamMember#managed_folder}. |
-| <code><a href="#@cdktn/provider-google.storageManagedFolderIamMember.StorageManagedFolderIamMemberConfig.property.member">Member</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_managed_folder_iam_member#member StorageManagedFolderIamMember#member}. |
-| <code><a href="#@cdktn/provider-google.storageManagedFolderIamMember.StorageManagedFolderIamMemberConfig.property.role">Role</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_managed_folder_iam_member#role StorageManagedFolderIamMember#role}. |
+| <code><a href="#@cdktn/provider-google.storageManagedFolderIamMember.StorageManagedFolderIamMemberConfig.property.bucket">Bucket</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_managed_folder_iam_member#bucket \| StorageManagedFolderIamMember#bucket}. |
+| <code><a href="#@cdktn/provider-google.storageManagedFolderIamMember.StorageManagedFolderIamMemberConfig.property.managedFolder">ManagedFolder</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_managed_folder_iam_member#managed_folder \| StorageManagedFolderIamMember#managed_folder}. |
+| <code><a href="#@cdktn/provider-google.storageManagedFolderIamMember.StorageManagedFolderIamMemberConfig.property.member">Member</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_managed_folder_iam_member#member \| StorageManagedFolderIamMember#member}. |
+| <code><a href="#@cdktn/provider-google.storageManagedFolderIamMember.StorageManagedFolderIamMemberConfig.property.role">Role</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_managed_folder_iam_member#role \| StorageManagedFolderIamMember#role}. |
 | <code><a href="#@cdktn/provider-google.storageManagedFolderIamMember.StorageManagedFolderIamMemberConfig.property.condition">Condition</a></code> | <code><a href="#@cdktn/provider-google.storageManagedFolderIamMember.StorageManagedFolderIamMemberCondition">StorageManagedFolderIamMemberCondition</a></code> | condition block. |
-| <code><a href="#@cdktn/provider-google.storageManagedFolderIamMember.StorageManagedFolderIamMemberConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_managed_folder_iam_member#id StorageManagedFolderIamMember#id}. |
+| <code><a href="#@cdktn/provider-google.storageManagedFolderIamMember.StorageManagedFolderIamMemberConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_managed_folder_iam_member#id \| StorageManagedFolderIamMember#id}. |
 
 ---
 
@@ -1071,7 +1073,7 @@ Bucket *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_managed_folder_iam_member#bucket StorageManagedFolderIamMember#bucket}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_managed_folder_iam_member#bucket | StorageManagedFolderIamMember#bucket}.
 
 ---
 
@@ -1083,7 +1085,7 @@ ManagedFolder *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_managed_folder_iam_member#managed_folder StorageManagedFolderIamMember#managed_folder}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_managed_folder_iam_member#managed_folder | StorageManagedFolderIamMember#managed_folder}.
 
 ---
 
@@ -1095,7 +1097,7 @@ Member *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_managed_folder_iam_member#member StorageManagedFolderIamMember#member}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_managed_folder_iam_member#member | StorageManagedFolderIamMember#member}.
 
 ---
 
@@ -1107,7 +1109,7 @@ Role *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_managed_folder_iam_member#role StorageManagedFolderIamMember#role}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_managed_folder_iam_member#role | StorageManagedFolderIamMember#role}.
 
 ---
 
@@ -1121,7 +1123,7 @@ Condition StorageManagedFolderIamMemberCondition
 
 condition block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_managed_folder_iam_member#condition StorageManagedFolderIamMember#condition}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_managed_folder_iam_member#condition | StorageManagedFolderIamMember#condition}
 
 ---
 
@@ -1133,7 +1135,7 @@ Id *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_managed_folder_iam_member#id StorageManagedFolderIamMember#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_managed_folder_iam_member#id | StorageManagedFolderIamMember#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1143,6 +1145,8 @@ If you experience problems setting this value it might not be settable. Please t
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### StorageManagedFolderIamMemberConditionOutputReference <a name="StorageManagedFolderIamMemberConditionOutputReference" id="@cdktn/provider-google.storageManagedFolderIamMember.StorageManagedFolderIamMemberConditionOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.storageManagedFolderIamMember.StorageManagedFolderIamMemberConditionOutputReference.Initializer"></a>
 

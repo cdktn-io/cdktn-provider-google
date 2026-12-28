@@ -4,7 +4,9 @@
 
 ### DataGoogleObservabilityOrganizationSettings <a name="DataGoogleObservabilityOrganizationSettings" id="@cdktn/provider-google.dataGoogleObservabilityOrganizationSettings.DataGoogleObservabilityOrganizationSettings"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/observability_organization_settings google_observability_organization_settings}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/observability_organization_settings | google_observability_organization_settings}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleObservabilityOrganizationSettings.DataGoogleObservabilityOrganizationSettings.Initializer"></a>
 
@@ -38,7 +40,7 @@ DataGoogleObservabilityOrganizationSettings.Builder.create(Construct scope, java
 | <code><a href="#@cdktn/provider-google.dataGoogleObservabilityOrganizationSettings.DataGoogleObservabilityOrganizationSettings.Initializer.parameter.provisioners">provisioners</a></code> | <code>java.util.List<io.cdktn.cdktn.FileProvisioner\|io.cdktn.cdktn.LocalExecProvisioner\|io.cdktn.cdktn.RemoteExecProvisioner></code> | *No description.* |
 | <code><a href="#@cdktn/provider-google.dataGoogleObservabilityOrganizationSettings.DataGoogleObservabilityOrganizationSettings.Initializer.parameter.location">location</a></code> | <code>java.lang.String</code> | The location of the settings. |
 | <code><a href="#@cdktn/provider-google.dataGoogleObservabilityOrganizationSettings.DataGoogleObservabilityOrganizationSettings.Initializer.parameter.organization">organization</a></code> | <code>java.lang.String</code> | The organization ID. |
-| <code><a href="#@cdktn/provider-google.dataGoogleObservabilityOrganizationSettings.DataGoogleObservabilityOrganizationSettings.Initializer.parameter.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/observability_organization_settings#id DataGoogleObservabilityOrganizationSettings#id}. |
+| <code><a href="#@cdktn/provider-google.dataGoogleObservabilityOrganizationSettings.DataGoogleObservabilityOrganizationSettings.Initializer.parameter.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/observability_organization_settings#id \| DataGoogleObservabilityOrganizationSettings#id}. |
 
 ---
 
@@ -108,7 +110,7 @@ Must be unique amongst siblings in the same scope
 
 The location of the settings.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/observability_organization_settings#location DataGoogleObservabilityOrganizationSettings#location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/observability_organization_settings#location | DataGoogleObservabilityOrganizationSettings#location}
 
 ---
 
@@ -118,7 +120,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The organization ID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/observability_organization_settings#organization DataGoogleObservabilityOrganizationSettings#organization}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/observability_organization_settings#organization | DataGoogleObservabilityOrganizationSettings#organization}
 
 ---
 
@@ -126,7 +128,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/observability_organization_settings#id DataGoogleObservabilityOrganizationSettings#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/observability_organization_settings#id | DataGoogleObservabilityOrganizationSettings#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -516,7 +518,7 @@ The construct id used in the generated config for the DataGoogleObservabilityOrg
 
 The id of the existing DataGoogleObservabilityOrganizationSettings that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/observability_organization_settings#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/observability_organization_settings#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -833,7 +835,7 @@ DataGoogleObservabilityOrganizationSettingsConfig.builder()
 | <code><a href="#@cdktn/provider-google.dataGoogleObservabilityOrganizationSettings.DataGoogleObservabilityOrganizationSettingsConfig.property.provisioners">provisioners</a></code> | <code>java.util.List<io.cdktn.cdktn.FileProvisioner\|io.cdktn.cdktn.LocalExecProvisioner\|io.cdktn.cdktn.RemoteExecProvisioner></code> | *No description.* |
 | <code><a href="#@cdktn/provider-google.dataGoogleObservabilityOrganizationSettings.DataGoogleObservabilityOrganizationSettingsConfig.property.location">location</a></code> | <code>java.lang.String</code> | The location of the settings. |
 | <code><a href="#@cdktn/provider-google.dataGoogleObservabilityOrganizationSettings.DataGoogleObservabilityOrganizationSettingsConfig.property.organization">organization</a></code> | <code>java.lang.String</code> | The organization ID. |
-| <code><a href="#@cdktn/provider-google.dataGoogleObservabilityOrganizationSettings.DataGoogleObservabilityOrganizationSettingsConfig.property.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/observability_organization_settings#id DataGoogleObservabilityOrganizationSettings#id}. |
+| <code><a href="#@cdktn/provider-google.dataGoogleObservabilityOrganizationSettings.DataGoogleObservabilityOrganizationSettingsConfig.property.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/observability_organization_settings#id \| DataGoogleObservabilityOrganizationSettings#id}. |
 
 ---
 
@@ -917,7 +919,7 @@ public java.lang.String getLocation();
 
 The location of the settings.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/observability_organization_settings#location DataGoogleObservabilityOrganizationSettings#location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/observability_organization_settings#location | DataGoogleObservabilityOrganizationSettings#location}
 
 ---
 
@@ -931,7 +933,7 @@ public java.lang.String getOrganization();
 
 The organization ID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/observability_organization_settings#organization DataGoogleObservabilityOrganizationSettings#organization}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/observability_organization_settings#organization | DataGoogleObservabilityOrganizationSettings#organization}
 
 ---
 
@@ -943,7 +945,7 @@ public java.lang.String getId();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/observability_organization_settings#id DataGoogleObservabilityOrganizationSettings#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/observability_organization_settings#id | DataGoogleObservabilityOrganizationSettings#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.

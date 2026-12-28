@@ -4,7 +4,9 @@
 
 ### IamOauthClient <a name="IamOauthClient" id="@cdktn/provider-google.iamOauthClient.IamOauthClient"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iam_oauth_client google_iam_oauth_client}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iam_oauth_client | google_iam_oauth_client}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.iamOauthClient.IamOauthClient.Initializer"></a>
 
@@ -593,7 +595,7 @@ The construct id used in the generated config for the IamOauthClient to import.
 
 The id of the existing IamOauthClient that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iam_oauth_client#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iam_oauth_client#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1170,8 +1172,8 @@ import "github.com/cdktn-io/cdktn-provider-google-go/iamworkforcepool/v23/iamoau
 | <code><a href="#@cdktn/provider-google.iamOauthClient.IamOauthClientConfig.property.description">Description</a></code> | <code>*string</code> | A user-specified description of the OauthClient. |
 | <code><a href="#@cdktn/provider-google.iamOauthClient.IamOauthClientConfig.property.disabled">Disabled</a></code> | <code>interface{}</code> | Whether the OauthClient is disabled. You cannot use a disabled OAuth client. |
 | <code><a href="#@cdktn/provider-google.iamOauthClient.IamOauthClientConfig.property.displayName">DisplayName</a></code> | <code>*string</code> | A user-specified display name of the OauthClient. |
-| <code><a href="#@cdktn/provider-google.iamOauthClient.IamOauthClientConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iam_oauth_client#id IamOauthClient#id}. |
-| <code><a href="#@cdktn/provider-google.iamOauthClient.IamOauthClientConfig.property.project">Project</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iam_oauth_client#project IamOauthClient#project}. |
+| <code><a href="#@cdktn/provider-google.iamOauthClient.IamOauthClientConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iam_oauth_client#id \| IamOauthClient#id}. |
+| <code><a href="#@cdktn/provider-google.iamOauthClient.IamOauthClientConfig.property.project">Project</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iam_oauth_client#project \| IamOauthClient#project}. |
 | <code><a href="#@cdktn/provider-google.iamOauthClient.IamOauthClientConfig.property.timeouts">Timeouts</a></code> | <code><a href="#@cdktn/provider-google.iamOauthClient.IamOauthClientTimeouts">IamOauthClientTimeouts</a></code> | timeouts block. |
 
 ---
@@ -1256,7 +1258,7 @@ AllowedGrantTypes *[]*string
 
 Required. The list of OAuth grant types is allowed for the OauthClient.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iam_oauth_client#allowed_grant_types IamOauthClient#allowed_grant_types}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iam_oauth_client#allowed_grant_types | IamOauthClient#allowed_grant_types}
 
 ---
 
@@ -1270,7 +1272,7 @@ AllowedRedirectUris *[]*string
 
 Required. The list of redirect uris that is allowed to redirect back when authorization process is completed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iam_oauth_client#allowed_redirect_uris IamOauthClient#allowed_redirect_uris}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iam_oauth_client#allowed_redirect_uris | IamOauthClient#allowed_redirect_uris}
 
 ---
 
@@ -1294,7 +1296,7 @@ The following scopes are supported:
 * 'email': The OAuth client can read a federated identity's email address.
 * 'groups': The OAuth client can read a federated identity's groups.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iam_oauth_client#allowed_scopes IamOauthClient#allowed_scopes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iam_oauth_client#allowed_scopes | IamOauthClient#allowed_scopes}
 
 ---
 
@@ -1308,7 +1310,7 @@ Location *string
 
 Resource ID segment making up resource 'name'. It identifies the resource within its parent collection as described in https://google.aip.dev/122.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iam_oauth_client#location IamOauthClient#location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iam_oauth_client#location | IamOauthClient#location}
 
 ---
 
@@ -1328,7 +1330,7 @@ letters, digits, or hyphens. It must start with a letter, and cannot have a
 trailing hyphen. The prefix 'gcp-' is reserved for use by Google, and may
 not be specified.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iam_oauth_client#oauth_client_id IamOauthClient#oauth_client_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iam_oauth_client#oauth_client_id | IamOauthClient#oauth_client_id}
 
 ---
 
@@ -1350,7 +1352,7 @@ CLIENT_TYPE_UNSPECIFIED
 PUBLIC_CLIENT
 CONFIDENTIAL_CLIENT
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iam_oauth_client#client_type IamOauthClient#client_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iam_oauth_client#client_type | IamOauthClient#client_type}
 
 ---
 
@@ -1371,7 +1373,7 @@ When set to "ABANDON", the command will remove the resource from Terraform
 management without updating or deleting the resource in the API.
 When set to "DELETE", deleting the resource is allowed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iam_oauth_client#deletion_policy IamOauthClient#deletion_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iam_oauth_client#deletion_policy | IamOauthClient#deletion_policy}
 
 ---
 
@@ -1387,7 +1389,7 @@ A user-specified description of the OauthClient.
 
 Cannot exceed 256 characters.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iam_oauth_client#description IamOauthClient#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iam_oauth_client#description | IamOauthClient#description}
 
 ---
 
@@ -1401,7 +1403,7 @@ Disabled interface{}
 
 Whether the OauthClient is disabled. You cannot use a disabled OAuth client.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iam_oauth_client#disabled IamOauthClient#disabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iam_oauth_client#disabled | IamOauthClient#disabled}
 
 ---
 
@@ -1417,7 +1419,7 @@ A user-specified display name of the OauthClient.
 
 Cannot exceed 32 characters.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iam_oauth_client#display_name IamOauthClient#display_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iam_oauth_client#display_name | IamOauthClient#display_name}
 
 ---
 
@@ -1429,7 +1431,7 @@ Id *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iam_oauth_client#id IamOauthClient#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iam_oauth_client#id | IamOauthClient#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1444,7 +1446,7 @@ Project *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iam_oauth_client#project IamOauthClient#project}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iam_oauth_client#project | IamOauthClient#project}.
 
 ---
 
@@ -1458,7 +1460,7 @@ Timeouts IamOauthClientTimeouts
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iam_oauth_client#timeouts IamOauthClient#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iam_oauth_client#timeouts | IamOauthClient#timeouts}
 
 ---
 
@@ -1480,9 +1482,9 @@ import "github.com/cdktn-io/cdktn-provider-google-go/iamworkforcepool/v23/iamoau
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-google.iamOauthClient.IamOauthClientTimeouts.property.create">Create</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iam_oauth_client#create IamOauthClient#create}. |
-| <code><a href="#@cdktn/provider-google.iamOauthClient.IamOauthClientTimeouts.property.delete">Delete</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iam_oauth_client#delete IamOauthClient#delete}. |
-| <code><a href="#@cdktn/provider-google.iamOauthClient.IamOauthClientTimeouts.property.update">Update</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iam_oauth_client#update IamOauthClient#update}. |
+| <code><a href="#@cdktn/provider-google.iamOauthClient.IamOauthClientTimeouts.property.create">Create</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iam_oauth_client#create \| IamOauthClient#create}. |
+| <code><a href="#@cdktn/provider-google.iamOauthClient.IamOauthClientTimeouts.property.delete">Delete</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iam_oauth_client#delete \| IamOauthClient#delete}. |
+| <code><a href="#@cdktn/provider-google.iamOauthClient.IamOauthClientTimeouts.property.update">Update</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iam_oauth_client#update \| IamOauthClient#update}. |
 
 ---
 
@@ -1494,7 +1496,7 @@ Create *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iam_oauth_client#create IamOauthClient#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iam_oauth_client#create | IamOauthClient#create}.
 
 ---
 
@@ -1506,7 +1508,7 @@ Delete *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iam_oauth_client#delete IamOauthClient#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iam_oauth_client#delete | IamOauthClient#delete}.
 
 ---
 
@@ -1518,13 +1520,15 @@ Update *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iam_oauth_client#update IamOauthClient#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iam_oauth_client#update | IamOauthClient#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### IamOauthClientTimeoutsOutputReference <a name="IamOauthClientTimeoutsOutputReference" id="@cdktn/provider-google.iamOauthClient.IamOauthClientTimeoutsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.iamOauthClient.IamOauthClientTimeoutsOutputReference.Initializer"></a>
 

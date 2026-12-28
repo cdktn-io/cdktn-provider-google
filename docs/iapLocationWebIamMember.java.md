@@ -4,7 +4,9 @@
 
 ### IapLocationWebIamMember <a name="IapLocationWebIamMember" id="@cdktn/provider-google.iapLocationWebIamMember.IapLocationWebIamMember"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iap_location_web_iam_member google_iap_location_web_iam_member}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iap_location_web_iam_member | google_iap_location_web_iam_member}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.iapLocationWebIamMember.IapLocationWebIamMember.Initializer"></a>
 
@@ -39,12 +41,12 @@ IapLocationWebIamMember.Builder.create(Construct scope, java.lang.String id)
 | <code><a href="#@cdktn/provider-google.iapLocationWebIamMember.IapLocationWebIamMember.Initializer.parameter.lifecycle">lifecycle</a></code> | <code>io.cdktn.cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google.iapLocationWebIamMember.IapLocationWebIamMember.Initializer.parameter.provider">provider</a></code> | <code>io.cdktn.cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google.iapLocationWebIamMember.IapLocationWebIamMember.Initializer.parameter.provisioners">provisioners</a></code> | <code>java.util.List<io.cdktn.cdktn.FileProvisioner\|io.cdktn.cdktn.LocalExecProvisioner\|io.cdktn.cdktn.RemoteExecProvisioner></code> | *No description.* |
-| <code><a href="#@cdktn/provider-google.iapLocationWebIamMember.IapLocationWebIamMember.Initializer.parameter.location">location</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iap_location_web_iam_member#location IapLocationWebIamMember#location}. |
-| <code><a href="#@cdktn/provider-google.iapLocationWebIamMember.IapLocationWebIamMember.Initializer.parameter.member">member</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iap_location_web_iam_member#member IapLocationWebIamMember#member}. |
-| <code><a href="#@cdktn/provider-google.iapLocationWebIamMember.IapLocationWebIamMember.Initializer.parameter.role">role</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iap_location_web_iam_member#role IapLocationWebIamMember#role}. |
+| <code><a href="#@cdktn/provider-google.iapLocationWebIamMember.IapLocationWebIamMember.Initializer.parameter.location">location</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iap_location_web_iam_member#location \| IapLocationWebIamMember#location}. |
+| <code><a href="#@cdktn/provider-google.iapLocationWebIamMember.IapLocationWebIamMember.Initializer.parameter.member">member</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iap_location_web_iam_member#member \| IapLocationWebIamMember#member}. |
+| <code><a href="#@cdktn/provider-google.iapLocationWebIamMember.IapLocationWebIamMember.Initializer.parameter.role">role</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iap_location_web_iam_member#role \| IapLocationWebIamMember#role}. |
 | <code><a href="#@cdktn/provider-google.iapLocationWebIamMember.IapLocationWebIamMember.Initializer.parameter.condition">condition</a></code> | <code><a href="#@cdktn/provider-google.iapLocationWebIamMember.IapLocationWebIamMemberCondition">IapLocationWebIamMemberCondition</a></code> | condition block. |
-| <code><a href="#@cdktn/provider-google.iapLocationWebIamMember.IapLocationWebIamMember.Initializer.parameter.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iap_location_web_iam_member#id IapLocationWebIamMember#id}. |
-| <code><a href="#@cdktn/provider-google.iapLocationWebIamMember.IapLocationWebIamMember.Initializer.parameter.project">project</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iap_location_web_iam_member#project IapLocationWebIamMember#project}. |
+| <code><a href="#@cdktn/provider-google.iapLocationWebIamMember.IapLocationWebIamMember.Initializer.parameter.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iap_location_web_iam_member#id \| IapLocationWebIamMember#id}. |
+| <code><a href="#@cdktn/provider-google.iapLocationWebIamMember.IapLocationWebIamMember.Initializer.parameter.project">project</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iap_location_web_iam_member#project \| IapLocationWebIamMember#project}. |
 
 ---
 
@@ -112,7 +114,7 @@ Must be unique amongst siblings in the same scope
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iap_location_web_iam_member#location IapLocationWebIamMember#location}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iap_location_web_iam_member#location | IapLocationWebIamMember#location}.
 
 ---
 
@@ -120,7 +122,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iap_location_web_iam_member#member IapLocationWebIamMember#member}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iap_location_web_iam_member#member | IapLocationWebIamMember#member}.
 
 ---
 
@@ -128,7 +130,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iap_location_web_iam_member#role IapLocationWebIamMember#role}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iap_location_web_iam_member#role | IapLocationWebIamMember#role}.
 
 ---
 
@@ -138,7 +140,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 condition block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iap_location_web_iam_member#condition IapLocationWebIamMember#condition}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iap_location_web_iam_member#condition | IapLocationWebIamMember#condition}
 
 ---
 
@@ -146,7 +148,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iap_location_web_iam_member#id IapLocationWebIamMember#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iap_location_web_iam_member#id | IapLocationWebIamMember#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -157,7 +159,7 @@ If you experience problems setting this value it might not be settable. Please t
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iap_location_web_iam_member#project IapLocationWebIamMember#project}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iap_location_web_iam_member#project | IapLocationWebIamMember#project}.
 
 ---
 
@@ -675,7 +677,7 @@ The construct id used in the generated config for the IapLocationWebIamMember to
 
 The id of the existing IapLocationWebIamMember that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iap_location_web_iam_member#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iap_location_web_iam_member#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1031,9 +1033,9 @@ IapLocationWebIamMemberCondition.builder()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-google.iapLocationWebIamMember.IapLocationWebIamMemberCondition.property.expression">expression</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iap_location_web_iam_member#expression IapLocationWebIamMember#expression}. |
-| <code><a href="#@cdktn/provider-google.iapLocationWebIamMember.IapLocationWebIamMemberCondition.property.title">title</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iap_location_web_iam_member#title IapLocationWebIamMember#title}. |
-| <code><a href="#@cdktn/provider-google.iapLocationWebIamMember.IapLocationWebIamMemberCondition.property.description">description</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iap_location_web_iam_member#description IapLocationWebIamMember#description}. |
+| <code><a href="#@cdktn/provider-google.iapLocationWebIamMember.IapLocationWebIamMemberCondition.property.expression">expression</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iap_location_web_iam_member#expression \| IapLocationWebIamMember#expression}. |
+| <code><a href="#@cdktn/provider-google.iapLocationWebIamMember.IapLocationWebIamMemberCondition.property.title">title</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iap_location_web_iam_member#title \| IapLocationWebIamMember#title}. |
+| <code><a href="#@cdktn/provider-google.iapLocationWebIamMember.IapLocationWebIamMemberCondition.property.description">description</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iap_location_web_iam_member#description \| IapLocationWebIamMember#description}. |
 
 ---
 
@@ -1045,7 +1047,7 @@ public java.lang.String getExpression();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iap_location_web_iam_member#expression IapLocationWebIamMember#expression}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iap_location_web_iam_member#expression | IapLocationWebIamMember#expression}.
 
 ---
 
@@ -1057,7 +1059,7 @@ public java.lang.String getTitle();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iap_location_web_iam_member#title IapLocationWebIamMember#title}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iap_location_web_iam_member#title | IapLocationWebIamMember#title}.
 
 ---
 
@@ -1069,7 +1071,7 @@ public java.lang.String getDescription();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iap_location_web_iam_member#description IapLocationWebIamMember#description}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iap_location_web_iam_member#description | IapLocationWebIamMember#description}.
 
 ---
 
@@ -1108,12 +1110,12 @@ IapLocationWebIamMemberConfig.builder()
 | <code><a href="#@cdktn/provider-google.iapLocationWebIamMember.IapLocationWebIamMemberConfig.property.lifecycle">lifecycle</a></code> | <code>io.cdktn.cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google.iapLocationWebIamMember.IapLocationWebIamMemberConfig.property.provider">provider</a></code> | <code>io.cdktn.cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google.iapLocationWebIamMember.IapLocationWebIamMemberConfig.property.provisioners">provisioners</a></code> | <code>java.util.List<io.cdktn.cdktn.FileProvisioner\|io.cdktn.cdktn.LocalExecProvisioner\|io.cdktn.cdktn.RemoteExecProvisioner></code> | *No description.* |
-| <code><a href="#@cdktn/provider-google.iapLocationWebIamMember.IapLocationWebIamMemberConfig.property.location">location</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iap_location_web_iam_member#location IapLocationWebIamMember#location}. |
-| <code><a href="#@cdktn/provider-google.iapLocationWebIamMember.IapLocationWebIamMemberConfig.property.member">member</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iap_location_web_iam_member#member IapLocationWebIamMember#member}. |
-| <code><a href="#@cdktn/provider-google.iapLocationWebIamMember.IapLocationWebIamMemberConfig.property.role">role</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iap_location_web_iam_member#role IapLocationWebIamMember#role}. |
+| <code><a href="#@cdktn/provider-google.iapLocationWebIamMember.IapLocationWebIamMemberConfig.property.location">location</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iap_location_web_iam_member#location \| IapLocationWebIamMember#location}. |
+| <code><a href="#@cdktn/provider-google.iapLocationWebIamMember.IapLocationWebIamMemberConfig.property.member">member</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iap_location_web_iam_member#member \| IapLocationWebIamMember#member}. |
+| <code><a href="#@cdktn/provider-google.iapLocationWebIamMember.IapLocationWebIamMemberConfig.property.role">role</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iap_location_web_iam_member#role \| IapLocationWebIamMember#role}. |
 | <code><a href="#@cdktn/provider-google.iapLocationWebIamMember.IapLocationWebIamMemberConfig.property.condition">condition</a></code> | <code><a href="#@cdktn/provider-google.iapLocationWebIamMember.IapLocationWebIamMemberCondition">IapLocationWebIamMemberCondition</a></code> | condition block. |
-| <code><a href="#@cdktn/provider-google.iapLocationWebIamMember.IapLocationWebIamMemberConfig.property.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iap_location_web_iam_member#id IapLocationWebIamMember#id}. |
-| <code><a href="#@cdktn/provider-google.iapLocationWebIamMember.IapLocationWebIamMemberConfig.property.project">project</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iap_location_web_iam_member#project IapLocationWebIamMember#project}. |
+| <code><a href="#@cdktn/provider-google.iapLocationWebIamMember.IapLocationWebIamMemberConfig.property.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iap_location_web_iam_member#id \| IapLocationWebIamMember#id}. |
+| <code><a href="#@cdktn/provider-google.iapLocationWebIamMember.IapLocationWebIamMemberConfig.property.project">project</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iap_location_web_iam_member#project \| IapLocationWebIamMember#project}. |
 
 ---
 
@@ -1195,7 +1197,7 @@ public java.lang.String getLocation();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iap_location_web_iam_member#location IapLocationWebIamMember#location}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iap_location_web_iam_member#location | IapLocationWebIamMember#location}.
 
 ---
 
@@ -1207,7 +1209,7 @@ public java.lang.String getMember();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iap_location_web_iam_member#member IapLocationWebIamMember#member}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iap_location_web_iam_member#member | IapLocationWebIamMember#member}.
 
 ---
 
@@ -1219,7 +1221,7 @@ public java.lang.String getRole();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iap_location_web_iam_member#role IapLocationWebIamMember#role}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iap_location_web_iam_member#role | IapLocationWebIamMember#role}.
 
 ---
 
@@ -1233,7 +1235,7 @@ public IapLocationWebIamMemberCondition getCondition();
 
 condition block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iap_location_web_iam_member#condition IapLocationWebIamMember#condition}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iap_location_web_iam_member#condition | IapLocationWebIamMember#condition}
 
 ---
 
@@ -1245,7 +1247,7 @@ public java.lang.String getId();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iap_location_web_iam_member#id IapLocationWebIamMember#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iap_location_web_iam_member#id | IapLocationWebIamMember#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1260,13 +1262,15 @@ public java.lang.String getProject();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iap_location_web_iam_member#project IapLocationWebIamMember#project}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iap_location_web_iam_member#project | IapLocationWebIamMember#project}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### IapLocationWebIamMemberConditionOutputReference <a name="IapLocationWebIamMemberConditionOutputReference" id="@cdktn/provider-google.iapLocationWebIamMember.IapLocationWebIamMemberConditionOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.iapLocationWebIamMember.IapLocationWebIamMemberConditionOutputReference.Initializer"></a>
 
