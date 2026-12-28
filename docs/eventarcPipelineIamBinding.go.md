@@ -4,7 +4,9 @@
 
 ### EventarcPipelineIamBinding <a name="EventarcPipelineIamBinding" id="@cdktn/provider-google.eventarcPipelineIamBinding.EventarcPipelineIamBinding"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/eventarc_pipeline_iam_binding google_eventarc_pipeline_iam_binding}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/eventarc_pipeline_iam_binding | google_eventarc_pipeline_iam_binding}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.eventarcPipelineIamBinding.EventarcPipelineIamBinding.Initializer"></a>
 
@@ -565,7 +567,7 @@ The construct id used in the generated config for the EventarcPipelineIamBinding
 
 The id of the existing EventarcPipelineIamBinding that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/eventarc_pipeline_iam_binding#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/eventarc_pipeline_iam_binding#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -943,9 +945,9 @@ import "github.com/cdktn-io/cdktn-provider-google-go/eventarc/v23/eventarcpipeli
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-google.eventarcPipelineIamBinding.EventarcPipelineIamBindingCondition.property.expression">Expression</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/eventarc_pipeline_iam_binding#expression EventarcPipelineIamBinding#expression}. |
-| <code><a href="#@cdktn/provider-google.eventarcPipelineIamBinding.EventarcPipelineIamBindingCondition.property.title">Title</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/eventarc_pipeline_iam_binding#title EventarcPipelineIamBinding#title}. |
-| <code><a href="#@cdktn/provider-google.eventarcPipelineIamBinding.EventarcPipelineIamBindingCondition.property.description">Description</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/eventarc_pipeline_iam_binding#description EventarcPipelineIamBinding#description}. |
+| <code><a href="#@cdktn/provider-google.eventarcPipelineIamBinding.EventarcPipelineIamBindingCondition.property.expression">Expression</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/eventarc_pipeline_iam_binding#expression \| EventarcPipelineIamBinding#expression}. |
+| <code><a href="#@cdktn/provider-google.eventarcPipelineIamBinding.EventarcPipelineIamBindingCondition.property.title">Title</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/eventarc_pipeline_iam_binding#title \| EventarcPipelineIamBinding#title}. |
+| <code><a href="#@cdktn/provider-google.eventarcPipelineIamBinding.EventarcPipelineIamBindingCondition.property.description">Description</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/eventarc_pipeline_iam_binding#description \| EventarcPipelineIamBinding#description}. |
 
 ---
 
@@ -957,7 +959,7 @@ Expression *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/eventarc_pipeline_iam_binding#expression EventarcPipelineIamBinding#expression}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/eventarc_pipeline_iam_binding#expression | EventarcPipelineIamBinding#expression}.
 
 ---
 
@@ -969,7 +971,7 @@ Title *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/eventarc_pipeline_iam_binding#title EventarcPipelineIamBinding#title}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/eventarc_pipeline_iam_binding#title | EventarcPipelineIamBinding#title}.
 
 ---
 
@@ -981,7 +983,7 @@ Description *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/eventarc_pipeline_iam_binding#description EventarcPipelineIamBinding#description}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/eventarc_pipeline_iam_binding#description | EventarcPipelineIamBinding#description}.
 
 ---
 
@@ -1021,13 +1023,13 @@ import "github.com/cdktn-io/cdktn-provider-google-go/eventarc/v23/eventarcpipeli
 | <code><a href="#@cdktn/provider-google.eventarcPipelineIamBinding.EventarcPipelineIamBindingConfig.property.lifecycle">Lifecycle</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google.eventarcPipelineIamBinding.EventarcPipelineIamBindingConfig.property.provider">Provider</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google.eventarcPipelineIamBinding.EventarcPipelineIamBindingConfig.property.provisioners">Provisioners</a></code> | <code>*[]interface{}</code> | *No description.* |
-| <code><a href="#@cdktn/provider-google.eventarcPipelineIamBinding.EventarcPipelineIamBindingConfig.property.members">Members</a></code> | <code>*[]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/eventarc_pipeline_iam_binding#members EventarcPipelineIamBinding#members}. |
-| <code><a href="#@cdktn/provider-google.eventarcPipelineIamBinding.EventarcPipelineIamBindingConfig.property.pipelineId">PipelineId</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/eventarc_pipeline_iam_binding#pipeline_id EventarcPipelineIamBinding#pipeline_id}. |
-| <code><a href="#@cdktn/provider-google.eventarcPipelineIamBinding.EventarcPipelineIamBindingConfig.property.role">Role</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/eventarc_pipeline_iam_binding#role EventarcPipelineIamBinding#role}. |
+| <code><a href="#@cdktn/provider-google.eventarcPipelineIamBinding.EventarcPipelineIamBindingConfig.property.members">Members</a></code> | <code>*[]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/eventarc_pipeline_iam_binding#members \| EventarcPipelineIamBinding#members}. |
+| <code><a href="#@cdktn/provider-google.eventarcPipelineIamBinding.EventarcPipelineIamBindingConfig.property.pipelineId">PipelineId</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/eventarc_pipeline_iam_binding#pipeline_id \| EventarcPipelineIamBinding#pipeline_id}. |
+| <code><a href="#@cdktn/provider-google.eventarcPipelineIamBinding.EventarcPipelineIamBindingConfig.property.role">Role</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/eventarc_pipeline_iam_binding#role \| EventarcPipelineIamBinding#role}. |
 | <code><a href="#@cdktn/provider-google.eventarcPipelineIamBinding.EventarcPipelineIamBindingConfig.property.condition">Condition</a></code> | <code><a href="#@cdktn/provider-google.eventarcPipelineIamBinding.EventarcPipelineIamBindingCondition">EventarcPipelineIamBindingCondition</a></code> | condition block. |
-| <code><a href="#@cdktn/provider-google.eventarcPipelineIamBinding.EventarcPipelineIamBindingConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/eventarc_pipeline_iam_binding#id EventarcPipelineIamBinding#id}. |
-| <code><a href="#@cdktn/provider-google.eventarcPipelineIamBinding.EventarcPipelineIamBindingConfig.property.location">Location</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/eventarc_pipeline_iam_binding#location EventarcPipelineIamBinding#location}. |
-| <code><a href="#@cdktn/provider-google.eventarcPipelineIamBinding.EventarcPipelineIamBindingConfig.property.project">Project</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/eventarc_pipeline_iam_binding#project EventarcPipelineIamBinding#project}. |
+| <code><a href="#@cdktn/provider-google.eventarcPipelineIamBinding.EventarcPipelineIamBindingConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/eventarc_pipeline_iam_binding#id \| EventarcPipelineIamBinding#id}. |
+| <code><a href="#@cdktn/provider-google.eventarcPipelineIamBinding.EventarcPipelineIamBindingConfig.property.location">Location</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/eventarc_pipeline_iam_binding#location \| EventarcPipelineIamBinding#location}. |
+| <code><a href="#@cdktn/provider-google.eventarcPipelineIamBinding.EventarcPipelineIamBindingConfig.property.project">Project</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/eventarc_pipeline_iam_binding#project \| EventarcPipelineIamBinding#project}. |
 
 ---
 
@@ -1109,7 +1111,7 @@ Members *[]*string
 
 - *Type:* *[]*string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/eventarc_pipeline_iam_binding#members EventarcPipelineIamBinding#members}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/eventarc_pipeline_iam_binding#members | EventarcPipelineIamBinding#members}.
 
 ---
 
@@ -1121,7 +1123,7 @@ PipelineId *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/eventarc_pipeline_iam_binding#pipeline_id EventarcPipelineIamBinding#pipeline_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/eventarc_pipeline_iam_binding#pipeline_id | EventarcPipelineIamBinding#pipeline_id}.
 
 ---
 
@@ -1133,7 +1135,7 @@ Role *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/eventarc_pipeline_iam_binding#role EventarcPipelineIamBinding#role}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/eventarc_pipeline_iam_binding#role | EventarcPipelineIamBinding#role}.
 
 ---
 
@@ -1147,7 +1149,7 @@ Condition EventarcPipelineIamBindingCondition
 
 condition block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/eventarc_pipeline_iam_binding#condition EventarcPipelineIamBinding#condition}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/eventarc_pipeline_iam_binding#condition | EventarcPipelineIamBinding#condition}
 
 ---
 
@@ -1159,7 +1161,7 @@ Id *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/eventarc_pipeline_iam_binding#id EventarcPipelineIamBinding#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/eventarc_pipeline_iam_binding#id | EventarcPipelineIamBinding#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1174,7 +1176,7 @@ Location *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/eventarc_pipeline_iam_binding#location EventarcPipelineIamBinding#location}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/eventarc_pipeline_iam_binding#location | EventarcPipelineIamBinding#location}.
 
 ---
 
@@ -1186,13 +1188,15 @@ Project *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/eventarc_pipeline_iam_binding#project EventarcPipelineIamBinding#project}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/eventarc_pipeline_iam_binding#project | EventarcPipelineIamBinding#project}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### EventarcPipelineIamBindingConditionOutputReference <a name="EventarcPipelineIamBindingConditionOutputReference" id="@cdktn/provider-google.eventarcPipelineIamBinding.EventarcPipelineIamBindingConditionOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.eventarcPipelineIamBinding.EventarcPipelineIamBindingConditionOutputReference.Initializer"></a>
 

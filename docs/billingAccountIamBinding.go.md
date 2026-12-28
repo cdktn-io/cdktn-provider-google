@@ -4,7 +4,9 @@
 
 ### BillingAccountIamBinding <a name="BillingAccountIamBinding" id="@cdktn/provider-google.billingAccountIamBinding.BillingAccountIamBinding"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/billing_account_iam_binding google_billing_account_iam_binding}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/billing_account_iam_binding | google_billing_account_iam_binding}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.billingAccountIamBinding.BillingAccountIamBinding.Initializer"></a>
 
@@ -551,7 +553,7 @@ The construct id used in the generated config for the BillingAccountIamBinding t
 
 The id of the existing BillingAccountIamBinding that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/billing_account_iam_binding#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/billing_account_iam_binding#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -885,9 +887,9 @@ import "github.com/cdktn-io/cdktn-provider-google-go/cloudbilling/v23/billingacc
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-google.billingAccountIamBinding.BillingAccountIamBindingCondition.property.expression">Expression</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/billing_account_iam_binding#expression BillingAccountIamBinding#expression}. |
-| <code><a href="#@cdktn/provider-google.billingAccountIamBinding.BillingAccountIamBindingCondition.property.title">Title</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/billing_account_iam_binding#title BillingAccountIamBinding#title}. |
-| <code><a href="#@cdktn/provider-google.billingAccountIamBinding.BillingAccountIamBindingCondition.property.description">Description</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/billing_account_iam_binding#description BillingAccountIamBinding#description}. |
+| <code><a href="#@cdktn/provider-google.billingAccountIamBinding.BillingAccountIamBindingCondition.property.expression">Expression</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/billing_account_iam_binding#expression \| BillingAccountIamBinding#expression}. |
+| <code><a href="#@cdktn/provider-google.billingAccountIamBinding.BillingAccountIamBindingCondition.property.title">Title</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/billing_account_iam_binding#title \| BillingAccountIamBinding#title}. |
+| <code><a href="#@cdktn/provider-google.billingAccountIamBinding.BillingAccountIamBindingCondition.property.description">Description</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/billing_account_iam_binding#description \| BillingAccountIamBinding#description}. |
 
 ---
 
@@ -899,7 +901,7 @@ Expression *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/billing_account_iam_binding#expression BillingAccountIamBinding#expression}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/billing_account_iam_binding#expression | BillingAccountIamBinding#expression}.
 
 ---
 
@@ -911,7 +913,7 @@ Title *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/billing_account_iam_binding#title BillingAccountIamBinding#title}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/billing_account_iam_binding#title | BillingAccountIamBinding#title}.
 
 ---
 
@@ -923,7 +925,7 @@ Description *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/billing_account_iam_binding#description BillingAccountIamBinding#description}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/billing_account_iam_binding#description | BillingAccountIamBinding#description}.
 
 ---
 
@@ -961,11 +963,11 @@ import "github.com/cdktn-io/cdktn-provider-google-go/cloudbilling/v23/billingacc
 | <code><a href="#@cdktn/provider-google.billingAccountIamBinding.BillingAccountIamBindingConfig.property.lifecycle">Lifecycle</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google.billingAccountIamBinding.BillingAccountIamBindingConfig.property.provider">Provider</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google.billingAccountIamBinding.BillingAccountIamBindingConfig.property.provisioners">Provisioners</a></code> | <code>*[]interface{}</code> | *No description.* |
-| <code><a href="#@cdktn/provider-google.billingAccountIamBinding.BillingAccountIamBindingConfig.property.billingAccountId">BillingAccountId</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/billing_account_iam_binding#billing_account_id BillingAccountIamBinding#billing_account_id}. |
-| <code><a href="#@cdktn/provider-google.billingAccountIamBinding.BillingAccountIamBindingConfig.property.members">Members</a></code> | <code>*[]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/billing_account_iam_binding#members BillingAccountIamBinding#members}. |
-| <code><a href="#@cdktn/provider-google.billingAccountIamBinding.BillingAccountIamBindingConfig.property.role">Role</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/billing_account_iam_binding#role BillingAccountIamBinding#role}. |
+| <code><a href="#@cdktn/provider-google.billingAccountIamBinding.BillingAccountIamBindingConfig.property.billingAccountId">BillingAccountId</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/billing_account_iam_binding#billing_account_id \| BillingAccountIamBinding#billing_account_id}. |
+| <code><a href="#@cdktn/provider-google.billingAccountIamBinding.BillingAccountIamBindingConfig.property.members">Members</a></code> | <code>*[]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/billing_account_iam_binding#members \| BillingAccountIamBinding#members}. |
+| <code><a href="#@cdktn/provider-google.billingAccountIamBinding.BillingAccountIamBindingConfig.property.role">Role</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/billing_account_iam_binding#role \| BillingAccountIamBinding#role}. |
 | <code><a href="#@cdktn/provider-google.billingAccountIamBinding.BillingAccountIamBindingConfig.property.condition">Condition</a></code> | <code><a href="#@cdktn/provider-google.billingAccountIamBinding.BillingAccountIamBindingCondition">BillingAccountIamBindingCondition</a></code> | condition block. |
-| <code><a href="#@cdktn/provider-google.billingAccountIamBinding.BillingAccountIamBindingConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/billing_account_iam_binding#id BillingAccountIamBinding#id}. |
+| <code><a href="#@cdktn/provider-google.billingAccountIamBinding.BillingAccountIamBindingConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/billing_account_iam_binding#id \| BillingAccountIamBinding#id}. |
 
 ---
 
@@ -1047,7 +1049,7 @@ BillingAccountId *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/billing_account_iam_binding#billing_account_id BillingAccountIamBinding#billing_account_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/billing_account_iam_binding#billing_account_id | BillingAccountIamBinding#billing_account_id}.
 
 ---
 
@@ -1059,7 +1061,7 @@ Members *[]*string
 
 - *Type:* *[]*string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/billing_account_iam_binding#members BillingAccountIamBinding#members}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/billing_account_iam_binding#members | BillingAccountIamBinding#members}.
 
 ---
 
@@ -1071,7 +1073,7 @@ Role *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/billing_account_iam_binding#role BillingAccountIamBinding#role}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/billing_account_iam_binding#role | BillingAccountIamBinding#role}.
 
 ---
 
@@ -1085,7 +1087,7 @@ Condition BillingAccountIamBindingCondition
 
 condition block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/billing_account_iam_binding#condition BillingAccountIamBinding#condition}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/billing_account_iam_binding#condition | BillingAccountIamBinding#condition}
 
 ---
 
@@ -1097,7 +1099,7 @@ Id *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/billing_account_iam_binding#id BillingAccountIamBinding#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/billing_account_iam_binding#id | BillingAccountIamBinding#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1107,6 +1109,8 @@ If you experience problems setting this value it might not be settable. Please t
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### BillingAccountIamBindingConditionOutputReference <a name="BillingAccountIamBindingConditionOutputReference" id="@cdktn/provider-google.billingAccountIamBinding.BillingAccountIamBindingConditionOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.billingAccountIamBinding.BillingAccountIamBindingConditionOutputReference.Initializer"></a>
 

@@ -4,7 +4,9 @@
 
 ### StorageFtpServer <a name="StorageFtpServer" id="@cdktn/provider-google.storageFtpServer.StorageFtpServer"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_ftp_server google_storage_ftp_server}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_ftp_server | google_storage_ftp_server}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.storageFtpServer.StorageFtpServer.Initializer"></a>
 
@@ -619,7 +621,7 @@ The construct id used in the generated config for the StorageFtpServer to import
 
 The id of the existing StorageFtpServer that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_ftp_server#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_ftp_server#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1146,10 +1148,10 @@ import "github.com/cdktn-io/cdktn-provider-google-go/storageftp/v23/storageftpse
 | <code><a href="#@cdktn/provider-google.storageFtpServer.StorageFtpServerConfig.property.deletionPolicy">DeletionPolicy</a></code> | <code>*string</code> | Whether Terraform will be prevented from destroying the instance. |
 | <code><a href="#@cdktn/provider-google.storageFtpServer.StorageFtpServerConfig.property.displayName">DisplayName</a></code> | <code>*string</code> | A display name for the server. |
 | <code><a href="#@cdktn/provider-google.storageFtpServer.StorageFtpServerConfig.property.externalConfig">ExternalConfig</a></code> | <code><a href="#@cdktn/provider-google.storageFtpServer.StorageFtpServerExternalConfig">StorageFtpServerExternalConfig</a></code> | external_config block. |
-| <code><a href="#@cdktn/provider-google.storageFtpServer.StorageFtpServerConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_ftp_server#id StorageFtpServer#id}. |
+| <code><a href="#@cdktn/provider-google.storageFtpServer.StorageFtpServerConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_ftp_server#id \| StorageFtpServer#id}. |
 | <code><a href="#@cdktn/provider-google.storageFtpServer.StorageFtpServerConfig.property.internalConfig">InternalConfig</a></code> | <code><a href="#@cdktn/provider-google.storageFtpServer.StorageFtpServerInternalConfig">StorageFtpServerInternalConfig</a></code> | internal_config block. |
 | <code><a href="#@cdktn/provider-google.storageFtpServer.StorageFtpServerConfig.property.labels">Labels</a></code> | <code>*map[string]*string</code> | A set of key/value label pairs to assign to the Storage FTP Server. |
-| <code><a href="#@cdktn/provider-google.storageFtpServer.StorageFtpServerConfig.property.project">Project</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_ftp_server#project StorageFtpServer#project}. |
+| <code><a href="#@cdktn/provider-google.storageFtpServer.StorageFtpServerConfig.property.project">Project</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_ftp_server#project \| StorageFtpServer#project}. |
 | <code><a href="#@cdktn/provider-google.storageFtpServer.StorageFtpServerConfig.property.timeouts">Timeouts</a></code> | <code><a href="#@cdktn/provider-google.storageFtpServer.StorageFtpServerTimeouts">StorageFtpServerTimeouts</a></code> | timeouts block. |
 
 ---
@@ -1234,7 +1236,7 @@ AccessType *string
 
 The access type for this SFTP server. Possible values: INTERNAL, EXTERNAL Possible values: ["INTERNAL", "EXTERNAL"].
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_ftp_server#access_type StorageFtpServer#access_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_ftp_server#access_type | StorageFtpServer#access_type}
 
 ---
 
@@ -1248,7 +1250,7 @@ Location *string
 
 The location (region) of the Storage FTP Server.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_ftp_server#location StorageFtpServer#location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_ftp_server#location | StorageFtpServer#location}
 
 ---
 
@@ -1264,7 +1266,7 @@ A unique ID for the server.
 
 Must start with a lowercase letter, and end with a lowercase letter or number. Can contain lowercase letters, numbers, and hyphens. Maximum 30 characters.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_ftp_server#server_id StorageFtpServer#server_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_ftp_server#server_id | StorageFtpServer#server_id}
 
 ---
 
@@ -1285,7 +1287,7 @@ When set to "ABANDON", the command will remove the resource from Terraform
 management without updating or deleting the resource in the API.
 When set to "DELETE", deleting the resource is allowed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_ftp_server#deletion_policy StorageFtpServer#deletion_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_ftp_server#deletion_policy | StorageFtpServer#deletion_policy}
 
 ---
 
@@ -1299,7 +1301,7 @@ DisplayName *string
 
 A display name for the server.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_ftp_server#display_name StorageFtpServer#display_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_ftp_server#display_name | StorageFtpServer#display_name}
 
 ---
 
@@ -1313,7 +1315,7 @@ ExternalConfig StorageFtpServerExternalConfig
 
 external_config block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_ftp_server#external_config StorageFtpServer#external_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_ftp_server#external_config | StorageFtpServer#external_config}
 
 ---
 
@@ -1325,7 +1327,7 @@ Id *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_ftp_server#id StorageFtpServer#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_ftp_server#id | StorageFtpServer#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1342,7 +1344,7 @@ InternalConfig StorageFtpServerInternalConfig
 
 internal_config block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_ftp_server#internal_config StorageFtpServer#internal_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_ftp_server#internal_config | StorageFtpServer#internal_config}
 
 ---
 
@@ -1359,7 +1361,7 @@ A set of key/value label pairs to assign to the Storage FTP Server.
 **Note**: This field is non-authoritative, and will only manage the labels present in your configuration.
 Please refer to the field 'effective_labels' for all of the labels present on the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_ftp_server#labels StorageFtpServer#labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_ftp_server#labels | StorageFtpServer#labels}
 
 ---
 
@@ -1371,7 +1373,7 @@ Project *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_ftp_server#project StorageFtpServer#project}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_ftp_server#project | StorageFtpServer#project}.
 
 ---
 
@@ -1385,7 +1387,7 @@ Timeouts StorageFtpServerTimeouts
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_ftp_server#timeouts StorageFtpServer#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_ftp_server#timeouts | StorageFtpServer#timeouts}
 
 ---
 
@@ -1419,7 +1421,7 @@ AllowedCidrBlocks *[]*string
 
 A list of allowed IPv4 or IPv6 CIDR block ranges that can connect to this server.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_ftp_server#allowed_cidr_blocks StorageFtpServer#allowed_cidr_blocks}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_ftp_server#allowed_cidr_blocks | StorageFtpServer#allowed_cidr_blocks}
 
 ---
 
@@ -1455,7 +1457,7 @@ ConsumerAcceptList interface{}
 
 consumer_accept_list block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_ftp_server#consumer_accept_list StorageFtpServer#consumer_accept_list}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_ftp_server#consumer_accept_list | StorageFtpServer#consumer_accept_list}
 
 ---
 
@@ -1469,7 +1471,7 @@ ConsumerRejectList interface{}
 
 consumer_reject_list block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_ftp_server#consumer_reject_list StorageFtpServer#consumer_reject_list}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_ftp_server#consumer_reject_list | StorageFtpServer#consumer_reject_list}
 
 ---
 
@@ -1505,7 +1507,7 @@ ConnectionLimit *f64
 
 The maximum number of Private Service Connect endpoints that can be created in the consumer project.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_ftp_server#connection_limit StorageFtpServer#connection_limit}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_ftp_server#connection_limit | StorageFtpServer#connection_limit}
 
 ---
 
@@ -1519,7 +1521,7 @@ Project *string
 
 The project that is allowed to connect, in the format 'projects/{project}'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_ftp_server#project StorageFtpServer#project}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_ftp_server#project | StorageFtpServer#project}
 
 ---
 
@@ -1553,7 +1555,7 @@ Project *string
 
 The project that is rejected from connecting, in the format 'projects/{project}'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_ftp_server#project StorageFtpServer#project}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_ftp_server#project | StorageFtpServer#project}
 
 ---
 
@@ -1575,9 +1577,9 @@ import "github.com/cdktn-io/cdktn-provider-google-go/storageftp/v23/storageftpse
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-google.storageFtpServer.StorageFtpServerTimeouts.property.create">Create</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_ftp_server#create StorageFtpServer#create}. |
-| <code><a href="#@cdktn/provider-google.storageFtpServer.StorageFtpServerTimeouts.property.delete">Delete</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_ftp_server#delete StorageFtpServer#delete}. |
-| <code><a href="#@cdktn/provider-google.storageFtpServer.StorageFtpServerTimeouts.property.update">Update</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_ftp_server#update StorageFtpServer#update}. |
+| <code><a href="#@cdktn/provider-google.storageFtpServer.StorageFtpServerTimeouts.property.create">Create</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_ftp_server#create \| StorageFtpServer#create}. |
+| <code><a href="#@cdktn/provider-google.storageFtpServer.StorageFtpServerTimeouts.property.delete">Delete</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_ftp_server#delete \| StorageFtpServer#delete}. |
+| <code><a href="#@cdktn/provider-google.storageFtpServer.StorageFtpServerTimeouts.property.update">Update</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_ftp_server#update \| StorageFtpServer#update}. |
 
 ---
 
@@ -1589,7 +1591,7 @@ Create *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_ftp_server#create StorageFtpServer#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_ftp_server#create | StorageFtpServer#create}.
 
 ---
 
@@ -1601,7 +1603,7 @@ Delete *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_ftp_server#delete StorageFtpServer#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_ftp_server#delete | StorageFtpServer#delete}.
 
 ---
 
@@ -1613,13 +1615,15 @@ Update *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_ftp_server#update StorageFtpServer#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_ftp_server#update | StorageFtpServer#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### StorageFtpServerExternalConfigOutputReference <a name="StorageFtpServerExternalConfigOutputReference" id="@cdktn/provider-google.storageFtpServer.StorageFtpServerExternalConfigOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.storageFtpServer.StorageFtpServerExternalConfigOutputReference.Initializer"></a>
 
@@ -1910,6 +1914,8 @@ func InternalValue() StorageFtpServerExternalConfig
 
 ### StorageFtpServerInternalConfigConsumerAcceptListStructList <a name="StorageFtpServerInternalConfigConsumerAcceptListStructList" id="@cdktn/provider-google.storageFtpServer.StorageFtpServerInternalConfigConsumerAcceptListStructList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.storageFtpServer.StorageFtpServerInternalConfigConsumerAcceptListStructList.Initializer"></a>
 
 ```go
@@ -2069,6 +2075,8 @@ func InternalValue() interface{}
 
 
 ### StorageFtpServerInternalConfigConsumerAcceptListStructOutputReference <a name="StorageFtpServerInternalConfigConsumerAcceptListStructOutputReference" id="@cdktn/provider-google.storageFtpServer.StorageFtpServerInternalConfigConsumerAcceptListStructOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.storageFtpServer.StorageFtpServerInternalConfigConsumerAcceptListStructOutputReference.Initializer"></a>
 
@@ -2381,6 +2389,8 @@ func InternalValue() interface{}
 
 ### StorageFtpServerInternalConfigConsumerRejectListStructList <a name="StorageFtpServerInternalConfigConsumerRejectListStructList" id="@cdktn/provider-google.storageFtpServer.StorageFtpServerInternalConfigConsumerRejectListStructList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.storageFtpServer.StorageFtpServerInternalConfigConsumerRejectListStructList.Initializer"></a>
 
 ```go
@@ -2540,6 +2550,8 @@ func InternalValue() interface{}
 
 
 ### StorageFtpServerInternalConfigConsumerRejectListStructOutputReference <a name="StorageFtpServerInternalConfigConsumerRejectListStructOutputReference" id="@cdktn/provider-google.storageFtpServer.StorageFtpServerInternalConfigConsumerRejectListStructOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.storageFtpServer.StorageFtpServerInternalConfigConsumerRejectListStructOutputReference.Initializer"></a>
 
@@ -2829,6 +2841,8 @@ func InternalValue() interface{}
 
 
 ### StorageFtpServerInternalConfigOutputReference <a name="StorageFtpServerInternalConfigOutputReference" id="@cdktn/provider-google.storageFtpServer.StorageFtpServerInternalConfigOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.storageFtpServer.StorageFtpServerInternalConfigOutputReference.Initializer"></a>
 
@@ -3173,6 +3187,8 @@ func InternalValue() StorageFtpServerInternalConfig
 
 
 ### StorageFtpServerTimeoutsOutputReference <a name="StorageFtpServerTimeoutsOutputReference" id="@cdktn/provider-google.storageFtpServer.StorageFtpServerTimeoutsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.storageFtpServer.StorageFtpServerTimeoutsOutputReference.Initializer"></a>
 

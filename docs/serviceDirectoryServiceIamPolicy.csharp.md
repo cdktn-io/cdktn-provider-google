@@ -4,7 +4,9 @@
 
 ### ServiceDirectoryServiceIamPolicy <a name="ServiceDirectoryServiceIamPolicy" id="@cdktn/provider-google.serviceDirectoryServiceIamPolicy.ServiceDirectoryServiceIamPolicy"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/service_directory_service_iam_policy google_service_directory_service_iam_policy}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/service_directory_service_iam_policy | google_service_directory_service_iam_policy}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.serviceDirectoryServiceIamPolicy.ServiceDirectoryServiceIamPolicy.Initializer"></a>
 
@@ -531,7 +533,7 @@ The construct id used in the generated config for the ServiceDirectoryServiceIam
 
 The id of the existing ServiceDirectoryServiceIamPolicy that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/service_directory_service_iam_policy#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/service_directory_service_iam_policy#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -835,9 +837,9 @@ new ServiceDirectoryServiceIamPolicyConfig {
 | <code><a href="#@cdktn/provider-google.serviceDirectoryServiceIamPolicy.ServiceDirectoryServiceIamPolicyConfig.property.lifecycle">Lifecycle</a></code> | <code>Io.Cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google.serviceDirectoryServiceIamPolicy.ServiceDirectoryServiceIamPolicyConfig.property.provider">Provider</a></code> | <code>Io.Cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google.serviceDirectoryServiceIamPolicy.ServiceDirectoryServiceIamPolicyConfig.property.provisioners">Provisioners</a></code> | <code>Io.Cdktn.FileProvisioner\|Io.Cdktn.LocalExecProvisioner\|Io.Cdktn.RemoteExecProvisioner[]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-google.serviceDirectoryServiceIamPolicy.ServiceDirectoryServiceIamPolicyConfig.property.name">Name</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/service_directory_service_iam_policy#name ServiceDirectoryServiceIamPolicy#name}. |
-| <code><a href="#@cdktn/provider-google.serviceDirectoryServiceIamPolicy.ServiceDirectoryServiceIamPolicyConfig.property.policyData">PolicyData</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/service_directory_service_iam_policy#policy_data ServiceDirectoryServiceIamPolicy#policy_data}. |
-| <code><a href="#@cdktn/provider-google.serviceDirectoryServiceIamPolicy.ServiceDirectoryServiceIamPolicyConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/service_directory_service_iam_policy#id ServiceDirectoryServiceIamPolicy#id}. |
+| <code><a href="#@cdktn/provider-google.serviceDirectoryServiceIamPolicy.ServiceDirectoryServiceIamPolicyConfig.property.name">Name</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/service_directory_service_iam_policy#name \| ServiceDirectoryServiceIamPolicy#name}. |
+| <code><a href="#@cdktn/provider-google.serviceDirectoryServiceIamPolicy.ServiceDirectoryServiceIamPolicyConfig.property.policyData">PolicyData</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/service_directory_service_iam_policy#policy_data \| ServiceDirectoryServiceIamPolicy#policy_data}. |
+| <code><a href="#@cdktn/provider-google.serviceDirectoryServiceIamPolicy.ServiceDirectoryServiceIamPolicyConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/service_directory_service_iam_policy#id \| ServiceDirectoryServiceIamPolicy#id}. |
 
 ---
 
@@ -919,7 +921,7 @@ public string Name { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/service_directory_service_iam_policy#name ServiceDirectoryServiceIamPolicy#name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/service_directory_service_iam_policy#name | ServiceDirectoryServiceIamPolicy#name}.
 
 ---
 
@@ -931,7 +933,7 @@ public string PolicyData { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/service_directory_service_iam_policy#policy_data ServiceDirectoryServiceIamPolicy#policy_data}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/service_directory_service_iam_policy#policy_data | ServiceDirectoryServiceIamPolicy#policy_data}.
 
 ---
 
@@ -943,7 +945,7 @@ public string Id { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/service_directory_service_iam_policy#id ServiceDirectoryServiceIamPolicy#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/service_directory_service_iam_policy#id | ServiceDirectoryServiceIamPolicy#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.

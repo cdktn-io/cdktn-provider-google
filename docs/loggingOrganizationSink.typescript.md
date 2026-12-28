@@ -4,7 +4,9 @@
 
 ### LoggingOrganizationSink <a name="LoggingOrganizationSink" id="@cdktn/provider-google.loggingOrganizationSink.LoggingOrganizationSink"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_organization_sink google_logging_organization_sink}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_organization_sink | google_logging_organization_sink}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.loggingOrganizationSink.LoggingOrganizationSink.Initializer"></a>
 
@@ -613,7 +615,7 @@ The construct id used in the generated config for the LoggingOrganizationSink to
 
 The id of the existing LoggingOrganizationSink that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_organization_sink#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_organization_sink#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1113,7 +1115,7 @@ Whether to use BigQuery's partition tables.
 
 By default, Logging creates dated tables based on the log entries' timestamps, e.g. syslog_20170523. With partitioned tables the date suffix is no longer present and special query syntax has to be used instead. In both cases, tables are sharded based on UTC timezone.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_organization_sink#use_partitioned_tables LoggingOrganizationSink#use_partitioned_tables}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_organization_sink#use_partitioned_tables | LoggingOrganizationSink#use_partitioned_tables}
 
 ---
 
@@ -1147,7 +1149,7 @@ const loggingOrganizationSinkConfig: loggingOrganizationSink.LoggingOrganization
 | <code><a href="#@cdktn/provider-google.loggingOrganizationSink.LoggingOrganizationSinkConfig.property.disabled">disabled</a></code> | <code>boolean \| cdktn.IResolvable</code> | If set to True, then this sink is disabled and it does not export any log entries. |
 | <code><a href="#@cdktn/provider-google.loggingOrganizationSink.LoggingOrganizationSinkConfig.property.exclusions">exclusions</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-google.loggingOrganizationSink.LoggingOrganizationSinkExclusions">LoggingOrganizationSinkExclusions</a>[]</code> | exclusions block. |
 | <code><a href="#@cdktn/provider-google.loggingOrganizationSink.LoggingOrganizationSinkConfig.property.filter">filter</a></code> | <code>string</code> | The filter to apply when exporting logs. Only log entries that match the filter are exported. |
-| <code><a href="#@cdktn/provider-google.loggingOrganizationSink.LoggingOrganizationSinkConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_organization_sink#id LoggingOrganizationSink#id}. |
+| <code><a href="#@cdktn/provider-google.loggingOrganizationSink.LoggingOrganizationSinkConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_organization_sink#id \| LoggingOrganizationSink#id}. |
 | <code><a href="#@cdktn/provider-google.loggingOrganizationSink.LoggingOrganizationSinkConfig.property.includeChildren">includeChildren</a></code> | <code>boolean \| cdktn.IResolvable</code> | Whether or not to include child folders or projects in the sink export. |
 | <code><a href="#@cdktn/provider-google.loggingOrganizationSink.LoggingOrganizationSinkConfig.property.interceptChildren">interceptChildren</a></code> | <code>boolean \| cdktn.IResolvable</code> | Whether or not to intercept logs from child projects. |
 
@@ -1235,7 +1237,7 @@ The destination of the sink (or, in other words, where logs are written to).
 
 Can be a Cloud Storage bucket, a PubSub topic, or a BigQuery dataset. Examples: "storage.googleapis.com/[GCS_BUCKET]" "bigquery.googleapis.com/projects/[PROJECT_ID]/datasets/[DATASET]" "pubsub.googleapis.com/projects/[PROJECT_ID]/topics/[TOPIC_ID]" The writer associated with the sink must have access to write to the above resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_organization_sink#destination LoggingOrganizationSink#destination}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_organization_sink#destination | LoggingOrganizationSink#destination}
 
 ---
 
@@ -1249,7 +1251,7 @@ public readonly name: string;
 
 The name of the logging sink.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_organization_sink#name LoggingOrganizationSink#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_organization_sink#name | LoggingOrganizationSink#name}
 
 ---
 
@@ -1263,7 +1265,7 @@ public readonly orgId: string;
 
 The numeric ID of the organization to be exported to the sink.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_organization_sink#org_id LoggingOrganizationSink#org_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_organization_sink#org_id | LoggingOrganizationSink#org_id}
 
 ---
 
@@ -1277,7 +1279,7 @@ public readonly bigqueryOptions: LoggingOrganizationSinkBigqueryOptions;
 
 bigquery_options block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_organization_sink#bigquery_options LoggingOrganizationSink#bigquery_options}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_organization_sink#bigquery_options | LoggingOrganizationSink#bigquery_options}
 
 ---
 
@@ -1299,7 +1301,7 @@ management without updating or deleting the resource in the API.
 When set to "DELETE", deleting the resource is allowed.
 
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_organization_sink#deletion_policy LoggingOrganizationSink#deletion_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_organization_sink#deletion_policy | LoggingOrganizationSink#deletion_policy}
 
 ---
 
@@ -1313,7 +1315,7 @@ public readonly description: string;
 
 A description of this sink. The maximum length of the description is 8000 characters.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_organization_sink#description LoggingOrganizationSink#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_organization_sink#description | LoggingOrganizationSink#description}
 
 ---
 
@@ -1327,7 +1329,7 @@ public readonly disabled: boolean | IResolvable;
 
 If set to True, then this sink is disabled and it does not export any log entries.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_organization_sink#disabled LoggingOrganizationSink#disabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_organization_sink#disabled | LoggingOrganizationSink#disabled}
 
 ---
 
@@ -1341,7 +1343,7 @@ public readonly exclusions: IResolvable | LoggingOrganizationSinkExclusions[];
 
 exclusions block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_organization_sink#exclusions LoggingOrganizationSink#exclusions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_organization_sink#exclusions | LoggingOrganizationSink#exclusions}
 
 ---
 
@@ -1355,7 +1357,7 @@ public readonly filter: string;
 
 The filter to apply when exporting logs. Only log entries that match the filter are exported.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_organization_sink#filter LoggingOrganizationSink#filter}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_organization_sink#filter | LoggingOrganizationSink#filter}
 
 ---
 
@@ -1367,7 +1369,7 @@ public readonly id: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_organization_sink#id LoggingOrganizationSink#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_organization_sink#id | LoggingOrganizationSink#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1386,7 +1388,7 @@ Whether or not to include child folders or projects in the sink export.
 
 If true, logs associated with child projects are also exported; otherwise only logs relating to the provided organization are included.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_organization_sink#include_children LoggingOrganizationSink#include_children}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_organization_sink#include_children | LoggingOrganizationSink#include_children}
 
 ---
 
@@ -1402,7 +1404,7 @@ Whether or not to intercept logs from child projects.
 
 If true, matching logs will not match with sinks in child resources, except _Required sinks. This sink will be visible to child resources when listing sinks.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_organization_sink#intercept_children LoggingOrganizationSink#intercept_children}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_organization_sink#intercept_children | LoggingOrganizationSink#intercept_children}
 
 ---
 
@@ -1439,7 +1441,7 @@ An advanced logs filter that matches the log entries to be excluded.
 
 By using the sample function, you can exclude less than 100% of the matching log entries
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_organization_sink#filter LoggingOrganizationSink#filter}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_organization_sink#filter | LoggingOrganizationSink#filter}
 
 ---
 
@@ -1455,7 +1457,7 @@ A client-assigned identifier, such as "load-balancer-exclusion".
 
 Identifiers are limited to 100 characters and can include only letters, digits, underscores, hyphens, and periods. First character has to be alphanumeric.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_organization_sink#name LoggingOrganizationSink#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_organization_sink#name | LoggingOrganizationSink#name}
 
 ---
 
@@ -1469,7 +1471,7 @@ public readonly description: string;
 
 A description of this exclusion.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_organization_sink#description LoggingOrganizationSink#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_organization_sink#description | LoggingOrganizationSink#description}
 
 ---
 
@@ -1483,13 +1485,15 @@ public readonly disabled: boolean | IResolvable;
 
 If set to True, then this exclusion is disabled and it does not exclude any log entries.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_organization_sink#disabled LoggingOrganizationSink#disabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_organization_sink#disabled | LoggingOrganizationSink#disabled}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### LoggingOrganizationSinkBigqueryOptionsOutputReference <a name="LoggingOrganizationSinkBigqueryOptionsOutputReference" id="@cdktn/provider-google.loggingOrganizationSink.LoggingOrganizationSinkBigqueryOptionsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.loggingOrganizationSink.LoggingOrganizationSinkBigqueryOptionsOutputReference.Initializer"></a>
 
@@ -1762,6 +1766,8 @@ public readonly internalValue: LoggingOrganizationSinkBigqueryOptions;
 
 ### LoggingOrganizationSinkExclusionsList <a name="LoggingOrganizationSinkExclusionsList" id="@cdktn/provider-google.loggingOrganizationSink.LoggingOrganizationSinkExclusionsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.loggingOrganizationSink.LoggingOrganizationSinkExclusionsList.Initializer"></a>
 
 ```typescript
@@ -1921,6 +1927,8 @@ public readonly internalValue: IResolvable | LoggingOrganizationSinkExclusions[]
 
 
 ### LoggingOrganizationSinkExclusionsOutputReference <a name="LoggingOrganizationSinkExclusionsOutputReference" id="@cdktn/provider-google.loggingOrganizationSink.LoggingOrganizationSinkExclusionsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.loggingOrganizationSink.LoggingOrganizationSinkExclusionsOutputReference.Initializer"></a>
 

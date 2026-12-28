@@ -4,7 +4,9 @@
 
 ### StorageFtpUser <a name="StorageFtpUser" id="@cdktn/provider-google.storageFtpUser.StorageFtpUser"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_ftp_user google_storage_ftp_user}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_ftp_user | google_storage_ftp_user}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.storageFtpUser.StorageFtpUser.Initializer"></a>
 
@@ -612,7 +614,7 @@ The construct id used in the generated config for the StorageFtpUser to import.
 
 The id of the existing StorageFtpUser that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_ftp_user#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_ftp_user#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1138,9 +1140,9 @@ new StorageFtpUserConfig {
 | <code><a href="#@cdktn/provider-google.storageFtpUser.StorageFtpUserConfig.property.serverId">ServerId</a></code> | <code>string</code> | The ID of the server. |
 | <code><a href="#@cdktn/provider-google.storageFtpUser.StorageFtpUserConfig.property.userId">UserId</a></code> | <code>string</code> | The unique ID for the user. |
 | <code><a href="#@cdktn/provider-google.storageFtpUser.StorageFtpUserConfig.property.deletionPolicy">DeletionPolicy</a></code> | <code>string</code> | Whether Terraform will be prevented from destroying the instance. |
-| <code><a href="#@cdktn/provider-google.storageFtpUser.StorageFtpUserConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_ftp_user#id StorageFtpUser#id}. |
+| <code><a href="#@cdktn/provider-google.storageFtpUser.StorageFtpUserConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_ftp_user#id \| StorageFtpUser#id}. |
 | <code><a href="#@cdktn/provider-google.storageFtpUser.StorageFtpUserConfig.property.labels">Labels</a></code> | <code>System.Collections.Generic.IDictionary<string, string></code> | Resource labels that can contain user-provided metadata. |
-| <code><a href="#@cdktn/provider-google.storageFtpUser.StorageFtpUserConfig.property.project">Project</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_ftp_user#project StorageFtpUser#project}. |
+| <code><a href="#@cdktn/provider-google.storageFtpUser.StorageFtpUserConfig.property.project">Project</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_ftp_user#project \| StorageFtpUser#project}. |
 | <code><a href="#@cdktn/provider-google.storageFtpUser.StorageFtpUserConfig.property.storageDirectoryMappings">StorageDirectoryMappings</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-google.storageFtpUser.StorageFtpUserStorageDirectoryMappings">StorageFtpUserStorageDirectoryMappings</a>[]</code> | storage_directory_mappings block. |
 | <code><a href="#@cdktn/provider-google.storageFtpUser.StorageFtpUserConfig.property.timeouts">Timeouts</a></code> | <code><a href="#@cdktn/provider-google.storageFtpUser.StorageFtpUserTimeouts">StorageFtpUserTimeouts</a></code> | timeouts block. |
 | <code><a href="#@cdktn/provider-google.storageFtpUser.StorageFtpUserConfig.property.userCredentials">UserCredentials</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-google.storageFtpUser.StorageFtpUserUserCredentials">StorageFtpUserUserCredentials</a>[]</code> | user_credentials block. |
@@ -1227,7 +1229,7 @@ public string CustomerServiceAccount { get; set; }
 
 The email address of the service account associated with the user.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_ftp_user#customer_service_account StorageFtpUser#customer_service_account}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_ftp_user#customer_service_account | StorageFtpUser#customer_service_account}
 
 ---
 
@@ -1241,7 +1243,7 @@ public string Location { get; set; }
 
 The location (region) of the Storage FTP User.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_ftp_user#location StorageFtpUser#location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_ftp_user#location | StorageFtpUser#location}
 
 ---
 
@@ -1255,7 +1257,7 @@ public string ServerId { get; set; }
 
 The ID of the server.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_ftp_user#server_id StorageFtpUser#server_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_ftp_user#server_id | StorageFtpUser#server_id}
 
 ---
 
@@ -1269,7 +1271,7 @@ public string UserId { get; set; }
 
 The unique ID for the user.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_ftp_user#user_id StorageFtpUser#user_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_ftp_user#user_id | StorageFtpUser#user_id}
 
 ---
 
@@ -1290,7 +1292,7 @@ When set to "ABANDON", the command will remove the resource from Terraform
 management without updating or deleting the resource in the API.
 When set to "DELETE", deleting the resource is allowed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_ftp_user#deletion_policy StorageFtpUser#deletion_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_ftp_user#deletion_policy | StorageFtpUser#deletion_policy}
 
 ---
 
@@ -1302,7 +1304,7 @@ public string Id { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_ftp_user#id StorageFtpUser#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_ftp_user#id | StorageFtpUser#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1322,7 +1324,7 @@ Resource labels that can contain user-provided metadata.
 **Note**: This field is non-authoritative, and will only manage the labels present in your configuration.
 Please refer to the field 'effective_labels' for all of the labels present on the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_ftp_user#labels StorageFtpUser#labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_ftp_user#labels | StorageFtpUser#labels}
 
 ---
 
@@ -1334,7 +1336,7 @@ public string Project { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_ftp_user#project StorageFtpUser#project}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_ftp_user#project | StorageFtpUser#project}.
 
 ---
 
@@ -1348,7 +1350,7 @@ public IResolvable|StorageFtpUserStorageDirectoryMappings[] StorageDirectoryMapp
 
 storage_directory_mappings block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_ftp_user#storage_directory_mappings StorageFtpUser#storage_directory_mappings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_ftp_user#storage_directory_mappings | StorageFtpUser#storage_directory_mappings}
 
 ---
 
@@ -1362,7 +1364,7 @@ public StorageFtpUserTimeouts Timeouts { get; set; }
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_ftp_user#timeouts StorageFtpUser#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_ftp_user#timeouts | StorageFtpUser#timeouts}
 
 ---
 
@@ -1376,7 +1378,7 @@ public IResolvable|StorageFtpUserUserCredentials[] UserCredentials { get; set; }
 
 user_credentials block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_ftp_user#user_credentials StorageFtpUser#user_credentials}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_ftp_user#user_credentials | StorageFtpUser#user_credentials}
 
 ---
 
@@ -1416,7 +1418,7 @@ public string Bucket { get; set; }
 
 The Cloud Storage bucket name. Omit the gs://.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_ftp_user#bucket StorageFtpUser#bucket}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_ftp_user#bucket | StorageFtpUser#bucket}
 
 ---
 
@@ -1430,7 +1432,7 @@ public string BucketPrefix { get; set; }
 
 The path of a folder within the bucket to set as the root directory for this directory mapping.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_ftp_user#bucket_prefix StorageFtpUser#bucket_prefix}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_ftp_user#bucket_prefix | StorageFtpUser#bucket_prefix}
 
 ---
 
@@ -1444,7 +1446,7 @@ public string Directory { get; set; }
 
 The directory path in the virtual file system.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_ftp_user#directory StorageFtpUser#directory}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_ftp_user#directory | StorageFtpUser#directory}
 
 ---
 
@@ -1460,7 +1462,7 @@ The access level for the directory.
 
 For read-only access, set this value to READ_ONLY. For read and write access, set this value to READ_WRITE. Possible values: ["READ_ONLY", "READ_WRITE"]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_ftp_user#permission StorageFtpUser#permission}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_ftp_user#permission | StorageFtpUser#permission}
 
 ---
 
@@ -1482,9 +1484,9 @@ new StorageFtpUserTimeouts {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-google.storageFtpUser.StorageFtpUserTimeouts.property.create">Create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_ftp_user#create StorageFtpUser#create}. |
-| <code><a href="#@cdktn/provider-google.storageFtpUser.StorageFtpUserTimeouts.property.delete">Delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_ftp_user#delete StorageFtpUser#delete}. |
-| <code><a href="#@cdktn/provider-google.storageFtpUser.StorageFtpUserTimeouts.property.update">Update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_ftp_user#update StorageFtpUser#update}. |
+| <code><a href="#@cdktn/provider-google.storageFtpUser.StorageFtpUserTimeouts.property.create">Create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_ftp_user#create \| StorageFtpUser#create}. |
+| <code><a href="#@cdktn/provider-google.storageFtpUser.StorageFtpUserTimeouts.property.delete">Delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_ftp_user#delete \| StorageFtpUser#delete}. |
+| <code><a href="#@cdktn/provider-google.storageFtpUser.StorageFtpUserTimeouts.property.update">Update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_ftp_user#update \| StorageFtpUser#update}. |
 
 ---
 
@@ -1496,7 +1498,7 @@ public string Create { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_ftp_user#create StorageFtpUser#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_ftp_user#create | StorageFtpUser#create}.
 
 ---
 
@@ -1508,7 +1510,7 @@ public string Delete { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_ftp_user#delete StorageFtpUser#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_ftp_user#delete | StorageFtpUser#delete}.
 
 ---
 
@@ -1520,7 +1522,7 @@ public string Update { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_ftp_user#update StorageFtpUser#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_ftp_user#update | StorageFtpUser#update}.
 
 ---
 
@@ -1558,7 +1560,7 @@ public string CredentialName { get; set; }
 
 The name of the credential.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_ftp_user#credential_name StorageFtpUser#credential_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_ftp_user#credential_name | StorageFtpUser#credential_name}
 
 ---
 
@@ -1572,7 +1574,7 @@ public string CredentialType { get; set; }
 
 The type of the credential.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_ftp_user#credential_type StorageFtpUser#credential_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_ftp_user#credential_type | StorageFtpUser#credential_type}
 
 ---
 
@@ -1588,13 +1590,15 @@ The SSH public key body.
 
 A file either absolute or relative path should be provided which contains the ssh public key using file() interpolation in Terraform, not recommended to have key as a literal string in config.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_ftp_user#ssh_public_key_body StorageFtpUser#ssh_public_key_body}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/storage_ftp_user#ssh_public_key_body | StorageFtpUser#ssh_public_key_body}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### StorageFtpUserStorageDirectoryMappingsList <a name="StorageFtpUserStorageDirectoryMappingsList" id="@cdktn/provider-google.storageFtpUser.StorageFtpUserStorageDirectoryMappingsList"></a>
+
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.storageFtpUser.StorageFtpUserStorageDirectoryMappingsList.Initializer"></a>
 
@@ -1755,6 +1759,8 @@ public IResolvable|StorageFtpUserStorageDirectoryMappings[] InternalValue { get;
 
 
 ### StorageFtpUserStorageDirectoryMappingsOutputReference <a name="StorageFtpUserStorageDirectoryMappingsOutputReference" id="@cdktn/provider-google.storageFtpUser.StorageFtpUserStorageDirectoryMappingsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.storageFtpUser.StorageFtpUserStorageDirectoryMappingsOutputReference.Initializer"></a>
 
@@ -2139,6 +2145,8 @@ public IResolvable|StorageFtpUserStorageDirectoryMappings InternalValue { get; }
 
 ### StorageFtpUserTimeoutsOutputReference <a name="StorageFtpUserTimeoutsOutputReference" id="@cdktn/provider-google.storageFtpUser.StorageFtpUserTimeoutsOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.storageFtpUser.StorageFtpUserTimeoutsOutputReference.Initializer"></a>
 
 ```csharp
@@ -2475,6 +2483,8 @@ public IResolvable|StorageFtpUserTimeouts InternalValue { get; }
 
 ### StorageFtpUserUserCredentialsList <a name="StorageFtpUserUserCredentialsList" id="@cdktn/provider-google.storageFtpUser.StorageFtpUserUserCredentialsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.storageFtpUser.StorageFtpUserUserCredentialsList.Initializer"></a>
 
 ```csharp
@@ -2634,6 +2644,8 @@ public IResolvable|StorageFtpUserUserCredentials[] InternalValue { get; }
 
 
 ### StorageFtpUserUserCredentialsOutputReference <a name="StorageFtpUserUserCredentialsOutputReference" id="@cdktn/provider-google.storageFtpUser.StorageFtpUserUserCredentialsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.storageFtpUser.StorageFtpUserUserCredentialsOutputReference.Initializer"></a>
 

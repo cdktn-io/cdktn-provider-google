@@ -4,7 +4,9 @@
 
 ### IapLocationWebIamBinding <a name="IapLocationWebIamBinding" id="@cdktn/provider-google.iapLocationWebIamBinding.IapLocationWebIamBinding"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iap_location_web_iam_binding google_iap_location_web_iam_binding}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iap_location_web_iam_binding | google_iap_location_web_iam_binding}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.iapLocationWebIamBinding.IapLocationWebIamBinding.Initializer"></a>
 
@@ -558,7 +560,7 @@ The construct id used in the generated config for the IapLocationWebIamBinding t
 
 The id of the existing IapLocationWebIamBinding that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iap_location_web_iam_binding#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iap_location_web_iam_binding#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -910,9 +912,9 @@ const iapLocationWebIamBindingCondition: iapLocationWebIamBinding.IapLocationWeb
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-google.iapLocationWebIamBinding.IapLocationWebIamBindingCondition.property.expression">expression</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iap_location_web_iam_binding#expression IapLocationWebIamBinding#expression}. |
-| <code><a href="#@cdktn/provider-google.iapLocationWebIamBinding.IapLocationWebIamBindingCondition.property.title">title</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iap_location_web_iam_binding#title IapLocationWebIamBinding#title}. |
-| <code><a href="#@cdktn/provider-google.iapLocationWebIamBinding.IapLocationWebIamBindingCondition.property.description">description</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iap_location_web_iam_binding#description IapLocationWebIamBinding#description}. |
+| <code><a href="#@cdktn/provider-google.iapLocationWebIamBinding.IapLocationWebIamBindingCondition.property.expression">expression</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iap_location_web_iam_binding#expression \| IapLocationWebIamBinding#expression}. |
+| <code><a href="#@cdktn/provider-google.iapLocationWebIamBinding.IapLocationWebIamBindingCondition.property.title">title</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iap_location_web_iam_binding#title \| IapLocationWebIamBinding#title}. |
+| <code><a href="#@cdktn/provider-google.iapLocationWebIamBinding.IapLocationWebIamBindingCondition.property.description">description</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iap_location_web_iam_binding#description \| IapLocationWebIamBinding#description}. |
 
 ---
 
@@ -924,7 +926,7 @@ public readonly expression: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iap_location_web_iam_binding#expression IapLocationWebIamBinding#expression}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iap_location_web_iam_binding#expression | IapLocationWebIamBinding#expression}.
 
 ---
 
@@ -936,7 +938,7 @@ public readonly title: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iap_location_web_iam_binding#title IapLocationWebIamBinding#title}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iap_location_web_iam_binding#title | IapLocationWebIamBinding#title}.
 
 ---
 
@@ -948,7 +950,7 @@ public readonly description: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iap_location_web_iam_binding#description IapLocationWebIamBinding#description}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iap_location_web_iam_binding#description | IapLocationWebIamBinding#description}.
 
 ---
 
@@ -973,12 +975,12 @@ const iapLocationWebIamBindingConfig: iapLocationWebIamBinding.IapLocationWebIam
 | <code><a href="#@cdktn/provider-google.iapLocationWebIamBinding.IapLocationWebIamBindingConfig.property.lifecycle">lifecycle</a></code> | <code>cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google.iapLocationWebIamBinding.IapLocationWebIamBindingConfig.property.provider">provider</a></code> | <code>cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google.iapLocationWebIamBinding.IapLocationWebIamBindingConfig.property.provisioners">provisioners</a></code> | <code>cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner[]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-google.iapLocationWebIamBinding.IapLocationWebIamBindingConfig.property.location">location</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iap_location_web_iam_binding#location IapLocationWebIamBinding#location}. |
-| <code><a href="#@cdktn/provider-google.iapLocationWebIamBinding.IapLocationWebIamBindingConfig.property.members">members</a></code> | <code>string[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iap_location_web_iam_binding#members IapLocationWebIamBinding#members}. |
-| <code><a href="#@cdktn/provider-google.iapLocationWebIamBinding.IapLocationWebIamBindingConfig.property.role">role</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iap_location_web_iam_binding#role IapLocationWebIamBinding#role}. |
+| <code><a href="#@cdktn/provider-google.iapLocationWebIamBinding.IapLocationWebIamBindingConfig.property.location">location</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iap_location_web_iam_binding#location \| IapLocationWebIamBinding#location}. |
+| <code><a href="#@cdktn/provider-google.iapLocationWebIamBinding.IapLocationWebIamBindingConfig.property.members">members</a></code> | <code>string[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iap_location_web_iam_binding#members \| IapLocationWebIamBinding#members}. |
+| <code><a href="#@cdktn/provider-google.iapLocationWebIamBinding.IapLocationWebIamBindingConfig.property.role">role</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iap_location_web_iam_binding#role \| IapLocationWebIamBinding#role}. |
 | <code><a href="#@cdktn/provider-google.iapLocationWebIamBinding.IapLocationWebIamBindingConfig.property.condition">condition</a></code> | <code><a href="#@cdktn/provider-google.iapLocationWebIamBinding.IapLocationWebIamBindingCondition">IapLocationWebIamBindingCondition</a></code> | condition block. |
-| <code><a href="#@cdktn/provider-google.iapLocationWebIamBinding.IapLocationWebIamBindingConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iap_location_web_iam_binding#id IapLocationWebIamBinding#id}. |
-| <code><a href="#@cdktn/provider-google.iapLocationWebIamBinding.IapLocationWebIamBindingConfig.property.project">project</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iap_location_web_iam_binding#project IapLocationWebIamBinding#project}. |
+| <code><a href="#@cdktn/provider-google.iapLocationWebIamBinding.IapLocationWebIamBindingConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iap_location_web_iam_binding#id \| IapLocationWebIamBinding#id}. |
+| <code><a href="#@cdktn/provider-google.iapLocationWebIamBinding.IapLocationWebIamBindingConfig.property.project">project</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iap_location_web_iam_binding#project \| IapLocationWebIamBinding#project}. |
 
 ---
 
@@ -1060,7 +1062,7 @@ public readonly location: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iap_location_web_iam_binding#location IapLocationWebIamBinding#location}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iap_location_web_iam_binding#location | IapLocationWebIamBinding#location}.
 
 ---
 
@@ -1072,7 +1074,7 @@ public readonly members: string[];
 
 - *Type:* string[]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iap_location_web_iam_binding#members IapLocationWebIamBinding#members}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iap_location_web_iam_binding#members | IapLocationWebIamBinding#members}.
 
 ---
 
@@ -1084,7 +1086,7 @@ public readonly role: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iap_location_web_iam_binding#role IapLocationWebIamBinding#role}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iap_location_web_iam_binding#role | IapLocationWebIamBinding#role}.
 
 ---
 
@@ -1098,7 +1100,7 @@ public readonly condition: IapLocationWebIamBindingCondition;
 
 condition block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iap_location_web_iam_binding#condition IapLocationWebIamBinding#condition}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iap_location_web_iam_binding#condition | IapLocationWebIamBinding#condition}
 
 ---
 
@@ -1110,7 +1112,7 @@ public readonly id: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iap_location_web_iam_binding#id IapLocationWebIamBinding#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iap_location_web_iam_binding#id | IapLocationWebIamBinding#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1125,13 +1127,15 @@ public readonly project: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iap_location_web_iam_binding#project IapLocationWebIamBinding#project}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iap_location_web_iam_binding#project | IapLocationWebIamBinding#project}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### IapLocationWebIamBindingConditionOutputReference <a name="IapLocationWebIamBindingConditionOutputReference" id="@cdktn/provider-google.iapLocationWebIamBinding.IapLocationWebIamBindingConditionOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.iapLocationWebIamBinding.IapLocationWebIamBindingConditionOutputReference.Initializer"></a>
 

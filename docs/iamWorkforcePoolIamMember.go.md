@@ -4,7 +4,9 @@
 
 ### IamWorkforcePoolIamMember <a name="IamWorkforcePoolIamMember" id="@cdktn/provider-google.iamWorkforcePoolIamMember.IamWorkforcePoolIamMember"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iam_workforce_pool_iam_member google_iam_workforce_pool_iam_member}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iam_workforce_pool_iam_member | google_iam_workforce_pool_iam_member}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.iamWorkforcePoolIamMember.IamWorkforcePoolIamMember.Initializer"></a>
 
@@ -558,7 +560,7 @@ The construct id used in the generated config for the IamWorkforcePoolIamMember 
 
 The id of the existing IamWorkforcePoolIamMember that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iam_workforce_pool_iam_member#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iam_workforce_pool_iam_member#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -914,9 +916,9 @@ import "github.com/cdktn-io/cdktn-provider-google-go/iamworkforcepool/v23/iamwor
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-google.iamWorkforcePoolIamMember.IamWorkforcePoolIamMemberCondition.property.expression">Expression</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iam_workforce_pool_iam_member#expression IamWorkforcePoolIamMember#expression}. |
-| <code><a href="#@cdktn/provider-google.iamWorkforcePoolIamMember.IamWorkforcePoolIamMemberCondition.property.title">Title</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iam_workforce_pool_iam_member#title IamWorkforcePoolIamMember#title}. |
-| <code><a href="#@cdktn/provider-google.iamWorkforcePoolIamMember.IamWorkforcePoolIamMemberCondition.property.description">Description</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iam_workforce_pool_iam_member#description IamWorkforcePoolIamMember#description}. |
+| <code><a href="#@cdktn/provider-google.iamWorkforcePoolIamMember.IamWorkforcePoolIamMemberCondition.property.expression">Expression</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iam_workforce_pool_iam_member#expression \| IamWorkforcePoolIamMember#expression}. |
+| <code><a href="#@cdktn/provider-google.iamWorkforcePoolIamMember.IamWorkforcePoolIamMemberCondition.property.title">Title</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iam_workforce_pool_iam_member#title \| IamWorkforcePoolIamMember#title}. |
+| <code><a href="#@cdktn/provider-google.iamWorkforcePoolIamMember.IamWorkforcePoolIamMemberCondition.property.description">Description</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iam_workforce_pool_iam_member#description \| IamWorkforcePoolIamMember#description}. |
 
 ---
 
@@ -928,7 +930,7 @@ Expression *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iam_workforce_pool_iam_member#expression IamWorkforcePoolIamMember#expression}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iam_workforce_pool_iam_member#expression | IamWorkforcePoolIamMember#expression}.
 
 ---
 
@@ -940,7 +942,7 @@ Title *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iam_workforce_pool_iam_member#title IamWorkforcePoolIamMember#title}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iam_workforce_pool_iam_member#title | IamWorkforcePoolIamMember#title}.
 
 ---
 
@@ -952,7 +954,7 @@ Description *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iam_workforce_pool_iam_member#description IamWorkforcePoolIamMember#description}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iam_workforce_pool_iam_member#description | IamWorkforcePoolIamMember#description}.
 
 ---
 
@@ -991,12 +993,12 @@ import "github.com/cdktn-io/cdktn-provider-google-go/iamworkforcepool/v23/iamwor
 | <code><a href="#@cdktn/provider-google.iamWorkforcePoolIamMember.IamWorkforcePoolIamMemberConfig.property.lifecycle">Lifecycle</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google.iamWorkforcePoolIamMember.IamWorkforcePoolIamMemberConfig.property.provider">Provider</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google.iamWorkforcePoolIamMember.IamWorkforcePoolIamMemberConfig.property.provisioners">Provisioners</a></code> | <code>*[]interface{}</code> | *No description.* |
-| <code><a href="#@cdktn/provider-google.iamWorkforcePoolIamMember.IamWorkforcePoolIamMemberConfig.property.member">Member</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iam_workforce_pool_iam_member#member IamWorkforcePoolIamMember#member}. |
-| <code><a href="#@cdktn/provider-google.iamWorkforcePoolIamMember.IamWorkforcePoolIamMemberConfig.property.role">Role</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iam_workforce_pool_iam_member#role IamWorkforcePoolIamMember#role}. |
-| <code><a href="#@cdktn/provider-google.iamWorkforcePoolIamMember.IamWorkforcePoolIamMemberConfig.property.workforcePoolId">WorkforcePoolId</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iam_workforce_pool_iam_member#workforce_pool_id IamWorkforcePoolIamMember#workforce_pool_id}. |
+| <code><a href="#@cdktn/provider-google.iamWorkforcePoolIamMember.IamWorkforcePoolIamMemberConfig.property.member">Member</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iam_workforce_pool_iam_member#member \| IamWorkforcePoolIamMember#member}. |
+| <code><a href="#@cdktn/provider-google.iamWorkforcePoolIamMember.IamWorkforcePoolIamMemberConfig.property.role">Role</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iam_workforce_pool_iam_member#role \| IamWorkforcePoolIamMember#role}. |
+| <code><a href="#@cdktn/provider-google.iamWorkforcePoolIamMember.IamWorkforcePoolIamMemberConfig.property.workforcePoolId">WorkforcePoolId</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iam_workforce_pool_iam_member#workforce_pool_id \| IamWorkforcePoolIamMember#workforce_pool_id}. |
 | <code><a href="#@cdktn/provider-google.iamWorkforcePoolIamMember.IamWorkforcePoolIamMemberConfig.property.condition">Condition</a></code> | <code><a href="#@cdktn/provider-google.iamWorkforcePoolIamMember.IamWorkforcePoolIamMemberCondition">IamWorkforcePoolIamMemberCondition</a></code> | condition block. |
-| <code><a href="#@cdktn/provider-google.iamWorkforcePoolIamMember.IamWorkforcePoolIamMemberConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iam_workforce_pool_iam_member#id IamWorkforcePoolIamMember#id}. |
-| <code><a href="#@cdktn/provider-google.iamWorkforcePoolIamMember.IamWorkforcePoolIamMemberConfig.property.location">Location</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iam_workforce_pool_iam_member#location IamWorkforcePoolIamMember#location}. |
+| <code><a href="#@cdktn/provider-google.iamWorkforcePoolIamMember.IamWorkforcePoolIamMemberConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iam_workforce_pool_iam_member#id \| IamWorkforcePoolIamMember#id}. |
+| <code><a href="#@cdktn/provider-google.iamWorkforcePoolIamMember.IamWorkforcePoolIamMemberConfig.property.location">Location</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iam_workforce_pool_iam_member#location \| IamWorkforcePoolIamMember#location}. |
 
 ---
 
@@ -1078,7 +1080,7 @@ Member *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iam_workforce_pool_iam_member#member IamWorkforcePoolIamMember#member}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iam_workforce_pool_iam_member#member | IamWorkforcePoolIamMember#member}.
 
 ---
 
@@ -1090,7 +1092,7 @@ Role *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iam_workforce_pool_iam_member#role IamWorkforcePoolIamMember#role}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iam_workforce_pool_iam_member#role | IamWorkforcePoolIamMember#role}.
 
 ---
 
@@ -1102,7 +1104,7 @@ WorkforcePoolId *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iam_workforce_pool_iam_member#workforce_pool_id IamWorkforcePoolIamMember#workforce_pool_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iam_workforce_pool_iam_member#workforce_pool_id | IamWorkforcePoolIamMember#workforce_pool_id}.
 
 ---
 
@@ -1116,7 +1118,7 @@ Condition IamWorkforcePoolIamMemberCondition
 
 condition block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iam_workforce_pool_iam_member#condition IamWorkforcePoolIamMember#condition}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iam_workforce_pool_iam_member#condition | IamWorkforcePoolIamMember#condition}
 
 ---
 
@@ -1128,7 +1130,7 @@ Id *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iam_workforce_pool_iam_member#id IamWorkforcePoolIamMember#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iam_workforce_pool_iam_member#id | IamWorkforcePoolIamMember#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1143,13 +1145,15 @@ Location *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iam_workforce_pool_iam_member#location IamWorkforcePoolIamMember#location}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iam_workforce_pool_iam_member#location | IamWorkforcePoolIamMember#location}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### IamWorkforcePoolIamMemberConditionOutputReference <a name="IamWorkforcePoolIamMemberConditionOutputReference" id="@cdktn/provider-google.iamWorkforcePoolIamMember.IamWorkforcePoolIamMemberConditionOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.iamWorkforcePoolIamMember.IamWorkforcePoolIamMemberConditionOutputReference.Initializer"></a>
 

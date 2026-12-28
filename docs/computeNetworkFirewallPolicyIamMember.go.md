@@ -4,7 +4,9 @@
 
 ### ComputeNetworkFirewallPolicyIamMember <a name="ComputeNetworkFirewallPolicyIamMember" id="@cdktn/provider-google.computeNetworkFirewallPolicyIamMember.ComputeNetworkFirewallPolicyIamMember"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_network_firewall_policy_iam_member google_compute_network_firewall_policy_iam_member}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_network_firewall_policy_iam_member | google_compute_network_firewall_policy_iam_member}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.computeNetworkFirewallPolicyIamMember.ComputeNetworkFirewallPolicyIamMember.Initializer"></a>
 
@@ -558,7 +560,7 @@ The construct id used in the generated config for the ComputeNetworkFirewallPoli
 
 The id of the existing ComputeNetworkFirewallPolicyIamMember that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_network_firewall_policy_iam_member#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_network_firewall_policy_iam_member#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -914,9 +916,9 @@ import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computenetworkf
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-google.computeNetworkFirewallPolicyIamMember.ComputeNetworkFirewallPolicyIamMemberCondition.property.expression">Expression</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_network_firewall_policy_iam_member#expression ComputeNetworkFirewallPolicyIamMember#expression}. |
-| <code><a href="#@cdktn/provider-google.computeNetworkFirewallPolicyIamMember.ComputeNetworkFirewallPolicyIamMemberCondition.property.title">Title</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_network_firewall_policy_iam_member#title ComputeNetworkFirewallPolicyIamMember#title}. |
-| <code><a href="#@cdktn/provider-google.computeNetworkFirewallPolicyIamMember.ComputeNetworkFirewallPolicyIamMemberCondition.property.description">Description</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_network_firewall_policy_iam_member#description ComputeNetworkFirewallPolicyIamMember#description}. |
+| <code><a href="#@cdktn/provider-google.computeNetworkFirewallPolicyIamMember.ComputeNetworkFirewallPolicyIamMemberCondition.property.expression">Expression</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_network_firewall_policy_iam_member#expression \| ComputeNetworkFirewallPolicyIamMember#expression}. |
+| <code><a href="#@cdktn/provider-google.computeNetworkFirewallPolicyIamMember.ComputeNetworkFirewallPolicyIamMemberCondition.property.title">Title</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_network_firewall_policy_iam_member#title \| ComputeNetworkFirewallPolicyIamMember#title}. |
+| <code><a href="#@cdktn/provider-google.computeNetworkFirewallPolicyIamMember.ComputeNetworkFirewallPolicyIamMemberCondition.property.description">Description</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_network_firewall_policy_iam_member#description \| ComputeNetworkFirewallPolicyIamMember#description}. |
 
 ---
 
@@ -928,7 +930,7 @@ Expression *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_network_firewall_policy_iam_member#expression ComputeNetworkFirewallPolicyIamMember#expression}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_network_firewall_policy_iam_member#expression | ComputeNetworkFirewallPolicyIamMember#expression}.
 
 ---
 
@@ -940,7 +942,7 @@ Title *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_network_firewall_policy_iam_member#title ComputeNetworkFirewallPolicyIamMember#title}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_network_firewall_policy_iam_member#title | ComputeNetworkFirewallPolicyIamMember#title}.
 
 ---
 
@@ -952,7 +954,7 @@ Description *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_network_firewall_policy_iam_member#description ComputeNetworkFirewallPolicyIamMember#description}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_network_firewall_policy_iam_member#description | ComputeNetworkFirewallPolicyIamMember#description}.
 
 ---
 
@@ -991,12 +993,12 @@ import "github.com/cdktn-io/cdktn-provider-google-go/compute/v23/computenetworkf
 | <code><a href="#@cdktn/provider-google.computeNetworkFirewallPolicyIamMember.ComputeNetworkFirewallPolicyIamMemberConfig.property.lifecycle">Lifecycle</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google.computeNetworkFirewallPolicyIamMember.ComputeNetworkFirewallPolicyIamMemberConfig.property.provider">Provider</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google.computeNetworkFirewallPolicyIamMember.ComputeNetworkFirewallPolicyIamMemberConfig.property.provisioners">Provisioners</a></code> | <code>*[]interface{}</code> | *No description.* |
-| <code><a href="#@cdktn/provider-google.computeNetworkFirewallPolicyIamMember.ComputeNetworkFirewallPolicyIamMemberConfig.property.member">Member</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_network_firewall_policy_iam_member#member ComputeNetworkFirewallPolicyIamMember#member}. |
-| <code><a href="#@cdktn/provider-google.computeNetworkFirewallPolicyIamMember.ComputeNetworkFirewallPolicyIamMemberConfig.property.name">Name</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_network_firewall_policy_iam_member#name ComputeNetworkFirewallPolicyIamMember#name}. |
-| <code><a href="#@cdktn/provider-google.computeNetworkFirewallPolicyIamMember.ComputeNetworkFirewallPolicyIamMemberConfig.property.role">Role</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_network_firewall_policy_iam_member#role ComputeNetworkFirewallPolicyIamMember#role}. |
+| <code><a href="#@cdktn/provider-google.computeNetworkFirewallPolicyIamMember.ComputeNetworkFirewallPolicyIamMemberConfig.property.member">Member</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_network_firewall_policy_iam_member#member \| ComputeNetworkFirewallPolicyIamMember#member}. |
+| <code><a href="#@cdktn/provider-google.computeNetworkFirewallPolicyIamMember.ComputeNetworkFirewallPolicyIamMemberConfig.property.name">Name</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_network_firewall_policy_iam_member#name \| ComputeNetworkFirewallPolicyIamMember#name}. |
+| <code><a href="#@cdktn/provider-google.computeNetworkFirewallPolicyIamMember.ComputeNetworkFirewallPolicyIamMemberConfig.property.role">Role</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_network_firewall_policy_iam_member#role \| ComputeNetworkFirewallPolicyIamMember#role}. |
 | <code><a href="#@cdktn/provider-google.computeNetworkFirewallPolicyIamMember.ComputeNetworkFirewallPolicyIamMemberConfig.property.condition">Condition</a></code> | <code><a href="#@cdktn/provider-google.computeNetworkFirewallPolicyIamMember.ComputeNetworkFirewallPolicyIamMemberCondition">ComputeNetworkFirewallPolicyIamMemberCondition</a></code> | condition block. |
-| <code><a href="#@cdktn/provider-google.computeNetworkFirewallPolicyIamMember.ComputeNetworkFirewallPolicyIamMemberConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_network_firewall_policy_iam_member#id ComputeNetworkFirewallPolicyIamMember#id}. |
-| <code><a href="#@cdktn/provider-google.computeNetworkFirewallPolicyIamMember.ComputeNetworkFirewallPolicyIamMemberConfig.property.project">Project</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_network_firewall_policy_iam_member#project ComputeNetworkFirewallPolicyIamMember#project}. |
+| <code><a href="#@cdktn/provider-google.computeNetworkFirewallPolicyIamMember.ComputeNetworkFirewallPolicyIamMemberConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_network_firewall_policy_iam_member#id \| ComputeNetworkFirewallPolicyIamMember#id}. |
+| <code><a href="#@cdktn/provider-google.computeNetworkFirewallPolicyIamMember.ComputeNetworkFirewallPolicyIamMemberConfig.property.project">Project</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_network_firewall_policy_iam_member#project \| ComputeNetworkFirewallPolicyIamMember#project}. |
 
 ---
 
@@ -1078,7 +1080,7 @@ Member *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_network_firewall_policy_iam_member#member ComputeNetworkFirewallPolicyIamMember#member}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_network_firewall_policy_iam_member#member | ComputeNetworkFirewallPolicyIamMember#member}.
 
 ---
 
@@ -1090,7 +1092,7 @@ Name *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_network_firewall_policy_iam_member#name ComputeNetworkFirewallPolicyIamMember#name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_network_firewall_policy_iam_member#name | ComputeNetworkFirewallPolicyIamMember#name}.
 
 ---
 
@@ -1102,7 +1104,7 @@ Role *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_network_firewall_policy_iam_member#role ComputeNetworkFirewallPolicyIamMember#role}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_network_firewall_policy_iam_member#role | ComputeNetworkFirewallPolicyIamMember#role}.
 
 ---
 
@@ -1116,7 +1118,7 @@ Condition ComputeNetworkFirewallPolicyIamMemberCondition
 
 condition block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_network_firewall_policy_iam_member#condition ComputeNetworkFirewallPolicyIamMember#condition}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_network_firewall_policy_iam_member#condition | ComputeNetworkFirewallPolicyIamMember#condition}
 
 ---
 
@@ -1128,7 +1130,7 @@ Id *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_network_firewall_policy_iam_member#id ComputeNetworkFirewallPolicyIamMember#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_network_firewall_policy_iam_member#id | ComputeNetworkFirewallPolicyIamMember#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1143,13 +1145,15 @@ Project *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_network_firewall_policy_iam_member#project ComputeNetworkFirewallPolicyIamMember#project}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_network_firewall_policy_iam_member#project | ComputeNetworkFirewallPolicyIamMember#project}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### ComputeNetworkFirewallPolicyIamMemberConditionOutputReference <a name="ComputeNetworkFirewallPolicyIamMemberConditionOutputReference" id="@cdktn/provider-google.computeNetworkFirewallPolicyIamMember.ComputeNetworkFirewallPolicyIamMemberConditionOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.computeNetworkFirewallPolicyIamMember.ComputeNetworkFirewallPolicyIamMemberConditionOutputReference.Initializer"></a>
 

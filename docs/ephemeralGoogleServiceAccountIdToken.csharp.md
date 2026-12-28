@@ -4,7 +4,9 @@
 
 ### EphemeralGoogleServiceAccountIdToken <a name="EphemeralGoogleServiceAccountIdToken" id="@cdktn/provider-google.ephemeralGoogleServiceAccountIdToken.EphemeralGoogleServiceAccountIdToken"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/ephemeral-resources/service_account_id_token google_service_account_id_token}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformEphemeralResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/ephemeral-resources/service_account_id_token | google_service_account_id_token}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.ephemeralGoogleServiceAccountIdToken.EphemeralGoogleServiceAccountIdToken.Initializer"></a>
 
@@ -744,7 +746,7 @@ public string TargetAudience { get; set; }
 
 The audience claim for the `id_token`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/ephemeral-resources/service_account_id_token#target_audience EphemeralGoogleServiceAccountIdToken#target_audience}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/ephemeral-resources/service_account_id_token#target_audience | EphemeralGoogleServiceAccountIdToken#target_audience}
 
 ---
 
@@ -760,7 +762,7 @@ Delegate chain of approvals needed to perform full impersonation.
 
 Specify the fully qualified service account name.  Used only when using impersonation mode.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/ephemeral-resources/service_account_id_token#delegates EphemeralGoogleServiceAccountIdToken#delegates}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/ephemeral-resources/service_account_id_token#delegates | EphemeralGoogleServiceAccountIdToken#delegates}
 
 ---
 
@@ -774,7 +776,7 @@ public bool|IResolvable IncludeEmail { get; set; }
 
 Include the verified email in the claim. Used only when using impersonation mode.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/ephemeral-resources/service_account_id_token#include_email EphemeralGoogleServiceAccountIdToken#include_email}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/ephemeral-resources/service_account_id_token#include_email | EphemeralGoogleServiceAccountIdToken#include_email}
 
 ---
 
@@ -788,7 +790,7 @@ public string TargetServiceAccount { get; set; }
 
 The email of the service account being impersonated.  Used only when using impersonation mode.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/ephemeral-resources/service_account_id_token#target_service_account EphemeralGoogleServiceAccountIdToken#target_service_account}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/ephemeral-resources/service_account_id_token#target_service_account | EphemeralGoogleServiceAccountIdToken#target_service_account}
 
 ---
 

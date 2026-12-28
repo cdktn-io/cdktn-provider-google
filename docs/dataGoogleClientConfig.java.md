@@ -4,7 +4,9 @@
 
 ### DataGoogleClientConfig <a name="DataGoogleClientConfig" id="@cdktn/provider-google.dataGoogleClientConfig.DataGoogleClientConfig"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/client_config google_client_config}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/client_config | google_client_config}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleClientConfig.DataGoogleClientConfig.Initializer"></a>
 
@@ -472,7 +474,7 @@ The construct id used in the generated config for the DataGoogleClientConfig to 
 
 The id of the existing DataGoogleClientConfig that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/client_config#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/client_config#import | import section} in the documentation of this resource for the id to use
 
 ---
 

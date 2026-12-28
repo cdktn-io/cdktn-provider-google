@@ -4,7 +4,9 @@
 
 ### SccProjectCustomModule <a name="SccProjectCustomModule" id="@cdktn/provider-google.sccProjectCustomModule.SccProjectCustomModule"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/scc_project_custom_module google_scc_project_custom_module}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/scc_project_custom_module | google_scc_project_custom_module}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.sccProjectCustomModule.SccProjectCustomModule.Initializer"></a>
 
@@ -578,7 +580,7 @@ The construct id used in the generated config for the SccProjectCustomModule to 
 
 The id of the existing SccProjectCustomModule that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/scc_project_custom_module#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/scc_project_custom_module#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -996,8 +998,8 @@ const sccProjectCustomModuleConfig: sccProjectCustomModule.SccProjectCustomModul
 | <code><a href="#@cdktn/provider-google.sccProjectCustomModule.SccProjectCustomModuleConfig.property.displayName">displayName</a></code> | <code>string</code> | The display name of the Security Health Analytics custom module. |
 | <code><a href="#@cdktn/provider-google.sccProjectCustomModule.SccProjectCustomModuleConfig.property.enablementState">enablementState</a></code> | <code>string</code> | The enablement state of the custom module. Possible values: ["ENABLED", "DISABLED"]. |
 | <code><a href="#@cdktn/provider-google.sccProjectCustomModule.SccProjectCustomModuleConfig.property.deletionPolicy">deletionPolicy</a></code> | <code>string</code> | Whether Terraform will be prevented from destroying the instance. |
-| <code><a href="#@cdktn/provider-google.sccProjectCustomModule.SccProjectCustomModuleConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/scc_project_custom_module#id SccProjectCustomModule#id}. |
-| <code><a href="#@cdktn/provider-google.sccProjectCustomModule.SccProjectCustomModuleConfig.property.project">project</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/scc_project_custom_module#project SccProjectCustomModule#project}. |
+| <code><a href="#@cdktn/provider-google.sccProjectCustomModule.SccProjectCustomModuleConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/scc_project_custom_module#id \| SccProjectCustomModule#id}. |
+| <code><a href="#@cdktn/provider-google.sccProjectCustomModule.SccProjectCustomModuleConfig.property.project">project</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/scc_project_custom_module#project \| SccProjectCustomModule#project}. |
 | <code><a href="#@cdktn/provider-google.sccProjectCustomModule.SccProjectCustomModuleConfig.property.timeouts">timeouts</a></code> | <code><a href="#@cdktn/provider-google.sccProjectCustomModule.SccProjectCustomModuleTimeouts">SccProjectCustomModuleTimeouts</a></code> | timeouts block. |
 
 ---
@@ -1082,7 +1084,7 @@ public readonly customConfig: SccProjectCustomModuleCustomConfig;
 
 custom_config block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/scc_project_custom_module#custom_config SccProjectCustomModule#custom_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/scc_project_custom_module#custom_config | SccProjectCustomModule#custom_config}
 
 ---
 
@@ -1102,7 +1104,7 @@ returned by this custom module. The display name must be between 1 and
 128 characters, start with a lowercase letter, and contain alphanumeric
 characters or underscores only.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/scc_project_custom_module#display_name SccProjectCustomModule#display_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/scc_project_custom_module#display_name | SccProjectCustomModule#display_name}
 
 ---
 
@@ -1116,7 +1118,7 @@ public readonly enablementState: string;
 
 The enablement state of the custom module. Possible values: ["ENABLED", "DISABLED"].
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/scc_project_custom_module#enablement_state SccProjectCustomModule#enablement_state}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/scc_project_custom_module#enablement_state | SccProjectCustomModule#enablement_state}
 
 ---
 
@@ -1138,7 +1140,7 @@ management without updating or deleting the resource in the API.
 When set to "DELETE", deleting the resource is allowed.
 
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/scc_project_custom_module#deletion_policy SccProjectCustomModule#deletion_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/scc_project_custom_module#deletion_policy | SccProjectCustomModule#deletion_policy}
 
 ---
 
@@ -1150,7 +1152,7 @@ public readonly id: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/scc_project_custom_module#id SccProjectCustomModule#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/scc_project_custom_module#id | SccProjectCustomModule#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1165,7 +1167,7 @@ public readonly project: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/scc_project_custom_module#project SccProjectCustomModule#project}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/scc_project_custom_module#project | SccProjectCustomModule#project}.
 
 ---
 
@@ -1179,7 +1181,7 @@ public readonly timeouts: SccProjectCustomModuleTimeouts;
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/scc_project_custom_module#timeouts SccProjectCustomModule#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/scc_project_custom_module#timeouts | SccProjectCustomModule#timeouts}
 
 ---
 
@@ -1216,7 +1218,7 @@ public readonly predicate: SccProjectCustomModuleCustomConfigPredicate;
 
 predicate block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/scc_project_custom_module#predicate SccProjectCustomModule#predicate}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/scc_project_custom_module#predicate | SccProjectCustomModule#predicate}
 
 ---
 
@@ -1233,7 +1235,7 @@ An explanation of the recommended steps that security teams can take to resolve 
 This explanation is returned with each finding generated by
 this module in the nextSteps property of the finding JSON.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/scc_project_custom_module#recommendation SccProjectCustomModule#recommendation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/scc_project_custom_module#recommendation | SccProjectCustomModule#recommendation}
 
 ---
 
@@ -1247,7 +1249,7 @@ public readonly resourceSelector: SccProjectCustomModuleCustomConfigResourceSele
 
 resource_selector block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/scc_project_custom_module#resource_selector SccProjectCustomModule#resource_selector}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/scc_project_custom_module#resource_selector | SccProjectCustomModule#resource_selector}
 
 ---
 
@@ -1261,7 +1263,7 @@ public readonly severity: string;
 
 The severity to assign to findings generated by the module. Possible values: ["CRITICAL", "HIGH", "MEDIUM", "LOW"].
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/scc_project_custom_module#severity SccProjectCustomModule#severity}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/scc_project_custom_module#severity | SccProjectCustomModule#severity}
 
 ---
 
@@ -1275,7 +1277,7 @@ public readonly customOutput: SccProjectCustomModuleCustomConfigCustomOutput;
 
 custom_output block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/scc_project_custom_module#custom_output SccProjectCustomModule#custom_output}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/scc_project_custom_module#custom_output | SccProjectCustomModule#custom_output}
 
 ---
 
@@ -1292,7 +1294,7 @@ Text that describes the vulnerability or misconfiguration that the custom module
 This explanation is returned with each finding instance to
 help investigators understand the detected issue. The text must be enclosed in quotation marks.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/scc_project_custom_module#description SccProjectCustomModule#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/scc_project_custom_module#description | SccProjectCustomModule#description}
 
 ---
 
@@ -1324,7 +1326,7 @@ public readonly properties: IResolvable | SccProjectCustomModuleCustomConfigCust
 
 properties block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/scc_project_custom_module#properties SccProjectCustomModule#properties}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/scc_project_custom_module#properties | SccProjectCustomModule#properties}
 
 ---
 
@@ -1357,7 +1359,7 @@ public readonly name: string;
 
 Name of the property for the custom output.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/scc_project_custom_module#name SccProjectCustomModule#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/scc_project_custom_module#name | SccProjectCustomModule#name}
 
 ---
 
@@ -1371,7 +1373,7 @@ public readonly valueExpression: SccProjectCustomModuleCustomConfigCustomOutputP
 
 value_expression block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/scc_project_custom_module#value_expression SccProjectCustomModule#value_expression}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/scc_project_custom_module#value_expression | SccProjectCustomModule#value_expression}
 
 ---
 
@@ -1406,7 +1408,7 @@ public readonly expression: string;
 
 Textual representation of an expression in Common Expression Language syntax.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/scc_project_custom_module#expression SccProjectCustomModule#expression}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/scc_project_custom_module#expression | SccProjectCustomModule#expression}
 
 ---
 
@@ -1423,7 +1425,7 @@ Description of the expression.
 This is a longer text which describes the
 expression, e.g. when hovered over it in a UI.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/scc_project_custom_module#description SccProjectCustomModule#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/scc_project_custom_module#description | SccProjectCustomModule#description}
 
 ---
 
@@ -1437,7 +1439,7 @@ public readonly location: string;
 
 String indicating the location of the expression for error reporting, e.g. a file name and a position in the file.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/scc_project_custom_module#location SccProjectCustomModule#location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/scc_project_custom_module#location | SccProjectCustomModule#location}
 
 ---
 
@@ -1451,7 +1453,7 @@ public readonly title: string;
 
 Title for the expression, i.e. a short string describing its purpose. This can be used e.g. in UIs which allow to enter the expression.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/scc_project_custom_module#title SccProjectCustomModule#title}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/scc_project_custom_module#title | SccProjectCustomModule#title}
 
 ---
 
@@ -1486,7 +1488,7 @@ public readonly expression: string;
 
 Textual representation of an expression in Common Expression Language syntax.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/scc_project_custom_module#expression SccProjectCustomModule#expression}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/scc_project_custom_module#expression | SccProjectCustomModule#expression}
 
 ---
 
@@ -1503,7 +1505,7 @@ Description of the expression.
 This is a longer text which describes the
 expression, e.g. when hovered over it in a UI.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/scc_project_custom_module#description SccProjectCustomModule#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/scc_project_custom_module#description | SccProjectCustomModule#description}
 
 ---
 
@@ -1517,7 +1519,7 @@ public readonly location: string;
 
 String indicating the location of the expression for error reporting, e.g. a file name and a position in the file.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/scc_project_custom_module#location SccProjectCustomModule#location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/scc_project_custom_module#location | SccProjectCustomModule#location}
 
 ---
 
@@ -1531,7 +1533,7 @@ public readonly title: string;
 
 Title for the expression, i.e. a short string describing its purpose. This can be used e.g. in UIs which allow to enter the expression.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/scc_project_custom_module#title SccProjectCustomModule#title}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/scc_project_custom_module#title | SccProjectCustomModule#title}
 
 ---
 
@@ -1563,7 +1565,7 @@ public readonly resourceTypes: string[];
 
 The resource types to run the detector on.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/scc_project_custom_module#resource_types SccProjectCustomModule#resource_types}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/scc_project_custom_module#resource_types | SccProjectCustomModule#resource_types}
 
 ---
 
@@ -1581,9 +1583,9 @@ const sccProjectCustomModuleTimeouts: sccProjectCustomModule.SccProjectCustomMod
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-google.sccProjectCustomModule.SccProjectCustomModuleTimeouts.property.create">create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/scc_project_custom_module#create SccProjectCustomModule#create}. |
-| <code><a href="#@cdktn/provider-google.sccProjectCustomModule.SccProjectCustomModuleTimeouts.property.delete">delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/scc_project_custom_module#delete SccProjectCustomModule#delete}. |
-| <code><a href="#@cdktn/provider-google.sccProjectCustomModule.SccProjectCustomModuleTimeouts.property.update">update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/scc_project_custom_module#update SccProjectCustomModule#update}. |
+| <code><a href="#@cdktn/provider-google.sccProjectCustomModule.SccProjectCustomModuleTimeouts.property.create">create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/scc_project_custom_module#create \| SccProjectCustomModule#create}. |
+| <code><a href="#@cdktn/provider-google.sccProjectCustomModule.SccProjectCustomModuleTimeouts.property.delete">delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/scc_project_custom_module#delete \| SccProjectCustomModule#delete}. |
+| <code><a href="#@cdktn/provider-google.sccProjectCustomModule.SccProjectCustomModuleTimeouts.property.update">update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/scc_project_custom_module#update \| SccProjectCustomModule#update}. |
 
 ---
 
@@ -1595,7 +1597,7 @@ public readonly create: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/scc_project_custom_module#create SccProjectCustomModule#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/scc_project_custom_module#create | SccProjectCustomModule#create}.
 
 ---
 
@@ -1607,7 +1609,7 @@ public readonly delete: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/scc_project_custom_module#delete SccProjectCustomModule#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/scc_project_custom_module#delete | SccProjectCustomModule#delete}.
 
 ---
 
@@ -1619,13 +1621,15 @@ public readonly update: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/scc_project_custom_module#update SccProjectCustomModule#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/scc_project_custom_module#update | SccProjectCustomModule#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### SccProjectCustomModuleCustomConfigCustomOutputOutputReference <a name="SccProjectCustomModuleCustomConfigCustomOutputOutputReference" id="@cdktn/provider-google.sccProjectCustomModule.SccProjectCustomModuleCustomConfigCustomOutputOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.sccProjectCustomModule.SccProjectCustomModuleCustomConfigCustomOutputOutputReference.Initializer"></a>
 
@@ -1918,6 +1922,8 @@ public readonly internalValue: SccProjectCustomModuleCustomConfigCustomOutput;
 
 ### SccProjectCustomModuleCustomConfigCustomOutputPropertiesList <a name="SccProjectCustomModuleCustomConfigCustomOutputPropertiesList" id="@cdktn/provider-google.sccProjectCustomModule.SccProjectCustomModuleCustomConfigCustomOutputPropertiesList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.sccProjectCustomModule.SccProjectCustomModuleCustomConfigCustomOutputPropertiesList.Initializer"></a>
 
 ```typescript
@@ -2077,6 +2083,8 @@ public readonly internalValue: IResolvable | SccProjectCustomModuleCustomConfigC
 
 
 ### SccProjectCustomModuleCustomConfigCustomOutputPropertiesOutputReference <a name="SccProjectCustomModuleCustomConfigCustomOutputPropertiesOutputReference" id="@cdktn/provider-google.sccProjectCustomModule.SccProjectCustomModuleCustomConfigCustomOutputPropertiesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.sccProjectCustomModule.SccProjectCustomModuleCustomConfigCustomOutputPropertiesOutputReference.Initializer"></a>
 
@@ -2415,6 +2423,8 @@ public readonly internalValue: IResolvable | SccProjectCustomModuleCustomConfigC
 
 
 ### SccProjectCustomModuleCustomConfigOutputReference <a name="SccProjectCustomModuleCustomConfigOutputReference" id="@cdktn/provider-google.sccProjectCustomModule.SccProjectCustomModuleCustomConfigOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.sccProjectCustomModule.SccProjectCustomModuleCustomConfigOutputReference.Initializer"></a>
 
@@ -2850,6 +2860,8 @@ public readonly internalValue: SccProjectCustomModuleCustomConfig;
 
 ### SccProjectCustomModuleCustomConfigPredicateOutputReference <a name="SccProjectCustomModuleCustomConfigPredicateOutputReference" id="@cdktn/provider-google.sccProjectCustomModule.SccProjectCustomModuleCustomConfigPredicateOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.sccProjectCustomModule.SccProjectCustomModuleCustomConfigPredicateOutputReference.Initializer"></a>
 
 ```typescript
@@ -3208,6 +3220,8 @@ public readonly internalValue: SccProjectCustomModuleCustomConfigPredicate;
 
 ### SccProjectCustomModuleCustomConfigResourceSelectorOutputReference <a name="SccProjectCustomModuleCustomConfigResourceSelectorOutputReference" id="@cdktn/provider-google.sccProjectCustomModule.SccProjectCustomModuleCustomConfigResourceSelectorOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.sccProjectCustomModule.SccProjectCustomModuleCustomConfigResourceSelectorOutputReference.Initializer"></a>
 
 ```typescript
@@ -3478,6 +3492,8 @@ public readonly internalValue: SccProjectCustomModuleCustomConfigResourceSelecto
 
 
 ### SccProjectCustomModuleTimeoutsOutputReference <a name="SccProjectCustomModuleTimeoutsOutputReference" id="@cdktn/provider-google.sccProjectCustomModule.SccProjectCustomModuleTimeoutsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.sccProjectCustomModule.SccProjectCustomModuleTimeoutsOutputReference.Initializer"></a>
 

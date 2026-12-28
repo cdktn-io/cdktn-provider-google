@@ -4,7 +4,9 @@
 
 ### ApigeeFlowhook <a name="ApigeeFlowhook" id="@cdktn/provider-google.apigeeFlowhook.ApigeeFlowhook"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_flowhook google_apigee_flowhook}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_flowhook | google_apigee_flowhook}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.apigeeFlowhook.ApigeeFlowhook.Initializer"></a>
 
@@ -572,7 +574,7 @@ The construct id used in the generated config for the ApigeeFlowhook to import.
 
 The id of the existing ApigeeFlowhook that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_flowhook#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_flowhook#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1010,7 +1012,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/apigee/v23/apigeeflowhook"
 | <code><a href="#@cdktn/provider-google.apigeeFlowhook.ApigeeFlowhookConfig.property.continueOnError">ContinueOnError</a></code> | <code>interface{}</code> | Flag that specifies whether execution should continue if the flow hook throws an exception. |
 | <code><a href="#@cdktn/provider-google.apigeeFlowhook.ApigeeFlowhookConfig.property.deletionPolicy">DeletionPolicy</a></code> | <code>*string</code> | Whether Terraform will be prevented from destroying the instance. |
 | <code><a href="#@cdktn/provider-google.apigeeFlowhook.ApigeeFlowhookConfig.property.description">Description</a></code> | <code>*string</code> | Description of the flow hook. |
-| <code><a href="#@cdktn/provider-google.apigeeFlowhook.ApigeeFlowhookConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_flowhook#id ApigeeFlowhook#id}. |
+| <code><a href="#@cdktn/provider-google.apigeeFlowhook.ApigeeFlowhookConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_flowhook#id \| ApigeeFlowhook#id}. |
 | <code><a href="#@cdktn/provider-google.apigeeFlowhook.ApigeeFlowhookConfig.property.timeouts">Timeouts</a></code> | <code><a href="#@cdktn/provider-google.apigeeFlowhook.ApigeeFlowhookTimeouts">ApigeeFlowhookTimeouts</a></code> | timeouts block. |
 
 ---
@@ -1095,7 +1097,7 @@ Environment *string
 
 The resource ID of the environment.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_flowhook#environment ApigeeFlowhook#environment}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_flowhook#environment | ApigeeFlowhook#environment}
 
 ---
 
@@ -1111,7 +1113,7 @@ Where in the API call flow the flow hook is invoked.
 
 Must be one of PreProxyFlowHook, PostProxyFlowHook, PreTargetFlowHook, or PostTargetFlowHook.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_flowhook#flow_hook_point ApigeeFlowhook#flow_hook_point}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_flowhook#flow_hook_point | ApigeeFlowhook#flow_hook_point}
 
 ---
 
@@ -1125,7 +1127,7 @@ OrgId *string
 
 The Apigee Organization associated with the environment.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_flowhook#org_id ApigeeFlowhook#org_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_flowhook#org_id | ApigeeFlowhook#org_id}
 
 ---
 
@@ -1139,7 +1141,7 @@ Sharedflow *string
 
 Id of the Sharedflow attaching to a flowhook point.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_flowhook#sharedflow ApigeeFlowhook#sharedflow}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_flowhook#sharedflow | ApigeeFlowhook#sharedflow}
 
 ---
 
@@ -1155,7 +1157,7 @@ Flag that specifies whether execution should continue if the flow hook throws an
 
 Set to true to continue execution. Set to false to stop execution if the flow hook throws an exception. Defaults to true.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_flowhook#continue_on_error ApigeeFlowhook#continue_on_error}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_flowhook#continue_on_error | ApigeeFlowhook#continue_on_error}
 
 ---
 
@@ -1176,7 +1178,7 @@ When set to "ABANDON", the command will remove the resource from Terraform
 management without updating or deleting the resource in the API.
 When set to "DELETE", deleting the resource is allowed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_flowhook#deletion_policy ApigeeFlowhook#deletion_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_flowhook#deletion_policy | ApigeeFlowhook#deletion_policy}
 
 ---
 
@@ -1190,7 +1192,7 @@ Description *string
 
 Description of the flow hook.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_flowhook#description ApigeeFlowhook#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_flowhook#description | ApigeeFlowhook#description}
 
 ---
 
@@ -1202,7 +1204,7 @@ Id *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_flowhook#id ApigeeFlowhook#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_flowhook#id | ApigeeFlowhook#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1219,7 +1221,7 @@ Timeouts ApigeeFlowhookTimeouts
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_flowhook#timeouts ApigeeFlowhook#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_flowhook#timeouts | ApigeeFlowhook#timeouts}
 
 ---
 
@@ -1240,8 +1242,8 @@ import "github.com/cdktn-io/cdktn-provider-google-go/apigee/v23/apigeeflowhook"
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-google.apigeeFlowhook.ApigeeFlowhookTimeouts.property.create">Create</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_flowhook#create ApigeeFlowhook#create}. |
-| <code><a href="#@cdktn/provider-google.apigeeFlowhook.ApigeeFlowhookTimeouts.property.delete">Delete</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_flowhook#delete ApigeeFlowhook#delete}. |
+| <code><a href="#@cdktn/provider-google.apigeeFlowhook.ApigeeFlowhookTimeouts.property.create">Create</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_flowhook#create \| ApigeeFlowhook#create}. |
+| <code><a href="#@cdktn/provider-google.apigeeFlowhook.ApigeeFlowhookTimeouts.property.delete">Delete</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_flowhook#delete \| ApigeeFlowhook#delete}. |
 
 ---
 
@@ -1253,7 +1255,7 @@ Create *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_flowhook#create ApigeeFlowhook#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_flowhook#create | ApigeeFlowhook#create}.
 
 ---
 
@@ -1265,13 +1267,15 @@ Delete *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_flowhook#delete ApigeeFlowhook#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_flowhook#delete | ApigeeFlowhook#delete}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### ApigeeFlowhookTimeoutsOutputReference <a name="ApigeeFlowhookTimeoutsOutputReference" id="@cdktn/provider-google.apigeeFlowhook.ApigeeFlowhookTimeoutsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.apigeeFlowhook.ApigeeFlowhookTimeoutsOutputReference.Initializer"></a>
 

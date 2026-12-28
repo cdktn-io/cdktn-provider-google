@@ -4,7 +4,9 @@
 
 ### ComputeNetworkFirewallPolicyIamPolicy <a name="ComputeNetworkFirewallPolicyIamPolicy" id="@cdktn/provider-google.computeNetworkFirewallPolicyIamPolicy.ComputeNetworkFirewallPolicyIamPolicy"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_network_firewall_policy_iam_policy google_compute_network_firewall_policy_iam_policy}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_network_firewall_policy_iam_policy | google_compute_network_firewall_policy_iam_policy}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.computeNetworkFirewallPolicyIamPolicy.ComputeNetworkFirewallPolicyIamPolicy.Initializer"></a>
 
@@ -39,10 +41,10 @@ computeNetworkFirewallPolicyIamPolicy.ComputeNetworkFirewallPolicyIamPolicy(
 | <code><a href="#@cdktn/provider-google.computeNetworkFirewallPolicyIamPolicy.ComputeNetworkFirewallPolicyIamPolicy.Initializer.parameter.lifecycle">lifecycle</a></code> | <code>cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google.computeNetworkFirewallPolicyIamPolicy.ComputeNetworkFirewallPolicyIamPolicy.Initializer.parameter.provider">provider</a></code> | <code>cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google.computeNetworkFirewallPolicyIamPolicy.ComputeNetworkFirewallPolicyIamPolicy.Initializer.parameter.provisioners">provisioners</a></code> | <code>typing.List[cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-google.computeNetworkFirewallPolicyIamPolicy.ComputeNetworkFirewallPolicyIamPolicy.Initializer.parameter.name">name</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_network_firewall_policy_iam_policy#name ComputeNetworkFirewallPolicyIamPolicy#name}. |
-| <code><a href="#@cdktn/provider-google.computeNetworkFirewallPolicyIamPolicy.ComputeNetworkFirewallPolicyIamPolicy.Initializer.parameter.policyData">policy_data</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_network_firewall_policy_iam_policy#policy_data ComputeNetworkFirewallPolicyIamPolicy#policy_data}. |
-| <code><a href="#@cdktn/provider-google.computeNetworkFirewallPolicyIamPolicy.ComputeNetworkFirewallPolicyIamPolicy.Initializer.parameter.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_network_firewall_policy_iam_policy#id ComputeNetworkFirewallPolicyIamPolicy#id}. |
-| <code><a href="#@cdktn/provider-google.computeNetworkFirewallPolicyIamPolicy.ComputeNetworkFirewallPolicyIamPolicy.Initializer.parameter.project">project</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_network_firewall_policy_iam_policy#project ComputeNetworkFirewallPolicyIamPolicy#project}. |
+| <code><a href="#@cdktn/provider-google.computeNetworkFirewallPolicyIamPolicy.ComputeNetworkFirewallPolicyIamPolicy.Initializer.parameter.name">name</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_network_firewall_policy_iam_policy#name \| ComputeNetworkFirewallPolicyIamPolicy#name}. |
+| <code><a href="#@cdktn/provider-google.computeNetworkFirewallPolicyIamPolicy.ComputeNetworkFirewallPolicyIamPolicy.Initializer.parameter.policyData">policy_data</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_network_firewall_policy_iam_policy#policy_data \| ComputeNetworkFirewallPolicyIamPolicy#policy_data}. |
+| <code><a href="#@cdktn/provider-google.computeNetworkFirewallPolicyIamPolicy.ComputeNetworkFirewallPolicyIamPolicy.Initializer.parameter.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_network_firewall_policy_iam_policy#id \| ComputeNetworkFirewallPolicyIamPolicy#id}. |
+| <code><a href="#@cdktn/provider-google.computeNetworkFirewallPolicyIamPolicy.ComputeNetworkFirewallPolicyIamPolicy.Initializer.parameter.project">project</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_network_firewall_policy_iam_policy#project \| ComputeNetworkFirewallPolicyIamPolicy#project}. |
 
 ---
 
@@ -110,7 +112,7 @@ Must be unique amongst siblings in the same scope
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_network_firewall_policy_iam_policy#name ComputeNetworkFirewallPolicyIamPolicy#name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_network_firewall_policy_iam_policy#name | ComputeNetworkFirewallPolicyIamPolicy#name}.
 
 ---
 
@@ -118,7 +120,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_network_firewall_policy_iam_policy#policy_data ComputeNetworkFirewallPolicyIamPolicy#policy_data}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_network_firewall_policy_iam_policy#policy_data | ComputeNetworkFirewallPolicyIamPolicy#policy_data}.
 
 ---
 
@@ -126,7 +128,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_network_firewall_policy_iam_policy#id ComputeNetworkFirewallPolicyIamPolicy#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_network_firewall_policy_iam_policy#id | ComputeNetworkFirewallPolicyIamPolicy#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -137,7 +139,7 @@ If you experience problems setting this value it might not be settable. Please t
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_network_firewall_policy_iam_policy#project ComputeNetworkFirewallPolicyIamPolicy#project}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_network_firewall_policy_iam_policy#project | ComputeNetworkFirewallPolicyIamPolicy#project}.
 
 ---
 
@@ -687,7 +689,7 @@ The construct id used in the generated config for the ComputeNetworkFirewallPoli
 
 The id of the existing ComputeNetworkFirewallPolicyIamPolicy that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_network_firewall_policy_iam_policy#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_network_firewall_policy_iam_policy#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1014,10 +1016,10 @@ computeNetworkFirewallPolicyIamPolicy.ComputeNetworkFirewallPolicyIamPolicyConfi
 | <code><a href="#@cdktn/provider-google.computeNetworkFirewallPolicyIamPolicy.ComputeNetworkFirewallPolicyIamPolicyConfig.property.lifecycle">lifecycle</a></code> | <code>cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google.computeNetworkFirewallPolicyIamPolicy.ComputeNetworkFirewallPolicyIamPolicyConfig.property.provider">provider</a></code> | <code>cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google.computeNetworkFirewallPolicyIamPolicy.ComputeNetworkFirewallPolicyIamPolicyConfig.property.provisioners">provisioners</a></code> | <code>typing.List[cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-google.computeNetworkFirewallPolicyIamPolicy.ComputeNetworkFirewallPolicyIamPolicyConfig.property.name">name</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_network_firewall_policy_iam_policy#name ComputeNetworkFirewallPolicyIamPolicy#name}. |
-| <code><a href="#@cdktn/provider-google.computeNetworkFirewallPolicyIamPolicy.ComputeNetworkFirewallPolicyIamPolicyConfig.property.policyData">policy_data</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_network_firewall_policy_iam_policy#policy_data ComputeNetworkFirewallPolicyIamPolicy#policy_data}. |
-| <code><a href="#@cdktn/provider-google.computeNetworkFirewallPolicyIamPolicy.ComputeNetworkFirewallPolicyIamPolicyConfig.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_network_firewall_policy_iam_policy#id ComputeNetworkFirewallPolicyIamPolicy#id}. |
-| <code><a href="#@cdktn/provider-google.computeNetworkFirewallPolicyIamPolicy.ComputeNetworkFirewallPolicyIamPolicyConfig.property.project">project</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_network_firewall_policy_iam_policy#project ComputeNetworkFirewallPolicyIamPolicy#project}. |
+| <code><a href="#@cdktn/provider-google.computeNetworkFirewallPolicyIamPolicy.ComputeNetworkFirewallPolicyIamPolicyConfig.property.name">name</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_network_firewall_policy_iam_policy#name \| ComputeNetworkFirewallPolicyIamPolicy#name}. |
+| <code><a href="#@cdktn/provider-google.computeNetworkFirewallPolicyIamPolicy.ComputeNetworkFirewallPolicyIamPolicyConfig.property.policyData">policy_data</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_network_firewall_policy_iam_policy#policy_data \| ComputeNetworkFirewallPolicyIamPolicy#policy_data}. |
+| <code><a href="#@cdktn/provider-google.computeNetworkFirewallPolicyIamPolicy.ComputeNetworkFirewallPolicyIamPolicyConfig.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_network_firewall_policy_iam_policy#id \| ComputeNetworkFirewallPolicyIamPolicy#id}. |
+| <code><a href="#@cdktn/provider-google.computeNetworkFirewallPolicyIamPolicy.ComputeNetworkFirewallPolicyIamPolicyConfig.property.project">project</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_network_firewall_policy_iam_policy#project \| ComputeNetworkFirewallPolicyIamPolicy#project}. |
 
 ---
 
@@ -1099,7 +1101,7 @@ name: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_network_firewall_policy_iam_policy#name ComputeNetworkFirewallPolicyIamPolicy#name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_network_firewall_policy_iam_policy#name | ComputeNetworkFirewallPolicyIamPolicy#name}.
 
 ---
 
@@ -1111,7 +1113,7 @@ policy_data: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_network_firewall_policy_iam_policy#policy_data ComputeNetworkFirewallPolicyIamPolicy#policy_data}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_network_firewall_policy_iam_policy#policy_data | ComputeNetworkFirewallPolicyIamPolicy#policy_data}.
 
 ---
 
@@ -1123,7 +1125,7 @@ id: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_network_firewall_policy_iam_policy#id ComputeNetworkFirewallPolicyIamPolicy#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_network_firewall_policy_iam_policy#id | ComputeNetworkFirewallPolicyIamPolicy#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1138,7 +1140,7 @@ project: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_network_firewall_policy_iam_policy#project ComputeNetworkFirewallPolicyIamPolicy#project}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_network_firewall_policy_iam_policy#project | ComputeNetworkFirewallPolicyIamPolicy#project}.
 
 ---
 

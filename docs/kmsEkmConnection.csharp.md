@@ -4,7 +4,9 @@
 
 ### KmsEkmConnection <a name="KmsEkmConnection" id="@cdktn/provider-google.kmsEkmConnection.KmsEkmConnection"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_ekm_connection google_kms_ekm_connection}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_ekm_connection | google_kms_ekm_connection}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.kmsEkmConnection.KmsEkmConnection.Initializer"></a>
 
@@ -592,7 +594,7 @@ The construct id used in the generated config for the KmsEkmConnection to import
 
 The id of the existing KmsEkmConnection that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_ekm_connection#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_ekm_connection#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1039,9 +1041,9 @@ new KmsEkmConnectionConfig {
 | <code><a href="#@cdktn/provider-google.kmsEkmConnection.KmsEkmConnectionConfig.property.serviceResolvers">ServiceResolvers</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-google.kmsEkmConnection.KmsEkmConnectionServiceResolvers">KmsEkmConnectionServiceResolvers</a>[]</code> | service_resolvers block. |
 | <code><a href="#@cdktn/provider-google.kmsEkmConnection.KmsEkmConnectionConfig.property.cryptoSpacePath">CryptoSpacePath</a></code> | <code>string</code> | Optional. |
 | <code><a href="#@cdktn/provider-google.kmsEkmConnection.KmsEkmConnectionConfig.property.etag">Etag</a></code> | <code>string</code> | Optional. Etag of the currently stored EkmConnection. |
-| <code><a href="#@cdktn/provider-google.kmsEkmConnection.KmsEkmConnectionConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_ekm_connection#id KmsEkmConnection#id}. |
+| <code><a href="#@cdktn/provider-google.kmsEkmConnection.KmsEkmConnectionConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_ekm_connection#id \| KmsEkmConnection#id}. |
 | <code><a href="#@cdktn/provider-google.kmsEkmConnection.KmsEkmConnectionConfig.property.keyManagementMode">KeyManagementMode</a></code> | <code>string</code> | Optional. |
-| <code><a href="#@cdktn/provider-google.kmsEkmConnection.KmsEkmConnectionConfig.property.project">Project</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_ekm_connection#project KmsEkmConnection#project}. |
+| <code><a href="#@cdktn/provider-google.kmsEkmConnection.KmsEkmConnectionConfig.property.project">Project</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_ekm_connection#project \| KmsEkmConnection#project}. |
 | <code><a href="#@cdktn/provider-google.kmsEkmConnection.KmsEkmConnectionConfig.property.timeouts">Timeouts</a></code> | <code><a href="#@cdktn/provider-google.kmsEkmConnection.KmsEkmConnectionTimeouts">KmsEkmConnectionTimeouts</a></code> | timeouts block. |
 
 ---
@@ -1126,7 +1128,7 @@ public string Location { get; set; }
 
 The location for the EkmConnection. A full list of valid locations can be found by running 'gcloud kms locations list'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_ekm_connection#location KmsEkmConnection#location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_ekm_connection#location | KmsEkmConnection#location}
 
 ---
 
@@ -1140,7 +1142,7 @@ public string Name { get; set; }
 
 The resource name for the EkmConnection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_ekm_connection#name KmsEkmConnection#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_ekm_connection#name | KmsEkmConnection#name}
 
 ---
 
@@ -1154,7 +1156,7 @@ public IResolvable|KmsEkmConnectionServiceResolvers[] ServiceResolvers { get; se
 
 service_resolvers block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_ekm_connection#service_resolvers KmsEkmConnection#service_resolvers}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_ekm_connection#service_resolvers | KmsEkmConnection#service_resolvers}
 
 ---
 
@@ -1170,7 +1172,7 @@ Optional.
 
 Identifies the EKM Crypto Space that this EkmConnection maps to. Note: This field is required if KeyManagementMode is CLOUD_KMS.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_ekm_connection#crypto_space_path KmsEkmConnection#crypto_space_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_ekm_connection#crypto_space_path | KmsEkmConnection#crypto_space_path}
 
 ---
 
@@ -1184,7 +1186,7 @@ public string Etag { get; set; }
 
 Optional. Etag of the currently stored EkmConnection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_ekm_connection#etag KmsEkmConnection#etag}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_ekm_connection#etag | KmsEkmConnection#etag}
 
 ---
 
@@ -1196,7 +1198,7 @@ public string Id { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_ekm_connection#id KmsEkmConnection#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_ekm_connection#id | KmsEkmConnection#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1215,7 +1217,7 @@ Optional.
 
 Describes who can perform control plane operations on the EKM. If unset, this defaults to MANUAL Default value: "MANUAL" Possible values: ["MANUAL", "CLOUD_KMS"]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_ekm_connection#key_management_mode KmsEkmConnection#key_management_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_ekm_connection#key_management_mode | KmsEkmConnection#key_management_mode}
 
 ---
 
@@ -1227,7 +1229,7 @@ public string Project { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_ekm_connection#project KmsEkmConnection#project}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_ekm_connection#project | KmsEkmConnection#project}.
 
 ---
 
@@ -1241,7 +1243,7 @@ public KmsEkmConnectionTimeouts Timeouts { get; set; }
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_ekm_connection#timeouts KmsEkmConnection#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_ekm_connection#timeouts | KmsEkmConnection#timeouts}
 
 ---
 
@@ -1281,7 +1283,7 @@ public string Hostname { get; set; }
 
 Required. The hostname of the EKM replica used at TLS and HTTP layers.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_ekm_connection#hostname KmsEkmConnection#hostname}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_ekm_connection#hostname | KmsEkmConnection#hostname}
 
 ---
 
@@ -1295,7 +1297,7 @@ public IResolvable|KmsEkmConnectionServiceResolversServerCertificates[] ServerCe
 
 server_certificates block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_ekm_connection#server_certificates KmsEkmConnection#server_certificates}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_ekm_connection#server_certificates | KmsEkmConnection#server_certificates}
 
 ---
 
@@ -1311,7 +1313,7 @@ Required.
 
 The resource name of the Service Directory service pointing to an EKM replica, in the format projects/* /locations/* /namespaces/* /services/*
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_ekm_connection#service_directory_service KmsEkmConnection#service_directory_service}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_ekm_connection#service_directory_service | KmsEkmConnection#service_directory_service}
 
 Note: The above comment contained a comment block ending sequence (* followed by /). We have introduced a space between to prevent syntax errors. Please ignore the space.
 
@@ -1329,7 +1331,7 @@ Optional.
 
 The filter applied to the endpoints of the resolved service. If no filter is specified, all endpoints will be considered. An endpoint will be chosen arbitrarily from the filtered list for each request. For endpoint filter syntax and examples, see https://cloud.google.com/service-directory/docs/reference/rpc/google.cloud.servicedirectory.v1#resolveservicerequest.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_ekm_connection#endpoint_filter KmsEkmConnection#endpoint_filter}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_ekm_connection#endpoint_filter | KmsEkmConnection#endpoint_filter}
 
 ---
 
@@ -1365,7 +1367,7 @@ public string RawDer { get; set; }
 
 Required. The raw certificate bytes in DER format. A base64-encoded string.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_ekm_connection#raw_der KmsEkmConnection#raw_der}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_ekm_connection#raw_der | KmsEkmConnection#raw_der}
 
 ---
 
@@ -1379,7 +1381,7 @@ public string[] SubjectAlternativeDnsNames { get; set; }
 
 Output only. The subject Alternative DNS names. Only present if parsed is true.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_ekm_connection#subject_alternative_dns_names KmsEkmConnection#subject_alternative_dns_names}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_ekm_connection#subject_alternative_dns_names | KmsEkmConnection#subject_alternative_dns_names}
 
 ---
 
@@ -1401,9 +1403,9 @@ new KmsEkmConnectionTimeouts {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-google.kmsEkmConnection.KmsEkmConnectionTimeouts.property.create">Create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_ekm_connection#create KmsEkmConnection#create}. |
-| <code><a href="#@cdktn/provider-google.kmsEkmConnection.KmsEkmConnectionTimeouts.property.delete">Delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_ekm_connection#delete KmsEkmConnection#delete}. |
-| <code><a href="#@cdktn/provider-google.kmsEkmConnection.KmsEkmConnectionTimeouts.property.update">Update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_ekm_connection#update KmsEkmConnection#update}. |
+| <code><a href="#@cdktn/provider-google.kmsEkmConnection.KmsEkmConnectionTimeouts.property.create">Create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_ekm_connection#create \| KmsEkmConnection#create}. |
+| <code><a href="#@cdktn/provider-google.kmsEkmConnection.KmsEkmConnectionTimeouts.property.delete">Delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_ekm_connection#delete \| KmsEkmConnection#delete}. |
+| <code><a href="#@cdktn/provider-google.kmsEkmConnection.KmsEkmConnectionTimeouts.property.update">Update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_ekm_connection#update \| KmsEkmConnection#update}. |
 
 ---
 
@@ -1415,7 +1417,7 @@ public string Create { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_ekm_connection#create KmsEkmConnection#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_ekm_connection#create | KmsEkmConnection#create}.
 
 ---
 
@@ -1427,7 +1429,7 @@ public string Delete { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_ekm_connection#delete KmsEkmConnection#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_ekm_connection#delete | KmsEkmConnection#delete}.
 
 ---
 
@@ -1439,13 +1441,15 @@ public string Update { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_ekm_connection#update KmsEkmConnection#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/kms_ekm_connection#update | KmsEkmConnection#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### KmsEkmConnectionServiceResolversList <a name="KmsEkmConnectionServiceResolversList" id="@cdktn/provider-google.kmsEkmConnection.KmsEkmConnectionServiceResolversList"></a>
+
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.kmsEkmConnection.KmsEkmConnectionServiceResolversList.Initializer"></a>
 
@@ -1606,6 +1610,8 @@ public IResolvable|KmsEkmConnectionServiceResolvers[] InternalValue { get; }
 
 
 ### KmsEkmConnectionServiceResolversOutputReference <a name="KmsEkmConnectionServiceResolversOutputReference" id="@cdktn/provider-google.kmsEkmConnection.KmsEkmConnectionServiceResolversOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.kmsEkmConnection.KmsEkmConnectionServiceResolversOutputReference.Initializer"></a>
 
@@ -1982,6 +1988,8 @@ public IResolvable|KmsEkmConnectionServiceResolvers InternalValue { get; }
 
 ### KmsEkmConnectionServiceResolversServerCertificatesList <a name="KmsEkmConnectionServiceResolversServerCertificatesList" id="@cdktn/provider-google.kmsEkmConnection.KmsEkmConnectionServiceResolversServerCertificatesList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.kmsEkmConnection.KmsEkmConnectionServiceResolversServerCertificatesList.Initializer"></a>
 
 ```csharp
@@ -2141,6 +2149,8 @@ public IResolvable|KmsEkmConnectionServiceResolversServerCertificates[] Internal
 
 
 ### KmsEkmConnectionServiceResolversServerCertificatesOutputReference <a name="KmsEkmConnectionServiceResolversServerCertificatesOutputReference" id="@cdktn/provider-google.kmsEkmConnection.KmsEkmConnectionServiceResolversServerCertificatesOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.kmsEkmConnection.KmsEkmConnectionServiceResolversServerCertificatesOutputReference.Initializer"></a>
 
@@ -2536,6 +2546,8 @@ public IResolvable|KmsEkmConnectionServiceResolversServerCertificates InternalVa
 
 
 ### KmsEkmConnectionTimeoutsOutputReference <a name="KmsEkmConnectionTimeoutsOutputReference" id="@cdktn/provider-google.kmsEkmConnection.KmsEkmConnectionTimeoutsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.kmsEkmConnection.KmsEkmConnectionTimeoutsOutputReference.Initializer"></a>
 

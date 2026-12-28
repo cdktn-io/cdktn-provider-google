@@ -4,7 +4,9 @@
 
 ### DataGoogleCloudRunV2Job <a name="DataGoogleCloudRunV2Job" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2Job"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/cloud_run_v2_job google_cloud_run_v2_job}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/cloud_run_v2_job | google_cloud_run_v2_job}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2Job.Initializer"></a>
 
@@ -38,9 +40,9 @@ DataGoogleCloudRunV2Job.Builder.create(Construct scope, java.lang.String id)
 | <code><a href="#@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2Job.Initializer.parameter.provider">provider</a></code> | <code>io.cdktn.cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2Job.Initializer.parameter.provisioners">provisioners</a></code> | <code>java.util.List<io.cdktn.cdktn.FileProvisioner\|io.cdktn.cdktn.LocalExecProvisioner\|io.cdktn.cdktn.RemoteExecProvisioner></code> | *No description.* |
 | <code><a href="#@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2Job.Initializer.parameter.name">name</a></code> | <code>java.lang.String</code> | Name of the Job. |
-| <code><a href="#@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2Job.Initializer.parameter.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/cloud_run_v2_job#id DataGoogleCloudRunV2Job#id}. |
+| <code><a href="#@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2Job.Initializer.parameter.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/cloud_run_v2_job#id \| DataGoogleCloudRunV2Job#id}. |
 | <code><a href="#@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2Job.Initializer.parameter.location">location</a></code> | <code>java.lang.String</code> | The location of the cloud run job. |
-| <code><a href="#@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2Job.Initializer.parameter.project">project</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/cloud_run_v2_job#project DataGoogleCloudRunV2Job#project}. |
+| <code><a href="#@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2Job.Initializer.parameter.project">project</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/cloud_run_v2_job#project \| DataGoogleCloudRunV2Job#project}. |
 
 ---
 
@@ -110,7 +112,7 @@ Must be unique amongst siblings in the same scope
 
 Name of the Job.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/cloud_run_v2_job#name DataGoogleCloudRunV2Job#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/cloud_run_v2_job#name | DataGoogleCloudRunV2Job#name}
 
 ---
 
@@ -118,7 +120,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/cloud_run_v2_job#id DataGoogleCloudRunV2Job#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/cloud_run_v2_job#id | DataGoogleCloudRunV2Job#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -131,7 +133,7 @@ If you experience problems setting this value it might not be settable. Please t
 
 The location of the cloud run job.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/cloud_run_v2_job#location DataGoogleCloudRunV2Job#location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/cloud_run_v2_job#location | DataGoogleCloudRunV2Job#location}
 
 ---
 
@@ -139,7 +141,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/cloud_run_v2_job#project DataGoogleCloudRunV2Job#project}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/cloud_run_v2_job#project | DataGoogleCloudRunV2Job#project}.
 
 ---
 
@@ -540,7 +542,7 @@ The construct id used in the generated config for the DataGoogleCloudRunV2Job to
 
 The id of the existing DataGoogleCloudRunV2Job that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/cloud_run_v2_job#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/cloud_run_v2_job#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1189,9 +1191,9 @@ DataGoogleCloudRunV2JobConfig.builder()
 | <code><a href="#@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobConfig.property.provider">provider</a></code> | <code>io.cdktn.cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobConfig.property.provisioners">provisioners</a></code> | <code>java.util.List<io.cdktn.cdktn.FileProvisioner\|io.cdktn.cdktn.LocalExecProvisioner\|io.cdktn.cdktn.RemoteExecProvisioner></code> | *No description.* |
 | <code><a href="#@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobConfig.property.name">name</a></code> | <code>java.lang.String</code> | Name of the Job. |
-| <code><a href="#@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobConfig.property.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/cloud_run_v2_job#id DataGoogleCloudRunV2Job#id}. |
+| <code><a href="#@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobConfig.property.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/cloud_run_v2_job#id \| DataGoogleCloudRunV2Job#id}. |
 | <code><a href="#@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobConfig.property.location">location</a></code> | <code>java.lang.String</code> | The location of the cloud run job. |
-| <code><a href="#@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobConfig.property.project">project</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/cloud_run_v2_job#project DataGoogleCloudRunV2Job#project}. |
+| <code><a href="#@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobConfig.property.project">project</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/cloud_run_v2_job#project \| DataGoogleCloudRunV2Job#project}. |
 
 ---
 
@@ -1275,7 +1277,7 @@ public java.lang.String getName();
 
 Name of the Job.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/cloud_run_v2_job#name DataGoogleCloudRunV2Job#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/cloud_run_v2_job#name | DataGoogleCloudRunV2Job#name}
 
 ---
 
@@ -1287,7 +1289,7 @@ public java.lang.String getId();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/cloud_run_v2_job#id DataGoogleCloudRunV2Job#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/cloud_run_v2_job#id | DataGoogleCloudRunV2Job#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1304,7 +1306,7 @@ public java.lang.String getLocation();
 
 The location of the cloud run job.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/cloud_run_v2_job#location DataGoogleCloudRunV2Job#location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/cloud_run_v2_job#location | DataGoogleCloudRunV2Job#location}
 
 ---
 
@@ -1316,7 +1318,7 @@ public java.lang.String getProject();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/cloud_run_v2_job#project DataGoogleCloudRunV2Job#project}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/data-sources/cloud_run_v2_job#project | DataGoogleCloudRunV2Job#project}.
 
 ---
 
@@ -1684,6 +1686,8 @@ DataGoogleCloudRunV2JobTerminalCondition.builder()
 
 ### DataGoogleCloudRunV2JobBinaryAuthorizationList <a name="DataGoogleCloudRunV2JobBinaryAuthorizationList" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobBinaryAuthorizationList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobBinaryAuthorizationList.Initializer"></a>
 
 ```java
@@ -1832,6 +1836,8 @@ public java.lang.String getFqn();
 
 
 ### DataGoogleCloudRunV2JobBinaryAuthorizationOutputReference <a name="DataGoogleCloudRunV2JobBinaryAuthorizationOutputReference" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobBinaryAuthorizationOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobBinaryAuthorizationOutputReference.Initializer"></a>
 
@@ -2133,6 +2139,8 @@ public DataGoogleCloudRunV2JobBinaryAuthorization getInternalValue();
 
 ### DataGoogleCloudRunV2JobConditionsList <a name="DataGoogleCloudRunV2JobConditionsList" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobConditionsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobConditionsList.Initializer"></a>
 
 ```java
@@ -2281,6 +2289,8 @@ public java.lang.String getFqn();
 
 
 ### DataGoogleCloudRunV2JobConditionsOutputReference <a name="DataGoogleCloudRunV2JobConditionsOutputReference" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobConditionsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobConditionsOutputReference.Initializer"></a>
 
@@ -2637,6 +2647,8 @@ public DataGoogleCloudRunV2JobConditions getInternalValue();
 
 ### DataGoogleCloudRunV2JobLatestCreatedExecutionList <a name="DataGoogleCloudRunV2JobLatestCreatedExecutionList" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobLatestCreatedExecutionList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobLatestCreatedExecutionList.Initializer"></a>
 
 ```java
@@ -2785,6 +2797,8 @@ public java.lang.String getFqn();
 
 
 ### DataGoogleCloudRunV2JobLatestCreatedExecutionOutputReference <a name="DataGoogleCloudRunV2JobLatestCreatedExecutionOutputReference" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobLatestCreatedExecutionOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobLatestCreatedExecutionOutputReference.Initializer"></a>
 
@@ -3086,6 +3100,8 @@ public DataGoogleCloudRunV2JobLatestCreatedExecution getInternalValue();
 
 ### DataGoogleCloudRunV2JobTemplateList <a name="DataGoogleCloudRunV2JobTemplateList" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobTemplateList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobTemplateList.Initializer"></a>
 
 ```java
@@ -3234,6 +3250,8 @@ public java.lang.String getFqn();
 
 
 ### DataGoogleCloudRunV2JobTemplateOutputReference <a name="DataGoogleCloudRunV2JobTemplateOutputReference" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobTemplateOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobTemplateOutputReference.Initializer"></a>
 
@@ -3568,6 +3586,8 @@ public DataGoogleCloudRunV2JobTemplate getInternalValue();
 
 ### DataGoogleCloudRunV2JobTemplateTemplateContainersEnvList <a name="DataGoogleCloudRunV2JobTemplateTemplateContainersEnvList" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobTemplateTemplateContainersEnvList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobTemplateTemplateContainersEnvList.Initializer"></a>
 
 ```java
@@ -3716,6 +3736,8 @@ public java.lang.String getFqn();
 
 
 ### DataGoogleCloudRunV2JobTemplateTemplateContainersEnvOutputReference <a name="DataGoogleCloudRunV2JobTemplateTemplateContainersEnvOutputReference" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobTemplateTemplateContainersEnvOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobTemplateTemplateContainersEnvOutputReference.Initializer"></a>
 
@@ -4017,6 +4039,8 @@ public DataGoogleCloudRunV2JobTemplateTemplateContainersEnv getInternalValue();
 
 ### DataGoogleCloudRunV2JobTemplateTemplateContainersEnvValueSourceList <a name="DataGoogleCloudRunV2JobTemplateTemplateContainersEnvValueSourceList" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobTemplateTemplateContainersEnvValueSourceList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobTemplateTemplateContainersEnvValueSourceList.Initializer"></a>
 
 ```java
@@ -4165,6 +4189,8 @@ public java.lang.String getFqn();
 
 
 ### DataGoogleCloudRunV2JobTemplateTemplateContainersEnvValueSourceOutputReference <a name="DataGoogleCloudRunV2JobTemplateTemplateContainersEnvValueSourceOutputReference" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobTemplateTemplateContainersEnvValueSourceOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobTemplateTemplateContainersEnvValueSourceOutputReference.Initializer"></a>
 
@@ -4444,6 +4470,8 @@ public DataGoogleCloudRunV2JobTemplateTemplateContainersEnvValueSource getIntern
 
 ### DataGoogleCloudRunV2JobTemplateTemplateContainersEnvValueSourceSecretKeyRefList <a name="DataGoogleCloudRunV2JobTemplateTemplateContainersEnvValueSourceSecretKeyRefList" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobTemplateTemplateContainersEnvValueSourceSecretKeyRefList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobTemplateTemplateContainersEnvValueSourceSecretKeyRefList.Initializer"></a>
 
 ```java
@@ -4592,6 +4620,8 @@ public java.lang.String getFqn();
 
 
 ### DataGoogleCloudRunV2JobTemplateTemplateContainersEnvValueSourceSecretKeyRefOutputReference <a name="DataGoogleCloudRunV2JobTemplateTemplateContainersEnvValueSourceSecretKeyRefOutputReference" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobTemplateTemplateContainersEnvValueSourceSecretKeyRefOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobTemplateTemplateContainersEnvValueSourceSecretKeyRefOutputReference.Initializer"></a>
 
@@ -4882,6 +4912,8 @@ public DataGoogleCloudRunV2JobTemplateTemplateContainersEnvValueSourceSecretKeyR
 
 ### DataGoogleCloudRunV2JobTemplateTemplateContainersList <a name="DataGoogleCloudRunV2JobTemplateTemplateContainersList" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobTemplateTemplateContainersList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobTemplateTemplateContainersList.Initializer"></a>
 
 ```java
@@ -5030,6 +5062,8 @@ public java.lang.String getFqn();
 
 
 ### DataGoogleCloudRunV2JobTemplateTemplateContainersOutputReference <a name="DataGoogleCloudRunV2JobTemplateTemplateContainersOutputReference" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobTemplateTemplateContainersOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobTemplateTemplateContainersOutputReference.Initializer"></a>
 
@@ -5430,6 +5464,8 @@ public DataGoogleCloudRunV2JobTemplateTemplateContainers getInternalValue();
 
 ### DataGoogleCloudRunV2JobTemplateTemplateContainersPortsList <a name="DataGoogleCloudRunV2JobTemplateTemplateContainersPortsList" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobTemplateTemplateContainersPortsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobTemplateTemplateContainersPortsList.Initializer"></a>
 
 ```java
@@ -5578,6 +5614,8 @@ public java.lang.String getFqn();
 
 
 ### DataGoogleCloudRunV2JobTemplateTemplateContainersPortsOutputReference <a name="DataGoogleCloudRunV2JobTemplateTemplateContainersPortsOutputReference" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobTemplateTemplateContainersPortsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobTemplateTemplateContainersPortsOutputReference.Initializer"></a>
 
@@ -5868,6 +5906,8 @@ public DataGoogleCloudRunV2JobTemplateTemplateContainersPorts getInternalValue()
 
 ### DataGoogleCloudRunV2JobTemplateTemplateContainersResourcesList <a name="DataGoogleCloudRunV2JobTemplateTemplateContainersResourcesList" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobTemplateTemplateContainersResourcesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobTemplateTemplateContainersResourcesList.Initializer"></a>
 
 ```java
@@ -6016,6 +6056,8 @@ public java.lang.String getFqn();
 
 
 ### DataGoogleCloudRunV2JobTemplateTemplateContainersResourcesOutputReference <a name="DataGoogleCloudRunV2JobTemplateTemplateContainersResourcesOutputReference" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobTemplateTemplateContainersResourcesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobTemplateTemplateContainersResourcesOutputReference.Initializer"></a>
 
@@ -6295,6 +6337,8 @@ public DataGoogleCloudRunV2JobTemplateTemplateContainersResources getInternalVal
 
 ### DataGoogleCloudRunV2JobTemplateTemplateContainersStartupProbeGrpcList <a name="DataGoogleCloudRunV2JobTemplateTemplateContainersStartupProbeGrpcList" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobTemplateTemplateContainersStartupProbeGrpcList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobTemplateTemplateContainersStartupProbeGrpcList.Initializer"></a>
 
 ```java
@@ -6443,6 +6487,8 @@ public java.lang.String getFqn();
 
 
 ### DataGoogleCloudRunV2JobTemplateTemplateContainersStartupProbeGrpcOutputReference <a name="DataGoogleCloudRunV2JobTemplateTemplateContainersStartupProbeGrpcOutputReference" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobTemplateTemplateContainersStartupProbeGrpcOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobTemplateTemplateContainersStartupProbeGrpcOutputReference.Initializer"></a>
 
@@ -6733,6 +6779,8 @@ public DataGoogleCloudRunV2JobTemplateTemplateContainersStartupProbeGrpc getInte
 
 ### DataGoogleCloudRunV2JobTemplateTemplateContainersStartupProbeHttpGetHttpHeadersList <a name="DataGoogleCloudRunV2JobTemplateTemplateContainersStartupProbeHttpGetHttpHeadersList" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobTemplateTemplateContainersStartupProbeHttpGetHttpHeadersList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobTemplateTemplateContainersStartupProbeHttpGetHttpHeadersList.Initializer"></a>
 
 ```java
@@ -6881,6 +6929,8 @@ public java.lang.String getFqn();
 
 
 ### DataGoogleCloudRunV2JobTemplateTemplateContainersStartupProbeHttpGetHttpHeadersOutputReference <a name="DataGoogleCloudRunV2JobTemplateTemplateContainersStartupProbeHttpGetHttpHeadersOutputReference" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobTemplateTemplateContainersStartupProbeHttpGetHttpHeadersOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobTemplateTemplateContainersStartupProbeHttpGetHttpHeadersOutputReference.Initializer"></a>
 
@@ -7171,6 +7221,8 @@ public DataGoogleCloudRunV2JobTemplateTemplateContainersStartupProbeHttpGetHttpH
 
 ### DataGoogleCloudRunV2JobTemplateTemplateContainersStartupProbeHttpGetList <a name="DataGoogleCloudRunV2JobTemplateTemplateContainersStartupProbeHttpGetList" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobTemplateTemplateContainersStartupProbeHttpGetList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobTemplateTemplateContainersStartupProbeHttpGetList.Initializer"></a>
 
 ```java
@@ -7319,6 +7371,8 @@ public java.lang.String getFqn();
 
 
 ### DataGoogleCloudRunV2JobTemplateTemplateContainersStartupProbeHttpGetOutputReference <a name="DataGoogleCloudRunV2JobTemplateTemplateContainersStartupProbeHttpGetOutputReference" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobTemplateTemplateContainersStartupProbeHttpGetOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobTemplateTemplateContainersStartupProbeHttpGetOutputReference.Initializer"></a>
 
@@ -7620,6 +7674,8 @@ public DataGoogleCloudRunV2JobTemplateTemplateContainersStartupProbeHttpGet getI
 
 ### DataGoogleCloudRunV2JobTemplateTemplateContainersStartupProbeList <a name="DataGoogleCloudRunV2JobTemplateTemplateContainersStartupProbeList" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobTemplateTemplateContainersStartupProbeList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobTemplateTemplateContainersStartupProbeList.Initializer"></a>
 
 ```java
@@ -7768,6 +7824,8 @@ public java.lang.String getFqn();
 
 
 ### DataGoogleCloudRunV2JobTemplateTemplateContainersStartupProbeOutputReference <a name="DataGoogleCloudRunV2JobTemplateTemplateContainersStartupProbeOutputReference" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobTemplateTemplateContainersStartupProbeOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobTemplateTemplateContainersStartupProbeOutputReference.Initializer"></a>
 
@@ -8113,6 +8171,8 @@ public DataGoogleCloudRunV2JobTemplateTemplateContainersStartupProbe getInternal
 
 ### DataGoogleCloudRunV2JobTemplateTemplateContainersStartupProbeTcpSocketList <a name="DataGoogleCloudRunV2JobTemplateTemplateContainersStartupProbeTcpSocketList" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobTemplateTemplateContainersStartupProbeTcpSocketList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobTemplateTemplateContainersStartupProbeTcpSocketList.Initializer"></a>
 
 ```java
@@ -8261,6 +8321,8 @@ public java.lang.String getFqn();
 
 
 ### DataGoogleCloudRunV2JobTemplateTemplateContainersStartupProbeTcpSocketOutputReference <a name="DataGoogleCloudRunV2JobTemplateTemplateContainersStartupProbeTcpSocketOutputReference" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobTemplateTemplateContainersStartupProbeTcpSocketOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobTemplateTemplateContainersStartupProbeTcpSocketOutputReference.Initializer"></a>
 
@@ -8540,6 +8602,8 @@ public DataGoogleCloudRunV2JobTemplateTemplateContainersStartupProbeTcpSocket ge
 
 ### DataGoogleCloudRunV2JobTemplateTemplateContainersVolumeMountsList <a name="DataGoogleCloudRunV2JobTemplateTemplateContainersVolumeMountsList" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobTemplateTemplateContainersVolumeMountsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobTemplateTemplateContainersVolumeMountsList.Initializer"></a>
 
 ```java
@@ -8688,6 +8752,8 @@ public java.lang.String getFqn();
 
 
 ### DataGoogleCloudRunV2JobTemplateTemplateContainersVolumeMountsOutputReference <a name="DataGoogleCloudRunV2JobTemplateTemplateContainersVolumeMountsOutputReference" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobTemplateTemplateContainersVolumeMountsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobTemplateTemplateContainersVolumeMountsOutputReference.Initializer"></a>
 
@@ -8989,6 +9055,8 @@ public DataGoogleCloudRunV2JobTemplateTemplateContainersVolumeMounts getInternal
 
 ### DataGoogleCloudRunV2JobTemplateTemplateList <a name="DataGoogleCloudRunV2JobTemplateTemplateList" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobTemplateTemplateList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobTemplateTemplateList.Initializer"></a>
 
 ```java
@@ -9138,6 +9206,8 @@ public java.lang.String getFqn();
 
 ### DataGoogleCloudRunV2JobTemplateTemplateNodeSelectorList <a name="DataGoogleCloudRunV2JobTemplateTemplateNodeSelectorList" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobTemplateTemplateNodeSelectorList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobTemplateTemplateNodeSelectorList.Initializer"></a>
 
 ```java
@@ -9286,6 +9356,8 @@ public java.lang.String getFqn();
 
 
 ### DataGoogleCloudRunV2JobTemplateTemplateNodeSelectorOutputReference <a name="DataGoogleCloudRunV2JobTemplateTemplateNodeSelectorOutputReference" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobTemplateTemplateNodeSelectorOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobTemplateTemplateNodeSelectorOutputReference.Initializer"></a>
 
@@ -9564,6 +9636,8 @@ public DataGoogleCloudRunV2JobTemplateTemplateNodeSelector getInternalValue();
 
 
 ### DataGoogleCloudRunV2JobTemplateTemplateOutputReference <a name="DataGoogleCloudRunV2JobTemplateTemplateOutputReference" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobTemplateTemplateOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobTemplateTemplateOutputReference.Initializer"></a>
 
@@ -9953,6 +10027,8 @@ public DataGoogleCloudRunV2JobTemplateTemplate getInternalValue();
 
 ### DataGoogleCloudRunV2JobTemplateTemplateSandboxesList <a name="DataGoogleCloudRunV2JobTemplateTemplateSandboxesList" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobTemplateTemplateSandboxesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobTemplateTemplateSandboxesList.Initializer"></a>
 
 ```java
@@ -10101,6 +10177,8 @@ public java.lang.String getFqn();
 
 
 ### DataGoogleCloudRunV2JobTemplateTemplateSandboxesOutputReference <a name="DataGoogleCloudRunV2JobTemplateTemplateSandboxesOutputReference" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobTemplateTemplateSandboxesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobTemplateTemplateSandboxesOutputReference.Initializer"></a>
 
@@ -10380,6 +10458,8 @@ public DataGoogleCloudRunV2JobTemplateTemplateSandboxes getInternalValue();
 
 ### DataGoogleCloudRunV2JobTemplateTemplateSandboxesTemplatesEnvList <a name="DataGoogleCloudRunV2JobTemplateTemplateSandboxesTemplatesEnvList" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobTemplateTemplateSandboxesTemplatesEnvList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobTemplateTemplateSandboxesTemplatesEnvList.Initializer"></a>
 
 ```java
@@ -10528,6 +10608,8 @@ public java.lang.String getFqn();
 
 
 ### DataGoogleCloudRunV2JobTemplateTemplateSandboxesTemplatesEnvOutputReference <a name="DataGoogleCloudRunV2JobTemplateTemplateSandboxesTemplatesEnvOutputReference" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobTemplateTemplateSandboxesTemplatesEnvOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobTemplateTemplateSandboxesTemplatesEnvOutputReference.Initializer"></a>
 
@@ -10818,6 +10900,8 @@ public DataGoogleCloudRunV2JobTemplateTemplateSandboxesTemplatesEnv getInternalV
 
 ### DataGoogleCloudRunV2JobTemplateTemplateSandboxesTemplatesList <a name="DataGoogleCloudRunV2JobTemplateTemplateSandboxesTemplatesList" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobTemplateTemplateSandboxesTemplatesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobTemplateTemplateSandboxesTemplatesList.Initializer"></a>
 
 ```java
@@ -10966,6 +11050,8 @@ public java.lang.String getFqn();
 
 
 ### DataGoogleCloudRunV2JobTemplateTemplateSandboxesTemplatesOutputReference <a name="DataGoogleCloudRunV2JobTemplateTemplateSandboxesTemplatesOutputReference" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobTemplateTemplateSandboxesTemplatesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobTemplateTemplateSandboxesTemplatesOutputReference.Initializer"></a>
 
@@ -11311,6 +11397,8 @@ public DataGoogleCloudRunV2JobTemplateTemplateSandboxesTemplates getInternalValu
 
 ### DataGoogleCloudRunV2JobTemplateTemplateVolumesCloudSqlInstanceList <a name="DataGoogleCloudRunV2JobTemplateTemplateVolumesCloudSqlInstanceList" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobTemplateTemplateVolumesCloudSqlInstanceList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobTemplateTemplateVolumesCloudSqlInstanceList.Initializer"></a>
 
 ```java
@@ -11459,6 +11547,8 @@ public java.lang.String getFqn();
 
 
 ### DataGoogleCloudRunV2JobTemplateTemplateVolumesCloudSqlInstanceOutputReference <a name="DataGoogleCloudRunV2JobTemplateTemplateVolumesCloudSqlInstanceOutputReference" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobTemplateTemplateVolumesCloudSqlInstanceOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobTemplateTemplateVolumesCloudSqlInstanceOutputReference.Initializer"></a>
 
@@ -11738,6 +11828,8 @@ public DataGoogleCloudRunV2JobTemplateTemplateVolumesCloudSqlInstance getInterna
 
 ### DataGoogleCloudRunV2JobTemplateTemplateVolumesEmptyDirList <a name="DataGoogleCloudRunV2JobTemplateTemplateVolumesEmptyDirList" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobTemplateTemplateVolumesEmptyDirList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobTemplateTemplateVolumesEmptyDirList.Initializer"></a>
 
 ```java
@@ -11886,6 +11978,8 @@ public java.lang.String getFqn();
 
 
 ### DataGoogleCloudRunV2JobTemplateTemplateVolumesEmptyDirOutputReference <a name="DataGoogleCloudRunV2JobTemplateTemplateVolumesEmptyDirOutputReference" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobTemplateTemplateVolumesEmptyDirOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobTemplateTemplateVolumesEmptyDirOutputReference.Initializer"></a>
 
@@ -12176,6 +12270,8 @@ public DataGoogleCloudRunV2JobTemplateTemplateVolumesEmptyDir getInternalValue()
 
 ### DataGoogleCloudRunV2JobTemplateTemplateVolumesGcsList <a name="DataGoogleCloudRunV2JobTemplateTemplateVolumesGcsList" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobTemplateTemplateVolumesGcsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobTemplateTemplateVolumesGcsList.Initializer"></a>
 
 ```java
@@ -12324,6 +12420,8 @@ public java.lang.String getFqn();
 
 
 ### DataGoogleCloudRunV2JobTemplateTemplateVolumesGcsOutputReference <a name="DataGoogleCloudRunV2JobTemplateTemplateVolumesGcsOutputReference" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobTemplateTemplateVolumesGcsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobTemplateTemplateVolumesGcsOutputReference.Initializer"></a>
 
@@ -12625,6 +12723,8 @@ public DataGoogleCloudRunV2JobTemplateTemplateVolumesGcs getInternalValue();
 
 ### DataGoogleCloudRunV2JobTemplateTemplateVolumesList <a name="DataGoogleCloudRunV2JobTemplateTemplateVolumesList" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobTemplateTemplateVolumesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobTemplateTemplateVolumesList.Initializer"></a>
 
 ```java
@@ -12774,6 +12874,8 @@ public java.lang.String getFqn();
 
 ### DataGoogleCloudRunV2JobTemplateTemplateVolumesNfsList <a name="DataGoogleCloudRunV2JobTemplateTemplateVolumesNfsList" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobTemplateTemplateVolumesNfsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobTemplateTemplateVolumesNfsList.Initializer"></a>
 
 ```java
@@ -12922,6 +13024,8 @@ public java.lang.String getFqn();
 
 
 ### DataGoogleCloudRunV2JobTemplateTemplateVolumesNfsOutputReference <a name="DataGoogleCloudRunV2JobTemplateTemplateVolumesNfsOutputReference" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobTemplateTemplateVolumesNfsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobTemplateTemplateVolumesNfsOutputReference.Initializer"></a>
 
@@ -13222,6 +13326,8 @@ public DataGoogleCloudRunV2JobTemplateTemplateVolumesNfs getInternalValue();
 
 
 ### DataGoogleCloudRunV2JobTemplateTemplateVolumesOutputReference <a name="DataGoogleCloudRunV2JobTemplateTemplateVolumesOutputReference" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobTemplateTemplateVolumesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobTemplateTemplateVolumesOutputReference.Initializer"></a>
 
@@ -13556,6 +13662,8 @@ public DataGoogleCloudRunV2JobTemplateTemplateVolumes getInternalValue();
 
 ### DataGoogleCloudRunV2JobTemplateTemplateVolumesSecretItemsList <a name="DataGoogleCloudRunV2JobTemplateTemplateVolumesSecretItemsList" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobTemplateTemplateVolumesSecretItemsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobTemplateTemplateVolumesSecretItemsList.Initializer"></a>
 
 ```java
@@ -13704,6 +13812,8 @@ public java.lang.String getFqn();
 
 
 ### DataGoogleCloudRunV2JobTemplateTemplateVolumesSecretItemsOutputReference <a name="DataGoogleCloudRunV2JobTemplateTemplateVolumesSecretItemsOutputReference" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobTemplateTemplateVolumesSecretItemsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobTemplateTemplateVolumesSecretItemsOutputReference.Initializer"></a>
 
@@ -14005,6 +14115,8 @@ public DataGoogleCloudRunV2JobTemplateTemplateVolumesSecretItems getInternalValu
 
 ### DataGoogleCloudRunV2JobTemplateTemplateVolumesSecretList <a name="DataGoogleCloudRunV2JobTemplateTemplateVolumesSecretList" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobTemplateTemplateVolumesSecretList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobTemplateTemplateVolumesSecretList.Initializer"></a>
 
 ```java
@@ -14153,6 +14265,8 @@ public java.lang.String getFqn();
 
 
 ### DataGoogleCloudRunV2JobTemplateTemplateVolumesSecretOutputReference <a name="DataGoogleCloudRunV2JobTemplateTemplateVolumesSecretOutputReference" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobTemplateTemplateVolumesSecretOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobTemplateTemplateVolumesSecretOutputReference.Initializer"></a>
 
@@ -14454,6 +14568,8 @@ public DataGoogleCloudRunV2JobTemplateTemplateVolumesSecret getInternalValue();
 
 ### DataGoogleCloudRunV2JobTemplateTemplateVpcAccessList <a name="DataGoogleCloudRunV2JobTemplateTemplateVpcAccessList" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobTemplateTemplateVpcAccessList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobTemplateTemplateVpcAccessList.Initializer"></a>
 
 ```java
@@ -14603,6 +14719,8 @@ public java.lang.String getFqn();
 
 ### DataGoogleCloudRunV2JobTemplateTemplateVpcAccessNetworkInterfacesList <a name="DataGoogleCloudRunV2JobTemplateTemplateVpcAccessNetworkInterfacesList" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobTemplateTemplateVpcAccessNetworkInterfacesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobTemplateTemplateVpcAccessNetworkInterfacesList.Initializer"></a>
 
 ```java
@@ -14751,6 +14869,8 @@ public java.lang.String getFqn();
 
 
 ### DataGoogleCloudRunV2JobTemplateTemplateVpcAccessNetworkInterfacesOutputReference <a name="DataGoogleCloudRunV2JobTemplateTemplateVpcAccessNetworkInterfacesOutputReference" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobTemplateTemplateVpcAccessNetworkInterfacesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobTemplateTemplateVpcAccessNetworkInterfacesOutputReference.Initializer"></a>
 
@@ -15051,6 +15171,8 @@ public DataGoogleCloudRunV2JobTemplateTemplateVpcAccessNetworkInterfaces getInte
 
 
 ### DataGoogleCloudRunV2JobTemplateTemplateVpcAccessOutputReference <a name="DataGoogleCloudRunV2JobTemplateTemplateVpcAccessOutputReference" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobTemplateTemplateVpcAccessOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataGoogleCloudRunV2Job.DataGoogleCloudRunV2JobTemplateTemplateVpcAccessOutputReference.Initializer"></a>
 

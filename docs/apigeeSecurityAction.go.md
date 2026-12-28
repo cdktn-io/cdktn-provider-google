@@ -4,7 +4,9 @@
 
 ### ApigeeSecurityAction <a name="ApigeeSecurityAction" id="@cdktn/provider-google.apigeeSecurityAction.ApigeeSecurityAction"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_security_action google_apigee_security_action}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_security_action | google_apigee_security_action}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.apigeeSecurityAction.ApigeeSecurityAction.Initializer"></a>
 
@@ -659,7 +661,7 @@ The construct id used in the generated config for the ApigeeSecurityAction to im
 
 The id of the existing ApigeeSecurityAction that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_security_action#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_security_action#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1269,7 +1271,7 @@ AccessTokens *[]*string
 
 A list of accessTokens. Limit 1000 per action.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_security_action#access_tokens ApigeeSecurityAction#access_tokens}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_security_action#access_tokens | ApigeeSecurityAction#access_tokens}
 
 ---
 
@@ -1283,7 +1285,7 @@ ApiKeys *[]*string
 
 A list of API keys. Limit 1000 per action.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_security_action#api_keys ApigeeSecurityAction#api_keys}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_security_action#api_keys | ApigeeSecurityAction#api_keys}
 
 ---
 
@@ -1297,7 +1299,7 @@ ApiProducts *[]*string
 
 A list of API Products. Limit 1000 per action.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_security_action#api_products ApigeeSecurityAction#api_products}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_security_action#api_products | ApigeeSecurityAction#api_products}
 
 ---
 
@@ -1311,7 +1313,7 @@ Asns *[]*string
 
 A list of ASN numbers to act on, e.g. 23. https://en.wikipedia.org/wiki/Autonomous_system_(Internet) This uses int64 instead of uint32 because of https://linter.aip.dev/141/forbidden-types.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_security_action#asns ApigeeSecurityAction#asns}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_security_action#asns | ApigeeSecurityAction#asns}
 
 ---
 
@@ -1329,7 +1331,7 @@ Current options: Flooder, Brute Guessor, Static Content Scraper,
 OAuth Abuser, Robot Abuser, TorListRule, Advanced Anomaly Detection, Advanced API Scraper,
 Search Engine Crawlers, Public Clouds, Public Cloud AWS, Public Cloud Azure, and Public Cloud Google.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_security_action#bot_reasons ApigeeSecurityAction#bot_reasons}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_security_action#bot_reasons | ApigeeSecurityAction#bot_reasons}
 
 ---
 
@@ -1343,7 +1345,7 @@ DeveloperApps *[]*string
 
 A list of developer apps. Limit 1000 per action.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_security_action#developer_apps ApigeeSecurityAction#developer_apps}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_security_action#developer_apps | ApigeeSecurityAction#developer_apps}
 
 ---
 
@@ -1357,7 +1359,7 @@ Developers *[]*string
 
 A list of developers. Limit 1000 per action.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_security_action#developers ApigeeSecurityAction#developers}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_security_action#developers | ApigeeSecurityAction#developers}
 
 ---
 
@@ -1374,7 +1376,7 @@ Act only on particular HTTP methods.
 E.g. A read-only API can block POST/PUT/DELETE methods.
 Accepted values are: GET, HEAD, POST, PUT, DELETE, CONNECT, OPTIONS, TRACE and PATCH.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_security_action#http_methods ApigeeSecurityAction#http_methods}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_security_action#http_methods | ApigeeSecurityAction#http_methods}
 
 ---
 
@@ -1388,7 +1390,7 @@ IpAddressRanges *[]*string
 
 A list of IP addresses. This could be either IPv4 or IPv6. Limited to 100 per action.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_security_action#ip_address_ranges ApigeeSecurityAction#ip_address_ranges}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_security_action#ip_address_ranges | ApigeeSecurityAction#ip_address_ranges}
 
 ---
 
@@ -1402,7 +1404,7 @@ RegionCodes *[]*string
 
 A list of countries/region codes to act on, e.g. US. This follows https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_security_action#region_codes ApigeeSecurityAction#region_codes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_security_action#region_codes | ApigeeSecurityAction#region_codes}
 
 ---
 
@@ -1416,7 +1418,7 @@ UserAgents *[]*string
 
 A list of user agents to deny. We look for exact matches. Limit 50 per action.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_security_action#user_agents ApigeeSecurityAction#user_agents}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_security_action#user_agents | ApigeeSecurityAction#user_agents}
 
 ---
 
@@ -1476,7 +1478,7 @@ import "github.com/cdktn-io/cdktn-provider-google-go/apigee/v23/apigeesecurityac
 | <code><a href="#@cdktn/provider-google.apigeeSecurityAction.ApigeeSecurityActionConfig.property.description">Description</a></code> | <code>*string</code> | An optional user provided description of the SecurityAction. |
 | <code><a href="#@cdktn/provider-google.apigeeSecurityAction.ApigeeSecurityActionConfig.property.expireTime">ExpireTime</a></code> | <code>*string</code> | The expiration for this SecurityAction. |
 | <code><a href="#@cdktn/provider-google.apigeeSecurityAction.ApigeeSecurityActionConfig.property.flag">Flag</a></code> | <code><a href="#@cdktn/provider-google.apigeeSecurityAction.ApigeeSecurityActionFlag">ApigeeSecurityActionFlag</a></code> | flag block. |
-| <code><a href="#@cdktn/provider-google.apigeeSecurityAction.ApigeeSecurityActionConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_security_action#id ApigeeSecurityAction#id}. |
+| <code><a href="#@cdktn/provider-google.apigeeSecurityAction.ApigeeSecurityActionConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_security_action#id \| ApigeeSecurityAction#id}. |
 | <code><a href="#@cdktn/provider-google.apigeeSecurityAction.ApigeeSecurityActionConfig.property.timeouts">Timeouts</a></code> | <code><a href="#@cdktn/provider-google.apigeeSecurityAction.ApigeeSecurityActionTimeouts">ApigeeSecurityActionTimeouts</a></code> | timeouts block. |
 | <code><a href="#@cdktn/provider-google.apigeeSecurityAction.ApigeeSecurityActionConfig.property.ttl">Ttl</a></code> | <code>*string</code> | The TTL for this SecurityAction. A duration in seconds with up to nine fractional digits, ending with 's'. Example: "3.5s". |
 
@@ -1562,7 +1564,7 @@ ConditionConfig ApigeeSecurityActionConditionConfig
 
 condition_config block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_security_action#condition_config ApigeeSecurityAction#condition_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_security_action#condition_config | ApigeeSecurityAction#condition_config}
 
 ---
 
@@ -1576,7 +1578,7 @@ EnvId *string
 
 The Apigee environment that this security action applies to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_security_action#env_id ApigeeSecurityAction#env_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_security_action#env_id | ApigeeSecurityAction#env_id}
 
 ---
 
@@ -1590,7 +1592,7 @@ OrgId *string
 
 The organization that this security action applies to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_security_action#org_id ApigeeSecurityAction#org_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_security_action#org_id | ApigeeSecurityAction#org_id}
 
 ---
 
@@ -1606,7 +1608,7 @@ The ID to use for the SecurityAction, which will become the final component of t
 
 This value should be 0-61 characters, and valid format is (^a-z?$).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_security_action#security_action_id ApigeeSecurityAction#security_action_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_security_action#security_action_id | ApigeeSecurityAction#security_action_id}
 
 ---
 
@@ -1622,7 +1624,7 @@ Only an ENABLED SecurityAction is enforced.
 
 An ENABLED SecurityAction past its expiration time will not be enforced. Possible values: ["ENABLED", "DISABLED"]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_security_action#state ApigeeSecurityAction#state}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_security_action#state | ApigeeSecurityAction#state}
 
 ---
 
@@ -1636,7 +1638,7 @@ Allow ApigeeSecurityActionAllow
 
 allow block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_security_action#allow ApigeeSecurityAction#allow}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_security_action#allow | ApigeeSecurityAction#allow}
 
 ---
 
@@ -1655,7 +1657,7 @@ list is deployed at the time of enforcement. If set, several restrictions are en
 There can be at most 100 enabled actions with proxies set in an env.
 Several other restrictions apply on conditions and are detailed later.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_security_action#api_proxies ApigeeSecurityAction#api_proxies}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_security_action#api_proxies | ApigeeSecurityAction#api_proxies}
 
 ---
 
@@ -1676,7 +1678,7 @@ When set to "ABANDON", the command will remove the resource from Terraform
 management without updating or deleting the resource in the API.
 When set to "DELETE", deleting the resource is allowed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_security_action#deletion_policy ApigeeSecurityAction#deletion_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_security_action#deletion_policy | ApigeeSecurityAction#deletion_policy}
 
 ---
 
@@ -1690,7 +1692,7 @@ Deny ApigeeSecurityActionDeny
 
 deny block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_security_action#deny ApigeeSecurityAction#deny}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_security_action#deny | ApigeeSecurityAction#deny}
 
 ---
 
@@ -1704,7 +1706,7 @@ Description *string
 
 An optional user provided description of the SecurityAction.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_security_action#description ApigeeSecurityAction#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_security_action#description | ApigeeSecurityAction#description}
 
 ---
 
@@ -1722,7 +1724,7 @@ Uses RFC 3339, where generated output will always be Z-normalized and uses 0, 3,
 fractional digits. Offsets other than "Z" are also accepted.
 Examples: "2014-10-02T15:01:23Z", "2014-10-02T15:01:23.045123456Z" or "2014-10-02T15:01:23+05:30".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_security_action#expire_time ApigeeSecurityAction#expire_time}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_security_action#expire_time | ApigeeSecurityAction#expire_time}
 
 ---
 
@@ -1736,7 +1738,7 @@ Flag ApigeeSecurityActionFlag
 
 flag block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_security_action#flag ApigeeSecurityAction#flag}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_security_action#flag | ApigeeSecurityAction#flag}
 
 ---
 
@@ -1748,7 +1750,7 @@ Id *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_security_action#id ApigeeSecurityAction#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_security_action#id | ApigeeSecurityAction#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1765,7 +1767,7 @@ Timeouts ApigeeSecurityActionTimeouts
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_security_action#timeouts ApigeeSecurityAction#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_security_action#timeouts | ApigeeSecurityAction#timeouts}
 
 ---
 
@@ -1779,7 +1781,7 @@ Ttl *string
 
 The TTL for this SecurityAction. A duration in seconds with up to nine fractional digits, ending with 's'. Example: "3.5s".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_security_action#ttl ApigeeSecurityAction#ttl}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_security_action#ttl | ApigeeSecurityAction#ttl}
 
 ---
 
@@ -1813,7 +1815,7 @@ ResponseCode *f64
 
 The HTTP response code if the Action = DENY.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_security_action#response_code ApigeeSecurityAction#response_code}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_security_action#response_code | ApigeeSecurityAction#response_code}
 
 ---
 
@@ -1847,7 +1849,7 @@ Headers interface{}
 
 headers block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_security_action#headers ApigeeSecurityAction#headers}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_security_action#headers | ApigeeSecurityAction#headers}
 
 ---
 
@@ -1883,7 +1885,7 @@ Name *string
 
 The header name to be sent to the target.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_security_action#name ApigeeSecurityAction#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_security_action#name | ApigeeSecurityAction#name}
 
 ---
 
@@ -1897,7 +1899,7 @@ Value *string
 
 The header value to be sent to the target.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_security_action#value ApigeeSecurityAction#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_security_action#value | ApigeeSecurityAction#value}
 
 ---
 
@@ -1919,9 +1921,9 @@ import "github.com/cdktn-io/cdktn-provider-google-go/apigee/v23/apigeesecurityac
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-google.apigeeSecurityAction.ApigeeSecurityActionTimeouts.property.create">Create</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_security_action#create ApigeeSecurityAction#create}. |
-| <code><a href="#@cdktn/provider-google.apigeeSecurityAction.ApigeeSecurityActionTimeouts.property.delete">Delete</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_security_action#delete ApigeeSecurityAction#delete}. |
-| <code><a href="#@cdktn/provider-google.apigeeSecurityAction.ApigeeSecurityActionTimeouts.property.update">Update</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_security_action#update ApigeeSecurityAction#update}. |
+| <code><a href="#@cdktn/provider-google.apigeeSecurityAction.ApigeeSecurityActionTimeouts.property.create">Create</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_security_action#create \| ApigeeSecurityAction#create}. |
+| <code><a href="#@cdktn/provider-google.apigeeSecurityAction.ApigeeSecurityActionTimeouts.property.delete">Delete</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_security_action#delete \| ApigeeSecurityAction#delete}. |
+| <code><a href="#@cdktn/provider-google.apigeeSecurityAction.ApigeeSecurityActionTimeouts.property.update">Update</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_security_action#update \| ApigeeSecurityAction#update}. |
 
 ---
 
@@ -1933,7 +1935,7 @@ Create *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_security_action#create ApigeeSecurityAction#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_security_action#create | ApigeeSecurityAction#create}.
 
 ---
 
@@ -1945,7 +1947,7 @@ Delete *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_security_action#delete ApigeeSecurityAction#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_security_action#delete | ApigeeSecurityAction#delete}.
 
 ---
 
@@ -1957,13 +1959,15 @@ Update *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_security_action#update ApigeeSecurityAction#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/apigee_security_action#update | ApigeeSecurityAction#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### ApigeeSecurityActionAllowOutputReference <a name="ApigeeSecurityActionAllowOutputReference" id="@cdktn/provider-google.apigeeSecurityAction.ApigeeSecurityActionAllowOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.apigeeSecurityAction.ApigeeSecurityActionAllowOutputReference.Initializer"></a>
 
@@ -2213,6 +2217,8 @@ func InternalValue() ApigeeSecurityActionAllow
 
 
 ### ApigeeSecurityActionConditionConfigOutputReference <a name="ApigeeSecurityActionConditionConfigOutputReference" id="@cdktn/provider-google.apigeeSecurityAction.ApigeeSecurityActionConditionConfigOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.apigeeSecurityAction.ApigeeSecurityActionConditionConfigOutputReference.Initializer"></a>
 
@@ -2782,6 +2788,8 @@ func InternalValue() ApigeeSecurityActionConditionConfig
 
 ### ApigeeSecurityActionDenyOutputReference <a name="ApigeeSecurityActionDenyOutputReference" id="@cdktn/provider-google.apigeeSecurityAction.ApigeeSecurityActionDenyOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.apigeeSecurityAction.ApigeeSecurityActionDenyOutputReference.Initializer"></a>
 
 ```go
@@ -3060,6 +3068,8 @@ func InternalValue() ApigeeSecurityActionDeny
 
 ### ApigeeSecurityActionFlagHeadersList <a name="ApigeeSecurityActionFlagHeadersList" id="@cdktn/provider-google.apigeeSecurityAction.ApigeeSecurityActionFlagHeadersList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.apigeeSecurityAction.ApigeeSecurityActionFlagHeadersList.Initializer"></a>
 
 ```go
@@ -3219,6 +3229,8 @@ func InternalValue() interface{}
 
 
 ### ApigeeSecurityActionFlagHeadersOutputReference <a name="ApigeeSecurityActionFlagHeadersOutputReference" id="@cdktn/provider-google.apigeeSecurityAction.ApigeeSecurityActionFlagHeadersOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.apigeeSecurityAction.ApigeeSecurityActionFlagHeadersOutputReference.Initializer"></a>
 
@@ -3545,6 +3557,8 @@ func InternalValue() interface{}
 
 ### ApigeeSecurityActionFlagOutputReference <a name="ApigeeSecurityActionFlagOutputReference" id="@cdktn/provider-google.apigeeSecurityAction.ApigeeSecurityActionFlagOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.apigeeSecurityAction.ApigeeSecurityActionFlagOutputReference.Initializer"></a>
 
 ```go
@@ -3835,6 +3849,8 @@ func InternalValue() ApigeeSecurityActionFlag
 
 
 ### ApigeeSecurityActionTimeoutsOutputReference <a name="ApigeeSecurityActionTimeoutsOutputReference" id="@cdktn/provider-google.apigeeSecurityAction.ApigeeSecurityActionTimeoutsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.apigeeSecurityAction.ApigeeSecurityActionTimeoutsOutputReference.Initializer"></a>
 

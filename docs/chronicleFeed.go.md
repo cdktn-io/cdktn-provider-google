@@ -4,7 +4,9 @@
 
 ### ChronicleFeed <a name="ChronicleFeed" id="@cdktn/provider-google.chronicleFeed.ChronicleFeed"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed google_chronicle_feed}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed | google_chronicle_feed}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.chronicleFeed.ChronicleFeed.Initializer"></a>
 
@@ -626,7 +628,7 @@ The construct id used in the generated config for the ChronicleFeed to import.
 
 The id of the existing ChronicleFeed that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1210,8 +1212,8 @@ import "github.com/cdktn-io/cdktn-provider-google-go/chronicle/v23/chroniclefeed
 | <code><a href="#@cdktn/provider-google.chronicleFeed.ChronicleFeedConfig.property.enabled">Enabled</a></code> | <code>interface{}</code> | Whether the feed is enabled. |
 | <code><a href="#@cdktn/provider-google.chronicleFeed.ChronicleFeedConfig.property.failureDetails">FailureDetails</a></code> | <code><a href="#@cdktn/provider-google.chronicleFeed.ChronicleFeedFailureDetails">ChronicleFeedFailureDetails</a></code> | failure_details block. |
 | <code><a href="#@cdktn/provider-google.chronicleFeed.ChronicleFeedConfig.property.feed">Feed</a></code> | <code>*string</code> | Resource ID segment making up resource 'name'. It identifies the resource within its parent collection as described in https://google.aip.dev/122. |
-| <code><a href="#@cdktn/provider-google.chronicleFeed.ChronicleFeedConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#id ChronicleFeed#id}. |
-| <code><a href="#@cdktn/provider-google.chronicleFeed.ChronicleFeedConfig.property.project">Project</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#project ChronicleFeed#project}. |
+| <code><a href="#@cdktn/provider-google.chronicleFeed.ChronicleFeedConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#id \| ChronicleFeed#id}. |
+| <code><a href="#@cdktn/provider-google.chronicleFeed.ChronicleFeedConfig.property.project">Project</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#project \| ChronicleFeed#project}. |
 | <code><a href="#@cdktn/provider-google.chronicleFeed.ChronicleFeedConfig.property.timeouts">Timeouts</a></code> | <code><a href="#@cdktn/provider-google.chronicleFeed.ChronicleFeedTimeouts">ChronicleFeedTimeouts</a></code> | timeouts block. |
 
 ---
@@ -1296,7 +1298,7 @@ Instance *string
 
 Resource ID segment making up resource 'name'. It identifies the resource within its parent collection as described in https://google.aip.dev/122.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#instance ChronicleFeed#instance}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#instance | ChronicleFeed#instance}
 
 ---
 
@@ -1310,7 +1312,7 @@ Location *string
 
 Resource ID segment making up resource 'name'. It identifies the resource within its parent collection as described in https://google.aip.dev/122.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#location ChronicleFeed#location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#location | ChronicleFeed#location}
 
 ---
 
@@ -1331,7 +1333,7 @@ When set to "ABANDON", the command will remove the resource from Terraform
 management without updating or deleting the resource in the API.
 When set to "DELETE", deleting the resource is allowed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#deletion_policy ChronicleFeed#deletion_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#deletion_policy | ChronicleFeed#deletion_policy}
 
 ---
 
@@ -1345,7 +1347,7 @@ Details ChronicleFeedDetails
 
 details block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#details ChronicleFeed#details}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#details | ChronicleFeed#details}
 
 ---
 
@@ -1359,7 +1361,7 @@ DisplayName *string
 
 Customer-provided feed name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#display_name ChronicleFeed#display_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#display_name | ChronicleFeed#display_name}
 
 ---
 
@@ -1373,7 +1375,7 @@ Enabled interface{}
 
 Whether the feed is enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#enabled ChronicleFeed#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#enabled | ChronicleFeed#enabled}
 
 ---
 
@@ -1387,7 +1389,7 @@ FailureDetails ChronicleFeedFailureDetails
 
 failure_details block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#failure_details ChronicleFeed#failure_details}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#failure_details | ChronicleFeed#failure_details}
 
 ---
 
@@ -1401,7 +1403,7 @@ Feed *string
 
 Resource ID segment making up resource 'name'. It identifies the resource within its parent collection as described in https://google.aip.dev/122.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#feed ChronicleFeed#feed}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#feed | ChronicleFeed#feed}
 
 ---
 
@@ -1413,7 +1415,7 @@ Id *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#id ChronicleFeed#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#id | ChronicleFeed#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1428,7 +1430,7 @@ Project *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#project ChronicleFeed#project}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#project | ChronicleFeed#project}.
 
 ---
 
@@ -1442,7 +1444,7 @@ Timeouts ChronicleFeedTimeouts
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#timeouts ChronicleFeed#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#timeouts | ChronicleFeed#timeouts}
 
 ---
 
@@ -1632,7 +1634,7 @@ LogType *string
 
 LogType. Format: projects/{project}/locations/{location}/instances/{instance}/logTypes/{log_type}.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#log_type ChronicleFeed#log_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#log_type | ChronicleFeed#log_type}
 
 ---
 
@@ -1646,7 +1648,7 @@ AmazonKinesisFirehoseSettings ChronicleFeedDetailsAmazonKinesisFirehoseSettings
 
 amazon_kinesis_firehose_settings block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#amazon_kinesis_firehose_settings ChronicleFeed#amazon_kinesis_firehose_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#amazon_kinesis_firehose_settings | ChronicleFeed#amazon_kinesis_firehose_settings}
 
 ---
 
@@ -1660,7 +1662,7 @@ AmazonS3Settings ChronicleFeedDetailsAmazonS3Settings
 
 amazon_s3_settings block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#amazon_s3_settings ChronicleFeed#amazon_s3_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#amazon_s3_settings | ChronicleFeed#amazon_s3_settings}
 
 ---
 
@@ -1674,7 +1676,7 @@ AmazonS3V2Settings ChronicleFeedDetailsAmazonS3V2Settings
 
 amazon_s3_v2_settings block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#amazon_s3_v2_settings ChronicleFeed#amazon_s3_v2_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#amazon_s3_v2_settings | ChronicleFeed#amazon_s3_v2_settings}
 
 ---
 
@@ -1688,7 +1690,7 @@ AmazonSqsSettings ChronicleFeedDetailsAmazonSqsSettings
 
 amazon_sqs_settings block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#amazon_sqs_settings ChronicleFeed#amazon_sqs_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#amazon_sqs_settings | ChronicleFeed#amazon_sqs_settings}
 
 ---
 
@@ -1702,7 +1704,7 @@ AmazonSqsV2Settings ChronicleFeedDetailsAmazonSqsV2Settings
 
 amazon_sqs_v2_settings block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#amazon_sqs_v2_settings ChronicleFeed#amazon_sqs_v2_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#amazon_sqs_v2_settings | ChronicleFeed#amazon_sqs_v2_settings}
 
 ---
 
@@ -1716,7 +1718,7 @@ AnomaliSettings ChronicleFeedDetailsAnomaliSettings
 
 anomali_settings block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#anomali_settings ChronicleFeed#anomali_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#anomali_settings | ChronicleFeed#anomali_settings}
 
 ---
 
@@ -1730,7 +1732,7 @@ AssetNamespace *string
 
 The asset namespace to apply to all logs ingested through this feed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#asset_namespace ChronicleFeed#asset_namespace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#asset_namespace | ChronicleFeed#asset_namespace}
 
 ---
 
@@ -1744,7 +1746,7 @@ AwsEc2HostsSettings ChronicleFeedDetailsAwsEc2HostsSettings
 
 aws_ec2_hosts_settings block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#aws_ec2_hosts_settings ChronicleFeed#aws_ec2_hosts_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#aws_ec2_hosts_settings | ChronicleFeed#aws_ec2_hosts_settings}
 
 ---
 
@@ -1758,7 +1760,7 @@ AwsEc2InstancesSettings ChronicleFeedDetailsAwsEc2InstancesSettings
 
 aws_ec2_instances_settings block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#aws_ec2_instances_settings ChronicleFeed#aws_ec2_instances_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#aws_ec2_instances_settings | ChronicleFeed#aws_ec2_instances_settings}
 
 ---
 
@@ -1772,7 +1774,7 @@ AwsEc2VpcsSettings ChronicleFeedDetailsAwsEc2VpcsSettings
 
 aws_ec2_vpcs_settings block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#aws_ec2_vpcs_settings ChronicleFeed#aws_ec2_vpcs_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#aws_ec2_vpcs_settings | ChronicleFeed#aws_ec2_vpcs_settings}
 
 ---
 
@@ -1786,7 +1788,7 @@ AwsIamSettings ChronicleFeedDetailsAwsIamSettings
 
 aws_iam_settings block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#aws_iam_settings ChronicleFeed#aws_iam_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#aws_iam_settings | ChronicleFeed#aws_iam_settings}
 
 ---
 
@@ -1800,7 +1802,7 @@ AzureAdAuditSettings ChronicleFeedDetailsAzureAdAuditSettings
 
 azure_ad_audit_settings block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#azure_ad_audit_settings ChronicleFeed#azure_ad_audit_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#azure_ad_audit_settings | ChronicleFeed#azure_ad_audit_settings}
 
 ---
 
@@ -1814,7 +1816,7 @@ AzureAdContextSettings ChronicleFeedDetailsAzureAdContextSettings
 
 azure_ad_context_settings block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#azure_ad_context_settings ChronicleFeed#azure_ad_context_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#azure_ad_context_settings | ChronicleFeed#azure_ad_context_settings}
 
 ---
 
@@ -1828,7 +1830,7 @@ AzureAdSettings ChronicleFeedDetailsAzureAdSettings
 
 azure_ad_settings block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#azure_ad_settings ChronicleFeed#azure_ad_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#azure_ad_settings | ChronicleFeed#azure_ad_settings}
 
 ---
 
@@ -1842,7 +1844,7 @@ AzureBlobStoreSettings ChronicleFeedDetailsAzureBlobStoreSettings
 
 azure_blob_store_settings block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#azure_blob_store_settings ChronicleFeed#azure_blob_store_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#azure_blob_store_settings | ChronicleFeed#azure_blob_store_settings}
 
 ---
 
@@ -1856,7 +1858,7 @@ AzureBlobStoreV2Settings ChronicleFeedDetailsAzureBlobStoreV2Settings
 
 azure_blob_store_v2_settings block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#azure_blob_store_v2_settings ChronicleFeed#azure_blob_store_v2_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#azure_blob_store_v2_settings | ChronicleFeed#azure_blob_store_v2_settings}
 
 ---
 
@@ -1870,7 +1872,7 @@ AzureEventHubSettings ChronicleFeedDetailsAzureEventHubSettings
 
 azure_event_hub_settings block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#azure_event_hub_settings ChronicleFeed#azure_event_hub_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#azure_event_hub_settings | ChronicleFeed#azure_event_hub_settings}
 
 ---
 
@@ -1884,7 +1886,7 @@ AzureMdmIntuneSettings ChronicleFeedDetailsAzureMdmIntuneSettings
 
 azure_mdm_intune_settings block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#azure_mdm_intune_settings ChronicleFeed#azure_mdm_intune_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#azure_mdm_intune_settings | ChronicleFeed#azure_mdm_intune_settings}
 
 ---
 
@@ -1898,7 +1900,7 @@ CloudPassageSettings ChronicleFeedDetailsCloudPassageSettings
 
 cloud_passage_settings block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#cloud_passage_settings ChronicleFeed#cloud_passage_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#cloud_passage_settings | ChronicleFeed#cloud_passage_settings}
 
 ---
 
@@ -1912,7 +1914,7 @@ CortexXdrSettings ChronicleFeedDetailsCortexXdrSettings
 
 cortex_xdr_settings block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#cortex_xdr_settings ChronicleFeed#cortex_xdr_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#cortex_xdr_settings | ChronicleFeed#cortex_xdr_settings}
 
 ---
 
@@ -1926,7 +1928,7 @@ CrowdstrikeAlertsSettings ChronicleFeedDetailsCrowdstrikeAlertsSettings
 
 crowdstrike_alerts_settings block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#crowdstrike_alerts_settings ChronicleFeed#crowdstrike_alerts_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#crowdstrike_alerts_settings | ChronicleFeed#crowdstrike_alerts_settings}
 
 ---
 
@@ -1940,7 +1942,7 @@ CrowdstrikeDetectsSettings ChronicleFeedDetailsCrowdstrikeDetectsSettings
 
 crowdstrike_detects_settings block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#crowdstrike_detects_settings ChronicleFeed#crowdstrike_detects_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#crowdstrike_detects_settings | ChronicleFeed#crowdstrike_detects_settings}
 
 ---
 
@@ -1954,7 +1956,7 @@ DummyLogTypeSettings ChronicleFeedDetailsDummyLogTypeSettings
 
 dummy_log_type_settings block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#dummy_log_type_settings ChronicleFeed#dummy_log_type_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#dummy_log_type_settings | ChronicleFeed#dummy_log_type_settings}
 
 ---
 
@@ -1968,7 +1970,7 @@ DuoAuthSettings ChronicleFeedDetailsDuoAuthSettings
 
 duo_auth_settings block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#duo_auth_settings ChronicleFeed#duo_auth_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#duo_auth_settings | ChronicleFeed#duo_auth_settings}
 
 ---
 
@@ -1982,7 +1984,7 @@ DuoUserContextSettings ChronicleFeedDetailsDuoUserContextSettings
 
 duo_user_context_settings block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#duo_user_context_settings ChronicleFeed#duo_user_context_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#duo_user_context_settings | ChronicleFeed#duo_user_context_settings}
 
 ---
 
@@ -2017,7 +2019,7 @@ AMAZON_SQS_V2
 AZURE_BLOBSTORE_V2
 GOOGLE_CLOUD_STORAGE_EVENT_DRIVEN Possible values: ["GOOGLE_CLOUD_STORAGE", "HTTP", "SFTP", "AMAZON_S3", "AZURE_BLOBSTORE", "API", "AMAZON_SQS", "PUBSUB", "AMAZON_KINESIS_FIREHOSE", "WEBHOOK", "HTTPS_PUSH_GOOGLE_CLOUD_PUBSUB", "HTTPS_PUSH_AMAZON_KINESIS_FIREHOSE", "HTTPS_PUSH_WEBHOOK", "AZURE_EVENT_HUB", "GOOGLE_CLOUD_STORAGE_V2", "AMAZON_S3_V2", "AMAZON_SQS_V2", "AZURE_BLOBSTORE_V2", "GOOGLE_CLOUD_STORAGE_EVENT_DRIVEN"]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#feed_source_type ChronicleFeed#feed_source_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#feed_source_type | ChronicleFeed#feed_source_type}
 
 ---
 
@@ -2031,7 +2033,7 @@ FoxItStixSettings ChronicleFeedDetailsFoxItStixSettings
 
 fox_it_stix_settings block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#fox_it_stix_settings ChronicleFeed#fox_it_stix_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#fox_it_stix_settings | ChronicleFeed#fox_it_stix_settings}
 
 ---
 
@@ -2045,7 +2047,7 @@ GcsSettings ChronicleFeedDetailsGcsSettings
 
 gcs_settings block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#gcs_settings ChronicleFeed#gcs_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#gcs_settings | ChronicleFeed#gcs_settings}
 
 ---
 
@@ -2059,7 +2061,7 @@ GcsV2Settings ChronicleFeedDetailsGcsV2Settings
 
 gcs_v2_settings block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#gcs_v2_settings ChronicleFeed#gcs_v2_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#gcs_v2_settings | ChronicleFeed#gcs_v2_settings}
 
 ---
 
@@ -2073,7 +2075,7 @@ GoogleCloudIdentityDevicesSettings ChronicleFeedDetailsGoogleCloudIdentityDevice
 
 google_cloud_identity_devices_settings block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#google_cloud_identity_devices_settings ChronicleFeed#google_cloud_identity_devices_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#google_cloud_identity_devices_settings | ChronicleFeed#google_cloud_identity_devices_settings}
 
 ---
 
@@ -2087,7 +2089,7 @@ GoogleCloudIdentityDeviceUsersSettings ChronicleFeedDetailsGoogleCloudIdentityDe
 
 google_cloud_identity_device_users_settings block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#google_cloud_identity_device_users_settings ChronicleFeed#google_cloud_identity_device_users_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#google_cloud_identity_device_users_settings | ChronicleFeed#google_cloud_identity_device_users_settings}
 
 ---
 
@@ -2101,7 +2103,7 @@ GoogleCloudStorageEventDrivenSettings ChronicleFeedDetailsGoogleCloudStorageEven
 
 google_cloud_storage_event_driven_settings block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#google_cloud_storage_event_driven_settings ChronicleFeed#google_cloud_storage_event_driven_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#google_cloud_storage_event_driven_settings | ChronicleFeed#google_cloud_storage_event_driven_settings}
 
 ---
 
@@ -2115,7 +2117,7 @@ HttpSettings ChronicleFeedDetailsHttpSettings
 
 http_settings block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#http_settings ChronicleFeed#http_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#http_settings | ChronicleFeed#http_settings}
 
 ---
 
@@ -2129,7 +2131,7 @@ HttpsPushAmazonKinesisFirehoseSettings ChronicleFeedDetailsHttpsPushAmazonKinesi
 
 https_push_amazon_kinesis_firehose_settings block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#https_push_amazon_kinesis_firehose_settings ChronicleFeed#https_push_amazon_kinesis_firehose_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#https_push_amazon_kinesis_firehose_settings | ChronicleFeed#https_push_amazon_kinesis_firehose_settings}
 
 ---
 
@@ -2143,7 +2145,7 @@ HttpsPushGoogleCloudPubsubSettings ChronicleFeedDetailsHttpsPushGoogleCloudPubsu
 
 https_push_google_cloud_pubsub_settings block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#https_push_google_cloud_pubsub_settings ChronicleFeed#https_push_google_cloud_pubsub_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#https_push_google_cloud_pubsub_settings | ChronicleFeed#https_push_google_cloud_pubsub_settings}
 
 ---
 
@@ -2157,7 +2159,7 @@ HttpsPushWebhookSettings ChronicleFeedDetailsHttpsPushWebhookSettings
 
 https_push_webhook_settings block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#https_push_webhook_settings ChronicleFeed#https_push_webhook_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#https_push_webhook_settings | ChronicleFeed#https_push_webhook_settings}
 
 ---
 
@@ -2171,7 +2173,7 @@ ImpervaWafSettings ChronicleFeedDetailsImpervaWafSettings
 
 imperva_waf_settings block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#imperva_waf_settings ChronicleFeed#imperva_waf_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#imperva_waf_settings | ChronicleFeed#imperva_waf_settings}
 
 ---
 
@@ -2185,7 +2187,7 @@ Labels *map[string]*string
 
 The ingestion metadata labels to apply to all logs ingested through this feed, and the resulting normalized data.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#labels ChronicleFeed#labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#labels | ChronicleFeed#labels}
 
 ---
 
@@ -2199,7 +2201,7 @@ MandiantIocSettings ChronicleFeedDetailsMandiantIocSettings
 
 mandiant_ioc_settings block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#mandiant_ioc_settings ChronicleFeed#mandiant_ioc_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#mandiant_ioc_settings | ChronicleFeed#mandiant_ioc_settings}
 
 ---
 
@@ -2213,7 +2215,7 @@ MicrosoftGraphAlertSettings ChronicleFeedDetailsMicrosoftGraphAlertSettings
 
 microsoft_graph_alert_settings block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#microsoft_graph_alert_settings ChronicleFeed#microsoft_graph_alert_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#microsoft_graph_alert_settings | ChronicleFeed#microsoft_graph_alert_settings}
 
 ---
 
@@ -2227,7 +2229,7 @@ MicrosoftSecurityCenterAlertSettings ChronicleFeedDetailsMicrosoftSecurityCenter
 
 microsoft_security_center_alert_settings block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#microsoft_security_center_alert_settings ChronicleFeed#microsoft_security_center_alert_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#microsoft_security_center_alert_settings | ChronicleFeed#microsoft_security_center_alert_settings}
 
 ---
 
@@ -2241,7 +2243,7 @@ MimecastMailSettings ChronicleFeedDetailsMimecastMailSettings
 
 mimecast_mail_settings block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#mimecast_mail_settings ChronicleFeed#mimecast_mail_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#mimecast_mail_settings | ChronicleFeed#mimecast_mail_settings}
 
 ---
 
@@ -2255,7 +2257,7 @@ MimecastMailV2Settings ChronicleFeedDetailsMimecastMailV2Settings
 
 mimecast_mail_v2_settings block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#mimecast_mail_v2_settings ChronicleFeed#mimecast_mail_v2_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#mimecast_mail_v2_settings | ChronicleFeed#mimecast_mail_v2_settings}
 
 ---
 
@@ -2269,7 +2271,7 @@ NetskopeAlertSettings ChronicleFeedDetailsNetskopeAlertSettings
 
 netskope_alert_settings block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#netskope_alert_settings ChronicleFeed#netskope_alert_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#netskope_alert_settings | ChronicleFeed#netskope_alert_settings}
 
 ---
 
@@ -2283,7 +2285,7 @@ NetskopeAlertV2Settings ChronicleFeedDetailsNetskopeAlertV2Settings
 
 netskope_alert_v2_settings block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#netskope_alert_v2_settings ChronicleFeed#netskope_alert_v2_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#netskope_alert_v2_settings | ChronicleFeed#netskope_alert_v2_settings}
 
 ---
 
@@ -2297,7 +2299,7 @@ Office365Settings ChronicleFeedDetailsOffice365Settings
 
 office365_settings block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#office365_settings ChronicleFeed#office365_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#office365_settings | ChronicleFeed#office365_settings}
 
 ---
 
@@ -2311,7 +2313,7 @@ OktaSettings ChronicleFeedDetailsOktaSettings
 
 okta_settings block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#okta_settings ChronicleFeed#okta_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#okta_settings | ChronicleFeed#okta_settings}
 
 ---
 
@@ -2325,7 +2327,7 @@ OktaUserContextSettings ChronicleFeedDetailsOktaUserContextSettings
 
 okta_user_context_settings block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#okta_user_context_settings ChronicleFeed#okta_user_context_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#okta_user_context_settings | ChronicleFeed#okta_user_context_settings}
 
 ---
 
@@ -2339,7 +2341,7 @@ PanIocSettings ChronicleFeedDetailsPanIocSettings
 
 pan_ioc_settings block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#pan_ioc_settings ChronicleFeed#pan_ioc_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#pan_ioc_settings | ChronicleFeed#pan_ioc_settings}
 
 ---
 
@@ -2353,7 +2355,7 @@ PanPrismaCloudSettings ChronicleFeedDetailsPanPrismaCloudSettings
 
 pan_prisma_cloud_settings block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#pan_prisma_cloud_settings ChronicleFeed#pan_prisma_cloud_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#pan_prisma_cloud_settings | ChronicleFeed#pan_prisma_cloud_settings}
 
 ---
 
@@ -2367,7 +2369,7 @@ ProofpointMailSettings ChronicleFeedDetailsProofpointMailSettings
 
 proofpoint_mail_settings block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#proofpoint_mail_settings ChronicleFeed#proofpoint_mail_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#proofpoint_mail_settings | ChronicleFeed#proofpoint_mail_settings}
 
 ---
 
@@ -2381,7 +2383,7 @@ ProofpointOnDemandSettings ChronicleFeedDetailsProofpointOnDemandSettings
 
 proofpoint_on_demand_settings block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#proofpoint_on_demand_settings ChronicleFeed#proofpoint_on_demand_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#proofpoint_on_demand_settings | ChronicleFeed#proofpoint_on_demand_settings}
 
 ---
 
@@ -2395,7 +2397,7 @@ PubsubSettings ChronicleFeedDetailsPubsubSettings
 
 pubsub_settings block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#pubsub_settings ChronicleFeed#pubsub_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#pubsub_settings | ChronicleFeed#pubsub_settings}
 
 ---
 
@@ -2409,7 +2411,7 @@ QualysScanSettings ChronicleFeedDetailsQualysScanSettings
 
 qualys_scan_settings block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#qualys_scan_settings ChronicleFeed#qualys_scan_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#qualys_scan_settings | ChronicleFeed#qualys_scan_settings}
 
 ---
 
@@ -2423,7 +2425,7 @@ QualysVmSettings ChronicleFeedDetailsQualysVmSettings
 
 qualys_vm_settings block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#qualys_vm_settings ChronicleFeed#qualys_vm_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#qualys_vm_settings | ChronicleFeed#qualys_vm_settings}
 
 ---
 
@@ -2437,7 +2439,7 @@ Rapid7InsightSettings ChronicleFeedDetailsRapid7InsightSettings
 
 rapid7_insight_settings block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#rapid7_insight_settings ChronicleFeed#rapid7_insight_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#rapid7_insight_settings | ChronicleFeed#rapid7_insight_settings}
 
 ---
 
@@ -2451,7 +2453,7 @@ RecordedFutureIocSettings ChronicleFeedDetailsRecordedFutureIocSettings
 
 recorded_future_ioc_settings block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#recorded_future_ioc_settings ChronicleFeed#recorded_future_ioc_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#recorded_future_ioc_settings | ChronicleFeed#recorded_future_ioc_settings}
 
 ---
 
@@ -2465,7 +2467,7 @@ RhIsacIocSettings ChronicleFeedDetailsRhIsacIocSettings
 
 rh_isac_ioc_settings block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#rh_isac_ioc_settings ChronicleFeed#rh_isac_ioc_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#rh_isac_ioc_settings | ChronicleFeed#rh_isac_ioc_settings}
 
 ---
 
@@ -2479,7 +2481,7 @@ SalesforceSettings ChronicleFeedDetailsSalesforceSettings
 
 salesforce_settings block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#salesforce_settings ChronicleFeed#salesforce_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#salesforce_settings | ChronicleFeed#salesforce_settings}
 
 ---
 
@@ -2493,7 +2495,7 @@ SentineloneAlertSettings ChronicleFeedDetailsSentineloneAlertSettings
 
 sentinelone_alert_settings block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#sentinelone_alert_settings ChronicleFeed#sentinelone_alert_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#sentinelone_alert_settings | ChronicleFeed#sentinelone_alert_settings}
 
 ---
 
@@ -2507,7 +2509,7 @@ ServiceNowCmdbSettings ChronicleFeedDetailsServiceNowCmdbSettings
 
 service_now_cmdb_settings block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#service_now_cmdb_settings ChronicleFeed#service_now_cmdb_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#service_now_cmdb_settings | ChronicleFeed#service_now_cmdb_settings}
 
 ---
 
@@ -2521,7 +2523,7 @@ SftpSettings ChronicleFeedDetailsSftpSettings
 
 sftp_settings block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#sftp_settings ChronicleFeed#sftp_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#sftp_settings | ChronicleFeed#sftp_settings}
 
 ---
 
@@ -2535,7 +2537,7 @@ SymantecEventExportSettings ChronicleFeedDetailsSymantecEventExportSettings
 
 symantec_event_export_settings block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#symantec_event_export_settings ChronicleFeed#symantec_event_export_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#symantec_event_export_settings | ChronicleFeed#symantec_event_export_settings}
 
 ---
 
@@ -2549,7 +2551,7 @@ ThinkstCanarySettings ChronicleFeedDetailsThinkstCanarySettings
 
 thinkst_canary_settings block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#thinkst_canary_settings ChronicleFeed#thinkst_canary_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#thinkst_canary_settings | ChronicleFeed#thinkst_canary_settings}
 
 ---
 
@@ -2563,7 +2565,7 @@ ThreatConnectIocSettings ChronicleFeedDetailsThreatConnectIocSettings
 
 threat_connect_ioc_settings block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#threat_connect_ioc_settings ChronicleFeed#threat_connect_ioc_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#threat_connect_ioc_settings | ChronicleFeed#threat_connect_ioc_settings}
 
 ---
 
@@ -2577,7 +2579,7 @@ ThreatConnectIocV3Settings ChronicleFeedDetailsThreatConnectIocV3Settings
 
 threat_connect_ioc_v3_settings block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#threat_connect_ioc_v3_settings ChronicleFeed#threat_connect_ioc_v3_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#threat_connect_ioc_v3_settings | ChronicleFeed#threat_connect_ioc_v3_settings}
 
 ---
 
@@ -2591,7 +2593,7 @@ TrellixHxAlertsSettings ChronicleFeedDetailsTrellixHxAlertsSettings
 
 trellix_hx_alerts_settings block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#trellix_hx_alerts_settings ChronicleFeed#trellix_hx_alerts_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#trellix_hx_alerts_settings | ChronicleFeed#trellix_hx_alerts_settings}
 
 ---
 
@@ -2605,7 +2607,7 @@ TrellixHxBulkAcqsSettings ChronicleFeedDetailsTrellixHxBulkAcqsSettings
 
 trellix_hx_bulk_acqs_settings block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#trellix_hx_bulk_acqs_settings ChronicleFeed#trellix_hx_bulk_acqs_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#trellix_hx_bulk_acqs_settings | ChronicleFeed#trellix_hx_bulk_acqs_settings}
 
 ---
 
@@ -2619,7 +2621,7 @@ TrellixHxHostsSettings ChronicleFeedDetailsTrellixHxHostsSettings
 
 trellix_hx_hosts_settings block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#trellix_hx_hosts_settings ChronicleFeed#trellix_hx_hosts_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#trellix_hx_hosts_settings | ChronicleFeed#trellix_hx_hosts_settings}
 
 ---
 
@@ -2633,7 +2635,7 @@ WebhookSettings ChronicleFeedDetailsWebhookSettings
 
 webhook_settings block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#webhook_settings ChronicleFeed#webhook_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#webhook_settings | ChronicleFeed#webhook_settings}
 
 ---
 
@@ -2647,7 +2649,7 @@ WorkdaySettings ChronicleFeedDetailsWorkdaySettings
 
 workday_settings block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#workday_settings ChronicleFeed#workday_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#workday_settings | ChronicleFeed#workday_settings}
 
 ---
 
@@ -2661,7 +2663,7 @@ WorkspaceActivitySettings ChronicleFeedDetailsWorkspaceActivitySettings
 
 workspace_activity_settings block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#workspace_activity_settings ChronicleFeed#workspace_activity_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#workspace_activity_settings | ChronicleFeed#workspace_activity_settings}
 
 ---
 
@@ -2675,7 +2677,7 @@ WorkspaceAlertsSettings ChronicleFeedDetailsWorkspaceAlertsSettings
 
 workspace_alerts_settings block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#workspace_alerts_settings ChronicleFeed#workspace_alerts_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#workspace_alerts_settings | ChronicleFeed#workspace_alerts_settings}
 
 ---
 
@@ -2689,7 +2691,7 @@ WorkspaceChromeOsSettings ChronicleFeedDetailsWorkspaceChromeOsSettings
 
 workspace_chrome_os_settings block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#workspace_chrome_os_settings ChronicleFeed#workspace_chrome_os_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#workspace_chrome_os_settings | ChronicleFeed#workspace_chrome_os_settings}
 
 ---
 
@@ -2703,7 +2705,7 @@ WorkspaceGroupsSettings ChronicleFeedDetailsWorkspaceGroupsSettings
 
 workspace_groups_settings block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#workspace_groups_settings ChronicleFeed#workspace_groups_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#workspace_groups_settings | ChronicleFeed#workspace_groups_settings}
 
 ---
 
@@ -2717,7 +2719,7 @@ WorkspaceMobileSettings ChronicleFeedDetailsWorkspaceMobileSettings
 
 workspace_mobile_settings block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#workspace_mobile_settings ChronicleFeed#workspace_mobile_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#workspace_mobile_settings | ChronicleFeed#workspace_mobile_settings}
 
 ---
 
@@ -2731,7 +2733,7 @@ WorkspacePrivilegesSettings ChronicleFeedDetailsWorkspacePrivilegesSettings
 
 workspace_privileges_settings block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#workspace_privileges_settings ChronicleFeed#workspace_privileges_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#workspace_privileges_settings | ChronicleFeed#workspace_privileges_settings}
 
 ---
 
@@ -2745,7 +2747,7 @@ WorkspaceUsersSettings ChronicleFeedDetailsWorkspaceUsersSettings
 
 workspace_users_settings block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#workspace_users_settings ChronicleFeed#workspace_users_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#workspace_users_settings | ChronicleFeed#workspace_users_settings}
 
 ---
 
@@ -2798,7 +2800,7 @@ S3Uri *string
 
 S3 URI.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#s3_uri ChronicleFeed#s3_uri}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#s3_uri | ChronicleFeed#s3_uri}
 
 ---
 
@@ -2812,7 +2814,7 @@ SourceDeletionOption *string
 
 Possible values: SOURCE_DELETION_NEVER SOURCE_DELETION_ON_SUCCESS SOURCE_DELETION_ON_SUCCESS_FILES_ONLY.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#source_deletion_option ChronicleFeed#source_deletion_option}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#source_deletion_option | ChronicleFeed#source_deletion_option}
 
 ---
 
@@ -2826,7 +2828,7 @@ SourceType *string
 
 Possible values: FILES FOLDERS FOLDERS_RECURSIVE.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#source_type ChronicleFeed#source_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#source_type | ChronicleFeed#source_type}
 
 ---
 
@@ -2840,7 +2842,7 @@ Authentication ChronicleFeedDetailsAmazonS3SettingsAuthentication
 
 authentication block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication ChronicleFeed#authentication}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication | ChronicleFeed#authentication}
 
 ---
 
@@ -2884,7 +2886,7 @@ Region *string
 
 Possible values: US_EAST_1 US_EAST_2 US_WEST_1 US_WEST_2 US_GOV_CLOUD US_GOV_EAST_1 EU_WEST_1 EU_WEST_2 EU_WEST_3 EU_CENTRAL_1 EU_NORTH_1 EU_SOUTH_1 AP_SOUTH_1 AP_SOUTHEAST_1 AP_SOUTHEAST_2 AP_SOUTHEAST_3 AP_NORTHEAST_1 AP_NORTHEAST_2 AP_NORTHEAST_3 AP_EAST_1 SA_EAST_1 CN_NORTH_1 CN_NORTHWEST_1 CA_CENTRAL_1 AF_SOUTH_1 ME_SOUTH_1 AP_SOUTH_2 AP_SOUTHEAST_4 CA_WEST_1 EU_SOUTH_2 EU_CENTRAL_2 IL_CENTRAL_1 ME_CENTRAL_1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#region ChronicleFeed#region}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#region | ChronicleFeed#region}
 
 ---
 
@@ -2898,7 +2900,7 @@ AccessKeyId *string
 
 Access key ID. Used when using access key auth.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#access_key_id ChronicleFeed#access_key_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#access_key_id | ChronicleFeed#access_key_id}
 
 ---
 
@@ -2912,7 +2914,7 @@ ClientId *string
 
 Client ID. Used when using OAuth auth.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#client_id ChronicleFeed#client_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#client_id | ChronicleFeed#client_id}
 
 ---
 
@@ -2926,7 +2928,7 @@ ClientSecret *string
 
 Client secret. Used when using OAuth auth.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#client_secret ChronicleFeed#client_secret}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#client_secret | ChronicleFeed#client_secret}
 
 ---
 
@@ -2940,7 +2942,7 @@ RefreshUri *string
 
 Refresh URI. Used when using OAuth auth.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#refresh_uri ChronicleFeed#refresh_uri}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#refresh_uri | ChronicleFeed#refresh_uri}
 
 ---
 
@@ -2954,7 +2956,7 @@ SecretAccessKey *string
 
 Secret access key. Used when using access key auth.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#secret_access_key ChronicleFeed#secret_access_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#secret_access_key | ChronicleFeed#secret_access_key}
 
 ---
 
@@ -2994,7 +2996,7 @@ Authentication ChronicleFeedDetailsAmazonS3V2SettingsAuthentication
 
 authentication block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication ChronicleFeed#authentication}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication | ChronicleFeed#authentication}
 
 ---
 
@@ -3008,7 +3010,7 @@ S3Uri *string
 
 S3 URI.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#s3_uri ChronicleFeed#s3_uri}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#s3_uri | ChronicleFeed#s3_uri}
 
 ---
 
@@ -3022,7 +3024,7 @@ MaxLookbackDays *f64
 
 Maximum File Age to ingest in days.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#max_lookback_days ChronicleFeed#max_lookback_days}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#max_lookback_days | ChronicleFeed#max_lookback_days}
 
 ---
 
@@ -3036,7 +3038,7 @@ SourceDeletionOption *string
 
 Possible values: NEVER ON_SUCCESS.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#source_deletion_option ChronicleFeed#source_deletion_option}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#source_deletion_option | ChronicleFeed#source_deletion_option}
 
 ---
 
@@ -3072,7 +3074,7 @@ AccessKeySecretAuth ChronicleFeedDetailsAmazonS3V2SettingsAuthenticationAccessKe
 
 access_key_secret_auth block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#access_key_secret_auth ChronicleFeed#access_key_secret_auth}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#access_key_secret_auth | ChronicleFeed#access_key_secret_auth}
 
 ---
 
@@ -3086,7 +3088,7 @@ AwsIamRoleAuth ChronicleFeedDetailsAmazonS3V2SettingsAuthenticationAwsIamRoleAut
 
 aws_iam_role_auth block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#aws_iam_role_auth ChronicleFeed#aws_iam_role_auth}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#aws_iam_role_auth | ChronicleFeed#aws_iam_role_auth}
 
 ---
 
@@ -3122,7 +3124,7 @@ AccessKeyId *string
 
 Access Key ID for an AWS account (a 20-character, alphanumeric string).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#access_key_id ChronicleFeed#access_key_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#access_key_id | ChronicleFeed#access_key_id}
 
 ---
 
@@ -3136,7 +3138,7 @@ SecretAccessKey *string
 
 Secret Access Key for an AWS account (a 40-character string).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#secret_access_key ChronicleFeed#secret_access_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#secret_access_key | ChronicleFeed#secret_access_key}
 
 ---
 
@@ -3172,7 +3174,7 @@ AwsIamRoleArn *string
 
 AWS IAM Role for Identity Federation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#aws_iam_role_arn ChronicleFeed#aws_iam_role_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#aws_iam_role_arn | ChronicleFeed#aws_iam_role_arn}
 
 ---
 
@@ -3186,7 +3188,7 @@ SubjectId *string
 
 Subject ID to use for S3.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#subject_id ChronicleFeed#subject_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#subject_id | ChronicleFeed#subject_id}
 
 ---
 
@@ -3228,7 +3230,7 @@ AccountNumber *string
 
 Account number of the owner of the queue.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#account_number ChronicleFeed#account_number}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#account_number | ChronicleFeed#account_number}
 
 ---
 
@@ -3242,7 +3244,7 @@ Authentication ChronicleFeedDetailsAmazonSqsSettingsAuthentication
 
 authentication block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication ChronicleFeed#authentication}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication | ChronicleFeed#authentication}
 
 ---
 
@@ -3256,7 +3258,7 @@ Queue *string
 
 Name of the queue.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#queue ChronicleFeed#queue}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#queue | ChronicleFeed#queue}
 
 ---
 
@@ -3270,7 +3272,7 @@ Region *string
 
 Possible values: US_EAST_1 US_EAST_2 US_WEST_1 US_WEST_2 US_GOV_CLOUD US_GOV_EAST_1 EU_WEST_1 EU_WEST_2 EU_WEST_3 EU_CENTRAL_1 EU_NORTH_1 EU_SOUTH_1 AP_SOUTH_1 AP_SOUTHEAST_1 AP_SOUTHEAST_2 AP_SOUTHEAST_3 AP_NORTHEAST_1 AP_NORTHEAST_2 AP_NORTHEAST_3 AP_EAST_1 SA_EAST_1 CN_NORTH_1 CN_NORTHWEST_1 CA_CENTRAL_1 AF_SOUTH_1 ME_SOUTH_1 AP_SOUTH_2 AP_SOUTHEAST_4 CA_WEST_1 EU_SOUTH_2 EU_CENTRAL_2 IL_CENTRAL_1 ME_CENTRAL_1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#region ChronicleFeed#region}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#region | ChronicleFeed#region}
 
 ---
 
@@ -3284,7 +3286,7 @@ SourceDeletionOption *string
 
 Possible values: SOURCE_DELETION_NEVER SOURCE_DELETION_ON_SUCCESS SOURCE_DELETION_ON_SUCCESS_FILES_ONLY.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#source_deletion_option ChronicleFeed#source_deletion_option}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#source_deletion_option | ChronicleFeed#source_deletion_option}
 
 ---
 
@@ -3320,7 +3322,7 @@ AdditionalS3AccessKeySecretAuth ChronicleFeedDetailsAmazonSqsSettingsAuthenticat
 
 additional_s3_access_key_secret_auth block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#additional_s3_access_key_secret_auth ChronicleFeed#additional_s3_access_key_secret_auth}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#additional_s3_access_key_secret_auth | ChronicleFeed#additional_s3_access_key_secret_auth}
 
 ---
 
@@ -3334,7 +3336,7 @@ SqsAccessKeySecretAuth ChronicleFeedDetailsAmazonSqsSettingsAuthenticationSqsAcc
 
 sqs_access_key_secret_auth block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#sqs_access_key_secret_auth ChronicleFeed#sqs_access_key_secret_auth}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#sqs_access_key_secret_auth | ChronicleFeed#sqs_access_key_secret_auth}
 
 ---
 
@@ -3370,7 +3372,7 @@ AccessKeyId *string
 
 Access key ID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#access_key_id ChronicleFeed#access_key_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#access_key_id | ChronicleFeed#access_key_id}
 
 ---
 
@@ -3384,7 +3386,7 @@ SecretAccessKey *string
 
 Secret access key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#secret_access_key ChronicleFeed#secret_access_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#secret_access_key | ChronicleFeed#secret_access_key}
 
 ---
 
@@ -3420,7 +3422,7 @@ AccessKeyId *string
 
 Access key ID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#access_key_id ChronicleFeed#access_key_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#access_key_id | ChronicleFeed#access_key_id}
 
 ---
 
@@ -3434,7 +3436,7 @@ SecretAccessKey *string
 
 Secret access key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#secret_access_key ChronicleFeed#secret_access_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#secret_access_key | ChronicleFeed#secret_access_key}
 
 ---
 
@@ -3476,7 +3478,7 @@ Authentication ChronicleFeedDetailsAmazonSqsV2SettingsAuthentication
 
 authentication block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication ChronicleFeed#authentication}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication | ChronicleFeed#authentication}
 
 ---
 
@@ -3490,7 +3492,7 @@ Queue *string
 
 Amazon Resource Name(ARN) of the queue.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#queue ChronicleFeed#queue}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#queue | ChronicleFeed#queue}
 
 ---
 
@@ -3504,7 +3506,7 @@ S3Uri *string
 
 S3 URI.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#s3_uri ChronicleFeed#s3_uri}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#s3_uri | ChronicleFeed#s3_uri}
 
 ---
 
@@ -3518,7 +3520,7 @@ MaxLookbackDays *f64
 
 Maximum File Age to ingest in days.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#max_lookback_days ChronicleFeed#max_lookback_days}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#max_lookback_days | ChronicleFeed#max_lookback_days}
 
 ---
 
@@ -3532,7 +3534,7 @@ SourceDeletionOption *string
 
 Possible values: NEVER ON_SUCCESS.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#source_deletion_option ChronicleFeed#source_deletion_option}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#source_deletion_option | ChronicleFeed#source_deletion_option}
 
 ---
 
@@ -3568,7 +3570,7 @@ AwsIamRoleAuth ChronicleFeedDetailsAmazonSqsV2SettingsAuthenticationAwsIamRoleAu
 
 aws_iam_role_auth block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#aws_iam_role_auth ChronicleFeed#aws_iam_role_auth}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#aws_iam_role_auth | ChronicleFeed#aws_iam_role_auth}
 
 ---
 
@@ -3582,7 +3584,7 @@ SqsV2AccessKeySecretAuth ChronicleFeedDetailsAmazonSqsV2SettingsAuthenticationSq
 
 sqs_v2_access_key_secret_auth block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#sqs_v2_access_key_secret_auth ChronicleFeed#sqs_v2_access_key_secret_auth}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#sqs_v2_access_key_secret_auth | ChronicleFeed#sqs_v2_access_key_secret_auth}
 
 ---
 
@@ -3618,7 +3620,7 @@ AwsIamRoleArn *string
 
 AWS IAM Role for Identity Federation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#aws_iam_role_arn ChronicleFeed#aws_iam_role_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#aws_iam_role_arn | ChronicleFeed#aws_iam_role_arn}
 
 ---
 
@@ -3632,7 +3634,7 @@ SubjectId *string
 
 Subject ID to use for SQS.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#subject_id ChronicleFeed#subject_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#subject_id | ChronicleFeed#subject_id}
 
 ---
 
@@ -3668,7 +3670,7 @@ AccessKeyId *string
 
 Access key ID of the S3 bucket.  Ex: AKIABCDEFGHIJKL.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#access_key_id ChronicleFeed#access_key_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#access_key_id | ChronicleFeed#access_key_id}
 
 ---
 
@@ -3682,7 +3684,7 @@ SecretAccessKey *string
 
 Secret access key to access the S3 bucket.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#secret_access_key ChronicleFeed#secret_access_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#secret_access_key | ChronicleFeed#secret_access_key}
 
 ---
 
@@ -3716,7 +3718,7 @@ Authentication ChronicleFeedDetailsAnomaliSettingsAuthentication
 
 authentication block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication ChronicleFeed#authentication}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication | ChronicleFeed#authentication}
 
 ---
 
@@ -3752,7 +3754,7 @@ Secret *string
 
 Secret of the account identified by user_name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#secret ChronicleFeed#secret}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#secret | ChronicleFeed#secret}
 
 ---
 
@@ -3766,7 +3768,7 @@ User *string
 
 Username of an identity used for authentication.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#user ChronicleFeed#user}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#user | ChronicleFeed#user}
 
 ---
 
@@ -3800,7 +3802,7 @@ Authentication ChronicleFeedDetailsAwsEc2HostsSettingsAuthentication
 
 authentication block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication ChronicleFeed#authentication}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication | ChronicleFeed#authentication}
 
 ---
 
@@ -3836,7 +3838,7 @@ Secret *string
 
 Secret of the account identified by user_name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#secret ChronicleFeed#secret}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#secret | ChronicleFeed#secret}
 
 ---
 
@@ -3850,7 +3852,7 @@ User *string
 
 Username of an identity used for authentication.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#user ChronicleFeed#user}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#user | ChronicleFeed#user}
 
 ---
 
@@ -3884,7 +3886,7 @@ Authentication ChronicleFeedDetailsAwsEc2InstancesSettingsAuthentication
 
 authentication block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication ChronicleFeed#authentication}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication | ChronicleFeed#authentication}
 
 ---
 
@@ -3920,7 +3922,7 @@ Secret *string
 
 Secret of the account identified by user_name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#secret ChronicleFeed#secret}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#secret | ChronicleFeed#secret}
 
 ---
 
@@ -3934,7 +3936,7 @@ User *string
 
 Username of an identity used for authentication.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#user ChronicleFeed#user}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#user | ChronicleFeed#user}
 
 ---
 
@@ -3968,7 +3970,7 @@ Authentication ChronicleFeedDetailsAwsEc2VpcsSettingsAuthentication
 
 authentication block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication ChronicleFeed#authentication}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication | ChronicleFeed#authentication}
 
 ---
 
@@ -4004,7 +4006,7 @@ Secret *string
 
 Secret of the account identified by user_name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#secret ChronicleFeed#secret}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#secret | ChronicleFeed#secret}
 
 ---
 
@@ -4018,7 +4020,7 @@ User *string
 
 Username of an identity used for authentication.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#user ChronicleFeed#user}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#user | ChronicleFeed#user}
 
 ---
 
@@ -4054,7 +4056,7 @@ ApiType *string
 
 Supported AWS IAM api type. Possible values: USERS ROLES GROUPS.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#api_type ChronicleFeed#api_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#api_type | ChronicleFeed#api_type}
 
 ---
 
@@ -4068,7 +4070,7 @@ Authentication ChronicleFeedDetailsAwsIamSettingsAuthentication
 
 authentication block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication ChronicleFeed#authentication}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication | ChronicleFeed#authentication}
 
 ---
 
@@ -4104,7 +4106,7 @@ Secret *string
 
 Secret of the account identified by user_name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#secret ChronicleFeed#secret}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#secret | ChronicleFeed#secret}
 
 ---
 
@@ -4118,7 +4120,7 @@ User *string
 
 Username of an identity used for authentication.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#user ChronicleFeed#user}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#user | ChronicleFeed#user}
 
 ---
 
@@ -4158,7 +4160,7 @@ AuthEndpoint *string
 
 API Auth Endpoint.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#auth_endpoint ChronicleFeed#auth_endpoint}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#auth_endpoint | ChronicleFeed#auth_endpoint}
 
 ---
 
@@ -4172,7 +4174,7 @@ Authentication ChronicleFeedDetailsAzureAdAuditSettingsAuthentication
 
 authentication block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication ChronicleFeed#authentication}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication | ChronicleFeed#authentication}
 
 ---
 
@@ -4186,7 +4188,7 @@ Hostname *string
 
 API Hostname.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#hostname ChronicleFeed#hostname}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#hostname | ChronicleFeed#hostname}
 
 ---
 
@@ -4200,7 +4202,7 @@ TenantId *string
 
 Tenant ID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#tenant_id ChronicleFeed#tenant_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#tenant_id | ChronicleFeed#tenant_id}
 
 ---
 
@@ -4236,7 +4238,7 @@ ClientId *string
 
 Client ID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#client_id ChronicleFeed#client_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#client_id | ChronicleFeed#client_id}
 
 ---
 
@@ -4250,7 +4252,7 @@ ClientSecret *string
 
 Client secret.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#client_secret ChronicleFeed#client_secret}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#client_secret | ChronicleFeed#client_secret}
 
 ---
 
@@ -4294,7 +4296,7 @@ AuthEndpoint *string
 
 API Auth Endpoint.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#auth_endpoint ChronicleFeed#auth_endpoint}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#auth_endpoint | ChronicleFeed#auth_endpoint}
 
 ---
 
@@ -4308,7 +4310,7 @@ Authentication ChronicleFeedDetailsAzureAdContextSettingsAuthentication
 
 authentication block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication ChronicleFeed#authentication}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication | ChronicleFeed#authentication}
 
 ---
 
@@ -4322,7 +4324,7 @@ Hostname *string
 
 API Hostname.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#hostname ChronicleFeed#hostname}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#hostname | ChronicleFeed#hostname}
 
 ---
 
@@ -4336,7 +4338,7 @@ RetrieveDevices interface{}
 
 Whether to retrieve device information in user context.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#retrieve_devices ChronicleFeed#retrieve_devices}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#retrieve_devices | ChronicleFeed#retrieve_devices}
 
 ---
 
@@ -4350,7 +4352,7 @@ RetrieveGroups interface{}
 
 Whether to retrieve group information in user context.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#retrieve_groups ChronicleFeed#retrieve_groups}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#retrieve_groups | ChronicleFeed#retrieve_groups}
 
 ---
 
@@ -4364,7 +4366,7 @@ TenantId *string
 
 Tenant ID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#tenant_id ChronicleFeed#tenant_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#tenant_id | ChronicleFeed#tenant_id}
 
 ---
 
@@ -4400,7 +4402,7 @@ ClientId *string
 
 Client ID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#client_id ChronicleFeed#client_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#client_id | ChronicleFeed#client_id}
 
 ---
 
@@ -4414,7 +4416,7 @@ ClientSecret *string
 
 Client secret.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#client_secret ChronicleFeed#client_secret}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#client_secret | ChronicleFeed#client_secret}
 
 ---
 
@@ -4454,7 +4456,7 @@ AuthEndpoint *string
 
 API Auth Endpoint.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#auth_endpoint ChronicleFeed#auth_endpoint}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#auth_endpoint | ChronicleFeed#auth_endpoint}
 
 ---
 
@@ -4468,7 +4470,7 @@ Authentication ChronicleFeedDetailsAzureAdSettingsAuthentication
 
 authentication block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication ChronicleFeed#authentication}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication | ChronicleFeed#authentication}
 
 ---
 
@@ -4482,7 +4484,7 @@ Hostname *string
 
 API Hostname.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#hostname ChronicleFeed#hostname}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#hostname | ChronicleFeed#hostname}
 
 ---
 
@@ -4496,7 +4498,7 @@ TenantId *string
 
 Tenant ID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#tenant_id ChronicleFeed#tenant_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#tenant_id | ChronicleFeed#tenant_id}
 
 ---
 
@@ -4532,7 +4534,7 @@ ClientId *string
 
 Client ID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#client_id ChronicleFeed#client_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#client_id | ChronicleFeed#client_id}
 
 ---
 
@@ -4546,7 +4548,7 @@ ClientSecret *string
 
 Client secret.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#client_secret ChronicleFeed#client_secret}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#client_secret | ChronicleFeed#client_secret}
 
 ---
 
@@ -4586,7 +4588,7 @@ Authentication ChronicleFeedDetailsAzureBlobStoreSettingsAuthentication
 
 authentication block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication ChronicleFeed#authentication}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication | ChronicleFeed#authentication}
 
 ---
 
@@ -4600,7 +4602,7 @@ AzureUri *string
 
 Azure URI.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#azure_uri ChronicleFeed#azure_uri}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#azure_uri | ChronicleFeed#azure_uri}
 
 ---
 
@@ -4614,7 +4616,7 @@ SourceDeletionOption *string
 
 Possible values: SOURCE_DELETION_NEVER SOURCE_DELETION_ON_SUCCESS SOURCE_DELETION_ON_SUCCESS_FILES_ONLY.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#source_deletion_option ChronicleFeed#source_deletion_option}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#source_deletion_option | ChronicleFeed#source_deletion_option}
 
 ---
 
@@ -4628,7 +4630,7 @@ SourceType *string
 
 Possible values: FILES FOLDERS FOLDERS_RECURSIVE.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#source_type ChronicleFeed#source_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#source_type | ChronicleFeed#source_type}
 
 ---
 
@@ -4664,7 +4666,7 @@ SasToken *string
 
 SAS Token.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#sas_token ChronicleFeed#sas_token}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#sas_token | ChronicleFeed#sas_token}
 
 ---
 
@@ -4678,7 +4680,7 @@ SharedKey *string
 
 Shared Key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#shared_key ChronicleFeed#shared_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#shared_key | ChronicleFeed#shared_key}
 
 ---
 
@@ -4718,7 +4720,7 @@ Authentication ChronicleFeedDetailsAzureBlobStoreV2SettingsAuthentication
 
 authentication block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication ChronicleFeed#authentication}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication | ChronicleFeed#authentication}
 
 ---
 
@@ -4732,7 +4734,7 @@ AzureUri *string
 
 Azure URI.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#azure_uri ChronicleFeed#azure_uri}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#azure_uri | ChronicleFeed#azure_uri}
 
 ---
 
@@ -4746,7 +4748,7 @@ MaxLookbackDays *f64
 
 Maximum File Age to ingest in days.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#max_lookback_days ChronicleFeed#max_lookback_days}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#max_lookback_days | ChronicleFeed#max_lookback_days}
 
 ---
 
@@ -4760,7 +4762,7 @@ SourceDeletionOption *string
 
 Possible values: NEVER ON_SUCCESS.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#source_deletion_option ChronicleFeed#source_deletion_option}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#source_deletion_option | ChronicleFeed#source_deletion_option}
 
 ---
 
@@ -4798,7 +4800,7 @@ AccessKey *string
 
 Access Key also known as shared key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#access_key ChronicleFeed#access_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#access_key | ChronicleFeed#access_key}
 
 ---
 
@@ -4812,7 +4814,7 @@ AzureV2WorkloadIdentityFederation ChronicleFeedDetailsAzureBlobStoreV2SettingsAu
 
 azure_v2_workload_identity_federation block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#azure_v2_workload_identity_federation ChronicleFeed#azure_v2_workload_identity_federation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#azure_v2_workload_identity_federation | ChronicleFeed#azure_v2_workload_identity_federation}
 
 ---
 
@@ -4826,7 +4828,7 @@ SasToken *string
 
 SAS Token.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#sas_token ChronicleFeed#sas_token}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#sas_token | ChronicleFeed#sas_token}
 
 ---
 
@@ -4864,7 +4866,7 @@ ClientId *string
 
 OAuth client ID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#client_id ChronicleFeed#client_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#client_id | ChronicleFeed#client_id}
 
 ---
 
@@ -4878,7 +4880,7 @@ SubjectId *string
 
 Subject ID of the Azure subscription.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#subject_id ChronicleFeed#subject_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#subject_id | ChronicleFeed#subject_id}
 
 ---
 
@@ -4892,7 +4894,7 @@ TenantId *string
 
 Tenant ID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#tenant_id ChronicleFeed#tenant_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#tenant_id | ChronicleFeed#tenant_id}
 
 ---
 
@@ -4936,7 +4938,7 @@ ConsumerGroup *string
 
 Event hub consumer group to read from.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#consumer_group ChronicleFeed#consumer_group}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#consumer_group | ChronicleFeed#consumer_group}
 
 ---
 
@@ -4950,7 +4952,7 @@ EventHubConnectionString *string
 
 Event hub connection string for authentication.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#event_hub_connection_string ChronicleFeed#event_hub_connection_string}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#event_hub_connection_string | ChronicleFeed#event_hub_connection_string}
 
 ---
 
@@ -4964,7 +4966,7 @@ Name *string
 
 Event hub to read from.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#name ChronicleFeed#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#name | ChronicleFeed#name}
 
 ---
 
@@ -4978,7 +4980,7 @@ AzureSasToken *string
 
 SAS token.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#azure_sas_token ChronicleFeed#azure_sas_token}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#azure_sas_token | ChronicleFeed#azure_sas_token}
 
 ---
 
@@ -4992,7 +4994,7 @@ AzureStorageConnectionString *string
 
 Blob store connection string for authentication.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#azure_storage_connection_string ChronicleFeed#azure_storage_connection_string}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#azure_storage_connection_string | ChronicleFeed#azure_storage_connection_string}
 
 ---
 
@@ -5006,7 +5008,7 @@ AzureStorageContainer *string
 
 Blob storage container name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#azure_storage_container ChronicleFeed#azure_storage_container}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#azure_storage_container | ChronicleFeed#azure_storage_container}
 
 ---
 
@@ -5046,7 +5048,7 @@ AuthEndpoint *string
 
 API Auth Endpoint.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#auth_endpoint ChronicleFeed#auth_endpoint}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#auth_endpoint | ChronicleFeed#auth_endpoint}
 
 ---
 
@@ -5060,7 +5062,7 @@ Authentication ChronicleFeedDetailsAzureMdmIntuneSettingsAuthentication
 
 authentication block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication ChronicleFeed#authentication}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication | ChronicleFeed#authentication}
 
 ---
 
@@ -5074,7 +5076,7 @@ Hostname *string
 
 API Hostname.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#hostname ChronicleFeed#hostname}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#hostname | ChronicleFeed#hostname}
 
 ---
 
@@ -5088,7 +5090,7 @@ TenantId *string
 
 Tenant ID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#tenant_id ChronicleFeed#tenant_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#tenant_id | ChronicleFeed#tenant_id}
 
 ---
 
@@ -5124,7 +5126,7 @@ ClientId *string
 
 Client ID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#client_id ChronicleFeed#client_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#client_id | ChronicleFeed#client_id}
 
 ---
 
@@ -5138,7 +5140,7 @@ ClientSecret *string
 
 Client secret.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#client_secret ChronicleFeed#client_secret}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#client_secret | ChronicleFeed#client_secret}
 
 ---
 
@@ -5174,7 +5176,7 @@ Authentication ChronicleFeedDetailsCloudPassageSettingsAuthentication
 
 authentication block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication ChronicleFeed#authentication}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication | ChronicleFeed#authentication}
 
 ---
 
@@ -5188,7 +5190,7 @@ EventTypes *[]*string
 
 Event types filter for the events API.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#event_types ChronicleFeed#event_types}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#event_types | ChronicleFeed#event_types}
 
 ---
 
@@ -5224,7 +5226,7 @@ Secret *string
 
 Secret of the account identified by user_name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#secret ChronicleFeed#secret}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#secret | ChronicleFeed#secret}
 
 ---
 
@@ -5238,7 +5240,7 @@ User *string
 
 Username of an identity used for authentication.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#user ChronicleFeed#user}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#user | ChronicleFeed#user}
 
 ---
 
@@ -5276,7 +5278,7 @@ Authentication ChronicleFeedDetailsCortexXdrSettingsAuthentication
 
 authentication block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication ChronicleFeed#authentication}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication | ChronicleFeed#authentication}
 
 ---
 
@@ -5290,7 +5292,7 @@ Endpoint *string
 
 API Endpoint.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#endpoint ChronicleFeed#endpoint}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#endpoint | ChronicleFeed#endpoint}
 
 ---
 
@@ -5304,7 +5306,7 @@ Hostname *string
 
 API Hostname.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#hostname ChronicleFeed#hostname}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#hostname | ChronicleFeed#hostname}
 
 ---
 
@@ -5338,7 +5340,7 @@ HeaderKeyValues interface{}
 
 header_key_values block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#header_key_values ChronicleFeed#header_key_values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#header_key_values | ChronicleFeed#header_key_values}
 
 ---
 
@@ -5374,7 +5376,7 @@ Key *string
 
 Key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#key ChronicleFeed#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#key | ChronicleFeed#key}
 
 ---
 
@@ -5388,7 +5390,7 @@ Value *string
 
 Value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#value ChronicleFeed#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#value | ChronicleFeed#value}
 
 ---
 
@@ -5426,7 +5428,7 @@ Authentication ChronicleFeedDetailsCrowdstrikeAlertsSettingsAuthentication
 
 authentication block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication ChronicleFeed#authentication}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication | ChronicleFeed#authentication}
 
 ---
 
@@ -5440,7 +5442,7 @@ Hostname *string
 
 API Hostname.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#hostname ChronicleFeed#hostname}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#hostname | ChronicleFeed#hostname}
 
 ---
 
@@ -5454,7 +5456,7 @@ IngestionType *string
 
 Ingestion Type. Possible values: BRING_ALL_ALERTS BRING_ONLY_NEW_ALERTS.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#ingestion_type ChronicleFeed#ingestion_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#ingestion_type | ChronicleFeed#ingestion_type}
 
 ---
 
@@ -5492,7 +5494,7 @@ ClientId *string
 
 Client ID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#client_id ChronicleFeed#client_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#client_id | ChronicleFeed#client_id}
 
 ---
 
@@ -5506,7 +5508,7 @@ ClientSecret *string
 
 Client secret.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#client_secret ChronicleFeed#client_secret}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#client_secret | ChronicleFeed#client_secret}
 
 ---
 
@@ -5520,7 +5522,7 @@ TokenEndpoint *string
 
 Token endpoint.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#token_endpoint ChronicleFeed#token_endpoint}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#token_endpoint | ChronicleFeed#token_endpoint}
 
 ---
 
@@ -5558,7 +5560,7 @@ Authentication ChronicleFeedDetailsCrowdstrikeDetectsSettingsAuthentication
 
 authentication block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication ChronicleFeed#authentication}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication | ChronicleFeed#authentication}
 
 ---
 
@@ -5572,7 +5574,7 @@ Hostname *string
 
 API Hostname.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#hostname ChronicleFeed#hostname}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#hostname | ChronicleFeed#hostname}
 
 ---
 
@@ -5586,7 +5588,7 @@ IngestionType *string
 
 Ingestion Type. Possible values: BRING_ONLY_NEW_DETECTIONS BRING_ALL_DETECTIONS.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#ingestion_type ChronicleFeed#ingestion_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#ingestion_type | ChronicleFeed#ingestion_type}
 
 ---
 
@@ -5624,7 +5626,7 @@ ClientId *string
 
 Client ID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#client_id ChronicleFeed#client_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#client_id | ChronicleFeed#client_id}
 
 ---
 
@@ -5638,7 +5640,7 @@ ClientSecret *string
 
 Client secret.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#client_secret ChronicleFeed#client_secret}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#client_secret | ChronicleFeed#client_secret}
 
 ---
 
@@ -5652,7 +5654,7 @@ TokenEndpoint *string
 
 Token endpoint.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#token_endpoint ChronicleFeed#token_endpoint}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#token_endpoint | ChronicleFeed#token_endpoint}
 
 ---
 
@@ -5688,7 +5690,7 @@ ApiEndpoint *string
 
 Full API Endpoint.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#api_endpoint ChronicleFeed#api_endpoint}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#api_endpoint | ChronicleFeed#api_endpoint}
 
 ---
 
@@ -5702,7 +5704,7 @@ Authentication ChronicleFeedDetailsDummyLogTypeSettingsAuthentication
 
 authentication block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication ChronicleFeed#authentication}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication | ChronicleFeed#authentication}
 
 ---
 
@@ -5736,7 +5738,7 @@ HeaderKeyValues interface{}
 
 header_key_values block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#header_key_values ChronicleFeed#header_key_values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#header_key_values | ChronicleFeed#header_key_values}
 
 ---
 
@@ -5772,7 +5774,7 @@ Key *string
 
 Key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#key ChronicleFeed#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#key | ChronicleFeed#key}
 
 ---
 
@@ -5786,7 +5788,7 @@ Value *string
 
 Value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#value ChronicleFeed#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#value | ChronicleFeed#value}
 
 ---
 
@@ -5822,7 +5824,7 @@ Authentication ChronicleFeedDetailsDuoAuthSettingsAuthentication
 
 authentication block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication ChronicleFeed#authentication}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication | ChronicleFeed#authentication}
 
 ---
 
@@ -5836,7 +5838,7 @@ Hostname *string
 
 API Hostname.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#hostname ChronicleFeed#hostname}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#hostname | ChronicleFeed#hostname}
 
 ---
 
@@ -5872,7 +5874,7 @@ Secret *string
 
 Secret of the account identified by user_name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#secret ChronicleFeed#secret}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#secret | ChronicleFeed#secret}
 
 ---
 
@@ -5886,7 +5888,7 @@ User *string
 
 Username of an identity used for authentication.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#user ChronicleFeed#user}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#user | ChronicleFeed#user}
 
 ---
 
@@ -5922,7 +5924,7 @@ Authentication ChronicleFeedDetailsDuoUserContextSettingsAuthentication
 
 authentication block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication ChronicleFeed#authentication}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication | ChronicleFeed#authentication}
 
 ---
 
@@ -5936,7 +5938,7 @@ Hostname *string
 
 API hostname.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#hostname ChronicleFeed#hostname}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#hostname | ChronicleFeed#hostname}
 
 ---
 
@@ -5972,7 +5974,7 @@ Secret *string
 
 Secret of the account identified by user_name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#secret ChronicleFeed#secret}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#secret | ChronicleFeed#secret}
 
 ---
 
@@ -5986,7 +5988,7 @@ User *string
 
 Username of an identity used for authentication.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#user ChronicleFeed#user}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#user | ChronicleFeed#user}
 
 ---
 
@@ -6026,7 +6028,7 @@ Authentication ChronicleFeedDetailsFoxItStixSettingsAuthentication
 
 authentication block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication ChronicleFeed#authentication}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication | ChronicleFeed#authentication}
 
 ---
 
@@ -6040,7 +6042,7 @@ Collection *string
 
 Collection available at the poll service.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#collection ChronicleFeed#collection}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#collection | ChronicleFeed#collection}
 
 ---
 
@@ -6054,7 +6056,7 @@ PollServiceUri *string
 
 TAXII poll service URI.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#poll_service_uri ChronicleFeed#poll_service_uri}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#poll_service_uri | ChronicleFeed#poll_service_uri}
 
 ---
 
@@ -6068,7 +6070,7 @@ Ssl ChronicleFeedDetailsFoxItStixSettingsSsl
 
 ssl block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#ssl ChronicleFeed#ssl}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#ssl | ChronicleFeed#ssl}
 
 ---
 
@@ -6104,7 +6106,7 @@ Secret *string
 
 Secret of the account identified by user_name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#secret ChronicleFeed#secret}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#secret | ChronicleFeed#secret}
 
 ---
 
@@ -6118,7 +6120,7 @@ User *string
 
 Username of an identity used for authentication.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#user ChronicleFeed#user}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#user | ChronicleFeed#user}
 
 ---
 
@@ -6165,7 +6167,7 @@ DEK-Info: DES-EDE3-CBC,F23074E02CF47304
 
 -----END RSA PRIVATE KEY-----
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#encoded_private_key ChronicleFeed#encoded_private_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#encoded_private_key | ChronicleFeed#encoded_private_key}
 
 ---
 
@@ -6188,7 +6190,7 @@ Example:
 
 -----END CERTIFICATE-----
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#ssl_certificate ChronicleFeed#ssl_certificate}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#ssl_certificate | ChronicleFeed#ssl_certificate}
 
 ---
 
@@ -6226,7 +6228,7 @@ BucketUri *string
 
 Bucket URI.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#bucket_uri ChronicleFeed#bucket_uri}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#bucket_uri | ChronicleFeed#bucket_uri}
 
 ---
 
@@ -6240,7 +6242,7 @@ SourceDeletionOption *string
 
 Possible values: SOURCE_DELETION_NEVER SOURCE_DELETION_ON_SUCCESS SOURCE_DELETION_ON_SUCCESS_FILES_ONLY.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#source_deletion_option ChronicleFeed#source_deletion_option}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#source_deletion_option | ChronicleFeed#source_deletion_option}
 
 ---
 
@@ -6254,7 +6256,7 @@ SourceType *string
 
 Possible values: FILES FOLDERS FOLDERS_RECURSIVE.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#source_type ChronicleFeed#source_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#source_type | ChronicleFeed#source_type}
 
 ---
 
@@ -6292,7 +6294,7 @@ BucketUri *string
 
 Google Cloud Storage Bucket URI for the feed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#bucket_uri ChronicleFeed#bucket_uri}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#bucket_uri | ChronicleFeed#bucket_uri}
 
 ---
 
@@ -6306,7 +6308,7 @@ MaxLookbackDays *f64
 
 Maximum File Age to ingest in days.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#max_lookback_days ChronicleFeed#max_lookback_days}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#max_lookback_days | ChronicleFeed#max_lookback_days}
 
 ---
 
@@ -6320,7 +6322,7 @@ SourceDeletionOption *string
 
 Possible values: NEVER ON_SUCCESS.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#source_deletion_option ChronicleFeed#source_deletion_option}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#source_deletion_option | ChronicleFeed#source_deletion_option}
 
 ---
 
@@ -6356,7 +6358,7 @@ ApiVersion *string
 
 API Version.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#api_version ChronicleFeed#api_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#api_version | ChronicleFeed#api_version}
 
 ---
 
@@ -6370,7 +6372,7 @@ Authentication ChronicleFeedDetailsGoogleCloudIdentityDevicesSettingsAuthenticat
 
 authentication block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication ChronicleFeed#authentication}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication | ChronicleFeed#authentication}
 
 ---
 
@@ -6408,7 +6410,7 @@ Claims ChronicleFeedDetailsGoogleCloudIdentityDevicesSettingsAuthenticationClaim
 
 claims block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#claims ChronicleFeed#claims}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#claims | ChronicleFeed#claims}
 
 ---
 
@@ -6422,7 +6424,7 @@ RsCredentials ChronicleFeedDetailsGoogleCloudIdentityDevicesSettingsAuthenticati
 
 rs_credentials block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#rs_credentials ChronicleFeed#rs_credentials}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#rs_credentials | ChronicleFeed#rs_credentials}
 
 ---
 
@@ -6436,7 +6438,7 @@ TokenEndpoint *string
 
 Token endpoint to get the OAuth token from.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#token_endpoint ChronicleFeed#token_endpoint}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#token_endpoint | ChronicleFeed#token_endpoint}
 
 ---
 
@@ -6474,7 +6476,7 @@ Audience *string
 
 Audience.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#audience ChronicleFeed#audience}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#audience | ChronicleFeed#audience}
 
 ---
 
@@ -6488,7 +6490,7 @@ Issuer *string
 
 Issuer. Usually the client_id.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#issuer ChronicleFeed#issuer}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#issuer | ChronicleFeed#issuer}
 
 ---
 
@@ -6502,7 +6504,7 @@ Subject *string
 
 Subject. Usually the email.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#subject ChronicleFeed#subject}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#subject | ChronicleFeed#subject}
 
 ---
 
@@ -6536,7 +6538,7 @@ PrivateKey *string
 
 Private key in PEM format.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#private_key ChronicleFeed#private_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#private_key | ChronicleFeed#private_key}
 
 ---
 
@@ -6570,7 +6572,7 @@ Authentication ChronicleFeedDetailsGoogleCloudIdentityDeviceUsersSettingsAuthent
 
 authentication block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication ChronicleFeed#authentication}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication | ChronicleFeed#authentication}
 
 ---
 
@@ -6608,7 +6610,7 @@ Claims ChronicleFeedDetailsGoogleCloudIdentityDeviceUsersSettingsAuthenticationC
 
 claims block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#claims ChronicleFeed#claims}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#claims | ChronicleFeed#claims}
 
 ---
 
@@ -6622,7 +6624,7 @@ RsCredentials ChronicleFeedDetailsGoogleCloudIdentityDeviceUsersSettingsAuthenti
 
 rs_credentials block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#rs_credentials ChronicleFeed#rs_credentials}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#rs_credentials | ChronicleFeed#rs_credentials}
 
 ---
 
@@ -6636,7 +6638,7 @@ TokenEndpoint *string
 
 Token endpoint to get the OAuth token from.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#token_endpoint ChronicleFeed#token_endpoint}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#token_endpoint | ChronicleFeed#token_endpoint}
 
 ---
 
@@ -6674,7 +6676,7 @@ Audience *string
 
 Audience.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#audience ChronicleFeed#audience}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#audience | ChronicleFeed#audience}
 
 ---
 
@@ -6688,7 +6690,7 @@ Issuer *string
 
 Issuer. Usually the client_id.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#issuer ChronicleFeed#issuer}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#issuer | ChronicleFeed#issuer}
 
 ---
 
@@ -6702,7 +6704,7 @@ Subject *string
 
 Subject. Usually the email.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#subject ChronicleFeed#subject}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#subject | ChronicleFeed#subject}
 
 ---
 
@@ -6736,7 +6738,7 @@ PrivateKey *string
 
 Private key in PEM format.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#private_key ChronicleFeed#private_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#private_key | ChronicleFeed#private_key}
 
 ---
 
@@ -6776,7 +6778,7 @@ BucketUri *string
 
 Google Cloud Storage Bucket URI for the feed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#bucket_uri ChronicleFeed#bucket_uri}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#bucket_uri | ChronicleFeed#bucket_uri}
 
 ---
 
@@ -6790,7 +6792,7 @@ PubsubSubscription *string
 
 Subscription name for pubsub topic.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#pubsub_subscription ChronicleFeed#pubsub_subscription}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#pubsub_subscription | ChronicleFeed#pubsub_subscription}
 
 ---
 
@@ -6804,7 +6806,7 @@ MaxLookbackDays *f64
 
 Maximum File Age to ingest in days.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#max_lookback_days ChronicleFeed#max_lookback_days}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#max_lookback_days | ChronicleFeed#max_lookback_days}
 
 ---
 
@@ -6818,7 +6820,7 @@ SourceDeletionOption *string
 
 Possible values: NEVER ON_SUCCESS.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#source_deletion_option ChronicleFeed#source_deletion_option}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#source_deletion_option | ChronicleFeed#source_deletion_option}
 
 ---
 
@@ -6856,7 +6858,7 @@ SourceDeletionOption *string
 
 Possible values: SOURCE_DELETION_NEVER SOURCE_DELETION_ON_SUCCESS SOURCE_DELETION_ON_SUCCESS_FILES_ONLY.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#source_deletion_option ChronicleFeed#source_deletion_option}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#source_deletion_option | ChronicleFeed#source_deletion_option}
 
 ---
 
@@ -6870,7 +6872,7 @@ SourceType *string
 
 Possible values: FILES FOLDERS FOLDERS_RECURSIVE.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#source_type ChronicleFeed#source_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#source_type | ChronicleFeed#source_type}
 
 ---
 
@@ -6884,7 +6886,7 @@ Uri *string
 
 HTTP URI.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#uri ChronicleFeed#uri}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#uri | ChronicleFeed#uri}
 
 ---
 
@@ -6918,7 +6920,7 @@ SplitDelimiter *string
 
 Delimiter to split on for the feed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#split_delimiter ChronicleFeed#split_delimiter}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#split_delimiter | ChronicleFeed#split_delimiter}
 
 ---
 
@@ -6952,7 +6954,7 @@ SplitDelimiter *string
 
 Delimiter to split on for the feed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#split_delimiter ChronicleFeed#split_delimiter}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#split_delimiter | ChronicleFeed#split_delimiter}
 
 ---
 
@@ -6986,7 +6988,7 @@ SplitDelimiter *string
 
 Delimiter to split on for the feed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#split_delimiter ChronicleFeed#split_delimiter}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#split_delimiter | ChronicleFeed#split_delimiter}
 
 ---
 
@@ -7020,7 +7022,7 @@ Authentication ChronicleFeedDetailsImpervaWafSettingsAuthentication
 
 authentication block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication ChronicleFeed#authentication}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication | ChronicleFeed#authentication}
 
 ---
 
@@ -7054,7 +7056,7 @@ HeaderKeyValues interface{}
 
 header_key_values block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#header_key_values ChronicleFeed#header_key_values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#header_key_values | ChronicleFeed#header_key_values}
 
 ---
 
@@ -7090,7 +7092,7 @@ Key *string
 
 Key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#key ChronicleFeed#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#key | ChronicleFeed#key}
 
 ---
 
@@ -7104,7 +7106,7 @@ Value *string
 
 Value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#value ChronicleFeed#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#value | ChronicleFeed#value}
 
 ---
 
@@ -7140,7 +7142,7 @@ Authentication ChronicleFeedDetailsMandiantIocSettingsAuthentication
 
 authentication block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication ChronicleFeed#authentication}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication | ChronicleFeed#authentication}
 
 ---
 
@@ -7154,7 +7156,7 @@ StartTime *string
 
 time since when to start fetching the IOCs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#start_time ChronicleFeed#start_time}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#start_time | ChronicleFeed#start_time}
 
 ---
 
@@ -7188,7 +7190,7 @@ HeaderKeyValues interface{}
 
 header_key_values block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#header_key_values ChronicleFeed#header_key_values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#header_key_values | ChronicleFeed#header_key_values}
 
 ---
 
@@ -7224,7 +7226,7 @@ Key *string
 
 Key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#key ChronicleFeed#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#key | ChronicleFeed#key}
 
 ---
 
@@ -7238,7 +7240,7 @@ Value *string
 
 Value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#value ChronicleFeed#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#value | ChronicleFeed#value}
 
 ---
 
@@ -7278,7 +7280,7 @@ AuthEndpoint *string
 
 API Auth Endpoint.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#auth_endpoint ChronicleFeed#auth_endpoint}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#auth_endpoint | ChronicleFeed#auth_endpoint}
 
 ---
 
@@ -7292,7 +7294,7 @@ Authentication ChronicleFeedDetailsMicrosoftGraphAlertSettingsAuthentication
 
 authentication block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication ChronicleFeed#authentication}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication | ChronicleFeed#authentication}
 
 ---
 
@@ -7306,7 +7308,7 @@ Hostname *string
 
 API Hostname.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#hostname ChronicleFeed#hostname}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#hostname | ChronicleFeed#hostname}
 
 ---
 
@@ -7320,7 +7322,7 @@ TenantId *string
 
 Tenant ID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#tenant_id ChronicleFeed#tenant_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#tenant_id | ChronicleFeed#tenant_id}
 
 ---
 
@@ -7356,7 +7358,7 @@ ClientId *string
 
 Client ID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#client_id ChronicleFeed#client_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#client_id | ChronicleFeed#client_id}
 
 ---
 
@@ -7370,7 +7372,7 @@ ClientSecret *string
 
 Client secret.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#client_secret ChronicleFeed#client_secret}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#client_secret | ChronicleFeed#client_secret}
 
 ---
 
@@ -7412,7 +7414,7 @@ AuthEndpoint *string
 
 API Auth Endpoint.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#auth_endpoint ChronicleFeed#auth_endpoint}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#auth_endpoint | ChronicleFeed#auth_endpoint}
 
 ---
 
@@ -7426,7 +7428,7 @@ Authentication ChronicleFeedDetailsMicrosoftSecurityCenterAlertSettingsAuthentic
 
 authentication block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication ChronicleFeed#authentication}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication | ChronicleFeed#authentication}
 
 ---
 
@@ -7440,7 +7442,7 @@ Hostname *string
 
 API Hostname.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#hostname ChronicleFeed#hostname}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#hostname | ChronicleFeed#hostname}
 
 ---
 
@@ -7454,7 +7456,7 @@ SubscriptionId *string
 
 Subscription ID of the Microsoft security center alert settings alert.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#subscription_id ChronicleFeed#subscription_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#subscription_id | ChronicleFeed#subscription_id}
 
 ---
 
@@ -7468,7 +7470,7 @@ TenantId *string
 
 Tenant ID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#tenant_id ChronicleFeed#tenant_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#tenant_id | ChronicleFeed#tenant_id}
 
 ---
 
@@ -7504,7 +7506,7 @@ ClientId *string
 
 Client ID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#client_id ChronicleFeed#client_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#client_id | ChronicleFeed#client_id}
 
 ---
 
@@ -7518,7 +7520,7 @@ ClientSecret *string
 
 Client secret.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#client_secret ChronicleFeed#client_secret}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#client_secret | ChronicleFeed#client_secret}
 
 ---
 
@@ -7554,7 +7556,7 @@ Authentication ChronicleFeedDetailsMimecastMailSettingsAuthentication
 
 authentication block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication ChronicleFeed#authentication}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication | ChronicleFeed#authentication}
 
 ---
 
@@ -7568,7 +7570,7 @@ Hostname *string
 
 API Hostname.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#hostname ChronicleFeed#hostname}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#hostname | ChronicleFeed#hostname}
 
 ---
 
@@ -7602,7 +7604,7 @@ HeaderKeyValues interface{}
 
 header_key_values block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#header_key_values ChronicleFeed#header_key_values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#header_key_values | ChronicleFeed#header_key_values}
 
 ---
 
@@ -7638,7 +7640,7 @@ Key *string
 
 Key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#key ChronicleFeed#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#key | ChronicleFeed#key}
 
 ---
 
@@ -7652,7 +7654,7 @@ Value *string
 
 Value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#value ChronicleFeed#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#value | ChronicleFeed#value}
 
 ---
 
@@ -7686,7 +7688,7 @@ AuthCredentials ChronicleFeedDetailsMimecastMailV2SettingsAuthCredentials
 
 auth_credentials block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#auth_credentials ChronicleFeed#auth_credentials}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#auth_credentials | ChronicleFeed#auth_credentials}
 
 ---
 
@@ -7722,7 +7724,7 @@ ClientId *string
 
 Client ID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#client_id ChronicleFeed#client_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#client_id | ChronicleFeed#client_id}
 
 ---
 
@@ -7736,7 +7738,7 @@ ClientSecret *string
 
 Client Secret.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#client_secret ChronicleFeed#client_secret}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#client_secret | ChronicleFeed#client_secret}
 
 ---
 
@@ -7776,7 +7778,7 @@ Authentication ChronicleFeedDetailsNetskopeAlertSettingsAuthentication
 
 authentication block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication ChronicleFeed#authentication}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication | ChronicleFeed#authentication}
 
 ---
 
@@ -7790,7 +7792,7 @@ ContentType *string
 
 Content type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#content_type ChronicleFeed#content_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#content_type | ChronicleFeed#content_type}
 
 ---
 
@@ -7804,7 +7806,7 @@ Feedname *string
 
 Feedname.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#feedname ChronicleFeed#feedname}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#feedname | ChronicleFeed#feedname}
 
 ---
 
@@ -7818,7 +7820,7 @@ Hostname *string
 
 API Hostname.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#hostname ChronicleFeed#hostname}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#hostname | ChronicleFeed#hostname}
 
 ---
 
@@ -7852,7 +7854,7 @@ HeaderKeyValues interface{}
 
 header_key_values block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#header_key_values ChronicleFeed#header_key_values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#header_key_values | ChronicleFeed#header_key_values}
 
 ---
 
@@ -7888,7 +7890,7 @@ Key *string
 
 Key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#key ChronicleFeed#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#key | ChronicleFeed#key}
 
 ---
 
@@ -7902,7 +7904,7 @@ Value *string
 
 Value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#value ChronicleFeed#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#value | ChronicleFeed#value}
 
 ---
 
@@ -7942,7 +7944,7 @@ Authentication ChronicleFeedDetailsNetskopeAlertV2SettingsAuthentication
 
 authentication block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication ChronicleFeed#authentication}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication | ChronicleFeed#authentication}
 
 ---
 
@@ -7956,7 +7958,7 @@ ContentCategory *string
 
 Content Category.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#content_category ChronicleFeed#content_category}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#content_category | ChronicleFeed#content_category}
 
 ---
 
@@ -7970,7 +7972,7 @@ ContentTypes *[]*string
 
 Content type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#content_types ChronicleFeed#content_types}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#content_types | ChronicleFeed#content_types}
 
 ---
 
@@ -7984,7 +7986,7 @@ Hostname *string
 
 API Hostname.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#hostname ChronicleFeed#hostname}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#hostname | ChronicleFeed#hostname}
 
 ---
 
@@ -8018,7 +8020,7 @@ HeaderKeyValues interface{}
 
 header_key_values block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#header_key_values ChronicleFeed#header_key_values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#header_key_values | ChronicleFeed#header_key_values}
 
 ---
 
@@ -8054,7 +8056,7 @@ Key *string
 
 Key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#key ChronicleFeed#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#key | ChronicleFeed#key}
 
 ---
 
@@ -8068,7 +8070,7 @@ Value *string
 
 Value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#value ChronicleFeed#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#value | ChronicleFeed#value}
 
 ---
 
@@ -8110,7 +8112,7 @@ AuthEndpoint *string
 
 API Auth Endpoint.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#auth_endpoint ChronicleFeed#auth_endpoint}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#auth_endpoint | ChronicleFeed#auth_endpoint}
 
 ---
 
@@ -8124,7 +8126,7 @@ Authentication ChronicleFeedDetailsOffice365SettingsAuthentication
 
 authentication block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication ChronicleFeed#authentication}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication | ChronicleFeed#authentication}
 
 ---
 
@@ -8138,7 +8140,7 @@ ContentType *string
 
 Supported office 365 content type. Possible values: AUDIT_AZURE_ACTIVE_DIRECTORY AUDIT_EXCHANGE AUDIT_SHARE_POINT AUDIT_GENERAL DLP_ALL.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#content_type ChronicleFeed#content_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#content_type | ChronicleFeed#content_type}
 
 ---
 
@@ -8152,7 +8154,7 @@ Hostname *string
 
 API Hostname.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#hostname ChronicleFeed#hostname}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#hostname | ChronicleFeed#hostname}
 
 ---
 
@@ -8166,7 +8168,7 @@ TenantId *string
 
 Tenant ID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#tenant_id ChronicleFeed#tenant_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#tenant_id | ChronicleFeed#tenant_id}
 
 ---
 
@@ -8202,7 +8204,7 @@ ClientId *string
 
 Client ID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#client_id ChronicleFeed#client_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#client_id | ChronicleFeed#client_id}
 
 ---
 
@@ -8216,7 +8218,7 @@ ClientSecret *string
 
 Client secret.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#client_secret ChronicleFeed#client_secret}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#client_secret | ChronicleFeed#client_secret}
 
 ---
 
@@ -8252,7 +8254,7 @@ Authentication ChronicleFeedDetailsOktaSettingsAuthentication
 
 authentication block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication ChronicleFeed#authentication}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication | ChronicleFeed#authentication}
 
 ---
 
@@ -8266,7 +8268,7 @@ Hostname *string
 
 API Hostname.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#hostname ChronicleFeed#hostname}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#hostname | ChronicleFeed#hostname}
 
 ---
 
@@ -8300,7 +8302,7 @@ HeaderKeyValues interface{}
 
 header_key_values block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#header_key_values ChronicleFeed#header_key_values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#header_key_values | ChronicleFeed#header_key_values}
 
 ---
 
@@ -8336,7 +8338,7 @@ Key *string
 
 Key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#key ChronicleFeed#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#key | ChronicleFeed#key}
 
 ---
 
@@ -8350,7 +8352,7 @@ Value *string
 
 Value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#value ChronicleFeed#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#value | ChronicleFeed#value}
 
 ---
 
@@ -8388,7 +8390,7 @@ Authentication ChronicleFeedDetailsOktaUserContextSettingsAuthentication
 
 authentication block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication ChronicleFeed#authentication}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication | ChronicleFeed#authentication}
 
 ---
 
@@ -8402,7 +8404,7 @@ Hostname *string
 
 API Hostname.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#hostname ChronicleFeed#hostname}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#hostname | ChronicleFeed#hostname}
 
 ---
 
@@ -8416,7 +8418,7 @@ ManagerIdReferenceField *string
 
 Manager id reference field.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#manager_id_reference_field ChronicleFeed#manager_id_reference_field}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#manager_id_reference_field | ChronicleFeed#manager_id_reference_field}
 
 ---
 
@@ -8450,7 +8452,7 @@ HeaderKeyValues interface{}
 
 header_key_values block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#header_key_values ChronicleFeed#header_key_values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#header_key_values | ChronicleFeed#header_key_values}
 
 ---
 
@@ -8486,7 +8488,7 @@ Key *string
 
 Key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#key ChronicleFeed#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#key | ChronicleFeed#key}
 
 ---
 
@@ -8500,7 +8502,7 @@ Value *string
 
 Value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#value ChronicleFeed#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#value | ChronicleFeed#value}
 
 ---
 
@@ -8538,7 +8540,7 @@ Authentication ChronicleFeedDetailsPanIocSettingsAuthentication
 
 authentication block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication ChronicleFeed#authentication}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication | ChronicleFeed#authentication}
 
 ---
 
@@ -8552,7 +8554,7 @@ Feed *string
 
 PAN IOC feed name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#feed ChronicleFeed#feed}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#feed | ChronicleFeed#feed}
 
 ---
 
@@ -8566,7 +8568,7 @@ FeedId *string
 
 PAN IOC feed ID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#feed_id ChronicleFeed#feed_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#feed_id | ChronicleFeed#feed_id}
 
 ---
 
@@ -8600,7 +8602,7 @@ HeaderKeyValues interface{}
 
 header_key_values block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#header_key_values ChronicleFeed#header_key_values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#header_key_values | ChronicleFeed#header_key_values}
 
 ---
 
@@ -8636,7 +8638,7 @@ Key *string
 
 Key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#key ChronicleFeed#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#key | ChronicleFeed#key}
 
 ---
 
@@ -8650,7 +8652,7 @@ Value *string
 
 Value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#value ChronicleFeed#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#value | ChronicleFeed#value}
 
 ---
 
@@ -8686,7 +8688,7 @@ Authentication ChronicleFeedDetailsPanPrismaCloudSettingsAuthentication
 
 authentication block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication ChronicleFeed#authentication}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication | ChronicleFeed#authentication}
 
 ---
 
@@ -8700,7 +8702,7 @@ Hostname *string
 
 API Hostname.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#hostname ChronicleFeed#hostname}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#hostname | ChronicleFeed#hostname}
 
 ---
 
@@ -8736,7 +8738,7 @@ Password *string
 
 Password.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#password ChronicleFeed#password}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#password | ChronicleFeed#password}
 
 ---
 
@@ -8750,7 +8752,7 @@ User *string
 
 Username.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#user ChronicleFeed#user}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#user | ChronicleFeed#user}
 
 ---
 
@@ -8784,7 +8786,7 @@ Authentication ChronicleFeedDetailsProofpointMailSettingsAuthentication
 
 authentication block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication ChronicleFeed#authentication}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication | ChronicleFeed#authentication}
 
 ---
 
@@ -8820,7 +8822,7 @@ Secret *string
 
 Secret of the account identified by user_name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#secret ChronicleFeed#secret}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#secret | ChronicleFeed#secret}
 
 ---
 
@@ -8834,7 +8836,7 @@ User *string
 
 Username of an identity used for authentication.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#user ChronicleFeed#user}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#user | ChronicleFeed#user}
 
 ---
 
@@ -8870,7 +8872,7 @@ Authentication ChronicleFeedDetailsProofpointOnDemandSettingsAuthentication
 
 authentication block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication ChronicleFeed#authentication}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication | ChronicleFeed#authentication}
 
 ---
 
@@ -8884,7 +8886,7 @@ ClusterId *string
 
 Cluster ID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#cluster_id ChronicleFeed#cluster_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#cluster_id | ChronicleFeed#cluster_id}
 
 ---
 
@@ -8918,7 +8920,7 @@ HeaderKeyValues interface{}
 
 header_key_values block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#header_key_values ChronicleFeed#header_key_values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#header_key_values | ChronicleFeed#header_key_values}
 
 ---
 
@@ -8954,7 +8956,7 @@ Key *string
 
 Key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#key ChronicleFeed#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#key | ChronicleFeed#key}
 
 ---
 
@@ -8968,7 +8970,7 @@ Value *string
 
 Value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#value ChronicleFeed#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#value | ChronicleFeed#value}
 
 ---
 
@@ -9002,7 +9004,7 @@ GoogleServiceAccountEmail *string
 
 Google Service Account Email.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#google_service_account_email ChronicleFeed#google_service_account_email}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#google_service_account_email | ChronicleFeed#google_service_account_email}
 
 ---
 
@@ -9040,7 +9042,7 @@ ApiType *string
 
 Supported Qualys Scan api type. Possible values: SCAN_SUMMARY_OUTPUT SCAN_COMPLIANCE_OUTPUT SCAN_COMPLIANCE_CONTROL_OUTPUT.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#api_type ChronicleFeed#api_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#api_type | ChronicleFeed#api_type}
 
 ---
 
@@ -9054,7 +9056,7 @@ Authentication ChronicleFeedDetailsQualysScanSettingsAuthentication
 
 authentication block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication ChronicleFeed#authentication}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication | ChronicleFeed#authentication}
 
 ---
 
@@ -9068,7 +9070,7 @@ Hostname *string
 
 Hostname.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#hostname ChronicleFeed#hostname}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#hostname | ChronicleFeed#hostname}
 
 ---
 
@@ -9104,7 +9106,7 @@ Secret *string
 
 Secret of the account identified by user_name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#secret ChronicleFeed#secret}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#secret | ChronicleFeed#secret}
 
 ---
 
@@ -9118,7 +9120,7 @@ User *string
 
 Username of an identity used for authentication.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#user ChronicleFeed#user}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#user | ChronicleFeed#user}
 
 ---
 
@@ -9154,7 +9156,7 @@ Authentication ChronicleFeedDetailsQualysVmSettingsAuthentication
 
 authentication block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication ChronicleFeed#authentication}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication | ChronicleFeed#authentication}
 
 ---
 
@@ -9168,7 +9170,7 @@ Hostname *string
 
 API Hostname.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#hostname ChronicleFeed#hostname}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#hostname | ChronicleFeed#hostname}
 
 ---
 
@@ -9204,7 +9206,7 @@ Secret *string
 
 Secret of the account identified by user_name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#secret ChronicleFeed#secret}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#secret | ChronicleFeed#secret}
 
 ---
 
@@ -9218,7 +9220,7 @@ User *string
 
 Username of an identity used for authentication.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#user ChronicleFeed#user}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#user | ChronicleFeed#user}
 
 ---
 
@@ -9256,7 +9258,7 @@ Authentication ChronicleFeedDetailsRapid7InsightSettingsAuthentication
 
 authentication block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication ChronicleFeed#authentication}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication | ChronicleFeed#authentication}
 
 ---
 
@@ -9270,7 +9272,7 @@ Endpoint *string
 
 Rapid7 API endpoint. Should be "vulnerabilities" or "assets".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#endpoint ChronicleFeed#endpoint}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#endpoint | ChronicleFeed#endpoint}
 
 ---
 
@@ -9284,7 +9286,7 @@ Hostname *string
 
 API Hostname.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#hostname ChronicleFeed#hostname}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#hostname | ChronicleFeed#hostname}
 
 ---
 
@@ -9318,7 +9320,7 @@ HeaderKeyValues interface{}
 
 header_key_values block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#header_key_values ChronicleFeed#header_key_values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#header_key_values | ChronicleFeed#header_key_values}
 
 ---
 
@@ -9354,7 +9356,7 @@ Key *string
 
 Key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#key ChronicleFeed#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#key | ChronicleFeed#key}
 
 ---
 
@@ -9368,7 +9370,7 @@ Value *string
 
 Value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#value ChronicleFeed#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#value | ChronicleFeed#value}
 
 ---
 
@@ -9402,7 +9404,7 @@ Authentication ChronicleFeedDetailsRecordedFutureIocSettingsAuthentication
 
 authentication block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication ChronicleFeed#authentication}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication | ChronicleFeed#authentication}
 
 ---
 
@@ -9436,7 +9438,7 @@ HeaderKeyValues interface{}
 
 header_key_values block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#header_key_values ChronicleFeed#header_key_values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#header_key_values | ChronicleFeed#header_key_values}
 
 ---
 
@@ -9472,7 +9474,7 @@ Key *string
 
 Key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#key ChronicleFeed#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#key | ChronicleFeed#key}
 
 ---
 
@@ -9486,7 +9488,7 @@ Value *string
 
 Value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#value ChronicleFeed#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#value | ChronicleFeed#value}
 
 ---
 
@@ -9520,7 +9522,7 @@ Authentication ChronicleFeedDetailsRhIsacIocSettingsAuthentication
 
 authentication block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication ChronicleFeed#authentication}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication | ChronicleFeed#authentication}
 
 ---
 
@@ -9558,7 +9560,7 @@ ClientId *string
 
 Client ID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#client_id ChronicleFeed#client_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#client_id | ChronicleFeed#client_id}
 
 ---
 
@@ -9572,7 +9574,7 @@ ClientSecret *string
 
 Client secret.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#client_secret ChronicleFeed#client_secret}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#client_secret | ChronicleFeed#client_secret}
 
 ---
 
@@ -9586,7 +9588,7 @@ TokenEndpoint *string
 
 Token endpoint.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#token_endpoint ChronicleFeed#token_endpoint}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#token_endpoint | ChronicleFeed#token_endpoint}
 
 ---
 
@@ -9624,7 +9626,7 @@ Hostname *string
 
 API hostname.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#hostname ChronicleFeed#hostname}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#hostname | ChronicleFeed#hostname}
 
 ---
 
@@ -9638,7 +9640,7 @@ OauthJwtCredentials ChronicleFeedDetailsSalesforceSettingsOauthJwtCredentials
 
 oauth_jwt_credentials block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#oauth_jwt_credentials ChronicleFeed#oauth_jwt_credentials}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#oauth_jwt_credentials | ChronicleFeed#oauth_jwt_credentials}
 
 ---
 
@@ -9652,7 +9654,7 @@ OauthPasswordGrantAuth ChronicleFeedDetailsSalesforceSettingsOauthPasswordGrantA
 
 oauth_password_grant_auth block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#oauth_password_grant_auth ChronicleFeed#oauth_password_grant_auth}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#oauth_password_grant_auth | ChronicleFeed#oauth_password_grant_auth}
 
 ---
 
@@ -9690,7 +9692,7 @@ Claims ChronicleFeedDetailsSalesforceSettingsOauthJwtCredentialsClaims
 
 claims block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#claims ChronicleFeed#claims}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#claims | ChronicleFeed#claims}
 
 ---
 
@@ -9704,7 +9706,7 @@ RsCredentials ChronicleFeedDetailsSalesforceSettingsOauthJwtCredentialsRsCredent
 
 rs_credentials block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#rs_credentials ChronicleFeed#rs_credentials}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#rs_credentials | ChronicleFeed#rs_credentials}
 
 ---
 
@@ -9718,7 +9720,7 @@ TokenEndpoint *string
 
 Token endpoint to get the OAuth token from.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#token_endpoint ChronicleFeed#token_endpoint}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#token_endpoint | ChronicleFeed#token_endpoint}
 
 ---
 
@@ -9756,7 +9758,7 @@ Audience *string
 
 Audience.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#audience ChronicleFeed#audience}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#audience | ChronicleFeed#audience}
 
 ---
 
@@ -9770,7 +9772,7 @@ Issuer *string
 
 Issuer. Usually the client_id.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#issuer ChronicleFeed#issuer}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#issuer | ChronicleFeed#issuer}
 
 ---
 
@@ -9784,7 +9786,7 @@ Subject *string
 
 Subject. Usually the email.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#subject ChronicleFeed#subject}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#subject | ChronicleFeed#subject}
 
 ---
 
@@ -9818,7 +9820,7 @@ PrivateKey *string
 
 Private key in PEM format.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#private_key ChronicleFeed#private_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#private_key | ChronicleFeed#private_key}
 
 ---
 
@@ -9860,7 +9862,7 @@ ClientId *string
 
 Client ID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#client_id ChronicleFeed#client_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#client_id | ChronicleFeed#client_id}
 
 ---
 
@@ -9874,7 +9876,7 @@ ClientSecret *string
 
 Client secret.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#client_secret ChronicleFeed#client_secret}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#client_secret | ChronicleFeed#client_secret}
 
 ---
 
@@ -9888,7 +9890,7 @@ Password *string
 
 Password.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#password ChronicleFeed#password}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#password | ChronicleFeed#password}
 
 ---
 
@@ -9902,7 +9904,7 @@ TokenEndpoint *string
 
 Token endpoint to get the OAuth token from.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#token_endpoint ChronicleFeed#token_endpoint}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#token_endpoint | ChronicleFeed#token_endpoint}
 
 ---
 
@@ -9916,7 +9918,7 @@ User *string
 
 Username.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#user ChronicleFeed#user}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#user | ChronicleFeed#user}
 
 ---
 
@@ -9956,7 +9958,7 @@ Authentication ChronicleFeedDetailsSentineloneAlertSettingsAuthentication
 
 authentication block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication ChronicleFeed#authentication}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication | ChronicleFeed#authentication}
 
 ---
 
@@ -9970,7 +9972,7 @@ Hostname *string
 
 Hostname of SentinelOne alert settings.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#hostname ChronicleFeed#hostname}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#hostname | ChronicleFeed#hostname}
 
 ---
 
@@ -9984,7 +9986,7 @@ InitialStartTime *string
 
 initialStartTime from when to fetch the alerts.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#initial_start_time ChronicleFeed#initial_start_time}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#initial_start_time | ChronicleFeed#initial_start_time}
 
 ---
 
@@ -9998,7 +10000,7 @@ IsAlertApiSubscribed interface{}
 
 Is the customer subscribed to Alerts Api.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#is_alert_api_subscribed ChronicleFeed#is_alert_api_subscribed}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#is_alert_api_subscribed | ChronicleFeed#is_alert_api_subscribed}
 
 ---
 
@@ -10032,7 +10034,7 @@ HeaderKeyValues interface{}
 
 header_key_values block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#header_key_values ChronicleFeed#header_key_values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#header_key_values | ChronicleFeed#header_key_values}
 
 ---
 
@@ -10068,7 +10070,7 @@ Key *string
 
 Key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#key ChronicleFeed#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#key | ChronicleFeed#key}
 
 ---
 
@@ -10082,7 +10084,7 @@ Value *string
 
 Value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#value ChronicleFeed#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#value | ChronicleFeed#value}
 
 ---
 
@@ -10120,7 +10122,7 @@ Authentication ChronicleFeedDetailsServiceNowCmdbSettingsAuthentication
 
 authentication block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication ChronicleFeed#authentication}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication | ChronicleFeed#authentication}
 
 ---
 
@@ -10134,7 +10136,7 @@ Feedname *string
 
 Feedname.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#feedname ChronicleFeed#feedname}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#feedname | ChronicleFeed#feedname}
 
 ---
 
@@ -10148,7 +10150,7 @@ Hostname *string
 
 API Hostname.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#hostname ChronicleFeed#hostname}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#hostname | ChronicleFeed#hostname}
 
 ---
 
@@ -10184,7 +10186,7 @@ Secret *string
 
 Secret of the account identified by user_name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#secret ChronicleFeed#secret}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#secret | ChronicleFeed#secret}
 
 ---
 
@@ -10198,7 +10200,7 @@ User *string
 
 Username of an identity used for authentication.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#user ChronicleFeed#user}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#user | ChronicleFeed#user}
 
 ---
 
@@ -10238,7 +10240,7 @@ Authentication ChronicleFeedDetailsSftpSettingsAuthentication
 
 authentication block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication ChronicleFeed#authentication}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication | ChronicleFeed#authentication}
 
 ---
 
@@ -10252,7 +10254,7 @@ SourceDeletionOption *string
 
 Possible values: SOURCE_DELETION_NEVER SOURCE_DELETION_ON_SUCCESS SOURCE_DELETION_ON_SUCCESS_FILES_ONLY.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#source_deletion_option ChronicleFeed#source_deletion_option}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#source_deletion_option | ChronicleFeed#source_deletion_option}
 
 ---
 
@@ -10266,7 +10268,7 @@ SourceType *string
 
 Possible values: FILES FOLDERS FOLDERS_RECURSIVE.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#source_type ChronicleFeed#source_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#source_type | ChronicleFeed#source_type}
 
 ---
 
@@ -10280,7 +10282,7 @@ Uri *string
 
 SFTP URI.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#uri ChronicleFeed#uri}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#uri | ChronicleFeed#uri}
 
 ---
 
@@ -10320,7 +10322,7 @@ Password *string
 
 Password. Used for username and password authentication.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#password ChronicleFeed#password}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#password | ChronicleFeed#password}
 
 ---
 
@@ -10334,7 +10336,7 @@ PrivateKey *string
 
 Private key. Used for private key authentication.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#private_key ChronicleFeed#private_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#private_key | ChronicleFeed#private_key}
 
 ---
 
@@ -10348,7 +10350,7 @@ PrivateKeyPassphrase *string
 
 Private key passphrase. Used for private key authentication.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#private_key_passphrase ChronicleFeed#private_key_passphrase}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#private_key_passphrase | ChronicleFeed#private_key_passphrase}
 
 ---
 
@@ -10362,7 +10364,7 @@ Username *string
 
 Username. Used for username and password authentication.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#username ChronicleFeed#username}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#username | ChronicleFeed#username}
 
 ---
 
@@ -10396,7 +10398,7 @@ Authentication ChronicleFeedDetailsSymantecEventExportSettingsAuthentication
 
 authentication block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication ChronicleFeed#authentication}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication | ChronicleFeed#authentication}
 
 ---
 
@@ -10436,7 +10438,7 @@ ClientId *string
 
 Client ID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#client_id ChronicleFeed#client_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#client_id | ChronicleFeed#client_id}
 
 ---
 
@@ -10450,7 +10452,7 @@ ClientSecret *string
 
 Client secret.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#client_secret ChronicleFeed#client_secret}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#client_secret | ChronicleFeed#client_secret}
 
 ---
 
@@ -10464,7 +10466,7 @@ RefreshToken *string
 
 Refresh token.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#refresh_token ChronicleFeed#refresh_token}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#refresh_token | ChronicleFeed#refresh_token}
 
 ---
 
@@ -10478,7 +10480,7 @@ TokenEndpoint *string
 
 Token endpoint to get the OAuth token from.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#token_endpoint ChronicleFeed#token_endpoint}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#token_endpoint | ChronicleFeed#token_endpoint}
 
 ---
 
@@ -10514,7 +10516,7 @@ Authentication ChronicleFeedDetailsThinkstCanarySettingsAuthentication
 
 authentication block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication ChronicleFeed#authentication}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication | ChronicleFeed#authentication}
 
 ---
 
@@ -10528,7 +10530,7 @@ Hostname *string
 
 API Hostname.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#hostname ChronicleFeed#hostname}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#hostname | ChronicleFeed#hostname}
 
 ---
 
@@ -10562,7 +10564,7 @@ HeaderKeyValues interface{}
 
 header_key_values block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#header_key_values ChronicleFeed#header_key_values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#header_key_values | ChronicleFeed#header_key_values}
 
 ---
 
@@ -10598,7 +10600,7 @@ Key *string
 
 Key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#key ChronicleFeed#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#key | ChronicleFeed#key}
 
 ---
 
@@ -10612,7 +10614,7 @@ Value *string
 
 Value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#value ChronicleFeed#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#value | ChronicleFeed#value}
 
 ---
 
@@ -10650,7 +10652,7 @@ Authentication ChronicleFeedDetailsThreatConnectIocSettingsAuthentication
 
 authentication block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication ChronicleFeed#authentication}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication | ChronicleFeed#authentication}
 
 ---
 
@@ -10664,7 +10666,7 @@ Hostname *string
 
 API Hostname.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#hostname ChronicleFeed#hostname}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#hostname | ChronicleFeed#hostname}
 
 ---
 
@@ -10678,7 +10680,7 @@ Owners *[]*string
 
 Owners.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#owners ChronicleFeed#owners}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#owners | ChronicleFeed#owners}
 
 ---
 
@@ -10714,7 +10716,7 @@ Secret *string
 
 Secret of the account identified by user_name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#secret ChronicleFeed#secret}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#secret | ChronicleFeed#secret}
 
 ---
 
@@ -10728,7 +10730,7 @@ User *string
 
 Username of an identity used for authentication.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#user ChronicleFeed#user}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#user | ChronicleFeed#user}
 
 ---
 
@@ -10772,7 +10774,7 @@ Authentication ChronicleFeedDetailsThreatConnectIocV3SettingsAuthentication
 
 authentication block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication ChronicleFeed#authentication}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication | ChronicleFeed#authentication}
 
 ---
 
@@ -10786,7 +10788,7 @@ Fields *[]*string
 
 Fields.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#fields ChronicleFeed#fields}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#fields | ChronicleFeed#fields}
 
 ---
 
@@ -10800,7 +10802,7 @@ Hostname *string
 
 hostname.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#hostname ChronicleFeed#hostname}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#hostname | ChronicleFeed#hostname}
 
 ---
 
@@ -10814,7 +10816,7 @@ Owners *[]*string
 
 Owners.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#owners ChronicleFeed#owners}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#owners | ChronicleFeed#owners}
 
 ---
 
@@ -10828,7 +10830,7 @@ Schedule *f64
 
 Schedule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#schedule ChronicleFeed#schedule}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#schedule | ChronicleFeed#schedule}
 
 ---
 
@@ -10842,7 +10844,7 @@ TqlQuery *string
 
 ThreatConnect Query Language filter.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#tql_query ChronicleFeed#tql_query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#tql_query | ChronicleFeed#tql_query}
 
 ---
 
@@ -10878,7 +10880,7 @@ Secret *string
 
 Secret of the account identified by user_name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#secret ChronicleFeed#secret}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#secret | ChronicleFeed#secret}
 
 ---
 
@@ -10892,7 +10894,7 @@ User *string
 
 Username of an identity used for authentication.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#user ChronicleFeed#user}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#user | ChronicleFeed#user}
 
 ---
 
@@ -10928,7 +10930,7 @@ Authentication ChronicleFeedDetailsTrellixHxAlertsSettingsAuthentication
 
 authentication block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication ChronicleFeed#authentication}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication | ChronicleFeed#authentication}
 
 ---
 
@@ -10949,7 +10951,7 @@ https://xxx.trellix.com/hx/id//
 * or -
   https://htapdeviceproxy.md.mandiant.net/dphb/hx//
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#endpoint ChronicleFeed#endpoint}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#endpoint | ChronicleFeed#endpoint}
 
 ---
 
@@ -10985,7 +10987,7 @@ Msso ChronicleFeedDetailsTrellixHxAlertsSettingsAuthenticationMsso
 
 msso block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#msso ChronicleFeed#msso}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#msso | ChronicleFeed#msso}
 
 ---
 
@@ -10999,7 +11001,7 @@ TrellixIam ChronicleFeedDetailsTrellixHxAlertsSettingsAuthenticationTrellixIam
 
 trellix_iam block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#trellix_iam ChronicleFeed#trellix_iam}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#trellix_iam | ChronicleFeed#trellix_iam}
 
 ---
 
@@ -11039,7 +11041,7 @@ The login api endpoint url.
 
 This must be a valid URL with an http or https scheme. It has no default.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#api_endpoint ChronicleFeed#api_endpoint}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#api_endpoint | ChronicleFeed#api_endpoint}
 
 ---
 
@@ -11059,7 +11061,7 @@ will have been provided by an MSSO administrator and it is assumed that
 they have provided a password that is internally consistent with MSSO
 authentication requirements / validation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#password ChronicleFeed#password}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#password | ChronicleFeed#password}
 
 ---
 
@@ -11079,7 +11081,7 @@ will have been provided by an MSSO administrator and it is assumed that
 they have provided a username that is internally consistent with MSSO
 authentication requirements / validation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#username ChronicleFeed#username}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#username | ChronicleFeed#username}
 
 ---
 
@@ -11122,7 +11124,7 @@ It has no default, specifically enforced min / max length or character set.
 It is assumed that the Client ID generated in Trellix IAM is internally
 consistent with Trellix IAM authentication requirements / validation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#client_id ChronicleFeed#client_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#client_id | ChronicleFeed#client_id}
 
 ---
 
@@ -11141,7 +11143,7 @@ default, specifically enforced min / max length or character set. It is
 assumed that the secret generated in Trellix IAM is internally
 consistent with Trellix IAM authentication requirements / validation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#client_secret ChronicleFeed#client_secret}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#client_secret | ChronicleFeed#client_secret}
 
 ---
 
@@ -11160,7 +11162,7 @@ no default, specifically enforced min / max length or character set. It is
 assumed that the scope provided is internally consistent with Trellix IAM
 authentication requirements / validation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#scope ChronicleFeed#scope}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#scope | ChronicleFeed#scope}
 
 ---
 
@@ -11203,7 +11205,7 @@ https://xxx.trellix.com/hx/id//
 * or -
   https://htapdeviceproxy.md.mandiant.net/dphb/hx//
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#endpoint ChronicleFeed#endpoint}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#endpoint | ChronicleFeed#endpoint}
 
 ---
 
@@ -11217,7 +11219,7 @@ Authentication ChronicleFeedDetailsTrellixHxBulkAcqsSettingsAuthentication
 
 authentication block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication ChronicleFeed#authentication}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication | ChronicleFeed#authentication}
 
 ---
 
@@ -11253,7 +11255,7 @@ Msso ChronicleFeedDetailsTrellixHxBulkAcqsSettingsAuthenticationMsso
 
 msso block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#msso ChronicleFeed#msso}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#msso | ChronicleFeed#msso}
 
 ---
 
@@ -11267,7 +11269,7 @@ TrellixIam ChronicleFeedDetailsTrellixHxBulkAcqsSettingsAuthenticationTrellixIam
 
 trellix_iam block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#trellix_iam ChronicleFeed#trellix_iam}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#trellix_iam | ChronicleFeed#trellix_iam}
 
 ---
 
@@ -11307,7 +11309,7 @@ The login api endpoint url.
 
 This must be a valid URL with an http or https scheme. It has no default.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#api_endpoint ChronicleFeed#api_endpoint}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#api_endpoint | ChronicleFeed#api_endpoint}
 
 ---
 
@@ -11327,7 +11329,7 @@ will have been provided by an MSSO administrator and it is assumed that
 they have provided a password that is internally consistent with MSSO
 authentication requirements / validation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#password ChronicleFeed#password}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#password | ChronicleFeed#password}
 
 ---
 
@@ -11347,7 +11349,7 @@ will have been provided by an MSSO administrator and it is assumed that
 they have provided a username that is internally consistent with MSSO
 authentication requirements / validation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#username ChronicleFeed#username}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#username | ChronicleFeed#username}
 
 ---
 
@@ -11390,7 +11392,7 @@ It has no default, specifically enforced min / max length or character set.
 It is assumed that the Client ID generated in Trellix IAM is internally
 consistent with Trellix IAM authentication requirements / validation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#client_id ChronicleFeed#client_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#client_id | ChronicleFeed#client_id}
 
 ---
 
@@ -11409,7 +11411,7 @@ default, specifically enforced min / max length or character set. It is
 assumed that the secret generated in Trellix IAM is internally
 consistent with Trellix IAM authentication requirements / validation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#client_secret ChronicleFeed#client_secret}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#client_secret | ChronicleFeed#client_secret}
 
 ---
 
@@ -11428,7 +11430,7 @@ no default, specifically enforced min / max length or character set. It is
 assumed that the scope provided is internally consistent with Trellix IAM
 authentication requirements / validation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#scope ChronicleFeed#scope}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#scope | ChronicleFeed#scope}
 
 ---
 
@@ -11471,7 +11473,7 @@ https://xxx.trellix.com/hx/id//
 * or -
   https://htapdeviceproxy.md.mandiant.net/dphb/hx//
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#endpoint ChronicleFeed#endpoint}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#endpoint | ChronicleFeed#endpoint}
 
 ---
 
@@ -11485,7 +11487,7 @@ Authentication ChronicleFeedDetailsTrellixHxHostsSettingsAuthentication
 
 authentication block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication ChronicleFeed#authentication}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication | ChronicleFeed#authentication}
 
 ---
 
@@ -11521,7 +11523,7 @@ Msso ChronicleFeedDetailsTrellixHxHostsSettingsAuthenticationMsso
 
 msso block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#msso ChronicleFeed#msso}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#msso | ChronicleFeed#msso}
 
 ---
 
@@ -11535,7 +11537,7 @@ TrellixIam ChronicleFeedDetailsTrellixHxHostsSettingsAuthenticationTrellixIam
 
 trellix_iam block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#trellix_iam ChronicleFeed#trellix_iam}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#trellix_iam | ChronicleFeed#trellix_iam}
 
 ---
 
@@ -11575,7 +11577,7 @@ The login api endpoint url.
 
 This must be a valid URL with an http or https scheme. It has no default.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#api_endpoint ChronicleFeed#api_endpoint}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#api_endpoint | ChronicleFeed#api_endpoint}
 
 ---
 
@@ -11595,7 +11597,7 @@ will have been provided by an MSSO administrator and it is assumed that
 they have provided a password that is internally consistent with MSSO
 authentication requirements / validation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#password ChronicleFeed#password}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#password | ChronicleFeed#password}
 
 ---
 
@@ -11615,7 +11617,7 @@ will have been provided by an MSSO administrator and it is assumed that
 they have provided a username that is internally consistent with MSSO
 authentication requirements / validation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#username ChronicleFeed#username}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#username | ChronicleFeed#username}
 
 ---
 
@@ -11658,7 +11660,7 @@ It has no default, specifically enforced min / max length or character set.
 It is assumed that the Client ID generated in Trellix IAM is internally
 consistent with Trellix IAM authentication requirements / validation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#client_id ChronicleFeed#client_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#client_id | ChronicleFeed#client_id}
 
 ---
 
@@ -11677,7 +11679,7 @@ default, specifically enforced min / max length or character set. It is
 assumed that the secret generated in Trellix IAM is internally
 consistent with Trellix IAM authentication requirements / validation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#client_secret ChronicleFeed#client_secret}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#client_secret | ChronicleFeed#client_secret}
 
 ---
 
@@ -11696,7 +11698,7 @@ no default, specifically enforced min / max length or character set. It is
 assumed that the scope provided is internally consistent with Trellix IAM
 authentication requirements / validation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#scope ChronicleFeed#scope}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#scope | ChronicleFeed#scope}
 
 ---
 
@@ -11747,7 +11749,7 @@ Authentication ChronicleFeedDetailsWorkdaySettingsAuthentication
 
 authentication block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication ChronicleFeed#authentication}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication | ChronicleFeed#authentication}
 
 ---
 
@@ -11761,7 +11763,7 @@ Hostname *string
 
 API Hostname.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#hostname ChronicleFeed#hostname}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#hostname | ChronicleFeed#hostname}
 
 ---
 
@@ -11775,7 +11777,7 @@ TenantId *string
 
 Tenant ID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#tenant_id ChronicleFeed#tenant_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#tenant_id | ChronicleFeed#tenant_id}
 
 ---
 
@@ -11819,7 +11821,7 @@ ClientId *string
 
 Client ID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#client_id ChronicleFeed#client_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#client_id | ChronicleFeed#client_id}
 
 ---
 
@@ -11833,7 +11835,7 @@ ClientSecret *string
 
 Client Secret.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#client_secret ChronicleFeed#client_secret}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#client_secret | ChronicleFeed#client_secret}
 
 ---
 
@@ -11847,7 +11849,7 @@ RefreshToken *string
 
 Refresh Token.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#refresh_token ChronicleFeed#refresh_token}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#refresh_token | ChronicleFeed#refresh_token}
 
 ---
 
@@ -11867,7 +11869,7 @@ using username (which was unused) and secret (which is used as the access
 token). Either this field or all of the other OAuth fields below must be
 specified.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#secret ChronicleFeed#secret}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#secret | ChronicleFeed#secret}
 
 ---
 
@@ -11881,7 +11883,7 @@ TokenEndpoint *string
 
 Token endpoint to get the OAuth token from.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#token_endpoint ChronicleFeed#token_endpoint}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#token_endpoint | ChronicleFeed#token_endpoint}
 
 ---
 
@@ -11899,7 +11901,7 @@ This is unused: Workday feeds were originally configured using a
 username and secret authentication method, but only the secret field was
 used, and it was used to supply the OAuth access token.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#user ChronicleFeed#user}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#user | ChronicleFeed#user}
 
 ---
 
@@ -11937,7 +11939,7 @@ Applications *[]*string
 
 Applications.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#applications ChronicleFeed#applications}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#applications | ChronicleFeed#applications}
 
 ---
 
@@ -11951,7 +11953,7 @@ Authentication ChronicleFeedDetailsWorkspaceActivitySettingsAuthentication
 
 authentication block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication ChronicleFeed#authentication}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication | ChronicleFeed#authentication}
 
 ---
 
@@ -11965,7 +11967,7 @@ WorkspaceCustomerId *string
 
 Customer ID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#workspace_customer_id ChronicleFeed#workspace_customer_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#workspace_customer_id | ChronicleFeed#workspace_customer_id}
 
 ---
 
@@ -12003,7 +12005,7 @@ Claims ChronicleFeedDetailsWorkspaceActivitySettingsAuthenticationClaims
 
 claims block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#claims ChronicleFeed#claims}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#claims | ChronicleFeed#claims}
 
 ---
 
@@ -12017,7 +12019,7 @@ RsCredentials ChronicleFeedDetailsWorkspaceActivitySettingsAuthenticationRsCrede
 
 rs_credentials block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#rs_credentials ChronicleFeed#rs_credentials}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#rs_credentials | ChronicleFeed#rs_credentials}
 
 ---
 
@@ -12031,7 +12033,7 @@ TokenEndpoint *string
 
 Token endpoint to get the OAuth token from.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#token_endpoint ChronicleFeed#token_endpoint}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#token_endpoint | ChronicleFeed#token_endpoint}
 
 ---
 
@@ -12069,7 +12071,7 @@ Audience *string
 
 Audience.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#audience ChronicleFeed#audience}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#audience | ChronicleFeed#audience}
 
 ---
 
@@ -12083,7 +12085,7 @@ Issuer *string
 
 Issuer. Usually the client_id.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#issuer ChronicleFeed#issuer}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#issuer | ChronicleFeed#issuer}
 
 ---
 
@@ -12097,7 +12099,7 @@ Subject *string
 
 Subject. Usually the email.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#subject ChronicleFeed#subject}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#subject | ChronicleFeed#subject}
 
 ---
 
@@ -12131,7 +12133,7 @@ PrivateKey *string
 
 Private key in PEM format.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#private_key ChronicleFeed#private_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#private_key | ChronicleFeed#private_key}
 
 ---
 
@@ -12167,7 +12169,7 @@ Authentication ChronicleFeedDetailsWorkspaceAlertsSettingsAuthentication
 
 authentication block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication ChronicleFeed#authentication}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication | ChronicleFeed#authentication}
 
 ---
 
@@ -12181,7 +12183,7 @@ WorkspaceCustomerId *string
 
 Customer ID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#workspace_customer_id ChronicleFeed#workspace_customer_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#workspace_customer_id | ChronicleFeed#workspace_customer_id}
 
 ---
 
@@ -12219,7 +12221,7 @@ Claims ChronicleFeedDetailsWorkspaceAlertsSettingsAuthenticationClaims
 
 claims block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#claims ChronicleFeed#claims}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#claims | ChronicleFeed#claims}
 
 ---
 
@@ -12233,7 +12235,7 @@ RsCredentials ChronicleFeedDetailsWorkspaceAlertsSettingsAuthenticationRsCredent
 
 rs_credentials block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#rs_credentials ChronicleFeed#rs_credentials}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#rs_credentials | ChronicleFeed#rs_credentials}
 
 ---
 
@@ -12247,7 +12249,7 @@ TokenEndpoint *string
 
 Token endpoint to get the OAuth token from.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#token_endpoint ChronicleFeed#token_endpoint}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#token_endpoint | ChronicleFeed#token_endpoint}
 
 ---
 
@@ -12285,7 +12287,7 @@ Audience *string
 
 Audience.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#audience ChronicleFeed#audience}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#audience | ChronicleFeed#audience}
 
 ---
 
@@ -12299,7 +12301,7 @@ Issuer *string
 
 Issuer. Usually the client_id.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#issuer ChronicleFeed#issuer}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#issuer | ChronicleFeed#issuer}
 
 ---
 
@@ -12313,7 +12315,7 @@ Subject *string
 
 Subject. Usually the email.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#subject ChronicleFeed#subject}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#subject | ChronicleFeed#subject}
 
 ---
 
@@ -12347,7 +12349,7 @@ PrivateKey *string
 
 Private key in PEM format.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#private_key ChronicleFeed#private_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#private_key | ChronicleFeed#private_key}
 
 ---
 
@@ -12383,7 +12385,7 @@ Authentication ChronicleFeedDetailsWorkspaceChromeOsSettingsAuthentication
 
 authentication block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication ChronicleFeed#authentication}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication | ChronicleFeed#authentication}
 
 ---
 
@@ -12397,7 +12399,7 @@ WorkspaceCustomerId *string
 
 Customer ID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#workspace_customer_id ChronicleFeed#workspace_customer_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#workspace_customer_id | ChronicleFeed#workspace_customer_id}
 
 ---
 
@@ -12435,7 +12437,7 @@ Claims ChronicleFeedDetailsWorkspaceChromeOsSettingsAuthenticationClaims
 
 claims block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#claims ChronicleFeed#claims}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#claims | ChronicleFeed#claims}
 
 ---
 
@@ -12449,7 +12451,7 @@ RsCredentials ChronicleFeedDetailsWorkspaceChromeOsSettingsAuthenticationRsCrede
 
 rs_credentials block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#rs_credentials ChronicleFeed#rs_credentials}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#rs_credentials | ChronicleFeed#rs_credentials}
 
 ---
 
@@ -12463,7 +12465,7 @@ TokenEndpoint *string
 
 Token endpoint to get the OAuth token from.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#token_endpoint ChronicleFeed#token_endpoint}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#token_endpoint | ChronicleFeed#token_endpoint}
 
 ---
 
@@ -12501,7 +12503,7 @@ Audience *string
 
 Audience.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#audience ChronicleFeed#audience}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#audience | ChronicleFeed#audience}
 
 ---
 
@@ -12515,7 +12517,7 @@ Issuer *string
 
 Issuer. Usually the client_id.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#issuer ChronicleFeed#issuer}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#issuer | ChronicleFeed#issuer}
 
 ---
 
@@ -12529,7 +12531,7 @@ Subject *string
 
 Subject. Usually the email.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#subject ChronicleFeed#subject}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#subject | ChronicleFeed#subject}
 
 ---
 
@@ -12563,7 +12565,7 @@ PrivateKey *string
 
 Private key in PEM format.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#private_key ChronicleFeed#private_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#private_key | ChronicleFeed#private_key}
 
 ---
 
@@ -12599,7 +12601,7 @@ Authentication ChronicleFeedDetailsWorkspaceGroupsSettingsAuthentication
 
 authentication block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication ChronicleFeed#authentication}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication | ChronicleFeed#authentication}
 
 ---
 
@@ -12613,7 +12615,7 @@ WorkspaceCustomerId *string
 
 Customer ID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#workspace_customer_id ChronicleFeed#workspace_customer_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#workspace_customer_id | ChronicleFeed#workspace_customer_id}
 
 ---
 
@@ -12651,7 +12653,7 @@ Claims ChronicleFeedDetailsWorkspaceGroupsSettingsAuthenticationClaims
 
 claims block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#claims ChronicleFeed#claims}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#claims | ChronicleFeed#claims}
 
 ---
 
@@ -12665,7 +12667,7 @@ RsCredentials ChronicleFeedDetailsWorkspaceGroupsSettingsAuthenticationRsCredent
 
 rs_credentials block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#rs_credentials ChronicleFeed#rs_credentials}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#rs_credentials | ChronicleFeed#rs_credentials}
 
 ---
 
@@ -12679,7 +12681,7 @@ TokenEndpoint *string
 
 Token endpoint to get the OAuth token from.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#token_endpoint ChronicleFeed#token_endpoint}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#token_endpoint | ChronicleFeed#token_endpoint}
 
 ---
 
@@ -12717,7 +12719,7 @@ Audience *string
 
 Audience.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#audience ChronicleFeed#audience}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#audience | ChronicleFeed#audience}
 
 ---
 
@@ -12731,7 +12733,7 @@ Issuer *string
 
 Issuer. Usually the client_id.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#issuer ChronicleFeed#issuer}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#issuer | ChronicleFeed#issuer}
 
 ---
 
@@ -12745,7 +12747,7 @@ Subject *string
 
 Subject. Usually the email.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#subject ChronicleFeed#subject}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#subject | ChronicleFeed#subject}
 
 ---
 
@@ -12779,7 +12781,7 @@ PrivateKey *string
 
 Private key in PEM format.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#private_key ChronicleFeed#private_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#private_key | ChronicleFeed#private_key}
 
 ---
 
@@ -12815,7 +12817,7 @@ Authentication ChronicleFeedDetailsWorkspaceMobileSettingsAuthentication
 
 authentication block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication ChronicleFeed#authentication}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication | ChronicleFeed#authentication}
 
 ---
 
@@ -12829,7 +12831,7 @@ WorkspaceCustomerId *string
 
 Customer ID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#workspace_customer_id ChronicleFeed#workspace_customer_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#workspace_customer_id | ChronicleFeed#workspace_customer_id}
 
 ---
 
@@ -12867,7 +12869,7 @@ Claims ChronicleFeedDetailsWorkspaceMobileSettingsAuthenticationClaims
 
 claims block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#claims ChronicleFeed#claims}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#claims | ChronicleFeed#claims}
 
 ---
 
@@ -12881,7 +12883,7 @@ RsCredentials ChronicleFeedDetailsWorkspaceMobileSettingsAuthenticationRsCredent
 
 rs_credentials block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#rs_credentials ChronicleFeed#rs_credentials}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#rs_credentials | ChronicleFeed#rs_credentials}
 
 ---
 
@@ -12895,7 +12897,7 @@ TokenEndpoint *string
 
 Token endpoint to get the OAuth token from.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#token_endpoint ChronicleFeed#token_endpoint}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#token_endpoint | ChronicleFeed#token_endpoint}
 
 ---
 
@@ -12933,7 +12935,7 @@ Audience *string
 
 Audience.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#audience ChronicleFeed#audience}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#audience | ChronicleFeed#audience}
 
 ---
 
@@ -12947,7 +12949,7 @@ Issuer *string
 
 Issuer. Usually the client_id.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#issuer ChronicleFeed#issuer}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#issuer | ChronicleFeed#issuer}
 
 ---
 
@@ -12961,7 +12963,7 @@ Subject *string
 
 Subject. Usually the email.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#subject ChronicleFeed#subject}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#subject | ChronicleFeed#subject}
 
 ---
 
@@ -12995,7 +12997,7 @@ PrivateKey *string
 
 Private key in PEM format.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#private_key ChronicleFeed#private_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#private_key | ChronicleFeed#private_key}
 
 ---
 
@@ -13031,7 +13033,7 @@ Authentication ChronicleFeedDetailsWorkspacePrivilegesSettingsAuthentication
 
 authentication block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication ChronicleFeed#authentication}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication | ChronicleFeed#authentication}
 
 ---
 
@@ -13045,7 +13047,7 @@ WorkspaceCustomerId *string
 
 Customer ID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#workspace_customer_id ChronicleFeed#workspace_customer_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#workspace_customer_id | ChronicleFeed#workspace_customer_id}
 
 ---
 
@@ -13083,7 +13085,7 @@ Claims ChronicleFeedDetailsWorkspacePrivilegesSettingsAuthenticationClaims
 
 claims block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#claims ChronicleFeed#claims}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#claims | ChronicleFeed#claims}
 
 ---
 
@@ -13097,7 +13099,7 @@ RsCredentials ChronicleFeedDetailsWorkspacePrivilegesSettingsAuthenticationRsCre
 
 rs_credentials block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#rs_credentials ChronicleFeed#rs_credentials}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#rs_credentials | ChronicleFeed#rs_credentials}
 
 ---
 
@@ -13111,7 +13113,7 @@ TokenEndpoint *string
 
 Token endpoint to get the OAuth token from.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#token_endpoint ChronicleFeed#token_endpoint}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#token_endpoint | ChronicleFeed#token_endpoint}
 
 ---
 
@@ -13149,7 +13151,7 @@ Audience *string
 
 Audience.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#audience ChronicleFeed#audience}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#audience | ChronicleFeed#audience}
 
 ---
 
@@ -13163,7 +13165,7 @@ Issuer *string
 
 Issuer. Usually the client_id.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#issuer ChronicleFeed#issuer}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#issuer | ChronicleFeed#issuer}
 
 ---
 
@@ -13177,7 +13179,7 @@ Subject *string
 
 Subject. Usually the email.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#subject ChronicleFeed#subject}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#subject | ChronicleFeed#subject}
 
 ---
 
@@ -13211,7 +13213,7 @@ PrivateKey *string
 
 Private key in PEM format.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#private_key ChronicleFeed#private_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#private_key | ChronicleFeed#private_key}
 
 ---
 
@@ -13249,7 +13251,7 @@ Authentication ChronicleFeedDetailsWorkspaceUsersSettingsAuthentication
 
 authentication block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication ChronicleFeed#authentication}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#authentication | ChronicleFeed#authentication}
 
 ---
 
@@ -13263,7 +13265,7 @@ ProjectionType *string
 
 Projection Type. Possible values: BASIC_PROJECTION FULL_PROJECTION.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#projection_type ChronicleFeed#projection_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#projection_type | ChronicleFeed#projection_type}
 
 ---
 
@@ -13277,7 +13279,7 @@ WorkspaceCustomerId *string
 
 Customer ID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#workspace_customer_id ChronicleFeed#workspace_customer_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#workspace_customer_id | ChronicleFeed#workspace_customer_id}
 
 ---
 
@@ -13315,7 +13317,7 @@ Claims ChronicleFeedDetailsWorkspaceUsersSettingsAuthenticationClaims
 
 claims block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#claims ChronicleFeed#claims}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#claims | ChronicleFeed#claims}
 
 ---
 
@@ -13329,7 +13331,7 @@ RsCredentials ChronicleFeedDetailsWorkspaceUsersSettingsAuthenticationRsCredenti
 
 rs_credentials block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#rs_credentials ChronicleFeed#rs_credentials}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#rs_credentials | ChronicleFeed#rs_credentials}
 
 ---
 
@@ -13343,7 +13345,7 @@ TokenEndpoint *string
 
 Token endpoint to get the OAuth token from.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#token_endpoint ChronicleFeed#token_endpoint}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#token_endpoint | ChronicleFeed#token_endpoint}
 
 ---
 
@@ -13381,7 +13383,7 @@ Audience *string
 
 Audience.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#audience ChronicleFeed#audience}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#audience | ChronicleFeed#audience}
 
 ---
 
@@ -13395,7 +13397,7 @@ Issuer *string
 
 Issuer. Usually the client_id.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#issuer ChronicleFeed#issuer}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#issuer | ChronicleFeed#issuer}
 
 ---
 
@@ -13409,7 +13411,7 @@ Subject *string
 
 Subject. Usually the email.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#subject ChronicleFeed#subject}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#subject | ChronicleFeed#subject}
 
 ---
 
@@ -13443,7 +13445,7 @@ PrivateKey *string
 
 Private key in PEM format.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#private_key ChronicleFeed#private_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#private_key | ChronicleFeed#private_key}
 
 ---
 
@@ -13478,9 +13480,9 @@ import "github.com/cdktn-io/cdktn-provider-google-go/chronicle/v23/chroniclefeed
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-google.chronicleFeed.ChronicleFeedTimeouts.property.create">Create</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#create ChronicleFeed#create}. |
-| <code><a href="#@cdktn/provider-google.chronicleFeed.ChronicleFeedTimeouts.property.delete">Delete</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#delete ChronicleFeed#delete}. |
-| <code><a href="#@cdktn/provider-google.chronicleFeed.ChronicleFeedTimeouts.property.update">Update</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#update ChronicleFeed#update}. |
+| <code><a href="#@cdktn/provider-google.chronicleFeed.ChronicleFeedTimeouts.property.create">Create</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#create \| ChronicleFeed#create}. |
+| <code><a href="#@cdktn/provider-google.chronicleFeed.ChronicleFeedTimeouts.property.delete">Delete</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#delete \| ChronicleFeed#delete}. |
+| <code><a href="#@cdktn/provider-google.chronicleFeed.ChronicleFeedTimeouts.property.update">Update</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#update \| ChronicleFeed#update}. |
 
 ---
 
@@ -13492,7 +13494,7 @@ Create *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#create ChronicleFeed#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#create | ChronicleFeed#create}.
 
 ---
 
@@ -13504,7 +13506,7 @@ Delete *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#delete ChronicleFeed#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#delete | ChronicleFeed#delete}.
 
 ---
 
@@ -13516,13 +13518,15 @@ Update *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#update ChronicleFeed#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/chronicle_feed#update | ChronicleFeed#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### ChronicleFeedDetailsAmazonS3SettingsAuthenticationOutputReference <a name="ChronicleFeedDetailsAmazonS3SettingsAuthenticationOutputReference" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsAmazonS3SettingsAuthenticationOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsAmazonS3SettingsAuthenticationOutputReference.Initializer"></a>
 
@@ -13940,6 +13944,8 @@ func InternalValue() ChronicleFeedDetailsAmazonS3SettingsAuthentication
 
 ### ChronicleFeedDetailsAmazonS3SettingsOutputReference <a name="ChronicleFeedDetailsAmazonS3SettingsOutputReference" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsAmazonS3SettingsOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsAmazonS3SettingsOutputReference.Initializer"></a>
 
 ```go
@@ -14297,6 +14303,8 @@ func InternalValue() ChronicleFeedDetailsAmazonS3Settings
 
 ### ChronicleFeedDetailsAmazonS3V2SettingsAuthenticationAccessKeySecretAuthOutputReference <a name="ChronicleFeedDetailsAmazonS3V2SettingsAuthenticationAccessKeySecretAuthOutputReference" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsAmazonS3V2SettingsAuthenticationAccessKeySecretAuthOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsAmazonS3V2SettingsAuthenticationAccessKeySecretAuthOutputReference.Initializer"></a>
 
 ```go
@@ -14589,6 +14597,8 @@ func InternalValue() ChronicleFeedDetailsAmazonS3V2SettingsAuthenticationAccessK
 
 
 ### ChronicleFeedDetailsAmazonS3V2SettingsAuthenticationAwsIamRoleAuthOutputReference <a name="ChronicleFeedDetailsAmazonS3V2SettingsAuthenticationAwsIamRoleAuthOutputReference" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsAmazonS3V2SettingsAuthenticationAwsIamRoleAuthOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsAmazonS3V2SettingsAuthenticationAwsIamRoleAuthOutputReference.Initializer"></a>
 
@@ -14896,6 +14906,8 @@ func InternalValue() ChronicleFeedDetailsAmazonS3V2SettingsAuthenticationAwsIamR
 
 
 ### ChronicleFeedDetailsAmazonS3V2SettingsAuthenticationOutputReference <a name="ChronicleFeedDetailsAmazonS3V2SettingsAuthenticationOutputReference" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsAmazonS3V2SettingsAuthenticationOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsAmazonS3V2SettingsAuthenticationOutputReference.Initializer"></a>
 
@@ -15229,6 +15241,8 @@ func InternalValue() ChronicleFeedDetailsAmazonS3V2SettingsAuthentication
 
 
 ### ChronicleFeedDetailsAmazonS3V2SettingsOutputReference <a name="ChronicleFeedDetailsAmazonS3V2SettingsOutputReference" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsAmazonS3V2SettingsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsAmazonS3V2SettingsOutputReference.Initializer"></a>
 
@@ -15605,6 +15619,8 @@ func InternalValue() ChronicleFeedDetailsAmazonS3V2Settings
 
 ### ChronicleFeedDetailsAmazonSqsSettingsAuthenticationOutputReference <a name="ChronicleFeedDetailsAmazonSqsSettingsAuthenticationOutputReference" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsAmazonSqsSettingsAuthenticationOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsAmazonSqsSettingsAuthenticationOutputReference.Initializer"></a>
 
 ```go
@@ -15938,6 +15954,8 @@ func InternalValue() ChronicleFeedDetailsAmazonSqsSettingsAuthentication
 
 ### ChronicleFeedDetailsAmazonSqsSettingsAuthenticationSqsAccessKeySecretAuthOutputReference <a name="ChronicleFeedDetailsAmazonSqsSettingsAuthenticationSqsAccessKeySecretAuthOutputReference" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsAmazonSqsSettingsAuthenticationSqsAccessKeySecretAuthOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsAmazonSqsSettingsAuthenticationSqsAccessKeySecretAuthOutputReference.Initializer"></a>
 
 ```go
@@ -16244,6 +16262,8 @@ func InternalValue() ChronicleFeedDetailsAmazonSqsSettingsAuthenticationSqsAcces
 
 
 ### ChronicleFeedDetailsAmazonSqsSettingsOutputReference <a name="ChronicleFeedDetailsAmazonSqsSettingsOutputReference" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsAmazonSqsSettingsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsAmazonSqsSettingsOutputReference.Initializer"></a>
 
@@ -16652,6 +16672,8 @@ func InternalValue() ChronicleFeedDetailsAmazonSqsSettings
 
 ### ChronicleFeedDetailsAmazonSqsV2SettingsAuthenticationOutputReference <a name="ChronicleFeedDetailsAmazonSqsV2SettingsAuthenticationOutputReference" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsAmazonSqsV2SettingsAuthenticationOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsAmazonSqsV2SettingsAuthenticationOutputReference.Initializer"></a>
 
 ```go
@@ -16970,6 +16992,8 @@ func InternalValue() ChronicleFeedDetailsAmazonSqsV2SettingsAuthentication
 
 
 ### ChronicleFeedDetailsAmazonSqsV2SettingsOutputReference <a name="ChronicleFeedDetailsAmazonSqsV2SettingsOutputReference" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsAmazonSqsV2SettingsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsAmazonSqsV2SettingsOutputReference.Initializer"></a>
 
@@ -17368,6 +17392,8 @@ func InternalValue() ChronicleFeedDetailsAmazonSqsV2Settings
 
 ### ChronicleFeedDetailsAnomaliSettingsOutputReference <a name="ChronicleFeedDetailsAnomaliSettingsOutputReference" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsAnomaliSettingsOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsAnomaliSettingsOutputReference.Initializer"></a>
 
 ```go
@@ -17658,6 +17684,8 @@ func InternalValue() ChronicleFeedDetailsAnomaliSettings
 
 
 ### ChronicleFeedDetailsAwsIamSettingsAuthenticationOutputReference <a name="ChronicleFeedDetailsAwsIamSettingsAuthenticationOutputReference" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsAwsIamSettingsAuthenticationOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsAwsIamSettingsAuthenticationOutputReference.Initializer"></a>
 
@@ -17965,6 +17993,8 @@ func InternalValue() ChronicleFeedDetailsAwsIamSettingsAuthentication
 
 
 ### ChronicleFeedDetailsAwsIamSettingsOutputReference <a name="ChronicleFeedDetailsAwsIamSettingsOutputReference" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsAwsIamSettingsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsAwsIamSettingsOutputReference.Initializer"></a>
 
@@ -18285,6 +18315,8 @@ func InternalValue() ChronicleFeedDetailsAwsIamSettings
 
 
 ### ChronicleFeedDetailsAzureAdContextSettingsOutputReference <a name="ChronicleFeedDetailsAzureAdContextSettingsOutputReference" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsAzureAdContextSettingsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsAzureAdContextSettingsOutputReference.Initializer"></a>
 
@@ -18722,6 +18754,8 @@ func InternalValue() ChronicleFeedDetailsAzureAdContextSettings
 
 ### ChronicleFeedDetailsAzureAdSettingsAuthenticationOutputReference <a name="ChronicleFeedDetailsAzureAdSettingsAuthenticationOutputReference" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsAzureAdSettingsAuthenticationOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsAzureAdSettingsAuthenticationOutputReference.Initializer"></a>
 
 ```go
@@ -19028,6 +19062,8 @@ func InternalValue() ChronicleFeedDetailsAzureAdSettingsAuthentication
 
 
 ### ChronicleFeedDetailsAzureAdSettingsOutputReference <a name="ChronicleFeedDetailsAzureAdSettingsOutputReference" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsAzureAdSettingsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsAzureAdSettingsOutputReference.Initializer"></a>
 
@@ -19407,6 +19443,8 @@ func InternalValue() ChronicleFeedDetailsAzureAdSettings
 
 ### ChronicleFeedDetailsAzureBlobStoreSettingsAuthenticationOutputReference <a name="ChronicleFeedDetailsAzureBlobStoreSettingsAuthenticationOutputReference" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsAzureBlobStoreSettingsAuthenticationOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsAzureBlobStoreSettingsAuthenticationOutputReference.Initializer"></a>
 
 ```go
@@ -19713,6 +19751,8 @@ func InternalValue() ChronicleFeedDetailsAzureBlobStoreSettingsAuthentication
 
 
 ### ChronicleFeedDetailsAzureBlobStoreSettingsOutputReference <a name="ChronicleFeedDetailsAzureBlobStoreSettingsOutputReference" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsAzureBlobStoreSettingsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsAzureBlobStoreSettingsOutputReference.Initializer"></a>
 
@@ -20092,6 +20132,8 @@ func InternalValue() ChronicleFeedDetailsAzureBlobStoreSettings
 
 ### ChronicleFeedDetailsAzureBlobStoreV2SettingsAuthenticationAzureV2WorkloadIdentityFederationOutputReference <a name="ChronicleFeedDetailsAzureBlobStoreV2SettingsAuthenticationAzureV2WorkloadIdentityFederationOutputReference" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsAzureBlobStoreV2SettingsAuthenticationAzureV2WorkloadIdentityFederationOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsAzureBlobStoreV2SettingsAuthenticationAzureV2WorkloadIdentityFederationOutputReference.Initializer"></a>
 
 ```go
@@ -20406,6 +20448,8 @@ func InternalValue() ChronicleFeedDetailsAzureBlobStoreV2SettingsAuthenticationA
 
 
 ### ChronicleFeedDetailsAzureBlobStoreV2SettingsAuthenticationOutputReference <a name="ChronicleFeedDetailsAzureBlobStoreV2SettingsAuthenticationOutputReference" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsAzureBlobStoreV2SettingsAuthenticationOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsAzureBlobStoreV2SettingsAuthenticationOutputReference.Initializer"></a>
 
@@ -20734,6 +20778,8 @@ func InternalValue() ChronicleFeedDetailsAzureBlobStoreV2SettingsAuthentication
 
 
 ### ChronicleFeedDetailsAzureBlobStoreV2SettingsOutputReference <a name="ChronicleFeedDetailsAzureBlobStoreV2SettingsOutputReference" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsAzureBlobStoreV2SettingsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsAzureBlobStoreV2SettingsOutputReference.Initializer"></a>
 
@@ -21109,6 +21155,8 @@ func InternalValue() ChronicleFeedDetailsAzureBlobStoreV2Settings
 
 
 ### ChronicleFeedDetailsAzureEventHubSettingsOutputReference <a name="ChronicleFeedDetailsAzureEventHubSettingsOutputReference" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsAzureEventHubSettingsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsAzureEventHubSettingsOutputReference.Initializer"></a>
 
@@ -21523,6 +21571,8 @@ func InternalValue() ChronicleFeedDetailsAzureEventHubSettings
 
 ### ChronicleFeedDetailsCloudPassageSettingsOutputReference <a name="ChronicleFeedDetailsCloudPassageSettingsOutputReference" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsCloudPassageSettingsOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsCloudPassageSettingsOutputReference.Initializer"></a>
 
 ```go
@@ -21842,6 +21892,8 @@ func InternalValue() ChronicleFeedDetailsCloudPassageSettings
 
 
 ### ChronicleFeedDetailsCortexXdrSettingsOutputReference <a name="ChronicleFeedDetailsCortexXdrSettingsOutputReference" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsCortexXdrSettingsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsCortexXdrSettingsOutputReference.Initializer"></a>
 
@@ -22192,6 +22244,8 @@ func InternalValue() ChronicleFeedDetailsCortexXdrSettings
 
 ### ChronicleFeedDetailsCrowdstrikeAlertsSettingsOutputReference <a name="ChronicleFeedDetailsCrowdstrikeAlertsSettingsOutputReference" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsCrowdstrikeAlertsSettingsOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsCrowdstrikeAlertsSettingsOutputReference.Initializer"></a>
 
 ```go
@@ -22526,6 +22580,8 @@ func InternalValue() ChronicleFeedDetailsCrowdstrikeAlertsSettings
 
 
 ### ChronicleFeedDetailsCrowdstrikeDetectsSettingsOutputReference <a name="ChronicleFeedDetailsCrowdstrikeDetectsSettingsOutputReference" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsCrowdstrikeDetectsSettingsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsCrowdstrikeDetectsSettingsOutputReference.Initializer"></a>
 
@@ -22876,6 +22932,8 @@ func InternalValue() ChronicleFeedDetailsCrowdstrikeDetectsSettings
 
 ### ChronicleFeedDetailsDummyLogTypeSettingsOutputReference <a name="ChronicleFeedDetailsDummyLogTypeSettingsOutputReference" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsDummyLogTypeSettingsOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsDummyLogTypeSettingsOutputReference.Initializer"></a>
 
 ```go
@@ -23196,6 +23254,8 @@ func InternalValue() ChronicleFeedDetailsDummyLogTypeSettings
 
 ### ChronicleFeedDetailsDuoAuthSettingsOutputReference <a name="ChronicleFeedDetailsDuoAuthSettingsOutputReference" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsDuoAuthSettingsOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsDuoAuthSettingsOutputReference.Initializer"></a>
 
 ```go
@@ -23515,6 +23575,8 @@ func InternalValue() ChronicleFeedDetailsDuoAuthSettings
 
 
 ### ChronicleFeedDetailsFoxItStixSettingsOutputReference <a name="ChronicleFeedDetailsFoxItStixSettingsOutputReference" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsFoxItStixSettingsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsFoxItStixSettingsOutputReference.Initializer"></a>
 
@@ -23907,6 +23969,8 @@ func InternalValue() ChronicleFeedDetailsFoxItStixSettings
 
 ### ChronicleFeedDetailsFoxItStixSettingsSslOutputReference <a name="ChronicleFeedDetailsFoxItStixSettingsSslOutputReference" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsFoxItStixSettingsSslOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsFoxItStixSettingsSslOutputReference.Initializer"></a>
 
 ```go
@@ -24213,6 +24277,8 @@ func InternalValue() ChronicleFeedDetailsFoxItStixSettingsSsl
 
 
 ### ChronicleFeedDetailsGcsSettingsOutputReference <a name="ChronicleFeedDetailsGcsSettingsOutputReference" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsGcsSettingsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsGcsSettingsOutputReference.Initializer"></a>
 
@@ -24561,6 +24627,8 @@ func InternalValue() ChronicleFeedDetailsGcsSettings
 
 ### ChronicleFeedDetailsGcsV2SettingsOutputReference <a name="ChronicleFeedDetailsGcsV2SettingsOutputReference" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsGcsV2SettingsOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsGcsV2SettingsOutputReference.Initializer"></a>
 
 ```go
@@ -24901,6 +24969,8 @@ func InternalValue() ChronicleFeedDetailsGcsV2Settings
 
 ### ChronicleFeedDetailsGoogleCloudIdentityDevicesSettingsOutputReference <a name="ChronicleFeedDetailsGoogleCloudIdentityDevicesSettingsOutputReference" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsGoogleCloudIdentityDevicesSettingsOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsGoogleCloudIdentityDevicesSettingsOutputReference.Initializer"></a>
 
 ```go
@@ -25221,6 +25291,8 @@ func InternalValue() ChronicleFeedDetailsGoogleCloudIdentityDevicesSettings
 
 ### ChronicleFeedDetailsGoogleCloudIdentityDeviceUsersSettingsOutputReference <a name="ChronicleFeedDetailsGoogleCloudIdentityDeviceUsersSettingsOutputReference" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsGoogleCloudIdentityDeviceUsersSettingsOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsGoogleCloudIdentityDeviceUsersSettingsOutputReference.Initializer"></a>
 
 ```go
@@ -25511,6 +25583,8 @@ func InternalValue() ChronicleFeedDetailsGoogleCloudIdentityDeviceUsersSettings
 
 
 ### ChronicleFeedDetailsGoogleCloudStorageEventDrivenSettingsOutputReference <a name="ChronicleFeedDetailsGoogleCloudStorageEventDrivenSettingsOutputReference" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsGoogleCloudStorageEventDrivenSettingsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsGoogleCloudStorageEventDrivenSettingsOutputReference.Initializer"></a>
 
@@ -25874,6 +25948,8 @@ func InternalValue() ChronicleFeedDetailsGoogleCloudStorageEventDrivenSettings
 
 ### ChronicleFeedDetailsHttpSettingsOutputReference <a name="ChronicleFeedDetailsHttpSettingsOutputReference" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsHttpSettingsOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsHttpSettingsOutputReference.Initializer"></a>
 
 ```go
@@ -26210,6 +26286,8 @@ func InternalValue() ChronicleFeedDetailsHttpSettings
 
 ### ChronicleFeedDetailsHttpsPushWebhookSettingsOutputReference <a name="ChronicleFeedDetailsHttpsPushWebhookSettingsOutputReference" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsHttpsPushWebhookSettingsOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsHttpsPushWebhookSettingsOutputReference.Initializer"></a>
 
 ```go
@@ -26487,6 +26565,8 @@ func InternalValue() ChronicleFeedDetailsHttpsPushWebhookSettings
 
 
 ### ChronicleFeedDetailsImpervaWafSettingsOutputReference <a name="ChronicleFeedDetailsImpervaWafSettingsOutputReference" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsImpervaWafSettingsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsImpervaWafSettingsOutputReference.Initializer"></a>
 
@@ -26778,6 +26858,8 @@ func InternalValue() ChronicleFeedDetailsImpervaWafSettings
 
 
 ### ChronicleFeedDetailsMandiantIocSettingsOutputReference <a name="ChronicleFeedDetailsMandiantIocSettingsOutputReference" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsMandiantIocSettingsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsMandiantIocSettingsOutputReference.Initializer"></a>
 
@@ -27098,6 +27180,8 @@ func InternalValue() ChronicleFeedDetailsMandiantIocSettings
 
 
 ### ChronicleFeedDetailsMicrosoftSecurityCenterAlertSettingsOutputReference <a name="ChronicleFeedDetailsMicrosoftSecurityCenterAlertSettingsOutputReference" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsMicrosoftSecurityCenterAlertSettingsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsMicrosoftSecurityCenterAlertSettingsOutputReference.Initializer"></a>
 
@@ -27506,6 +27590,8 @@ func InternalValue() ChronicleFeedDetailsMicrosoftSecurityCenterAlertSettings
 
 ### ChronicleFeedDetailsMimecastMailV2SettingsOutputReference <a name="ChronicleFeedDetailsMimecastMailV2SettingsOutputReference" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsMimecastMailV2SettingsOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsMimecastMailV2SettingsOutputReference.Initializer"></a>
 
 ```go
@@ -27796,6 +27882,8 @@ func InternalValue() ChronicleFeedDetailsMimecastMailV2Settings
 
 
 ### ChronicleFeedDetailsNetskopeAlertSettingsOutputReference <a name="ChronicleFeedDetailsNetskopeAlertSettingsOutputReference" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsNetskopeAlertSettingsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsNetskopeAlertSettingsOutputReference.Initializer"></a>
 
@@ -28175,6 +28263,8 @@ func InternalValue() ChronicleFeedDetailsNetskopeAlertSettings
 
 ### ChronicleFeedDetailsNetskopeAlertV2SettingsOutputReference <a name="ChronicleFeedDetailsNetskopeAlertV2SettingsOutputReference" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsNetskopeAlertV2SettingsOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsNetskopeAlertV2SettingsOutputReference.Initializer"></a>
 
 ```go
@@ -28552,6 +28642,8 @@ func InternalValue() ChronicleFeedDetailsNetskopeAlertV2Settings
 
 
 ### ChronicleFeedDetailsOffice365SettingsOutputReference <a name="ChronicleFeedDetailsOffice365SettingsOutputReference" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsOffice365SettingsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsOffice365SettingsOutputReference.Initializer"></a>
 
@@ -28960,6 +29052,8 @@ func InternalValue() ChronicleFeedDetailsOffice365Settings
 
 ### ChronicleFeedDetailsOktaSettingsAuthenticationHeaderKeyValuesList <a name="ChronicleFeedDetailsOktaSettingsAuthenticationHeaderKeyValuesList" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsOktaSettingsAuthenticationHeaderKeyValuesList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsOktaSettingsAuthenticationHeaderKeyValuesList.Initializer"></a>
 
 ```go
@@ -29119,6 +29213,8 @@ func InternalValue() interface{}
 
 
 ### ChronicleFeedDetailsOktaSettingsAuthenticationHeaderKeyValuesOutputReference <a name="ChronicleFeedDetailsOktaSettingsAuthenticationHeaderKeyValuesOutputReference" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsOktaSettingsAuthenticationHeaderKeyValuesOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsOktaSettingsAuthenticationHeaderKeyValuesOutputReference.Initializer"></a>
 
@@ -29445,6 +29541,8 @@ func InternalValue() interface{}
 
 ### ChronicleFeedDetailsOktaSettingsAuthenticationOutputReference <a name="ChronicleFeedDetailsOktaSettingsAuthenticationOutputReference" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsOktaSettingsAuthenticationOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsOktaSettingsAuthenticationOutputReference.Initializer"></a>
 
 ```go
@@ -29735,6 +29833,8 @@ func InternalValue() ChronicleFeedDetailsOktaSettingsAuthentication
 
 
 ### ChronicleFeedDetailsOktaSettingsOutputReference <a name="ChronicleFeedDetailsOktaSettingsOutputReference" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsOktaSettingsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsOktaSettingsOutputReference.Initializer"></a>
 
@@ -30055,6 +30155,8 @@ func InternalValue() ChronicleFeedDetailsOktaSettings
 
 
 ### ChronicleFeedDetailsOktaUserContextSettingsOutputReference <a name="ChronicleFeedDetailsOktaUserContextSettingsOutputReference" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsOktaUserContextSettingsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsOktaUserContextSettingsOutputReference.Initializer"></a>
 
@@ -30404,6 +30506,8 @@ func InternalValue() ChronicleFeedDetailsOktaUserContextSettings
 
 
 ### ChronicleFeedDetailsOutputReference <a name="ChronicleFeedDetailsOutputReference" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsOutputReference.Initializer"></a>
 
@@ -33924,6 +34028,8 @@ func InternalValue() ChronicleFeedDetails
 
 ### ChronicleFeedDetailsPanIocSettingsOutputReference <a name="ChronicleFeedDetailsPanIocSettingsOutputReference" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsPanIocSettingsOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsPanIocSettingsOutputReference.Initializer"></a>
 
 ```go
@@ -34273,6 +34379,8 @@ func InternalValue() ChronicleFeedDetailsPanIocSettings
 
 ### ChronicleFeedDetailsPanPrismaCloudSettingsAuthenticationOutputReference <a name="ChronicleFeedDetailsPanPrismaCloudSettingsAuthenticationOutputReference" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsPanPrismaCloudSettingsAuthenticationOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsPanPrismaCloudSettingsAuthenticationOutputReference.Initializer"></a>
 
 ```go
@@ -34579,6 +34687,8 @@ func InternalValue() ChronicleFeedDetailsPanPrismaCloudSettingsAuthentication
 
 
 ### ChronicleFeedDetailsPanPrismaCloudSettingsOutputReference <a name="ChronicleFeedDetailsPanPrismaCloudSettingsOutputReference" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsPanPrismaCloudSettingsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsPanPrismaCloudSettingsOutputReference.Initializer"></a>
 
@@ -34900,6 +35010,8 @@ func InternalValue() ChronicleFeedDetailsPanPrismaCloudSettings
 
 ### ChronicleFeedDetailsProofpointOnDemandSettingsOutputReference <a name="ChronicleFeedDetailsProofpointOnDemandSettingsOutputReference" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsProofpointOnDemandSettingsOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsProofpointOnDemandSettingsOutputReference.Initializer"></a>
 
 ```go
@@ -35220,6 +35332,8 @@ func InternalValue() ChronicleFeedDetailsProofpointOnDemandSettings
 
 ### ChronicleFeedDetailsPubsubSettingsOutputReference <a name="ChronicleFeedDetailsPubsubSettingsOutputReference" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsPubsubSettingsOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsPubsubSettingsOutputReference.Initializer"></a>
 
 ```go
@@ -35497,6 +35611,8 @@ func InternalValue() ChronicleFeedDetailsPubsubSettings
 
 
 ### ChronicleFeedDetailsQualysScanSettingsOutputReference <a name="ChronicleFeedDetailsQualysScanSettingsOutputReference" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsQualysScanSettingsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsQualysScanSettingsOutputReference.Initializer"></a>
 
@@ -35847,6 +35963,8 @@ func InternalValue() ChronicleFeedDetailsQualysScanSettings
 
 ### ChronicleFeedDetailsRhIsacIocSettingsAuthenticationOutputReference <a name="ChronicleFeedDetailsRhIsacIocSettingsAuthenticationOutputReference" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsRhIsacIocSettingsAuthenticationOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsRhIsacIocSettingsAuthenticationOutputReference.Initializer"></a>
 
 ```go
@@ -36183,6 +36301,8 @@ func InternalValue() ChronicleFeedDetailsRhIsacIocSettingsAuthentication
 
 ### ChronicleFeedDetailsRhIsacIocSettingsOutputReference <a name="ChronicleFeedDetailsRhIsacIocSettingsOutputReference" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsRhIsacIocSettingsOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsRhIsacIocSettingsOutputReference.Initializer"></a>
 
 ```go
@@ -36473,6 +36593,8 @@ func InternalValue() ChronicleFeedDetailsRhIsacIocSettings
 
 
 ### ChronicleFeedDetailsSalesforceSettingsOauthPasswordGrantAuthOutputReference <a name="ChronicleFeedDetailsSalesforceSettingsOauthPasswordGrantAuthOutputReference" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsSalesforceSettingsOauthPasswordGrantAuthOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsSalesforceSettingsOauthPasswordGrantAuthOutputReference.Initializer"></a>
 
@@ -36868,6 +36990,8 @@ func InternalValue() ChronicleFeedDetailsSalesforceSettingsOauthPasswordGrantAut
 
 ### ChronicleFeedDetailsSalesforceSettingsOutputReference <a name="ChronicleFeedDetailsSalesforceSettingsOutputReference" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsSalesforceSettingsOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsSalesforceSettingsOutputReference.Initializer"></a>
 
 ```go
@@ -37229,6 +37353,8 @@ func InternalValue() ChronicleFeedDetailsSalesforceSettings
 
 
 ### ChronicleFeedDetailsSentineloneAlertSettingsOutputReference <a name="ChronicleFeedDetailsSentineloneAlertSettingsOutputReference" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsSentineloneAlertSettingsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsSentineloneAlertSettingsOutputReference.Initializer"></a>
 
@@ -37608,6 +37734,8 @@ func InternalValue() ChronicleFeedDetailsSentineloneAlertSettings
 
 ### ChronicleFeedDetailsServiceNowCmdbSettingsOutputReference <a name="ChronicleFeedDetailsServiceNowCmdbSettingsOutputReference" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsServiceNowCmdbSettingsOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsServiceNowCmdbSettingsOutputReference.Initializer"></a>
 
 ```go
@@ -37956,6 +38084,8 @@ func InternalValue() ChronicleFeedDetailsServiceNowCmdbSettings
 
 
 ### ChronicleFeedDetailsSftpSettingsAuthenticationOutputReference <a name="ChronicleFeedDetailsSftpSettingsAuthenticationOutputReference" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsSftpSettingsAuthenticationOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsSftpSettingsAuthenticationOutputReference.Initializer"></a>
 
@@ -38321,6 +38451,8 @@ func InternalValue() ChronicleFeedDetailsSftpSettingsAuthentication
 
 
 ### ChronicleFeedDetailsSftpSettingsOutputReference <a name="ChronicleFeedDetailsSftpSettingsOutputReference" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsSftpSettingsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsSftpSettingsOutputReference.Initializer"></a>
 
@@ -38700,6 +38832,8 @@ func InternalValue() ChronicleFeedDetailsSftpSettings
 
 ### ChronicleFeedDetailsSymantecEventExportSettingsAuthenticationOutputReference <a name="ChronicleFeedDetailsSymantecEventExportSettingsAuthenticationOutputReference" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsSymantecEventExportSettingsAuthenticationOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsSymantecEventExportSettingsAuthenticationOutputReference.Initializer"></a>
 
 ```go
@@ -39065,6 +39199,8 @@ func InternalValue() ChronicleFeedDetailsSymantecEventExportSettingsAuthenticati
 
 ### ChronicleFeedDetailsSymantecEventExportSettingsOutputReference <a name="ChronicleFeedDetailsSymantecEventExportSettingsOutputReference" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsSymantecEventExportSettingsOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsSymantecEventExportSettingsOutputReference.Initializer"></a>
 
 ```go
@@ -39355,6 +39491,8 @@ func InternalValue() ChronicleFeedDetailsSymantecEventExportSettings
 
 
 ### ChronicleFeedDetailsThreatConnectIocSettingsOutputReference <a name="ChronicleFeedDetailsThreatConnectIocSettingsOutputReference" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsThreatConnectIocSettingsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsThreatConnectIocSettingsOutputReference.Initializer"></a>
 
@@ -39704,6 +39842,8 @@ func InternalValue() ChronicleFeedDetailsThreatConnectIocSettings
 
 
 ### ChronicleFeedDetailsThreatConnectIocV3SettingsOutputReference <a name="ChronicleFeedDetailsThreatConnectIocV3SettingsOutputReference" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsThreatConnectIocV3SettingsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsThreatConnectIocV3SettingsOutputReference.Initializer"></a>
 
@@ -40141,6 +40281,8 @@ func InternalValue() ChronicleFeedDetailsThreatConnectIocV3Settings
 
 ### ChronicleFeedDetailsTrellixHxAlertsSettingsAuthenticationMssoOutputReference <a name="ChronicleFeedDetailsTrellixHxAlertsSettingsAuthenticationMssoOutputReference" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsTrellixHxAlertsSettingsAuthenticationMssoOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsTrellixHxAlertsSettingsAuthenticationMssoOutputReference.Initializer"></a>
 
 ```go
@@ -40477,6 +40619,8 @@ func InternalValue() ChronicleFeedDetailsTrellixHxAlertsSettingsAuthenticationMs
 
 ### ChronicleFeedDetailsTrellixHxAlertsSettingsAuthenticationOutputReference <a name="ChronicleFeedDetailsTrellixHxAlertsSettingsAuthenticationOutputReference" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsTrellixHxAlertsSettingsAuthenticationOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsTrellixHxAlertsSettingsAuthenticationOutputReference.Initializer"></a>
 
 ```go
@@ -40809,6 +40953,8 @@ func InternalValue() ChronicleFeedDetailsTrellixHxAlertsSettingsAuthentication
 
 
 ### ChronicleFeedDetailsTrellixHxAlertsSettingsAuthenticationTrellixIamOutputReference <a name="ChronicleFeedDetailsTrellixHxAlertsSettingsAuthenticationTrellixIamOutputReference" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsTrellixHxAlertsSettingsAuthenticationTrellixIamOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsTrellixHxAlertsSettingsAuthenticationTrellixIamOutputReference.Initializer"></a>
 
@@ -41146,6 +41292,8 @@ func InternalValue() ChronicleFeedDetailsTrellixHxAlertsSettingsAuthenticationTr
 
 ### ChronicleFeedDetailsTrellixHxAlertsSettingsOutputReference <a name="ChronicleFeedDetailsTrellixHxAlertsSettingsOutputReference" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsTrellixHxAlertsSettingsOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsTrellixHxAlertsSettingsOutputReference.Initializer"></a>
 
 ```go
@@ -41466,6 +41614,8 @@ func InternalValue() ChronicleFeedDetailsTrellixHxAlertsSettings
 
 ### ChronicleFeedDetailsTrellixHxHostsSettingsAuthenticationMssoOutputReference <a name="ChronicleFeedDetailsTrellixHxHostsSettingsAuthenticationMssoOutputReference" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsTrellixHxHostsSettingsAuthenticationMssoOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsTrellixHxHostsSettingsAuthenticationMssoOutputReference.Initializer"></a>
 
 ```go
@@ -41780,6 +41930,8 @@ func InternalValue() ChronicleFeedDetailsTrellixHxHostsSettingsAuthenticationMss
 
 
 ### ChronicleFeedDetailsTrellixHxHostsSettingsAuthenticationOutputReference <a name="ChronicleFeedDetailsTrellixHxHostsSettingsAuthenticationOutputReference" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsTrellixHxHostsSettingsAuthenticationOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsTrellixHxHostsSettingsAuthenticationOutputReference.Initializer"></a>
 
@@ -42114,6 +42266,8 @@ func InternalValue() ChronicleFeedDetailsTrellixHxHostsSettingsAuthentication
 
 ### ChronicleFeedDetailsTrellixHxHostsSettingsAuthenticationTrellixIamOutputReference <a name="ChronicleFeedDetailsTrellixHxHostsSettingsAuthenticationTrellixIamOutputReference" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsTrellixHxHostsSettingsAuthenticationTrellixIamOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsTrellixHxHostsSettingsAuthenticationTrellixIamOutputReference.Initializer"></a>
 
 ```go
@@ -42429,6 +42583,8 @@ func InternalValue() ChronicleFeedDetailsTrellixHxHostsSettingsAuthenticationTre
 
 ### ChronicleFeedDetailsTrellixHxHostsSettingsOutputReference <a name="ChronicleFeedDetailsTrellixHxHostsSettingsOutputReference" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsTrellixHxHostsSettingsOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsTrellixHxHostsSettingsOutputReference.Initializer"></a>
 
 ```go
@@ -42742,6 +42898,8 @@ func InternalValue() ChronicleFeedDetailsTrellixHxHostsSettings
 
 ### ChronicleFeedDetailsWebhookSettingsOutputReference <a name="ChronicleFeedDetailsWebhookSettingsOutputReference" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsWebhookSettingsOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsWebhookSettingsOutputReference.Initializer"></a>
 
 ```go
@@ -42990,6 +43148,8 @@ func InternalValue() ChronicleFeedDetailsWebhookSettings
 
 
 ### ChronicleFeedDetailsWorkdaySettingsAuthenticationOutputReference <a name="ChronicleFeedDetailsWorkdaySettingsAuthenticationOutputReference" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsWorkdaySettingsAuthenticationOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsWorkdaySettingsAuthenticationOutputReference.Initializer"></a>
 
@@ -43414,6 +43574,8 @@ func InternalValue() ChronicleFeedDetailsWorkdaySettingsAuthentication
 
 ### ChronicleFeedDetailsWorkdaySettingsOutputReference <a name="ChronicleFeedDetailsWorkdaySettingsOutputReference" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsWorkdaySettingsOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsWorkdaySettingsOutputReference.Initializer"></a>
 
 ```go
@@ -43762,6 +43924,8 @@ func InternalValue() ChronicleFeedDetailsWorkdaySettings
 
 
 ### ChronicleFeedDetailsWorkspaceActivitySettingsOutputReference <a name="ChronicleFeedDetailsWorkspaceActivitySettingsOutputReference" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsWorkspaceActivitySettingsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsWorkspaceActivitySettingsOutputReference.Initializer"></a>
 
@@ -44112,6 +44276,8 @@ func InternalValue() ChronicleFeedDetailsWorkspaceActivitySettings
 
 ### ChronicleFeedDetailsWorkspaceAlertsSettingsOutputReference <a name="ChronicleFeedDetailsWorkspaceAlertsSettingsOutputReference" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsWorkspaceAlertsSettingsOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsWorkspaceAlertsSettingsOutputReference.Initializer"></a>
 
 ```go
@@ -44431,6 +44597,8 @@ func InternalValue() ChronicleFeedDetailsWorkspaceAlertsSettings
 
 
 ### ChronicleFeedDetailsWorkspaceUsersSettingsAuthenticationClaimsOutputReference <a name="ChronicleFeedDetailsWorkspaceUsersSettingsAuthenticationClaimsOutputReference" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsWorkspaceUsersSettingsAuthenticationClaimsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsWorkspaceUsersSettingsAuthenticationClaimsOutputReference.Initializer"></a>
 
@@ -44767,6 +44935,8 @@ func InternalValue() ChronicleFeedDetailsWorkspaceUsersSettingsAuthenticationCla
 
 
 ### ChronicleFeedDetailsWorkspaceUsersSettingsAuthenticationOutputReference <a name="ChronicleFeedDetailsWorkspaceUsersSettingsAuthenticationOutputReference" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsWorkspaceUsersSettingsAuthenticationOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsWorkspaceUsersSettingsAuthenticationOutputReference.Initializer"></a>
 
@@ -45130,6 +45300,8 @@ func InternalValue() ChronicleFeedDetailsWorkspaceUsersSettingsAuthentication
 
 ### ChronicleFeedDetailsWorkspaceUsersSettingsAuthenticationRsCredentialsOutputReference <a name="ChronicleFeedDetailsWorkspaceUsersSettingsAuthenticationRsCredentialsOutputReference" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsWorkspaceUsersSettingsAuthenticationRsCredentialsOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsWorkspaceUsersSettingsAuthenticationRsCredentialsOutputReference.Initializer"></a>
 
 ```go
@@ -45407,6 +45579,8 @@ func InternalValue() ChronicleFeedDetailsWorkspaceUsersSettingsAuthenticationRsC
 
 
 ### ChronicleFeedDetailsWorkspaceUsersSettingsOutputReference <a name="ChronicleFeedDetailsWorkspaceUsersSettingsOutputReference" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsWorkspaceUsersSettingsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedDetailsWorkspaceUsersSettingsOutputReference.Initializer"></a>
 
@@ -45757,6 +45931,8 @@ func InternalValue() ChronicleFeedDetailsWorkspaceUsersSettings
 
 ### ChronicleFeedFailureDetailsOutputReference <a name="ChronicleFeedFailureDetailsOutputReference" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedFailureDetailsOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedFailureDetailsOutputReference.Initializer"></a>
 
 ```go
@@ -46049,6 +46225,8 @@ func InternalValue() ChronicleFeedFailureDetails
 
 
 ### ChronicleFeedTimeoutsOutputReference <a name="ChronicleFeedTimeoutsOutputReference" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedTimeoutsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.chronicleFeed.ChronicleFeedTimeoutsOutputReference.Initializer"></a>
 

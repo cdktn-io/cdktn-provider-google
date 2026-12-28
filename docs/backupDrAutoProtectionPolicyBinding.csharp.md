@@ -4,7 +4,9 @@
 
 ### BackupDrAutoProtectionPolicyBinding <a name="BackupDrAutoProtectionPolicyBinding" id="@cdktn/provider-google.backupDrAutoProtectionPolicyBinding.BackupDrAutoProtectionPolicyBinding"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/backup_dr_auto_protection_policy_binding google_backup_dr_auto_protection_policy_binding}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/backup_dr_auto_protection_policy_binding | google_backup_dr_auto_protection_policy_binding}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.backupDrAutoProtectionPolicyBinding.BackupDrAutoProtectionPolicyBinding.Initializer"></a>
 
@@ -572,7 +574,7 @@ The construct id used in the generated config for the BackupDrAutoProtectionPoli
 
 The id of the existing BackupDrAutoProtectionPolicyBinding that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/backup_dr_auto_protection_policy_binding#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/backup_dr_auto_protection_policy_binding#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1087,8 +1089,8 @@ new BackupDrAutoProtectionPolicyBindingConfig {
 | <code><a href="#@cdktn/provider-google.backupDrAutoProtectionPolicyBinding.BackupDrAutoProtectionPolicyBindingConfig.property.location">Location</a></code> | <code>string</code> | The location of the auto protection policy. |
 | <code><a href="#@cdktn/provider-google.backupDrAutoProtectionPolicyBinding.BackupDrAutoProtectionPolicyBindingConfig.property.scope">Scope</a></code> | <code>string</code> | The container that the policy is applied to, in the format 'projects/{project}'. |
 | <code><a href="#@cdktn/provider-google.backupDrAutoProtectionPolicyBinding.BackupDrAutoProtectionPolicyBindingConfig.property.deletionPolicy">DeletionPolicy</a></code> | <code>string</code> | Whether Terraform will be prevented from destroying the instance. |
-| <code><a href="#@cdktn/provider-google.backupDrAutoProtectionPolicyBinding.BackupDrAutoProtectionPolicyBindingConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/backup_dr_auto_protection_policy_binding#id BackupDrAutoProtectionPolicyBinding#id}. |
-| <code><a href="#@cdktn/provider-google.backupDrAutoProtectionPolicyBinding.BackupDrAutoProtectionPolicyBindingConfig.property.project">Project</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/backup_dr_auto_protection_policy_binding#project BackupDrAutoProtectionPolicyBinding#project}. |
+| <code><a href="#@cdktn/provider-google.backupDrAutoProtectionPolicyBinding.BackupDrAutoProtectionPolicyBindingConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/backup_dr_auto_protection_policy_binding#id \| BackupDrAutoProtectionPolicyBinding#id}. |
+| <code><a href="#@cdktn/provider-google.backupDrAutoProtectionPolicyBinding.BackupDrAutoProtectionPolicyBindingConfig.property.project">Project</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/backup_dr_auto_protection_policy_binding#project \| BackupDrAutoProtectionPolicyBinding#project}. |
 | <code><a href="#@cdktn/provider-google.backupDrAutoProtectionPolicyBinding.BackupDrAutoProtectionPolicyBindingConfig.property.timeouts">Timeouts</a></code> | <code><a href="#@cdktn/provider-google.backupDrAutoProtectionPolicyBinding.BackupDrAutoProtectionPolicyBindingTimeouts">BackupDrAutoProtectionPolicyBindingTimeouts</a></code> | timeouts block. |
 | <code><a href="#@cdktn/provider-google.backupDrAutoProtectionPolicyBinding.BackupDrAutoProtectionPolicyBindingConfig.property.waitForDelete">WaitForDelete</a></code> | <code>bool\|Io.Cdktn.IResolvable</code> | Whether Terraform should wait for the binding and all associated background resource unprotection operations to be completely deleted before returning. |
 
@@ -1174,7 +1176,7 @@ public string AutoProtectionPolicyBindingId { get; set; }
 
 The ID of the binding. This becomes the final component of the binding's resource name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/backup_dr_auto_protection_policy_binding#auto_protection_policy_binding_id BackupDrAutoProtectionPolicyBinding#auto_protection_policy_binding_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/backup_dr_auto_protection_policy_binding#auto_protection_policy_binding_id | BackupDrAutoProtectionPolicyBinding#auto_protection_policy_binding_id}
 
 ---
 
@@ -1188,7 +1190,7 @@ public string AutoProtectionPolicyId { get; set; }
 
 The ID of the auto protection policy to bind.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/backup_dr_auto_protection_policy_binding#auto_protection_policy_id BackupDrAutoProtectionPolicyBinding#auto_protection_policy_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/backup_dr_auto_protection_policy_binding#auto_protection_policy_id | BackupDrAutoProtectionPolicyBinding#auto_protection_policy_id}
 
 ---
 
@@ -1202,7 +1204,7 @@ public string Location { get; set; }
 
 The location of the auto protection policy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/backup_dr_auto_protection_policy_binding#location BackupDrAutoProtectionPolicyBinding#location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/backup_dr_auto_protection_policy_binding#location | BackupDrAutoProtectionPolicyBinding#location}
 
 ---
 
@@ -1216,7 +1218,7 @@ public string Scope { get; set; }
 
 The container that the policy is applied to, in the format 'projects/{project}'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/backup_dr_auto_protection_policy_binding#scope BackupDrAutoProtectionPolicyBinding#scope}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/backup_dr_auto_protection_policy_binding#scope | BackupDrAutoProtectionPolicyBinding#scope}
 
 ---
 
@@ -1237,7 +1239,7 @@ When set to "ABANDON", the command will remove the resource from Terraform
 management without updating or deleting the resource in the API.
 When set to "DELETE", deleting the resource is allowed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/backup_dr_auto_protection_policy_binding#deletion_policy BackupDrAutoProtectionPolicyBinding#deletion_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/backup_dr_auto_protection_policy_binding#deletion_policy | BackupDrAutoProtectionPolicyBinding#deletion_policy}
 
 ---
 
@@ -1249,7 +1251,7 @@ public string Id { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/backup_dr_auto_protection_policy_binding#id BackupDrAutoProtectionPolicyBinding#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/backup_dr_auto_protection_policy_binding#id | BackupDrAutoProtectionPolicyBinding#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1264,7 +1266,7 @@ public string Project { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/backup_dr_auto_protection_policy_binding#project BackupDrAutoProtectionPolicyBinding#project}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/backup_dr_auto_protection_policy_binding#project | BackupDrAutoProtectionPolicyBinding#project}.
 
 ---
 
@@ -1278,7 +1280,7 @@ public BackupDrAutoProtectionPolicyBindingTimeouts Timeouts { get; set; }
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/backup_dr_auto_protection_policy_binding#timeouts BackupDrAutoProtectionPolicyBinding#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/backup_dr_auto_protection_policy_binding#timeouts | BackupDrAutoProtectionPolicyBinding#timeouts}
 
 ---
 
@@ -1296,7 +1298,7 @@ Setting
 'wait_for_delete = true' will block the Terraform script/execution until all resources
 are unprotected and the binding is fully removed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/backup_dr_auto_protection_policy_binding#wait_for_delete BackupDrAutoProtectionPolicyBinding#wait_for_delete}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/backup_dr_auto_protection_policy_binding#wait_for_delete | BackupDrAutoProtectionPolicyBinding#wait_for_delete}
 
 ---
 
@@ -1318,9 +1320,9 @@ new BackupDrAutoProtectionPolicyBindingTimeouts {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-google.backupDrAutoProtectionPolicyBinding.BackupDrAutoProtectionPolicyBindingTimeouts.property.create">Create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/backup_dr_auto_protection_policy_binding#create BackupDrAutoProtectionPolicyBinding#create}. |
-| <code><a href="#@cdktn/provider-google.backupDrAutoProtectionPolicyBinding.BackupDrAutoProtectionPolicyBindingTimeouts.property.delete">Delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/backup_dr_auto_protection_policy_binding#delete BackupDrAutoProtectionPolicyBinding#delete}. |
-| <code><a href="#@cdktn/provider-google.backupDrAutoProtectionPolicyBinding.BackupDrAutoProtectionPolicyBindingTimeouts.property.update">Update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/backup_dr_auto_protection_policy_binding#update BackupDrAutoProtectionPolicyBinding#update}. |
+| <code><a href="#@cdktn/provider-google.backupDrAutoProtectionPolicyBinding.BackupDrAutoProtectionPolicyBindingTimeouts.property.create">Create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/backup_dr_auto_protection_policy_binding#create \| BackupDrAutoProtectionPolicyBinding#create}. |
+| <code><a href="#@cdktn/provider-google.backupDrAutoProtectionPolicyBinding.BackupDrAutoProtectionPolicyBindingTimeouts.property.delete">Delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/backup_dr_auto_protection_policy_binding#delete \| BackupDrAutoProtectionPolicyBinding#delete}. |
+| <code><a href="#@cdktn/provider-google.backupDrAutoProtectionPolicyBinding.BackupDrAutoProtectionPolicyBindingTimeouts.property.update">Update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/backup_dr_auto_protection_policy_binding#update \| BackupDrAutoProtectionPolicyBinding#update}. |
 
 ---
 
@@ -1332,7 +1334,7 @@ public string Create { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/backup_dr_auto_protection_policy_binding#create BackupDrAutoProtectionPolicyBinding#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/backup_dr_auto_protection_policy_binding#create | BackupDrAutoProtectionPolicyBinding#create}.
 
 ---
 
@@ -1344,7 +1346,7 @@ public string Delete { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/backup_dr_auto_protection_policy_binding#delete BackupDrAutoProtectionPolicyBinding#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/backup_dr_auto_protection_policy_binding#delete | BackupDrAutoProtectionPolicyBinding#delete}.
 
 ---
 
@@ -1356,13 +1358,15 @@ public string Update { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/backup_dr_auto_protection_policy_binding#update BackupDrAutoProtectionPolicyBinding#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/backup_dr_auto_protection_policy_binding#update | BackupDrAutoProtectionPolicyBinding#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### BackupDrAutoProtectionPolicyBindingBindingEvaluationSummaryList <a name="BackupDrAutoProtectionPolicyBindingBindingEvaluationSummaryList" id="@cdktn/provider-google.backupDrAutoProtectionPolicyBinding.BackupDrAutoProtectionPolicyBindingBindingEvaluationSummaryList"></a>
+
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.backupDrAutoProtectionPolicyBinding.BackupDrAutoProtectionPolicyBindingBindingEvaluationSummaryList.Initializer"></a>
 
@@ -1512,6 +1516,8 @@ public string Fqn { get; }
 
 
 ### BackupDrAutoProtectionPolicyBindingBindingEvaluationSummaryOutputReference <a name="BackupDrAutoProtectionPolicyBindingBindingEvaluationSummaryOutputReference" id="@cdktn/provider-google.backupDrAutoProtectionPolicyBinding.BackupDrAutoProtectionPolicyBindingBindingEvaluationSummaryOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.backupDrAutoProtectionPolicyBinding.BackupDrAutoProtectionPolicyBindingBindingEvaluationSummaryOutputReference.Initializer"></a>
 
@@ -1812,6 +1818,8 @@ public BackupDrAutoProtectionPolicyBindingBindingEvaluationSummary InternalValue
 
 
 ### BackupDrAutoProtectionPolicyBindingTimeoutsOutputReference <a name="BackupDrAutoProtectionPolicyBindingTimeoutsOutputReference" id="@cdktn/provider-google.backupDrAutoProtectionPolicyBinding.BackupDrAutoProtectionPolicyBindingTimeoutsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.backupDrAutoProtectionPolicyBinding.BackupDrAutoProtectionPolicyBindingTimeoutsOutputReference.Initializer"></a>
 

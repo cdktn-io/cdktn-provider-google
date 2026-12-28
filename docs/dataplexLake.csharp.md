@@ -4,7 +4,9 @@
 
 ### DataplexLake <a name="DataplexLake" id="@cdktn/provider-google.dataplexLake.DataplexLake"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_lake google_dataplex_lake}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_lake | google_dataplex_lake}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataplexLake.DataplexLake.Initializer"></a>
 
@@ -606,7 +608,7 @@ The construct id used in the generated config for the DataplexLake to import.
 
 The id of the existing DataplexLake that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_lake#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_lake#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1177,7 +1179,7 @@ new DataplexLakeConfig {
 | <code><a href="#@cdktn/provider-google.dataplexLake.DataplexLakeConfig.property.deletionPolicy">DeletionPolicy</a></code> | <code>string</code> | Whether Terraform will be prevented from destroying the instance. |
 | <code><a href="#@cdktn/provider-google.dataplexLake.DataplexLakeConfig.property.description">Description</a></code> | <code>string</code> | Optional. Description of the lake. |
 | <code><a href="#@cdktn/provider-google.dataplexLake.DataplexLakeConfig.property.displayName">DisplayName</a></code> | <code>string</code> | Optional. User friendly display name. |
-| <code><a href="#@cdktn/provider-google.dataplexLake.DataplexLakeConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_lake#id DataplexLake#id}. |
+| <code><a href="#@cdktn/provider-google.dataplexLake.DataplexLakeConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_lake#id \| DataplexLake#id}. |
 | <code><a href="#@cdktn/provider-google.dataplexLake.DataplexLakeConfig.property.labels">Labels</a></code> | <code>System.Collections.Generic.IDictionary<string, string></code> | Optional. User-defined labels for the lake. |
 | <code><a href="#@cdktn/provider-google.dataplexLake.DataplexLakeConfig.property.metastore">Metastore</a></code> | <code><a href="#@cdktn/provider-google.dataplexLake.DataplexLakeMetastore">DataplexLakeMetastore</a></code> | metastore block. |
 | <code><a href="#@cdktn/provider-google.dataplexLake.DataplexLakeConfig.property.project">Project</a></code> | <code>string</code> | The project for the resource. |
@@ -1265,7 +1267,7 @@ public string Location { get; set; }
 
 The location for the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_lake#location DataplexLake#location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_lake#location | DataplexLake#location}
 
 ---
 
@@ -1279,7 +1281,7 @@ public string Name { get; set; }
 
 The name of the lake.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_lake#name DataplexLake#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_lake#name | DataplexLake#name}
 
 ---
 
@@ -1300,7 +1302,7 @@ When set to "ABANDON", the command will remove the resource from Terraform
 management without updating or deleting the resource in the API.
 When set to "DELETE", deleting the resource is allowed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_lake#deletion_policy DataplexLake#deletion_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_lake#deletion_policy | DataplexLake#deletion_policy}
 
 ---
 
@@ -1314,7 +1316,7 @@ public string Description { get; set; }
 
 Optional. Description of the lake.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_lake#description DataplexLake#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_lake#description | DataplexLake#description}
 
 ---
 
@@ -1328,7 +1330,7 @@ public string DisplayName { get; set; }
 
 Optional. User friendly display name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_lake#display_name DataplexLake#display_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_lake#display_name | DataplexLake#display_name}
 
 ---
 
@@ -1340,7 +1342,7 @@ public string Id { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_lake#id DataplexLake#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_lake#id | DataplexLake#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1360,7 +1362,7 @@ Optional. User-defined labels for the lake.
 **Note**: This field is non-authoritative, and will only manage the labels present in your configuration.
 Please refer to the field `effective_labels` for all of the labels present on the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_lake#labels DataplexLake#labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_lake#labels | DataplexLake#labels}
 
 ---
 
@@ -1374,7 +1376,7 @@ public DataplexLakeMetastore Metastore { get; set; }
 
 metastore block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_lake#metastore DataplexLake#metastore}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_lake#metastore | DataplexLake#metastore}
 
 ---
 
@@ -1388,7 +1390,7 @@ public string Project { get; set; }
 
 The project for the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_lake#project DataplexLake#project}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_lake#project | DataplexLake#project}
 
 ---
 
@@ -1402,7 +1404,7 @@ public DataplexLakeTimeouts Timeouts { get; set; }
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_lake#timeouts DataplexLake#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_lake#timeouts | DataplexLake#timeouts}
 
 ---
 
@@ -1436,7 +1438,7 @@ public string Service { get; set; }
 
 Optional. A relative reference to the Dataproc Metastore (https://cloud.google.com/dataproc-metastore/docs) service associated with the lake: `projects/{project_id}/locations/{location_id}/services/{service_id}`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_lake#service DataplexLake#service}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_lake#service | DataplexLake#service}
 
 ---
 
@@ -1471,9 +1473,9 @@ new DataplexLakeTimeouts {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-google.dataplexLake.DataplexLakeTimeouts.property.create">Create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_lake#create DataplexLake#create}. |
-| <code><a href="#@cdktn/provider-google.dataplexLake.DataplexLakeTimeouts.property.delete">Delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_lake#delete DataplexLake#delete}. |
-| <code><a href="#@cdktn/provider-google.dataplexLake.DataplexLakeTimeouts.property.update">Update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_lake#update DataplexLake#update}. |
+| <code><a href="#@cdktn/provider-google.dataplexLake.DataplexLakeTimeouts.property.create">Create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_lake#create \| DataplexLake#create}. |
+| <code><a href="#@cdktn/provider-google.dataplexLake.DataplexLakeTimeouts.property.delete">Delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_lake#delete \| DataplexLake#delete}. |
+| <code><a href="#@cdktn/provider-google.dataplexLake.DataplexLakeTimeouts.property.update">Update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_lake#update \| DataplexLake#update}. |
 
 ---
 
@@ -1485,7 +1487,7 @@ public string Create { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_lake#create DataplexLake#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_lake#create | DataplexLake#create}.
 
 ---
 
@@ -1497,7 +1499,7 @@ public string Delete { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_lake#delete DataplexLake#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_lake#delete | DataplexLake#delete}.
 
 ---
 
@@ -1509,13 +1511,15 @@ public string Update { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_lake#update DataplexLake#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_lake#update | DataplexLake#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataplexLakeAssetStatusList <a name="DataplexLakeAssetStatusList" id="@cdktn/provider-google.dataplexLake.DataplexLakeAssetStatusList"></a>
+
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataplexLake.DataplexLakeAssetStatusList.Initializer"></a>
 
@@ -1665,6 +1669,8 @@ public string Fqn { get; }
 
 
 ### DataplexLakeAssetStatusOutputReference <a name="DataplexLakeAssetStatusOutputReference" id="@cdktn/provider-google.dataplexLake.DataplexLakeAssetStatusOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataplexLake.DataplexLakeAssetStatusOutputReference.Initializer"></a>
 
@@ -1966,6 +1972,8 @@ public DataplexLakeAssetStatus InternalValue { get; }
 
 ### DataplexLakeMetastoreOutputReference <a name="DataplexLakeMetastoreOutputReference" id="@cdktn/provider-google.dataplexLake.DataplexLakeMetastoreOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataplexLake.DataplexLakeMetastoreOutputReference.Initializer"></a>
 
 ```csharp
@@ -2244,6 +2252,8 @@ public DataplexLakeMetastore InternalValue { get; }
 
 ### DataplexLakeMetastoreStatusList <a name="DataplexLakeMetastoreStatusList" id="@cdktn/provider-google.dataplexLake.DataplexLakeMetastoreStatusList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataplexLake.DataplexLakeMetastoreStatusList.Initializer"></a>
 
 ```csharp
@@ -2392,6 +2402,8 @@ public string Fqn { get; }
 
 
 ### DataplexLakeMetastoreStatusOutputReference <a name="DataplexLakeMetastoreStatusOutputReference" id="@cdktn/provider-google.dataplexLake.DataplexLakeMetastoreStatusOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataplexLake.DataplexLakeMetastoreStatusOutputReference.Initializer"></a>
 
@@ -2703,6 +2715,8 @@ public DataplexLakeMetastoreStatus InternalValue { get; }
 
 
 ### DataplexLakeTimeoutsOutputReference <a name="DataplexLakeTimeoutsOutputReference" id="@cdktn/provider-google.dataplexLake.DataplexLakeTimeoutsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataplexLake.DataplexLakeTimeoutsOutputReference.Initializer"></a>
 

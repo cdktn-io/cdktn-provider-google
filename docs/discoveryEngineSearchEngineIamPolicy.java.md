@@ -4,7 +4,9 @@
 
 ### DiscoveryEngineSearchEngineIamPolicy <a name="DiscoveryEngineSearchEngineIamPolicy" id="@cdktn/provider-google.discoveryEngineSearchEngineIamPolicy.DiscoveryEngineSearchEngineIamPolicy"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/discovery_engine_search_engine_iam_policy google_discovery_engine_search_engine_iam_policy}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/discovery_engine_search_engine_iam_policy | google_discovery_engine_search_engine_iam_policy}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.discoveryEngineSearchEngineIamPolicy.DiscoveryEngineSearchEngineIamPolicy.Initializer"></a>
 
@@ -39,12 +41,12 @@ DiscoveryEngineSearchEngineIamPolicy.Builder.create(Construct scope, java.lang.S
 | <code><a href="#@cdktn/provider-google.discoveryEngineSearchEngineIamPolicy.DiscoveryEngineSearchEngineIamPolicy.Initializer.parameter.lifecycle">lifecycle</a></code> | <code>io.cdktn.cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google.discoveryEngineSearchEngineIamPolicy.DiscoveryEngineSearchEngineIamPolicy.Initializer.parameter.provider">provider</a></code> | <code>io.cdktn.cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google.discoveryEngineSearchEngineIamPolicy.DiscoveryEngineSearchEngineIamPolicy.Initializer.parameter.provisioners">provisioners</a></code> | <code>java.util.List<io.cdktn.cdktn.FileProvisioner\|io.cdktn.cdktn.LocalExecProvisioner\|io.cdktn.cdktn.RemoteExecProvisioner></code> | *No description.* |
-| <code><a href="#@cdktn/provider-google.discoveryEngineSearchEngineIamPolicy.DiscoveryEngineSearchEngineIamPolicy.Initializer.parameter.collectionId">collectionId</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/discovery_engine_search_engine_iam_policy#collection_id DiscoveryEngineSearchEngineIamPolicy#collection_id}. |
-| <code><a href="#@cdktn/provider-google.discoveryEngineSearchEngineIamPolicy.DiscoveryEngineSearchEngineIamPolicy.Initializer.parameter.engineId">engineId</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/discovery_engine_search_engine_iam_policy#engine_id DiscoveryEngineSearchEngineIamPolicy#engine_id}. |
-| <code><a href="#@cdktn/provider-google.discoveryEngineSearchEngineIamPolicy.DiscoveryEngineSearchEngineIamPolicy.Initializer.parameter.policyData">policyData</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/discovery_engine_search_engine_iam_policy#policy_data DiscoveryEngineSearchEngineIamPolicy#policy_data}. |
-| <code><a href="#@cdktn/provider-google.discoveryEngineSearchEngineIamPolicy.DiscoveryEngineSearchEngineIamPolicy.Initializer.parameter.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/discovery_engine_search_engine_iam_policy#id DiscoveryEngineSearchEngineIamPolicy#id}. |
-| <code><a href="#@cdktn/provider-google.discoveryEngineSearchEngineIamPolicy.DiscoveryEngineSearchEngineIamPolicy.Initializer.parameter.location">location</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/discovery_engine_search_engine_iam_policy#location DiscoveryEngineSearchEngineIamPolicy#location}. |
-| <code><a href="#@cdktn/provider-google.discoveryEngineSearchEngineIamPolicy.DiscoveryEngineSearchEngineIamPolicy.Initializer.parameter.project">project</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/discovery_engine_search_engine_iam_policy#project DiscoveryEngineSearchEngineIamPolicy#project}. |
+| <code><a href="#@cdktn/provider-google.discoveryEngineSearchEngineIamPolicy.DiscoveryEngineSearchEngineIamPolicy.Initializer.parameter.collectionId">collectionId</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/discovery_engine_search_engine_iam_policy#collection_id \| DiscoveryEngineSearchEngineIamPolicy#collection_id}. |
+| <code><a href="#@cdktn/provider-google.discoveryEngineSearchEngineIamPolicy.DiscoveryEngineSearchEngineIamPolicy.Initializer.parameter.engineId">engineId</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/discovery_engine_search_engine_iam_policy#engine_id \| DiscoveryEngineSearchEngineIamPolicy#engine_id}. |
+| <code><a href="#@cdktn/provider-google.discoveryEngineSearchEngineIamPolicy.DiscoveryEngineSearchEngineIamPolicy.Initializer.parameter.policyData">policyData</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/discovery_engine_search_engine_iam_policy#policy_data \| DiscoveryEngineSearchEngineIamPolicy#policy_data}. |
+| <code><a href="#@cdktn/provider-google.discoveryEngineSearchEngineIamPolicy.DiscoveryEngineSearchEngineIamPolicy.Initializer.parameter.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/discovery_engine_search_engine_iam_policy#id \| DiscoveryEngineSearchEngineIamPolicy#id}. |
+| <code><a href="#@cdktn/provider-google.discoveryEngineSearchEngineIamPolicy.DiscoveryEngineSearchEngineIamPolicy.Initializer.parameter.location">location</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/discovery_engine_search_engine_iam_policy#location \| DiscoveryEngineSearchEngineIamPolicy#location}. |
+| <code><a href="#@cdktn/provider-google.discoveryEngineSearchEngineIamPolicy.DiscoveryEngineSearchEngineIamPolicy.Initializer.parameter.project">project</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/discovery_engine_search_engine_iam_policy#project \| DiscoveryEngineSearchEngineIamPolicy#project}. |
 
 ---
 
@@ -112,7 +114,7 @@ Must be unique amongst siblings in the same scope
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/discovery_engine_search_engine_iam_policy#collection_id DiscoveryEngineSearchEngineIamPolicy#collection_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/discovery_engine_search_engine_iam_policy#collection_id | DiscoveryEngineSearchEngineIamPolicy#collection_id}.
 
 ---
 
@@ -120,7 +122,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/discovery_engine_search_engine_iam_policy#engine_id DiscoveryEngineSearchEngineIamPolicy#engine_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/discovery_engine_search_engine_iam_policy#engine_id | DiscoveryEngineSearchEngineIamPolicy#engine_id}.
 
 ---
 
@@ -128,7 +130,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/discovery_engine_search_engine_iam_policy#policy_data DiscoveryEngineSearchEngineIamPolicy#policy_data}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/discovery_engine_search_engine_iam_policy#policy_data | DiscoveryEngineSearchEngineIamPolicy#policy_data}.
 
 ---
 
@@ -136,7 +138,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/discovery_engine_search_engine_iam_policy#id DiscoveryEngineSearchEngineIamPolicy#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/discovery_engine_search_engine_iam_policy#id | DiscoveryEngineSearchEngineIamPolicy#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -147,7 +149,7 @@ If you experience problems setting this value it might not be settable. Please t
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/discovery_engine_search_engine_iam_policy#location DiscoveryEngineSearchEngineIamPolicy#location}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/discovery_engine_search_engine_iam_policy#location | DiscoveryEngineSearchEngineIamPolicy#location}.
 
 ---
 
@@ -155,7 +157,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/discovery_engine_search_engine_iam_policy#project DiscoveryEngineSearchEngineIamPolicy#project}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/discovery_engine_search_engine_iam_policy#project | DiscoveryEngineSearchEngineIamPolicy#project}.
 
 ---
 
@@ -660,7 +662,7 @@ The construct id used in the generated config for the DiscoveryEngineSearchEngin
 
 The id of the existing DiscoveryEngineSearchEngineIamPolicy that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/discovery_engine_search_engine_iam_policy#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/discovery_engine_search_engine_iam_policy#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1033,12 +1035,12 @@ DiscoveryEngineSearchEngineIamPolicyConfig.builder()
 | <code><a href="#@cdktn/provider-google.discoveryEngineSearchEngineIamPolicy.DiscoveryEngineSearchEngineIamPolicyConfig.property.lifecycle">lifecycle</a></code> | <code>io.cdktn.cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google.discoveryEngineSearchEngineIamPolicy.DiscoveryEngineSearchEngineIamPolicyConfig.property.provider">provider</a></code> | <code>io.cdktn.cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google.discoveryEngineSearchEngineIamPolicy.DiscoveryEngineSearchEngineIamPolicyConfig.property.provisioners">provisioners</a></code> | <code>java.util.List<io.cdktn.cdktn.FileProvisioner\|io.cdktn.cdktn.LocalExecProvisioner\|io.cdktn.cdktn.RemoteExecProvisioner></code> | *No description.* |
-| <code><a href="#@cdktn/provider-google.discoveryEngineSearchEngineIamPolicy.DiscoveryEngineSearchEngineIamPolicyConfig.property.collectionId">collectionId</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/discovery_engine_search_engine_iam_policy#collection_id DiscoveryEngineSearchEngineIamPolicy#collection_id}. |
-| <code><a href="#@cdktn/provider-google.discoveryEngineSearchEngineIamPolicy.DiscoveryEngineSearchEngineIamPolicyConfig.property.engineId">engineId</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/discovery_engine_search_engine_iam_policy#engine_id DiscoveryEngineSearchEngineIamPolicy#engine_id}. |
-| <code><a href="#@cdktn/provider-google.discoveryEngineSearchEngineIamPolicy.DiscoveryEngineSearchEngineIamPolicyConfig.property.policyData">policyData</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/discovery_engine_search_engine_iam_policy#policy_data DiscoveryEngineSearchEngineIamPolicy#policy_data}. |
-| <code><a href="#@cdktn/provider-google.discoveryEngineSearchEngineIamPolicy.DiscoveryEngineSearchEngineIamPolicyConfig.property.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/discovery_engine_search_engine_iam_policy#id DiscoveryEngineSearchEngineIamPolicy#id}. |
-| <code><a href="#@cdktn/provider-google.discoveryEngineSearchEngineIamPolicy.DiscoveryEngineSearchEngineIamPolicyConfig.property.location">location</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/discovery_engine_search_engine_iam_policy#location DiscoveryEngineSearchEngineIamPolicy#location}. |
-| <code><a href="#@cdktn/provider-google.discoveryEngineSearchEngineIamPolicy.DiscoveryEngineSearchEngineIamPolicyConfig.property.project">project</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/discovery_engine_search_engine_iam_policy#project DiscoveryEngineSearchEngineIamPolicy#project}. |
+| <code><a href="#@cdktn/provider-google.discoveryEngineSearchEngineIamPolicy.DiscoveryEngineSearchEngineIamPolicyConfig.property.collectionId">collectionId</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/discovery_engine_search_engine_iam_policy#collection_id \| DiscoveryEngineSearchEngineIamPolicy#collection_id}. |
+| <code><a href="#@cdktn/provider-google.discoveryEngineSearchEngineIamPolicy.DiscoveryEngineSearchEngineIamPolicyConfig.property.engineId">engineId</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/discovery_engine_search_engine_iam_policy#engine_id \| DiscoveryEngineSearchEngineIamPolicy#engine_id}. |
+| <code><a href="#@cdktn/provider-google.discoveryEngineSearchEngineIamPolicy.DiscoveryEngineSearchEngineIamPolicyConfig.property.policyData">policyData</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/discovery_engine_search_engine_iam_policy#policy_data \| DiscoveryEngineSearchEngineIamPolicy#policy_data}. |
+| <code><a href="#@cdktn/provider-google.discoveryEngineSearchEngineIamPolicy.DiscoveryEngineSearchEngineIamPolicyConfig.property.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/discovery_engine_search_engine_iam_policy#id \| DiscoveryEngineSearchEngineIamPolicy#id}. |
+| <code><a href="#@cdktn/provider-google.discoveryEngineSearchEngineIamPolicy.DiscoveryEngineSearchEngineIamPolicyConfig.property.location">location</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/discovery_engine_search_engine_iam_policy#location \| DiscoveryEngineSearchEngineIamPolicy#location}. |
+| <code><a href="#@cdktn/provider-google.discoveryEngineSearchEngineIamPolicy.DiscoveryEngineSearchEngineIamPolicyConfig.property.project">project</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/discovery_engine_search_engine_iam_policy#project \| DiscoveryEngineSearchEngineIamPolicy#project}. |
 
 ---
 
@@ -1120,7 +1122,7 @@ public java.lang.String getCollectionId();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/discovery_engine_search_engine_iam_policy#collection_id DiscoveryEngineSearchEngineIamPolicy#collection_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/discovery_engine_search_engine_iam_policy#collection_id | DiscoveryEngineSearchEngineIamPolicy#collection_id}.
 
 ---
 
@@ -1132,7 +1134,7 @@ public java.lang.String getEngineId();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/discovery_engine_search_engine_iam_policy#engine_id DiscoveryEngineSearchEngineIamPolicy#engine_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/discovery_engine_search_engine_iam_policy#engine_id | DiscoveryEngineSearchEngineIamPolicy#engine_id}.
 
 ---
 
@@ -1144,7 +1146,7 @@ public java.lang.String getPolicyData();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/discovery_engine_search_engine_iam_policy#policy_data DiscoveryEngineSearchEngineIamPolicy#policy_data}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/discovery_engine_search_engine_iam_policy#policy_data | DiscoveryEngineSearchEngineIamPolicy#policy_data}.
 
 ---
 
@@ -1156,7 +1158,7 @@ public java.lang.String getId();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/discovery_engine_search_engine_iam_policy#id DiscoveryEngineSearchEngineIamPolicy#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/discovery_engine_search_engine_iam_policy#id | DiscoveryEngineSearchEngineIamPolicy#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1171,7 +1173,7 @@ public java.lang.String getLocation();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/discovery_engine_search_engine_iam_policy#location DiscoveryEngineSearchEngineIamPolicy#location}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/discovery_engine_search_engine_iam_policy#location | DiscoveryEngineSearchEngineIamPolicy#location}.
 
 ---
 
@@ -1183,7 +1185,7 @@ public java.lang.String getProject();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/discovery_engine_search_engine_iam_policy#project DiscoveryEngineSearchEngineIamPolicy#project}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/discovery_engine_search_engine_iam_policy#project | DiscoveryEngineSearchEngineIamPolicy#project}.
 
 ---
 

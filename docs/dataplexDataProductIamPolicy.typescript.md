@@ -4,7 +4,9 @@
 
 ### DataplexDataProductIamPolicy <a name="DataplexDataProductIamPolicy" id="@cdktn/provider-google.dataplexDataProductIamPolicy.DataplexDataProductIamPolicy"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_data_product_iam_policy google_dataplex_data_product_iam_policy}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_data_product_iam_policy | google_dataplex_data_product_iam_policy}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.dataplexDataProductIamPolicy.DataplexDataProductIamPolicy.Initializer"></a>
 
@@ -545,7 +547,7 @@ The construct id used in the generated config for the DataplexDataProductIamPoli
 
 The id of the existing DataplexDataProductIamPolicy that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_data_product_iam_policy#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_data_product_iam_policy#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -882,11 +884,11 @@ const dataplexDataProductIamPolicyConfig: dataplexDataProductIamPolicy.DataplexD
 | <code><a href="#@cdktn/provider-google.dataplexDataProductIamPolicy.DataplexDataProductIamPolicyConfig.property.lifecycle">lifecycle</a></code> | <code>cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google.dataplexDataProductIamPolicy.DataplexDataProductIamPolicyConfig.property.provider">provider</a></code> | <code>cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google.dataplexDataProductIamPolicy.DataplexDataProductIamPolicyConfig.property.provisioners">provisioners</a></code> | <code>cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner[]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-google.dataplexDataProductIamPolicy.DataplexDataProductIamPolicyConfig.property.dataProductId">dataProductId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_data_product_iam_policy#data_product_id DataplexDataProductIamPolicy#data_product_id}. |
-| <code><a href="#@cdktn/provider-google.dataplexDataProductIamPolicy.DataplexDataProductIamPolicyConfig.property.policyData">policyData</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_data_product_iam_policy#policy_data DataplexDataProductIamPolicy#policy_data}. |
-| <code><a href="#@cdktn/provider-google.dataplexDataProductIamPolicy.DataplexDataProductIamPolicyConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_data_product_iam_policy#id DataplexDataProductIamPolicy#id}. |
-| <code><a href="#@cdktn/provider-google.dataplexDataProductIamPolicy.DataplexDataProductIamPolicyConfig.property.location">location</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_data_product_iam_policy#location DataplexDataProductIamPolicy#location}. |
-| <code><a href="#@cdktn/provider-google.dataplexDataProductIamPolicy.DataplexDataProductIamPolicyConfig.property.project">project</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_data_product_iam_policy#project DataplexDataProductIamPolicy#project}. |
+| <code><a href="#@cdktn/provider-google.dataplexDataProductIamPolicy.DataplexDataProductIamPolicyConfig.property.dataProductId">dataProductId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_data_product_iam_policy#data_product_id \| DataplexDataProductIamPolicy#data_product_id}. |
+| <code><a href="#@cdktn/provider-google.dataplexDataProductIamPolicy.DataplexDataProductIamPolicyConfig.property.policyData">policyData</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_data_product_iam_policy#policy_data \| DataplexDataProductIamPolicy#policy_data}. |
+| <code><a href="#@cdktn/provider-google.dataplexDataProductIamPolicy.DataplexDataProductIamPolicyConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_data_product_iam_policy#id \| DataplexDataProductIamPolicy#id}. |
+| <code><a href="#@cdktn/provider-google.dataplexDataProductIamPolicy.DataplexDataProductIamPolicyConfig.property.location">location</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_data_product_iam_policy#location \| DataplexDataProductIamPolicy#location}. |
+| <code><a href="#@cdktn/provider-google.dataplexDataProductIamPolicy.DataplexDataProductIamPolicyConfig.property.project">project</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_data_product_iam_policy#project \| DataplexDataProductIamPolicy#project}. |
 
 ---
 
@@ -968,7 +970,7 @@ public readonly dataProductId: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_data_product_iam_policy#data_product_id DataplexDataProductIamPolicy#data_product_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_data_product_iam_policy#data_product_id | DataplexDataProductIamPolicy#data_product_id}.
 
 ---
 
@@ -980,7 +982,7 @@ public readonly policyData: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_data_product_iam_policy#policy_data DataplexDataProductIamPolicy#policy_data}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_data_product_iam_policy#policy_data | DataplexDataProductIamPolicy#policy_data}.
 
 ---
 
@@ -992,7 +994,7 @@ public readonly id: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_data_product_iam_policy#id DataplexDataProductIamPolicy#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_data_product_iam_policy#id | DataplexDataProductIamPolicy#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1007,7 +1009,7 @@ public readonly location: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_data_product_iam_policy#location DataplexDataProductIamPolicy#location}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_data_product_iam_policy#location | DataplexDataProductIamPolicy#location}.
 
 ---
 
@@ -1019,7 +1021,7 @@ public readonly project: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_data_product_iam_policy#project DataplexDataProductIamPolicy#project}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataplex_data_product_iam_policy#project | DataplexDataProductIamPolicy#project}.
 
 ---
 

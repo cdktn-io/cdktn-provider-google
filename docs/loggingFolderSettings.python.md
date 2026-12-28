@@ -4,7 +4,9 @@
 
 ### LoggingFolderSettings <a name="LoggingFolderSettings" id="@cdktn/provider-google.loggingFolderSettings.LoggingFolderSettings"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_folder_settings google_logging_folder_settings}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_folder_settings | google_logging_folder_settings}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.loggingFolderSettings.LoggingFolderSettings.Initializer"></a>
 
@@ -43,7 +45,7 @@ loggingFolderSettings.LoggingFolderSettings(
 | <code><a href="#@cdktn/provider-google.loggingFolderSettings.LoggingFolderSettings.Initializer.parameter.provisioners">provisioners</a></code> | <code>typing.List[cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google.loggingFolderSettings.LoggingFolderSettings.Initializer.parameter.folder">folder</a></code> | <code>str</code> | The folder for which to retrieve settings. |
 | <code><a href="#@cdktn/provider-google.loggingFolderSettings.LoggingFolderSettings.Initializer.parameter.disableDefaultSink">disable_default_sink</a></code> | <code>bool \| cdktn.IResolvable</code> | If set to true, the _Default sink in newly created projects and folders will created in a disabled state. |
-| <code><a href="#@cdktn/provider-google.loggingFolderSettings.LoggingFolderSettings.Initializer.parameter.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_folder_settings#id LoggingFolderSettings#id}. |
+| <code><a href="#@cdktn/provider-google.loggingFolderSettings.LoggingFolderSettings.Initializer.parameter.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_folder_settings#id \| LoggingFolderSettings#id}. |
 | <code><a href="#@cdktn/provider-google.loggingFolderSettings.LoggingFolderSettings.Initializer.parameter.kmsKeyName">kms_key_name</a></code> | <code>str</code> | The resource name for the configured Cloud KMS key. |
 | <code><a href="#@cdktn/provider-google.loggingFolderSettings.LoggingFolderSettings.Initializer.parameter.storageLocation">storage_location</a></code> | <code>str</code> | The storage location that Cloud Logging will use to create new resources when a location is needed but not explicitly provided. |
 | <code><a href="#@cdktn/provider-google.loggingFolderSettings.LoggingFolderSettings.Initializer.parameter.timeouts">timeouts</a></code> | <code><a href="#@cdktn/provider-google.loggingFolderSettings.LoggingFolderSettingsTimeouts">LoggingFolderSettingsTimeouts</a></code> | timeouts block. |
@@ -116,7 +118,7 @@ Must be unique amongst siblings in the same scope
 
 The folder for which to retrieve settings.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_folder_settings#folder LoggingFolderSettings#folder}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_folder_settings#folder | LoggingFolderSettings#folder}
 
 ---
 
@@ -128,7 +130,7 @@ If set to true, the _Default sink in newly created projects and folders will cre
 
 This can be used to automatically disable log storage if there is already an aggregated sink configured in the hierarchy. The _Default sink can be re-enabled manually if needed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_folder_settings#disable_default_sink LoggingFolderSettings#disable_default_sink}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_folder_settings#disable_default_sink | LoggingFolderSettings#disable_default_sink}
 
 ---
 
@@ -136,7 +138,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_folder_settings#id LoggingFolderSettings#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_folder_settings#id | LoggingFolderSettings#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -149,7 +151,7 @@ If you experience problems setting this value it might not be settable. Please t
 
 The resource name for the configured Cloud KMS key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_folder_settings#kms_key_name LoggingFolderSettings#kms_key_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_folder_settings#kms_key_name | LoggingFolderSettings#kms_key_name}
 
 ---
 
@@ -159,7 +161,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The storage location that Cloud Logging will use to create new resources when a location is needed but not explicitly provided.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_folder_settings#storage_location LoggingFolderSettings#storage_location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_folder_settings#storage_location | LoggingFolderSettings#storage_location}
 
 ---
 
@@ -169,7 +171,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_folder_settings#timeouts LoggingFolderSettings#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_folder_settings#timeouts | LoggingFolderSettings#timeouts}
 
 ---
 
@@ -611,7 +613,7 @@ def put_timeouts(
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_folder_settings#create LoggingFolderSettings#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_folder_settings#create | LoggingFolderSettings#create}.
 
 ---
 
@@ -619,7 +621,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_folder_settings#delete LoggingFolderSettings#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_folder_settings#delete | LoggingFolderSettings#delete}.
 
 ---
 
@@ -627,7 +629,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_folder_settings#update LoggingFolderSettings#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_folder_settings#update | LoggingFolderSettings#update}.
 
 ---
 
@@ -775,7 +777,7 @@ The construct id used in the generated config for the LoggingFolderSettings to i
 
 The id of the existing LoggingFolderSettings that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_folder_settings#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_folder_settings#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1172,7 +1174,7 @@ loggingFolderSettings.LoggingFolderSettingsConfig(
 | <code><a href="#@cdktn/provider-google.loggingFolderSettings.LoggingFolderSettingsConfig.property.provisioners">provisioners</a></code> | <code>typing.List[cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google.loggingFolderSettings.LoggingFolderSettingsConfig.property.folder">folder</a></code> | <code>str</code> | The folder for which to retrieve settings. |
 | <code><a href="#@cdktn/provider-google.loggingFolderSettings.LoggingFolderSettingsConfig.property.disableDefaultSink">disable_default_sink</a></code> | <code>bool \| cdktn.IResolvable</code> | If set to true, the _Default sink in newly created projects and folders will created in a disabled state. |
-| <code><a href="#@cdktn/provider-google.loggingFolderSettings.LoggingFolderSettingsConfig.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_folder_settings#id LoggingFolderSettings#id}. |
+| <code><a href="#@cdktn/provider-google.loggingFolderSettings.LoggingFolderSettingsConfig.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_folder_settings#id \| LoggingFolderSettings#id}. |
 | <code><a href="#@cdktn/provider-google.loggingFolderSettings.LoggingFolderSettingsConfig.property.kmsKeyName">kms_key_name</a></code> | <code>str</code> | The resource name for the configured Cloud KMS key. |
 | <code><a href="#@cdktn/provider-google.loggingFolderSettings.LoggingFolderSettingsConfig.property.storageLocation">storage_location</a></code> | <code>str</code> | The storage location that Cloud Logging will use to create new resources when a location is needed but not explicitly provided. |
 | <code><a href="#@cdktn/provider-google.loggingFolderSettings.LoggingFolderSettingsConfig.property.timeouts">timeouts</a></code> | <code><a href="#@cdktn/provider-google.loggingFolderSettings.LoggingFolderSettingsTimeouts">LoggingFolderSettingsTimeouts</a></code> | timeouts block. |
@@ -1259,7 +1261,7 @@ folder: str
 
 The folder for which to retrieve settings.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_folder_settings#folder LoggingFolderSettings#folder}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_folder_settings#folder | LoggingFolderSettings#folder}
 
 ---
 
@@ -1275,7 +1277,7 @@ If set to true, the _Default sink in newly created projects and folders will cre
 
 This can be used to automatically disable log storage if there is already an aggregated sink configured in the hierarchy. The _Default sink can be re-enabled manually if needed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_folder_settings#disable_default_sink LoggingFolderSettings#disable_default_sink}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_folder_settings#disable_default_sink | LoggingFolderSettings#disable_default_sink}
 
 ---
 
@@ -1287,7 +1289,7 @@ id: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_folder_settings#id LoggingFolderSettings#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_folder_settings#id | LoggingFolderSettings#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1304,7 +1306,7 @@ kms_key_name: str
 
 The resource name for the configured Cloud KMS key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_folder_settings#kms_key_name LoggingFolderSettings#kms_key_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_folder_settings#kms_key_name | LoggingFolderSettings#kms_key_name}
 
 ---
 
@@ -1318,7 +1320,7 @@ storage_location: str
 
 The storage location that Cloud Logging will use to create new resources when a location is needed but not explicitly provided.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_folder_settings#storage_location LoggingFolderSettings#storage_location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_folder_settings#storage_location | LoggingFolderSettings#storage_location}
 
 ---
 
@@ -1332,7 +1334,7 @@ timeouts: LoggingFolderSettingsTimeouts
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_folder_settings#timeouts LoggingFolderSettings#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_folder_settings#timeouts | LoggingFolderSettings#timeouts}
 
 ---
 
@@ -1354,9 +1356,9 @@ loggingFolderSettings.LoggingFolderSettingsTimeouts(
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-google.loggingFolderSettings.LoggingFolderSettingsTimeouts.property.create">create</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_folder_settings#create LoggingFolderSettings#create}. |
-| <code><a href="#@cdktn/provider-google.loggingFolderSettings.LoggingFolderSettingsTimeouts.property.delete">delete</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_folder_settings#delete LoggingFolderSettings#delete}. |
-| <code><a href="#@cdktn/provider-google.loggingFolderSettings.LoggingFolderSettingsTimeouts.property.update">update</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_folder_settings#update LoggingFolderSettings#update}. |
+| <code><a href="#@cdktn/provider-google.loggingFolderSettings.LoggingFolderSettingsTimeouts.property.create">create</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_folder_settings#create \| LoggingFolderSettings#create}. |
+| <code><a href="#@cdktn/provider-google.loggingFolderSettings.LoggingFolderSettingsTimeouts.property.delete">delete</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_folder_settings#delete \| LoggingFolderSettings#delete}. |
+| <code><a href="#@cdktn/provider-google.loggingFolderSettings.LoggingFolderSettingsTimeouts.property.update">update</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_folder_settings#update \| LoggingFolderSettings#update}. |
 
 ---
 
@@ -1368,7 +1370,7 @@ create: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_folder_settings#create LoggingFolderSettings#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_folder_settings#create | LoggingFolderSettings#create}.
 
 ---
 
@@ -1380,7 +1382,7 @@ delete: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_folder_settings#delete LoggingFolderSettings#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_folder_settings#delete | LoggingFolderSettings#delete}.
 
 ---
 
@@ -1392,13 +1394,15 @@ update: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_folder_settings#update LoggingFolderSettings#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/logging_folder_settings#update | LoggingFolderSettings#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### LoggingFolderSettingsTimeoutsOutputReference <a name="LoggingFolderSettingsTimeoutsOutputReference" id="@cdktn/provider-google.loggingFolderSettings.LoggingFolderSettingsTimeoutsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.loggingFolderSettings.LoggingFolderSettingsTimeoutsOutputReference.Initializer"></a>
 

@@ -4,7 +4,9 @@
 
 ### PubsubSchemaIamBinding <a name="PubsubSchemaIamBinding" id="@cdktn/provider-google.pubsubSchemaIamBinding.PubsubSchemaIamBinding"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/pubsub_schema_iam_binding google_pubsub_schema_iam_binding}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/pubsub_schema_iam_binding | google_pubsub_schema_iam_binding}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.pubsubSchemaIamBinding.PubsubSchemaIamBinding.Initializer"></a>
 
@@ -558,7 +560,7 @@ The construct id used in the generated config for the PubsubSchemaIamBinding to 
 
 The id of the existing PubsubSchemaIamBinding that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/pubsub_schema_iam_binding#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/pubsub_schema_iam_binding#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -914,9 +916,9 @@ import "github.com/cdktn-io/cdktn-provider-google-go/pubsub/v23/pubsubschemaiamb
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-google.pubsubSchemaIamBinding.PubsubSchemaIamBindingCondition.property.expression">Expression</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/pubsub_schema_iam_binding#expression PubsubSchemaIamBinding#expression}. |
-| <code><a href="#@cdktn/provider-google.pubsubSchemaIamBinding.PubsubSchemaIamBindingCondition.property.title">Title</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/pubsub_schema_iam_binding#title PubsubSchemaIamBinding#title}. |
-| <code><a href="#@cdktn/provider-google.pubsubSchemaIamBinding.PubsubSchemaIamBindingCondition.property.description">Description</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/pubsub_schema_iam_binding#description PubsubSchemaIamBinding#description}. |
+| <code><a href="#@cdktn/provider-google.pubsubSchemaIamBinding.PubsubSchemaIamBindingCondition.property.expression">Expression</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/pubsub_schema_iam_binding#expression \| PubsubSchemaIamBinding#expression}. |
+| <code><a href="#@cdktn/provider-google.pubsubSchemaIamBinding.PubsubSchemaIamBindingCondition.property.title">Title</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/pubsub_schema_iam_binding#title \| PubsubSchemaIamBinding#title}. |
+| <code><a href="#@cdktn/provider-google.pubsubSchemaIamBinding.PubsubSchemaIamBindingCondition.property.description">Description</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/pubsub_schema_iam_binding#description \| PubsubSchemaIamBinding#description}. |
 
 ---
 
@@ -928,7 +930,7 @@ Expression *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/pubsub_schema_iam_binding#expression PubsubSchemaIamBinding#expression}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/pubsub_schema_iam_binding#expression | PubsubSchemaIamBinding#expression}.
 
 ---
 
@@ -940,7 +942,7 @@ Title *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/pubsub_schema_iam_binding#title PubsubSchemaIamBinding#title}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/pubsub_schema_iam_binding#title | PubsubSchemaIamBinding#title}.
 
 ---
 
@@ -952,7 +954,7 @@ Description *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/pubsub_schema_iam_binding#description PubsubSchemaIamBinding#description}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/pubsub_schema_iam_binding#description | PubsubSchemaIamBinding#description}.
 
 ---
 
@@ -991,12 +993,12 @@ import "github.com/cdktn-io/cdktn-provider-google-go/pubsub/v23/pubsubschemaiamb
 | <code><a href="#@cdktn/provider-google.pubsubSchemaIamBinding.PubsubSchemaIamBindingConfig.property.lifecycle">Lifecycle</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google.pubsubSchemaIamBinding.PubsubSchemaIamBindingConfig.property.provider">Provider</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google.pubsubSchemaIamBinding.PubsubSchemaIamBindingConfig.property.provisioners">Provisioners</a></code> | <code>*[]interface{}</code> | *No description.* |
-| <code><a href="#@cdktn/provider-google.pubsubSchemaIamBinding.PubsubSchemaIamBindingConfig.property.members">Members</a></code> | <code>*[]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/pubsub_schema_iam_binding#members PubsubSchemaIamBinding#members}. |
-| <code><a href="#@cdktn/provider-google.pubsubSchemaIamBinding.PubsubSchemaIamBindingConfig.property.role">Role</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/pubsub_schema_iam_binding#role PubsubSchemaIamBinding#role}. |
-| <code><a href="#@cdktn/provider-google.pubsubSchemaIamBinding.PubsubSchemaIamBindingConfig.property.schema">Schema</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/pubsub_schema_iam_binding#schema PubsubSchemaIamBinding#schema}. |
+| <code><a href="#@cdktn/provider-google.pubsubSchemaIamBinding.PubsubSchemaIamBindingConfig.property.members">Members</a></code> | <code>*[]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/pubsub_schema_iam_binding#members \| PubsubSchemaIamBinding#members}. |
+| <code><a href="#@cdktn/provider-google.pubsubSchemaIamBinding.PubsubSchemaIamBindingConfig.property.role">Role</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/pubsub_schema_iam_binding#role \| PubsubSchemaIamBinding#role}. |
+| <code><a href="#@cdktn/provider-google.pubsubSchemaIamBinding.PubsubSchemaIamBindingConfig.property.schema">Schema</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/pubsub_schema_iam_binding#schema \| PubsubSchemaIamBinding#schema}. |
 | <code><a href="#@cdktn/provider-google.pubsubSchemaIamBinding.PubsubSchemaIamBindingConfig.property.condition">Condition</a></code> | <code><a href="#@cdktn/provider-google.pubsubSchemaIamBinding.PubsubSchemaIamBindingCondition">PubsubSchemaIamBindingCondition</a></code> | condition block. |
-| <code><a href="#@cdktn/provider-google.pubsubSchemaIamBinding.PubsubSchemaIamBindingConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/pubsub_schema_iam_binding#id PubsubSchemaIamBinding#id}. |
-| <code><a href="#@cdktn/provider-google.pubsubSchemaIamBinding.PubsubSchemaIamBindingConfig.property.project">Project</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/pubsub_schema_iam_binding#project PubsubSchemaIamBinding#project}. |
+| <code><a href="#@cdktn/provider-google.pubsubSchemaIamBinding.PubsubSchemaIamBindingConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/pubsub_schema_iam_binding#id \| PubsubSchemaIamBinding#id}. |
+| <code><a href="#@cdktn/provider-google.pubsubSchemaIamBinding.PubsubSchemaIamBindingConfig.property.project">Project</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/pubsub_schema_iam_binding#project \| PubsubSchemaIamBinding#project}. |
 
 ---
 
@@ -1078,7 +1080,7 @@ Members *[]*string
 
 - *Type:* *[]*string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/pubsub_schema_iam_binding#members PubsubSchemaIamBinding#members}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/pubsub_schema_iam_binding#members | PubsubSchemaIamBinding#members}.
 
 ---
 
@@ -1090,7 +1092,7 @@ Role *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/pubsub_schema_iam_binding#role PubsubSchemaIamBinding#role}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/pubsub_schema_iam_binding#role | PubsubSchemaIamBinding#role}.
 
 ---
 
@@ -1102,7 +1104,7 @@ Schema *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/pubsub_schema_iam_binding#schema PubsubSchemaIamBinding#schema}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/pubsub_schema_iam_binding#schema | PubsubSchemaIamBinding#schema}.
 
 ---
 
@@ -1116,7 +1118,7 @@ Condition PubsubSchemaIamBindingCondition
 
 condition block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/pubsub_schema_iam_binding#condition PubsubSchemaIamBinding#condition}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/pubsub_schema_iam_binding#condition | PubsubSchemaIamBinding#condition}
 
 ---
 
@@ -1128,7 +1130,7 @@ Id *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/pubsub_schema_iam_binding#id PubsubSchemaIamBinding#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/pubsub_schema_iam_binding#id | PubsubSchemaIamBinding#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1143,13 +1145,15 @@ Project *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/pubsub_schema_iam_binding#project PubsubSchemaIamBinding#project}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/pubsub_schema_iam_binding#project | PubsubSchemaIamBinding#project}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### PubsubSchemaIamBindingConditionOutputReference <a name="PubsubSchemaIamBindingConditionOutputReference" id="@cdktn/provider-google.pubsubSchemaIamBinding.PubsubSchemaIamBindingConditionOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.pubsubSchemaIamBinding.PubsubSchemaIamBindingConditionOutputReference.Initializer"></a>
 

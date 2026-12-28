@@ -4,7 +4,9 @@
 
 ### ClouddeployCustomTargetTypeIamMember <a name="ClouddeployCustomTargetTypeIamMember" id="@cdktn/provider-google.clouddeployCustomTargetTypeIamMember.ClouddeployCustomTargetTypeIamMember"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/clouddeploy_custom_target_type_iam_member google_clouddeploy_custom_target_type_iam_member}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/clouddeploy_custom_target_type_iam_member | google_clouddeploy_custom_target_type_iam_member}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.clouddeployCustomTargetTypeIamMember.ClouddeployCustomTargetTypeIamMember.Initializer"></a>
 
@@ -565,7 +567,7 @@ The construct id used in the generated config for the ClouddeployCustomTargetTyp
 
 The id of the existing ClouddeployCustomTargetTypeIamMember that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/clouddeploy_custom_target_type_iam_member#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/clouddeploy_custom_target_type_iam_member#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -939,9 +941,9 @@ const clouddeployCustomTargetTypeIamMemberCondition: clouddeployCustomTargetType
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-google.clouddeployCustomTargetTypeIamMember.ClouddeployCustomTargetTypeIamMemberCondition.property.expression">expression</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/clouddeploy_custom_target_type_iam_member#expression ClouddeployCustomTargetTypeIamMember#expression}. |
-| <code><a href="#@cdktn/provider-google.clouddeployCustomTargetTypeIamMember.ClouddeployCustomTargetTypeIamMemberCondition.property.title">title</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/clouddeploy_custom_target_type_iam_member#title ClouddeployCustomTargetTypeIamMember#title}. |
-| <code><a href="#@cdktn/provider-google.clouddeployCustomTargetTypeIamMember.ClouddeployCustomTargetTypeIamMemberCondition.property.description">description</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/clouddeploy_custom_target_type_iam_member#description ClouddeployCustomTargetTypeIamMember#description}. |
+| <code><a href="#@cdktn/provider-google.clouddeployCustomTargetTypeIamMember.ClouddeployCustomTargetTypeIamMemberCondition.property.expression">expression</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/clouddeploy_custom_target_type_iam_member#expression \| ClouddeployCustomTargetTypeIamMember#expression}. |
+| <code><a href="#@cdktn/provider-google.clouddeployCustomTargetTypeIamMember.ClouddeployCustomTargetTypeIamMemberCondition.property.title">title</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/clouddeploy_custom_target_type_iam_member#title \| ClouddeployCustomTargetTypeIamMember#title}. |
+| <code><a href="#@cdktn/provider-google.clouddeployCustomTargetTypeIamMember.ClouddeployCustomTargetTypeIamMemberCondition.property.description">description</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/clouddeploy_custom_target_type_iam_member#description \| ClouddeployCustomTargetTypeIamMember#description}. |
 
 ---
 
@@ -953,7 +955,7 @@ public readonly expression: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/clouddeploy_custom_target_type_iam_member#expression ClouddeployCustomTargetTypeIamMember#expression}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/clouddeploy_custom_target_type_iam_member#expression | ClouddeployCustomTargetTypeIamMember#expression}.
 
 ---
 
@@ -965,7 +967,7 @@ public readonly title: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/clouddeploy_custom_target_type_iam_member#title ClouddeployCustomTargetTypeIamMember#title}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/clouddeploy_custom_target_type_iam_member#title | ClouddeployCustomTargetTypeIamMember#title}.
 
 ---
 
@@ -977,7 +979,7 @@ public readonly description: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/clouddeploy_custom_target_type_iam_member#description ClouddeployCustomTargetTypeIamMember#description}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/clouddeploy_custom_target_type_iam_member#description | ClouddeployCustomTargetTypeIamMember#description}.
 
 ---
 
@@ -1002,13 +1004,13 @@ const clouddeployCustomTargetTypeIamMemberConfig: clouddeployCustomTargetTypeIam
 | <code><a href="#@cdktn/provider-google.clouddeployCustomTargetTypeIamMember.ClouddeployCustomTargetTypeIamMemberConfig.property.lifecycle">lifecycle</a></code> | <code>cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google.clouddeployCustomTargetTypeIamMember.ClouddeployCustomTargetTypeIamMemberConfig.property.provider">provider</a></code> | <code>cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google.clouddeployCustomTargetTypeIamMember.ClouddeployCustomTargetTypeIamMemberConfig.property.provisioners">provisioners</a></code> | <code>cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner[]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-google.clouddeployCustomTargetTypeIamMember.ClouddeployCustomTargetTypeIamMemberConfig.property.member">member</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/clouddeploy_custom_target_type_iam_member#member ClouddeployCustomTargetTypeIamMember#member}. |
-| <code><a href="#@cdktn/provider-google.clouddeployCustomTargetTypeIamMember.ClouddeployCustomTargetTypeIamMemberConfig.property.name">name</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/clouddeploy_custom_target_type_iam_member#name ClouddeployCustomTargetTypeIamMember#name}. |
-| <code><a href="#@cdktn/provider-google.clouddeployCustomTargetTypeIamMember.ClouddeployCustomTargetTypeIamMemberConfig.property.role">role</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/clouddeploy_custom_target_type_iam_member#role ClouddeployCustomTargetTypeIamMember#role}. |
+| <code><a href="#@cdktn/provider-google.clouddeployCustomTargetTypeIamMember.ClouddeployCustomTargetTypeIamMemberConfig.property.member">member</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/clouddeploy_custom_target_type_iam_member#member \| ClouddeployCustomTargetTypeIamMember#member}. |
+| <code><a href="#@cdktn/provider-google.clouddeployCustomTargetTypeIamMember.ClouddeployCustomTargetTypeIamMemberConfig.property.name">name</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/clouddeploy_custom_target_type_iam_member#name \| ClouddeployCustomTargetTypeIamMember#name}. |
+| <code><a href="#@cdktn/provider-google.clouddeployCustomTargetTypeIamMember.ClouddeployCustomTargetTypeIamMemberConfig.property.role">role</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/clouddeploy_custom_target_type_iam_member#role \| ClouddeployCustomTargetTypeIamMember#role}. |
 | <code><a href="#@cdktn/provider-google.clouddeployCustomTargetTypeIamMember.ClouddeployCustomTargetTypeIamMemberConfig.property.condition">condition</a></code> | <code><a href="#@cdktn/provider-google.clouddeployCustomTargetTypeIamMember.ClouddeployCustomTargetTypeIamMemberCondition">ClouddeployCustomTargetTypeIamMemberCondition</a></code> | condition block. |
-| <code><a href="#@cdktn/provider-google.clouddeployCustomTargetTypeIamMember.ClouddeployCustomTargetTypeIamMemberConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/clouddeploy_custom_target_type_iam_member#id ClouddeployCustomTargetTypeIamMember#id}. |
-| <code><a href="#@cdktn/provider-google.clouddeployCustomTargetTypeIamMember.ClouddeployCustomTargetTypeIamMemberConfig.property.location">location</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/clouddeploy_custom_target_type_iam_member#location ClouddeployCustomTargetTypeIamMember#location}. |
-| <code><a href="#@cdktn/provider-google.clouddeployCustomTargetTypeIamMember.ClouddeployCustomTargetTypeIamMemberConfig.property.project">project</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/clouddeploy_custom_target_type_iam_member#project ClouddeployCustomTargetTypeIamMember#project}. |
+| <code><a href="#@cdktn/provider-google.clouddeployCustomTargetTypeIamMember.ClouddeployCustomTargetTypeIamMemberConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/clouddeploy_custom_target_type_iam_member#id \| ClouddeployCustomTargetTypeIamMember#id}. |
+| <code><a href="#@cdktn/provider-google.clouddeployCustomTargetTypeIamMember.ClouddeployCustomTargetTypeIamMemberConfig.property.location">location</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/clouddeploy_custom_target_type_iam_member#location \| ClouddeployCustomTargetTypeIamMember#location}. |
+| <code><a href="#@cdktn/provider-google.clouddeployCustomTargetTypeIamMember.ClouddeployCustomTargetTypeIamMemberConfig.property.project">project</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/clouddeploy_custom_target_type_iam_member#project \| ClouddeployCustomTargetTypeIamMember#project}. |
 
 ---
 
@@ -1090,7 +1092,7 @@ public readonly member: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/clouddeploy_custom_target_type_iam_member#member ClouddeployCustomTargetTypeIamMember#member}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/clouddeploy_custom_target_type_iam_member#member | ClouddeployCustomTargetTypeIamMember#member}.
 
 ---
 
@@ -1102,7 +1104,7 @@ public readonly name: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/clouddeploy_custom_target_type_iam_member#name ClouddeployCustomTargetTypeIamMember#name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/clouddeploy_custom_target_type_iam_member#name | ClouddeployCustomTargetTypeIamMember#name}.
 
 ---
 
@@ -1114,7 +1116,7 @@ public readonly role: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/clouddeploy_custom_target_type_iam_member#role ClouddeployCustomTargetTypeIamMember#role}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/clouddeploy_custom_target_type_iam_member#role | ClouddeployCustomTargetTypeIamMember#role}.
 
 ---
 
@@ -1128,7 +1130,7 @@ public readonly condition: ClouddeployCustomTargetTypeIamMemberCondition;
 
 condition block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/clouddeploy_custom_target_type_iam_member#condition ClouddeployCustomTargetTypeIamMember#condition}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/clouddeploy_custom_target_type_iam_member#condition | ClouddeployCustomTargetTypeIamMember#condition}
 
 ---
 
@@ -1140,7 +1142,7 @@ public readonly id: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/clouddeploy_custom_target_type_iam_member#id ClouddeployCustomTargetTypeIamMember#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/clouddeploy_custom_target_type_iam_member#id | ClouddeployCustomTargetTypeIamMember#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1155,7 +1157,7 @@ public readonly location: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/clouddeploy_custom_target_type_iam_member#location ClouddeployCustomTargetTypeIamMember#location}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/clouddeploy_custom_target_type_iam_member#location | ClouddeployCustomTargetTypeIamMember#location}.
 
 ---
 
@@ -1167,13 +1169,15 @@ public readonly project: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/clouddeploy_custom_target_type_iam_member#project ClouddeployCustomTargetTypeIamMember#project}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/clouddeploy_custom_target_type_iam_member#project | ClouddeployCustomTargetTypeIamMember#project}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### ClouddeployCustomTargetTypeIamMemberConditionOutputReference <a name="ClouddeployCustomTargetTypeIamMemberConditionOutputReference" id="@cdktn/provider-google.clouddeployCustomTargetTypeIamMember.ClouddeployCustomTargetTypeIamMemberConditionOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google.clouddeployCustomTargetTypeIamMember.ClouddeployCustomTargetTypeIamMemberConditionOutputReference.Initializer"></a>
 
